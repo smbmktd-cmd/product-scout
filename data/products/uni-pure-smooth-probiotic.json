@@ -1,0 +1,286 @@
+{
+  "id": "uni-pure-smooth-probiotic",
+  "example": false,
+  "names": {
+    "productZh": "純淨暢快益生菌",
+    "productEn": "無英文品名，上市稿與Yahoo商品頁只用中文品名。",
+    "brand": "健康好時光",
+    "formFactor": "powder",
+    "variant": "30包／盒，Yahoo頁寫30天份"
+  },
+  "vendor": {
+    "brandOwner": "統一企業股份有限公司",
+    "manufacturer": "統一企業股份有限公司",
+    "taiwanImporterOrDistributor": "統一企業股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-06-16",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.ettoday.net/news/20260616/3184564.htm",
+      "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年6月統一用新品牌健康好時光推第一支益生菌，12月Yahoo還在用299元賣30包。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ettoday.net/news/20260616/3184564.htm",
+        "signal": "ETtoday 2026-06-16廣編，圖文由統一提供，寫全新上市、原價598元、電商買一送一。",
+        "observedDate": "2026-12-10"
+      },
+      {
+        "platform": "other",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+        "signal": "Yahoo購物中心2026-12-10售價299元、劃線598元，4.9分、95則評價。",
+        "observedDate": "2026-12-10"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ",
+        "signal": "PChome有同名商品頁。搜尋摘要曾出現339元與8則評價，本次未整頁重載，不採用那個價格。",
+        "observedDate": "2026-12-10"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "Yahoo購物中心",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+        "price": 299,
+        "currency": "TWD",
+        "packSize": "30包／30天份"
+      },
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "30入／盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 299,
+    "currency": "TWD",
+    "packSize": "30包／盒",
+    "servings": 30,
+    "pricePerServing": 9.97,
+    "priceNote": "2026-12-10 Yahoo單盒售價299元、劃線598元，頁面寫30包／30天份。299/30=9.9666，每份記9.97。上市稿原價598元，若用劃線價則一天19.93元。買一送一是6月檔期，不拿來除。PChome搜尋摘要339元未整頁重載，不採。博客來標示寫1.5公克×30入，Yahoo這頁沒有重列公克數。"
+  },
+  "formula": {
+    "fullIngredientList": "Yahoo商品成分，與博客來標示同一段：玉米來源可溶性纖維(Fibryxa)、菊苣纖維、玉米澱粉、八合一複合益生菌(植物乳桿菌 Lactobacillus plantarum SG066、玉米澱粉、副乾酪乳桿菌 Lactobacillus paracasei S38、芽孢乳酸菌 Bacillus coagulans BC198、乳雙歧桿菌 Bifidobacterium lactis SG105、發酵乳桿菌 Lactobacillus fermentum V3、鼠李糖乳桿菌 Lactobacillus rhamnosus LR1、嗜熱鏈球菌 Streptococcus thermophilus ST4、短乳酸桿菌 Lactobacillus brevis SG031)、阿拉伯膠、米糠濃縮物、益生菌發酵粉。各菌株的菌數與毫克，兩頁都沒有寫。博客來另寫益生菌發酵粉含大豆、牛乳及其製品，產地台灣，食品業者登錄字號D-173251209-00000-0。",
+    "keyIngredients": [
+      {
+        "name": "八合一複合益生菌",
+        "brandedIngredient": "SG066、S38、BC198、SG105、V3、LR1、ST4、SG031",
+        "amountPerServing": "每包總菌數與各菌株毫克待確認"
+      },
+      {
+        "name": "玉米來源可溶性纖維",
+        "brandedIngredient": "Fibryxa",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "菊苣纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "益生菌發酵粉",
+        "brandedIngredient": "上市稿稱為後生元",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "Yahoo寫食用方法如包裝所示。PECOS品牌頁寫日常每天1包、加強2包。每包公克數以博客來標示的1.5公克為準，Yahoo頁未重列。",
+    "allergensOrWarnings": "博客來標示：益生菌發酵粉含大豆、牛乳及其製品。Yahoo注意事項寫依建議量、放在兒童拿不到的地方，並寫高量膳食纖維可能黏口。食品添加物名稱欄寫無。孕婦適用與否，上市稿寫全家人，標示沒有另行列出，待確認。"
+  },
+  "positioning": {
+    "targetAudience": "外食、想要低單價順暢保養的成人與家庭。上市稿點名上班族。",
+    "mainSellingPoints": [
+      "8株有菌號，加上Fibryxa纖維與益生菌發酵粉",
+      "品牌說通過A.A.100%無添加，拒絕804項香料與色素",
+      "30包盒，Yahoo現價一天不到10元"
+    ],
+    "marketingAngle": "新品牌的第一支益生菌，用無添加和一天不到10元做順暢入門。"
+  },
+  "marketInsight": {
+    "analysis": "2026年6月16日統一供稿寫全新上市，原價598元並做買一送一。2026年12月10日Yahoo單盒賣299元、劃線598元，30包當30天，一天約9.97元，比恩基初抗抗一天39.33元低一截。差異是把8株有編號的菌、Fibryxa纖維和後生元放在同一包，並拿A.A.100%無添加當純淨賣點，但是各菌株的菌數沒有寫。機會是大品牌用低日費搶順暢入門，風險是調整體質、順暢有感若寫太滿會碰到療效廣告，而且上市稿與後續電商是同一套品牌文案。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說8株菌有13面發明金牌與31項專利，每株有菌號。專利號碼本次沒有逐條核對。",
+      "品牌說添加日本水溶性膳食纖維與台灣益生菌發酵粉，並說順暢有感、從根本調整體質。",
+      "品牌說通過A.A.最高等級100%無添加驗證，拒絕804項香料、色素等添加物，且無添加糖。"
+    ],
+    "certifications": [
+      "品牌宣稱國際A.A.100%無添加驗證"
+    ],
+    "claimRiskNote": "調整體質、促進腸道蠕動、順暢有感若寫成治療便秘，有療效宣稱風險。A.A.無添加是添加物宣稱，不是功效認證。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "Yahoo購物中心",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+        "rating": "4.9",
+        "ratingCount": "95"
+      },
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "Yahoo可見留言寫品質優、第一次買來試、覺得CP值高、包裝完整、出貨快。",
+      "有一則2026-11-27留言寫因為是統一品牌所以放心。"
+    ],
+    "commonComplaints": [
+      "本次讀到的Yahoo留言多在包裝和出貨，沒有看到具體負評，待確認。"
+    ],
+    "observedDate": "2026-12-10"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "Yahoo購物中心",
+      "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+    },
+    "discussionVolume": {
+      "summary": "Yahoo購物中心95則評價，頁面同時寫商品品質、符合度、包裝都是4.9。沒有讀到銷售件數。",
+      "source": "Yahoo購物中心商品頁"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-10"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026-06-16上市稿寫電商限時買一送一，原價每盒598元。",
+      "2026-12-10 Yahoo單盒299元、劃線598元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "ETtoday廣編用外食上班族、純淨無添加、存養護三合一當主文，圖文註明統一提供。",
+        "url": "https://www.ettoday.net/news/20260616/3184564.htm"
+      }
+    ],
+    "keyMessaging": "純淨暢快，A.A.100%無添加。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "純淨暢快益生菌",
+        "brand": "健康好時光",
+        "keyIngredients": "SG066、S38、BC198、SG105、V3、LR1、ST4、SG031，加Fibryxa與益生菌發酵粉；菌數待確認",
+        "formFactor": "粉狀",
+        "price": "TWD 299／30包",
+        "pricePerServing": "TWD 9.97",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+        "isThisProduct": true
+      },
+      {
+        "name": "初抗抗益生菌",
+        "brand": "恩基生醫",
+        "keyIngredients": "NextIgY蛋黃粉、12株益生菌、菊苣纖維；每包菌數官網未寫",
+        "formFactor": "粉狀",
+        "price": "TWD 1180／30包（2026-12-09官網，本次未重載）",
+        "pricePerServing": "TWD 39.33",
+        "url": "https://www.enkibio.com/products/probiotics",
+        "isThisProduct": false
+      },
+      {
+        "name": "益妍優格益生菌",
+        "brand": "馬修嚴選",
+        "keyIngredients": "PBS072、LRH020、PBS067，加魚膠原與玻尿酸鈉；定位是美妍不是順暢",
+        "formFactor": "粉狀",
+        "price": "TWD 1650／30包",
+        "pricePerServing": "TWD 55（每日1包）",
+        "url": "https://www.matthewschoice.com/products/info/i2026033101",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "30包／盒。博客來標示1.5公克×30入",
+    "servings": "30（頁面寫30天份，按每天1包）",
+    "flavours": ["上市稿寫無添加糖、保留單純味道。具體風味名待確認"],
+    "variants": ["單盒30包", "上市檔期的買一送一兩盒組"],
+    "packagingNotes": "粉包。Yahoo寫置於陰涼乾燥處，冷藏更佳。高量纖維可能黏口。",
+    "userExperience": "Yahoo 95則、4.9分。讀到的句子多是CP值、品牌信任和出貨，沒有讀到對味道或效果的具體描述。黏口只出現在注意事項，不是留言。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "一天約10元已經把順暢益生菌的入門價壓很低。若做相近品，不要再比低價，改把每株菌數印出來，這盒目前沒有寫。",
+      "8個菌號和Fibryxa已經公開。差異可以放在不含大豆與牛乳的後生元，因為標示寫發酵粉含大豆和牛乳，會擋掉部分家庭。",
+      "黏口被寫進注意事項。可把纖維份量調到不黏口，或改成可攪進優格的劑量，並在包裝寫清楚。",
+      "A.A.無添加是這盒的主句。開發時先決定要不要做同等的添加物宣稱，沒有驗證就不要寫100%無添加。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.yec.tw/zp/MerchandiseImages/c7ca3b2344-Gd-12071988.jpg",
+      "localPath": "",
+      "caption": "Yahoo購物中心商品圖",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://cdn2.ettoday.net/images/8789/e8789367.jpg",
+      "localPath": "",
+      "caption": "ETtoday廣編配圖，統一提供，不是成分標示",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "統一健康好時光純淨暢快益生菌純淨上市",
+      "url": "https://www.ettoday.net/news/20260616/3184564.htm",
+      "publisher": "ETtoday，圖文由統一提供",
+      "channel": "brand_pr",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-06-16廣編，寫全新上市、原價598元、買一送一，以及8益菌、益生元、後生元和A.A.驗證。"
+    },
+    {
+      "title": "uniopen同一則上市稿",
+      "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883",
+      "publisher": "uniopen，署統一企業",
+      "channel": "brand_pr",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-06-17再次刊出同一上市訊息，日期與6月16日稿一致。"
+    },
+    {
+      "title": "Yahoo購物中心純淨暢快益生菌",
+      "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+      "publisher": "Yahoo購物中心",
+      "channel": "ecommerce",
+      "accessed": "2026-12-10",
+      "whatItContributes": "成分全文、299元與598元、4.9分與95則評價，以及部分留言。"
+    },
+    {
+      "title": "博客來純淨暢快益生菌標示",
+      "url": "https://www.books.com.tw/products/N001958387",
+      "publisher": "博客來",
+      "channel": "ecommerce",
+      "accessed": "2026-12-10",
+      "whatItContributes": "同一段成分、1.5公克×30入、製造廠商統一企業、大豆與牛乳過敏原。頁面是兩盒組。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-10",
+    "notes": "價格、成分和評價先從Yahoo商品頁讀到，再對上ETtoday 2026-06-16與uniopen 2026-06-17的統一供稿，兩則都寫6月中全新上市。PECOS品牌頁寫健康好時光創立於2026年，這支是系列起點，沒有找到更早的同名商品。博客來標示把製造廠商寫成統一企業，地址在台南市永康區，和Yahoo頁的負責廠商地址一致。PChome有商品頁，價格未整頁重載。這是新品牌的第一支粉，不是舊益生菌換包裝。"
+  }
+}

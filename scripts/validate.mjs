@@ -606,12 +606,15 @@ function checkSearchModel() {
   assertSearch(fullwidth.some((hit) => hit.id === "pharmagaba-capsule"), "全形英數應與半形對上");
 
   const catalog = buildCatalog(loadRaw(root));
-  assertSearch(catalog.products.length === 5 && catalog.days.length === 1, "正式目錄應有 5 筆產品與 1 天日報");
-  assertSearch(catalog.days[0].date === "2026-12-09" && catalog.days[0].example === false, "日報應是 2026-12-09 且不是練習日");
-  assertSearch(catalog.days[0].picks.length === 5, "2026-12-09 應有 5 筆");
+  assertSearch(catalog.products.length === 10 && catalog.days.length === 2, "正式目錄應有 10 筆產品與 2 天日報");
+  assertSearch(catalog.days[0].date === "2026-12-10" && catalog.days[0].example === false, "較新的日報應是 2026-12-10 且不是練習日");
+  assertSearch(catalog.days[0].picks.length === 5, "2026-12-10 應有 5 筆");
+  const previousDay = catalog.days.find((day) => day.date === "2026-12-09");
+  assertSearch(previousDay && previousDay.example === false && previousDay.picks.length === 5, "2026-12-09 應仍是 5 筆正式日報");
   const live = SearchModel.buildIndex(catalog.days);
   assertSearch(SearchModel.search(live, "極光莓").length === 0, "已刪除的練習產品不應被搜到");
-  assertSearch(SearchModel.search(live, "芝麻素").some((hit) => hit.id === "klim-sesamin-ex"), "正式日報的品名要能被搜到");
+  assertSearch(SearchModel.search(live, "芝麻素").some((hit) => hit.id === "klim-sesamin-ex" && hit.date === "2026-12-09"), "2026-12-09 的品名要能被搜到");
+  assertSearch(SearchModel.search(live, "明金清").some((hit) => hit.id === "startbio-mingjinqing" && hit.date === "2026-12-10"), "2026-12-10 的品名要能被搜到");
   const hidden = productFixture("hidden-note", { productZh: "乾淨品名" });
   hidden.tfda = { evidenceNotes: "不該被搜到的紫蘇醛查核" };
   hidden.literature = { note: "不該被搜到的文獻句子" };

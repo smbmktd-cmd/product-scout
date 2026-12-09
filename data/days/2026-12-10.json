@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "example": false,
+  "title": "2026-12-10 保健新品",
+  "targetCount": 5,
+  "channelsCovered": [
+    "brand_pr",
+    "ecommerce",
+    "influencer",
+    "news"
+  ],
+  "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-10往回3年內。管道是品牌新聞稿兩筆、電商、網紅、新聞，沒有五筆同一管道。葡萄王兩款是同一天新聞稿的不同配方，飲是12000毫克膠原加燕窩，粉是穀胱甘肽加5200毫克膠原，不是換口味。未列入：幼康純好益生菌只有工商時報2026-11-11一則，沒有價格與第二個商品頁。m2超能膠原新生飲有1380元與成分，但沒有單一日的上市日，2026-03-22已有試用文，4月稿只說是新品。米森分離乳清是好市多黑五補貨，不是新品。Gloré軟糖、NARUKO OUT荳飲、百醫膠原蛋餅粉只出現在2026-10-16同一篇整理，沒有完整標示與上市日。比菲多益生菌顆粒粉有2026-03-27官網新聞，成分與標價沒有對完。昨日已排除的台糖好漾黑珍珠、克寧UC-II、禾寶藍、白蘭氏養蔘元氣凍、比菲多冰糖軟糖、KINDA便便順、優尼康2代、威瑪舒培、未來森活PRO，這次沒有新的含量與價格可補，仍不收。IG、FB、X、Threads、抖音、momo、露天沒有找到可核對的上市貼文。趨勢訊號用品牌稿、Yahoo、PChome商品頁、全聯全電商、柯夢波丹、FindPrice上的蝦皮官方店價格。",
+  "picks": [
+    "grapeking-aurora-ex12000",
+    "matthews-yiyan-probiotic",
+    "uni-pure-smooth-probiotic",
+    "startbio-mingjinqing",
+    "grapeking-glow-c-powder"
+  ]
+}

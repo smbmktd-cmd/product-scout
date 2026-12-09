@@ -1,0 +1,296 @@
+{
+  "id": "startbio-mingjinqing",
+  "example": false,
+  "names": {
+    "productZh": "明金清",
+    "productEn": "無英文品名，新聞與官網只用中文品名。",
+    "brand": "起動生技",
+    "formFactor": "capsule",
+    "variant": "60粒／盒"
+  },
+  "vendor": {
+    "brandOwner": "起動生物科技有限公司",
+    "manufacturer": "未知",
+    "taiwanImporterOrDistributor": "起動生物科技有限公司（官網與蝦皮官方店自售）"
+  },
+  "launch": {
+    "launchDate": "2026-08",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://money.udn.com/money/story/5635/9768151",
+      "https://www.storm.mg/article/11166469"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年8月才上市的3C族複方，9月新聞集中報導，賣點是鮑魚加漢方而不是葉黃素。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.storm.mg/article/11166469",
+        "signal": "風傳媒2026-09-21寫今年8月上市，並寫劉福助擔任推薦人。",
+        "observedDate": "2026-12-10"
+      },
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/5635/9768151",
+        "signal": "經濟日報2026-09-21同樣寫今年8月正式上市，原料名單與風傳媒一致。",
+        "observedDate": "2026-12-10"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80",
+        "signal": "FindPrice 2026年12月頁列出蝦皮商城官方店單盒60粒1824元，同頁還有5+1與10+3組。",
+        "observedDate": "2026-12-10"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "蝦皮商城（FindPrice所列官方店）",
+        "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80",
+        "price": 1824,
+        "currency": "TWD",
+        "packSize": "60粒／盒"
+      },
+      {
+        "platform": "起動生技官網",
+        "url": "https://www.startbiotechnology.com/",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "5+1盒與10+3盒組；單盒價這頁沒有單獨列出"
+      }
+    ]
+  },
+  "price": {
+    "price": 1824,
+    "currency": "TWD",
+    "packSize": "60粒／盒",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "2026-12-10 FindPrice列出蝦皮商城「起動生物科技官方唯一直營」明金清1入組（60粒／盒）1824元。官網首頁看得到5+1與10+3套組，套組頁本次擷取沒有留下可複核的單盒價，所以不用套組去除粒數。每日幾粒沒有讀到，份數與每份價格留空。5+1組在FindPrice是9120元，和單盒1824元乘6盒相同，只當交叉，不另算每日成本。"
+  },
+  "formula": {
+    "fullIngredientList": "完整包裝成分表、膠囊殼與每份毫克本次沒有讀到。以下不是包裝標示順序，只列2026-09-21經濟日報、風傳媒與官網套組頁寫出的原料：鮑魚萃取、專利酵母粉、專利十益莓莓果萃取粉、專利葡萄籽萃取粉、專利超級綠蜂膠萃取、專利微脂體山桑子萃取粉、決明子、白芍、杭菊花、黃精、枸杞、熟地、珍珠粉。風傳媒另寫這些原料涵蓋芸香苷、花青素、多酚與前花青素，沒有毫克。輔料待確認。",
+    "keyIngredients": [
+      {
+        "name": "鮑魚萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "專利酵母粉",
+        "brandedIngredient": "官網套組頁寫含芸香苷",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "專利微脂體山桑子萃取粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "專利十益莓莓果萃取粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "專利葡萄籽萃取粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "專利超級綠蜂膠萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "待確認。風傳媒寫食用方式應以包裝標示與官方公告為準，本次沒有讀到每日幾粒。",
+    "allergensOrWarnings": "待確認。風傳媒寫明金清為一般食品、不是藥品，不具預防或治療疾病的效能。沒有看到過敏原全文。鮑魚來源的海鮮過敏是否標示，待確認。"
+  },
+  "positioning": {
+    "targetAudience": "長時間用手機、電腦的成人。新聞把它放在葉黃素以外的3C族營養補充。",
+    "mainSellingPoints": [
+      "鮑魚萃取加大棗類漢方，不是以葉黃素當主標",
+      "五項專利原料：酵母、十益莓、葡萄籽、綠蜂膠、微脂體山桑子",
+      "60粒盒，蝦皮官方店單盒1824元"
+    ],
+    "marketingAngle": "3C族不一定只補葉黃素，這盒用鮑魚和漢方做另一種每日膠囊。"
+  },
+  "marketInsight": {
+    "analysis": "2026年9月21日多家報導都寫今年8月上市，但是沒有寫到幾號。FindPrice在2026年12月列出蝦皮官方店單盒60粒1824元，每日幾粒沒有讀到，所以一天多少錢仍待確認。它不用葉黃素當主成份，改放鮑魚萃取、五項專利原料和決明子等漢方，跟大研、悠活那種標毫克的葉黃素不同。機會是3C族想要葉黃素以外的選擇，風險是完整成分表、每份毫克和製造廠都還沒對到包裝，劉福助只出現在新聞稿。若廣告把明亮寫成改善視力，就會碰到療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "新聞說產品以鮑魚萃取結合漢方與五項專利原料，提供和葉黃素產品不同的營養補充。",
+      "官網套組頁說鮑魚提取物、含芸香苷的酵母粉、花青素來源的山桑子，適合長時間使用3C的人做日常補給。",
+      "風傳媒引述業者，提醒仍要均衡飲食、規律作息，並寫本品不是藥品。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "新聞已寫明不是藥品、沒有預防或治療效能。若後續廣告把明亮、晶亮寫成改善視力或治療眼疾，有療效宣稱風險。五項專利的號碼本次沒有核對。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "FindPrice所列蝦皮官方店",
+        "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "起動生技官網",
+        "url": "https://www.startbiotechnology.com/",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-10"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "蝦皮商城",
+      "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+    },
+    "discussionVolume": {
+      "summary": "2026-09-21經濟日報、風傳媒、理財周刊都有上市稿。沒有讀到銷量、評價則數或社群貼文數。",
+      "source": "經濟日報、風傳媒、理財周刊"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-10"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "劉福助",
+        "platform": "新聞稿推薦人",
+        "url": "https://www.storm.mg/article/11166469"
+      }
+    ],
+    "promotions": [
+      "FindPrice列出蝦皮官方店單盒1824元、5+1組9120元、10+3組18240元。",
+      "官網首頁看得到5+1與10+3套組，單盒數字本次沒有從套組頁複核。"
+    ],
+    "adCreatives": [
+      {
+        "description": "風傳媒配圖說明由起動生技提供，文案把劉福助和鮑魚漢方放在一起，並附不是藥品的句子。",
+        "url": "https://www.storm.mg/article/11166469"
+      }
+    ],
+    "keyMessaging": "3C族的營養補充不一定只有葉黃素。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "明金清",
+        "brand": "起動生技",
+        "keyIngredients": "鮑魚萃取、五項專利原料與決明子等漢方；每份毫克待確認",
+        "formFactor": "膠囊",
+        "price": "TWD 1824／60粒",
+        "pricePerServing": "待確認（每日粒數未讀到）",
+        "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80",
+        "isThisProduct": true
+      },
+      {
+        "name": "視易適葉黃素",
+        "brand": "大研生醫",
+        "keyIngredients": "葉黃素約10毫克／粒、玉米黃素約2毫克／粒；每日1到2粒",
+        "formFactor": "膠囊",
+        "price": "建議售價TWD 1980、優惠價TWD 1320／30粒",
+        "pricePerServing": "優惠價每日1粒約TWD 44",
+        "url": "https://www.daikenshop.com/product.php?code=0000000000028",
+        "isThisProduct": false
+      },
+      {
+        "name": "金盞花萃取葉黃素加蝦紅素",
+        "brand": "悠活原力",
+        "keyIngredients": "FloraGLO葉黃素30毫克／粒、Zanthin蝦紅素2毫克／粒；每日1粒",
+        "formFactor": "軟膠囊",
+        "price": "TWD 1180／30粒",
+        "pricePerServing": "約TWD 39.33",
+        "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "60粒／盒",
+    "servings": "待確認",
+    "flavours": [],
+    "variants": ["1盒", "5+1盒", "10+3盒"],
+    "packagingNotes": "新聞與比價頁都寫60粒盒。瓶或鋁箔、膠囊顏色本次沒有看到，待確認。",
+    "userExperience": "待確認。沒有讀到試吃或評價描述粒徑、味道或是否好吞。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "先補上每日粒數和每粒鮑魚萃取毫克。現在1824元無法換成一天多少錢，專業比較會停在這裡。",
+      "葉黃素競品都把10毫克或30毫克寫在前面。若要做3C族的另一條路，可以把芸香苷、花青素的毫克寫出來，而不是只寫專利原料名稱。",
+      "製造廠目前是未知。若這條配方要進開發，先確認代工和鮑魚原料產地，新聞沒有寫。",
+      "新聞已經主動寫不是藥品。廣告句停在營養補充即可，不要加視力、治療或取代葉黃素的療效比較。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://images.storm.mg/cloud/bcf138ab52284d5e7e37482ccb615b352286cc29.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2219218%2FySQnjkFjWxMJV4k3Z3LkoGuBijntMJwuwfXpq7Np.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "localPath": "",
+      "caption": "風傳媒新聞配圖，起動生技提供，不是成分標示",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "3C族保健不只葉黃素？起動生技明金清漢方鮑魚複方新品上市",
+      "url": "https://money.udn.com/money/story/5635/9768151",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-09-21報導，寫今年8月正式上市，並列出五項專利原料與漢方素材。"
+    },
+    {
+      "title": "3C族營養補充新選擇 起動生技明金清漢方鮑魚複方上市",
+      "url": "https://www.storm.mg/article/11166469",
+      "publisher": "風傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-10",
+      "whatItContributes": "同一天另一則報導，同樣寫8月上市，並多寫劉福助與不是藥品的句子。"
+    },
+    {
+      "title": "FindPrice起動生物科技價格列表",
+      "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80",
+      "publisher": "FindPrice",
+      "channel": "ecommerce",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026年12月頁面列出蝦皮官方店單盒60粒1824元，以及5+1、10+3組價格。"
+    },
+    {
+      "title": "起動生物科技官網",
+      "url": "https://www.startbiotechnology.com/",
+      "publisher": "起動生物科技",
+      "channel": "brand_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "首頁有明金清套組，並標統一編號90408839、食品業登錄字號B-190408839-00000-0。"
+    },
+    {
+      "title": "起動生物科技有限公司登記",
+      "url": "https://tw-company.info/company/90408839",
+      "publisher": "公司資訊網",
+      "channel": "industry_report",
+      "accessed": "2026-12-10",
+      "whatItContributes": "統編90408839對上公司名起動生物科技有限公司，地址在臺中市烏日區。沒有寫明金清的製造廠。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-10",
+    "notes": "從經濟日報與風傳媒2026-09-21兩則報導確認今年8月上市，兩則原料名單一致，風傳媒多了推薦人與不是藥品的句子。理財周刊同日是同一篇商傳媒稿，不另當獨立上市日。精確到日的日期沒有，所以上市日只寫2026-08。單盒價格用FindPrice上的蝦皮官方店1824元，沒有打開蝦皮商品內頁，所以沒有銷量和星等。官網、新聞和公司登記都沒有代工廠名，製造廠填未知。沒有找到這盒在三年前就存在的頁面。"
+  }
+}
