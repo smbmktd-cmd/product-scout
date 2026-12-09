@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "example": false,
+  "title": "2026-12-09 保健新品",
+  "targetCount": 5,
+  "channelsCovered": [
+    "brand_pr",
+    "ecommerce",
+    "influencer",
+    "news"
+  ],
+  "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-09往回3年內。管道為品牌新聞稿、電商、網紅、新聞，沒有五筆同一管道。台糖好漾黑珍珠有2025-12-18上市日，但沒讀到標價與鐵毫克，未列入。克寧UC-II官網寫4/1、新聞稿在2026-05-21，日期不一致，未列入。禾寶藍只有2026-11-18同一篇轉載，未列入。白蘭氏養蔘元氣凍是新口味。比菲多冰糖軟糖只看到口感升級。KINDA便便順是回歸。優尼康2代與威瑪舒培有新聞日，但沒有對到含量與價格。未來森活PRO在Threads只有到貨預告。IG、抖音、X、露天、蝦皮這次沒有找到可核對的上市貼文，趨勢訊號用Google新聞、momo、PChome、官網與試用文。",
+  "picks": [
+    "klim-sesamin-ex",
+    "quaker-clear-whey",
+    "niangjia-collagen-youth-drink",
+    "enki-choukang-probiotic",
+    "taigen-taijietang"
+  ]
+}

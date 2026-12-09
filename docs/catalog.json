@@ -1,5 +1,2978 @@
 {
-  "days": [],
-  "products": [],
+  "days": [
+    {
+      "channelsCovered": [
+        "brand_pr",
+        "ecommerce",
+        "influencer",
+        "news"
+      ],
+      "date": "2026-12-09",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-09往回3年內。管道為品牌新聞稿、電商、網紅、新聞，沒有五筆同一管道。台糖好漾黑珍珠有2025-12-18上市日，但沒讀到標價與鐵毫克，未列入。克寧UC-II官網寫4/1、新聞稿在2026-05-21，日期不一致，未列入。禾寶藍只有2026-11-18同一篇轉載，未列入。白蘭氏養蔘元氣凍是新口味。比菲多冰糖軟糖只看到口感升級。KINDA便便順是回歸。優尼康2代與威瑪舒培有新聞日，但沒有對到含量與價格。未來森活PRO在Threads只有到貨預告。IG、抖音、X、露天、蝦皮這次沒有找到可核對的上市貼文，趨勢訊號用Google新聞、momo、PChome、官網與試用文。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "全聯頁的健康食品許可證欄寫「無需」，同頁仍寫幫助入睡、調節晝夜節律。這類睡眠功效句子若沒有核准保健功效，有宣稱風險。本研究沒有另查許可證資料庫。",
+            "claimedBenefits": [
+              "品牌說芝麻素幫助入睡，一口飲含13.6毫克。",
+              "品牌說色胺酸、鎂、高鈣與維生素E幫助調節晝夜節律。",
+              "品牌說睡前一杯不到40大卡，不用擔心夜尿。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "克寧 KLIM",
+                "formFactor": "powder",
+                "isThisProduct": true,
+                "keyIngredients": "每份芝麻素13.6毫克、色胺酸350毫克、鈣220毫克、鎂6.9毫克",
+                "name": "克寧晚安芝麻素EX精萃配方",
+                "price": "TWD 458／15包",
+                "pricePerServing": "TWD 30.53",
+                "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫每日3粒、芝麻素15毫克，90粒為30天份。GABA、色胺酸、鎂的毫克數此頁沒有寫死，待確認。",
+                "name": "好睡眠芝麻素GABA膠囊",
+                "price": "PChome搜尋頁單盒折後 TWD 1185（建議售價1500）。官網當下打開的是10入組，優惠價8012元。",
+                "pricePerServing": "以PChome 1185元、每日3粒、30天計，約 TWD 39.5",
+                "url": "https://www.daikenshop.com/product.php?code=0000000000449"
+              },
+              {
+                "brand": "義美生醫",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "待確認。PChome搜尋結果只寫幫助入睡，沒有展開每粒含量。",
+                "name": "顧好眠芝麻素膠囊",
+                "price": "PChome搜尋結果折後 TWD 960／90粒（標價1200）",
+                "pricePerServing": "待確認。未看到每日粒數，不能換算。",
+                "url": "https://24h.pchome.com.tw/search/%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若做助眠粉，把芝麻素、色胺酸、鎂的每份毫克寫在正面。這款鎂只有6.9毫克，正面卻把鎂和芝麻素並列，容易被比較。",
+              "劑型可做成無乳的一口飲或咀嚼錠，避開牛奶與芝麻過敏原，和這款奶粉切開。",
+              "價格帶可對準一天30元上下，但不要用幫助入睡當主標題，改講營養素含量與睡前容量。",
+              "舊款晚安奶粉還在賣。新品要在包裝上寫清和11.1毫克舊款的差別，避免被看成換包裝。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從雀巢2026-03-26新聞稿搜到，再用食力2026-03-25與經濟日報2026-03-25對到同一個3月上市。全聯買一送一日期兩則都寫2026-03-13，所以上市日採3月13日。這是晚安系列新SKU，芝麻素從舊款奶粉的11.1毫克改為13.6毫克，並改成50毫升一口飲，不是同一盒換口味。舊款最早上市日沒有在這次查完，所以不標成改版。製造廠欄全聯寫台灣雀巢，實際工廠名稱沒有另列。IG、抖音、蝦皮、露天沒有找到可核對的上市貼文。",
+            "scoutDate": "2026-12-09"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全聯頁寫本產品含牛奶、芝麻。素食別為非素食。適用族群寫成人。",
+            "fullIngredientList": "全聯頁內容物：脫脂乳粉、全脂乳粉、麥芽糊精、碳酸鈣、芝麻萃取物（微結晶狀α-纖維素、芝麻素）、維生素C、維生素E、菸鹼醯胺、維生素A、維生素D3、維生素K1、維生素B6、維生素B2、本多酸鈣、葉酸、維生素B1、生物素、維生素B12。食品添加物：無。沖泡後每一份量55毫升、本包裝15份。每份：熱量39大卡、蛋白質2公克、脂肪0.8公克、飽和脂肪0.5公克、反式脂肪0公克、碳水化合物6公克、糖3.7公克、鈉25毫克、鈣220毫克、鎂6.9毫克、維生素A 183微克RE、維生素D 2.2微克、維生素E 6毫克α-TE、維生素C 33毫克、維生素B1 0.11毫克、維生素B2 0.24毫克、維生素B6 0.19毫克、維生素B12 0.35微克、葉酸100微克、色胺酸350毫克、芝麻素13.6毫克。菸鹼醯胺、維生素K1、本多酸、生物素的每份毫克數，這張表沒有另列。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "13.6毫克",
+                "brandedIngredient": "",
+                "name": "芝麻素"
+              },
+              {
+                "amountPerServing": "350毫克",
+                "brandedIngredient": "",
+                "name": "色胺酸"
+              },
+              {
+                "amountPerServing": "220毫克",
+                "brandedIngredient": "",
+                "name": "鈣"
+              },
+              {
+                "amountPerServing": "6.9毫克",
+                "brandedIngredient": "",
+                "name": "鎂"
+              },
+              {
+                "amountPerServing": "6毫克α-TE",
+                "brandedIngredient": "",
+                "name": "維生素E"
+              },
+              {
+                "amountPerServing": "33毫克",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "100微克",
+                "brandedIngredient": "",
+                "name": "葉酸"
+              }
+            ],
+            "suggestedUsage": "每日1杯。一包加入50毫升、60度以下溫開水，輕輕攪勻。"
+          },
+          "id": "klim-sesamin-ex",
+          "images": [
+            {
+              "caption": "全聯全電商商品圖，克寧晚安芝麻素EX。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/T00433797/47bcf2aa69bf439cb229ec8d0cc7ae51.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-03-13",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.nestle.com.tw/zh-TW/media/pressreleases/20260326nestle",
+              "https://www.foodnext.net/news/newsnow/paper/6971154337",
+              "https://money.udn.com/money/story/11800/9400763"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "10公克×15包",
+                "platform": "全聯全電商",
+                "price": 458,
+                "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "10公克×15包",
+                "platform": "momo",
+                "price": null,
+                "url": "https://www.momoshop.com.tw/product/15421057"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年3月全聯與momo同步上架，新聞把睡眠講成當下商機，不是舊品回溫。以12月9日全聯458元、15杯計算，一天約30.5元，比大研芝麻素膠囊的每日花費低一截，落在助眠飲的入門價。差異在劑型是奶粉一口飲，芝麻素13.6毫克接近膠囊常見的每日10到15毫克，但鎂只有6.9毫克，不能當成高劑量鎂。機會是通路大、喝法好懂，風險是幫助入睡的句子偏功效，而且舊款晚安奶粉還在，消費者容易以為只是換包裝。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "一口飲、39大卡、芝麻素增量22%的新聞稿主視覺。",
+                "url": "https://www.foodnext.net/news/newsnow/paper/6971154337"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "followers": "待確認",
+                "name": "江老師",
+                "platform": "品牌新聞稿引述",
+                "url": "https://www.foodnext.net/news/newsnow/paper/6971154337"
+              }
+            ],
+            "keyMessaging": "一口飲，低脂無負擔，好喝好好睡。",
+            "promotions": [
+              "上市稿寫momo買二送一，加贈限量SHOT杯。",
+              "上市稿寫全聯2026-03-13買一送一。12月9日全聯頁標價458元，沒有再看到該檔期。"
+            ]
+          },
+          "names": {
+            "brand": "克寧 KLIM",
+            "formFactor": "powder",
+            "productEn": "KLIM Goodnight Sesamin EX",
+            "productZh": "克寧晚安芝麻素EX精萃配方",
+            "variant": "10公克×15包"
+          },
+          "packaging": {
+            "flavours": [
+              "奶粉口味，頁面未另寫水果或可可味"
+            ],
+            "formFactor": "粉末，沖成約55毫升",
+            "packSize": "10公克×15包",
+            "packagingNotes": "小包粉末，品牌稱一口飲，可配SHOT杯。原產地欄寫台灣。",
+            "servings": "15份，每日1份",
+            "userExperience": "待確認。全聯頁沒有買家留言。口感與是否好沖，本次沒有看到評價。",
+            "variants": [
+              "15包盒",
+              "momo另有45入三盒組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "Google新聞",
+              "summary": "待確認。2026年3月看到經濟日報、食力、壹蘋轉述上市稿，沒有統計貼文數或銷量。"
+            },
+            "observedDate": "2026-12-09",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo、全聯",
+              "url": "https://www.momoshop.com.tw/product/15421057"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "一口飲，約50毫升，每份39大卡",
+              "芝麻素每份13.6毫克，品牌說比克寧晚安奶粉的11.1毫克多22%",
+              "同一杯有色胺酸、鎂、鈣與維生素E"
+            ],
+            "marketingAngle": "把助眠補充做成睡前一小杯，主打不怕夜尿、也好帶出門。",
+            "targetAudience": "在意睡眠、又擔心睡前喝太多的成人，稿中也點名上班族、孕期補鈣與淺眠長輩。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "10公克×15包",
+            "price": 458,
+            "priceNote": "2026-12-09讀全聯全電商頁，標價458元、本包裝15份、每日1杯。458/15=30.53。momo單盒搜尋摘要曾出現366元，未整頁重載，不採為標價。3月上市稿寫momo買二送一、全聯3月13日買一送一，該檔期價本次未重核。",
+            "pricePerServing": 30.53,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。本次打開的全聯頁沒有星等與留言。"
+            ],
+            "observedDate": "2026-12-09",
+            "platforms": [
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15421057"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "brand_pr",
+              "publisher": "台灣雀巢",
+              "title": "雀巢克寧全新推出晚安芝麻素EX",
+              "url": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20260326nestle",
+              "whatItContributes": "上市主張、一口飲、芝麻素13.6毫克比舊款11.1毫克多22%、全聯3月13日檔期。此頁回403，內容依搜尋引擎擷取的新聞稿原文。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "launch_news",
+              "publisher": "食力",
+              "title": "食力轉載雀巢晚安芝麻素EX上市稿",
+              "url": "https://www.foodnext.net/news/newsnow/paper/6971154337",
+              "whatItContributes": "交叉核對2026-03-13全聯檔期與13.6毫克、39大卡。頁面註明內容提供台灣雀巢，日期2026-03-25。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "經濟日報：克寧晚安芝麻素EX上市",
+              "url": "https://money.udn.com/money/story/11800/9400763",
+              "whatItContributes": "2026-03-25另一次報導，寫即日起全聯與momo上市。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "ecommerce",
+              "publisher": "全聯",
+              "title": "全聯全電商商品頁",
+              "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+              "whatItContributes": "配方全文、每份營養標示、458元、過敏原、製造廠商欄為台灣雀巢。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-09",
+                "platform": "google",
+                "signal": "經濟日報2026-03-25報導即日起於全聯與momo獨家上市，並寫買二送一與SHOT杯。",
+                "url": "https://money.udn.com/money/story/11800/9400763"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "momo",
+                "signal": "momo仍有10公克×15入商品頁。搜尋摘要曾出現366元，本次未整頁重載，不把摘要當成交價。",
+                "url": "https://www.momoshop.com.tw/product/15421057"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "other",
+                "signal": "全聯全電商頁標價458元，營養標示寫每份芝麻素13.6毫克、色胺酸350毫克。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+              }
+            ],
+            "whyTrending": "2026年3月全聯與momo把晚安系列推成一口飲，芝麻素標成比舊款奶粉多22%。"
+          },
+          "vendor": {
+            "brandOwner": "台灣雀巢股份有限公司",
+            "manufacturer": "台灣雀巢股份有限公司",
+            "taiwanImporterOrDistributor": "台灣雀巢股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "幫助肌肉生長若寫成運動表現保證，有宣稱風險。0乳糖、0脂肪應以營養標示為準，本次看到的是賣點句，不是完整營養表。",
+            "claimedBenefits": [
+              "品牌說蛋白質幫助肌肉生長，每份15公克。",
+              "品牌說0乳糖、0脂肪、無代糖，熱量不到110到120大卡。",
+              "品牌說Amino L40小分子較好吸收。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "桂格",
+                "formFactor": "powder",
+                "isThisProduct": true,
+                "keyIngredients": "每份蛋白質15公克、BCAA 4000毫克、分離乳清。Amino L40單獨重量待確認",
+                "name": "桂格飲料系分離乳清蛋白",
+                "price": "TWD 249／5包",
+                "pricePerServing": "TWD 49.8",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+              },
+              {
+                "brand": "福樂",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "新聞稿寫每瓶21公克蛋白質，濃縮乳清加牛奶蛋白，並加Amino L40。完整成分表待確認。",
+                "name": "福樂PRO+雙效蛋白飲",
+                "price": "2026-05-07新聞稿寫Costco 250毫升×24瓶 TWD 865",
+                "pricePerServing": "865/24約 TWD 36.04。現價未於12月9日重核。",
+                "url": "https://www.sfworldwide.com/news-corporate-page433"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "新聞稿寫一瓶15公克蛋白質，大豆、燕麥、豌豆，並加Amino L40。完整成分表待確認。",
+                "name": "桂格純植蛋白奶",
+                "price": "待確認。2026-05稿寫375毫升全家兩件55元至5月26日，檔期已過。",
+                "pricePerServing": "待確認",
+                "url": "https://www.sfworldwide.com/news-corporate-page433"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若做透明乳清，把每包蛋白質維持15公克可以對準飲料價，但正面要同時寫BCAA是含在蛋白裡還是另外添加。這款兩欄都有白胺酸，容易被問雙重計算。",
+              "咖啡口味應標咖啡因毫克。這款成分只寫咖啡粉。",
+              "一天50元的5包盒適合試喝。若做回購，可出15到20包，把單份拉到40元以下，仍避開一公斤罐的健身通路線。",
+              "0乳糖若要當賣點，營養標示要有乳糖一欄。目前賣點寫了，完整營養表這次沒看到。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "先在PChome與momo開箱看到在售商品，再對回佳格2026-05-07新聞稿與蕃新聞2026-05-08，兩則都寫即日起。壹蘋2026-05-19是同一波後續報導。PChome有一則評價時間2026-04-13，早於新聞稿，可能是稿前鋪貨，不另寫一個上市日，註記在此。製造欄是國內負責廠商佳格，工廠名稱未另載，填未知。外部乳清罐的現價這次沒有逐頁核，競品表用同一篇新聞裡的福樂與純植蛋白奶，並把現價不明的標成待確認。PChome評價日期與5月新聞稿的先後，已在本註記說明。",
+            "scoutDate": "2026-12-09"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "PChome葷素欄為蛋奶素。含乳蛋白。0乳糖是品牌說法。咖啡口味含咖啡因與否，成分表只寫咖啡粉，毫克數待確認。",
+            "fullIngredientList": "PChome依口味分開列出。琥珀紅萱：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、蔗糖、紅茶粉、香料、綜合胺基酸（L-白胺酸、鹽酸L-二胺基己酸、L-α胺基異戊酸、L-異白胺酸、L-羥丁胺酸、L-苯丙胺酸、L-蛋胺酸、鹽酸L-組織胺酸、L-色胺酸）、支鏈胺基酸（L-白胺酸、L-異白胺酸、L-α胺基異戊酸）。美式咖啡：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、咖啡粉、香料、綜合胺基酸（同上）、支鏈胺基酸（同上）。蜂蜜檸檬與芒果優格：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、蔗糖、香料、檸檬酸、檸檬酸鈉、β-胡蘿蔔素、綜合胺基酸（同上）、支鏈胺基酸（同上）。包裝重量：琥珀紅萱22.2公克、美式咖啡18.1公克、蜂蜜檸檬27.6公克、芒果優格28.8公克。賣點寫每份15公克蛋白質、4000毫克BCAA。健康GO芒果頁寫每份不到110大卡。各胺基酸單獨毫克數未列。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "蛋白質15公克",
+                "brandedIngredient": "",
+                "name": "分離乳清蛋白"
+              },
+              {
+                "amountPerServing": "4000毫克",
+                "brandedIngredient": "",
+                "name": "支鏈胺基酸"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Amino L40（新聞稿用語，成分表寫綜合胺基酸）",
+                "name": "綜合胺基酸"
+              },
+              {
+                "amountPerServing": "健康GO寫不到110大卡；5月稿寫不到120大卡",
+                "brandedIngredient": "",
+                "name": "熱量"
+              }
+            ],
+            "suggestedUsage": "商品頁沒有寫每日上限。以一份為一包沖泡。蛋白質需求新聞稿寫依體重每天約每公斤1.1到1.8公克，並提醒和正餐一起算。"
+          },
+          "id": "quaker-clear-whey",
+          "images": [
+            {
+              "caption": "PChome商品圖，桂格飲料系分離乳清蛋白。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBBZ01A900JSHNM/000001_1785731085.jpg"
+            },
+            {
+              "caption": "佳格健康GO芒果優格商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/69afebe8ed5c218fa70fca88/original.jpg?1773136872=&owner_id=674d3432e25991007dcb31cc"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-07",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.sfworldwide.com/news-corporate-page433",
+              "https://n.yam.com/Article/20260508781836",
+              "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "5包／盒",
+                "platform": "PChome",
+                "price": 249,
+                "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "芒果優格5包",
+                "platform": "佳格健康GO",
+                "price": 259,
+                "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年5月隨味之素合作一起發表，12月PChome還有47則評價，代表不是只發新聞。249元5包、一杯約50元，比5月199元嚐鮮價高，仍是小盒試喝價，不是一公斤罐。差異是透明口感與四種飲料味，蛋白只有15公克，低於許多一匙25到30公克的乳清。機會是手搖飲替代，風險是0脂肪、幫助肌肉生長的句子，以及咖啡口味的咖啡因沒有標毫克。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "透明水杯裝的分離乳清，四種飲料風味。",
+                "url": "https://www.sfworldwide.com/news-corporate-page433"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "followers": "待確認",
+                "name": "momo開箱文作者（頁面署名）",
+                "platform": "momo部落格",
+                "url": "https://www.momoshop.com.tw/blog/health/121020/"
+              }
+            ],
+            "keyMessaging": "像飲料的乳清。15公克蛋白，不到120大卡。",
+            "promotions": [
+              "2026-05-07新聞稿寫momo、屈臣氏嚐鮮價199元至5月底。",
+              "2026-12-09 PChome售價249元，健康GO芒果款259元且售完。"
+            ]
+          },
+          "names": {
+            "brand": "桂格",
+            "formFactor": "powder",
+            "productEn": "Quaker Clear Whey Protein",
+            "productZh": "桂格飲料系分離乳清蛋白",
+            "variant": "5包／盒，琥珀紅萱、美式咖啡、蜂蜜檸檬、芒果優格"
+          },
+          "packaging": {
+            "flavours": [
+              "琥珀紅萱",
+              "美式咖啡",
+              "蜂蜜檸檬",
+              "芒果優格"
+            ],
+            "formFactor": "即溶粉末",
+            "packSize": "5包／盒，單包約18到29公克，依口味不同",
+            "packagingNotes": "小包粉末，主打加水變透明飲料。原產地台灣。保存期限PChome寫540日。",
+            "servings": "5份",
+            "userExperience": "PChome 4.6分、47則。看得到的留言是新奇好喝。是否結塊、甜度，留言沒展開，待確認。momo開箱文說美式咖啡可以冰飲，那是單篇心得。",
+            "variants": [
+              "口味任選盒",
+              "單口味芒果優格"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "PChome商品頁",
+              "summary": "PChome 47則評價。其他社群則數待確認。"
+            },
+            "observedDate": "2026-12-09",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "PChome",
+              "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "透明分離乳清，主打像飲料",
+              "每份15公克蛋白、4000毫克BCAA",
+              "0乳糖、0脂肪、無代糖，四種口味"
+            ],
+            "marketingAngle": "乳清不要喝成奶昔，要喝成一杯飲料。",
+            "targetAudience": "喝膩濃稠乳清、又想控制熱量的運動與日常補給者。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "5包／盒",
+            "price": 249,
+            "priceNote": "2026-12-09 PChome口味任選盒售價249元、劃線價479元，5包即5份，249/5=49.8。佳格健康GO芒果優格頁是259元、劃線479元，標示售完。5月新聞稿的199元嚐鮮價已過，不當現價。Amino L40是日本味之素原料，成品頁寫原產地台灣。",
+            "pricePerServing": 49.8,
+            "servings": 5
+          },
+          "reviews": {
+            "commonComplaints": [
+              "一星占4%、二星占2%，留言內文沒有展開，具體抱怨待確認。"
+            ],
+            "commonPraise": [
+              "頁面看得到一則2026-04-13留言寫全新口味、新奇好喝。五星占79%。"
+            ],
+            "observedDate": "2026-12-09",
+            "platforms": [
+              {
+                "platform": "PChome",
+                "rating": "4.6",
+                "ratingCount": "47",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "brand_pr",
+              "publisher": "佳格食品",
+              "title": "佳格與味之素：三款機能蛋白",
+              "url": "https://www.sfworldwide.com/news-corporate-page433",
+              "whatItContributes": "2026-05-07即日起、15公克蛋白、不到120大卡、199元嚐鮮價、Costco福樂組合價。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "launch_news",
+              "publisher": "蕃新聞",
+              "title": "蕃新聞：佳格機能蛋白",
+              "url": "https://n.yam.com/Article/20260508781836",
+              "whatItContributes": "2026-05-08交叉核對即日起開賣與15公克蛋白。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "ecommerce",
+              "publisher": "PChome",
+              "title": "PChome商品頁",
+              "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+              "whatItContributes": "四口味成分全文、249元、4.6分47則、原產地與廠商佳格。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "brand_site",
+              "publisher": "佳格健康GO",
+              "title": "佳格健康GO芒果優格",
+              "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404",
+              "whatItContributes": "259元售完、每份不到110大卡、4000毫克BCAA、負責廠商佳格。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-09",
+                "platform": "pchome",
+                "signal": "2026-12-09頁面售價249元、劃線價479元，4.6分、47則評價。",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "google",
+                "signal": "蕃新聞2026-05-08報導三款機能蛋白即日起開賣，乳清每份15公克蛋白、不到120大卡。",
+                "url": "https://n.yam.com/Article/20260508781836"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "momo",
+                "signal": "momo開箱文提到嚐鮮價199元與美式咖啡口味，文內寫約7個月前。",
+                "url": "https://www.momoshop.com.tw/blog/health/121020/"
+              }
+            ],
+            "whyTrending": "2026年5月佳格把分離乳清做成透明飲料粉，用低熱量與零乳糖打運動補給。"
+          },
+          "vendor": {
+            "brandOwner": "佳格食品股份有限公司",
+            "manufacturer": "未知",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "7天有感、豐潤、青春、有效吸收都像美容效果。試用徵文寫有人體實驗，本研究沒有核對試驗報告。食品若把短期美容寫成確定效果，有宣稱風險。",
+            "claimedBenefits": [
+              "品牌說每包6000毫克極美雙胜膠原，分子量小於500Da，訴求高效吸收。",
+              "品牌說7天有感，王瞳的7天實測被寫進新聞稿。",
+              "品牌說紅藜、燕窩酸、荔枝多酚、松樹皮與維生素C維持青春狀態。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "娘家",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "每包魚膠原6000毫克；紅藜、燕窩、松樹皮、荔枝種子、維生素C毫克數待確認",
+                "name": "娘家美日膠原青春飲",
+                "price": "TWD 850／10包（劃線價1190）",
+                "pricePerServing": "TWD 85",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫每包7000毫克、500Da。其他複方毫克數此頁沒有逐項列出，待確認。",
+                "name": "超美研膠原蛋白飲",
+                "price": "官網建議售價 TWD 1320，優惠價880／8包",
+                "pricePerServing": "以優惠價880元、8包計，TWD 110",
+                "url": "https://www.daikenshop.com/product.php?code=4710255450821"
+              },
+              {
+                "brand": "m2美度",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "待確認。比價頁摘要寫6000毫克，未打開品牌成分全文。",
+                "name": "超能膠原飲",
+                "price": "BigGo 2026年11月收錄約 TWD 639起／8包，標價區間大，不採單點。",
+                "pricePerServing": "待確認",
+                "url": "https://biggo.com.tw/s/%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E9%A3%B2"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "做一包把膠原以外的紅藜、維生素C、松樹皮毫克寫出來。這款只有6000毫克是硬數字。",
+              "價格可落在一天60到70元，低於目前85元，用標示完整而不是7天有感來分。",
+              "劑型可做無魚的植物膠原或粉包，避開魚與大豆，給不喝魚膠原的人。",
+              "25毫升已經很小。若再做，可維持一口飲，但把甜味劑種類與糖量放上正面，荔枝玫瑰口味的人會在意。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從王瞳代言新聞追到民視2026-09-30稿與TVBS、八大2026-10-01稿，三則都寫2026年10月全通路。屈臣氏9月中是搶先，不把9月當成正式上市月。製造商採屈臣氏頁的大江生醫，品牌擁有者採PChome的民間全民電視。IG與Threads有王瞳帳號，本次沒有打開一則明確的產品上市貼文，所以不把帳號首頁當趨勢連結。成分毫克除了6000毫克膠原，其餘標待確認。",
+            "scoutDate": "2026-12-09"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含魚膠原與大豆卵磷脂。PChome葷素欄為葷食。孕婦是否適用，商品頁未寫，待確認。",
+            "fullIngredientList": "PChome內容物名稱：膠原蛋白水解液（水、魚膠原蛋白）、水、木糖醇（甜味劑）、蘋果濃縮果汁、魚膠原蛋白、紅藜萃取液（水、紅藜、檸檬酸）、檸檬酸、DL-蘋果酸、香料、祕魯卡姆果粉（抗壞血酸、麥芽糊精、卡姆果萃取物）、阿拉伯膠、甜菊醣苷（甜味劑）、抗壞血酸（維生素C）、日本燕窩萃取（含燕窩酸）（糊精、燕窩萃取物）、法國松樹皮萃取、日本荔枝種子萃取粉（含多酚）（荔枝種子萃取物、糊精）、大豆卵磷脂。每盒10包，每包25毫升。新聞與商品頁寫每包6000毫克極美雙胜膠原、分子量小於500Da、三胜肽比例50%以上。紅藜、燕窩酸、松樹皮、荔枝多酚、維生素C的毫克數，商品頁沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "6000毫克／包",
+                "brandedIngredient": "新聞稿寫三胜肽與二胜肽；試用徵文另寫MAXICollal與nippi，包裝成分表沒有這兩個原料名",
+                "name": "魚膠原蛋白（極美雙胜膠原）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "紅藜萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "日本燕窩萃取（含燕窩酸）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "法國松樹皮萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "日本荔枝種子萃取（含多酚）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "新聞稿寫DSM與卡姆果雙來源，包裝未寫毫克",
+                "name": "維生素C（抗壞血酸與卡姆果）"
+              }
+            ],
+            "suggestedUsage": "新聞與試用文寫每天1包、撕開即飲。包裝每日上限本次未在PChome表上看到，待確認。"
+          },
+          "id": "niangjia-collagen-youth-drink",
+          "images": [
+            {
+              "caption": "PChome商品圖，娘家美日膠原青春飲。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBAXERA900KFE1C/000001_1788921927.jpg"
+            },
+            {
+              "caption": "民視新聞配圖，品牌提供的上市畫面。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://cdn.ftvnews.com.tw/manasystem/FileData/News/57deaee4-a546-41c3-9a49-0acf3c0d8275.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ftvnews.com.tw/news/detail/2026930W0573",
+              "https://news.tvbs.com.tw/life/4030217",
+              "https://www.gtv.com.tw/mobile/events.php?seqId=6C8965C0-84D0-D5EB-D648-C4F9B8EB2823"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "25毫升×10包",
+                "platform": "PChome",
+                "price": 850,
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "25毫升×10入",
+                "platform": "屈臣氏",
+                "price": 850,
+                "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "10包",
+                "platform": "民視官方商城",
+                "price": 850,
+                "url": "https://www.ftvmall.com.tw/v2/official/SalePageCategory/601551"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "買2送2共4盒",
+                "platform": "momo",
+                "price": 2380,
+                "url": "https://www.momoshop.com.tw/product/15903539"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年9月中屈臣氏搶先，10月才鋪大樹、康是美與電商，12月仍在用850元優惠價賣。單包85元、6000毫克，和市面5000到7000毫克膠原飲同一帶，不便宜也不到瓶裝高價。差異是美日系列的第三支，用代言人和小於500Da講吸收，不是再推一罐雞精。機會是藥妝已經鋪貨，風險是7天有感與青春句子很滿，而且6000毫克以外的複方沒有毫克數，專業買家會拿去和大研7000毫克比。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "王瞳手持25毫升包，文案是決策級膠原、7天有感。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026930W0573"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "followers": "待確認",
+                "name": "王瞳",
+                "platform": "新聞稿／代言",
+                "url": "https://news.tvbs.com.tw/life/4030217"
+              }
+            ],
+            "keyMessaging": "不用選、不用比，撕開就喝。每包6000毫克。",
+            "promotions": [
+              "建議售價1190元，12月9日單盒優惠850元。",
+              "momo買2送2共4盒，搜尋摘要2380元。",
+              "2026-08-12到09-03宅配試用，名額10人，獎項含本品。"
+            ]
+          },
+          "names": {
+            "brand": "娘家",
+            "formFactor": "drink",
+            "productEn": "Niangjia Meiri Collagen Youth Drink",
+            "productZh": "娘家美日膠原青春飲",
+            "variant": "25毫升×10包，荔枝玫瑰風味"
+          },
+          "packaging": {
+            "flavours": [
+              "荔枝玫瑰"
+            ],
+            "formFactor": "液態隨身包",
+            "packSize": "25毫升×10包",
+            "packagingNotes": "鋁箔或軟袋撕開即飲。屈臣氏寫外箱約10.1×4.3×16.5公分、淨重300公克。可常溫。",
+            "servings": "10份（以每日1包計）",
+            "userExperience": "待確認。代言稿說無腥、荔枝玫瑰。PChome與屈臣氏頁面沒有展開買家留言。",
+            "variants": [
+              "單盒10包",
+              "多盒組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "Google新聞與試用平台",
+              "summary": "待確認。看到民視、TVBS、八大與緯來的上市稿，以及2026年8月到10月的宅配試用徵文，沒有統計hashtag則數。"
+            },
+            "observedDate": "2026-12-09",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "PChome、屈臣氏、momo",
+              "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包6000毫克膠原，小於500Da",
+              "紅藜、燕窩酸、荔枝多酚、松樹皮與雙來源維生素C",
+              "25毫升荔枝玫瑰，撕開即飲"
+            ],
+            "marketingAngle": "決策級膠原，不用選，撕開就喝。",
+            "targetAudience": "25到55歲、在意氣色、不想比較很多瓶膠原的人。新聞點名忙碌女性。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "25毫升×10包",
+            "price": 850,
+            "priceNote": "民視2026-09-30稿寫建議售價1190元、優惠價850元起。2026-12-09 PChome、屈臣氏、民視商城單盒都是850元、劃線價1190元。每日1包，850/10=85。momo買2送2的2380元是4盒組，不拿來算單份。",
+            "pricePerServing": 85,
+            "servings": 10
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "新聞稿與代言稿集中在荔枝玫瑰、無腥、撕開即飲。一般買家星等待確認。"
+            ],
+            "observedDate": "2026-12-09",
+            "platforms": [
+              {
+                "platform": "PChome",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "platform": "屈臣氏",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "launch_news",
+              "publisher": "民視新聞",
+              "title": "民視：娘家美日膠原青春飲10月全通路上市",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026930W0573",
+              "whatItContributes": "2026年10月正式上市、9月中屈臣氏搶先、6000毫克、1190與850元、王瞳。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "influencer",
+              "publisher": "TVBS",
+              "title": "TVBS：王瞳與美日膠原青春飲",
+              "url": "https://news.tvbs.com.tw/life/4030217",
+              "whatItContributes": "2026-10-01交叉核對10月上市，以及代言與7天實測說法。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "ecommerce",
+              "publisher": "PChome",
+              "title": "PChome商品頁",
+              "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+              "whatItContributes": "成分全文、850元、25毫升×10包、廠商為民間全民電視。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "ecommerce",
+              "publisher": "屈臣氏",
+              "title": "屈臣氏商品頁",
+              "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801",
+              "whatItContributes": "850元、製造商名稱大江生醫、25毫升×10入。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-09",
+                "platform": "influencer",
+                "signal": "2026-10-01 TVBS專題以王瞳代言為主，寫每包6000毫克、25毫升、7天有感。",
+                "url": "https://news.tvbs.com.tw/life/4030217"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "pchome",
+                "signal": "PChome售價850元、劃線價1190元，成分表含魚膠原、紅藜、燕窩、松樹皮、荔枝種子。",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "momo",
+                "signal": "momo有買2送2共4盒，搜尋摘要價格2380元。",
+                "url": "https://www.momoshop.com.tw/product/15903539"
+              }
+            ],
+            "whyTrending": "2026年10月美日系列第三支，用王瞳把6000毫克膠原飲推進藥妝與電商。"
+          },
+          "vendor": {
+            "brandOwner": "民間全民電視股份有限公司（娘家生技）",
+            "manufacturer": "大江生醫股份有限公司",
+            "taiwanImporterOrDistributor": "民間全民電視股份有限公司（娘家生技）"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "免疫、調整體質、排便順暢與臨床試驗字樣同時出現。一般食品若寫成治療或保證吸收，有宣稱風險。菌數未標，也不能用高菌數去對標。",
+            "claimedBenefits": [
+              "品牌說調整體質、維護消化道機能、維持排便順暢。",
+              "品牌說NextIgY針對12種壞菌，幫助好菌到位。",
+              "品牌頁寫超過500篇相關試驗。本研究沒有查那些試驗。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "恩基生醫",
+                "formFactor": "powder",
+                "isThisProduct": true,
+                "keyIngredients": "NextIgY、12株菌、菊苣纖維、Digezyme、LJ88。每份毫克與CFU待確認",
+                "name": "初抗抗益生菌",
+                "price": "TWD 1180／30包",
+                "pricePerServing": "TWD 39.33",
+                "url": "https://www.enkibio.com/products/probiotics"
+              },
+              {
+                "brand": "Happy Habit 國泰健康管理",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "5株菌（植物、乾酪、嗜酸乳桿菌、長雙歧、嬰兒雙歧）與6種益生質。同站文章寫每包200億以上，商品規格頁本身沒有CFU。",
+                "name": "每日衡好益生菌",
+                "price": "官網 TWD 899／30包",
+                "pricePerServing": "以每日1包計，TWD 29.97",
+                "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/probiotics"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "待確認。分類頁沒有展開菌株與菌數。",
+                "name": "娘家益生菌",
+                "price": "消費高手分類頁顯示60包 TWD 1936",
+                "pricePerServing": "待確認",
+                "url": "https://www.pure17go.com.tw/category/376/0/1/9/"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若做益生菌，把每包CFU和每株比例印在正面。這款名單很長但沒有菌數，比較時會輸給寫得出200億的產品。",
+              "價格可落在一天30元，接近每日衡好，用標示完整而不是免疫句子。",
+              "蛋黃粉是差異，也是蛋過敏的門檻。可做一款無蛋的同概念粉，給不能吃蛋的家庭。",
+              "優格單包已經好入口。下一款可維持免沖，但把砂糖與乳糖的位置寫清楚，避免被看成糖果粉。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從2026年10月新聞追到官網2026-09-30文章，兩則都寫2026年9月推出，沒有寫到日，所以上市日只到月份。經濟日報原文網址沒有在轉載頁外另找到，不另造連結。製造地址是復興路186號20樓的公司地址，不像工廠，製造廠填未知。產品圖檔網址這次被網站擋住，圖先留空。IG、FB只看到縮網址，沒有打開單則貼文。",
+            "scoutDate": "2026-12-09"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含蛋與牛奶。孕婦與哺乳者：官網寫菊苣纖維可能脹氣，不適請停。食品添加物詳閱包裝，本次未看到全文。",
+            "fullIngredientList": "官網主要成分：優酪粉（砂糖、葡萄糖、辛烯基丁二酸鈉澱粉、麥芽糊精、乳酸、香料、氧化澱粉、蘋果酸、乳糖、二氧化矽、脂肪酸甘油酯）、葡萄糖、NextIgY蛋黃粉［含IgY免疫球蛋白］（蛋黃、二氧化矽）、日益守專利複合益生菌（嗜酸乳桿菌、長雙歧桿菌、乳雙歧桿菌、短雙歧桿菌、兩歧雙歧桿菌、乾酪乳桿菌、保加利亞乳桿菌、植物乳桿菌、鼠李糖乳酸桿菌、副乾酪乳桿菌、嗜熱鏈球菌、瑞士乳桿菌、麥芽糊精）、菊苣纖維、阿拉伯膠、磷酸鈣、Digezyme綜合消化酵素（麥芽糊精、澱粉酶、乳糖酶、水、纖維素酶、蛋白酶、脂肪酶）、LJ88約氏乳桿菌Lactobacillus johnsonii No.1088（馬鈴薯澱粉、糊精、減糖麥芽糖漿、熱滅活約氏乳桿菌）。食品添加物與營養標示寫詳閱包裝。每包含多少公克、總菌數，官網沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "NextIgY",
+                "name": "NextIgY蛋黃粉"
+              },
+              {
+                "amountPerServing": "待確認（未見CFU）",
+                "brandedIngredient": "日益守",
+                "name": "12株複合益生菌"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "試用文寫Frutafit，官網成分列菊苣纖維",
+                "name": "菊苣纖維"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Digezyme",
+                "name": "綜合消化酵素"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "LJ88",
+                "name": "熱滅活約氏乳桿菌"
+              }
+            ],
+            "suggestedUsage": "3到6歲每日1/2包，6歲以上每日1包。可直接吃，或配45度以下開水。避免熱水。"
+          },
+          "id": "enki-choukang-probiotic",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+              "https://newsday.tw/news/596837"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包／盒",
+                "platform": "恩基官網",
+                "price": 1180,
+                "url": "https://www.enkibio.com/products/probiotics"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30包／盒",
+                "platform": "momo",
+                "price": null,
+                "url": "https://www.momoshop.com.tw/product/15730939"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年9月才上市，10月就有試用文，賣的是高吸收而不是幾千億。官網一天約39元，和國泰每日衡好單包約30元比，價位接近、配方更複雜。差異是IgY蛋黃粉與12株名單都寫得出來，但CFU完全沒寫，專業比較會卡在這裡。機會是大家搶著比菌數之後留下來的空白，風險是免疫、順暢與數百篇試驗的句子，以及製造廠只留公司地址、沒有工廠名。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "AP3、先掃壞菌再補好菌的系列新聞圖。",
+                "url": "https://newsday.tw/news/596837"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "followers": "待確認",
+                "name": "米米黛莉（媽咪拜）",
+                "platform": "媽咪拜",
+                "url": "https://www.mamibuy.com.tw/talk/article/260777"
+              },
+              {
+                "followers": "待確認",
+                "name": "梨潞漫遊",
+                "platform": "痞客邦",
+                "url": "https://bellwort9.pixnet.net/blog/posts/940498726548373354"
+              }
+            ],
+            "keyMessaging": "好菌益到位。先調理消化道，再補12株菌。",
+            "promotions": [
+              "官網1199元售1180元。多盒組頁存在，本次未把組合價當代表價。"
+            ]
+          },
+          "names": {
+            "brand": "恩基生醫",
+            "formFactor": "powder",
+            "productEn": "ENKI Choukang Probiotics",
+            "productZh": "初抗抗益生菌",
+            "variant": "30包／盒，優格風味"
+          },
+          "packaging": {
+            "flavours": [
+              "優格風味（試用文與優酪粉成分）"
+            ],
+            "formFactor": "粉末隨身包",
+            "packSize": "30包／盒",
+            "packagingNotes": "單包可直接倒入口。產地台灣。保存25度以下、720天。",
+            "servings": "成人約30份；幼兒半包則更長",
+            "userExperience": "試用文說優格味不刺、小孩搶吃、可以不配水。商城星等待確認。文體像業配，不當成大規模口碑。",
+            "variants": [
+              "官網另有2組、10組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "Google與試用文",
+              "summary": "本次讀到2篇試用文與2則上市報導。IG、FB貼文數未統計，待確認。"
+            },
+            "observedDate": "2026-12-09",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "官網、momo",
+              "url": "https://www.enkibio.com/products/probiotics"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "NextIgY蛋黃粉加上12株菌、益生元、後生元與酵素",
+              "不主打超高菌數，主打吸收與菌相",
+              "優格風味單包，兒童也能直接吃"
+            ],
+            "marketingAngle": "先處理壞菌，再讓好菌到位。",
+            "targetAudience": "外食、覺得益生菌沒感覺的成人，以及可以接受優格粉的兒童。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包／盒",
+            "price": 1180,
+            "priceNote": "官網劃線價1199元、售價1180元。6歲以上每日1包，1180/30=39.33。3到6歲每日半包，份數會變長，不另算。momo搜尋摘要1062元未整頁重載，不採。",
+            "pricePerServing": 39.33,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "痞客邦作者寫14天沒有戲劇性變化，體感因人而異。商城差評則數待確認。"
+            ],
+            "commonPraise": [
+              "試用文重複提到優格味、小孩願意吃、單包不用沖。"
+            ],
+            "observedDate": "2026-12-09",
+            "platforms": [
+              {
+                "platform": "恩基官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.enkibio.com/products/probiotics"
+              },
+              {
+                "platform": "媽咪拜",
+                "rating": "待確認",
+                "ratingCount": "1則試用文，不是商城星等",
+                "url": "https://www.mamibuy.com.tw/talk/article/260777"
+              },
+              {
+                "platform": "痞客邦",
+                "rating": "待確認",
+                "ratingCount": "1則14天試吃文",
+                "url": "https://bellwort9.pixnet.net/blog/posts/940498726548373354"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "launch_news",
+              "publisher": "恩基生醫（文首寫轉載經濟日報）",
+              "title": "恩基官網轉載：2026年9月推出初抗抗",
+              "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+              "whatItContributes": "頁面日期2026-09-30，寫2026年9月推出初抗抗系列。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "launch_news",
+              "publisher": "好視新聞網",
+              "title": "好視新聞：初抗抗系列上市",
+              "url": "https://newsday.tw/news/596837",
+              "whatItContributes": "2026-10-20交叉核對2026年9月上市，並列出四款品項。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "brand_site",
+              "publisher": "恩基生醫",
+              "title": "初抗抗益生菌商品頁",
+              "url": "https://www.enkibio.com/products/probiotics",
+              "whatItContributes": "成分全文、1180元、食用方式、過敏原、負責廠商。沒有CFU，也沒有獨立工廠名。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "influencer",
+              "publisher": "媽咪拜",
+              "title": "媽咪拜試用文",
+              "url": "https://www.mamibuy.com.tw/talk/article/260777",
+              "whatItContributes": "2026-10-29的使用描述：優格味、兒童接受度。不是商城統計。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-09",
+                "platform": "google",
+                "signal": "2026-10-20報導寫2026年9月推出初抗抗四款，益生菌是首波之一。",
+                "url": "https://newsday.tw/news/596837"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "momo",
+                "signal": "momo有30包商品頁。搜尋摘要價格1062元，未整頁重載。",
+                "url": "https://www.momoshop.com.tw/product/15730939"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "influencer",
+                "signal": "媽咪拜2026-10-29試用文，寫小孩接受優格味、單包直接吃。",
+                "url": "https://www.mamibuy.com.tw/talk/article/260777"
+              }
+            ],
+            "whyTrending": "2026年9月才推的益生菌，賣點從高菌數改成先處理壞菌再補菌。"
+          },
+          "vendor": {
+            "brandOwner": "恩基生醫股份有限公司",
+            "manufacturer": "未知",
+            "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "代謝、穩控、調整澱粉轉換、醣類代謝都靠近血糖與疾病管理。一般食品做成這種句子，有療效宣稱風險。頁面還寫細胞及動物試驗，本研究沒有查試驗。",
+            "claimedBenefits": [
+              "品牌說專利苦瓜胜肽、菸鹼酸鉻與植萃支持代謝平衡。",
+              "商品頁寫調整澱粉轉換速度、維持醣類正常代謝。",
+              "品牌說原料到成品經SGS檢驗，不含農藥、西藥、重金屬與有害微生物。檢驗報告本次沒有打開。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "太景生醫",
+                "formFactor": "capsule",
+                "isThisProduct": true,
+                "keyIngredients": "山苦瓜萃取、桑葉、野櫻莓、接骨木莓、菸鹼酸鉻。每粒毫克待確認",
+                "name": "太捷唐全植萃苦瓜胜肽膠囊",
+                "price": "TWD 1280／30粒",
+                "pricePerServing": "TWD 42.67",
+                "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "待確認。分類頁沒有展開每粒含量。",
+                "name": "山苦瓜胜肽+鉻膠囊",
+                "price": "消費高手分類頁顯示30顆2盒組 TWD 2688",
+                "pricePerServing": "待確認",
+                "url": "https://www.pure17go.com.tw/category/376/0/1/9/"
+              },
+              {
+                "brand": "待確認",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "待確認。本次沒有再打開第二家的完整標示。",
+                "name": "苦瓜胜肽膠囊（其他品牌單品）",
+                "price": "待確認",
+                "pricePerServing": "待確認",
+                "url": "https://www.google.com/search?q=%E8%8B%A6%E7%93%9C%E8%83%9C%E8%82%BD+%E8%86%A0%E5%9B%8A+%E5%8F%B0%E7%81%A3+%E5%83%B9%E6%A0%BC"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "做苦瓜胜肽一定要寫每粒萃取物毫克與鉻微克。這款五種原料都沒有數字，配方無法被複製也無法被公平比較。",
+              "一天43元偏高。若做30粒、每天30元以內，並把毫克印出來，比較有機會從官網高單價切一塊。",
+              "句子不要寫澱粉轉換或醣類代謝。改成餐前一粒的使用情境，並把藥物併用警語做大。",
+              "膠囊可以維持，但二氧化鈦與共用產線過敏原要放在第一眼。想差異化可做無二氧化鈦的透明植物膠囊。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從官網2025-10-13消息頁確認上市日，再用2025-12-03法說摘要確認當時已經在賣，沒有更早的上市日。距2026-12-09約14個月，在三年內、超過偏好的12個月，因為標價與成分表齊，仍列入。毫克數沒看到，全部待確認。製造廠名沒有，填未知。蝦皮、momo、IG沒有找到同款可核對頁。",
+            "scoutDate": "2026-12-09"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "兒童、孕婦、哺餵母乳者、服用藥物者，使用前須諮詢醫療人員。製程設備或管線有處理甲殼類、芒果、花生、奶、蛋、堅果、芝麻、含麩質穀物、大豆、魚、亞硫酸鹽。原產地台灣。保存2年。",
+            "fullIngredientList": "官網成分：山苦瓜萃取物、桑葉粉、野櫻莓萃取物（野櫻莓萃取物、麥芽糊精）、接骨木莓萃取物（接骨木莓萃取物、麥芽糊精）、硬脂酸鎂、二氧化矽、菸鹼酸鉻複合物（菸鹼酸鉻、氯化鈉）。膠囊：羥丙基甲基纖維素、純水、鹿角菜膠、二氧化鈦、氯化鉀。內容量淨重12公克、30粒。各原料每粒毫克數，規格表在營養標示之前就截斷，本次沒有讀到數字。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "頁面稱美國專利萃取山苦瓜胜肽",
+                "name": "山苦瓜萃取物"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "頁面稱日本桑葉",
+                "name": "桑葉粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "野櫻莓萃取物"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "接骨木莓萃取物"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "菸鹼酸鉻"
+              }
+            ],
+            "suggestedUsage": "每日1粒，請勿超過2粒。"
+          },
+          "id": "taigen-taijietang",
+          "images": [
+            {
+              "caption": "太景生醫官網商品縮圖，太捷唐膠囊。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMzNzk2L3Byb2R1Y3RzLzU4NjkxODUzLzE3OTU3NDE1NTZfMmNiMGU3MTM0ZDBlYmM3ZDQzODUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=df691281d2716d9b"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2025-10-13",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch",
+              "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30粒",
+                "platform": "太景生醫官網",
+                "price": 1280,
+                "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "上市日是2025年10月13日，距這次日報約14個月，仍在三年內，但不是最近12個月的新品。單粒約43元，以30粒1280元對半價的2480元在打折，屬於高單價膠囊，不是超商小包。差異是五種植萃寫在同一顆，可是每粒毫克都沒有，沒法和苦瓜胜肽競品比劑量。機會是代謝題材還熱，風險是調整澱粉、醣類代謝的句子很接近血糖管理，而且只有官網價，通路熱度看不出來。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用教練、前鋒、後衛、中鋒比喻四段代謝配方。",
+                "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "苦進鉻來不唐突。黃金比例，每日一粒。",
+            "promotions": [
+              "單盒1280元，劃線2480元。",
+              "2盒2380元，3盒3180元。",
+              "滿2000元免運，未滿宅配100元、超商60元。"
+            ]
+          },
+          "names": {
+            "brand": "太景生醫",
+            "formFactor": "capsule",
+            "productEn": "Taijie Tang Phytochemical Capsules",
+            "productZh": "太捷唐全植萃苦瓜胜肽膠囊",
+            "variant": "30粒，淨重12公克"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "植物膠囊",
+            "packSize": "30粒，淨重12公克",
+            "packagingNotes": "膠囊殼含羥丙基甲基纖維素與鹿角菜膠。官網自售，未見超商小包裝。",
+            "servings": "30份（每日1粒）",
+            "userExperience": "待確認。沒有看到買家秀或星等。是否好吞，不知道。",
+            "variants": [
+              "1盒",
+              "2盒",
+              "3盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "官網與法說摘要頁",
+              "summary": "待確認。上市稿與2025-12-03法說摘要有提到，沒有銷量與社群則數。"
+            },
+            "observedDate": "2026-12-09",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "太景生醫官網",
+              "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "苦瓜胜肽、菸鹼酸鉻、桑葉、野櫻莓、接骨木莓",
+              "新藥公司背景與定量原料的說法",
+              "植物膠囊，每日1粒"
+            ],
+            "marketingAngle": "用新藥規格做一顆代謝膠囊。",
+            "targetAudience": "在意代謝與飲食負擔、又想吃膠囊而不是茶飲的成人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30粒，淨重12公克",
+            "price": 1280,
+            "priceNote": "官網單盒1280元、劃線2480元。每日1粒、30粒為30份，1280/30=42.67。2盒2380元、3盒3180元是組合價。未看到momo或蝦皮同款現價。",
+            "pricePerServing": 42.67,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-09",
+            "platforms": [
+              {
+                "platform": "太景生醫官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-09",
+              "channel": "brand_pr",
+              "publisher": "太景生醫",
+              "title": "太景生醫：太捷唐上市",
+              "url": "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch",
+              "whatItContributes": "2025-10-13宣布正式上市，成分方向為苦瓜胜肽、菸鹼酸鉻、野櫻莓、接骨木莓、桑葉。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "launch_news",
+              "publisher": "BigGo財經",
+              "title": "太景2025-12-03法說摘要",
+              "url": "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03",
+              "whatItContributes": "交叉核對2025年12月時太捷唐已被稱為已推出的第二項保健品，與10月13日不衝突。"
+            },
+            {
+              "accessed": "2026-12-09",
+              "channel": "brand_site",
+              "publisher": "太景生醫",
+              "title": "太捷唐商品頁",
+              "url": "https://shop.taigenbiotech.com.tw/products/peptides_1",
+              "whatItContributes": "成分全文、1280元、每日1粒、警語。每粒毫克未見。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-09",
+                "platform": "other",
+                "signal": "官網消息日期2025-10-13，寫太捷唐當日正式上市。",
+                "url": "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "google",
+                "signal": "2025-12-03法說摘要寫保健品第二項太捷唐已推出，並計畫2026年做數位廣告。",
+                "url": "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03"
+              },
+              {
+                "observedDate": "2026-12-09",
+                "platform": "other",
+                "signal": "2026-12-09官網單盒1280元、劃線2480元，頁面寫尚有庫存。",
+                "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+              }
+            ],
+            "whyTrending": "新藥公司2025年10月的第二支保健品，用苦瓜胜肽打代謝，官網到2026年12月仍在促銷。"
+          },
+          "vendor": {
+            "brandOwner": "太景生醫（太景*-KY，4157）",
+            "manufacturer": "未知",
+            "taiwanImporterOrDistributor": "太景生醫（官網自售，未見另外代理商名）"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-09 保健新品"
+    }
+  ],
+  "products": [
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "免疫、調整體質、排便順暢與臨床試驗字樣同時出現。一般食品若寫成治療或保證吸收，有宣稱風險。菌數未標，也不能用高菌數去對標。",
+        "claimedBenefits": [
+          "品牌說調整體質、維護消化道機能、維持排便順暢。",
+          "品牌說NextIgY針對12種壞菌，幫助好菌到位。",
+          "品牌頁寫超過500篇相關試驗。本研究沒有查那些試驗。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "恩基生醫",
+            "formFactor": "powder",
+            "isThisProduct": true,
+            "keyIngredients": "NextIgY、12株菌、菊苣纖維、Digezyme、LJ88。每份毫克與CFU待確認",
+            "name": "初抗抗益生菌",
+            "price": "TWD 1180／30包",
+            "pricePerServing": "TWD 39.33",
+            "url": "https://www.enkibio.com/products/probiotics"
+          },
+          {
+            "brand": "Happy Habit 國泰健康管理",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "5株菌（植物、乾酪、嗜酸乳桿菌、長雙歧、嬰兒雙歧）與6種益生質。同站文章寫每包200億以上，商品規格頁本身沒有CFU。",
+            "name": "每日衡好益生菌",
+            "price": "官網 TWD 899／30包",
+            "pricePerServing": "以每日1包計，TWD 29.97",
+            "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/probiotics"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "待確認。分類頁沒有展開菌株與菌數。",
+            "name": "娘家益生菌",
+            "price": "消費高手分類頁顯示60包 TWD 1936",
+            "pricePerServing": "待確認",
+            "url": "https://www.pure17go.com.tw/category/376/0/1/9/"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若做益生菌，把每包CFU和每株比例印在正面。這款名單很長但沒有菌數，比較時會輸給寫得出200億的產品。",
+          "價格可落在一天30元，接近每日衡好，用標示完整而不是免疫句子。",
+          "蛋黃粉是差異，也是蛋過敏的門檻。可做一款無蛋的同概念粉，給不能吃蛋的家庭。",
+          "優格單包已經好入口。下一款可維持免沖，但把砂糖與乳糖的位置寫清楚，避免被看成糖果粉。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從2026年10月新聞追到官網2026-09-30文章，兩則都寫2026年9月推出，沒有寫到日，所以上市日只到月份。經濟日報原文網址沒有在轉載頁外另找到，不另造連結。製造地址是復興路186號20樓的公司地址，不像工廠，製造廠填未知。產品圖檔網址這次被網站擋住，圖先留空。IG、FB只看到縮網址，沒有打開單則貼文。",
+        "scoutDate": "2026-12-09"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含蛋與牛奶。孕婦與哺乳者：官網寫菊苣纖維可能脹氣，不適請停。食品添加物詳閱包裝，本次未看到全文。",
+        "fullIngredientList": "官網主要成分：優酪粉（砂糖、葡萄糖、辛烯基丁二酸鈉澱粉、麥芽糊精、乳酸、香料、氧化澱粉、蘋果酸、乳糖、二氧化矽、脂肪酸甘油酯）、葡萄糖、NextIgY蛋黃粉［含IgY免疫球蛋白］（蛋黃、二氧化矽）、日益守專利複合益生菌（嗜酸乳桿菌、長雙歧桿菌、乳雙歧桿菌、短雙歧桿菌、兩歧雙歧桿菌、乾酪乳桿菌、保加利亞乳桿菌、植物乳桿菌、鼠李糖乳酸桿菌、副乾酪乳桿菌、嗜熱鏈球菌、瑞士乳桿菌、麥芽糊精）、菊苣纖維、阿拉伯膠、磷酸鈣、Digezyme綜合消化酵素（麥芽糊精、澱粉酶、乳糖酶、水、纖維素酶、蛋白酶、脂肪酶）、LJ88約氏乳桿菌Lactobacillus johnsonii No.1088（馬鈴薯澱粉、糊精、減糖麥芽糖漿、熱滅活約氏乳桿菌）。食品添加物與營養標示寫詳閱包裝。每包含多少公克、總菌數，官網沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "NextIgY",
+            "name": "NextIgY蛋黃粉"
+          },
+          {
+            "amountPerServing": "待確認（未見CFU）",
+            "brandedIngredient": "日益守",
+            "name": "12株複合益生菌"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "試用文寫Frutafit，官網成分列菊苣纖維",
+            "name": "菊苣纖維"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Digezyme",
+            "name": "綜合消化酵素"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "LJ88",
+            "name": "熱滅活約氏乳桿菌"
+          }
+        ],
+        "suggestedUsage": "3到6歲每日1/2包，6歲以上每日1包。可直接吃，或配45度以下開水。避免熱水。"
+      },
+      "id": "enki-choukang-probiotic",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+          "https://newsday.tw/news/596837"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包／盒",
+            "platform": "恩基官網",
+            "price": 1180,
+            "url": "https://www.enkibio.com/products/probiotics"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30包／盒",
+            "platform": "momo",
+            "price": null,
+            "url": "https://www.momoshop.com.tw/product/15730939"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年9月才上市，10月就有試用文，賣的是高吸收而不是幾千億。官網一天約39元，和國泰每日衡好單包約30元比，價位接近、配方更複雜。差異是IgY蛋黃粉與12株名單都寫得出來，但CFU完全沒寫，專業比較會卡在這裡。機會是大家搶著比菌數之後留下來的空白，風險是免疫、順暢與數百篇試驗的句子，以及製造廠只留公司地址、沒有工廠名。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "AP3、先掃壞菌再補好菌的系列新聞圖。",
+            "url": "https://newsday.tw/news/596837"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "followers": "待確認",
+            "name": "米米黛莉（媽咪拜）",
+            "platform": "媽咪拜",
+            "url": "https://www.mamibuy.com.tw/talk/article/260777"
+          },
+          {
+            "followers": "待確認",
+            "name": "梨潞漫遊",
+            "platform": "痞客邦",
+            "url": "https://bellwort9.pixnet.net/blog/posts/940498726548373354"
+          }
+        ],
+        "keyMessaging": "好菌益到位。先調理消化道，再補12株菌。",
+        "promotions": [
+          "官網1199元售1180元。多盒組頁存在，本次未把組合價當代表價。"
+        ]
+      },
+      "names": {
+        "brand": "恩基生醫",
+        "formFactor": "powder",
+        "productEn": "ENKI Choukang Probiotics",
+        "productZh": "初抗抗益生菌",
+        "variant": "30包／盒，優格風味"
+      },
+      "packaging": {
+        "flavours": [
+          "優格風味（試用文與優酪粉成分）"
+        ],
+        "formFactor": "粉末隨身包",
+        "packSize": "30包／盒",
+        "packagingNotes": "單包可直接倒入口。產地台灣。保存25度以下、720天。",
+        "servings": "成人約30份；幼兒半包則更長",
+        "userExperience": "試用文說優格味不刺、小孩搶吃、可以不配水。商城星等待確認。文體像業配，不當成大規模口碑。",
+        "variants": [
+          "官網另有2組、10組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "Google與試用文",
+          "summary": "本次讀到2篇試用文與2則上市報導。IG、FB貼文數未統計，待確認。"
+        },
+        "observedDate": "2026-12-09",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "官網、momo",
+          "url": "https://www.enkibio.com/products/probiotics"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "NextIgY蛋黃粉加上12株菌、益生元、後生元與酵素",
+          "不主打超高菌數，主打吸收與菌相",
+          "優格風味單包，兒童也能直接吃"
+        ],
+        "marketingAngle": "先處理壞菌，再讓好菌到位。",
+        "targetAudience": "外食、覺得益生菌沒感覺的成人，以及可以接受優格粉的兒童。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包／盒",
+        "price": 1180,
+        "priceNote": "官網劃線價1199元、售價1180元。6歲以上每日1包，1180/30=39.33。3到6歲每日半包，份數會變長，不另算。momo搜尋摘要1062元未整頁重載，不採。",
+        "pricePerServing": 39.33,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "痞客邦作者寫14天沒有戲劇性變化，體感因人而異。商城差評則數待確認。"
+        ],
+        "commonPraise": [
+          "試用文重複提到優格味、小孩願意吃、單包不用沖。"
+        ],
+        "observedDate": "2026-12-09",
+        "platforms": [
+          {
+            "platform": "恩基官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.enkibio.com/products/probiotics"
+          },
+          {
+            "platform": "媽咪拜",
+            "rating": "待確認",
+            "ratingCount": "1則試用文，不是商城星等",
+            "url": "https://www.mamibuy.com.tw/talk/article/260777"
+          },
+          {
+            "platform": "痞客邦",
+            "rating": "待確認",
+            "ratingCount": "1則14天試吃文",
+            "url": "https://bellwort9.pixnet.net/blog/posts/940498726548373354"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "launch_news",
+          "publisher": "恩基生醫（文首寫轉載經濟日報）",
+          "title": "恩基官網轉載：2026年9月推出初抗抗",
+          "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+          "whatItContributes": "頁面日期2026-09-30，寫2026年9月推出初抗抗系列。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "launch_news",
+          "publisher": "好視新聞網",
+          "title": "好視新聞：初抗抗系列上市",
+          "url": "https://newsday.tw/news/596837",
+          "whatItContributes": "2026-10-20交叉核對2026年9月上市，並列出四款品項。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "brand_site",
+          "publisher": "恩基生醫",
+          "title": "初抗抗益生菌商品頁",
+          "url": "https://www.enkibio.com/products/probiotics",
+          "whatItContributes": "成分全文、1180元、食用方式、過敏原、負責廠商。沒有CFU，也沒有獨立工廠名。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "influencer",
+          "publisher": "媽咪拜",
+          "title": "媽咪拜試用文",
+          "url": "https://www.mamibuy.com.tw/talk/article/260777",
+          "whatItContributes": "2026-10-29的使用描述：優格味、兒童接受度。不是商城統計。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-09",
+            "platform": "google",
+            "signal": "2026-10-20報導寫2026年9月推出初抗抗四款，益生菌是首波之一。",
+            "url": "https://newsday.tw/news/596837"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "momo",
+            "signal": "momo有30包商品頁。搜尋摘要價格1062元，未整頁重載。",
+            "url": "https://www.momoshop.com.tw/product/15730939"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "influencer",
+            "signal": "媽咪拜2026-10-29試用文，寫小孩接受優格味、單包直接吃。",
+            "url": "https://www.mamibuy.com.tw/talk/article/260777"
+          }
+        ],
+        "whyTrending": "2026年9月才推的益生菌，賣點從高菌數改成先處理壞菌再補菌。"
+      },
+      "vendor": {
+        "brandOwner": "恩基生醫股份有限公司",
+        "manufacturer": "未知",
+        "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "全聯頁的健康食品許可證欄寫「無需」，同頁仍寫幫助入睡、調節晝夜節律。這類睡眠功效句子若沒有核准保健功效，有宣稱風險。本研究沒有另查許可證資料庫。",
+        "claimedBenefits": [
+          "品牌說芝麻素幫助入睡，一口飲含13.6毫克。",
+          "品牌說色胺酸、鎂、高鈣與維生素E幫助調節晝夜節律。",
+          "品牌說睡前一杯不到40大卡，不用擔心夜尿。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "克寧 KLIM",
+            "formFactor": "powder",
+            "isThisProduct": true,
+            "keyIngredients": "每份芝麻素13.6毫克、色胺酸350毫克、鈣220毫克、鎂6.9毫克",
+            "name": "克寧晚安芝麻素EX精萃配方",
+            "price": "TWD 458／15包",
+            "pricePerServing": "TWD 30.53",
+            "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫每日3粒、芝麻素15毫克，90粒為30天份。GABA、色胺酸、鎂的毫克數此頁沒有寫死，待確認。",
+            "name": "好睡眠芝麻素GABA膠囊",
+            "price": "PChome搜尋頁單盒折後 TWD 1185（建議售價1500）。官網當下打開的是10入組，優惠價8012元。",
+            "pricePerServing": "以PChome 1185元、每日3粒、30天計，約 TWD 39.5",
+            "url": "https://www.daikenshop.com/product.php?code=0000000000449"
+          },
+          {
+            "brand": "義美生醫",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "待確認。PChome搜尋結果只寫幫助入睡，沒有展開每粒含量。",
+            "name": "顧好眠芝麻素膠囊",
+            "price": "PChome搜尋結果折後 TWD 960／90粒（標價1200）",
+            "pricePerServing": "待確認。未看到每日粒數，不能換算。",
+            "url": "https://24h.pchome.com.tw/search/%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若做助眠粉，把芝麻素、色胺酸、鎂的每份毫克寫在正面。這款鎂只有6.9毫克，正面卻把鎂和芝麻素並列，容易被比較。",
+          "劑型可做成無乳的一口飲或咀嚼錠，避開牛奶與芝麻過敏原，和這款奶粉切開。",
+          "價格帶可對準一天30元上下，但不要用幫助入睡當主標題，改講營養素含量與睡前容量。",
+          "舊款晚安奶粉還在賣。新品要在包裝上寫清和11.1毫克舊款的差別，避免被看成換包裝。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從雀巢2026-03-26新聞稿搜到，再用食力2026-03-25與經濟日報2026-03-25對到同一個3月上市。全聯買一送一日期兩則都寫2026-03-13，所以上市日採3月13日。這是晚安系列新SKU，芝麻素從舊款奶粉的11.1毫克改為13.6毫克，並改成50毫升一口飲，不是同一盒換口味。舊款最早上市日沒有在這次查完，所以不標成改版。製造廠欄全聯寫台灣雀巢，實際工廠名稱沒有另列。IG、抖音、蝦皮、露天沒有找到可核對的上市貼文。",
+        "scoutDate": "2026-12-09"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全聯頁寫本產品含牛奶、芝麻。素食別為非素食。適用族群寫成人。",
+        "fullIngredientList": "全聯頁內容物：脫脂乳粉、全脂乳粉、麥芽糊精、碳酸鈣、芝麻萃取物（微結晶狀α-纖維素、芝麻素）、維生素C、維生素E、菸鹼醯胺、維生素A、維生素D3、維生素K1、維生素B6、維生素B2、本多酸鈣、葉酸、維生素B1、生物素、維生素B12。食品添加物：無。沖泡後每一份量55毫升、本包裝15份。每份：熱量39大卡、蛋白質2公克、脂肪0.8公克、飽和脂肪0.5公克、反式脂肪0公克、碳水化合物6公克、糖3.7公克、鈉25毫克、鈣220毫克、鎂6.9毫克、維生素A 183微克RE、維生素D 2.2微克、維生素E 6毫克α-TE、維生素C 33毫克、維生素B1 0.11毫克、維生素B2 0.24毫克、維生素B6 0.19毫克、維生素B12 0.35微克、葉酸100微克、色胺酸350毫克、芝麻素13.6毫克。菸鹼醯胺、維生素K1、本多酸、生物素的每份毫克數，這張表沒有另列。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "13.6毫克",
+            "brandedIngredient": "",
+            "name": "芝麻素"
+          },
+          {
+            "amountPerServing": "350毫克",
+            "brandedIngredient": "",
+            "name": "色胺酸"
+          },
+          {
+            "amountPerServing": "220毫克",
+            "brandedIngredient": "",
+            "name": "鈣"
+          },
+          {
+            "amountPerServing": "6.9毫克",
+            "brandedIngredient": "",
+            "name": "鎂"
+          },
+          {
+            "amountPerServing": "6毫克α-TE",
+            "brandedIngredient": "",
+            "name": "維生素E"
+          },
+          {
+            "amountPerServing": "33毫克",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "100微克",
+            "brandedIngredient": "",
+            "name": "葉酸"
+          }
+        ],
+        "suggestedUsage": "每日1杯。一包加入50毫升、60度以下溫開水，輕輕攪勻。"
+      },
+      "id": "klim-sesamin-ex",
+      "images": [
+        {
+          "caption": "全聯全電商商品圖，克寧晚安芝麻素EX。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/T00433797/47bcf2aa69bf439cb229ec8d0cc7ae51.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-03-13",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.nestle.com.tw/zh-TW/media/pressreleases/20260326nestle",
+          "https://www.foodnext.net/news/newsnow/paper/6971154337",
+          "https://money.udn.com/money/story/11800/9400763"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "10公克×15包",
+            "platform": "全聯全電商",
+            "price": 458,
+            "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "10公克×15包",
+            "platform": "momo",
+            "price": null,
+            "url": "https://www.momoshop.com.tw/product/15421057"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年3月全聯與momo同步上架，新聞把睡眠講成當下商機，不是舊品回溫。以12月9日全聯458元、15杯計算，一天約30.5元，比大研芝麻素膠囊的每日花費低一截，落在助眠飲的入門價。差異在劑型是奶粉一口飲，芝麻素13.6毫克接近膠囊常見的每日10到15毫克，但鎂只有6.9毫克，不能當成高劑量鎂。機會是通路大、喝法好懂，風險是幫助入睡的句子偏功效，而且舊款晚安奶粉還在，消費者容易以為只是換包裝。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "一口飲、39大卡、芝麻素增量22%的新聞稿主視覺。",
+            "url": "https://www.foodnext.net/news/newsnow/paper/6971154337"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "followers": "待確認",
+            "name": "江老師",
+            "platform": "品牌新聞稿引述",
+            "url": "https://www.foodnext.net/news/newsnow/paper/6971154337"
+          }
+        ],
+        "keyMessaging": "一口飲，低脂無負擔，好喝好好睡。",
+        "promotions": [
+          "上市稿寫momo買二送一，加贈限量SHOT杯。",
+          "上市稿寫全聯2026-03-13買一送一。12月9日全聯頁標價458元，沒有再看到該檔期。"
+        ]
+      },
+      "names": {
+        "brand": "克寧 KLIM",
+        "formFactor": "powder",
+        "productEn": "KLIM Goodnight Sesamin EX",
+        "productZh": "克寧晚安芝麻素EX精萃配方",
+        "variant": "10公克×15包"
+      },
+      "packaging": {
+        "flavours": [
+          "奶粉口味，頁面未另寫水果或可可味"
+        ],
+        "formFactor": "粉末，沖成約55毫升",
+        "packSize": "10公克×15包",
+        "packagingNotes": "小包粉末，品牌稱一口飲，可配SHOT杯。原產地欄寫台灣。",
+        "servings": "15份，每日1份",
+        "userExperience": "待確認。全聯頁沒有買家留言。口感與是否好沖，本次沒有看到評價。",
+        "variants": [
+          "15包盒",
+          "momo另有45入三盒組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "Google新聞",
+          "summary": "待確認。2026年3月看到經濟日報、食力、壹蘋轉述上市稿，沒有統計貼文數或銷量。"
+        },
+        "observedDate": "2026-12-09",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo、全聯",
+          "url": "https://www.momoshop.com.tw/product/15421057"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "一口飲，約50毫升，每份39大卡",
+          "芝麻素每份13.6毫克，品牌說比克寧晚安奶粉的11.1毫克多22%",
+          "同一杯有色胺酸、鎂、鈣與維生素E"
+        ],
+        "marketingAngle": "把助眠補充做成睡前一小杯，主打不怕夜尿、也好帶出門。",
+        "targetAudience": "在意睡眠、又擔心睡前喝太多的成人，稿中也點名上班族、孕期補鈣與淺眠長輩。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "10公克×15包",
+        "price": 458,
+        "priceNote": "2026-12-09讀全聯全電商頁，標價458元、本包裝15份、每日1杯。458/15=30.53。momo單盒搜尋摘要曾出現366元，未整頁重載，不採為標價。3月上市稿寫momo買二送一、全聯3月13日買一送一，該檔期價本次未重核。",
+        "pricePerServing": 30.53,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。本次打開的全聯頁沒有星等與留言。"
+        ],
+        "observedDate": "2026-12-09",
+        "platforms": [
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15421057"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "brand_pr",
+          "publisher": "台灣雀巢",
+          "title": "雀巢克寧全新推出晚安芝麻素EX",
+          "url": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20260326nestle",
+          "whatItContributes": "上市主張、一口飲、芝麻素13.6毫克比舊款11.1毫克多22%、全聯3月13日檔期。此頁回403，內容依搜尋引擎擷取的新聞稿原文。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "launch_news",
+          "publisher": "食力",
+          "title": "食力轉載雀巢晚安芝麻素EX上市稿",
+          "url": "https://www.foodnext.net/news/newsnow/paper/6971154337",
+          "whatItContributes": "交叉核對2026-03-13全聯檔期與13.6毫克、39大卡。頁面註明內容提供台灣雀巢，日期2026-03-25。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "經濟日報：克寧晚安芝麻素EX上市",
+          "url": "https://money.udn.com/money/story/11800/9400763",
+          "whatItContributes": "2026-03-25另一次報導，寫即日起全聯與momo上市。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "ecommerce",
+          "publisher": "全聯",
+          "title": "全聯全電商商品頁",
+          "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+          "whatItContributes": "配方全文、每份營養標示、458元、過敏原、製造廠商欄為台灣雀巢。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-09",
+            "platform": "google",
+            "signal": "經濟日報2026-03-25報導即日起於全聯與momo獨家上市，並寫買二送一與SHOT杯。",
+            "url": "https://money.udn.com/money/story/11800/9400763"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "momo",
+            "signal": "momo仍有10公克×15入商品頁。搜尋摘要曾出現366元，本次未整頁重載，不把摘要當成交價。",
+            "url": "https://www.momoshop.com.tw/product/15421057"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "other",
+            "signal": "全聯全電商頁標價458元，營養標示寫每份芝麻素13.6毫克、色胺酸350毫克。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+          }
+        ],
+        "whyTrending": "2026年3月全聯與momo把晚安系列推成一口飲，芝麻素標成比舊款奶粉多22%。"
+      },
+      "vendor": {
+        "brandOwner": "台灣雀巢股份有限公司",
+        "manufacturer": "台灣雀巢股份有限公司",
+        "taiwanImporterOrDistributor": "台灣雀巢股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "7天有感、豐潤、青春、有效吸收都像美容效果。試用徵文寫有人體實驗，本研究沒有核對試驗報告。食品若把短期美容寫成確定效果，有宣稱風險。",
+        "claimedBenefits": [
+          "品牌說每包6000毫克極美雙胜膠原，分子量小於500Da，訴求高效吸收。",
+          "品牌說7天有感，王瞳的7天實測被寫進新聞稿。",
+          "品牌說紅藜、燕窩酸、荔枝多酚、松樹皮與維生素C維持青春狀態。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "娘家",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "每包魚膠原6000毫克；紅藜、燕窩、松樹皮、荔枝種子、維生素C毫克數待確認",
+            "name": "娘家美日膠原青春飲",
+            "price": "TWD 850／10包（劃線價1190）",
+            "pricePerServing": "TWD 85",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫每包7000毫克、500Da。其他複方毫克數此頁沒有逐項列出，待確認。",
+            "name": "超美研膠原蛋白飲",
+            "price": "官網建議售價 TWD 1320，優惠價880／8包",
+            "pricePerServing": "以優惠價880元、8包計，TWD 110",
+            "url": "https://www.daikenshop.com/product.php?code=4710255450821"
+          },
+          {
+            "brand": "m2美度",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "待確認。比價頁摘要寫6000毫克，未打開品牌成分全文。",
+            "name": "超能膠原飲",
+            "price": "BigGo 2026年11月收錄約 TWD 639起／8包，標價區間大，不採單點。",
+            "pricePerServing": "待確認",
+            "url": "https://biggo.com.tw/s/%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E9%A3%B2"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "做一包把膠原以外的紅藜、維生素C、松樹皮毫克寫出來。這款只有6000毫克是硬數字。",
+          "價格可落在一天60到70元，低於目前85元，用標示完整而不是7天有感來分。",
+          "劑型可做無魚的植物膠原或粉包，避開魚與大豆，給不喝魚膠原的人。",
+          "25毫升已經很小。若再做，可維持一口飲，但把甜味劑種類與糖量放上正面，荔枝玫瑰口味的人會在意。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從王瞳代言新聞追到民視2026-09-30稿與TVBS、八大2026-10-01稿，三則都寫2026年10月全通路。屈臣氏9月中是搶先，不把9月當成正式上市月。製造商採屈臣氏頁的大江生醫，品牌擁有者採PChome的民間全民電視。IG與Threads有王瞳帳號，本次沒有打開一則明確的產品上市貼文，所以不把帳號首頁當趨勢連結。成分毫克除了6000毫克膠原，其餘標待確認。",
+        "scoutDate": "2026-12-09"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含魚膠原與大豆卵磷脂。PChome葷素欄為葷食。孕婦是否適用，商品頁未寫，待確認。",
+        "fullIngredientList": "PChome內容物名稱：膠原蛋白水解液（水、魚膠原蛋白）、水、木糖醇（甜味劑）、蘋果濃縮果汁、魚膠原蛋白、紅藜萃取液（水、紅藜、檸檬酸）、檸檬酸、DL-蘋果酸、香料、祕魯卡姆果粉（抗壞血酸、麥芽糊精、卡姆果萃取物）、阿拉伯膠、甜菊醣苷（甜味劑）、抗壞血酸（維生素C）、日本燕窩萃取（含燕窩酸）（糊精、燕窩萃取物）、法國松樹皮萃取、日本荔枝種子萃取粉（含多酚）（荔枝種子萃取物、糊精）、大豆卵磷脂。每盒10包，每包25毫升。新聞與商品頁寫每包6000毫克極美雙胜膠原、分子量小於500Da、三胜肽比例50%以上。紅藜、燕窩酸、松樹皮、荔枝多酚、維生素C的毫克數，商品頁沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "6000毫克／包",
+            "brandedIngredient": "新聞稿寫三胜肽與二胜肽；試用徵文另寫MAXICollal與nippi，包裝成分表沒有這兩個原料名",
+            "name": "魚膠原蛋白（極美雙胜膠原）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "紅藜萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "日本燕窩萃取（含燕窩酸）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "法國松樹皮萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "日本荔枝種子萃取（含多酚）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "新聞稿寫DSM與卡姆果雙來源，包裝未寫毫克",
+            "name": "維生素C（抗壞血酸與卡姆果）"
+          }
+        ],
+        "suggestedUsage": "新聞與試用文寫每天1包、撕開即飲。包裝每日上限本次未在PChome表上看到，待確認。"
+      },
+      "id": "niangjia-collagen-youth-drink",
+      "images": [
+        {
+          "caption": "PChome商品圖，娘家美日膠原青春飲。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBAXERA900KFE1C/000001_1788921927.jpg"
+        },
+        {
+          "caption": "民視新聞配圖，品牌提供的上市畫面。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://cdn.ftvnews.com.tw/manasystem/FileData/News/57deaee4-a546-41c3-9a49-0acf3c0d8275.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ftvnews.com.tw/news/detail/2026930W0573",
+          "https://news.tvbs.com.tw/life/4030217",
+          "https://www.gtv.com.tw/mobile/events.php?seqId=6C8965C0-84D0-D5EB-D648-C4F9B8EB2823"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "25毫升×10包",
+            "platform": "PChome",
+            "price": 850,
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "25毫升×10入",
+            "platform": "屈臣氏",
+            "price": 850,
+            "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "10包",
+            "platform": "民視官方商城",
+            "price": 850,
+            "url": "https://www.ftvmall.com.tw/v2/official/SalePageCategory/601551"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "買2送2共4盒",
+            "platform": "momo",
+            "price": 2380,
+            "url": "https://www.momoshop.com.tw/product/15903539"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年9月中屈臣氏搶先，10月才鋪大樹、康是美與電商，12月仍在用850元優惠價賣。單包85元、6000毫克，和市面5000到7000毫克膠原飲同一帶，不便宜也不到瓶裝高價。差異是美日系列的第三支，用代言人和小於500Da講吸收，不是再推一罐雞精。機會是藥妝已經鋪貨，風險是7天有感與青春句子很滿，而且6000毫克以外的複方沒有毫克數，專業買家會拿去和大研7000毫克比。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "王瞳手持25毫升包，文案是決策級膠原、7天有感。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026930W0573"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "followers": "待確認",
+            "name": "王瞳",
+            "platform": "新聞稿／代言",
+            "url": "https://news.tvbs.com.tw/life/4030217"
+          }
+        ],
+        "keyMessaging": "不用選、不用比，撕開就喝。每包6000毫克。",
+        "promotions": [
+          "建議售價1190元，12月9日單盒優惠850元。",
+          "momo買2送2共4盒，搜尋摘要2380元。",
+          "2026-08-12到09-03宅配試用，名額10人，獎項含本品。"
+        ]
+      },
+      "names": {
+        "brand": "娘家",
+        "formFactor": "drink",
+        "productEn": "Niangjia Meiri Collagen Youth Drink",
+        "productZh": "娘家美日膠原青春飲",
+        "variant": "25毫升×10包，荔枝玫瑰風味"
+      },
+      "packaging": {
+        "flavours": [
+          "荔枝玫瑰"
+        ],
+        "formFactor": "液態隨身包",
+        "packSize": "25毫升×10包",
+        "packagingNotes": "鋁箔或軟袋撕開即飲。屈臣氏寫外箱約10.1×4.3×16.5公分、淨重300公克。可常溫。",
+        "servings": "10份（以每日1包計）",
+        "userExperience": "待確認。代言稿說無腥、荔枝玫瑰。PChome與屈臣氏頁面沒有展開買家留言。",
+        "variants": [
+          "單盒10包",
+          "多盒組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "Google新聞與試用平台",
+          "summary": "待確認。看到民視、TVBS、八大與緯來的上市稿，以及2026年8月到10月的宅配試用徵文，沒有統計hashtag則數。"
+        },
+        "observedDate": "2026-12-09",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "PChome、屈臣氏、momo",
+          "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包6000毫克膠原，小於500Da",
+          "紅藜、燕窩酸、荔枝多酚、松樹皮與雙來源維生素C",
+          "25毫升荔枝玫瑰，撕開即飲"
+        ],
+        "marketingAngle": "決策級膠原，不用選，撕開就喝。",
+        "targetAudience": "25到55歲、在意氣色、不想比較很多瓶膠原的人。新聞點名忙碌女性。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "25毫升×10包",
+        "price": 850,
+        "priceNote": "民視2026-09-30稿寫建議售價1190元、優惠價850元起。2026-12-09 PChome、屈臣氏、民視商城單盒都是850元、劃線價1190元。每日1包，850/10=85。momo買2送2的2380元是4盒組，不拿來算單份。",
+        "pricePerServing": 85,
+        "servings": 10
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "新聞稿與代言稿集中在荔枝玫瑰、無腥、撕開即飲。一般買家星等待確認。"
+        ],
+        "observedDate": "2026-12-09",
+        "platforms": [
+          {
+            "platform": "PChome",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "platform": "屈臣氏",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "launch_news",
+          "publisher": "民視新聞",
+          "title": "民視：娘家美日膠原青春飲10月全通路上市",
+          "url": "https://www.ftvnews.com.tw/news/detail/2026930W0573",
+          "whatItContributes": "2026年10月正式上市、9月中屈臣氏搶先、6000毫克、1190與850元、王瞳。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "influencer",
+          "publisher": "TVBS",
+          "title": "TVBS：王瞳與美日膠原青春飲",
+          "url": "https://news.tvbs.com.tw/life/4030217",
+          "whatItContributes": "2026-10-01交叉核對10月上市，以及代言與7天實測說法。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "ecommerce",
+          "publisher": "PChome",
+          "title": "PChome商品頁",
+          "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+          "whatItContributes": "成分全文、850元、25毫升×10包、廠商為民間全民電視。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "ecommerce",
+          "publisher": "屈臣氏",
+          "title": "屈臣氏商品頁",
+          "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801",
+          "whatItContributes": "850元、製造商名稱大江生醫、25毫升×10入。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-09",
+            "platform": "influencer",
+            "signal": "2026-10-01 TVBS專題以王瞳代言為主，寫每包6000毫克、25毫升、7天有感。",
+            "url": "https://news.tvbs.com.tw/life/4030217"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "pchome",
+            "signal": "PChome售價850元、劃線價1190元，成分表含魚膠原、紅藜、燕窩、松樹皮、荔枝種子。",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "momo",
+            "signal": "momo有買2送2共4盒，搜尋摘要價格2380元。",
+            "url": "https://www.momoshop.com.tw/product/15903539"
+          }
+        ],
+        "whyTrending": "2026年10月美日系列第三支，用王瞳把6000毫克膠原飲推進藥妝與電商。"
+      },
+      "vendor": {
+        "brandOwner": "民間全民電視股份有限公司（娘家生技）",
+        "manufacturer": "大江生醫股份有限公司",
+        "taiwanImporterOrDistributor": "民間全民電視股份有限公司（娘家生技）"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "幫助肌肉生長若寫成運動表現保證，有宣稱風險。0乳糖、0脂肪應以營養標示為準，本次看到的是賣點句，不是完整營養表。",
+        "claimedBenefits": [
+          "品牌說蛋白質幫助肌肉生長，每份15公克。",
+          "品牌說0乳糖、0脂肪、無代糖，熱量不到110到120大卡。",
+          "品牌說Amino L40小分子較好吸收。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "桂格",
+            "formFactor": "powder",
+            "isThisProduct": true,
+            "keyIngredients": "每份蛋白質15公克、BCAA 4000毫克、分離乳清。Amino L40單獨重量待確認",
+            "name": "桂格飲料系分離乳清蛋白",
+            "price": "TWD 249／5包",
+            "pricePerServing": "TWD 49.8",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+          },
+          {
+            "brand": "福樂",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "新聞稿寫每瓶21公克蛋白質，濃縮乳清加牛奶蛋白，並加Amino L40。完整成分表待確認。",
+            "name": "福樂PRO+雙效蛋白飲",
+            "price": "2026-05-07新聞稿寫Costco 250毫升×24瓶 TWD 865",
+            "pricePerServing": "865/24約 TWD 36.04。現價未於12月9日重核。",
+            "url": "https://www.sfworldwide.com/news-corporate-page433"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "新聞稿寫一瓶15公克蛋白質，大豆、燕麥、豌豆，並加Amino L40。完整成分表待確認。",
+            "name": "桂格純植蛋白奶",
+            "price": "待確認。2026-05稿寫375毫升全家兩件55元至5月26日，檔期已過。",
+            "pricePerServing": "待確認",
+            "url": "https://www.sfworldwide.com/news-corporate-page433"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若做透明乳清，把每包蛋白質維持15公克可以對準飲料價，但正面要同時寫BCAA是含在蛋白裡還是另外添加。這款兩欄都有白胺酸，容易被問雙重計算。",
+          "咖啡口味應標咖啡因毫克。這款成分只寫咖啡粉。",
+          "一天50元的5包盒適合試喝。若做回購，可出15到20包，把單份拉到40元以下，仍避開一公斤罐的健身通路線。",
+          "0乳糖若要當賣點，營養標示要有乳糖一欄。目前賣點寫了，完整營養表這次沒看到。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "先在PChome與momo開箱看到在售商品，再對回佳格2026-05-07新聞稿與蕃新聞2026-05-08，兩則都寫即日起。壹蘋2026-05-19是同一波後續報導。PChome有一則評價時間2026-04-13，早於新聞稿，可能是稿前鋪貨，不另寫一個上市日，註記在此。製造欄是國內負責廠商佳格，工廠名稱未另載，填未知。外部乳清罐的現價這次沒有逐頁核，競品表用同一篇新聞裡的福樂與純植蛋白奶，並把現價不明的標成待確認。PChome評價日期與5月新聞稿的先後，已在本註記說明。",
+        "scoutDate": "2026-12-09"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "PChome葷素欄為蛋奶素。含乳蛋白。0乳糖是品牌說法。咖啡口味含咖啡因與否，成分表只寫咖啡粉，毫克數待確認。",
+        "fullIngredientList": "PChome依口味分開列出。琥珀紅萱：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、蔗糖、紅茶粉、香料、綜合胺基酸（L-白胺酸、鹽酸L-二胺基己酸、L-α胺基異戊酸、L-異白胺酸、L-羥丁胺酸、L-苯丙胺酸、L-蛋胺酸、鹽酸L-組織胺酸、L-色胺酸）、支鏈胺基酸（L-白胺酸、L-異白胺酸、L-α胺基異戊酸）。美式咖啡：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、咖啡粉、香料、綜合胺基酸（同上）、支鏈胺基酸（同上）。蜂蜜檸檬與芒果優格：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、蔗糖、香料、檸檬酸、檸檬酸鈉、β-胡蘿蔔素、綜合胺基酸（同上）、支鏈胺基酸（同上）。包裝重量：琥珀紅萱22.2公克、美式咖啡18.1公克、蜂蜜檸檬27.6公克、芒果優格28.8公克。賣點寫每份15公克蛋白質、4000毫克BCAA。健康GO芒果頁寫每份不到110大卡。各胺基酸單獨毫克數未列。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "蛋白質15公克",
+            "brandedIngredient": "",
+            "name": "分離乳清蛋白"
+          },
+          {
+            "amountPerServing": "4000毫克",
+            "brandedIngredient": "",
+            "name": "支鏈胺基酸"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Amino L40（新聞稿用語，成分表寫綜合胺基酸）",
+            "name": "綜合胺基酸"
+          },
+          {
+            "amountPerServing": "健康GO寫不到110大卡；5月稿寫不到120大卡",
+            "brandedIngredient": "",
+            "name": "熱量"
+          }
+        ],
+        "suggestedUsage": "商品頁沒有寫每日上限。以一份為一包沖泡。蛋白質需求新聞稿寫依體重每天約每公斤1.1到1.8公克，並提醒和正餐一起算。"
+      },
+      "id": "quaker-clear-whey",
+      "images": [
+        {
+          "caption": "PChome商品圖，桂格飲料系分離乳清蛋白。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBBZ01A900JSHNM/000001_1785731085.jpg"
+        },
+        {
+          "caption": "佳格健康GO芒果優格商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/69afebe8ed5c218fa70fca88/original.jpg?1773136872=&owner_id=674d3432e25991007dcb31cc"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-07",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.sfworldwide.com/news-corporate-page433",
+          "https://n.yam.com/Article/20260508781836",
+          "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "5包／盒",
+            "platform": "PChome",
+            "price": 249,
+            "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "芒果優格5包",
+            "platform": "佳格健康GO",
+            "price": 259,
+            "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年5月隨味之素合作一起發表，12月PChome還有47則評價，代表不是只發新聞。249元5包、一杯約50元，比5月199元嚐鮮價高，仍是小盒試喝價，不是一公斤罐。差異是透明口感與四種飲料味，蛋白只有15公克，低於許多一匙25到30公克的乳清。機會是手搖飲替代，風險是0脂肪、幫助肌肉生長的句子，以及咖啡口味的咖啡因沒有標毫克。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "透明水杯裝的分離乳清，四種飲料風味。",
+            "url": "https://www.sfworldwide.com/news-corporate-page433"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "followers": "待確認",
+            "name": "momo開箱文作者（頁面署名）",
+            "platform": "momo部落格",
+            "url": "https://www.momoshop.com.tw/blog/health/121020/"
+          }
+        ],
+        "keyMessaging": "像飲料的乳清。15公克蛋白，不到120大卡。",
+        "promotions": [
+          "2026-05-07新聞稿寫momo、屈臣氏嚐鮮價199元至5月底。",
+          "2026-12-09 PChome售價249元，健康GO芒果款259元且售完。"
+        ]
+      },
+      "names": {
+        "brand": "桂格",
+        "formFactor": "powder",
+        "productEn": "Quaker Clear Whey Protein",
+        "productZh": "桂格飲料系分離乳清蛋白",
+        "variant": "5包／盒，琥珀紅萱、美式咖啡、蜂蜜檸檬、芒果優格"
+      },
+      "packaging": {
+        "flavours": [
+          "琥珀紅萱",
+          "美式咖啡",
+          "蜂蜜檸檬",
+          "芒果優格"
+        ],
+        "formFactor": "即溶粉末",
+        "packSize": "5包／盒，單包約18到29公克，依口味不同",
+        "packagingNotes": "小包粉末，主打加水變透明飲料。原產地台灣。保存期限PChome寫540日。",
+        "servings": "5份",
+        "userExperience": "PChome 4.6分、47則。看得到的留言是新奇好喝。是否結塊、甜度，留言沒展開，待確認。momo開箱文說美式咖啡可以冰飲，那是單篇心得。",
+        "variants": [
+          "口味任選盒",
+          "單口味芒果優格"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "PChome商品頁",
+          "summary": "PChome 47則評價。其他社群則數待確認。"
+        },
+        "observedDate": "2026-12-09",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "透明分離乳清，主打像飲料",
+          "每份15公克蛋白、4000毫克BCAA",
+          "0乳糖、0脂肪、無代糖，四種口味"
+        ],
+        "marketingAngle": "乳清不要喝成奶昔，要喝成一杯飲料。",
+        "targetAudience": "喝膩濃稠乳清、又想控制熱量的運動與日常補給者。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "5包／盒",
+        "price": 249,
+        "priceNote": "2026-12-09 PChome口味任選盒售價249元、劃線價479元，5包即5份，249/5=49.8。佳格健康GO芒果優格頁是259元、劃線479元，標示售完。5月新聞稿的199元嚐鮮價已過，不當現價。Amino L40是日本味之素原料，成品頁寫原產地台灣。",
+        "pricePerServing": 49.8,
+        "servings": 5
+      },
+      "reviews": {
+        "commonComplaints": [
+          "一星占4%、二星占2%，留言內文沒有展開，具體抱怨待確認。"
+        ],
+        "commonPraise": [
+          "頁面看得到一則2026-04-13留言寫全新口味、新奇好喝。五星占79%。"
+        ],
+        "observedDate": "2026-12-09",
+        "platforms": [
+          {
+            "platform": "PChome",
+            "rating": "4.6",
+            "ratingCount": "47",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "brand_pr",
+          "publisher": "佳格食品",
+          "title": "佳格與味之素：三款機能蛋白",
+          "url": "https://www.sfworldwide.com/news-corporate-page433",
+          "whatItContributes": "2026-05-07即日起、15公克蛋白、不到120大卡、199元嚐鮮價、Costco福樂組合價。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "launch_news",
+          "publisher": "蕃新聞",
+          "title": "蕃新聞：佳格機能蛋白",
+          "url": "https://n.yam.com/Article/20260508781836",
+          "whatItContributes": "2026-05-08交叉核對即日起開賣與15公克蛋白。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "ecommerce",
+          "publisher": "PChome",
+          "title": "PChome商品頁",
+          "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+          "whatItContributes": "四口味成分全文、249元、4.6分47則、原產地與廠商佳格。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "brand_site",
+          "publisher": "佳格健康GO",
+          "title": "佳格健康GO芒果優格",
+          "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404",
+          "whatItContributes": "259元售完、每份不到110大卡、4000毫克BCAA、負責廠商佳格。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-09",
+            "platform": "pchome",
+            "signal": "2026-12-09頁面售價249元、劃線價479元，4.6分、47則評價。",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "google",
+            "signal": "蕃新聞2026-05-08報導三款機能蛋白即日起開賣，乳清每份15公克蛋白、不到120大卡。",
+            "url": "https://n.yam.com/Article/20260508781836"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "momo",
+            "signal": "momo開箱文提到嚐鮮價199元與美式咖啡口味，文內寫約7個月前。",
+            "url": "https://www.momoshop.com.tw/blog/health/121020/"
+          }
+        ],
+        "whyTrending": "2026年5月佳格把分離乳清做成透明飲料粉，用低熱量與零乳糖打運動補給。"
+      },
+      "vendor": {
+        "brandOwner": "佳格食品股份有限公司",
+        "manufacturer": "未知",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "代謝、穩控、調整澱粉轉換、醣類代謝都靠近血糖與疾病管理。一般食品做成這種句子，有療效宣稱風險。頁面還寫細胞及動物試驗，本研究沒有查試驗。",
+        "claimedBenefits": [
+          "品牌說專利苦瓜胜肽、菸鹼酸鉻與植萃支持代謝平衡。",
+          "商品頁寫調整澱粉轉換速度、維持醣類正常代謝。",
+          "品牌說原料到成品經SGS檢驗，不含農藥、西藥、重金屬與有害微生物。檢驗報告本次沒有打開。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "太景生醫",
+            "formFactor": "capsule",
+            "isThisProduct": true,
+            "keyIngredients": "山苦瓜萃取、桑葉、野櫻莓、接骨木莓、菸鹼酸鉻。每粒毫克待確認",
+            "name": "太捷唐全植萃苦瓜胜肽膠囊",
+            "price": "TWD 1280／30粒",
+            "pricePerServing": "TWD 42.67",
+            "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "待確認。分類頁沒有展開每粒含量。",
+            "name": "山苦瓜胜肽+鉻膠囊",
+            "price": "消費高手分類頁顯示30顆2盒組 TWD 2688",
+            "pricePerServing": "待確認",
+            "url": "https://www.pure17go.com.tw/category/376/0/1/9/"
+          },
+          {
+            "brand": "待確認",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "待確認。本次沒有再打開第二家的完整標示。",
+            "name": "苦瓜胜肽膠囊（其他品牌單品）",
+            "price": "待確認",
+            "pricePerServing": "待確認",
+            "url": "https://www.google.com/search?q=%E8%8B%A6%E7%93%9C%E8%83%9C%E8%82%BD+%E8%86%A0%E5%9B%8A+%E5%8F%B0%E7%81%A3+%E5%83%B9%E6%A0%BC"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "做苦瓜胜肽一定要寫每粒萃取物毫克與鉻微克。這款五種原料都沒有數字，配方無法被複製也無法被公平比較。",
+          "一天43元偏高。若做30粒、每天30元以內，並把毫克印出來，比較有機會從官網高單價切一塊。",
+          "句子不要寫澱粉轉換或醣類代謝。改成餐前一粒的使用情境，並把藥物併用警語做大。",
+          "膠囊可以維持，但二氧化鈦與共用產線過敏原要放在第一眼。想差異化可做無二氧化鈦的透明植物膠囊。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從官網2025-10-13消息頁確認上市日，再用2025-12-03法說摘要確認當時已經在賣，沒有更早的上市日。距2026-12-09約14個月，在三年內、超過偏好的12個月，因為標價與成分表齊，仍列入。毫克數沒看到，全部待確認。製造廠名沒有，填未知。蝦皮、momo、IG沒有找到同款可核對頁。",
+        "scoutDate": "2026-12-09"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "兒童、孕婦、哺餵母乳者、服用藥物者，使用前須諮詢醫療人員。製程設備或管線有處理甲殼類、芒果、花生、奶、蛋、堅果、芝麻、含麩質穀物、大豆、魚、亞硫酸鹽。原產地台灣。保存2年。",
+        "fullIngredientList": "官網成分：山苦瓜萃取物、桑葉粉、野櫻莓萃取物（野櫻莓萃取物、麥芽糊精）、接骨木莓萃取物（接骨木莓萃取物、麥芽糊精）、硬脂酸鎂、二氧化矽、菸鹼酸鉻複合物（菸鹼酸鉻、氯化鈉）。膠囊：羥丙基甲基纖維素、純水、鹿角菜膠、二氧化鈦、氯化鉀。內容量淨重12公克、30粒。各原料每粒毫克數，規格表在營養標示之前就截斷，本次沒有讀到數字。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "頁面稱美國專利萃取山苦瓜胜肽",
+            "name": "山苦瓜萃取物"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "頁面稱日本桑葉",
+            "name": "桑葉粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "野櫻莓萃取物"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "接骨木莓萃取物"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "菸鹼酸鉻"
+          }
+        ],
+        "suggestedUsage": "每日1粒，請勿超過2粒。"
+      },
+      "id": "taigen-taijietang",
+      "images": [
+        {
+          "caption": "太景生醫官網商品縮圖，太捷唐膠囊。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMzNzk2L3Byb2R1Y3RzLzU4NjkxODUzLzE3OTU3NDE1NTZfMmNiMGU3MTM0ZDBlYmM3ZDQzODUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=df691281d2716d9b"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2025-10-13",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch",
+          "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30粒",
+            "platform": "太景生醫官網",
+            "price": 1280,
+            "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "上市日是2025年10月13日，距這次日報約14個月，仍在三年內，但不是最近12個月的新品。單粒約43元，以30粒1280元對半價的2480元在打折，屬於高單價膠囊，不是超商小包。差異是五種植萃寫在同一顆，可是每粒毫克都沒有，沒法和苦瓜胜肽競品比劑量。機會是代謝題材還熱，風險是調整澱粉、醣類代謝的句子很接近血糖管理，而且只有官網價，通路熱度看不出來。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用教練、前鋒、後衛、中鋒比喻四段代謝配方。",
+            "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "苦進鉻來不唐突。黃金比例，每日一粒。",
+        "promotions": [
+          "單盒1280元，劃線2480元。",
+          "2盒2380元，3盒3180元。",
+          "滿2000元免運，未滿宅配100元、超商60元。"
+        ]
+      },
+      "names": {
+        "brand": "太景生醫",
+        "formFactor": "capsule",
+        "productEn": "Taijie Tang Phytochemical Capsules",
+        "productZh": "太捷唐全植萃苦瓜胜肽膠囊",
+        "variant": "30粒，淨重12公克"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "植物膠囊",
+        "packSize": "30粒，淨重12公克",
+        "packagingNotes": "膠囊殼含羥丙基甲基纖維素與鹿角菜膠。官網自售，未見超商小包裝。",
+        "servings": "30份（每日1粒）",
+        "userExperience": "待確認。沒有看到買家秀或星等。是否好吞，不知道。",
+        "variants": [
+          "1盒",
+          "2盒",
+          "3盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "官網與法說摘要頁",
+          "summary": "待確認。上市稿與2025-12-03法說摘要有提到，沒有銷量與社群則數。"
+        },
+        "observedDate": "2026-12-09",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "太景生醫官網",
+          "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "苦瓜胜肽、菸鹼酸鉻、桑葉、野櫻莓、接骨木莓",
+          "新藥公司背景與定量原料的說法",
+          "植物膠囊，每日1粒"
+        ],
+        "marketingAngle": "用新藥規格做一顆代謝膠囊。",
+        "targetAudience": "在意代謝與飲食負擔、又想吃膠囊而不是茶飲的成人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30粒，淨重12公克",
+        "price": 1280,
+        "priceNote": "官網單盒1280元、劃線2480元。每日1粒、30粒為30份，1280/30=42.67。2盒2380元、3盒3180元是組合價。未看到momo或蝦皮同款現價。",
+        "pricePerServing": 42.67,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-09",
+        "platforms": [
+          {
+            "platform": "太景生醫官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-09",
+          "channel": "brand_pr",
+          "publisher": "太景生醫",
+          "title": "太景生醫：太捷唐上市",
+          "url": "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch",
+          "whatItContributes": "2025-10-13宣布正式上市，成分方向為苦瓜胜肽、菸鹼酸鉻、野櫻莓、接骨木莓、桑葉。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "launch_news",
+          "publisher": "BigGo財經",
+          "title": "太景2025-12-03法說摘要",
+          "url": "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03",
+          "whatItContributes": "交叉核對2025年12月時太捷唐已被稱為已推出的第二項保健品，與10月13日不衝突。"
+        },
+        {
+          "accessed": "2026-12-09",
+          "channel": "brand_site",
+          "publisher": "太景生醫",
+          "title": "太捷唐商品頁",
+          "url": "https://shop.taigenbiotech.com.tw/products/peptides_1",
+          "whatItContributes": "成分全文、1280元、每日1粒、警語。每粒毫克未見。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-09",
+            "platform": "other",
+            "signal": "官網消息日期2025-10-13，寫太捷唐當日正式上市。",
+            "url": "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "google",
+            "signal": "2025-12-03法說摘要寫保健品第二項太捷唐已推出，並計畫2026年做數位廣告。",
+            "url": "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03"
+          },
+          {
+            "observedDate": "2026-12-09",
+            "platform": "other",
+            "signal": "2026-12-09官網單盒1280元、劃線2480元，頁面寫尚有庫存。",
+            "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+          }
+        ],
+        "whyTrending": "新藥公司2025年10月的第二支保健品，用苦瓜胜肽打代謝，官網到2026年12月仍在促銷。"
+      },
+      "vendor": {
+        "brandOwner": "太景生醫（太景*-KY，4157）",
+        "manufacturer": "未知",
+        "taiwanImporterOrDistributor": "太景生醫（官網自售，未見另外代理商名）"
+      }
+    }
+  ],
   "version": 1
 }

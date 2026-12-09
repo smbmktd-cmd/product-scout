@@ -1,0 +1,321 @@
+{
+  "id": "niangjia-collagen-youth-drink",
+  "example": false,
+  "names": {
+    "productZh": "娘家美日膠原青春飲",
+    "productEn": "Niangjia Meiri Collagen Youth Drink",
+    "brand": "娘家",
+    "formFactor": "drink",
+    "variant": "25毫升×10包，荔枝玫瑰風味"
+  },
+  "vendor": {
+    "brandOwner": "民間全民電視股份有限公司（娘家生技）",
+    "manufacturer": "大江生醫股份有限公司",
+    "taiwanImporterOrDistributor": "民間全民電視股份有限公司（娘家生技）"
+  },
+  "launch": {
+    "launchDate": "2026-10",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ftvnews.com.tw/news/detail/2026930W0573",
+      "https://news.tvbs.com.tw/life/4030217",
+      "https://www.gtv.com.tw/mobile/events.php?seqId=6C8965C0-84D0-D5EB-D648-C4F9B8EB2823"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月美日系列第三支，用王瞳把6000毫克膠原飲推進藥妝與電商。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "https://news.tvbs.com.tw/life/4030217",
+        "signal": "2026-10-01 TVBS專題以王瞳代言為主，寫每包6000毫克、25毫升、7天有感。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "signal": "PChome售價850元、劃線價1190元，成分表含魚膠原、紅藜、燕窩、松樹皮、荔枝種子。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15903539",
+        "signal": "momo有買2送2共4盒，搜尋摘要價格2380元。",
+        "observedDate": "2026-12-09"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "price": 850,
+        "currency": "TWD",
+        "packSize": "25毫升×10包"
+      },
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801",
+        "price": 850,
+        "currency": "TWD",
+        "packSize": "25毫升×10入"
+      },
+      {
+        "platform": "民視官方商城",
+        "url": "https://www.ftvmall.com.tw/v2/official/SalePageCategory/601551",
+        "price": 850,
+        "currency": "TWD",
+        "packSize": "10包"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15903539",
+        "price": 2380,
+        "currency": "TWD",
+        "packSize": "買2送2共4盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 850,
+    "currency": "TWD",
+    "packSize": "25毫升×10包",
+    "servings": 10,
+    "pricePerServing": 85,
+    "priceNote": "民視2026-09-30稿寫建議售價1190元、優惠價850元起。2026-12-09 PChome、屈臣氏、民視商城單盒都是850元、劃線價1190元。每日1包，850/10=85。momo買2送2的2380元是4盒組，不拿來算單份。"
+  },
+  "formula": {
+    "fullIngredientList": "PChome內容物名稱：膠原蛋白水解液（水、魚膠原蛋白）、水、木糖醇（甜味劑）、蘋果濃縮果汁、魚膠原蛋白、紅藜萃取液（水、紅藜、檸檬酸）、檸檬酸、DL-蘋果酸、香料、祕魯卡姆果粉（抗壞血酸、麥芽糊精、卡姆果萃取物）、阿拉伯膠、甜菊醣苷（甜味劑）、抗壞血酸（維生素C）、日本燕窩萃取（含燕窩酸）（糊精、燕窩萃取物）、法國松樹皮萃取、日本荔枝種子萃取粉（含多酚）（荔枝種子萃取物、糊精）、大豆卵磷脂。每盒10包，每包25毫升。新聞與商品頁寫每包6000毫克極美雙胜膠原、分子量小於500Da、三胜肽比例50%以上。紅藜、燕窩酸、松樹皮、荔枝多酚、維生素C的毫克數，商品頁沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "魚膠原蛋白（極美雙胜膠原）",
+        "brandedIngredient": "新聞稿寫三胜肽與二胜肽；試用徵文另寫MAXICollal與nippi，包裝成分表沒有這兩個原料名",
+        "amountPerServing": "6000毫克／包"
+      },
+      {
+        "name": "紅藜萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "日本燕窩萃取（含燕窩酸）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "法國松樹皮萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "日本荔枝種子萃取（含多酚）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "維生素C（抗壞血酸與卡姆果）",
+        "brandedIngredient": "新聞稿寫DSM與卡姆果雙來源，包裝未寫毫克",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "新聞與試用文寫每天1包、撕開即飲。包裝每日上限本次未在PChome表上看到，待確認。",
+    "allergensOrWarnings": "含魚膠原與大豆卵磷脂。PChome葷素欄為葷食。孕婦是否適用，商品頁未寫，待確認。"
+  },
+  "positioning": {
+    "targetAudience": "25到55歲、在意氣色、不想比較很多瓶膠原的人。新聞點名忙碌女性。",
+    "mainSellingPoints": [
+      "每包6000毫克膠原，小於500Da",
+      "紅藜、燕窩酸、荔枝多酚、松樹皮與雙來源維生素C",
+      "25毫升荔枝玫瑰，撕開即飲"
+    ],
+    "marketingAngle": "決策級膠原，不用選，撕開就喝。"
+  },
+  "marketInsight": {
+    "analysis": "2026年9月中屈臣氏搶先，10月才鋪大樹、康是美與電商，12月仍在用850元優惠價賣。單包85元、6000毫克，和市面5000到7000毫克膠原飲同一帶，不便宜也不到瓶裝高價。差異是美日系列的第三支，用代言人和小於500Da講吸收，不是再推一罐雞精。機會是藥妝已經鋪貨，風險是7天有感與青春句子很滿，而且6000毫克以外的複方沒有毫克數，專業買家會拿去和大研7000毫克比。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說每包6000毫克極美雙胜膠原，分子量小於500Da，訴求高效吸收。",
+      "品牌說7天有感，王瞳的7天實測被寫進新聞稿。",
+      "品牌說紅藜、燕窩酸、荔枝多酚、松樹皮與維生素C維持青春狀態。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "7天有感、豐潤、青春、有效吸收都像美容效果。試用徵文寫有人體實驗，本研究沒有核對試驗報告。食品若把短期美容寫成確定效果，有宣稱風險。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "新聞稿與代言稿集中在荔枝玫瑰、無腥、撕開即飲。一般買家星等待確認。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-09"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "PChome、屈臣氏、momo",
+      "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+    },
+    "discussionVolume": {
+      "summary": "待確認。看到民視、TVBS、八大與緯來的上市稿，以及2026年8月到10月的宅配試用徵文，沒有統計hashtag則數。",
+      "source": "Google新聞與試用平台"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-09"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "王瞳",
+        "platform": "新聞稿／代言",
+        "url": "https://news.tvbs.com.tw/life/4030217",
+        "followers": "待確認"
+      }
+    ],
+    "promotions": [
+      "建議售價1190元，12月9日單盒優惠850元。",
+      "momo買2送2共4盒，搜尋摘要2380元。",
+      "2026-08-12到09-03宅配試用，名額10人，獎項含本品。"
+    ],
+    "adCreatives": [
+      {
+        "description": "王瞳手持25毫升包，文案是決策級膠原、7天有感。",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026930W0573"
+      }
+    ],
+    "keyMessaging": "不用選、不用比，撕開就喝。每包6000毫克。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "每包魚膠原6000毫克；紅藜、燕窩、松樹皮、荔枝種子、維生素C毫克數待確認",
+        "formFactor": "drink",
+        "price": "TWD 850／10包（劃線價1190）",
+        "pricePerServing": "TWD 85",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": true
+      },
+      {
+        "name": "超美研膠原蛋白飲",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫每包7000毫克、500Da。其他複方毫克數此頁沒有逐項列出，待確認。",
+        "formFactor": "drink",
+        "price": "官網建議售價 TWD 1320，優惠價880／8包",
+        "pricePerServing": "以優惠價880元、8包計，TWD 110",
+        "url": "https://www.daikenshop.com/product.php?code=4710255450821",
+        "isThisProduct": false
+      },
+      {
+        "name": "超能膠原飲",
+        "brand": "m2美度",
+        "keyIngredients": "待確認。比價頁摘要寫6000毫克，未打開品牌成分全文。",
+        "formFactor": "drink",
+        "price": "BigGo 2026年11月收錄約 TWD 639起／8包，標價區間大，不採單點。",
+        "pricePerServing": "待確認",
+        "url": "https://biggo.com.tw/s/%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E9%A3%B2",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "液態隨身包",
+    "packSize": "25毫升×10包",
+    "servings": "10份（以每日1包計）",
+    "flavours": [
+      "荔枝玫瑰"
+    ],
+    "variants": [
+      "單盒10包",
+      "多盒組"
+    ],
+    "packagingNotes": "鋁箔或軟袋撕開即飲。屈臣氏寫外箱約10.1×4.3×16.5公分、淨重300公克。可常溫。",
+    "userExperience": "待確認。代言稿說無腥、荔枝玫瑰。PChome與屈臣氏頁面沒有展開買家留言。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "做一包把膠原以外的紅藜、維生素C、松樹皮毫克寫出來。這款只有6000毫克是硬數字。",
+      "價格可落在一天60到70元，低於目前85元，用標示完整而不是7天有感來分。",
+      "劑型可做無魚的植物膠原或粉包，避開魚與大豆，給不喝魚膠原的人。",
+      "25毫升已經很小。若再做，可維持一口飲，但把甜味劑種類與糖量放上正面，荔枝玫瑰口味的人會在意。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBAXERA900KFE1C/000001_1788921927.jpg",
+      "localPath": "",
+      "caption": "PChome商品圖，娘家美日膠原青春飲。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://cdn.ftvnews.com.tw/manasystem/FileData/News/57deaee4-a546-41c3-9a49-0acf3c0d8275.jpg",
+      "localPath": "",
+      "caption": "民視新聞配圖，品牌提供的上市畫面。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "民視：娘家美日膠原青春飲10月全通路上市",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026930W0573",
+      "publisher": "民視新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026年10月正式上市、9月中屈臣氏搶先、6000毫克、1190與850元、王瞳。"
+    },
+    {
+      "title": "TVBS：王瞳與美日膠原青春飲",
+      "url": "https://news.tvbs.com.tw/life/4030217",
+      "publisher": "TVBS",
+      "channel": "influencer",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-10-01交叉核對10月上市，以及代言與7天實測說法。"
+    },
+    {
+      "title": "PChome商品頁",
+      "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+      "publisher": "PChome",
+      "channel": "ecommerce",
+      "accessed": "2026-12-09",
+      "whatItContributes": "成分全文、850元、25毫升×10包、廠商為民間全民電視。"
+    },
+    {
+      "title": "屈臣氏商品頁",
+      "url": "https://www.watsons.com.tw/%E5%A8%98%E5%AE%B6-%E5%A8%98%E5%AE%B6%E7%BE%8E%E6%97%A5%E8%86%A0%E5%8E%9F%E9%9D%92%E6%98%A5%E9%A3%B210%E5%85%A5/p/BP_330801",
+      "publisher": "屈臣氏",
+      "channel": "ecommerce",
+      "accessed": "2026-12-09",
+      "whatItContributes": "850元、製造商名稱大江生醫、25毫升×10入。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-09",
+    "notes": "從王瞳代言新聞追到民視2026-09-30稿與TVBS、八大2026-10-01稿，三則都寫2026年10月全通路。屈臣氏9月中是搶先，不把9月當成正式上市月。製造商採屈臣氏頁的大江生醫，品牌擁有者採PChome的民間全民電視。IG與Threads有王瞳帳號，本次沒有打開一則明確的產品上市貼文，所以不把帳號首頁當趨勢連結。成分毫克除了6000毫克膠原，其餘標待確認。"
+  }
+}

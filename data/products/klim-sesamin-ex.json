@@ -1,0 +1,304 @@
+{
+  "id": "klim-sesamin-ex",
+  "example": false,
+  "names": {
+    "productZh": "克寧晚安芝麻素EX精萃配方",
+    "productEn": "KLIM Goodnight Sesamin EX",
+    "brand": "克寧 KLIM",
+    "formFactor": "powder",
+    "variant": "10公克×15包"
+  },
+  "vendor": {
+    "brandOwner": "台灣雀巢股份有限公司",
+    "manufacturer": "台灣雀巢股份有限公司",
+    "taiwanImporterOrDistributor": "台灣雀巢股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-03-13",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.nestle.com.tw/zh-TW/media/pressreleases/20260326nestle",
+      "https://www.foodnext.net/news/newsnow/paper/6971154337",
+      "https://money.udn.com/money/story/11800/9400763"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年3月全聯與momo把晚安系列推成一口飲，芝麻素標成比舊款奶粉多22%。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/11800/9400763",
+        "signal": "經濟日報2026-03-25報導即日起於全聯與momo獨家上市，並寫買二送一與SHOT杯。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15421057",
+        "signal": "momo仍有10公克×15入商品頁。搜尋摘要曾出現366元，本次未整頁重載，不把摘要當成交價。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "signal": "全聯全電商頁標價458元，營養標示寫每份芝麻素13.6毫克、色胺酸350毫克。",
+        "observedDate": "2026-12-09"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "price": 458,
+        "currency": "TWD",
+        "packSize": "10公克×15包"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15421057",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "10公克×15包"
+      }
+    ]
+  },
+  "price": {
+    "price": 458,
+    "currency": "TWD",
+    "packSize": "10公克×15包",
+    "servings": 15,
+    "pricePerServing": 30.53,
+    "priceNote": "2026-12-09讀全聯全電商頁，標價458元、本包裝15份、每日1杯。458/15=30.53。momo單盒搜尋摘要曾出現366元，未整頁重載，不採為標價。3月上市稿寫momo買二送一、全聯3月13日買一送一，該檔期價本次未重核。"
+  },
+  "formula": {
+    "fullIngredientList": "全聯頁內容物：脫脂乳粉、全脂乳粉、麥芽糊精、碳酸鈣、芝麻萃取物（微結晶狀α-纖維素、芝麻素）、維生素C、維生素E、菸鹼醯胺、維生素A、維生素D3、維生素K1、維生素B6、維生素B2、本多酸鈣、葉酸、維生素B1、生物素、維生素B12。食品添加物：無。沖泡後每一份量55毫升、本包裝15份。每份：熱量39大卡、蛋白質2公克、脂肪0.8公克、飽和脂肪0.5公克、反式脂肪0公克、碳水化合物6公克、糖3.7公克、鈉25毫克、鈣220毫克、鎂6.9毫克、維生素A 183微克RE、維生素D 2.2微克、維生素E 6毫克α-TE、維生素C 33毫克、維生素B1 0.11毫克、維生素B2 0.24毫克、維生素B6 0.19毫克、維生素B12 0.35微克、葉酸100微克、色胺酸350毫克、芝麻素13.6毫克。菸鹼醯胺、維生素K1、本多酸、生物素的每份毫克數，這張表沒有另列。",
+    "keyIngredients": [
+      {
+        "name": "芝麻素",
+        "brandedIngredient": "",
+        "amountPerServing": "13.6毫克"
+      },
+      {
+        "name": "色胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "350毫克"
+      },
+      {
+        "name": "鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "220毫克"
+      },
+      {
+        "name": "鎂",
+        "brandedIngredient": "",
+        "amountPerServing": "6.9毫克"
+      },
+      {
+        "name": "維生素E",
+        "brandedIngredient": "",
+        "amountPerServing": "6毫克α-TE"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "33毫克"
+      },
+      {
+        "name": "葉酸",
+        "brandedIngredient": "",
+        "amountPerServing": "100微克"
+      }
+    ],
+    "suggestedUsage": "每日1杯。一包加入50毫升、60度以下溫開水，輕輕攪勻。",
+    "allergensOrWarnings": "全聯頁寫本產品含牛奶、芝麻。素食別為非素食。適用族群寫成人。"
+  },
+  "positioning": {
+    "targetAudience": "在意睡眠、又擔心睡前喝太多的成人，稿中也點名上班族、孕期補鈣與淺眠長輩。",
+    "mainSellingPoints": [
+      "一口飲，約50毫升，每份39大卡",
+      "芝麻素每份13.6毫克，品牌說比克寧晚安奶粉的11.1毫克多22%",
+      "同一杯有色胺酸、鎂、鈣與維生素E"
+    ],
+    "marketingAngle": "把助眠補充做成睡前一小杯，主打不怕夜尿、也好帶出門。"
+  },
+  "marketInsight": {
+    "analysis": "2026年3月全聯與momo同步上架，新聞把睡眠講成當下商機，不是舊品回溫。以12月9日全聯458元、15杯計算，一天約30.5元，比大研芝麻素膠囊的每日花費低一截，落在助眠飲的入門價。差異在劑型是奶粉一口飲，芝麻素13.6毫克接近膠囊常見的每日10到15毫克，但鎂只有6.9毫克，不能當成高劑量鎂。機會是通路大、喝法好懂，風險是幫助入睡的句子偏功效，而且舊款晚安奶粉還在，消費者容易以為只是換包裝。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說芝麻素幫助入睡，一口飲含13.6毫克。",
+      "品牌說色胺酸、鎂、高鈣與維生素E幫助調節晝夜節律。",
+      "品牌說睡前一杯不到40大卡，不用擔心夜尿。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "全聯頁的健康食品許可證欄寫「無需」，同頁仍寫幫助入睡、調節晝夜節律。這類睡眠功效句子若沒有核准保健功效，有宣稱風險。本研究沒有另查許可證資料庫。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15421057",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。本次打開的全聯頁沒有星等與留言。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-09"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo、全聯",
+      "url": "https://www.momoshop.com.tw/product/15421057"
+    },
+    "discussionVolume": {
+      "summary": "待確認。2026年3月看到經濟日報、食力、壹蘋轉述上市稿，沒有統計貼文數或銷量。",
+      "source": "Google新聞"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-09"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "江老師",
+        "platform": "品牌新聞稿引述",
+        "url": "https://www.foodnext.net/news/newsnow/paper/6971154337",
+        "followers": "待確認"
+      }
+    ],
+    "promotions": [
+      "上市稿寫momo買二送一，加贈限量SHOT杯。",
+      "上市稿寫全聯2026-03-13買一送一。12月9日全聯頁標價458元，沒有再看到該檔期。"
+    ],
+    "adCreatives": [
+      {
+        "description": "一口飲、39大卡、芝麻素增量22%的新聞稿主視覺。",
+        "url": "https://www.foodnext.net/news/newsnow/paper/6971154337"
+      }
+    ],
+    "keyMessaging": "一口飲，低脂無負擔，好喝好好睡。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "克寧晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "每份芝麻素13.6毫克、色胺酸350毫克、鈣220毫克、鎂6.9毫克",
+        "formFactor": "powder",
+        "price": "TWD 458／15包",
+        "pricePerServing": "TWD 30.53",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "isThisProduct": true
+      },
+      {
+        "name": "好睡眠芝麻素GABA膠囊",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫每日3粒、芝麻素15毫克，90粒為30天份。GABA、色胺酸、鎂的毫克數此頁沒有寫死，待確認。",
+        "formFactor": "capsule",
+        "price": "PChome搜尋頁單盒折後 TWD 1185（建議售價1500）。官網當下打開的是10入組，優惠價8012元。",
+        "pricePerServing": "以PChome 1185元、每日3粒、30天計，約 TWD 39.5",
+        "url": "https://www.daikenshop.com/product.php?code=0000000000449",
+        "isThisProduct": false
+      },
+      {
+        "name": "顧好眠芝麻素膠囊",
+        "brand": "義美生醫",
+        "keyIngredients": "待確認。PChome搜尋結果只寫幫助入睡，沒有展開每粒含量。",
+        "formFactor": "capsule",
+        "price": "PChome搜尋結果折後 TWD 960／90粒（標價1200）",
+        "pricePerServing": "待確認。未看到每日粒數，不能換算。",
+        "url": "https://24h.pchome.com.tw/search/%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉末，沖成約55毫升",
+    "packSize": "10公克×15包",
+    "servings": "15份，每日1份",
+    "flavours": [
+      "奶粉口味，頁面未另寫水果或可可味"
+    ],
+    "variants": [
+      "15包盒",
+      "momo另有45入三盒組"
+    ],
+    "packagingNotes": "小包粉末，品牌稱一口飲，可配SHOT杯。原產地欄寫台灣。",
+    "userExperience": "待確認。全聯頁沒有買家留言。口感與是否好沖，本次沒有看到評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若做助眠粉，把芝麻素、色胺酸、鎂的每份毫克寫在正面。這款鎂只有6.9毫克，正面卻把鎂和芝麻素並列，容易被比較。",
+      "劑型可做成無乳的一口飲或咀嚼錠，避開牛奶與芝麻過敏原，和這款奶粉切開。",
+      "價格帶可對準一天30元上下，但不要用幫助入睡當主標題，改講營養素含量與睡前容量。",
+      "舊款晚安奶粉還在賣。新品要在包裝上寫清和11.1毫克舊款的差別，避免被看成換包裝。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/T00433797/47bcf2aa69bf439cb229ec8d0cc7ae51.jpg",
+      "localPath": "",
+      "caption": "全聯全電商商品圖，克寧晚安芝麻素EX。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "雀巢克寧全新推出晚安芝麻素EX",
+      "url": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20260326nestle",
+      "publisher": "台灣雀巢",
+      "channel": "brand_pr",
+      "accessed": "2026-12-09",
+      "whatItContributes": "上市主張、一口飲、芝麻素13.6毫克比舊款11.1毫克多22%、全聯3月13日檔期。此頁回403，內容依搜尋引擎擷取的新聞稿原文。"
+    },
+    {
+      "title": "食力轉載雀巢晚安芝麻素EX上市稿",
+      "url": "https://www.foodnext.net/news/newsnow/paper/6971154337",
+      "publisher": "食力",
+      "channel": "launch_news",
+      "accessed": "2026-12-09",
+      "whatItContributes": "交叉核對2026-03-13全聯檔期與13.6毫克、39大卡。頁面註明內容提供台灣雀巢，日期2026-03-25。"
+    },
+    {
+      "title": "經濟日報：克寧晚安芝麻素EX上市",
+      "url": "https://money.udn.com/money/story/11800/9400763",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-03-25另一次報導，寫即日起全聯與momo上市。"
+    },
+    {
+      "title": "全聯全電商商品頁",
+      "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+      "publisher": "全聯",
+      "channel": "ecommerce",
+      "accessed": "2026-12-09",
+      "whatItContributes": "配方全文、每份營養標示、458元、過敏原、製造廠商欄為台灣雀巢。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-09",
+    "notes": "從雀巢2026-03-26新聞稿搜到，再用食力2026-03-25與經濟日報2026-03-25對到同一個3月上市。全聯買一送一日期兩則都寫2026-03-13，所以上市日採3月13日。這是晚安系列新SKU，芝麻素從舊款奶粉的11.1毫克改為13.6毫克，並改成50毫升一口飲，不是同一盒換口味。舊款最早上市日沒有在這次查完，所以不標成改版。製造廠欄全聯寫台灣雀巢，實際工廠名稱沒有另列。IG、抖音、蝦皮、露天沒有找到可核對的上市貼文。"
+  }
+}

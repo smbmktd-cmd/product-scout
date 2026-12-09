@@ -1,0 +1,293 @@
+{
+  "id": "quaker-clear-whey",
+  "example": false,
+  "names": {
+    "productZh": "桂格飲料系分離乳清蛋白",
+    "productEn": "Quaker Clear Whey Protein",
+    "brand": "桂格",
+    "formFactor": "powder",
+    "variant": "5包／盒，琥珀紅萱、美式咖啡、蜂蜜檸檬、芒果優格"
+  },
+  "vendor": {
+    "brandOwner": "佳格食品股份有限公司",
+    "manufacturer": "未知",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-05-07",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.sfworldwide.com/news-corporate-page433",
+      "https://n.yam.com/Article/20260508781836",
+      "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年5月佳格把分離乳清做成透明飲料粉，用低熱量與零乳糖打運動補給。",
+    "trendSignals": [
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+        "signal": "2026-12-09頁面售價249元、劃線價479元，4.6分、47則評價。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "google",
+        "url": "https://n.yam.com/Article/20260508781836",
+        "signal": "蕃新聞2026-05-08報導三款機能蛋白即日起開賣，乳清每份15公克蛋白、不到120大卡。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/blog/health/121020/",
+        "signal": "momo開箱文提到嚐鮮價199元與美式咖啡口味，文內寫約7個月前。",
+        "observedDate": "2026-12-09"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+        "price": 249,
+        "currency": "TWD",
+        "packSize": "5包／盒"
+      },
+      {
+        "platform": "佳格健康GO",
+        "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404",
+        "price": 259,
+        "currency": "TWD",
+        "packSize": "芒果優格5包"
+      }
+    ]
+  },
+  "price": {
+    "price": 249,
+    "currency": "TWD",
+    "packSize": "5包／盒",
+    "servings": 5,
+    "pricePerServing": 49.8,
+    "priceNote": "2026-12-09 PChome口味任選盒售價249元、劃線價479元，5包即5份，249/5=49.8。佳格健康GO芒果優格頁是259元、劃線479元，標示售完。5月新聞稿的199元嚐鮮價已過，不當現價。Amino L40是日本味之素原料，成品頁寫原產地台灣。"
+  },
+  "formula": {
+    "fullIngredientList": "PChome依口味分開列出。琥珀紅萱：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、蔗糖、紅茶粉、香料、綜合胺基酸（L-白胺酸、鹽酸L-二胺基己酸、L-α胺基異戊酸、L-異白胺酸、L-羥丁胺酸、L-苯丙胺酸、L-蛋胺酸、鹽酸L-組織胺酸、L-色胺酸）、支鏈胺基酸（L-白胺酸、L-異白胺酸、L-α胺基異戊酸）。美式咖啡：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、咖啡粉、香料、綜合胺基酸（同上）、支鏈胺基酸（同上）。蜂蜜檸檬與芒果優格：即溶分離乳清蛋白粉（分離乳清蛋白、葵花卵磷脂）、蔗糖、香料、檸檬酸、檸檬酸鈉、β-胡蘿蔔素、綜合胺基酸（同上）、支鏈胺基酸（同上）。包裝重量：琥珀紅萱22.2公克、美式咖啡18.1公克、蜂蜜檸檬27.6公克、芒果優格28.8公克。賣點寫每份15公克蛋白質、4000毫克BCAA。健康GO芒果頁寫每份不到110大卡。各胺基酸單獨毫克數未列。",
+    "keyIngredients": [
+      {
+        "name": "分離乳清蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "蛋白質15公克"
+      },
+      {
+        "name": "支鏈胺基酸",
+        "brandedIngredient": "",
+        "amountPerServing": "4000毫克"
+      },
+      {
+        "name": "綜合胺基酸",
+        "brandedIngredient": "Amino L40（新聞稿用語，成分表寫綜合胺基酸）",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "熱量",
+        "brandedIngredient": "",
+        "amountPerServing": "健康GO寫不到110大卡；5月稿寫不到120大卡"
+      }
+    ],
+    "suggestedUsage": "商品頁沒有寫每日上限。以一份為一包沖泡。蛋白質需求新聞稿寫依體重每天約每公斤1.1到1.8公克，並提醒和正餐一起算。",
+    "allergensOrWarnings": "PChome葷素欄為蛋奶素。含乳蛋白。0乳糖是品牌說法。咖啡口味含咖啡因與否，成分表只寫咖啡粉，毫克數待確認。"
+  },
+  "positioning": {
+    "targetAudience": "喝膩濃稠乳清、又想控制熱量的運動與日常補給者。",
+    "mainSellingPoints": [
+      "透明分離乳清，主打像飲料",
+      "每份15公克蛋白、4000毫克BCAA",
+      "0乳糖、0脂肪、無代糖，四種口味"
+    ],
+    "marketingAngle": "乳清不要喝成奶昔，要喝成一杯飲料。"
+  },
+  "marketInsight": {
+    "analysis": "2026年5月隨味之素合作一起發表，12月PChome還有47則評價，代表不是只發新聞。249元5包、一杯約50元，比5月199元嚐鮮價高，仍是小盒試喝價，不是一公斤罐。差異是透明口感與四種飲料味，蛋白只有15公克，低於許多一匙25到30公克的乳清。機會是手搖飲替代，風險是0脂肪、幫助肌肉生長的句子，以及咖啡口味的咖啡因沒有標毫克。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說蛋白質幫助肌肉生長，每份15公克。",
+      "品牌說0乳糖、0脂肪、無代糖，熱量不到110到120大卡。",
+      "品牌說Amino L40小分子較好吸收。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "幫助肌肉生長若寫成運動表現保證，有宣稱風險。0乳糖、0脂肪應以營養標示為準，本次看到的是賣點句，不是完整營養表。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+        "rating": "4.6",
+        "ratingCount": "47"
+      }
+    ],
+    "commonPraise": [
+      "頁面看得到一則2026-04-13留言寫全新口味、新奇好喝。五星占79%。"
+    ],
+    "commonComplaints": [
+      "一星占4%、二星占2%，留言內文沒有展開，具體抱怨待確認。"
+    ],
+    "observedDate": "2026-12-09"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+    },
+    "discussionVolume": {
+      "summary": "PChome 47則評價。其他社群則數待確認。",
+      "source": "PChome商品頁"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-09"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "momo開箱文作者（頁面署名）",
+        "platform": "momo部落格",
+        "url": "https://www.momoshop.com.tw/blog/health/121020/",
+        "followers": "待確認"
+      }
+    ],
+    "promotions": [
+      "2026-05-07新聞稿寫momo、屈臣氏嚐鮮價199元至5月底。",
+      "2026-12-09 PChome售價249元，健康GO芒果款259元且售完。"
+    ],
+    "adCreatives": [
+      {
+        "description": "透明水杯裝的分離乳清，四種飲料風味。",
+        "url": "https://www.sfworldwide.com/news-corporate-page433"
+      }
+    ],
+    "keyMessaging": "像飲料的乳清。15公克蛋白，不到120大卡。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "桂格飲料系分離乳清蛋白",
+        "brand": "桂格",
+        "keyIngredients": "每份蛋白質15公克、BCAA 4000毫克、分離乳清。Amino L40單獨重量待確認",
+        "formFactor": "powder",
+        "price": "TWD 249／5包",
+        "pricePerServing": "TWD 49.8",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+        "isThisProduct": true
+      },
+      {
+        "name": "福樂PRO+雙效蛋白飲",
+        "brand": "福樂",
+        "keyIngredients": "新聞稿寫每瓶21公克蛋白質，濃縮乳清加牛奶蛋白，並加Amino L40。完整成分表待確認。",
+        "formFactor": "drink",
+        "price": "2026-05-07新聞稿寫Costco 250毫升×24瓶 TWD 865",
+        "pricePerServing": "865/24約 TWD 36.04。現價未於12月9日重核。",
+        "url": "https://www.sfworldwide.com/news-corporate-page433",
+        "isThisProduct": false
+      },
+      {
+        "name": "桂格純植蛋白奶",
+        "brand": "桂格",
+        "keyIngredients": "新聞稿寫一瓶15公克蛋白質，大豆、燕麥、豌豆，並加Amino L40。完整成分表待確認。",
+        "formFactor": "drink",
+        "price": "待確認。2026-05稿寫375毫升全家兩件55元至5月26日，檔期已過。",
+        "pricePerServing": "待確認",
+        "url": "https://www.sfworldwide.com/news-corporate-page433",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "即溶粉末",
+    "packSize": "5包／盒，單包約18到29公克，依口味不同",
+    "servings": "5份",
+    "flavours": [
+      "琥珀紅萱",
+      "美式咖啡",
+      "蜂蜜檸檬",
+      "芒果優格"
+    ],
+    "variants": [
+      "口味任選盒",
+      "單口味芒果優格"
+    ],
+    "packagingNotes": "小包粉末，主打加水變透明飲料。原產地台灣。保存期限PChome寫540日。",
+    "userExperience": "PChome 4.6分、47則。看得到的留言是新奇好喝。是否結塊、甜度，留言沒展開，待確認。momo開箱文說美式咖啡可以冰飲，那是單篇心得。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若做透明乳清，把每包蛋白質維持15公克可以對準飲料價，但正面要同時寫BCAA是含在蛋白裡還是另外添加。這款兩欄都有白胺酸，容易被問雙重計算。",
+      "咖啡口味應標咖啡因毫克。這款成分只寫咖啡粉。",
+      "一天50元的5包盒適合試喝。若做回購，可出15到20包，把單份拉到40元以下，仍避開一公斤罐的健身通路線。",
+      "0乳糖若要當賣點，營養標示要有乳糖一欄。目前賣點寫了，完整營養表這次沒看到。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBBZ01A900JSHNM/000001_1785731085.jpg",
+      "localPath": "",
+      "caption": "PChome商品圖，桂格飲料系分離乳清蛋白。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://img.shoplineapp.com/media/image_clips/69afebe8ed5c218fa70fca88/original.jpg?1773136872=&owner_id=674d3432e25991007dcb31cc",
+      "localPath": "",
+      "caption": "佳格健康GO芒果優格商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "佳格與味之素：三款機能蛋白",
+      "url": "https://www.sfworldwide.com/news-corporate-page433",
+      "publisher": "佳格食品",
+      "channel": "brand_pr",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-05-07即日起、15公克蛋白、不到120大卡、199元嚐鮮價、Costco福樂組合價。"
+    },
+    {
+      "title": "蕃新聞：佳格機能蛋白",
+      "url": "https://n.yam.com/Article/20260508781836",
+      "publisher": "蕃新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-05-08交叉核對即日起開賣與15公克蛋白。"
+    },
+    {
+      "title": "PChome商品頁",
+      "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+      "publisher": "PChome",
+      "channel": "ecommerce",
+      "accessed": "2026-12-09",
+      "whatItContributes": "四口味成分全文、249元、4.6分47則、原產地與廠商佳格。"
+    },
+    {
+      "title": "佳格健康GO芒果優格",
+      "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404",
+      "publisher": "佳格健康GO",
+      "channel": "brand_site",
+      "accessed": "2026-12-09",
+      "whatItContributes": "259元售完、每份不到110大卡、4000毫克BCAA、負責廠商佳格。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-09",
+    "notes": "先在PChome與momo開箱看到在售商品，再對回佳格2026-05-07新聞稿與蕃新聞2026-05-08，兩則都寫即日起。壹蘋2026-05-19是同一波後續報導。PChome有一則評價時間2026-04-13，早於新聞稿，可能是稿前鋪貨，不另寫一個上市日，註記在此。製造欄是國內負責廠商佳格，工廠名稱未另載，填未知。外部乳清罐的現價這次沒有逐頁核，競品表用同一篇新聞裡的福樂與純植蛋白奶，並把現價不明的標成待確認。PChome評價日期與5月新聞稿的先後，已在本註記說明。"
+  }
+}
