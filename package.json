@@ -1,0 +1,14 @@
+{
+  "name": "product-scout",
+  "private": true,
+  "description": "台灣保健產品新品偵察與匿名投票",
+  "scripts": {
+    "build": "node scripts/build-catalog.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
