@@ -1,0 +1,175 @@
+{
+  "productRequired": [
+    "id",
+    "names.productZh",
+    "names.productEn",
+    "names.brand",
+    "names.formFactor",
+    "vendor.brandOwner",
+    "vendor.manufacturer",
+    "vendor.taiwanImporterOrDistributor",
+    "launch.launchDateBasis",
+    "launch.recencyStatus",
+    "trend.whyTrending",
+    "market.originCountry",
+    "market.availableInTaiwan",
+    "price.currency",
+    "price.packSize",
+    "formula.fullIngredientList",
+    "formula.suggestedUsage",
+    "formula.allergensOrWarnings",
+    "evidence.patent.status",
+    "evidence.patent.note",
+    "evidence.literature.status",
+    "evidence.literature.note",
+    "evidence.evidenceScope",
+    "tfda.evidenceNotes",
+    "tfda.lookupDate",
+    "tfda.lookupToolUrl",
+    "tfda.officialCrosscheck.ingredientPlatformUrl",
+    "tfda.officialCrosscheck.additiveListUrl",
+    "tfda.officialCrosscheck.notes",
+    "discovery.channel",
+    "discovery.scoutDate",
+    "discovery.notes"
+  ],
+  "realOnlyRequired": [
+    "launch.launchDate",
+    "positioning.targetAudience",
+    "positioning.marketingAngle",
+    "marketInsight.analysis"
+  ],
+  "enums": {
+    "discovery.channel": ["social", "ecommerce", "influencer", "news", "brand_pr"],
+    "source.channel": [
+      "brand_pr",
+      "launch_news",
+      "social",
+      "ecommerce",
+      "influencer",
+      "trade_show",
+      "industry_report",
+      "brand_site",
+      "buyer_review"
+    ],
+    "formFactor": ["capsule", "tablet", "powder", "gummy", "liquid", "drink", "other"],
+    "launch.launchDateBasis": [
+      "brand_pr",
+      "official_site",
+      "retailer_listing",
+      "social_post",
+      "trade_show_debut",
+      "news_report"
+    ],
+    "launch.recencyStatus": ["verified", "unverified"],
+    "trend.platform": [
+      "instagram",
+      "facebook",
+      "x",
+      "threads",
+      "douyin",
+      "tiktok",
+      "shopee",
+      "momo",
+      "ruten",
+      "pchome",
+      "influencer",
+      "youtube",
+      "google",
+      "other"
+    ],
+    "market.availableInTaiwan": ["yes", "no", "unknown"],
+    "patent.status": ["yes", "no", "unknown"],
+    "literature.status": ["yes", "no", "unknown"],
+    "evidenceLevels": ["in_vitro", "cell", "animal", "clinical"],
+    "evidence.evidenceScope": ["product", "ingredient"],
+    "tfda.usable": [
+      "listed_food_ingredient",
+      "unconfirmed_not_for_food_use",
+      "listed_food_additive",
+      "not_found",
+      "lookup_blocked",
+      "needs_review",
+      "example_only"
+    ],
+    "tfda.queryTab": ["ingredient", "additive", "history"],
+    "image.source": ["brand_site", "ecommerce", "social", "buyer_review", "other"]
+  },
+  "labels": {
+    "discovery.channel": {
+      "social": "社群",
+      "ecommerce": "電商",
+      "influencer": "網紅",
+      "news": "新聞",
+      "brand_pr": "品牌新聞稿"
+    },
+    "source.channel": {
+      "brand_pr": "品牌新聞稿",
+      "launch_news": "上市新聞",
+      "social": "社群",
+      "ecommerce": "電商",
+      "influencer": "網紅",
+      "trade_show": "展覽",
+      "industry_report": "產業報導",
+      "brand_site": "品牌官網",
+      "buyer_review": "買家秀"
+    },
+    "formFactor": {
+      "capsule": "膠囊",
+      "tablet": "錠劑",
+      "powder": "粉狀",
+      "gummy": "軟糖",
+      "liquid": "液劑",
+      "drink": "飲品",
+      "other": "其他"
+    },
+    "launch.launchDateBasis": {
+      "brand_pr": "品牌新聞稿",
+      "official_site": "官方網站",
+      "retailer_listing": "通路上架",
+      "social_post": "社群貼文",
+      "trade_show_debut": "展場首發",
+      "news_report": "新聞報導"
+    },
+    "launch.recencyStatus": {
+      "verified": "已核對",
+      "unverified": "尚未核對"
+    },
+    "market.availableInTaiwan": {
+      "yes": "台灣買得到",
+      "no": "台灣未見販售",
+      "unknown": "台灣是否有售未確認"
+    },
+    "tfda.usable": {
+      "listed_food_ingredient": "原料平臺有列（仍須看部位、限量與警語）",
+      "unconfirmed_not_for_food_use": "未確認安全性，尚不得作為食品原料",
+      "listed_food_additive": "食品添加物規格有列（須符合使用範圍與限量）",
+      "not_found": "原料與添加物查詢都未見該筆",
+      "lookup_blocked": "查詢工具或官方頁無法開啟，尚未查完",
+      "needs_review": "多筆近似或原料／添加物都命中，待覆核",
+      "example_only": "範例檔，沒有查核結論"
+    },
+    "image.source": {
+      "brand_site": "品牌官網",
+      "ecommerce": "電商",
+      "social": "社群",
+      "buyer_review": "買家秀",
+      "other": "其他"
+    },
+    "tri": {
+      "yes": "有",
+      "no": "無",
+      "unknown": "未知"
+    },
+    "evidenceLevels": {
+      "in_vitro": "體外",
+      "cell": "細胞",
+      "animal": "動物",
+      "clinical": "臨床"
+    },
+    "evidence.evidenceScope": {
+      "product": "成品",
+      "ingredient": "成分"
+    }
+  }
+}

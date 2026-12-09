@@ -1,0 +1,29 @@
+name: 當日產品名單
+description: 提議某一天要放上投票頁的保健產品。不要寫同事姓名或聯絡方式。
+title: "日報："
+body:
+  - type: input
+    id: date
+    attributes:
+      label: 日期
+      placeholder: "2026-12-10"
+    validations:
+      required: true
+  - type: textarea
+    id: picks
+    attributes:
+      label: 五筆產品
+      description: 每行一筆，註明主管道是社群、電商、網紅、新聞或品牌新聞稿。正式資料仍以 data/ 裡的 JSON 為準。
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 送出前
+      options:
+        - label: 每筆都有兩個以上來源，而且不是超過 3 年的長青品
+          required: true
+        - label: 已留下上市日依據、TFDA 查詢日與結果，沒有把查不到寫成核准
+          required: true
+        - label: 內文沒有姓名、電話、帳號或信箱
+          required: true

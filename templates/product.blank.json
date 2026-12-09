@@ -1,0 +1,182 @@
+{
+  "id": "",
+  "example": false,
+  "names": {
+    "productZh": "",
+    "productEn": "",
+    "brand": "",
+    "formFactor": "other",
+    "variant": ""
+  },
+  "vendor": {
+    "brandOwner": "",
+    "manufacturer": "未知",
+    "taiwanImporterOrDistributor": "待確認"
+  },
+  "launch": {
+    "launchDate": "",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [],
+    "recencyStatus": "unverified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "",
+    "trendSignals": [
+      {
+        "platform": "instagram",
+        "url": "",
+        "signal": "",
+        "observedDate": ""
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "",
+    "availableInTaiwan": "unknown",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "",
+        "url": "",
+        "price": null,
+        "currency": "TWD",
+        "packSize": ""
+      }
+    ]
+  },
+  "price": {
+    "price": null,
+    "currency": "TWD",
+    "packSize": "",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": ""
+  },
+  "formula": {
+    "fullIngredientList": "",
+    "keyIngredients": [
+      {
+        "name": "",
+        "brandedIngredient": "",
+        "amountPerServing": ""
+      }
+    ],
+    "suggestedUsage": "",
+    "allergensOrWarnings": ""
+  },
+  "positioning": {
+    "targetAudience": "",
+    "mainSellingPoints": [],
+    "marketingAngle": ""
+  },
+  "marketInsight": {
+    "analysis": "",
+    "similarProductsInTaiwan": [
+      {
+        "name": "",
+        "brand": "",
+        "price": "",
+        "url": ""
+      }
+    ]
+  },
+  "claims": {
+    "claimedBenefits": [],
+    "certifications": [],
+    "claimRiskNote": ""
+  },
+  "evidence": {
+    "patent": {
+      "status": "unknown",
+      "refs": [],
+      "note": ""
+    },
+    "literature": {
+      "status": "unknown",
+      "refs": [],
+      "note": ""
+    },
+    "evidenceLevels": [],
+    "evidenceScope": "product"
+  },
+  "tfda": {
+    "lookupDate": "",
+    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
+    "evidenceNotes": "",
+    "officialCrosscheck": {
+      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
+      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
+      "done": false,
+      "notes": ""
+    },
+    "ingredients": [
+      {
+        "name": "",
+        "usable": "lookup_blocked",
+        "queries": [
+          {
+            "tab": "ingredient",
+            "keyword": "",
+            "category": "",
+            "resultCount": null,
+            "matchedName": "",
+            "restrictionNote": "",
+            "unconfirmedSafety": false,
+            "note": ""
+          },
+          {
+            "tab": "additive",
+            "keyword": "",
+            "category": "",
+            "resultCount": null,
+            "matchedName": "",
+            "restrictionNote": "",
+            "unconfirmedSafety": false,
+            "note": ""
+          }
+        ]
+      }
+    ]
+  },
+  "images": [
+    {
+      "url": "",
+      "localPath": "",
+      "caption": "",
+      "source": "buyer_review",
+      "labelImage": false
+    },
+    {
+      "url": "",
+      "localPath": "",
+      "caption": "",
+      "source": "buyer_review",
+      "labelImage": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "channel": "brand_pr",
+      "accessed": "",
+      "whatItContributes": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "channel": "buyer_review",
+      "accessed": "",
+      "whatItContributes": ""
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "",
+    "notes": ""
+  }
+}
