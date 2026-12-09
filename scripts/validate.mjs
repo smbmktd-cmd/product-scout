@@ -109,7 +109,87 @@ const productForbidden = new Set(["email", "phone", "scoutname", "authoremail", 
 const voteForbidden = new Set(["name", "email", "account", "user", "username", "login", "ip", "phone", "author", "scoutname"]);
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const exampleHosts = new Set(["example.com", "www.example.com"]);
-const listedUsable = new Set(["listed_food_ingredient", "listed_food_additive", "unconfirmed_not_for_food_use"]);
+function looseDate(value) {
+  if (value === "待確認" || value === "unknown" || value === "未知") return true;
+  return isDate(value);
+}
+
+function looseUrl(value) {
+  if (value == null || value === "" || value === "待確認" || value === "unknown") return true;
+  return /^https?:\/\//.test(value);
+}
+
+function checkAnalysis(data, bad) {
+  const real = data.example === false;
+  const need = (obj, label) => {
+    if (real && (obj == null || typeof obj !== "object" || Array.isArray(obj))) bad("正式產品缺少 " + label);
+    return obj && typeof obj === "object" && !Array.isArray(obj);
+  };
+  if (need(data.reviews, "reviews")) {
+    const reviews = data.reviews;
+    if (!Array.isArray(reviews.platforms)) bad("口碑平台需為陣列");
+    for (const item of reviews.platforms || []) {
+      if (!item.platform) bad("口碑平台要填平台");
+      if (!looseUrl(item.url)) bad("口碑網址需為 http(s) 或待確認");
+      if (!("rating" in item) || !("ratingCount" in item)) bad("口碑要有分數與則數，查不到寫待確認");
+    }
+    if (!Array.isArray(reviews.commonPraise) || !Array.isArray(reviews.commonComplaints)) bad("口碑的稱讚與抱怨需為陣列");
+    if (!looseDate(reviews.observedDate)) bad("口碑觀察日不正確");
+  }
+  if (need(data.popularity, "popularity")) {
+    const pop = data.popularity;
+    const sold = pop.soldCount || {};
+    if (!("count" in sold)) bad("銷量查不到要寫待確認");
+    if (!looseUrl(sold.url)) bad("銷量網址需為 http(s) 或待確認");
+    if (!pop.discussionVolume || !("summary" in pop.discussionVolume)) bad("討論量查不到要寫待確認");
+    if (!Array.isArray(pop.rankings)) bad("排行需為陣列");
+    for (const row of pop.rankings || []) {
+      if (!looseUrl(row.url)) bad("排行網址需為 http(s) 或待確認");
+    }
+    if (!looseDate(pop.observedDate)) bad("熱度觀察日不正確");
+  }
+  if (need(data.marketing, "marketing")) {
+    const marketing = data.marketing;
+    if (!Array.isArray(marketing.influencerCollabs) || !Array.isArray(marketing.promotions) || !Array.isArray(marketing.adCreatives)) {
+      bad("行銷手法的陣列不完整");
+    }
+    if (typeof marketing.keyMessaging !== "string" || !marketing.keyMessaging) bad("要有主要溝通句子，查不到寫待確認");
+    for (const item of marketing.influencerCollabs || []) {
+      if (!looseUrl(item.url)) bad("網紅連結需為 http(s) 或待確認");
+    }
+    for (const item of marketing.adCreatives || []) {
+      if (!looseUrl(item.url)) bad("廣告素材網址需為 http(s) 或待確認");
+    }
+  }
+  if (need(data.competitorTable, "competitorTable")) {
+    const rows = data.competitorTable.rows;
+    if (!Array.isArray(rows) || rows.length < 1) bad("競品對照至少要有本品一列");
+    else {
+      let others = 0;
+      let self = 0;
+      for (const row of rows) {
+        if (!row.name || !row.brand) bad("競品列要有名稱與品牌");
+        if (!looseUrl(row.url)) bad("競品網址需為 http(s) 或待確認");
+        if (row.isThisProduct === true) self += 1;
+        else others += 1;
+      }
+      if (self !== 1) bad("競品對照要有一列標成本品");
+      if (real && others < 2) bad("正式產品的競品對照除了本品至少再列 2 列");
+    }
+  }
+  if (need(data.packaging, "packaging")) {
+    for (const key of ["formFactor", "packSize", "servings", "packagingNotes", "userExperience"]) {
+      if (data.packaging[key] == null || data.packaging[key] === "") bad("包裝欄 " + key + " 查不到要寫待確認");
+    }
+    if (!Array.isArray(data.packaging.flavours) || !Array.isArray(data.packaging.variants)) bad("口味與規格需為陣列");
+  }
+  if (need(data.devSuggestion, "devSuggestion")) {
+    const suggestions = data.devSuggestion.suggestions;
+    if (!Array.isArray(suggestions) || suggestions.length < 2 || suggestions.length > 4) bad("開發建議要 2 到 4 條");
+    else if (suggestions.some((item) => typeof item !== "string" || !item.trim())) bad("開發建議不能留白");
+  }
+}
+
 
 function evaluateProduct(data, file, ctx) {
   const where = "data/products/" + file;
@@ -120,8 +200,10 @@ function evaluateProduct(data, file, ctx) {
     bad("不是物件");
     return found;
   }
+  const removedKeys = new Set(["tfda", "literature", "evidence", "evidencelevels", "evidencescope"]);
   walkKeys(data, (key) => {
     if (productForbidden.has(key.toLowerCase())) bad("含有不該出現的欄位 " + key);
+    if (removedKeys.has(key.toLowerCase())) bad("已移除欄位 " + key);
   });
   for (const dotted of schema.productRequired) {
     const value = getPath(data, dotted);
@@ -162,7 +244,6 @@ function evaluateProduct(data, file, ctx) {
     if (!Array.isArray(data.positioning?.mainSellingPoints) || data.positioning.mainSellingPoints.length < 1) {
       bad("正式產品至少要有一條主打賣點");
     }
-    if (!Array.isArray(data.marketInsight?.similarProductsInTaiwan)) bad("正式產品要有 similarProductsInTaiwan 陣列");
     if (data.market?.availableInTaiwan === "yes" && typeof data.price?.price !== "number") {
       bad("台灣買得到時要填數字標價");
     }
@@ -213,28 +294,13 @@ function evaluateProduct(data, file, ctx) {
   }
   if (!schema.enums["discovery.channel"].includes(data.discovery?.channel)) bad("的偵察管道不在清單內");
   if (!isDate(data.discovery?.scoutDate)) bad("的 scoutDate 不是有效日期");
-  const evidence = data.evidence || {};
-  if (!schema.enums["patent.status"].includes(evidence.patent?.status)) bad("的專利狀態不正確");
-  if (!schema.enums["literature.status"].includes(evidence.literature?.status)) bad("的文獻狀態不正確");
-  if (evidence.patent?.status === "yes" && (!Array.isArray(evidence.patent.refs) || evidence.patent.refs.length < 1)) {
-    bad("標成有專利時要附出處");
+  if (data.patent != null) {
+    if (!schema.enums["patent.status"].includes(data.patent.status)) bad("的專利狀態不正確");
+    if (!Array.isArray(data.patent.refs)) bad("的專利出處需為陣列");
+    if (typeof data.patent.note !== "string") bad("的專利註記需為字串");
+    if (data.patent.status === "yes" && data.patent.refs.length < 1) bad("標成有專利時要附出處");
   }
-  if (evidence.literature?.status === "yes" && (!Array.isArray(evidence.literature.refs) || evidence.literature.refs.length < 1)) {
-    bad("標成有文獻時要附出處");
-  }
-  if (!Array.isArray(evidence.evidenceLevels)) bad("的證據等級需為陣列");
-  else {
-    const seen = new Set();
-    for (const level of evidence.evidenceLevels) {
-      if (!schema.enums.evidenceLevels.includes(level)) bad("的證據等級不在清單內：" + level);
-      if (seen.has(level)) bad("的證據等級重複");
-      seen.add(level);
-    }
-    if (evidence.evidenceLevels.includes("clinical") && evidence.literature?.status !== "yes") {
-      bad("標了臨床證據時，文獻狀態要是 yes 並附出處");
-    }
-  }
-  if (!schema.enums["evidence.evidenceScope"].includes(evidence.evidenceScope)) bad("的證據範圍不在清單內");
+  checkAnalysis(data, bad);
   if (!Array.isArray(data.claims?.claimedBenefits) || data.claims.claimedBenefits.length < 1) bad("至少要有一則宣稱");
   if (!Array.isArray(data.claims?.certifications)) bad("的認證需為陣列");
   if (typeof data.claims?.claimRiskNote !== "string") bad("的宣稱風險註記需為字串");
@@ -261,46 +327,6 @@ function evaluateProduct(data, file, ctx) {
       if (image.localPath && !fs.existsSync(path.join(root, "docs", image.localPath))) {
         bad("找不到本地圖片 " + image.localPath);
       }
-    }
-  }
-  const tfda = data.tfda || {};
-  const noteCount = sentences(tfda.evidenceNotes).length;
-  if (noteCount < 2 || noteCount > 4) bad("TFDA 證據註記要 2 到 4 句，目前 " + noteCount + " 句");
-  if (!isDate(tfda.lookupDate)) bad("的 lookupDate 不是有效日期");
-  if (!String(tfda.lookupToolUrl || "").startsWith("https://yoyosu890524-byte.github.io/tfda-lookup")) {
-    bad("的查詢工具網址應指向 TFDA 查詢助手");
-  }
-  const cross = tfda.officialCrosscheck || {};
-  if (cross.ingredientPlatformUrl !== "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160") {
-    bad("的原料官方頁網址被改掉了");
-  }
-  if (cross.additiveListUrl !== "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521") {
-    bad("的添加物官方頁網址被改掉了");
-  }
-  if (typeof cross.done !== "boolean") bad("的 officialCrosscheck.done 需為布林值");
-  if (!Array.isArray(tfda.ingredients) || tfda.ingredients.length < 1) bad("至少要有一筆成分查詢");
-  else {
-    const lookedUp = new Set(tfda.ingredients.map((item) => item && item.name));
-    for (const item of data.formula?.keyIngredients || []) {
-      if (item?.name && !lookedUp.has(item.name)) bad("關鍵成分沒有對應的 TFDA 查詢：" + item.name);
-    }
-    for (const item of tfda.ingredients) {
-      if (!schema.enums["tfda.usable"].includes(item.usable)) bad("的 TFDA 狀態不在清單內");
-      if (data.example === true && item.usable !== "example_only") bad("是範例，TFDA 狀態必須是 example_only");
-      if (data.example === false && item.usable === "example_only") bad("正式產品不能使用 example_only");
-      if (listedUsable.has(item.usable) && cross.done !== true) bad("已做成列名或未確認的結論時，官方頁交叉核對要標完成");
-      const tabs = new Set();
-      if (!Array.isArray(item.queries) || item.queries.length < 1) bad("每個成分至少要有一筆查詢紀錄");
-      else {
-        for (const query of item.queries) {
-          tabs.add(query.tab);
-          if (!schema.enums["tfda.queryTab"].includes(query.tab)) bad("的查詢分頁不正確");
-          if (typeof query.keyword !== "string") bad("的查詢關鍵字需為文字");
-          if (!(query.resultCount === null || Number.isInteger(query.resultCount))) bad("的筆數需為整數或 null");
-          if (typeof query.unconfirmedSafety !== "boolean") bad("的 unconfirmedSafety 需為布林值");
-        }
-      }
-      if (!tabs.has("ingredient") || !tabs.has("additive")) bad("每個成分的原料與添加物分頁都要留下查詢");
     }
   }
   if (data.example === true) {
@@ -387,17 +413,17 @@ function checkVoteFiles() {
 function checkDocs() {
   const readme = fs.readFileSync(path.join(root, "README.md"), "utf8");
   for (const needle of [
-    "yoyosu890524-byte.github.io/tfda-lookup",
     "GitHub Pages",
     "Deploy from a branch",
     "/docs",
     "贊成",
-    "docs/"
+    "docs/",
+    "還沒有日報"
   ]) {
     if (!readme.includes(needle)) fail("README.md 缺少說明：" + needle);
   }
   const dossier = fs.readFileSync(path.join(root, "templates", "product-dossier.md"), "utf8");
-  for (const needle of ["TFDA", "專利", "文獻", "來源", "虛構", "配方", "價格", "買家秀", "buyer_review", "labelImage", "3 年", "待確認", "抖音", "蝦皮"]) {
+  for (const needle of ["專利", "來源", "虛構", "配方", "價格", "買家秀", "buyer_review", "labelImage", "3 年", "待確認", "抖音", "蝦皮", "消費者口碑", "熱度數據", "行銷手法", "競品對照", "開發建議"]) {
     if (!dossier.includes(needle)) fail("卷宗範本缺少：" + needle);
   }
   const schemaMd = fs.readFileSync(path.join(root, "data", "SCHEMA.md"), "utf8");
@@ -426,8 +452,14 @@ function checkDocs() {
   if (!app.includes("VoteModel.myVotes") || !app.includes("normalizeStored") || !app.includes("names.productZh") || !app.includes("names.brand")) {
     fail("我的投票紀錄應讀本機跨日期表態，並用品名與品牌");
   }
+  for (const file of ["README.md", "docs/index.html", "docs/app.js", "data/SCHEMA.md", "templates/product-dossier.md", "CONTRIBUTING.md"]) {
+    const text = fs.readFileSync(path.join(root, file), "utf8");
+    if (text.includes("TFDA") || text.includes("tfda") || text.includes("文獻")) fail(file + " 不應再提到 TFDA 或文獻");
+  }
+  for (const heading of ["消費者口碑", "熱度數據", "行銷手法", "競品對照表", "劑型與包裝", "開發建議", "還沒有日報"]) {
+    if (!app.includes(heading)) fail("投票頁缺少：" + heading);
+  }
   for (const key of [
-    ...schema.enums["tfda.usable"],
     ...schema.enums["discovery.channel"],
     ...schema.enums.formFactor,
     ...schema.enums["image.source"]
@@ -574,13 +606,14 @@ function checkSearchModel() {
   assertSearch(fullwidth.some((hit) => hit.id === "pharmagaba-capsule"), "全形英數應與半形對上");
 
   const catalog = buildCatalog(loadRaw(root));
-  assertSearch(catalog.days.some((day) => day.date === "2026-12-09" && day.example === true), "練習日應在目錄");
-  assertSearch(catalog.products.some((item) => item.id === "example-aurora-glow" && item.example === true), "練習產品應在目錄");
+  assertSearch(catalog.products.length === 0 && catalog.days.length === 0, "目錄目前不應有產品或日報");
   const live = SearchModel.buildIndex(catalog.days);
-  assertSearch(SearchModel.search(live, "極光莓").some((hit) => hit.id === "example-aurora-glow"), "現目錄搜尋極光莓應找到練習產品");
-  assertSearch(SearchModel.search(live, "極光虛構").some((hit) => hit.id === "example-aurora-glow"), "現目錄搜尋品牌應找到練習產品");
-  assertSearch(SearchModel.search(live, "露明肽").length === 0, "原料偵察的舊練習名不應出現");
-  assertSearch(live.length === catalog.days.reduce((sum, day) => sum + day.picks.length, 0), "搜尋索引應涵蓋每一天的名單，而不是只留一天");
+  assertSearch(SearchModel.search(live, "極光莓").length === 0, "已刪除的練習產品不應被搜到");
+  const hidden = productFixture("hidden-note", { productZh: "乾淨品名" });
+  hidden.tfda = { evidenceNotes: "不該被搜到的紫蘇醛查核" };
+  hidden.literature = { note: "不該被搜到的文獻句子" };
+  assertSearch(SearchModel.search(SearchModel.buildIndex([{ date: "2026-01-01", picks: [hidden] }]), "紫蘇醛").length === 0, "已移除欄位不應進搜尋");
+  assertSearch(live.length === catalog.days.reduce((sum, day) => sum + day.picks.length, 0), "搜尋索引應涵蓋每一天的名單");
 }
 
 function validReal(id = "sample-glow") {
@@ -623,34 +656,44 @@ function validReal(id = "sample-glow") {
     positioning: { targetAudience: "成人", mainSellingPoints: ["軟糖"], marketingAngle: "隨身補莓果。" },
     marketInsight: {
       analysis: "最近一個月通路討論變多。標價落在台灣軟糖的中間。和常見維生素軟糖的差別在口味。機會是劑型好理解，風險是宣稱還要再核。",
-      similarProductsInTaiwan: [{ name: "對照軟糖", brand: "對照牌", price: "TWD 800", url: "https://brand.example/sim" }]
     },
     claims: { claimedBenefits: ["每日營養補充"], certifications: [], claimRiskNote: "" },
-    evidence: {
-      patent: { status: "unknown", refs: [], note: "尚未查。" },
-      literature: { status: "unknown", refs: [], note: "尚未查。" },
-      evidenceLevels: [],
-      evidenceScope: "ingredient"
+    patent: { status: "unknown", refs: [], note: "尚未查。" },
+    reviews: {
+      platforms: [{ platform: "momo", url: "https://brand.example/reviews", rating: "待確認", ratingCount: "待確認" }],
+      commonPraise: ["待確認"],
+      commonComplaints: ["待確認"],
+      observedDate: "待確認"
     },
-    tfda: {
-      lookupDate: "2026-12-09",
-      lookupToolUrl: "https://yoyosu890524-byte.github.io/tfda-lookup/",
-      evidenceNotes: "食品原料查莓果粉沒有同名項目。添加物分頁也是 0 筆。這不是准用結論，正式採用前仍要看部位與限量。",
-      officialCrosscheck: {
-        ingredientPlatformUrl: "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
-        additiveListUrl: "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
-        done: false,
-        notes: "查無同名，未做成列名結論。"
-      },
-      ingredients: [{
-        name: "莓果粉",
-        usable: "not_found",
-        queries: [
-          { tab: "ingredient", keyword: "莓果粉", category: "", resultCount: 0, matchedName: "", restrictionNote: "", unconfirmedSafety: false, note: "" },
-          { tab: "additive", keyword: "莓果粉", category: "", resultCount: 0, matchedName: "", restrictionNote: "", unconfirmedSafety: false, note: "" }
-        ]
-      }]
+    popularity: {
+      soldCount: { count: "待確認", platform: "momo", url: "" },
+      discussionVolume: { summary: "待確認", source: "待確認" },
+      rankings: [],
+      observedDate: "2026-12-01"
     },
+    marketing: {
+      influencerCollabs: [],
+      promotions: ["待確認"],
+      adCreatives: [],
+      keyMessaging: "待確認"
+    },
+    competitorTable: {
+      rows: [
+        { name: "示例軟糖", brand: "示例牌", keyIngredients: "莓果粉 200 mg", formFactor: "gummy", price: "TWD 900", pricePerServing: "TWD 30", url: "", isThisProduct: true },
+        { name: "對照甲", brand: "甲牌", keyIngredients: "待確認", formFactor: "gummy", price: "待確認", pricePerServing: "待確認", url: "", isThisProduct: false },
+        { name: "對照乙", brand: "乙牌", keyIngredients: "待確認", formFactor: "tablet", price: "待確認", pricePerServing: "待確認", url: "", isThisProduct: false }
+      ]
+    },
+    packaging: {
+      formFactor: "gummy",
+      packSize: "60 粒",
+      servings: "30",
+      flavours: ["待確認"],
+      variants: ["60 粒"],
+      packagingNotes: "待確認",
+      userExperience: "待確認"
+    },
+    devSuggestion: { suggestions: ["把含量寫清楚。", "價格對齊中價帶。"] },
     images: [{ url: "https://brand.example/label.jpg", localPath: "", caption: "成分標示", source: "buyer_review", labelImage: true }],
     sources: [
       { title: "品牌稿", url: "https://brand.example/pr", publisher: "示例牌", channel: "brand_pr", accessed: "2026-12-09", whatItContributes: "上市日" },
@@ -690,18 +733,24 @@ function checkRuleFixtures() {
   positioning.positioning.targetAudience = "";
   expectIncludes(evaluateProduct(positioning, "sample-glow.json", { realDates: [day] }), "targetAudience", "缺少主打對象");
   const patent = validReal();
-  patent.evidence.patent.status = "yes";
-  patent.evidence.patent.refs = [];
+  patent.patent.status = "yes";
+  patent.patent.refs = [];
   expectIncludes(evaluateProduct(patent, "sample-glow.json", { realDates: [day] }), "專利", "有專利卻沒出處");
-  const clinical = validReal();
-  clinical.evidence.evidenceLevels = ["clinical"];
-  expectIncludes(evaluateProduct(clinical, "sample-glow.json", { realDates: [day] }), "臨床", "臨床卻沒有文獻");
+  const noPatent = validReal();
+  delete noPatent.patent;
+  expectClean(evaluateProduct(noPatent, "sample-glow.json", { realDates: [day] }), "省略專利");
+  const thinTable = validReal();
+  thinTable.competitorTable.rows = thinTable.competitorTable.rows.slice(0, 1);
+  expectIncludes(evaluateProduct(thinTable, "sample-glow.json", { realDates: [day] }), "至少再列 2", "競品不足");
+  const shortIdeas = validReal();
+  shortIdeas.devSuggestion.suggestions = ["只有一條。"];
+  expectIncludes(evaluateProduct(shortIdeas, "sample-glow.json", { realDates: [day] }), "2 到 4", "開發建議太少");
+  const removed = validReal();
+  removed.tfda = { evidenceNotes: "不該留" };
+  expectIncludes(evaluateProduct(removed, "sample-glow.json", { realDates: [day] }), "已移除欄位", "舊欄位");
   const priced = validReal();
   priced.price.pricePerServing = 1;
   expectIncludes(evaluateProduct(priced, "sample-glow.json", { realDates: [day] }), "每份價格", "每份價格算錯");
-  const notes = validReal();
-  notes.tfda.evidenceNotes = "只有一句。";
-  expectIncludes(evaluateProduct(notes, "sample-glow.json", { realDates: [day] }), "2 到 4", "證據註記句數");
   const insight = validReal();
   insight.marketInsight.analysis = "只有一句。還有第二句。";
   expectIncludes(evaluateProduct(insight, "sample-glow.json", { realDates: [day] }), "3 到 6", "市場洞察句數");
@@ -1189,20 +1238,15 @@ for (const entry of raw.products) {
     productsById.set(entry.data.id, entry.data);
   }
 }
-if (raw.products.length < 1) fail("至少要有一筆產品");
 for (const message of duplicateErrors(raw.products)) fail(message);
 for (const entry of raw.days) {
   for (const message of evaluateDay(entry.data, entry.file, productsById)) fail(message);
 }
-const example = productsById.get("example-aurora-glow");
-if (!example) fail("缺少練習產品 example-aurora-glow");
-else {
-  if (!example.images?.some((image) => image.source === "buyer_review" && image.labelImage === true)) {
-    fail("練習產品應示範買家秀的成分標示照片");
-  }
-  if (!example.sources?.some((source) => source.channel === "buyer_review")) {
-    fail("練習產品應有一則 buyer_review 來源");
-  }
+if (raw.days.some((entry) => entry.file === "2026-12-09.json" || entry.data?.date === "2026-12-09")) {
+  fail("2026-12-09 先留空，不要放日報");
+}
+if (raw.products.some((entry) => entry.data?.id === "example-aurora-glow" || entry.file === "example-aurora-glow.json")) {
+  fail("練習產品 example-aurora-glow 應刪除");
 }
 checkVoteFiles();
 checkDocs();

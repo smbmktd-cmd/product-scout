@@ -12,8 +12,8 @@
  *    不要選「任何人（Google 帳戶）」，否則同事會被導去登入，頁面讀不到計票。
  * 5. 授權後複製以 /exec 結尾的網址，貼到 docs/config.js 的 tallyEndpoint。
  *    sheetEndpoint 是同一個網址的別名，兩個都填時以 tallyEndpoint 為準。
- * 6. 用瀏覽器打開「網址?date=2026-12-09」。應看到 JSON，
- *    例如 {"ok":true,"date":"2026-12-09","ballots":0,"results":[]}，而不是登入頁。
+ * 6. 用瀏覽器打開「網址?date=YYYY-MM-DD」。應看到 JSON，
+ *    例如 {"ok":true,"date":"YYYY-MM-DD","ballots":0,"results":[]}，而不是登入頁。
  * 7. 以後改了這份程式：部署 → 管理部署 → 鉛筆 → 版本選「新版本」→ 部署。
  *    這樣網址不變。若改按「新增部署」，網址會換，config 也要一起換。
  *

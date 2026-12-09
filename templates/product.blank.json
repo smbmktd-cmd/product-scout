@@ -72,73 +72,75 @@
     "marketingAngle": ""
   },
   "marketInsight": {
-    "analysis": "",
-    "similarProductsInTaiwan": [
-      {
-        "name": "",
-        "brand": "",
-        "price": "",
-        "url": ""
-      }
-    ]
+    "analysis": ""
   },
   "claims": {
     "claimedBenefits": [],
     "certifications": [],
     "claimRiskNote": ""
   },
-  "evidence": {
-    "patent": {
-      "status": "unknown",
-      "refs": [],
-      "note": ""
-    },
-    "literature": {
-      "status": "unknown",
-      "refs": [],
-      "note": ""
-    },
-    "evidenceLevels": [],
-    "evidenceScope": "product"
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": ""
   },
-  "tfda": {
-    "lookupDate": "",
-    "lookupToolUrl": "https://yoyosu890524-byte.github.io/tfda-lookup/",
-    "evidenceNotes": "",
-    "officialCrosscheck": {
-      "ingredientPlatformUrl": "https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160",
-      "additiveListUrl": "https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521",
-      "done": false,
-      "notes": ""
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "",
+        "url": "",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "待確認"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "",
+      "url": ""
     },
-    "ingredients": [
+    "discussionVolume": {
+      "summary": "待確認",
+      "source": ""
+    },
+    "rankings": [],
+    "observedDate": "待確認"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": ["待確認"],
+    "adCreatives": [],
+    "keyMessaging": "待確認"
+  },
+  "competitorTable": {
+    "rows": [
       {
         "name": "",
-        "usable": "lookup_blocked",
-        "queries": [
-          {
-            "tab": "ingredient",
-            "keyword": "",
-            "category": "",
-            "resultCount": null,
-            "matchedName": "",
-            "restrictionNote": "",
-            "unconfirmedSafety": false,
-            "note": ""
-          },
-          {
-            "tab": "additive",
-            "keyword": "",
-            "category": "",
-            "resultCount": null,
-            "matchedName": "",
-            "restrictionNote": "",
-            "unconfirmedSafety": false,
-            "note": ""
-          }
-        ]
+        "brand": "",
+        "keyIngredients": "",
+        "formFactor": "",
+        "price": "待確認",
+        "pricePerServing": "待確認",
+        "url": "",
+        "isThisProduct": true
       }
     ]
+  },
+  "packaging": {
+    "formFactor": "",
+    "packSize": "",
+    "servings": "待確認",
+    "flavours": [],
+    "variants": [],
+    "packagingNotes": "待確認",
+    "userExperience": "待確認"
+  },
+  "devSuggestion": {
+    "suggestions": ["待確認", "待確認"]
   },
   "images": [
     {
