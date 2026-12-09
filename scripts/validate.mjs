@@ -606,9 +606,12 @@ function checkSearchModel() {
   assertSearch(fullwidth.some((hit) => hit.id === "pharmagaba-capsule"), "全形英數應與半形對上");
 
   const catalog = buildCatalog(loadRaw(root));
-  assertSearch(catalog.products.length === 0 && catalog.days.length === 0, "目錄目前不應有產品或日報");
+  assertSearch(catalog.products.length === 5 && catalog.days.length === 1, "正式目錄應有 5 筆產品與 1 天日報");
+  assertSearch(catalog.days[0].date === "2026-12-09" && catalog.days[0].example === false, "日報應是 2026-12-09 且不是練習日");
+  assertSearch(catalog.days[0].picks.length === 5, "2026-12-09 應有 5 筆");
   const live = SearchModel.buildIndex(catalog.days);
   assertSearch(SearchModel.search(live, "極光莓").length === 0, "已刪除的練習產品不應被搜到");
+  assertSearch(SearchModel.search(live, "芝麻素").some((hit) => hit.id === "klim-sesamin-ex"), "正式日報的品名要能被搜到");
   const hidden = productFixture("hidden-note", { productZh: "乾淨品名" });
   hidden.tfda = { evidenceNotes: "不該被搜到的紫蘇醛查核" };
   hidden.literature = { note: "不該被搜到的文獻句子" };
@@ -1241,9 +1244,6 @@ for (const entry of raw.products) {
 for (const message of duplicateErrors(raw.products)) fail(message);
 for (const entry of raw.days) {
   for (const message of evaluateDay(entry.data, entry.file, productsById)) fail(message);
-}
-if (raw.days.some((entry) => entry.file === "2026-12-09.json" || entry.data?.date === "2026-12-09")) {
-  fail("2026-12-09 先留空，不要放日報");
 }
 if (raw.products.some((entry) => entry.data?.id === "example-aurora-glow" || entry.file === "example-aurora-glow.json")) {
   fail("練習產品 example-aurora-glow 應刪除");

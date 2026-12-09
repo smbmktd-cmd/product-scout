@@ -1,0 +1,265 @@
+{
+  "id": "taigen-taijietang",
+  "example": false,
+  "names": {
+    "productZh": "太捷唐全植萃苦瓜胜肽膠囊",
+    "productEn": "Taijie Tang Phytochemical Capsules",
+    "brand": "太景生醫",
+    "formFactor": "capsule",
+    "variant": "30粒，淨重12公克"
+  },
+  "vendor": {
+    "brandOwner": "太景生醫（太景*-KY，4157）",
+    "manufacturer": "未知",
+    "taiwanImporterOrDistributor": "太景生醫（官網自售，未見另外代理商名）"
+  },
+  "launch": {
+    "launchDate": "2025-10-13",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch",
+      "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "新藥公司2025年10月的第二支保健品，用苦瓜胜肽打代謝，官網到2026年12月仍在促銷。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch",
+        "signal": "官網消息日期2025-10-13，寫太捷唐當日正式上市。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "google",
+        "url": "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03",
+        "signal": "2025-12-03法說摘要寫保健品第二項太捷唐已推出，並計畫2026年做數位廣告。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.taigenbiotech.com.tw/products/peptides_1",
+        "signal": "2026-12-09官網單盒1280元、劃線2480元，頁面寫尚有庫存。",
+        "observedDate": "2026-12-09"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "太景生醫官網",
+        "url": "https://shop.taigenbiotech.com.tw/products/peptides_1",
+        "price": 1280,
+        "currency": "TWD",
+        "packSize": "30粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1280,
+    "currency": "TWD",
+    "packSize": "30粒，淨重12公克",
+    "servings": 30,
+    "pricePerServing": 42.67,
+    "priceNote": "官網單盒1280元、劃線2480元。每日1粒、30粒為30份，1280/30=42.67。2盒2380元、3盒3180元是組合價。未看到momo或蝦皮同款現價。"
+  },
+  "formula": {
+    "fullIngredientList": "官網成分：山苦瓜萃取物、桑葉粉、野櫻莓萃取物（野櫻莓萃取物、麥芽糊精）、接骨木莓萃取物（接骨木莓萃取物、麥芽糊精）、硬脂酸鎂、二氧化矽、菸鹼酸鉻複合物（菸鹼酸鉻、氯化鈉）。膠囊：羥丙基甲基纖維素、純水、鹿角菜膠、二氧化鈦、氯化鉀。內容量淨重12公克、30粒。各原料每粒毫克數，規格表在營養標示之前就截斷，本次沒有讀到數字。",
+    "keyIngredients": [
+      {
+        "name": "山苦瓜萃取物",
+        "brandedIngredient": "頁面稱美國專利萃取山苦瓜胜肽",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "桑葉粉",
+        "brandedIngredient": "頁面稱日本桑葉",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "野櫻莓萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "接骨木莓萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "菸鹼酸鉻",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日1粒，請勿超過2粒。",
+    "allergensOrWarnings": "兒童、孕婦、哺餵母乳者、服用藥物者，使用前須諮詢醫療人員。製程設備或管線有處理甲殼類、芒果、花生、奶、蛋、堅果、芝麻、含麩質穀物、大豆、魚、亞硫酸鹽。原產地台灣。保存2年。"
+  },
+  "positioning": {
+    "targetAudience": "在意代謝與飲食負擔、又想吃膠囊而不是茶飲的成人。",
+    "mainSellingPoints": [
+      "苦瓜胜肽、菸鹼酸鉻、桑葉、野櫻莓、接骨木莓",
+      "新藥公司背景與定量原料的說法",
+      "植物膠囊，每日1粒"
+    ],
+    "marketingAngle": "用新藥規格做一顆代謝膠囊。"
+  },
+  "marketInsight": {
+    "analysis": "上市日是2025年10月13日，距這次日報約14個月，仍在三年內，但不是最近12個月的新品。單粒約43元，以30粒1280元對半價的2480元在打折，屬於高單價膠囊，不是超商小包。差異是五種植萃寫在同一顆，可是每粒毫克都沒有，沒法和苦瓜胜肽競品比劑量。機會是代謝題材還熱，風險是調整澱粉、醣類代謝的句子很接近血糖管理，而且只有官網價，通路熱度看不出來。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說專利苦瓜胜肽、菸鹼酸鉻與植萃支持代謝平衡。",
+      "商品頁寫調整澱粉轉換速度、維持醣類正常代謝。",
+      "品牌說原料到成品經SGS檢驗，不含農藥、西藥、重金屬與有害微生物。檢驗報告本次沒有打開。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "代謝、穩控、調整澱粉轉換、醣類代謝都靠近血糖與疾病管理。一般食品做成這種句子，有療效宣稱風險。頁面還寫細胞及動物試驗，本研究沒有查試驗。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "太景生醫官網",
+        "url": "https://shop.taigenbiotech.com.tw/products/peptides_1",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-09"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "太景生醫官網",
+      "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+    },
+    "discussionVolume": {
+      "summary": "待確認。上市稿與2025-12-03法說摘要有提到，沒有銷量與社群則數。",
+      "source": "官網與法說摘要頁"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-09"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "單盒1280元，劃線2480元。",
+      "2盒2380元，3盒3180元。",
+      "滿2000元免運，未滿宅配100元、超商60元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用教練、前鋒、後衛、中鋒比喻四段代謝配方。",
+        "url": "https://shop.taigenbiotech.com.tw/products/peptides_1"
+      }
+    ],
+    "keyMessaging": "苦進鉻來不唐突。黃金比例，每日一粒。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "太捷唐全植萃苦瓜胜肽膠囊",
+        "brand": "太景生醫",
+        "keyIngredients": "山苦瓜萃取、桑葉、野櫻莓、接骨木莓、菸鹼酸鉻。每粒毫克待確認",
+        "formFactor": "capsule",
+        "price": "TWD 1280／30粒",
+        "pricePerServing": "TWD 42.67",
+        "url": "https://shop.taigenbiotech.com.tw/products/peptides_1",
+        "isThisProduct": true
+      },
+      {
+        "name": "山苦瓜胜肽+鉻膠囊",
+        "brand": "娘家",
+        "keyIngredients": "待確認。分類頁沒有展開每粒含量。",
+        "formFactor": "capsule",
+        "price": "消費高手分類頁顯示30顆2盒組 TWD 2688",
+        "pricePerServing": "待確認",
+        "url": "https://www.pure17go.com.tw/category/376/0/1/9/",
+        "isThisProduct": false
+      },
+      {
+        "name": "苦瓜胜肽膠囊（其他品牌單品）",
+        "brand": "待確認",
+        "keyIngredients": "待確認。本次沒有再打開第二家的完整標示。",
+        "formFactor": "capsule",
+        "price": "待確認",
+        "pricePerServing": "待確認",
+        "url": "https://www.google.com/search?q=%E8%8B%A6%E7%93%9C%E8%83%9C%E8%82%BD+%E8%86%A0%E5%9B%8A+%E5%8F%B0%E7%81%A3+%E5%83%B9%E6%A0%BC",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "植物膠囊",
+    "packSize": "30粒，淨重12公克",
+    "servings": "30份（每日1粒）",
+    "flavours": [],
+    "variants": [
+      "1盒",
+      "2盒",
+      "3盒"
+    ],
+    "packagingNotes": "膠囊殼含羥丙基甲基纖維素與鹿角菜膠。官網自售，未見超商小包裝。",
+    "userExperience": "待確認。沒有看到買家秀或星等。是否好吞，不知道。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "做苦瓜胜肽一定要寫每粒萃取物毫克與鉻微克。這款五種原料都沒有數字，配方無法被複製也無法被公平比較。",
+      "一天43元偏高。若做30粒、每天30元以內，並把毫克印出來，比較有機會從官網高單價切一塊。",
+      "句子不要寫澱粉轉換或醣類代謝。改成餐前一粒的使用情境，並把藥物併用警語做大。",
+      "膠囊可以維持，但二氧化鈦與共用產線過敏原要放在第一眼。想差異化可做無二氧化鈦的透明植物膠囊。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMzNzk2L3Byb2R1Y3RzLzU4NjkxODUzLzE3OTU3NDE1NTZfMmNiMGU3MTM0ZDBlYmM3ZDQzODUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=df691281d2716d9b",
+      "localPath": "",
+      "caption": "太景生醫官網商品縮圖，太捷唐膠囊。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "太景生醫：太捷唐上市",
+      "url": "https://shop.taigenbiotech.com.tw/blogs/news/bittermelonlaunch",
+      "publisher": "太景生醫",
+      "channel": "brand_pr",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2025-10-13宣布正式上市，成分方向為苦瓜胜肽、菸鹼酸鉻、野櫻莓、接骨木莓、桑葉。"
+    },
+    {
+      "title": "太景2025-12-03法說摘要",
+      "url": "https://finance.biggo.com.tw/quote/4157.TW/earnings-call/TW_4157.TW_2025-12-03",
+      "publisher": "BigGo財經",
+      "channel": "launch_news",
+      "accessed": "2026-12-09",
+      "whatItContributes": "交叉核對2025年12月時太捷唐已被稱為已推出的第二項保健品，與10月13日不衝突。"
+    },
+    {
+      "title": "太捷唐商品頁",
+      "url": "https://shop.taigenbiotech.com.tw/products/peptides_1",
+      "publisher": "太景生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-09",
+      "whatItContributes": "成分全文、1280元、每日1粒、警語。每粒毫克未見。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-09",
+    "notes": "從官網2025-10-13消息頁確認上市日，再用2025-12-03法說摘要確認當時已經在賣，沒有更早的上市日。距2026-12-09約14個月，在三年內、超過偏好的12個月，因為標價與成分表齊，仍列入。毫克數沒看到，全部待確認。製造廠名沒有，填未知。蝦皮、momo、IG沒有找到同款可核對頁。"
+  }
+}

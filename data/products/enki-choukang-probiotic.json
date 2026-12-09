@@ -1,0 +1,295 @@
+{
+  "id": "enki-choukang-probiotic",
+  "example": false,
+  "names": {
+    "productZh": "初抗抗益生菌",
+    "productEn": "ENKI Choukang Probiotics",
+    "brand": "恩基生醫",
+    "formFactor": "powder",
+    "variant": "30包／盒，優格風味"
+  },
+  "vendor": {
+    "brandOwner": "恩基生醫股份有限公司",
+    "manufacturer": "未知",
+    "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-09",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+      "https://newsday.tw/news/596837"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年9月才推的益生菌，賣點從高菌數改成先處理壞菌再補菌。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://newsday.tw/news/596837",
+        "signal": "2026-10-20報導寫2026年9月推出初抗抗四款，益生菌是首波之一。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15730939",
+        "signal": "momo有30包商品頁。搜尋摘要價格1062元，未整頁重載。",
+        "observedDate": "2026-12-09"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://www.mamibuy.com.tw/talk/article/260777",
+        "signal": "媽咪拜2026-10-29試用文，寫小孩接受優格味、單包直接吃。",
+        "observedDate": "2026-12-09"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "恩基官網",
+        "url": "https://www.enkibio.com/products/probiotics",
+        "price": 1180,
+        "currency": "TWD",
+        "packSize": "30包／盒"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15730939",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "30包／盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1180,
+    "currency": "TWD",
+    "packSize": "30包／盒",
+    "servings": 30,
+    "pricePerServing": 39.33,
+    "priceNote": "官網劃線價1199元、售價1180元。6歲以上每日1包，1180/30=39.33。3到6歲每日半包，份數會變長，不另算。momo搜尋摘要1062元未整頁重載，不採。"
+  },
+  "formula": {
+    "fullIngredientList": "官網主要成分：優酪粉（砂糖、葡萄糖、辛烯基丁二酸鈉澱粉、麥芽糊精、乳酸、香料、氧化澱粉、蘋果酸、乳糖、二氧化矽、脂肪酸甘油酯）、葡萄糖、NextIgY蛋黃粉［含IgY免疫球蛋白］（蛋黃、二氧化矽）、日益守專利複合益生菌（嗜酸乳桿菌、長雙歧桿菌、乳雙歧桿菌、短雙歧桿菌、兩歧雙歧桿菌、乾酪乳桿菌、保加利亞乳桿菌、植物乳桿菌、鼠李糖乳酸桿菌、副乾酪乳桿菌、嗜熱鏈球菌、瑞士乳桿菌、麥芽糊精）、菊苣纖維、阿拉伯膠、磷酸鈣、Digezyme綜合消化酵素（麥芽糊精、澱粉酶、乳糖酶、水、纖維素酶、蛋白酶、脂肪酶）、LJ88約氏乳桿菌Lactobacillus johnsonii No.1088（馬鈴薯澱粉、糊精、減糖麥芽糖漿、熱滅活約氏乳桿菌）。食品添加物與營養標示寫詳閱包裝。每包含多少公克、總菌數，官網沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "NextIgY蛋黃粉",
+        "brandedIngredient": "NextIgY",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "12株複合益生菌",
+        "brandedIngredient": "日益守",
+        "amountPerServing": "待確認（未見CFU）"
+      },
+      {
+        "name": "菊苣纖維",
+        "brandedIngredient": "試用文寫Frutafit，官網成分列菊苣纖維",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "綜合消化酵素",
+        "brandedIngredient": "Digezyme",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "熱滅活約氏乳桿菌",
+        "brandedIngredient": "LJ88",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "3到6歲每日1/2包，6歲以上每日1包。可直接吃，或配45度以下開水。避免熱水。",
+    "allergensOrWarnings": "含蛋與牛奶。孕婦與哺乳者：官網寫菊苣纖維可能脹氣，不適請停。食品添加物詳閱包裝，本次未看到全文。"
+  },
+  "positioning": {
+    "targetAudience": "外食、覺得益生菌沒感覺的成人，以及可以接受優格粉的兒童。",
+    "mainSellingPoints": [
+      "NextIgY蛋黃粉加上12株菌、益生元、後生元與酵素",
+      "不主打超高菌數，主打吸收與菌相",
+      "優格風味單包，兒童也能直接吃"
+    ],
+    "marketingAngle": "先處理壞菌，再讓好菌到位。"
+  },
+  "marketInsight": {
+    "analysis": "2026年9月才上市，10月就有試用文，賣的是高吸收而不是幾千億。官網一天約39元，和國泰每日衡好單包約30元比，價位接近、配方更複雜。差異是IgY蛋黃粉與12株名單都寫得出來，但CFU完全沒寫，專業比較會卡在這裡。機會是大家搶著比菌數之後留下來的空白，風險是免疫、順暢與數百篇試驗的句子，以及製造廠只留公司地址、沒有工廠名。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說調整體質、維護消化道機能、維持排便順暢。",
+      "品牌說NextIgY針對12種壞菌，幫助好菌到位。",
+      "品牌頁寫超過500篇相關試驗。本研究沒有查那些試驗。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "免疫、調整體質、排便順暢與臨床試驗字樣同時出現。一般食品若寫成治療或保證吸收，有宣稱風險。菌數未標，也不能用高菌數去對標。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "恩基官網",
+        "url": "https://www.enkibio.com/products/probiotics",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "媽咪拜",
+        "url": "https://www.mamibuy.com.tw/talk/article/260777",
+        "rating": "待確認",
+        "ratingCount": "1則試用文，不是商城星等"
+      },
+      {
+        "platform": "痞客邦",
+        "url": "https://bellwort9.pixnet.net/blog/posts/940498726548373354",
+        "rating": "待確認",
+        "ratingCount": "1則14天試吃文"
+      }
+    ],
+    "commonPraise": [
+      "試用文重複提到優格味、小孩願意吃、單包不用沖。"
+    ],
+    "commonComplaints": [
+      "痞客邦作者寫14天沒有戲劇性變化，體感因人而異。商城差評則數待確認。"
+    ],
+    "observedDate": "2026-12-09"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "官網、momo",
+      "url": "https://www.enkibio.com/products/probiotics"
+    },
+    "discussionVolume": {
+      "summary": "本次讀到2篇試用文與2則上市報導。IG、FB貼文數未統計，待確認。",
+      "source": "Google與試用文"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-09"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "米米黛莉（媽咪拜）",
+        "platform": "媽咪拜",
+        "url": "https://www.mamibuy.com.tw/talk/article/260777",
+        "followers": "待確認"
+      },
+      {
+        "name": "梨潞漫遊",
+        "platform": "痞客邦",
+        "url": "https://bellwort9.pixnet.net/blog/posts/940498726548373354",
+        "followers": "待確認"
+      }
+    ],
+    "promotions": [
+      "官網1199元售1180元。多盒組頁存在，本次未把組合價當代表價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "AP3、先掃壞菌再補好菌的系列新聞圖。",
+        "url": "https://newsday.tw/news/596837"
+      }
+    ],
+    "keyMessaging": "好菌益到位。先調理消化道，再補12株菌。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "初抗抗益生菌",
+        "brand": "恩基生醫",
+        "keyIngredients": "NextIgY、12株菌、菊苣纖維、Digezyme、LJ88。每份毫克與CFU待確認",
+        "formFactor": "powder",
+        "price": "TWD 1180／30包",
+        "pricePerServing": "TWD 39.33",
+        "url": "https://www.enkibio.com/products/probiotics",
+        "isThisProduct": true
+      },
+      {
+        "name": "每日衡好益生菌",
+        "brand": "Happy Habit 國泰健康管理",
+        "keyIngredients": "5株菌（植物、乾酪、嗜酸乳桿菌、長雙歧、嬰兒雙歧）與6種益生質。同站文章寫每包200億以上，商品規格頁本身沒有CFU。",
+        "formFactor": "powder",
+        "price": "官網 TWD 899／30包",
+        "pricePerServing": "以每日1包計，TWD 29.97",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/probiotics",
+        "isThisProduct": false
+      },
+      {
+        "name": "娘家益生菌",
+        "brand": "娘家",
+        "keyIngredients": "待確認。分類頁沒有展開菌株與菌數。",
+        "formFactor": "powder",
+        "price": "消費高手分類頁顯示60包 TWD 1936",
+        "pricePerServing": "待確認",
+        "url": "https://www.pure17go.com.tw/category/376/0/1/9/",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉末隨身包",
+    "packSize": "30包／盒",
+    "servings": "成人約30份；幼兒半包則更長",
+    "flavours": [
+      "優格風味（試用文與優酪粉成分）"
+    ],
+    "variants": [
+      "官網另有2組、10組"
+    ],
+    "packagingNotes": "單包可直接倒入口。產地台灣。保存25度以下、720天。",
+    "userExperience": "試用文說優格味不刺、小孩搶吃、可以不配水。商城星等待確認。文體像業配，不當成大規模口碑。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若做益生菌，把每包CFU和每株比例印在正面。這款名單很長但沒有菌數，比較時會輸給寫得出200億的產品。",
+      "價格可落在一天30元，接近每日衡好，用標示完整而不是免疫句子。",
+      "蛋黃粉是差異，也是蛋過敏的門檻。可做一款無蛋的同概念粉，給不能吃蛋的家庭。",
+      "優格單包已經好入口。下一款可維持免沖，但把砂糖與乳糖的位置寫清楚，避免被看成糖果粉。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "恩基官網轉載：2026年9月推出初抗抗",
+      "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+      "publisher": "恩基生醫（文首寫轉載經濟日報）",
+      "channel": "launch_news",
+      "accessed": "2026-12-09",
+      "whatItContributes": "頁面日期2026-09-30，寫2026年9月推出初抗抗系列。"
+    },
+    {
+      "title": "好視新聞：初抗抗系列上市",
+      "url": "https://newsday.tw/news/596837",
+      "publisher": "好視新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-10-20交叉核對2026年9月上市，並列出四款品項。"
+    },
+    {
+      "title": "初抗抗益生菌商品頁",
+      "url": "https://www.enkibio.com/products/probiotics",
+      "publisher": "恩基生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-09",
+      "whatItContributes": "成分全文、1180元、食用方式、過敏原、負責廠商。沒有CFU，也沒有獨立工廠名。"
+    },
+    {
+      "title": "媽咪拜試用文",
+      "url": "https://www.mamibuy.com.tw/talk/article/260777",
+      "publisher": "媽咪拜",
+      "channel": "influencer",
+      "accessed": "2026-12-09",
+      "whatItContributes": "2026-10-29的使用描述：優格味、兒童接受度。不是商城統計。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-09",
+    "notes": "從2026年10月新聞追到官網2026-09-30文章，兩則都寫2026年9月推出，沒有寫到日，所以上市日只到月份。經濟日報原文網址沒有在轉載頁外另找到，不另造連結。製造地址是復興路186號20樓的公司地址，不像工廠，製造廠填未知。產品圖檔網址這次被網站擋住，圖先留空。IG、FB只看到縮網址，沒有打開單則貼文。"
+  }
+}
