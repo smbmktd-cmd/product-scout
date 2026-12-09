@@ -1,0 +1,284 @@
+{
+  "id": "grapeking-aurora-ex12000",
+  "example": false,
+  "names": {
+    "productZh": "水潤極光EX12000膠原飲",
+    "productEn": "無英文品名，官網與中央社品牌稿只用中文品名。",
+    "brand": "葡萄王",
+    "formFactor": "drink",
+    "variant": "30毫升×10袋"
+  },
+  "vendor": {
+    "brandOwner": "葡萄王生技股份有限公司",
+    "manufacturer": "葡萄王生技股份有限公司",
+    "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-09-03",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.cna.com.tw/business/chinese/443204",
+      "https://www.shotnews.tw/news/4c3c93ee71a74"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年9月葡萄王把一天12000毫克的膠原飲和另一款粉一起推上官方商城。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.cna.com.tw/business/chinese/443204",
+        "signal": "中央社2026-09-03轉葡萄王稿，寫兩款新品已在購健康開賣，實體通路預告10月。",
+        "observedDate": "2026-12-10"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/915999",
+        "signal": "全聯全電商頁標價1380元、折後1242元，成分表與官網一致，仍可下單。",
+        "observedDate": "2026-12-10"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.shotnews.tw/news/4c3c93ee71a74",
+        "signal": "焦點新聞2026-09-15仍以12K膠原飲做保養題，距品牌稿12天。",
+        "observedDate": "2026-12-10"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "葡萄王購健康",
+        "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "30毫升×10袋"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/915999",
+        "price": 1242,
+        "currency": "TWD",
+        "packSize": "30毫升×10袋"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "30毫升×10袋",
+    "servings": 5,
+    "pricePerServing": 276,
+    "priceNote": "2026-12-10讀購健康，售價1380元、劃線1680元，頁面寫尚有庫存。食用方法每日2包，10袋等於5日份，1380/5=276。全聯全電商同日標價1380元、折後1242元，不拿折後價當代表標價。膠原12000毫克、神經醯胺6毫克、燕窩萃取70毫克、白皮杉醇10毫克都是頁面寫的每日量。"
+  },
+  "formula": {
+    "fullIngredientList": "購健康與全聯全電商內容物：水、魚膠原蛋白、赤藻糖醇(甜味劑)、乳酸菌發酵濾液凍乾(Bifidobacterium lactis)、蘋果濃縮汁、DL-蘋果酸、香料(香料、水)、百香果萃取物(麥芽糊精、百香果萃取)、維生素C、燕窩水解物(麥芽糊精、燕窩水解物)、玄米萃取物(含神經醯胺)(玉米糊精、米抽出物)、蔗糖素(甜味劑)、N-乙醯基-D-葡萄糖胺(糊精、N-乙醯基-D-葡萄糖胺、幾丁聚糖)、本多酸鈣。內容量300毫升（30毫升×10袋）。賣點列的每日量：膠原蛋白12000毫克、日本玄米神經醯胺6毫克、燕窩萃取物70毫克、白皮杉醇10毫克，以及GKK2拾光活菌密生元。白皮杉醇沒有出現在成分表用字裡，含量對不到哪一個原料名，待確認。維生素C與N-乙醯葡萄糖胺的毫克數，成分表沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "魚膠原蛋白",
+        "brandedIngredient": "頁面寫日本小分子1000DA",
+        "amountPerServing": "12000毫克／日（2包）"
+      },
+      {
+        "name": "玄米萃取物（含神經醯胺）",
+        "brandedIngredient": "",
+        "amountPerServing": "神經醯胺6毫克／日（2包）"
+      },
+      {
+        "name": "燕窩水解物",
+        "brandedIngredient": "",
+        "amountPerServing": "燕窩萃取物70毫克／日（2包）"
+      },
+      {
+        "name": "白皮杉醇",
+        "brandedIngredient": "",
+        "amountPerServing": "10毫克／日（2包）；成分表沒有這個原料名，對應項目待確認"
+      },
+      {
+        "name": "乳酸菌發酵濾液凍乾",
+        "brandedIngredient": "GKK2拾光活菌密生元；菌名寫Bifidobacterium lactis",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日2包，直接喝或配溫開水。極致養護情境寫早晚各1包。",
+    "allergensOrWarnings": "含魚類及甲殼類製品。含幾丁聚糖，頁面寫不建議孕婦、授乳者及嬰幼兒食用；有服用慢性病藥物者應先問醫師。保存期限2年。"
+  },
+  "positioning": {
+    "targetAudience": "熬夜、冷氣房、想把保養喝進每天的都會成人。品牌稿也把早晚各1包寫成婚禮或高壓時的用法。",
+    "mainSellingPoints": [
+      "一天膠原蛋白12000毫克、1000DA",
+      "燕窩萃取、白皮杉醇、神經醯胺與GKK2同一包",
+      "30毫升撕開即飲"
+    ],
+    "marketingAngle": "一天12K，把水潤保養喝進通勤和睡前。"
+  },
+  "marketInsight": {
+    "analysis": "2026年9月3日品牌稿寫官方商城已開賣，實體通路預告10月。官網現價1380元、原價1680元，每日2包所以一盒5天、一天276元，高於娘家青春飲一天約85元。差異是把一天膠原標到12000毫克，並同時放進燕窩萃取70毫克、白皮杉醇10毫克與自家GKK2。機會是含量好跟通路比價，風險是每日成本高，而且4週有感、8週蛻變這類句子容易被看成美容功效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說一天補充膠原蛋白12000毫克，並寫4週水潤有感、8週進一步感受極光蛻變。",
+      "品牌說燕窩萃取物70毫克對應彈性提升7%，神經醯胺6毫克對應4週含水量有感。",
+      "品牌說GKK2拾光活菌密生元輔助配方裡的成分一起發揮。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "4週有感、8週蛻變、彈性提升7%都像美容效果。食品廣告若把這些句子寫成保證改變膚況，有療效或誇大宣稱風險。百分比的試驗報告本次沒有核對。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "葡萄王購健康",
+        "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/915999",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-10"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "葡萄王購健康",
+      "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+    },
+    "discussionVolume": {
+      "summary": "待確認。看到2026-09-03中央社品牌稿與2026-09-15焦點新聞，沒有讀到貼文數或銷量。",
+      "source": "中央社、焦點新聞"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-10"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "購健康售價1380元、劃線1680元。",
+      "全聯全電商標價1380元、折後1242元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "中央社品牌稿用通勤、冷氣房、熬夜三個情境，把早晚各1包寫成極致養護。",
+        "url": "https://www.cna.com.tw/business/chinese/443204"
+      }
+    ],
+    "keyMessaging": "天天12K，美麗OK。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "水潤極光EX12000膠原飲",
+        "brand": "葡萄王",
+        "keyIngredients": "魚膠原12000毫克／日、神經醯胺6毫克／日、燕窩萃取70毫克／日、白皮杉醇10毫克／日",
+        "formFactor": "飲品",
+        "price": "TWD 1380／10袋",
+        "pricePerServing": "TWD 276（每日2包）",
+        "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+        "isThisProduct": true
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "極美雙胜膠原6000毫克／包；其他複方毫克待確認",
+        "formFactor": "飲品",
+        "price": "TWD 850／10包（2026-12-09 PChome，本次未重載）",
+        "pricePerServing": "TWD 85（每日1包）",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": false
+      },
+      {
+        "name": "超能膠原新生飲",
+        "brand": "m2美度",
+        "keyIngredients": "濃密型雙胜膠原6000毫克／包，另有鮭魚精巢萃取、紅石榴、山竹果、維生素C；PDRN毫克待確認",
+        "formFactor": "飲品",
+        "price": "TWD 1380／8包（2026-10-16女子漾建議售價）",
+        "pricePerServing": "TWD 172.5（全聯頁寫每天1包）",
+        "url": "https://woman.udn.com/woman/story/123163/9819249",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "30毫升×10袋，共300毫升",
+    "servings": "5日份（每日2包）",
+    "flavours": ["頁面有蘋果濃縮汁、百香果萃取與香料，沒有另寫口味名"],
+    "variants": ["10袋單盒"],
+    "packagingNotes": "鋁袋或自立袋的材質本次沒有寫明。開封後頁面建議當天喝完。常溫、避免高溫與陽光。",
+    "userExperience": "待確認。購健康與全聯頁都沒有讀到評分或試喝文字。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若要打同一群人，先把一天成本從276元降下來，或把10袋改成可單日體驗的小盒，否則只會被拿來跟一天85元的6000毫克飲比。",
+      "白皮杉醇10毫克沒有出現在成分表用字裡，開發時要把賣點名稱和成分名對齊，避免賣點寫了、標示對不到。",
+      "4週有感、彈性提升7%不要直接搬。可以保留12000毫克與1000DA這種含量規格，把美容結果留在可核對的試驗，不寫進廣告句。",
+      "劑型已是即飲。若要差異化，可做單包就夠一天的濃度，讓份數和價格好算，不必每天拆兩包。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNzEyMjU4MjcvMTc4NjY5NDgyOV9iOTVkMzM3MjQyYjk0MTg3N2EwNi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a2fdda6f2edbb2e1",
+      "localPath": "",
+      "caption": "葡萄王購健康商品圖",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://b2eimg.pxec.com.tw/PX-PROD/Vendor/200903/de078332a889419ba26921b402f25859.jpg",
+      "localPath": "",
+      "caption": "全聯全電商商品圖",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "熬夜、冷氣房讓好狀態難維持？葡萄王從日常情境切入美容保健",
+      "url": "https://www.cna.com.tw/business/chinese/443204",
+      "publisher": "中央社財經訊息，訊息來源葡萄王生技",
+      "channel": "brand_pr",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-09-03發稿，寫兩款新品已在官方商城開賣、實體通路預告10月，並寫出12000毫克與使用情境。"
+    },
+    {
+      "title": "葡萄王水潤極光EX12000膠原飲商品頁",
+      "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+      "publisher": "葡萄王購健康",
+      "channel": "brand_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "完整成分表、每日2包、1380元與1680元、過敏原與製造廠商。"
+    },
+    {
+      "title": "全聯全電商水潤極光EX12000膠原飲",
+      "url": "https://pxbox.es.pxmart.com.tw/product/915999",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-10",
+      "whatItContributes": "交叉核對同一成分表，並讀到標價1380元、折後1242元。"
+    },
+    {
+      "title": "安心亞凍齡狀態太狂！水潤透亮保養秘密公開",
+      "url": "https://www.shotnews.tw/news/4c3c93ee71a74",
+      "publisher": "焦點新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-09-15仍報導同一款12K膠原飲，用來核對9月上市不是單篇稿。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-10",
+    "notes": "從中央社2026-09-03葡萄王稿確認上市日，再用購健康成分表與全聯全電商頁對到同一配方和價格。焦點新聞2026-09-15仍在報這款，沒有找到更早的上市日。這是新配方飲品，不是舊膠原飲換口味。蝦皮、momo、IG沒有找到可核對的上市貼文。製造廠商欄就是葡萄王生技本身。"
+  }
+}

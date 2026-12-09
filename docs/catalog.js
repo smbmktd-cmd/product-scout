@@ -8,6 +8,1460 @@ window.PRODUCT_CATALOG = {
         "influencer",
         "news"
       ],
+      "date": "2026-12-10",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-10往回3年內。管道是品牌新聞稿兩筆、電商、網紅、新聞，沒有五筆同一管道。葡萄王兩款是同一天新聞稿的不同配方，飲是12000毫克膠原加燕窩，粉是穀胱甘肽加5200毫克膠原，不是換口味。未列入：幼康純好益生菌只有工商時報2026-11-11一則，沒有價格與第二個商品頁。m2超能膠原新生飲有1380元與成分，但沒有單一日的上市日，2026-03-22已有試用文，4月稿只說是新品。米森分離乳清是好市多黑五補貨，不是新品。Gloré軟糖、NARUKO OUT荳飲、百醫膠原蛋餅粉只出現在2026-10-16同一篇整理，沒有完整標示與上市日。比菲多益生菌顆粒粉有2026-03-27官網新聞，成分與標價沒有對完。昨日已排除的台糖好漾黑珍珠、克寧UC-II、禾寶藍、白蘭氏養蔘元氣凍、比菲多冰糖軟糖、KINDA便便順、優尼康2代、威瑪舒培、未來森活PRO，這次沒有新的含量與價格可補，仍不收。IG、FB、X、Threads、抖音、momo、露天沒有找到可核對的上市貼文。趨勢訊號用品牌稿、Yahoo、PChome商品頁、全聯全電商、柯夢波丹、FindPrice上的蝦皮官方店價格。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "4週有感、8週蛻變、彈性提升7%都像美容效果。食品廣告若把這些句子寫成保證改變膚況，有療效或誇大宣稱風險。百分比的試驗報告本次沒有核對。",
+            "claimedBenefits": [
+              "品牌說一天補充膠原蛋白12000毫克，並寫4週水潤有感、8週進一步感受極光蛻變。",
+              "品牌說燕窩萃取物70毫克對應彈性提升7%，神經醯胺6毫克對應4週含水量有感。",
+              "品牌說GKK2拾光活菌密生元輔助配方裡的成分一起發揮。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "葡萄王",
+                "formFactor": "飲品",
+                "isThisProduct": true,
+                "keyIngredients": "魚膠原12000毫克／日、神經醯胺6毫克／日、燕窩萃取70毫克／日、白皮杉醇10毫克／日",
+                "name": "水潤極光EX12000膠原飲",
+                "price": "TWD 1380／10袋",
+                "pricePerServing": "TWD 276（每日2包）",
+                "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "極美雙胜膠原6000毫克／包；其他複方毫克待確認",
+                "name": "娘家美日膠原青春飲",
+                "price": "TWD 850／10包（2026-12-09 PChome，本次未重載）",
+                "pricePerServing": "TWD 85（每日1包）",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "brand": "m2美度",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "濃密型雙胜膠原6000毫克／包，另有鮭魚精巢萃取、紅石榴、山竹果、維生素C；PDRN毫克待確認",
+                "name": "超能膠原新生飲",
+                "price": "TWD 1380／8包（2026-10-16女子漾建議售價）",
+                "pricePerServing": "TWD 172.5（全聯頁寫每天1包）",
+                "url": "https://woman.udn.com/woman/story/123163/9819249"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若要打同一群人，先把一天成本從276元降下來，或把10袋改成可單日體驗的小盒，否則只會被拿來跟一天85元的6000毫克飲比。",
+              "白皮杉醇10毫克沒有出現在成分表用字裡，開發時要把賣點名稱和成分名對齊，避免賣點寫了、標示對不到。",
+              "4週有感、彈性提升7%不要直接搬。可以保留12000毫克與1000DA這種含量規格，把美容結果留在可核對的試驗，不寫進廣告句。",
+              "劑型已是即飲。若要差異化，可做單包就夠一天的濃度，讓份數和價格好算，不必每天拆兩包。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從中央社2026-09-03葡萄王稿確認上市日，再用購健康成分表與全聯全電商頁對到同一配方和價格。焦點新聞2026-09-15仍在報這款，沒有找到更早的上市日。這是新配方飲品，不是舊膠原飲換口味。蝦皮、momo、IG沒有找到可核對的上市貼文。製造廠商欄就是葡萄王生技本身。",
+            "scoutDate": "2026-12-10"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含魚類及甲殼類製品。含幾丁聚糖，頁面寫不建議孕婦、授乳者及嬰幼兒食用；有服用慢性病藥物者應先問醫師。保存期限2年。",
+            "fullIngredientList": "購健康與全聯全電商內容物：水、魚膠原蛋白、赤藻糖醇(甜味劑)、乳酸菌發酵濾液凍乾(Bifidobacterium lactis)、蘋果濃縮汁、DL-蘋果酸、香料(香料、水)、百香果萃取物(麥芽糊精、百香果萃取)、維生素C、燕窩水解物(麥芽糊精、燕窩水解物)、玄米萃取物(含神經醯胺)(玉米糊精、米抽出物)、蔗糖素(甜味劑)、N-乙醯基-D-葡萄糖胺(糊精、N-乙醯基-D-葡萄糖胺、幾丁聚糖)、本多酸鈣。內容量300毫升（30毫升×10袋）。賣點列的每日量：膠原蛋白12000毫克、日本玄米神經醯胺6毫克、燕窩萃取物70毫克、白皮杉醇10毫克，以及GKK2拾光活菌密生元。白皮杉醇沒有出現在成分表用字裡，含量對不到哪一個原料名，待確認。維生素C與N-乙醯葡萄糖胺的毫克數，成分表沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "12000毫克／日（2包）",
+                "brandedIngredient": "頁面寫日本小分子1000DA",
+                "name": "魚膠原蛋白"
+              },
+              {
+                "amountPerServing": "神經醯胺6毫克／日（2包）",
+                "brandedIngredient": "",
+                "name": "玄米萃取物（含神經醯胺）"
+              },
+              {
+                "amountPerServing": "燕窩萃取物70毫克／日（2包）",
+                "brandedIngredient": "",
+                "name": "燕窩水解物"
+              },
+              {
+                "amountPerServing": "10毫克／日（2包）；成分表沒有這個原料名，對應項目待確認",
+                "brandedIngredient": "",
+                "name": "白皮杉醇"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "GKK2拾光活菌密生元；菌名寫Bifidobacterium lactis",
+                "name": "乳酸菌發酵濾液凍乾"
+              }
+            ],
+            "suggestedUsage": "每日2包，直接喝或配溫開水。極致養護情境寫早晚各1包。"
+          },
+          "id": "grapeking-aurora-ex12000",
+          "images": [
+            {
+              "caption": "葡萄王購健康商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNzEyMjU4MjcvMTc4NjY5NDgyOV9iOTVkMzM3MjQyYjk0MTg3N2EwNi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a2fdda6f2edbb2e1"
+            },
+            {
+              "caption": "全聯全電商商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/PX-PROD/Vendor/200903/de078332a889419ba26921b402f25859.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09-03",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.cna.com.tw/business/chinese/443204",
+              "https://www.shotnews.tw/news/4c3c93ee71a74"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30毫升×10袋",
+                "platform": "葡萄王購健康",
+                "price": 1380,
+                "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30毫升×10袋",
+                "platform": "全聯全電商",
+                "price": 1242,
+                "url": "https://pxbox.es.pxmart.com.tw/product/915999"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年9月3日品牌稿寫官方商城已開賣，實體通路預告10月。官網現價1380元、原價1680元，每日2包所以一盒5天、一天276元，高於娘家青春飲一天約85元。差異是把一天膠原標到12000毫克，並同時放進燕窩萃取70毫克、白皮杉醇10毫克與自家GKK2。機會是含量好跟通路比價，風險是每日成本高，而且4週有感、8週蛻變這類句子容易被看成美容功效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "中央社品牌稿用通勤、冷氣房、熬夜三個情境，把早晚各1包寫成極致養護。",
+                "url": "https://www.cna.com.tw/business/chinese/443204"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "天天12K，美麗OK。",
+            "promotions": [
+              "購健康售價1380元、劃線1680元。",
+              "全聯全電商標價1380元、折後1242元。"
+            ]
+          },
+          "names": {
+            "brand": "葡萄王",
+            "formFactor": "drink",
+            "productEn": "無英文品名，官網與中央社品牌稿只用中文品名。",
+            "productZh": "水潤極光EX12000膠原飲",
+            "variant": "30毫升×10袋"
+          },
+          "packaging": {
+            "flavours": [
+              "頁面有蘋果濃縮汁、百香果萃取與香料，沒有另寫口味名"
+            ],
+            "formFactor": "drink",
+            "packSize": "30毫升×10袋，共300毫升",
+            "packagingNotes": "鋁袋或自立袋的材質本次沒有寫明。開封後頁面建議當天喝完。常溫、避免高溫與陽光。",
+            "servings": "5日份（每日2包）",
+            "userExperience": "待確認。購健康與全聯頁都沒有讀到評分或試喝文字。",
+            "variants": [
+              "10袋單盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "中央社、焦點新聞",
+              "summary": "待確認。看到2026-09-03中央社品牌稿與2026-09-15焦點新聞，沒有讀到貼文數或銷量。"
+            },
+            "observedDate": "2026-12-10",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "葡萄王購健康",
+              "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "一天膠原蛋白12000毫克、1000DA",
+              "燕窩萃取、白皮杉醇、神經醯胺與GKK2同一包",
+              "30毫升撕開即飲"
+            ],
+            "marketingAngle": "一天12K，把水潤保養喝進通勤和睡前。",
+            "targetAudience": "熬夜、冷氣房、想把保養喝進每天的都會成人。品牌稿也把早晚各1包寫成婚禮或高壓時的用法。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30毫升×10袋",
+            "price": 1380,
+            "priceNote": "2026-12-10讀購健康，售價1380元、劃線1680元，頁面寫尚有庫存。食用方法每日2包，10袋等於5日份，1380/5=276。全聯全電商同日標價1380元、折後1242元，不拿折後價當代表標價。膠原12000毫克、神經醯胺6毫克、燕窩萃取70毫克、白皮杉醇10毫克都是頁面寫的每日量。",
+            "pricePerServing": 276,
+            "servings": 5
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-10",
+            "platforms": [
+              {
+                "platform": "葡萄王購健康",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+              },
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://pxbox.es.pxmart.com.tw/product/915999"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_pr",
+              "publisher": "中央社財經訊息，訊息來源葡萄王生技",
+              "title": "熬夜、冷氣房讓好狀態難維持？葡萄王從日常情境切入美容保健",
+              "url": "https://www.cna.com.tw/business/chinese/443204",
+              "whatItContributes": "2026-09-03發稿，寫兩款新品已在官方商城開賣、實體通路預告10月，並寫出12000毫克與使用情境。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_site",
+              "publisher": "葡萄王購健康",
+              "title": "葡萄王水潤極光EX12000膠原飲商品頁",
+              "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+              "whatItContributes": "完整成分表、每日2包、1380元與1680元、過敏原與製造廠商。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商水潤極光EX12000膠原飲",
+              "url": "https://pxbox.es.pxmart.com.tw/product/915999",
+              "whatItContributes": "交叉核對同一成分表，並讀到標價1380元、折後1242元。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "launch_news",
+              "publisher": "焦點新聞",
+              "title": "安心亞凍齡狀態太狂！水潤透亮保養秘密公開",
+              "url": "https://www.shotnews.tw/news/4c3c93ee71a74",
+              "whatItContributes": "2026-09-15仍報導同一款12K膠原飲，用來核對9月上市不是單篇稿。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "中央社2026-09-03轉葡萄王稿，寫兩款新品已在購健康開賣，實體通路預告10月。",
+                "url": "https://www.cna.com.tw/business/chinese/443204"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "other",
+                "signal": "全聯全電商頁標價1380元、折後1242元，成分表與官網一致，仍可下單。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/915999"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "焦點新聞2026-09-15仍以12K膠原飲做保養題，距品牌稿12天。",
+                "url": "https://www.shotnews.tw/news/4c3c93ee71a74"
+              }
+            ],
+            "whyTrending": "2026年9月葡萄王把一天12000毫克的膠原飲和另一款粉一起推上官方商城。"
+          },
+          "vendor": {
+            "brandOwner": "葡萄王生技股份有限公司",
+            "manufacturer": "葡萄王生技股份有限公司",
+            "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "氣色、水光、不用濾鏡都出現在試用文。若廣告把個人心得寫成保證變美或治療暗沉，有美容功效宣稱風險。NutraIngredients是素材獎，不是這罐成品的認證。",
+            "claimedBenefits": [
+              "品牌說歐洲專利美妍菌搭配魚膠原、神經醯胺與玻尿酸鈉，做補水、保水、鎖水。",
+              "柯夢波丹試用文寫約半個月後氣色比較穩、粉很細、味道像兩分甜的覆盆莓蘋果。這是編輯個人感受。",
+              "美麗佳人寫食用一段時間後觸感較水嫩、上妝較服貼。這是報導裡的使用描述，不是試驗結果。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "馬修嚴選",
+                "formFactor": "粉狀",
+                "isThisProduct": true,
+                "keyIngredients": "PBS072、LRH020、PBS067，加NIPPI魚膠原、玻尿酸鈉、玄米神經醯胺；毫克待確認",
+                "name": "益妍優格益生菌",
+                "price": "TWD 1650／30包",
+                "pricePerServing": "TWD 55（每日1包）",
+                "url": "https://www.matthewschoice.com/products/info/i2026033101"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "粉狀",
+                "isThisProduct": false,
+                "keyIngredients": "Geltech膠原標5200毫克、OPITAC穀胱甘肽標50毫克，單包或每日合計待確認",
+                "name": "每日煥采C膠原粉",
+                "price": "TWD 1380／30包",
+                "pricePerServing": "TWD 92（每日2包）",
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "極美雙胜膠原6000毫克／包",
+                "name": "娘家美日膠原青春飲",
+                "price": "TWD 850／10包（2026-12-09 PChome，本次未重載）",
+                "pricePerServing": "TWD 85（每日1包）",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "三株菌號已經公開，但膠原、玻尿酸、神經醯胺都沒有毫克。若做相近品，把每包毫克和菌數印在正面，才跟這罐拉開。",
+              "每天1包55元、2包就110元。定價可以鎖在一天1包的55元附近，並把加強吃法的天數寫清楚，避免消費者算成兩套價格。",
+              "黏口來自玻尿酸鈉。可改成較低黏度的劑量，或做成可直接配優格的條狀，沿用馬修既有的吃法而不是乾吃。",
+              "試用文的氣色句子不要當配方依據。開發文件只採用菌株號、1.7公克和魚、乳過敏原。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "先從柯夢波丹2026-03-31試用文看到品名和價格，再對上官網2026-04-01上市稿，兩天對得上。成分全文不在30入商品頁，改讀LINE禮物7入標示，並註明禮盒已停售、30入是否逐字相同待確認。標示把彩宸生活事業寫成製造廠商或國內負責廠商，沒有另一個代工廠名。就業頁公司名稱括號裡有勝騰食品，產品標示沒有寫它，不當成製造廠。美麗佳人2026-04-27仍當新品報導，沒有找到更早的上市日。",
+            "scoutDate": "2026-12-10"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含魚膠原，官網問答寫對魚類過敏者要留意，非素食。優格含牛乳。7入標示的原產地寫台灣。孕婦是否適用，本次沒有看到，待確認。",
+            "fullIngredientList": "官網30入商品頁沒有貼出成分全文。LINE禮物的7入隨身組標示寫：魚膠原蛋白、覆盆子果汁粉(麥芽糊精、覆盆子濃縮汁)、鳳梨萃取物(鳳梨萃取物(含鳳梨素)、麥芽糊精)、蘋果果汁粉(麥芽糊精、蘋果濃縮汁)、流行鏈球菌發酵物(含透明質酸鈉)、西印度櫻桃粉(西印度櫻桃濃縮汁、麥芽糊精)、乳酸菌(羅伊氏乳桿菌L. reuteri PBS072、鼠李糖桿菌L.rhamnosus LRH020，植物乳桿菌L. plantarum PBS067)、優格(牛乳、乳酸菌(嗜熱鏈球菌S.thermophilus，嗜熱鏈球菌GRX02 S.thermophilus GRX02，嗜酸乳桿菌L.acidophilus，鼠李糖乳桿菌L. rhamnosus，長雙歧桿菌B. longum，乳雙歧桿菌B. lactis))、玄米萃取物(含神經醯胺)(玉米糊精、米抽出物)。該禮盒頁寫商品已停售，30入罐是否逐字相同待確認。各成分毫克與每包菌數，兩頁都沒有寫。每包重量1.7公克來自柯夢波丹，LINE頁的7入也寫每包1.7公克。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "毫克待確認；每包總重1.7公克",
+                "brandedIngredient": "官網問答寫日本NIPPI",
+                "name": "魚膠原蛋白"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "流行鏈球菌發酵物（含透明質酸鈉）；官網寫純度95%以上",
+                "name": "透明質酸鈉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "官網寫日本北海道產玄米",
+                "name": "玄米萃取物（含神經醯胺）"
+              },
+              {
+                "amountPerServing": "每包菌數待確認",
+                "brandedIngredient": "L. reuteri PBS072、L. rhamnosus LRH020、L. plantarum PBS067",
+                "name": "美妍益生菌"
+              }
+            ],
+            "suggestedUsage": "官網寫每日1到2包，多喝水，並寫空腹吸收較好。柯夢波丹寫日常1包配水，加強則早晚各1包。"
+          },
+          "id": "matthews-yiyan-probiotic",
+          "images": [
+            {
+              "caption": "柯夢波丹試用文頁首圖，不是包裝背面",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://hips.hearstapps.com/hmg-prod/images/a2b22b01-0fb6-4542-816c-5e7baa983bc1.jpg?crop=0.987xw:0.211xh;0.00489xw,0.255xh&resize=1200:*"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-04-01",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.matthewschoice.com/content/news/info/1394",
+              "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30入／罐",
+                "platform": "馬修嚴選官網",
+                "price": 1650,
+                "url": "https://www.matthewschoice.com/products/info/i2026033101"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "7入隨身組",
+                "platform": "馬修嚴選官網",
+                "price": 399,
+                "url": "https://www.matthewschoice.com/products/info/i2026022501"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年4月1日品牌公告上市，前一天柯夢波丹已發試用文。30包1650元，若按每天1包是55元，加強成早晚各1包就變110元，落在內服美容的中間而不是膠原飲的高日費。差異是義大利三株美妍菌加上魚膠原、玻尿酸鈉與玄米神經醯胺，可是包裝沒有寫出各成分毫克。機會是優格品牌把保養粉做成日常零食口感，風險是試用文的氣色變化不能當成功效，黏口也已經寫在品牌問答。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "柯夢波丹用30歲以上內養、不用濾鏡當試用角度，並附日常1包與加強2包的吃法。",
+                "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "柯夢波丹 COSMO BEAUTY PAD 試用文",
+                "platform": "美麗媒體",
+                "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+              }
+            ],
+            "keyMessaging": "以菌養顏，補水、保水、鎖水。",
+            "promotions": [
+              "上市稿寫4月1日到30日有養顏組合：益妍1罐加好睡優1罐再加益妍隨身組，組合價3200元、原價3699元。",
+              "2026-12-10官網30入仍是1650元、7入399元，沒有看到該組合還在。"
+            ]
+          },
+          "names": {
+            "brand": "馬修嚴選",
+            "formFactor": "powder",
+            "productEn": "無英文品名，官網新聞與商品頁只用中文品名。",
+            "productZh": "益妍優格益生菌",
+            "variant": "30入罐，每包1.7公克；另有7入隨身組"
+          },
+          "packaging": {
+            "flavours": [
+              "覆盆莓蘋果，品牌說無額外加糖，甜味來自果汁與優格乳糖"
+            ],
+            "formFactor": "powder",
+            "packSize": "30入罐；隨身組7入。每包1.7公克",
+            "packagingNotes": "小包。柯夢波丹寫可放包包。罐裝頁寫可分次配送。30入的外罐材質待確認。",
+            "servings": "30（按每日1包）；每日2包則為15",
+            "userExperience": "柯夢波丹2026-03-31寫粉細、不卡喉、淡覆盆莓蘋果、約兩分甜。官網問答寫玻尿酸鈉會黏口，要配水。沒有看到賣場星等。",
+            "variants": [
+              "30入罐",
+              "7入隨身組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "馬修官網、柯夢波丹、美麗佳人",
+              "summary": "待確認。讀到官網上市稿、柯夢波丹與美麗佳人各1篇，沒有讀到銷量或留言數。"
+            },
+            "observedDate": "2026-12-10",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "馬修嚴選官網",
+              "url": "https://www.matthewschoice.com/products/info/i2026033101"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "義大利三株美妍菌，品牌說有歐洲專利與NutraIngredients素材獎",
+              "NIPPI魚膠原、95%以上玻尿酸鈉、北海道玄米神經醯胺",
+              "無額外加糖，覆盆莓蘋果風味，每包1.7公克"
+            ],
+            "marketingAngle": "用優格品牌的粉，把補水、鎖水、保水吃進一天一包。",
+            "targetAudience": "想用吃的保養、又不想每天喝一瓶膠原的成人，柯夢波丹把對象寫成30歲以上。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30入／罐，每包1.7公克",
+            "price": 1650,
+            "priceNote": "2026-12-10官網30入售價1650元，沒有另寫劃線價。柯夢波丹寫日常每天1包、加強早晚各1包。這裡按每天1包算，1650/30=55。若每天2包，一罐15天、一天110元。7入399元是體驗組，不拿來算30入的每份。4月組合價3200元已過檔期。",
+            "pricePerServing": 55,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "官網問答寫因為透明質酸鈉會黏口，建議配水。公開賣場的負評則數待確認。"
+            ],
+            "commonPraise": [
+              "柯夢波丹寫粉很細、早上直接吃不卡喉，味道是淡的覆盆莓蘋果。"
+            ],
+            "observedDate": "2026-12-10",
+            "platforms": [
+              {
+                "platform": "柯夢波丹",
+                "rating": "待確認",
+                "ratingCount": "1則編輯試用，沒有星等",
+                "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+              },
+              {
+                "platform": "馬修嚴選官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.matthewschoice.com/products/info/i2026033101"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_pr",
+              "publisher": "馬修嚴選",
+              "title": "用吃的養出透亮水潤美光 益妍優格益生菌全新亮麗登場",
+              "url": "https://www.matthewschoice.com/content/news/info/1394",
+              "whatItContributes": "2026-04-01寫正式上市，30入1650元、7入399元，門市與官網開賣。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "influencer",
+              "publisher": "柯夢波丹",
+              "title": "柯夢波丹美妝試用貼：馬修嚴選益妍優格益生菌",
+              "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/",
+              "whatItContributes": "2026-03-31試用，交叉核對4月1日上市前已有樣品；並寫1.7公克、吃法與口感。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_site",
+              "publisher": "馬修嚴選",
+              "title": "益妍優格益生菌30入商品頁",
+              "url": "https://www.matthewschoice.com/products/info/i2026033101",
+              "whatItContributes": "現價1650元、每日1到2包，以及黏口、魚膠原來源、無額外加糖的問答。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "ecommerce",
+              "publisher": "LINE禮物",
+              "title": "LINE禮物益妍7入成分標示",
+              "url": "https://buy.line.me/product/233/10005789_322467961",
+              "whatItContributes": "7入標示的成分全文、每包1.7公克，以及國內負責廠商彩宸生活事業。頁面寫該禮盒已停售。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-10",
+                "platform": "influencer",
+                "signal": "柯夢波丹2026-03-31試用文，寫每包1.7公克、30包1650元、7包399元，並描述覆盆莓蘋果與細粉。",
+                "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "官網新聞2026-04-01寫正式上市，30入1650元、7入399元，門市與官網同步。",
+                "url": "https://www.matthewschoice.com/content/news/info/1394"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "美麗佳人2026-04-27稿、2026-07-03更新，仍把這款寫成近期推出的新益生菌。",
+                "url": "https://www.marieclaire.com.tw/beauty/skin-care/93137"
+              }
+            ],
+            "whyTrending": "2026年4月馬修把優格品牌伸到美妍益生菌，柯夢波丹在上市前一天先發試用文。"
+          },
+          "vendor": {
+            "brandOwner": "彩宸生活事業股份有限公司（馬修嚴選）",
+            "manufacturer": "彩宸生活事業股份有限公司",
+            "taiwanImporterOrDistributor": "彩宸生活事業股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "品牌宣稱國際A.A.100%無添加驗證"
+            ],
+            "claimRiskNote": "調整體質、促進腸道蠕動、順暢有感若寫成治療便秘，有療效宣稱風險。A.A.無添加是添加物宣稱，不是功效認證。",
+            "claimedBenefits": [
+              "品牌說8株菌有13面發明金牌與31項專利，每株有菌號。專利號碼本次沒有逐條核對。",
+              "品牌說添加日本水溶性膳食纖維與台灣益生菌發酵粉，並說順暢有感、從根本調整體質。",
+              "品牌說通過A.A.最高等級100%無添加驗證，拒絕804項香料、色素等添加物，且無添加糖。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "健康好時光",
+                "formFactor": "粉狀",
+                "isThisProduct": true,
+                "keyIngredients": "SG066、S38、BC198、SG105、V3、LR1、ST4、SG031，加Fibryxa與益生菌發酵粉；菌數待確認",
+                "name": "純淨暢快益生菌",
+                "price": "TWD 299／30包",
+                "pricePerServing": "TWD 9.97",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "粉狀",
+                "isThisProduct": false,
+                "keyIngredients": "NextIgY蛋黃粉、12株益生菌、菊苣纖維；每包菌數官網未寫",
+                "name": "初抗抗益生菌",
+                "price": "TWD 1180／30包（2026-12-09官網，本次未重載）",
+                "pricePerServing": "TWD 39.33",
+                "url": "https://www.enkibio.com/products/probiotics"
+              },
+              {
+                "brand": "馬修嚴選",
+                "formFactor": "粉狀",
+                "isThisProduct": false,
+                "keyIngredients": "PBS072、LRH020、PBS067，加魚膠原與玻尿酸鈉；定位是美妍不是順暢",
+                "name": "益妍優格益生菌",
+                "price": "TWD 1650／30包",
+                "pricePerServing": "TWD 55（每日1包）",
+                "url": "https://www.matthewschoice.com/products/info/i2026033101"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "一天約10元已經把順暢益生菌的入門價壓很低。若做相近品，不要再比低價，改把每株菌數印出來，這盒目前沒有寫。",
+              "8個菌號和Fibryxa已經公開。差異可以放在不含大豆與牛乳的後生元，因為標示寫發酵粉含大豆和牛乳，會擋掉部分家庭。",
+              "黏口被寫進注意事項。可把纖維份量調到不黏口，或改成可攪進優格的劑量，並在包裝寫清楚。",
+              "A.A.無添加是這盒的主句。開發時先決定要不要做同等的添加物宣稱，沒有驗證就不要寫100%無添加。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "價格、成分和評價先從Yahoo商品頁讀到，再對上ETtoday 2026-06-16與uniopen 2026-06-17的統一供稿，兩則都寫6月中全新上市。PECOS品牌頁寫健康好時光創立於2026年，這支是系列起點，沒有找到更早的同名商品。博客來標示把製造廠商寫成統一企業，地址在台南市永康區，和Yahoo頁的負責廠商地址一致。PChome有商品頁，價格未整頁重載。這是新品牌的第一支粉，不是舊益生菌換包裝。",
+            "scoutDate": "2026-12-10"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "博客來標示：益生菌發酵粉含大豆、牛乳及其製品。Yahoo注意事項寫依建議量、放在兒童拿不到的地方，並寫高量膳食纖維可能黏口。食品添加物名稱欄寫無。孕婦適用與否，上市稿寫全家人，標示沒有另行列出，待確認。",
+            "fullIngredientList": "Yahoo商品成分，與博客來標示同一段：玉米來源可溶性纖維(Fibryxa)、菊苣纖維、玉米澱粉、八合一複合益生菌(植物乳桿菌 Lactobacillus plantarum SG066、玉米澱粉、副乾酪乳桿菌 Lactobacillus paracasei S38、芽孢乳酸菌 Bacillus coagulans BC198、乳雙歧桿菌 Bifidobacterium lactis SG105、發酵乳桿菌 Lactobacillus fermentum V3、鼠李糖乳桿菌 Lactobacillus rhamnosus LR1、嗜熱鏈球菌 Streptococcus thermophilus ST4、短乳酸桿菌 Lactobacillus brevis SG031)、阿拉伯膠、米糠濃縮物、益生菌發酵粉。各菌株的菌數與毫克，兩頁都沒有寫。博客來另寫益生菌發酵粉含大豆、牛乳及其製品，產地台灣，食品業者登錄字號D-173251209-00000-0。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每包總菌數與各菌株毫克待確認",
+                "brandedIngredient": "SG066、S38、BC198、SG105、V3、LR1、ST4、SG031",
+                "name": "八合一複合益生菌"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Fibryxa",
+                "name": "玉米來源可溶性纖維"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "菊苣纖維"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "上市稿稱為後生元",
+                "name": "益生菌發酵粉"
+              }
+            ],
+            "suggestedUsage": "Yahoo寫食用方法如包裝所示。PECOS品牌頁寫日常每天1包、加強2包。每包公克數以博客來標示的1.5公克為準，Yahoo頁未重列。"
+          },
+          "id": "uni-pure-smooth-probiotic",
+          "images": [
+            {
+              "caption": "Yahoo購物中心商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.yec.tw/zp/MerchandiseImages/c7ca3b2344-Gd-12071988.jpg"
+            },
+            {
+              "caption": "ETtoday廣編配圖，統一提供，不是成分標示",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://cdn2.ettoday.net/images/8789/e8789367.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-06-16",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.ettoday.net/news/20260616/3184564.htm",
+              "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包／30天份",
+                "platform": "Yahoo購物中心",
+                "price": 299,
+                "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30入／盒",
+                "platform": "PChome",
+                "price": null,
+                "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年6月16日統一供稿寫全新上市，原價598元並做買一送一。2026年12月10日Yahoo單盒賣299元、劃線598元，30包當30天，一天約9.97元，比恩基初抗抗一天39.33元低一截。差異是把8株有編號的菌、Fibryxa纖維和後生元放在同一包，並拿A.A.100%無添加當純淨賣點，但是各菌株的菌數沒有寫。機會是大品牌用低日費搶順暢入門，風險是調整體質、順暢有感若寫太滿會碰到療效廣告，而且上市稿與後續電商是同一套品牌文案。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "ETtoday廣編用外食上班族、純淨無添加、存養護三合一當主文，圖文註明統一提供。",
+                "url": "https://www.ettoday.net/news/20260616/3184564.htm"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "純淨暢快，A.A.100%無添加。",
+            "promotions": [
+              "2026-06-16上市稿寫電商限時買一送一，原價每盒598元。",
+              "2026-12-10 Yahoo單盒299元、劃線598元。"
+            ]
+          },
+          "names": {
+            "brand": "健康好時光",
+            "formFactor": "powder",
+            "productEn": "無英文品名，上市稿與Yahoo商品頁只用中文品名。",
+            "productZh": "純淨暢快益生菌",
+            "variant": "30包／盒，Yahoo頁寫30天份"
+          },
+          "packaging": {
+            "flavours": [
+              "上市稿寫無添加糖、保留單純味道。具體風味名待確認"
+            ],
+            "formFactor": "powder",
+            "packSize": "30包／盒。博客來標示1.5公克×30入",
+            "packagingNotes": "粉包。Yahoo寫置於陰涼乾燥處，冷藏更佳。高量纖維可能黏口。",
+            "servings": "30（頁面寫30天份，按每天1包）",
+            "userExperience": "Yahoo 95則、4.9分。讀到的句子多是CP值、品牌信任和出貨，沒有讀到對味道或效果的具體描述。黏口只出現在注意事項，不是留言。",
+            "variants": [
+              "單盒30包",
+              "上市檔期的買一送一兩盒組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "Yahoo購物中心商品頁",
+              "summary": "Yahoo購物中心95則評價，頁面同時寫商品品質、符合度、包裝都是4.9。沒有讀到銷售件數。"
+            },
+            "observedDate": "2026-12-10",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "Yahoo購物中心",
+              "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "8株有菌號，加上Fibryxa纖維與益生菌發酵粉",
+              "品牌說通過A.A.100%無添加，拒絕804項香料與色素",
+              "30包盒，Yahoo現價一天不到10元"
+            ],
+            "marketingAngle": "新品牌的第一支益生菌，用無添加和一天不到10元做順暢入門。",
+            "targetAudience": "外食、想要低單價順暢保養的成人與家庭。上市稿點名上班族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包／盒",
+            "price": 299,
+            "priceNote": "2026-12-10 Yahoo單盒售價299元、劃線598元，頁面寫30包／30天份。299/30=9.9666，每份記9.97。上市稿原價598元，若用劃線價則一天19.93元。買一送一是6月檔期，不拿來除。PChome搜尋摘要339元未整頁重載，不採。博客來標示寫1.5公克×30入，Yahoo這頁沒有重列公克數。",
+            "pricePerServing": 9.97,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "本次讀到的Yahoo留言多在包裝和出貨，沒有看到具體負評，待確認。"
+            ],
+            "commonPraise": [
+              "Yahoo可見留言寫品質優、第一次買來試、覺得CP值高、包裝完整、出貨快。",
+              "有一則2026-11-27留言寫因為是統一品牌所以放心。"
+            ],
+            "observedDate": "2026-12-10",
+            "platforms": [
+              {
+                "platform": "Yahoo購物中心",
+                "rating": "4.9",
+                "ratingCount": "95",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+              },
+              {
+                "platform": "PChome",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_pr",
+              "publisher": "ETtoday，圖文由統一提供",
+              "title": "統一健康好時光純淨暢快益生菌純淨上市",
+              "url": "https://www.ettoday.net/news/20260616/3184564.htm",
+              "whatItContributes": "2026-06-16廣編，寫全新上市、原價598元、買一送一，以及8益菌、益生元、後生元和A.A.驗證。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_pr",
+              "publisher": "uniopen，署統一企業",
+              "title": "uniopen同一則上市稿",
+              "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883",
+              "whatItContributes": "2026-06-17再次刊出同一上市訊息，日期與6月16日稿一致。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "ecommerce",
+              "publisher": "Yahoo購物中心",
+              "title": "Yahoo購物中心純淨暢快益生菌",
+              "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+              "whatItContributes": "成分全文、299元與598元、4.9分與95則評價，以及部分留言。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "ecommerce",
+              "publisher": "博客來",
+              "title": "博客來純淨暢快益生菌標示",
+              "url": "https://www.books.com.tw/products/N001958387",
+              "whatItContributes": "同一段成分、1.5公克×30入、製造廠商統一企業、大豆與牛乳過敏原。頁面是兩盒組。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "ETtoday 2026-06-16廣編，圖文由統一提供，寫全新上市、原價598元、電商買一送一。",
+                "url": "https://www.ettoday.net/news/20260616/3184564.htm"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "other",
+                "signal": "Yahoo購物中心2026-12-10售價299元、劃線598元，4.9分、95則評價。",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "pchome",
+                "signal": "PChome有同名商品頁。搜尋摘要曾出現339元與8則評價，本次未整頁重載，不採用那個價格。",
+                "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ"
+              }
+            ],
+            "whyTrending": "2026年6月統一用新品牌健康好時光推第一支益生菌，12月Yahoo還在用299元賣30包。"
+          },
+          "vendor": {
+            "brandOwner": "統一企業股份有限公司",
+            "manufacturer": "統一企業股份有限公司",
+            "taiwanImporterOrDistributor": "統一企業股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "新聞已寫明不是藥品、沒有預防或治療效能。若後續廣告把明亮、晶亮寫成改善視力或治療眼疾，有療效宣稱風險。五項專利的號碼本次沒有核對。",
+            "claimedBenefits": [
+              "新聞說產品以鮑魚萃取結合漢方與五項專利原料，提供和葉黃素產品不同的營養補充。",
+              "官網套組頁說鮑魚提取物、含芸香苷的酵母粉、花青素來源的山桑子，適合長時間使用3C的人做日常補給。",
+              "風傳媒引述業者，提醒仍要均衡飲食、規律作息，並寫本品不是藥品。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "起動生技",
+                "formFactor": "膠囊",
+                "isThisProduct": true,
+                "keyIngredients": "鮑魚萃取、五項專利原料與決明子等漢方；每份毫克待確認",
+                "name": "明金清",
+                "price": "TWD 1824／60粒",
+                "pricePerServing": "待確認（每日粒數未讀到）",
+                "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "葉黃素約10毫克／粒、玉米黃素約2毫克／粒；每日1到2粒",
+                "name": "視易適葉黃素",
+                "price": "建議售價TWD 1980、優惠價TWD 1320／30粒",
+                "pricePerServing": "優惠價每日1粒約TWD 44",
+                "url": "https://www.daikenshop.com/product.php?code=0000000000028"
+              },
+              {
+                "brand": "悠活原力",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "FloraGLO葉黃素30毫克／粒、Zanthin蝦紅素2毫克／粒；每日1粒",
+                "name": "金盞花萃取葉黃素加蝦紅素",
+                "price": "TWD 1180／30粒",
+                "pricePerServing": "約TWD 39.33",
+                "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "先補上每日粒數和每粒鮑魚萃取毫克。現在1824元無法換成一天多少錢，專業比較會停在這裡。",
+              "葉黃素競品都把10毫克或30毫克寫在前面。若要做3C族的另一條路，可以把芸香苷、花青素的毫克寫出來，而不是只寫專利原料名稱。",
+              "製造廠目前是未知。若這條配方要進開發，先確認代工和鮑魚原料產地，新聞沒有寫。",
+              "新聞已經主動寫不是藥品。廣告句停在營養補充即可，不要加視力、治療或取代葉黃素的療效比較。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從經濟日報與風傳媒2026-09-21兩則報導確認今年8月上市，兩則原料名單一致，風傳媒多了推薦人與不是藥品的句子。理財周刊同日是同一篇商傳媒稿，不另當獨立上市日。精確到日的日期沒有，所以上市日只寫2026-08。單盒價格用FindPrice上的蝦皮官方店1824元，沒有打開蝦皮商品內頁，所以沒有銷量和星等。官網、新聞和公司登記都沒有代工廠名，製造廠填未知。沒有找到這盒在三年前就存在的頁面。",
+            "scoutDate": "2026-12-10"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "待確認。風傳媒寫明金清為一般食品、不是藥品，不具預防或治療疾病的效能。沒有看到過敏原全文。鮑魚來源的海鮮過敏是否標示，待確認。",
+            "fullIngredientList": "完整包裝成分表、膠囊殼與每份毫克本次沒有讀到。以下不是包裝標示順序，只列2026-09-21經濟日報、風傳媒與官網套組頁寫出的原料：鮑魚萃取、專利酵母粉、專利十益莓莓果萃取粉、專利葡萄籽萃取粉、專利超級綠蜂膠萃取、專利微脂體山桑子萃取粉、決明子、白芍、杭菊花、黃精、枸杞、熟地、珍珠粉。風傳媒另寫這些原料涵蓋芸香苷、花青素、多酚與前花青素，沒有毫克。輔料待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "鮑魚萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "官網套組頁寫含芸香苷",
+                "name": "專利酵母粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "專利微脂體山桑子萃取粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "專利十益莓莓果萃取粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "專利葡萄籽萃取粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "專利超級綠蜂膠萃取"
+              }
+            ],
+            "suggestedUsage": "待確認。風傳媒寫食用方式應以包裝標示與官方公告為準，本次沒有讀到每日幾粒。"
+          },
+          "id": "startbio-mingjinqing",
+          "images": [
+            {
+              "caption": "風傳媒新聞配圖，起動生技提供，不是成分標示",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://images.storm.mg/cloud/bcf138ab52284d5e7e37482ccb615b352286cc29.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2219218%2FySQnjkFjWxMJV4k3Z3LkoGuBijntMJwuwfXpq7Np.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-08",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://money.udn.com/money/story/5635/9768151",
+              "https://www.storm.mg/article/11166469"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒／盒",
+                "platform": "蝦皮商城（FindPrice所列官方店）",
+                "price": 1824,
+                "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "5+1盒與10+3盒組；單盒價這頁沒有單獨列出",
+                "platform": "起動生技官網",
+                "price": null,
+                "url": "https://www.startbiotechnology.com/"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年9月21日多家報導都寫今年8月上市，但是沒有寫到幾號。FindPrice在2026年12月列出蝦皮官方店單盒60粒1824元，每日幾粒沒有讀到，所以一天多少錢仍待確認。它不用葉黃素當主成份，改放鮑魚萃取、五項專利原料和決明子等漢方，跟大研、悠活那種標毫克的葉黃素不同。機會是3C族想要葉黃素以外的選擇，風險是完整成分表、每份毫克和製造廠都還沒對到包裝，劉福助只出現在新聞稿。若廣告把明亮寫成改善視力，就會碰到療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "風傳媒配圖說明由起動生技提供，文案把劉福助和鮑魚漢方放在一起，並附不是藥品的句子。",
+                "url": "https://www.storm.mg/article/11166469"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "劉福助",
+                "platform": "新聞稿推薦人",
+                "url": "https://www.storm.mg/article/11166469"
+              }
+            ],
+            "keyMessaging": "3C族的營養補充不一定只有葉黃素。",
+            "promotions": [
+              "FindPrice列出蝦皮官方店單盒1824元、5+1組9120元、10+3組18240元。",
+              "官網首頁看得到5+1與10+3套組，單盒數字本次沒有從套組頁複核。"
+            ]
+          },
+          "names": {
+            "brand": "起動生技",
+            "formFactor": "capsule",
+            "productEn": "無英文品名，新聞與官網只用中文品名。",
+            "productZh": "明金清",
+            "variant": "60粒／盒"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "capsule",
+            "packSize": "60粒／盒",
+            "packagingNotes": "新聞與比價頁都寫60粒盒。瓶或鋁箔、膠囊顏色本次沒有看到，待確認。",
+            "servings": "待確認",
+            "userExperience": "待確認。沒有讀到試吃或評價描述粒徑、味道或是否好吞。",
+            "variants": [
+              "1盒",
+              "5+1盒",
+              "10+3盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "經濟日報、風傳媒、理財周刊",
+              "summary": "2026-09-21經濟日報、風傳媒、理財周刊都有上市稿。沒有讀到銷量、評價則數或社群貼文數。"
+            },
+            "observedDate": "2026-12-10",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "蝦皮商城",
+              "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "鮑魚萃取加大棗類漢方，不是以葉黃素當主標",
+              "五項專利原料：酵母、十益莓、葡萄籽、綠蜂膠、微脂體山桑子",
+              "60粒盒，蝦皮官方店單盒1824元"
+            ],
+            "marketingAngle": "3C族不一定只補葉黃素，這盒用鮑魚和漢方做另一種每日膠囊。",
+            "targetAudience": "長時間用手機、電腦的成人。新聞把它放在葉黃素以外的3C族營養補充。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒／盒",
+            "price": 1824,
+            "priceNote": "2026-12-10 FindPrice列出蝦皮商城「起動生物科技官方唯一直營」明金清1入組（60粒／盒）1824元。官網首頁看得到5+1與10+3套組，套組頁本次擷取沒有留下可複核的單盒價，所以不用套組去除粒數。每日幾粒沒有讀到，份數與每份價格留空。5+1組在FindPrice是9120元，和單盒1824元乘6盒相同，只當交叉，不另算每日成本。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-10",
+            "platforms": [
+              {
+                "platform": "FindPrice所列蝦皮官方店",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+              },
+              {
+                "platform": "起動生技官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.startbiotechnology.com/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "3C族保健不只葉黃素？起動生技明金清漢方鮑魚複方新品上市",
+              "url": "https://money.udn.com/money/story/5635/9768151",
+              "whatItContributes": "2026-09-21報導，寫今年8月正式上市，並列出五項專利原料與漢方素材。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "launch_news",
+              "publisher": "風傳媒",
+              "title": "3C族營養補充新選擇 起動生技明金清漢方鮑魚複方上市",
+              "url": "https://www.storm.mg/article/11166469",
+              "whatItContributes": "同一天另一則報導，同樣寫8月上市，並多寫劉福助與不是藥品的句子。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "ecommerce",
+              "publisher": "FindPrice",
+              "title": "FindPrice起動生物科技價格列表",
+              "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80",
+              "whatItContributes": "2026年12月頁面列出蝦皮官方店單盒60粒1824元，以及5+1、10+3組價格。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_site",
+              "publisher": "起動生物科技",
+              "title": "起動生物科技官網",
+              "url": "https://www.startbiotechnology.com/",
+              "whatItContributes": "首頁有明金清套組，並標統一編號90408839、食品業登錄字號B-190408839-00000-0。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "industry_report",
+              "publisher": "公司資訊網",
+              "title": "起動生物科技有限公司登記",
+              "url": "https://tw-company.info/company/90408839",
+              "whatItContributes": "統編90408839對上公司名起動生物科技有限公司，地址在臺中市烏日區。沒有寫明金清的製造廠。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "風傳媒2026-09-21寫今年8月上市，並寫劉福助擔任推薦人。",
+                "url": "https://www.storm.mg/article/11166469"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "經濟日報2026-09-21同樣寫今年8月正式上市，原料名單與風傳媒一致。",
+                "url": "https://money.udn.com/money/story/5635/9768151"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "other",
+                "signal": "FindPrice 2026年12月頁列出蝦皮商城官方店單盒60粒1824元，同頁還有5+1與10+3組。",
+                "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+              }
+            ],
+            "whyTrending": "2026年8月才上市的3C族複方，9月新聞集中報導，賣點是鮑魚加漢方而不是葉黃素。"
+          },
+          "vendor": {
+            "brandOwner": "起動生物科技有限公司",
+            "manufacturer": "未知",
+            "taiwanImporterOrDistributor": "起動生物科技有限公司（官網與蝦皮官方店自售）"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "光亮、4週有感、極光蛻變若寫成確定改變膚色，有美容功效宣稱風險。穀胱甘肽也常被拿去講美白，包裝已對孕婦與嬰幼兒設避免食用，廣告不宜再加碼療效。",
+            "claimedBenefits": [
+              "品牌說韓國5.2K小分子膠原搭配穀胱甘肽、神經醯胺、紅石榴、維生素C與GKK2。",
+              "品牌稿把粉劑和飲一起說成4週水潤有感、8週進一步感受極光蛻變。",
+              "商品頁問答說連續吃4到12週以上、搭配飲食，比較容易有感覺。這是頁面建議，不是試驗結論。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "葡萄王",
+                "formFactor": "粉狀",
+                "isThisProduct": true,
+                "keyIngredients": "Geltech膠原標5200毫克、OPITAC穀胱甘肽標50毫克，單包或每日合計待確認",
+                "name": "每日煥采C膠原粉",
+                "price": "TWD 1380／30包",
+                "pricePerServing": "TWD 92（每日2包）",
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "極美雙胜膠原6000毫克／包",
+                "name": "娘家美日膠原青春飲",
+                "price": "TWD 850／10包（2026-12-09 PChome，本次未重載）",
+                "pricePerServing": "TWD 85（每日1包）",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "魚膠原12000毫克／日、燕窩萃取70毫克／日、白皮杉醇10毫克／日",
+                "name": "水潤極光EX12000膠原飲",
+                "price": "TWD 1380／10袋",
+                "pricePerServing": "TWD 276（每日2包）",
+                "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "5200毫克和50毫克要標成每包或每日。現在賣點和食用份數對不起來，跟12K飲那種寫明每天的標法差一截。",
+              "一天92元已經靠近娘家青春飲。若要再拉開，可做15包的半月裝，或把穀胱甘肽的對象限制寫進第一句，不要只放在注意事項。",
+              "含食用紅色六號與藍色一號，又主打光亮。若要打在意添加物的人，配方可以拿掉人工色素，這點12K飲的成分表也沒有這兩個色素。",
+              "不要和自家12K飲用同一句4週有感。粉劑的差異應放在穀胱甘肽50毫克和可沖可吃，而不是再講一次極光蛻變。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "和12K膠原飲出現在同一篇2026-09-03品牌稿，但是配方不同：這款是粉，有穀胱甘肽、蠶絲蛋白、石榴與黑嘉麗果汁，沒有燕窩水解物和幾丁聚糖。不是12K飲的換口味。成分與價格以購健康商品頁為準。沒有找到更早的上市日。製造廠商欄就是葡萄王生技。蝦皮與momo沒有拿來當價格。",
+            "scoutDate": "2026-12-10"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含魚類製品。對穀胱甘肽過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用。請依建議量，勿過量。保存期限2年。含食用紅色六號與食用藍色一號。",
+            "fullIngredientList": "購健康內容物：魚膠原蛋白、玉米來源可溶性纖維、即溶黑嘉麗果汁粉[砂糖、麥芽糊精、黑嘉麗濃縮汁、蘋果濃縮汁、檸檬酸、檸檬酸鈉、香料(香料、焦糖色素)、葡萄色素(食用紅色六號、麥芽糊精、食用藍色一號)、食用紅色六號]、赤藻糖醇(甜味劑)、乳酸菌發酵濾液凍乾(Bifidobacterium lactis)、複方維生素C (維生素C、柑橘萃取物、米糠粉)、DL-蘋果酸、二氧化矽、香料(麥芽糊精、海藻糖、香料、辛烯基丁二酸鈉澱粉)、榖胱甘肽、鰹魚彈力蛋白、蠶絲蛋白(蠶絲蛋白、樹薯糊精)、玄米萃取物(玉米糊精、米抽出物)、醋磺內酯鉀(甜味劑)、石榴抽出物(石榴抽出物、麥芽糊精)、蔗糖素(甜味劑)。內容量120公克（4公克×30包）。賣點另寫韓國Geltech膠原胜肽5200毫克、日本OPITAC穀胱甘肽50毫克、Oricera日本玄米神經醯胺、Vique西班牙紅石榴萃取、GKK2拾光活菌密生元。神經醯胺、紅石榴與維生素C的毫克數，成分表沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "頁面標5200毫克，未註明是單包或每日2包，待確認",
+                "brandedIngredient": "韓國Geltech；品牌稿另寫1000DA三重膠原",
+                "name": "魚膠原蛋白"
+              },
+              {
+                "amountPerServing": "頁面標50毫克，未註明是單包或每日2包，待確認",
+                "brandedIngredient": "日本OPITAC",
+                "name": "穀胱甘肽"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Oricera",
+                "name": "玄米萃取物"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Vique",
+                "name": "石榴抽出物"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "GKK2拾光活菌密生元；菌名寫Bifidobacterium lactis",
+                "name": "乳酸菌發酵濾液凍乾"
+              }
+            ],
+            "suggestedUsage": "每日2包，直接吃或配溫開水。問答建議用約40到60度的溫水，避免滾水。品牌稿的日常情境是早晚各1包粉。"
+          },
+          "id": "grapeking-glow-c-powder",
+          "images": [
+            {
+              "caption": "葡萄王購健康每日煥采C膠原粉商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNzEyMjMxNjAvMTc4NjY5MzE0NF8yM2NmMzE0YzAyMDc1NjQyMGU0Ny5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=ae1ebb03e67b596e"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09-03",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.cna.com.tw/business/chinese/443204",
+              "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "4公克×30包",
+                "platform": "葡萄王購健康",
+                "price": 1380,
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "同一天品牌稿把粉劑和12K飲一起推出，粉劑走每日兩包、一盒15天。官網現價1380元、原價1580元，一天92元，落在娘家青春飲一天85元附近，低於12K飲一天276元。差異是韓國Geltech膠原標5200毫克、日本OPITAC穀胱甘肽標50毫克，並加紅石榴與神經醯胺，但是頁面沒寫這兩個數字是單包還是兩包合計。機會是粉劑更好做日常價，風險是穀胱甘肽標了孕婦與嬰幼兒避免食用，光亮有感的句子一樣有廣告風險。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌稿把早晨兩包粉、睡前一包飲寫成約會前的雙效加強。",
+                "url": "https://www.cna.com.tw/business/chinese/443204"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "4D加成，光亮OK。",
+            "promotions": [
+              "單盒售價1380元、劃線1580元。",
+              "兩盒組售價2680元、劃線3160元，頁面稱30天煥采調理計畫。"
+            ]
+          },
+          "names": {
+            "brand": "葡萄王",
+            "formFactor": "powder",
+            "productEn": "無英文品名，官網與中央社品牌稿只用中文品名。",
+            "productZh": "每日煥采C膠原粉",
+            "variant": "4公克×30包"
+          },
+          "packaging": {
+            "flavours": [
+              "即溶黑嘉麗果汁粉，含砂糖與香料"
+            ],
+            "formFactor": "powder",
+            "packSize": "4公克×30包，共120公克",
+            "packagingNotes": "粉包。問答寫可直接倒入口或用溫開水、牛奶、豆漿。開封後要封緊，避免受潮結塊。常溫、避免陽光，建議25度以下。",
+            "servings": "15日份（每日2包）",
+            "userExperience": "待確認。商品頁沒有讀到評分。問答只說可用溫水溶解，沒有試吃者描述甜度或結塊。",
+            "variants": [
+              "30包單盒",
+              "兩盒組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "中央社品牌稿、瑩在健康",
+              "summary": "待確認。上市稿與2026-09-15瑩在健康都有寫到這款，沒有讀到銷量或討論則數。"
+            },
+            "observedDate": "2026-12-10",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "葡萄王購健康",
+              "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "Geltech膠原胜肽與OPITAC穀胱甘肽",
+              "紅石榴、神經醯胺、維生素C與GKK2",
+              "4公克粉，可直接吃或溫水沖"
+            ],
+            "marketingAngle": "早C晚粉，用一天兩包把光亮保養吃進日常。",
+            "targetAudience": "想每天吃、不想一天花到12K飲那種價錢的都會成人。品牌稿把粉劑放在早晨和睡前的日常基礎。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "4公克×30包",
+            "price": 1380,
+            "priceNote": "2026-12-10讀購健康，售價1380元、劃線1580元。使用方法每日2包，30包等於15日份，1380/15=92。兩盒組2680元不拿來算單份。Geltech 5200毫克與OPITAC穀胱甘肽50毫克，頁面沒有寫是單包還是每日兩包的合計。",
+            "pricePerServing": 92,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-10",
+            "platforms": [
+              {
+                "platform": "葡萄王購健康",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_pr",
+              "publisher": "中央社財經訊息，訊息來源葡萄王生技",
+              "title": "熬夜、冷氣房讓好狀態難維持？葡萄王從日常情境切入美容保健",
+              "url": "https://www.cna.com.tw/business/chinese/443204",
+              "whatItContributes": "2026-09-03把每日煥采C膠原粉列為新品，並寫韓國5.2K膠原、穀胱甘肽，以及孕婦等避免食用。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "brand_site",
+              "publisher": "葡萄王購健康",
+              "title": "葡萄王每日煥采C膠原粉商品頁",
+              "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+              "whatItContributes": "完整成分表、每日2包、1380元與1580元、過敏原與製造廠商。"
+            },
+            {
+              "accessed": "2026-12-10",
+              "channel": "launch_news",
+              "publisher": "瑩在健康",
+              "title": "葡萄王生技搶攻後體重與美容保養",
+              "url": "https://yinghealth.tw/368.html",
+              "whatItContributes": "2026-09-15再次把膠原粉和膠原飲寫成雙新品，用來核對9月上市。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "2026-09-03品牌稿把每日煥采C膠原粉和12K飲並列為雙新品，並寫粉劑含穀胱甘肽。",
+                "url": "https://www.cna.com.tw/business/chinese/443204"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "other",
+                "signal": "購健康仍標新品上市，售價1380元、劃線1580元，頁面寫尚有庫存。",
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              },
+              {
+                "observedDate": "2026-12-10",
+                "platform": "google",
+                "signal": "瑩在健康2026-09-15報導雙膠原新品，粉劑是其中一款。",
+                "url": "https://yinghealth.tw/368.html"
+              }
+            ],
+            "whyTrending": "2026年9月和12K膠原飲同一天上市，粉劑用穀胱甘肽和5200毫克膠原打每天吃的保養。"
+          },
+          "vendor": {
+            "brandOwner": "葡萄王生技股份有限公司",
+            "manufacturer": "葡萄王生技股份有限公司",
+            "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-10 保健新品"
+    },
+    {
+      "channelsCovered": [
+        "brand_pr",
+        "ecommerce",
+        "influencer",
+        "news"
+      ],
       "date": "2026-12-09",
       "example": false,
       "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-09往回3年內。管道為品牌新聞稿、電商、網紅、新聞，沒有五筆同一管道。台糖好漾黑珍珠有2025-12-18上市日，但沒讀到標價與鐵毫克，未列入。克寧UC-II官網寫4/1、新聞稿在2026-05-21，日期不一致，未列入。禾寶藍只有2026-11-18同一篇轉載，未列入。白蘭氏養蔘元氣凍是新口味。比菲多冰糖軟糖只看到口感升級。KINDA便便順是回歸。優尼康2代與威瑪舒培有新聞日，但沒有對到含量與價格。未來森活PRO在Threads只有到貨預告。IG、抖音、X、露天、蝦皮這次沒有找到可核對的上市貼文，趨勢訊號用Google新聞、momo、PChome、官網與試用文。",
@@ -1794,6 +3248,563 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "4週有感、8週蛻變、彈性提升7%都像美容效果。食品廣告若把這些句子寫成保證改變膚況，有療效或誇大宣稱風險。百分比的試驗報告本次沒有核對。",
+        "claimedBenefits": [
+          "品牌說一天補充膠原蛋白12000毫克，並寫4週水潤有感、8週進一步感受極光蛻變。",
+          "品牌說燕窩萃取物70毫克對應彈性提升7%，神經醯胺6毫克對應4週含水量有感。",
+          "品牌說GKK2拾光活菌密生元輔助配方裡的成分一起發揮。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "葡萄王",
+            "formFactor": "飲品",
+            "isThisProduct": true,
+            "keyIngredients": "魚膠原12000毫克／日、神經醯胺6毫克／日、燕窩萃取70毫克／日、白皮杉醇10毫克／日",
+            "name": "水潤極光EX12000膠原飲",
+            "price": "TWD 1380／10袋",
+            "pricePerServing": "TWD 276（每日2包）",
+            "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "極美雙胜膠原6000毫克／包；其他複方毫克待確認",
+            "name": "娘家美日膠原青春飲",
+            "price": "TWD 850／10包（2026-12-09 PChome，本次未重載）",
+            "pricePerServing": "TWD 85（每日1包）",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "brand": "m2美度",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "濃密型雙胜膠原6000毫克／包，另有鮭魚精巢萃取、紅石榴、山竹果、維生素C；PDRN毫克待確認",
+            "name": "超能膠原新生飲",
+            "price": "TWD 1380／8包（2026-10-16女子漾建議售價）",
+            "pricePerServing": "TWD 172.5（全聯頁寫每天1包）",
+            "url": "https://woman.udn.com/woman/story/123163/9819249"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若要打同一群人，先把一天成本從276元降下來，或把10袋改成可單日體驗的小盒，否則只會被拿來跟一天85元的6000毫克飲比。",
+          "白皮杉醇10毫克沒有出現在成分表用字裡，開發時要把賣點名稱和成分名對齊，避免賣點寫了、標示對不到。",
+          "4週有感、彈性提升7%不要直接搬。可以保留12000毫克與1000DA這種含量規格，把美容結果留在可核對的試驗，不寫進廣告句。",
+          "劑型已是即飲。若要差異化，可做單包就夠一天的濃度，讓份數和價格好算，不必每天拆兩包。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從中央社2026-09-03葡萄王稿確認上市日，再用購健康成分表與全聯全電商頁對到同一配方和價格。焦點新聞2026-09-15仍在報這款，沒有找到更早的上市日。這是新配方飲品，不是舊膠原飲換口味。蝦皮、momo、IG沒有找到可核對的上市貼文。製造廠商欄就是葡萄王生技本身。",
+        "scoutDate": "2026-12-10"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含魚類及甲殼類製品。含幾丁聚糖，頁面寫不建議孕婦、授乳者及嬰幼兒食用；有服用慢性病藥物者應先問醫師。保存期限2年。",
+        "fullIngredientList": "購健康與全聯全電商內容物：水、魚膠原蛋白、赤藻糖醇(甜味劑)、乳酸菌發酵濾液凍乾(Bifidobacterium lactis)、蘋果濃縮汁、DL-蘋果酸、香料(香料、水)、百香果萃取物(麥芽糊精、百香果萃取)、維生素C、燕窩水解物(麥芽糊精、燕窩水解物)、玄米萃取物(含神經醯胺)(玉米糊精、米抽出物)、蔗糖素(甜味劑)、N-乙醯基-D-葡萄糖胺(糊精、N-乙醯基-D-葡萄糖胺、幾丁聚糖)、本多酸鈣。內容量300毫升（30毫升×10袋）。賣點列的每日量：膠原蛋白12000毫克、日本玄米神經醯胺6毫克、燕窩萃取物70毫克、白皮杉醇10毫克，以及GKK2拾光活菌密生元。白皮杉醇沒有出現在成分表用字裡，含量對不到哪一個原料名，待確認。維生素C與N-乙醯葡萄糖胺的毫克數，成分表沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "12000毫克／日（2包）",
+            "brandedIngredient": "頁面寫日本小分子1000DA",
+            "name": "魚膠原蛋白"
+          },
+          {
+            "amountPerServing": "神經醯胺6毫克／日（2包）",
+            "brandedIngredient": "",
+            "name": "玄米萃取物（含神經醯胺）"
+          },
+          {
+            "amountPerServing": "燕窩萃取物70毫克／日（2包）",
+            "brandedIngredient": "",
+            "name": "燕窩水解物"
+          },
+          {
+            "amountPerServing": "10毫克／日（2包）；成分表沒有這個原料名，對應項目待確認",
+            "brandedIngredient": "",
+            "name": "白皮杉醇"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "GKK2拾光活菌密生元；菌名寫Bifidobacterium lactis",
+            "name": "乳酸菌發酵濾液凍乾"
+          }
+        ],
+        "suggestedUsage": "每日2包，直接喝或配溫開水。極致養護情境寫早晚各1包。"
+      },
+      "id": "grapeking-aurora-ex12000",
+      "images": [
+        {
+          "caption": "葡萄王購健康商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNzEyMjU4MjcvMTc4NjY5NDgyOV9iOTVkMzM3MjQyYjk0MTg3N2EwNi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=a2fdda6f2edbb2e1"
+        },
+        {
+          "caption": "全聯全電商商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/PX-PROD/Vendor/200903/de078332a889419ba26921b402f25859.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09-03",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.cna.com.tw/business/chinese/443204",
+          "https://www.shotnews.tw/news/4c3c93ee71a74"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30毫升×10袋",
+            "platform": "葡萄王購健康",
+            "price": 1380,
+            "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30毫升×10袋",
+            "platform": "全聯全電商",
+            "price": 1242,
+            "url": "https://pxbox.es.pxmart.com.tw/product/915999"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年9月3日品牌稿寫官方商城已開賣，實體通路預告10月。官網現價1380元、原價1680元，每日2包所以一盒5天、一天276元，高於娘家青春飲一天約85元。差異是把一天膠原標到12000毫克，並同時放進燕窩萃取70毫克、白皮杉醇10毫克與自家GKK2。機會是含量好跟通路比價，風險是每日成本高，而且4週有感、8週蛻變這類句子容易被看成美容功效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "中央社品牌稿用通勤、冷氣房、熬夜三個情境，把早晚各1包寫成極致養護。",
+            "url": "https://www.cna.com.tw/business/chinese/443204"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "天天12K，美麗OK。",
+        "promotions": [
+          "購健康售價1380元、劃線1680元。",
+          "全聯全電商標價1380元、折後1242元。"
+        ]
+      },
+      "names": {
+        "brand": "葡萄王",
+        "formFactor": "drink",
+        "productEn": "無英文品名，官網與中央社品牌稿只用中文品名。",
+        "productZh": "水潤極光EX12000膠原飲",
+        "variant": "30毫升×10袋"
+      },
+      "packaging": {
+        "flavours": [
+          "頁面有蘋果濃縮汁、百香果萃取與香料，沒有另寫口味名"
+        ],
+        "formFactor": "drink",
+        "packSize": "30毫升×10袋，共300毫升",
+        "packagingNotes": "鋁袋或自立袋的材質本次沒有寫明。開封後頁面建議當天喝完。常溫、避免高溫與陽光。",
+        "servings": "5日份（每日2包）",
+        "userExperience": "待確認。購健康與全聯頁都沒有讀到評分或試喝文字。",
+        "variants": [
+          "10袋單盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "中央社、焦點新聞",
+          "summary": "待確認。看到2026-09-03中央社品牌稿與2026-09-15焦點新聞，沒有讀到貼文數或銷量。"
+        },
+        "observedDate": "2026-12-10",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "葡萄王購健康",
+          "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "一天膠原蛋白12000毫克、1000DA",
+          "燕窩萃取、白皮杉醇、神經醯胺與GKK2同一包",
+          "30毫升撕開即飲"
+        ],
+        "marketingAngle": "一天12K，把水潤保養喝進通勤和睡前。",
+        "targetAudience": "熬夜、冷氣房、想把保養喝進每天的都會成人。品牌稿也把早晚各1包寫成婚禮或高壓時的用法。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30毫升×10袋",
+        "price": 1380,
+        "priceNote": "2026-12-10讀購健康，售價1380元、劃線1680元，頁面寫尚有庫存。食用方法每日2包，10袋等於5日份，1380/5=276。全聯全電商同日標價1380元、折後1242元，不拿折後價當代表標價。膠原12000毫克、神經醯胺6毫克、燕窩萃取70毫克、白皮杉醇10毫克都是頁面寫的每日量。",
+        "pricePerServing": 276,
+        "servings": 5
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-10",
+        "platforms": [
+          {
+            "platform": "葡萄王購健康",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+          },
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://pxbox.es.pxmart.com.tw/product/915999"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_pr",
+          "publisher": "中央社財經訊息，訊息來源葡萄王生技",
+          "title": "熬夜、冷氣房讓好狀態難維持？葡萄王從日常情境切入美容保健",
+          "url": "https://www.cna.com.tw/business/chinese/443204",
+          "whatItContributes": "2026-09-03發稿，寫兩款新品已在官方商城開賣、實體通路預告10月，並寫出12000毫克與使用情境。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_site",
+          "publisher": "葡萄王購健康",
+          "title": "葡萄王水潤極光EX12000膠原飲商品頁",
+          "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+          "whatItContributes": "完整成分表、每日2包、1380元與1680元、過敏原與製造廠商。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商水潤極光EX12000膠原飲",
+          "url": "https://pxbox.es.pxmart.com.tw/product/915999",
+          "whatItContributes": "交叉核對同一成分表，並讀到標價1380元、折後1242元。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "launch_news",
+          "publisher": "焦點新聞",
+          "title": "安心亞凍齡狀態太狂！水潤透亮保養秘密公開",
+          "url": "https://www.shotnews.tw/news/4c3c93ee71a74",
+          "whatItContributes": "2026-09-15仍報導同一款12K膠原飲，用來核對9月上市不是單篇稿。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "中央社2026-09-03轉葡萄王稿，寫兩款新品已在購健康開賣，實體通路預告10月。",
+            "url": "https://www.cna.com.tw/business/chinese/443204"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "other",
+            "signal": "全聯全電商頁標價1380元、折後1242元，成分表與官網一致，仍可下單。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/915999"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "焦點新聞2026-09-15仍以12K膠原飲做保養題，距品牌稿12天。",
+            "url": "https://www.shotnews.tw/news/4c3c93ee71a74"
+          }
+        ],
+        "whyTrending": "2026年9月葡萄王把一天12000毫克的膠原飲和另一款粉一起推上官方商城。"
+      },
+      "vendor": {
+        "brandOwner": "葡萄王生技股份有限公司",
+        "manufacturer": "葡萄王生技股份有限公司",
+        "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "光亮、4週有感、極光蛻變若寫成確定改變膚色，有美容功效宣稱風險。穀胱甘肽也常被拿去講美白，包裝已對孕婦與嬰幼兒設避免食用，廣告不宜再加碼療效。",
+        "claimedBenefits": [
+          "品牌說韓國5.2K小分子膠原搭配穀胱甘肽、神經醯胺、紅石榴、維生素C與GKK2。",
+          "品牌稿把粉劑和飲一起說成4週水潤有感、8週進一步感受極光蛻變。",
+          "商品頁問答說連續吃4到12週以上、搭配飲食，比較容易有感覺。這是頁面建議，不是試驗結論。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "葡萄王",
+            "formFactor": "粉狀",
+            "isThisProduct": true,
+            "keyIngredients": "Geltech膠原標5200毫克、OPITAC穀胱甘肽標50毫克，單包或每日合計待確認",
+            "name": "每日煥采C膠原粉",
+            "price": "TWD 1380／30包",
+            "pricePerServing": "TWD 92（每日2包）",
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "極美雙胜膠原6000毫克／包",
+            "name": "娘家美日膠原青春飲",
+            "price": "TWD 850／10包（2026-12-09 PChome，本次未重載）",
+            "pricePerServing": "TWD 85（每日1包）",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "魚膠原12000毫克／日、燕窩萃取70毫克／日、白皮杉醇10毫克／日",
+            "name": "水潤極光EX12000膠原飲",
+            "price": "TWD 1380／10袋",
+            "pricePerServing": "TWD 276（每日2包）",
+            "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "5200毫克和50毫克要標成每包或每日。現在賣點和食用份數對不起來，跟12K飲那種寫明每天的標法差一截。",
+          "一天92元已經靠近娘家青春飲。若要再拉開，可做15包的半月裝，或把穀胱甘肽的對象限制寫進第一句，不要只放在注意事項。",
+          "含食用紅色六號與藍色一號，又主打光亮。若要打在意添加物的人，配方可以拿掉人工色素，這點12K飲的成分表也沒有這兩個色素。",
+          "不要和自家12K飲用同一句4週有感。粉劑的差異應放在穀胱甘肽50毫克和可沖可吃，而不是再講一次極光蛻變。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "和12K膠原飲出現在同一篇2026-09-03品牌稿，但是配方不同：這款是粉，有穀胱甘肽、蠶絲蛋白、石榴與黑嘉麗果汁，沒有燕窩水解物和幾丁聚糖。不是12K飲的換口味。成分與價格以購健康商品頁為準。沒有找到更早的上市日。製造廠商欄就是葡萄王生技。蝦皮與momo沒有拿來當價格。",
+        "scoutDate": "2026-12-10"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含魚類製品。對穀胱甘肽過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用。請依建議量，勿過量。保存期限2年。含食用紅色六號與食用藍色一號。",
+        "fullIngredientList": "購健康內容物：魚膠原蛋白、玉米來源可溶性纖維、即溶黑嘉麗果汁粉[砂糖、麥芽糊精、黑嘉麗濃縮汁、蘋果濃縮汁、檸檬酸、檸檬酸鈉、香料(香料、焦糖色素)、葡萄色素(食用紅色六號、麥芽糊精、食用藍色一號)、食用紅色六號]、赤藻糖醇(甜味劑)、乳酸菌發酵濾液凍乾(Bifidobacterium lactis)、複方維生素C (維生素C、柑橘萃取物、米糠粉)、DL-蘋果酸、二氧化矽、香料(麥芽糊精、海藻糖、香料、辛烯基丁二酸鈉澱粉)、榖胱甘肽、鰹魚彈力蛋白、蠶絲蛋白(蠶絲蛋白、樹薯糊精)、玄米萃取物(玉米糊精、米抽出物)、醋磺內酯鉀(甜味劑)、石榴抽出物(石榴抽出物、麥芽糊精)、蔗糖素(甜味劑)。內容量120公克（4公克×30包）。賣點另寫韓國Geltech膠原胜肽5200毫克、日本OPITAC穀胱甘肽50毫克、Oricera日本玄米神經醯胺、Vique西班牙紅石榴萃取、GKK2拾光活菌密生元。神經醯胺、紅石榴與維生素C的毫克數，成分表沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "頁面標5200毫克，未註明是單包或每日2包，待確認",
+            "brandedIngredient": "韓國Geltech；品牌稿另寫1000DA三重膠原",
+            "name": "魚膠原蛋白"
+          },
+          {
+            "amountPerServing": "頁面標50毫克，未註明是單包或每日2包，待確認",
+            "brandedIngredient": "日本OPITAC",
+            "name": "穀胱甘肽"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Oricera",
+            "name": "玄米萃取物"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Vique",
+            "name": "石榴抽出物"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "GKK2拾光活菌密生元；菌名寫Bifidobacterium lactis",
+            "name": "乳酸菌發酵濾液凍乾"
+          }
+        ],
+        "suggestedUsage": "每日2包，直接吃或配溫開水。問答建議用約40到60度的溫水，避免滾水。品牌稿的日常情境是早晚各1包粉。"
+      },
+      "id": "grapeking-glow-c-powder",
+      "images": [
+        {
+          "caption": "葡萄王購健康每日煥采C膠原粉商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNzEyMjMxNjAvMTc4NjY5MzE0NF8yM2NmMzE0YzAyMDc1NjQyMGU0Ny5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=ae1ebb03e67b596e"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09-03",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.cna.com.tw/business/chinese/443204",
+          "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "4公克×30包",
+            "platform": "葡萄王購健康",
+            "price": 1380,
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "同一天品牌稿把粉劑和12K飲一起推出，粉劑走每日兩包、一盒15天。官網現價1380元、原價1580元，一天92元，落在娘家青春飲一天85元附近，低於12K飲一天276元。差異是韓國Geltech膠原標5200毫克、日本OPITAC穀胱甘肽標50毫克，並加紅石榴與神經醯胺，但是頁面沒寫這兩個數字是單包還是兩包合計。機會是粉劑更好做日常價，風險是穀胱甘肽標了孕婦與嬰幼兒避免食用，光亮有感的句子一樣有廣告風險。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌稿把早晨兩包粉、睡前一包飲寫成約會前的雙效加強。",
+            "url": "https://www.cna.com.tw/business/chinese/443204"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "4D加成，光亮OK。",
+        "promotions": [
+          "單盒售價1380元、劃線1580元。",
+          "兩盒組售價2680元、劃線3160元，頁面稱30天煥采調理計畫。"
+        ]
+      },
+      "names": {
+        "brand": "葡萄王",
+        "formFactor": "powder",
+        "productEn": "無英文品名，官網與中央社品牌稿只用中文品名。",
+        "productZh": "每日煥采C膠原粉",
+        "variant": "4公克×30包"
+      },
+      "packaging": {
+        "flavours": [
+          "即溶黑嘉麗果汁粉，含砂糖與香料"
+        ],
+        "formFactor": "powder",
+        "packSize": "4公克×30包，共120公克",
+        "packagingNotes": "粉包。問答寫可直接倒入口或用溫開水、牛奶、豆漿。開封後要封緊，避免受潮結塊。常溫、避免陽光，建議25度以下。",
+        "servings": "15日份（每日2包）",
+        "userExperience": "待確認。商品頁沒有讀到評分。問答只說可用溫水溶解，沒有試吃者描述甜度或結塊。",
+        "variants": [
+          "30包單盒",
+          "兩盒組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "中央社品牌稿、瑩在健康",
+          "summary": "待確認。上市稿與2026-09-15瑩在健康都有寫到這款，沒有讀到銷量或討論則數。"
+        },
+        "observedDate": "2026-12-10",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "葡萄王購健康",
+          "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "Geltech膠原胜肽與OPITAC穀胱甘肽",
+          "紅石榴、神經醯胺、維生素C與GKK2",
+          "4公克粉，可直接吃或溫水沖"
+        ],
+        "marketingAngle": "早C晚粉，用一天兩包把光亮保養吃進日常。",
+        "targetAudience": "想每天吃、不想一天花到12K飲那種價錢的都會成人。品牌稿把粉劑放在早晨和睡前的日常基礎。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "4公克×30包",
+        "price": 1380,
+        "priceNote": "2026-12-10讀購健康，售價1380元、劃線1580元。使用方法每日2包，30包等於15日份，1380/15=92。兩盒組2680元不拿來算單份。Geltech 5200毫克與OPITAC穀胱甘肽50毫克，頁面沒有寫是單包還是每日兩包的合計。",
+        "pricePerServing": 92,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-10",
+        "platforms": [
+          {
+            "platform": "葡萄王購健康",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_pr",
+          "publisher": "中央社財經訊息，訊息來源葡萄王生技",
+          "title": "熬夜、冷氣房讓好狀態難維持？葡萄王從日常情境切入美容保健",
+          "url": "https://www.cna.com.tw/business/chinese/443204",
+          "whatItContributes": "2026-09-03把每日煥采C膠原粉列為新品，並寫韓國5.2K膠原、穀胱甘肽，以及孕婦等避免食用。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_site",
+          "publisher": "葡萄王購健康",
+          "title": "葡萄王每日煥采C膠原粉商品頁",
+          "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+          "whatItContributes": "完整成分表、每日2包、1380元與1580元、過敏原與製造廠商。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "launch_news",
+          "publisher": "瑩在健康",
+          "title": "葡萄王生技搶攻後體重與美容保養",
+          "url": "https://yinghealth.tw/368.html",
+          "whatItContributes": "2026-09-15再次把膠原粉和膠原飲寫成雙新品，用來核對9月上市。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "2026-09-03品牌稿把每日煥采C膠原粉和12K飲並列為雙新品，並寫粉劑含穀胱甘肽。",
+            "url": "https://www.cna.com.tw/business/chinese/443204"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "other",
+            "signal": "購健康仍標新品上市，售價1380元、劃線1580元，頁面寫尚有庫存。",
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "瑩在健康2026-09-15報導雙膠原新品，粉劑是其中一款。",
+            "url": "https://yinghealth.tw/368.html"
+          }
+        ],
+        "whyTrending": "2026年9月和12K膠原飲同一天上市，粉劑用穀胱甘肽和5200毫克膠原打每天吃的保養。"
+      },
+      "vendor": {
+        "brandOwner": "葡萄王生技股份有限公司",
+        "manufacturer": "葡萄王生技股份有限公司",
+        "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "全聯頁的健康食品許可證欄寫「無需」，同頁仍寫幫助入睡、調節晝夜節律。這類睡眠功效句子若沒有核准保健功效，有宣稱風險。本研究沒有另查許可證資料庫。",
         "claimedBenefits": [
           "品牌說芝麻素幫助入睡，一口飲含13.6毫克。",
@@ -2093,6 +4104,293 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "台灣雀巢股份有限公司",
         "manufacturer": "台灣雀巢股份有限公司",
         "taiwanImporterOrDistributor": "台灣雀巢股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "氣色、水光、不用濾鏡都出現在試用文。若廣告把個人心得寫成保證變美或治療暗沉，有美容功效宣稱風險。NutraIngredients是素材獎，不是這罐成品的認證。",
+        "claimedBenefits": [
+          "品牌說歐洲專利美妍菌搭配魚膠原、神經醯胺與玻尿酸鈉，做補水、保水、鎖水。",
+          "柯夢波丹試用文寫約半個月後氣色比較穩、粉很細、味道像兩分甜的覆盆莓蘋果。這是編輯個人感受。",
+          "美麗佳人寫食用一段時間後觸感較水嫩、上妝較服貼。這是報導裡的使用描述，不是試驗結果。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "馬修嚴選",
+            "formFactor": "粉狀",
+            "isThisProduct": true,
+            "keyIngredients": "PBS072、LRH020、PBS067，加NIPPI魚膠原、玻尿酸鈉、玄米神經醯胺；毫克待確認",
+            "name": "益妍優格益生菌",
+            "price": "TWD 1650／30包",
+            "pricePerServing": "TWD 55（每日1包）",
+            "url": "https://www.matthewschoice.com/products/info/i2026033101"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "粉狀",
+            "isThisProduct": false,
+            "keyIngredients": "Geltech膠原標5200毫克、OPITAC穀胱甘肽標50毫克，單包或每日合計待確認",
+            "name": "每日煥采C膠原粉",
+            "price": "TWD 1380／30包",
+            "pricePerServing": "TWD 92（每日2包）",
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "極美雙胜膠原6000毫克／包",
+            "name": "娘家美日膠原青春飲",
+            "price": "TWD 850／10包（2026-12-09 PChome，本次未重載）",
+            "pricePerServing": "TWD 85（每日1包）",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "三株菌號已經公開，但膠原、玻尿酸、神經醯胺都沒有毫克。若做相近品，把每包毫克和菌數印在正面，才跟這罐拉開。",
+          "每天1包55元、2包就110元。定價可以鎖在一天1包的55元附近，並把加強吃法的天數寫清楚，避免消費者算成兩套價格。",
+          "黏口來自玻尿酸鈉。可改成較低黏度的劑量，或做成可直接配優格的條狀，沿用馬修既有的吃法而不是乾吃。",
+          "試用文的氣色句子不要當配方依據。開發文件只採用菌株號、1.7公克和魚、乳過敏原。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "先從柯夢波丹2026-03-31試用文看到品名和價格，再對上官網2026-04-01上市稿，兩天對得上。成分全文不在30入商品頁，改讀LINE禮物7入標示，並註明禮盒已停售、30入是否逐字相同待確認。標示把彩宸生活事業寫成製造廠商或國內負責廠商，沒有另一個代工廠名。就業頁公司名稱括號裡有勝騰食品，產品標示沒有寫它，不當成製造廠。美麗佳人2026-04-27仍當新品報導，沒有找到更早的上市日。",
+        "scoutDate": "2026-12-10"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含魚膠原，官網問答寫對魚類過敏者要留意，非素食。優格含牛乳。7入標示的原產地寫台灣。孕婦是否適用，本次沒有看到，待確認。",
+        "fullIngredientList": "官網30入商品頁沒有貼出成分全文。LINE禮物的7入隨身組標示寫：魚膠原蛋白、覆盆子果汁粉(麥芽糊精、覆盆子濃縮汁)、鳳梨萃取物(鳳梨萃取物(含鳳梨素)、麥芽糊精)、蘋果果汁粉(麥芽糊精、蘋果濃縮汁)、流行鏈球菌發酵物(含透明質酸鈉)、西印度櫻桃粉(西印度櫻桃濃縮汁、麥芽糊精)、乳酸菌(羅伊氏乳桿菌L. reuteri PBS072、鼠李糖桿菌L.rhamnosus LRH020，植物乳桿菌L. plantarum PBS067)、優格(牛乳、乳酸菌(嗜熱鏈球菌S.thermophilus，嗜熱鏈球菌GRX02 S.thermophilus GRX02，嗜酸乳桿菌L.acidophilus，鼠李糖乳桿菌L. rhamnosus，長雙歧桿菌B. longum，乳雙歧桿菌B. lactis))、玄米萃取物(含神經醯胺)(玉米糊精、米抽出物)。該禮盒頁寫商品已停售，30入罐是否逐字相同待確認。各成分毫克與每包菌數，兩頁都沒有寫。每包重量1.7公克來自柯夢波丹，LINE頁的7入也寫每包1.7公克。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "毫克待確認；每包總重1.7公克",
+            "brandedIngredient": "官網問答寫日本NIPPI",
+            "name": "魚膠原蛋白"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "流行鏈球菌發酵物（含透明質酸鈉）；官網寫純度95%以上",
+            "name": "透明質酸鈉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "官網寫日本北海道產玄米",
+            "name": "玄米萃取物（含神經醯胺）"
+          },
+          {
+            "amountPerServing": "每包菌數待確認",
+            "brandedIngredient": "L. reuteri PBS072、L. rhamnosus LRH020、L. plantarum PBS067",
+            "name": "美妍益生菌"
+          }
+        ],
+        "suggestedUsage": "官網寫每日1到2包，多喝水，並寫空腹吸收較好。柯夢波丹寫日常1包配水，加強則早晚各1包。"
+      },
+      "id": "matthews-yiyan-probiotic",
+      "images": [
+        {
+          "caption": "柯夢波丹試用文頁首圖，不是包裝背面",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/a2b22b01-0fb6-4542-816c-5e7baa983bc1.jpg?crop=0.987xw:0.211xh;0.00489xw,0.255xh&resize=1200:*"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-04-01",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.matthewschoice.com/content/news/info/1394",
+          "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30入／罐",
+            "platform": "馬修嚴選官網",
+            "price": 1650,
+            "url": "https://www.matthewschoice.com/products/info/i2026033101"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "7入隨身組",
+            "platform": "馬修嚴選官網",
+            "price": 399,
+            "url": "https://www.matthewschoice.com/products/info/i2026022501"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年4月1日品牌公告上市，前一天柯夢波丹已發試用文。30包1650元，若按每天1包是55元，加強成早晚各1包就變110元，落在內服美容的中間而不是膠原飲的高日費。差異是義大利三株美妍菌加上魚膠原、玻尿酸鈉與玄米神經醯胺，可是包裝沒有寫出各成分毫克。機會是優格品牌把保養粉做成日常零食口感，風險是試用文的氣色變化不能當成功效，黏口也已經寫在品牌問答。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "柯夢波丹用30歲以上內養、不用濾鏡當試用角度，並附日常1包與加強2包的吃法。",
+            "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "柯夢波丹 COSMO BEAUTY PAD 試用文",
+            "platform": "美麗媒體",
+            "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+          }
+        ],
+        "keyMessaging": "以菌養顏，補水、保水、鎖水。",
+        "promotions": [
+          "上市稿寫4月1日到30日有養顏組合：益妍1罐加好睡優1罐再加益妍隨身組，組合價3200元、原價3699元。",
+          "2026-12-10官網30入仍是1650元、7入399元，沒有看到該組合還在。"
+        ]
+      },
+      "names": {
+        "brand": "馬修嚴選",
+        "formFactor": "powder",
+        "productEn": "無英文品名，官網新聞與商品頁只用中文品名。",
+        "productZh": "益妍優格益生菌",
+        "variant": "30入罐，每包1.7公克；另有7入隨身組"
+      },
+      "packaging": {
+        "flavours": [
+          "覆盆莓蘋果，品牌說無額外加糖，甜味來自果汁與優格乳糖"
+        ],
+        "formFactor": "powder",
+        "packSize": "30入罐；隨身組7入。每包1.7公克",
+        "packagingNotes": "小包。柯夢波丹寫可放包包。罐裝頁寫可分次配送。30入的外罐材質待確認。",
+        "servings": "30（按每日1包）；每日2包則為15",
+        "userExperience": "柯夢波丹2026-03-31寫粉細、不卡喉、淡覆盆莓蘋果、約兩分甜。官網問答寫玻尿酸鈉會黏口，要配水。沒有看到賣場星等。",
+        "variants": [
+          "30入罐",
+          "7入隨身組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "馬修官網、柯夢波丹、美麗佳人",
+          "summary": "待確認。讀到官網上市稿、柯夢波丹與美麗佳人各1篇，沒有讀到銷量或留言數。"
+        },
+        "observedDate": "2026-12-10",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "馬修嚴選官網",
+          "url": "https://www.matthewschoice.com/products/info/i2026033101"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "義大利三株美妍菌，品牌說有歐洲專利與NutraIngredients素材獎",
+          "NIPPI魚膠原、95%以上玻尿酸鈉、北海道玄米神經醯胺",
+          "無額外加糖，覆盆莓蘋果風味，每包1.7公克"
+        ],
+        "marketingAngle": "用優格品牌的粉，把補水、鎖水、保水吃進一天一包。",
+        "targetAudience": "想用吃的保養、又不想每天喝一瓶膠原的成人，柯夢波丹把對象寫成30歲以上。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30入／罐，每包1.7公克",
+        "price": 1650,
+        "priceNote": "2026-12-10官網30入售價1650元，沒有另寫劃線價。柯夢波丹寫日常每天1包、加強早晚各1包。這裡按每天1包算，1650/30=55。若每天2包，一罐15天、一天110元。7入399元是體驗組，不拿來算30入的每份。4月組合價3200元已過檔期。",
+        "pricePerServing": 55,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "官網問答寫因為透明質酸鈉會黏口，建議配水。公開賣場的負評則數待確認。"
+        ],
+        "commonPraise": [
+          "柯夢波丹寫粉很細、早上直接吃不卡喉，味道是淡的覆盆莓蘋果。"
+        ],
+        "observedDate": "2026-12-10",
+        "platforms": [
+          {
+            "platform": "柯夢波丹",
+            "rating": "待確認",
+            "ratingCount": "1則編輯試用，沒有星等",
+            "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+          },
+          {
+            "platform": "馬修嚴選官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.matthewschoice.com/products/info/i2026033101"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_pr",
+          "publisher": "馬修嚴選",
+          "title": "用吃的養出透亮水潤美光 益妍優格益生菌全新亮麗登場",
+          "url": "https://www.matthewschoice.com/content/news/info/1394",
+          "whatItContributes": "2026-04-01寫正式上市，30入1650元、7入399元，門市與官網開賣。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "influencer",
+          "publisher": "柯夢波丹",
+          "title": "柯夢波丹美妝試用貼：馬修嚴選益妍優格益生菌",
+          "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/",
+          "whatItContributes": "2026-03-31試用，交叉核對4月1日上市前已有樣品；並寫1.7公克、吃法與口感。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_site",
+          "publisher": "馬修嚴選",
+          "title": "益妍優格益生菌30入商品頁",
+          "url": "https://www.matthewschoice.com/products/info/i2026033101",
+          "whatItContributes": "現價1650元、每日1到2包，以及黏口、魚膠原來源、無額外加糖的問答。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "ecommerce",
+          "publisher": "LINE禮物",
+          "title": "LINE禮物益妍7入成分標示",
+          "url": "https://buy.line.me/product/233/10005789_322467961",
+          "whatItContributes": "7入標示的成分全文、每包1.7公克，以及國內負責廠商彩宸生活事業。頁面寫該禮盒已停售。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-10",
+            "platform": "influencer",
+            "signal": "柯夢波丹2026-03-31試用文，寫每包1.7公克、30包1650元、7包399元，並描述覆盆莓蘋果與細粉。",
+            "url": "https://www.cosmopolitan.com/tw/beauty/diet/a70830082/cosmo-beauty-pad-matthews-choice/"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "官網新聞2026-04-01寫正式上市，30入1650元、7入399元，門市與官網同步。",
+            "url": "https://www.matthewschoice.com/content/news/info/1394"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "美麗佳人2026-04-27稿、2026-07-03更新，仍把這款寫成近期推出的新益生菌。",
+            "url": "https://www.marieclaire.com.tw/beauty/skin-care/93137"
+          }
+        ],
+        "whyTrending": "2026年4月馬修把優格品牌伸到美妍益生菌，柯夢波丹在上市前一天先發試用文。"
+      },
+      "vendor": {
+        "brandOwner": "彩宸生活事業股份有限公司（馬修嚴選）",
+        "manufacturer": "彩宸生活事業股份有限公司",
+        "taiwanImporterOrDistributor": "彩宸生活事業股份有限公司"
       }
     },
     {
@@ -2712,6 +5010,310 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "新聞已寫明不是藥品、沒有預防或治療效能。若後續廣告把明亮、晶亮寫成改善視力或治療眼疾，有療效宣稱風險。五項專利的號碼本次沒有核對。",
+        "claimedBenefits": [
+          "新聞說產品以鮑魚萃取結合漢方與五項專利原料，提供和葉黃素產品不同的營養補充。",
+          "官網套組頁說鮑魚提取物、含芸香苷的酵母粉、花青素來源的山桑子，適合長時間使用3C的人做日常補給。",
+          "風傳媒引述業者，提醒仍要均衡飲食、規律作息，並寫本品不是藥品。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "起動生技",
+            "formFactor": "膠囊",
+            "isThisProduct": true,
+            "keyIngredients": "鮑魚萃取、五項專利原料與決明子等漢方；每份毫克待確認",
+            "name": "明金清",
+            "price": "TWD 1824／60粒",
+            "pricePerServing": "待確認（每日粒數未讀到）",
+            "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "葉黃素約10毫克／粒、玉米黃素約2毫克／粒；每日1到2粒",
+            "name": "視易適葉黃素",
+            "price": "建議售價TWD 1980、優惠價TWD 1320／30粒",
+            "pricePerServing": "優惠價每日1粒約TWD 44",
+            "url": "https://www.daikenshop.com/product.php?code=0000000000028"
+          },
+          {
+            "brand": "悠活原力",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "FloraGLO葉黃素30毫克／粒、Zanthin蝦紅素2毫克／粒；每日1粒",
+            "name": "金盞花萃取葉黃素加蝦紅素",
+            "price": "TWD 1180／30粒",
+            "pricePerServing": "約TWD 39.33",
+            "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "先補上每日粒數和每粒鮑魚萃取毫克。現在1824元無法換成一天多少錢，專業比較會停在這裡。",
+          "葉黃素競品都把10毫克或30毫克寫在前面。若要做3C族的另一條路，可以把芸香苷、花青素的毫克寫出來，而不是只寫專利原料名稱。",
+          "製造廠目前是未知。若這條配方要進開發，先確認代工和鮑魚原料產地，新聞沒有寫。",
+          "新聞已經主動寫不是藥品。廣告句停在營養補充即可，不要加視力、治療或取代葉黃素的療效比較。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從經濟日報與風傳媒2026-09-21兩則報導確認今年8月上市，兩則原料名單一致，風傳媒多了推薦人與不是藥品的句子。理財周刊同日是同一篇商傳媒稿，不另當獨立上市日。精確到日的日期沒有，所以上市日只寫2026-08。單盒價格用FindPrice上的蝦皮官方店1824元，沒有打開蝦皮商品內頁，所以沒有銷量和星等。官網、新聞和公司登記都沒有代工廠名，製造廠填未知。沒有找到這盒在三年前就存在的頁面。",
+        "scoutDate": "2026-12-10"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "待確認。風傳媒寫明金清為一般食品、不是藥品，不具預防或治療疾病的效能。沒有看到過敏原全文。鮑魚來源的海鮮過敏是否標示，待確認。",
+        "fullIngredientList": "完整包裝成分表、膠囊殼與每份毫克本次沒有讀到。以下不是包裝標示順序，只列2026-09-21經濟日報、風傳媒與官網套組頁寫出的原料：鮑魚萃取、專利酵母粉、專利十益莓莓果萃取粉、專利葡萄籽萃取粉、專利超級綠蜂膠萃取、專利微脂體山桑子萃取粉、決明子、白芍、杭菊花、黃精、枸杞、熟地、珍珠粉。風傳媒另寫這些原料涵蓋芸香苷、花青素、多酚與前花青素，沒有毫克。輔料待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "鮑魚萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "官網套組頁寫含芸香苷",
+            "name": "專利酵母粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "專利微脂體山桑子萃取粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "專利十益莓莓果萃取粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "專利葡萄籽萃取粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "專利超級綠蜂膠萃取"
+          }
+        ],
+        "suggestedUsage": "待確認。風傳媒寫食用方式應以包裝標示與官方公告為準，本次沒有讀到每日幾粒。"
+      },
+      "id": "startbio-mingjinqing",
+      "images": [
+        {
+          "caption": "風傳媒新聞配圖，起動生技提供，不是成分標示",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://images.storm.mg/cloud/bcf138ab52284d5e7e37482ccb615b352286cc29.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2219218%2FySQnjkFjWxMJV4k3Z3LkoGuBijntMJwuwfXpq7Np.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-08",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://money.udn.com/money/story/5635/9768151",
+          "https://www.storm.mg/article/11166469"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒／盒",
+            "platform": "蝦皮商城（FindPrice所列官方店）",
+            "price": 1824,
+            "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "5+1盒與10+3盒組；單盒價這頁沒有單獨列出",
+            "platform": "起動生技官網",
+            "price": null,
+            "url": "https://www.startbiotechnology.com/"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年9月21日多家報導都寫今年8月上市，但是沒有寫到幾號。FindPrice在2026年12月列出蝦皮官方店單盒60粒1824元，每日幾粒沒有讀到，所以一天多少錢仍待確認。它不用葉黃素當主成份，改放鮑魚萃取、五項專利原料和決明子等漢方，跟大研、悠活那種標毫克的葉黃素不同。機會是3C族想要葉黃素以外的選擇，風險是完整成分表、每份毫克和製造廠都還沒對到包裝，劉福助只出現在新聞稿。若廣告把明亮寫成改善視力，就會碰到療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "風傳媒配圖說明由起動生技提供，文案把劉福助和鮑魚漢方放在一起，並附不是藥品的句子。",
+            "url": "https://www.storm.mg/article/11166469"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "劉福助",
+            "platform": "新聞稿推薦人",
+            "url": "https://www.storm.mg/article/11166469"
+          }
+        ],
+        "keyMessaging": "3C族的營養補充不一定只有葉黃素。",
+        "promotions": [
+          "FindPrice列出蝦皮官方店單盒1824元、5+1組9120元、10+3組18240元。",
+          "官網首頁看得到5+1與10+3套組，單盒數字本次沒有從套組頁複核。"
+        ]
+      },
+      "names": {
+        "brand": "起動生技",
+        "formFactor": "capsule",
+        "productEn": "無英文品名，新聞與官網只用中文品名。",
+        "productZh": "明金清",
+        "variant": "60粒／盒"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "capsule",
+        "packSize": "60粒／盒",
+        "packagingNotes": "新聞與比價頁都寫60粒盒。瓶或鋁箔、膠囊顏色本次沒有看到，待確認。",
+        "servings": "待確認",
+        "userExperience": "待確認。沒有讀到試吃或評價描述粒徑、味道或是否好吞。",
+        "variants": [
+          "1盒",
+          "5+1盒",
+          "10+3盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "經濟日報、風傳媒、理財周刊",
+          "summary": "2026-09-21經濟日報、風傳媒、理財周刊都有上市稿。沒有讀到銷量、評價則數或社群貼文數。"
+        },
+        "observedDate": "2026-12-10",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "蝦皮商城",
+          "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "鮑魚萃取加大棗類漢方，不是以葉黃素當主標",
+          "五項專利原料：酵母、十益莓、葡萄籽、綠蜂膠、微脂體山桑子",
+          "60粒盒，蝦皮官方店單盒1824元"
+        ],
+        "marketingAngle": "3C族不一定只補葉黃素，這盒用鮑魚和漢方做另一種每日膠囊。",
+        "targetAudience": "長時間用手機、電腦的成人。新聞把它放在葉黃素以外的3C族營養補充。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒／盒",
+        "price": 1824,
+        "priceNote": "2026-12-10 FindPrice列出蝦皮商城「起動生物科技官方唯一直營」明金清1入組（60粒／盒）1824元。官網首頁看得到5+1與10+3套組，套組頁本次擷取沒有留下可複核的單盒價，所以不用套組去除粒數。每日幾粒沒有讀到，份數與每份價格留空。5+1組在FindPrice是9120元，和單盒1824元乘6盒相同，只當交叉，不另算每日成本。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-10",
+        "platforms": [
+          {
+            "platform": "FindPrice所列蝦皮官方店",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+          },
+          {
+            "platform": "起動生技官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.startbiotechnology.com/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "3C族保健不只葉黃素？起動生技明金清漢方鮑魚複方新品上市",
+          "url": "https://money.udn.com/money/story/5635/9768151",
+          "whatItContributes": "2026-09-21報導，寫今年8月正式上市，並列出五項專利原料與漢方素材。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "launch_news",
+          "publisher": "風傳媒",
+          "title": "3C族營養補充新選擇 起動生技明金清漢方鮑魚複方上市",
+          "url": "https://www.storm.mg/article/11166469",
+          "whatItContributes": "同一天另一則報導，同樣寫8月上市，並多寫劉福助與不是藥品的句子。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "ecommerce",
+          "publisher": "FindPrice",
+          "title": "FindPrice起動生物科技價格列表",
+          "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80",
+          "whatItContributes": "2026年12月頁面列出蝦皮官方店單盒60粒1824元，以及5+1、10+3組價格。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_site",
+          "publisher": "起動生物科技",
+          "title": "起動生物科技官網",
+          "url": "https://www.startbiotechnology.com/",
+          "whatItContributes": "首頁有明金清套組，並標統一編號90408839、食品業登錄字號B-190408839-00000-0。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "industry_report",
+          "publisher": "公司資訊網",
+          "title": "起動生物科技有限公司登記",
+          "url": "https://tw-company.info/company/90408839",
+          "whatItContributes": "統編90408839對上公司名起動生物科技有限公司，地址在臺中市烏日區。沒有寫明金清的製造廠。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "風傳媒2026-09-21寫今年8月上市，並寫劉福助擔任推薦人。",
+            "url": "https://www.storm.mg/article/11166469"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "經濟日報2026-09-21同樣寫今年8月正式上市，原料名單與風傳媒一致。",
+            "url": "https://money.udn.com/money/story/5635/9768151"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "other",
+            "signal": "FindPrice 2026年12月頁列出蝦皮商城官方店單盒60粒1824元，同頁還有5+1與10+3組。",
+            "url": "https://www.findprice.com.tw/a/%E8%B5%B7%E5%8B%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80"
+          }
+        ],
+        "whyTrending": "2026年8月才上市的3C族複方，9月新聞集中報導，賣點是鮑魚加漢方而不是葉黃素。"
+      },
+      "vendor": {
+        "brandOwner": "起動生物科技有限公司",
+        "manufacturer": "未知",
+        "taiwanImporterOrDistributor": "起動生物科技有限公司（官網與蝦皮官方店自售）"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "代謝、穩控、調整澱粉轉換、醣類代謝都靠近血糖與疾病管理。一般食品做成這種句子，有療效宣稱風險。頁面還寫細胞及動物試驗，本研究沒有查試驗。",
         "claimedBenefits": [
           "品牌說專利苦瓜胜肽、菸鹼酸鉻與植萃支持代謝平衡。",
@@ -2972,6 +5574,297 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "太景生醫（太景*-KY，4157）",
         "manufacturer": "未知",
         "taiwanImporterOrDistributor": "太景生醫（官網自售，未見另外代理商名）"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "品牌宣稱國際A.A.100%無添加驗證"
+        ],
+        "claimRiskNote": "調整體質、促進腸道蠕動、順暢有感若寫成治療便秘，有療效宣稱風險。A.A.無添加是添加物宣稱，不是功效認證。",
+        "claimedBenefits": [
+          "品牌說8株菌有13面發明金牌與31項專利，每株有菌號。專利號碼本次沒有逐條核對。",
+          "品牌說添加日本水溶性膳食纖維與台灣益生菌發酵粉，並說順暢有感、從根本調整體質。",
+          "品牌說通過A.A.最高等級100%無添加驗證，拒絕804項香料、色素等添加物，且無添加糖。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "健康好時光",
+            "formFactor": "粉狀",
+            "isThisProduct": true,
+            "keyIngredients": "SG066、S38、BC198、SG105、V3、LR1、ST4、SG031，加Fibryxa與益生菌發酵粉；菌數待確認",
+            "name": "純淨暢快益生菌",
+            "price": "TWD 299／30包",
+            "pricePerServing": "TWD 9.97",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "粉狀",
+            "isThisProduct": false,
+            "keyIngredients": "NextIgY蛋黃粉、12株益生菌、菊苣纖維；每包菌數官網未寫",
+            "name": "初抗抗益生菌",
+            "price": "TWD 1180／30包（2026-12-09官網，本次未重載）",
+            "pricePerServing": "TWD 39.33",
+            "url": "https://www.enkibio.com/products/probiotics"
+          },
+          {
+            "brand": "馬修嚴選",
+            "formFactor": "粉狀",
+            "isThisProduct": false,
+            "keyIngredients": "PBS072、LRH020、PBS067，加魚膠原與玻尿酸鈉；定位是美妍不是順暢",
+            "name": "益妍優格益生菌",
+            "price": "TWD 1650／30包",
+            "pricePerServing": "TWD 55（每日1包）",
+            "url": "https://www.matthewschoice.com/products/info/i2026033101"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "一天約10元已經把順暢益生菌的入門價壓很低。若做相近品，不要再比低價，改把每株菌數印出來，這盒目前沒有寫。",
+          "8個菌號和Fibryxa已經公開。差異可以放在不含大豆與牛乳的後生元，因為標示寫發酵粉含大豆和牛乳，會擋掉部分家庭。",
+          "黏口被寫進注意事項。可把纖維份量調到不黏口，或改成可攪進優格的劑量，並在包裝寫清楚。",
+          "A.A.無添加是這盒的主句。開發時先決定要不要做同等的添加物宣稱，沒有驗證就不要寫100%無添加。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "價格、成分和評價先從Yahoo商品頁讀到，再對上ETtoday 2026-06-16與uniopen 2026-06-17的統一供稿，兩則都寫6月中全新上市。PECOS品牌頁寫健康好時光創立於2026年，這支是系列起點，沒有找到更早的同名商品。博客來標示把製造廠商寫成統一企業，地址在台南市永康區，和Yahoo頁的負責廠商地址一致。PChome有商品頁，價格未整頁重載。這是新品牌的第一支粉，不是舊益生菌換包裝。",
+        "scoutDate": "2026-12-10"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "博客來標示：益生菌發酵粉含大豆、牛乳及其製品。Yahoo注意事項寫依建議量、放在兒童拿不到的地方，並寫高量膳食纖維可能黏口。食品添加物名稱欄寫無。孕婦適用與否，上市稿寫全家人，標示沒有另行列出，待確認。",
+        "fullIngredientList": "Yahoo商品成分，與博客來標示同一段：玉米來源可溶性纖維(Fibryxa)、菊苣纖維、玉米澱粉、八合一複合益生菌(植物乳桿菌 Lactobacillus plantarum SG066、玉米澱粉、副乾酪乳桿菌 Lactobacillus paracasei S38、芽孢乳酸菌 Bacillus coagulans BC198、乳雙歧桿菌 Bifidobacterium lactis SG105、發酵乳桿菌 Lactobacillus fermentum V3、鼠李糖乳桿菌 Lactobacillus rhamnosus LR1、嗜熱鏈球菌 Streptococcus thermophilus ST4、短乳酸桿菌 Lactobacillus brevis SG031)、阿拉伯膠、米糠濃縮物、益生菌發酵粉。各菌株的菌數與毫克，兩頁都沒有寫。博客來另寫益生菌發酵粉含大豆、牛乳及其製品，產地台灣，食品業者登錄字號D-173251209-00000-0。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每包總菌數與各菌株毫克待確認",
+            "brandedIngredient": "SG066、S38、BC198、SG105、V3、LR1、ST4、SG031",
+            "name": "八合一複合益生菌"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Fibryxa",
+            "name": "玉米來源可溶性纖維"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "菊苣纖維"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "上市稿稱為後生元",
+            "name": "益生菌發酵粉"
+          }
+        ],
+        "suggestedUsage": "Yahoo寫食用方法如包裝所示。PECOS品牌頁寫日常每天1包、加強2包。每包公克數以博客來標示的1.5公克為準，Yahoo頁未重列。"
+      },
+      "id": "uni-pure-smooth-probiotic",
+      "images": [
+        {
+          "caption": "Yahoo購物中心商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.yec.tw/zp/MerchandiseImages/c7ca3b2344-Gd-12071988.jpg"
+        },
+        {
+          "caption": "ETtoday廣編配圖，統一提供，不是成分標示",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://cdn2.ettoday.net/images/8789/e8789367.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-06-16",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.ettoday.net/news/20260616/3184564.htm",
+          "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包／30天份",
+            "platform": "Yahoo購物中心",
+            "price": 299,
+            "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30入／盒",
+            "platform": "PChome",
+            "price": null,
+            "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年6月16日統一供稿寫全新上市，原價598元並做買一送一。2026年12月10日Yahoo單盒賣299元、劃線598元，30包當30天，一天約9.97元，比恩基初抗抗一天39.33元低一截。差異是把8株有編號的菌、Fibryxa纖維和後生元放在同一包，並拿A.A.100%無添加當純淨賣點，但是各菌株的菌數沒有寫。機會是大品牌用低日費搶順暢入門，風險是調整體質、順暢有感若寫太滿會碰到療效廣告，而且上市稿與後續電商是同一套品牌文案。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "ETtoday廣編用外食上班族、純淨無添加、存養護三合一當主文，圖文註明統一提供。",
+            "url": "https://www.ettoday.net/news/20260616/3184564.htm"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "純淨暢快，A.A.100%無添加。",
+        "promotions": [
+          "2026-06-16上市稿寫電商限時買一送一，原價每盒598元。",
+          "2026-12-10 Yahoo單盒299元、劃線598元。"
+        ]
+      },
+      "names": {
+        "brand": "健康好時光",
+        "formFactor": "powder",
+        "productEn": "無英文品名，上市稿與Yahoo商品頁只用中文品名。",
+        "productZh": "純淨暢快益生菌",
+        "variant": "30包／盒，Yahoo頁寫30天份"
+      },
+      "packaging": {
+        "flavours": [
+          "上市稿寫無添加糖、保留單純味道。具體風味名待確認"
+        ],
+        "formFactor": "powder",
+        "packSize": "30包／盒。博客來標示1.5公克×30入",
+        "packagingNotes": "粉包。Yahoo寫置於陰涼乾燥處，冷藏更佳。高量纖維可能黏口。",
+        "servings": "30（頁面寫30天份，按每天1包）",
+        "userExperience": "Yahoo 95則、4.9分。讀到的句子多是CP值、品牌信任和出貨，沒有讀到對味道或效果的具體描述。黏口只出現在注意事項，不是留言。",
+        "variants": [
+          "單盒30包",
+          "上市檔期的買一送一兩盒組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "Yahoo購物中心商品頁",
+          "summary": "Yahoo購物中心95則評價，頁面同時寫商品品質、符合度、包裝都是4.9。沒有讀到銷售件數。"
+        },
+        "observedDate": "2026-12-10",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "8株有菌號，加上Fibryxa纖維與益生菌發酵粉",
+          "品牌說通過A.A.100%無添加，拒絕804項香料與色素",
+          "30包盒，Yahoo現價一天不到10元"
+        ],
+        "marketingAngle": "新品牌的第一支益生菌，用無添加和一天不到10元做順暢入門。",
+        "targetAudience": "外食、想要低單價順暢保養的成人與家庭。上市稿點名上班族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包／盒",
+        "price": 299,
+        "priceNote": "2026-12-10 Yahoo單盒售價299元、劃線598元，頁面寫30包／30天份。299/30=9.9666，每份記9.97。上市稿原價598元，若用劃線價則一天19.93元。買一送一是6月檔期，不拿來除。PChome搜尋摘要339元未整頁重載，不採。博客來標示寫1.5公克×30入，Yahoo這頁沒有重列公克數。",
+        "pricePerServing": 9.97,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "本次讀到的Yahoo留言多在包裝和出貨，沒有看到具體負評，待確認。"
+        ],
+        "commonPraise": [
+          "Yahoo可見留言寫品質優、第一次買來試、覺得CP值高、包裝完整、出貨快。",
+          "有一則2026-11-27留言寫因為是統一品牌所以放心。"
+        ],
+        "observedDate": "2026-12-10",
+        "platforms": [
+          {
+            "platform": "Yahoo購物中心",
+            "rating": "4.9",
+            "ratingCount": "95",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+          },
+          {
+            "platform": "PChome",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_pr",
+          "publisher": "ETtoday，圖文由統一提供",
+          "title": "統一健康好時光純淨暢快益生菌純淨上市",
+          "url": "https://www.ettoday.net/news/20260616/3184564.htm",
+          "whatItContributes": "2026-06-16廣編，寫全新上市、原價598元、買一送一，以及8益菌、益生元、後生元和A.A.驗證。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "brand_pr",
+          "publisher": "uniopen，署統一企業",
+          "title": "uniopen同一則上市稿",
+          "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883",
+          "whatItContributes": "2026-06-17再次刊出同一上市訊息，日期與6月16日稿一致。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "ecommerce",
+          "publisher": "Yahoo購物中心",
+          "title": "Yahoo購物中心純淨暢快益生菌",
+          "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+          "whatItContributes": "成分全文、299元與598元、4.9分與95則評價，以及部分留言。"
+        },
+        {
+          "accessed": "2026-12-10",
+          "channel": "ecommerce",
+          "publisher": "博客來",
+          "title": "博客來純淨暢快益生菌標示",
+          "url": "https://www.books.com.tw/products/N001958387",
+          "whatItContributes": "同一段成分、1.5公克×30入、製造廠商統一企業、大豆與牛乳過敏原。頁面是兩盒組。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-10",
+            "platform": "google",
+            "signal": "ETtoday 2026-06-16廣編，圖文由統一提供，寫全新上市、原價598元、電商買一送一。",
+            "url": "https://www.ettoday.net/news/20260616/3184564.htm"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "other",
+            "signal": "Yahoo購物中心2026-12-10售價299元、劃線598元，4.9分、95則評價。",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+          },
+          {
+            "observedDate": "2026-12-10",
+            "platform": "pchome",
+            "signal": "PChome有同名商品頁。搜尋摘要曾出現339元與8則評價，本次未整頁重載，不採用那個價格。",
+            "url": "https://24h.pchome.com.tw/prod/DBCC0K-1900K5JDJ"
+          }
+        ],
+        "whyTrending": "2026年6月統一用新品牌健康好時光推第一支益生菌，12月Yahoo還在用299元賣30包。"
+      },
+      "vendor": {
+        "brandOwner": "統一企業股份有限公司",
+        "manufacturer": "統一企業股份有限公司",
+        "taiwanImporterOrDistributor": "統一企業股份有限公司"
       }
     }
   ],

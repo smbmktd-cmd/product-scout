@@ -1,0 +1,256 @@
+{
+  "id": "grapeking-glow-c-powder",
+  "example": false,
+  "names": {
+    "productZh": "每日煥采C膠原粉",
+    "productEn": "無英文品名，官網與中央社品牌稿只用中文品名。",
+    "brand": "葡萄王",
+    "formFactor": "powder",
+    "variant": "4公克×30包"
+  },
+  "vendor": {
+    "brandOwner": "葡萄王生技股份有限公司",
+    "manufacturer": "葡萄王生技股份有限公司",
+    "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-09-03",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.cna.com.tw/business/chinese/443204",
+      "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年9月和12K膠原飲同一天上市，粉劑用穀胱甘肽和5200毫克膠原打每天吃的保養。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.cna.com.tw/business/chinese/443204",
+        "signal": "2026-09-03品牌稿把每日煥采C膠原粉和12K飲並列為雙新品，並寫粉劑含穀胱甘肽。",
+        "observedDate": "2026-12-10"
+      },
+      {
+        "platform": "other",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "signal": "購健康仍標新品上市，售價1380元、劃線1580元，頁面寫尚有庫存。",
+        "observedDate": "2026-12-10"
+      },
+      {
+        "platform": "google",
+        "url": "https://yinghealth.tw/368.html",
+        "signal": "瑩在健康2026-09-15報導雙膠原新品，粉劑是其中一款。",
+        "observedDate": "2026-12-10"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "葡萄王購健康",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "4公克×30包"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "4公克×30包",
+    "servings": 15,
+    "pricePerServing": 92,
+    "priceNote": "2026-12-10讀購健康，售價1380元、劃線1580元。使用方法每日2包，30包等於15日份，1380/15=92。兩盒組2680元不拿來算單份。Geltech 5200毫克與OPITAC穀胱甘肽50毫克，頁面沒有寫是單包還是每日兩包的合計。"
+  },
+  "formula": {
+    "fullIngredientList": "購健康內容物：魚膠原蛋白、玉米來源可溶性纖維、即溶黑嘉麗果汁粉[砂糖、麥芽糊精、黑嘉麗濃縮汁、蘋果濃縮汁、檸檬酸、檸檬酸鈉、香料(香料、焦糖色素)、葡萄色素(食用紅色六號、麥芽糊精、食用藍色一號)、食用紅色六號]、赤藻糖醇(甜味劑)、乳酸菌發酵濾液凍乾(Bifidobacterium lactis)、複方維生素C (維生素C、柑橘萃取物、米糠粉)、DL-蘋果酸、二氧化矽、香料(麥芽糊精、海藻糖、香料、辛烯基丁二酸鈉澱粉)、榖胱甘肽、鰹魚彈力蛋白、蠶絲蛋白(蠶絲蛋白、樹薯糊精)、玄米萃取物(玉米糊精、米抽出物)、醋磺內酯鉀(甜味劑)、石榴抽出物(石榴抽出物、麥芽糊精)、蔗糖素(甜味劑)。內容量120公克（4公克×30包）。賣點另寫韓國Geltech膠原胜肽5200毫克、日本OPITAC穀胱甘肽50毫克、Oricera日本玄米神經醯胺、Vique西班牙紅石榴萃取、GKK2拾光活菌密生元。神經醯胺、紅石榴與維生素C的毫克數，成分表沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "魚膠原蛋白",
+        "brandedIngredient": "韓國Geltech；品牌稿另寫1000DA三重膠原",
+        "amountPerServing": "頁面標5200毫克，未註明是單包或每日2包，待確認"
+      },
+      {
+        "name": "穀胱甘肽",
+        "brandedIngredient": "日本OPITAC",
+        "amountPerServing": "頁面標50毫克，未註明是單包或每日2包，待確認"
+      },
+      {
+        "name": "玄米萃取物",
+        "brandedIngredient": "Oricera",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "石榴抽出物",
+        "brandedIngredient": "Vique",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "乳酸菌發酵濾液凍乾",
+        "brandedIngredient": "GKK2拾光活菌密生元；菌名寫Bifidobacterium lactis",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日2包，直接吃或配溫開水。問答建議用約40到60度的溫水，避免滾水。品牌稿的日常情境是早晚各1包粉。",
+    "allergensOrWarnings": "含魚類製品。對穀胱甘肽過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用。請依建議量，勿過量。保存期限2年。含食用紅色六號與食用藍色一號。"
+  },
+  "positioning": {
+    "targetAudience": "想每天吃、不想一天花到12K飲那種價錢的都會成人。品牌稿把粉劑放在早晨和睡前的日常基礎。",
+    "mainSellingPoints": [
+      "Geltech膠原胜肽與OPITAC穀胱甘肽",
+      "紅石榴、神經醯胺、維生素C與GKK2",
+      "4公克粉，可直接吃或溫水沖"
+    ],
+    "marketingAngle": "早C晚粉，用一天兩包把光亮保養吃進日常。"
+  },
+  "marketInsight": {
+    "analysis": "同一天品牌稿把粉劑和12K飲一起推出，粉劑走每日兩包、一盒15天。官網現價1380元、原價1580元，一天92元，落在娘家青春飲一天85元附近，低於12K飲一天276元。差異是韓國Geltech膠原標5200毫克、日本OPITAC穀胱甘肽標50毫克，並加紅石榴與神經醯胺，但是頁面沒寫這兩個數字是單包還是兩包合計。機會是粉劑更好做日常價，風險是穀胱甘肽標了孕婦與嬰幼兒避免食用，光亮有感的句子一樣有廣告風險。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說韓國5.2K小分子膠原搭配穀胱甘肽、神經醯胺、紅石榴、維生素C與GKK2。",
+      "品牌稿把粉劑和飲一起說成4週水潤有感、8週進一步感受極光蛻變。",
+      "商品頁問答說連續吃4到12週以上、搭配飲食，比較容易有感覺。這是頁面建議，不是試驗結論。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "光亮、4週有感、極光蛻變若寫成確定改變膚色，有美容功效宣稱風險。穀胱甘肽也常被拿去講美白，包裝已對孕婦與嬰幼兒設避免食用，廣告不宜再加碼療效。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "葡萄王購健康",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-10"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "葡萄王購健康",
+      "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+    },
+    "discussionVolume": {
+      "summary": "待確認。上市稿與2026-09-15瑩在健康都有寫到這款，沒有讀到銷量或討論則數。",
+      "source": "中央社品牌稿、瑩在健康"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-10"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "單盒售價1380元、劃線1580元。",
+      "兩盒組售價2680元、劃線3160元，頁面稱30天煥采調理計畫。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌稿把早晨兩包粉、睡前一包飲寫成約會前的雙效加強。",
+        "url": "https://www.cna.com.tw/business/chinese/443204"
+      }
+    ],
+    "keyMessaging": "4D加成，光亮OK。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "每日煥采C膠原粉",
+        "brand": "葡萄王",
+        "keyIngredients": "Geltech膠原標5200毫克、OPITAC穀胱甘肽標50毫克，單包或每日合計待確認",
+        "formFactor": "粉狀",
+        "price": "TWD 1380／30包",
+        "pricePerServing": "TWD 92（每日2包）",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "isThisProduct": true
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "極美雙胜膠原6000毫克／包",
+        "formFactor": "飲品",
+        "price": "TWD 850／10包（2026-12-09 PChome，本次未重載）",
+        "pricePerServing": "TWD 85（每日1包）",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": false
+      },
+      {
+        "name": "水潤極光EX12000膠原飲",
+        "brand": "葡萄王",
+        "keyIngredients": "魚膠原12000毫克／日、燕窩萃取70毫克／日、白皮杉醇10毫克／日",
+        "formFactor": "飲品",
+        "price": "TWD 1380／10袋",
+        "pricePerServing": "TWD 276（每日2包）",
+        "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "4公克×30包，共120公克",
+    "servings": "15日份（每日2包）",
+    "flavours": ["即溶黑嘉麗果汁粉，含砂糖與香料"],
+    "variants": ["30包單盒", "兩盒組"],
+    "packagingNotes": "粉包。問答寫可直接倒入口或用溫開水、牛奶、豆漿。開封後要封緊，避免受潮結塊。常溫、避免陽光，建議25度以下。",
+    "userExperience": "待確認。商品頁沒有讀到評分。問答只說可用溫水溶解，沒有試吃者描述甜度或結塊。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "5200毫克和50毫克要標成每包或每日。現在賣點和食用份數對不起來，跟12K飲那種寫明每天的標法差一截。",
+      "一天92元已經靠近娘家青春飲。若要再拉開，可做15包的半月裝，或把穀胱甘肽的對象限制寫進第一句，不要只放在注意事項。",
+      "含食用紅色六號與藍色一號，又主打光亮。若要打在意添加物的人，配方可以拿掉人工色素，這點12K飲的成分表也沒有這兩個色素。",
+      "不要和自家12K飲用同一句4週有感。粉劑的差異應放在穀胱甘肽50毫克和可沖可吃，而不是再講一次極光蛻變。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNzEyMjMxNjAvMTc4NjY5MzE0NF8yM2NmMzE0YzAyMDc1NjQyMGU0Ny5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=ae1ebb03e67b596e",
+      "localPath": "",
+      "caption": "葡萄王購健康每日煥采C膠原粉商品圖",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "熬夜、冷氣房讓好狀態難維持？葡萄王從日常情境切入美容保健",
+      "url": "https://www.cna.com.tw/business/chinese/443204",
+      "publisher": "中央社財經訊息，訊息來源葡萄王生技",
+      "channel": "brand_pr",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-09-03把每日煥采C膠原粉列為新品，並寫韓國5.2K膠原、穀胱甘肽，以及孕婦等避免食用。"
+    },
+    {
+      "title": "葡萄王每日煥采C膠原粉商品頁",
+      "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+      "publisher": "葡萄王購健康",
+      "channel": "brand_site",
+      "accessed": "2026-12-10",
+      "whatItContributes": "完整成分表、每日2包、1380元與1580元、過敏原與製造廠商。"
+    },
+    {
+      "title": "葡萄王生技搶攻後體重與美容保養",
+      "url": "https://yinghealth.tw/368.html",
+      "publisher": "瑩在健康",
+      "channel": "launch_news",
+      "accessed": "2026-12-10",
+      "whatItContributes": "2026-09-15再次把膠原粉和膠原飲寫成雙新品，用來核對9月上市。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-10",
+    "notes": "和12K膠原飲出現在同一篇2026-09-03品牌稿，但是配方不同：這款是粉，有穀胱甘肽、蠶絲蛋白、石榴與黑嘉麗果汁，沒有燕窩水解物和幾丁聚糖。不是12K飲的換口味。成分與價格以購健康商品頁為準。沒有找到更早的上市日。製造廠商欄就是葡萄王生技。蝦皮與momo沒有拿來當價格。"
+  }
+}
