@@ -7,9 +7,11 @@
   const SKIP_KEYS = {
     url: true,
     localPath: true,
-    lookupToolUrl: true,
-    ingredientPlatformUrl: true,
-    additiveListUrl: true
+    tfda: true,
+    literature: true,
+    evidence: true,
+    evidenceLevels: true,
+    evidenceScope: true
   };
 
   function normalize(value) {

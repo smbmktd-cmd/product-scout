@@ -57,7 +57,6 @@
     other: "其他"
   };
   const AVAIL = { yes: "台灣買得到", no: "台灣未見販售", unknown: "台灣是否有售未確認" };
-  const SCOPE = { product: "成品", ingredient: "成分" };
   const IMAGE_SOURCE = {
     brand_site: "品牌官網",
     ecommerce: "電商",
@@ -65,18 +64,7 @@
     buyer_review: "買家秀",
     other: "其他"
   };
-  const TFDA = {
-    listed_food_ingredient: "原料平臺有列（仍須看限制）",
-    unconfirmed_not_for_food_use: "未確認安全性，尚不得使用",
-    listed_food_additive: "食品添加物規格有列",
-    not_found: "原料與添加物都未查到",
-    lookup_blocked: "查詢尚未完成",
-    needs_review: "待覆核",
-    example_only: "範例檔，沒有查核結論"
-  };
   const TRI = { yes: "有", no: "無", unknown: "未知" };
-  const EVIDENCE = { in_vitro: "體外", cell: "細胞", animal: "動物", clinical: "臨床" };
-  const TAB = { ingredient: "食品原料", additive: "食品添加物", history: "更新歷程" };
 
   const loadedVotes = loadJson(localStorage, VOTES_KEY, {});
   const state = {
@@ -257,7 +245,9 @@
   }
 
   function currentDay() {
-    return state.catalog.days.find((day) => day.date === state.date) || state.catalog.days[0];
+    const days = (state.catalog && state.catalog.days) || [];
+    if (!days.length) return null;
+    return days.find((day) => day.date === state.date) || days[0];
   }
 
   function idsOf(day) {
@@ -429,21 +419,22 @@
       (claims.certifications || []).length ? el("p", { class: "scout" }, "認證：" + claims.certifications.join("、")) : null,
       claims.claimRiskNote ? el("p", { class: "scout" }, "宣稱風險：" + claims.claimRiskNote) : null
     );
-    const similars = (insight.similarProductsInTaiwan || []).map(function (item) {
-      const label = [item.brand, item.name, item.price].filter(Boolean).join(" · ");
-      return el("li", {}, extLink(item.url, label || item.name || "類似品"));
-    });
     const insightBlock = block("市場洞察分析",
-      el("p", {}, insight.analysis || "尚未撰寫市場洞察"),
-      similars.length ? el("p", { class: "mini" }, "台灣類似品") : null,
-      similars.length ? el("ul", {}, similars) : el("p", { class: "scout" }, "尚未填寫台灣類似品")
+      el("p", {}, insight.analysis || "尚未撰寫市場洞察")
     );
     const vote = renderVote(product, row);
     card.append(
       head,
-      el("div", { class: "priority" }, formulaBlock, ingredientBlock, priceBlock, vendorBlock, linkBlock, posBlock, insightBlock),
-      renderTfda(product),
-      renderEvidence(product),
+      el("div", { class: "priority" },
+        formulaBlock, ingredientBlock, priceBlock, vendorBlock, linkBlock, posBlock, insightBlock,
+        renderReviews(product),
+        renderPopularity(product),
+        renderMarketing(product),
+        renderCompetitors(product),
+        renderPackaging(product),
+        renderDevSuggestion(product)
+      ),
+      renderPatent(product),
       renderFigures(product),
       product.discovery && product.discovery.notes ? el("p", { class: "scout" }, "偵察註記：" + product.discovery.notes) : null,
       vote
@@ -451,9 +442,136 @@
     return card;
   }
 
-  function evidenceNodes(levels) {
-    if (!levels || !levels.length) return "尚未標記";
-    return el("span", { class: "tags" }, levels.map((level) => el("span", { class: "tag" }, EVIDENCE[level] || level)));
+  function show(value) {
+    if (value == null || value === "") return "待確認";
+    return String(value);
+  }
+
+  function dataTable(headers, rows) {
+    return el("div", { class: "table-wrap" },
+      el("table", { class: "ing-table" },
+        el("thead", {}, el("tr", {}, headers.map(function (header) { return el("th", {}, header); }))),
+        el("tbody", {}, rows.length ? rows : el("tr", {}, el("td", { colspan: String(headers.length) }, "待確認")))
+      )
+    );
+  }
+
+  function renderReviews(product) {
+    const reviews = product.reviews || {};
+    const rows = (reviews.platforms || []).map(function (item) {
+      return el("tr", {},
+        el("td", {}, show(item.platform)),
+        el("td", {}, item.url ? extLink(item.url, "連結") : "待確認"),
+        el("td", {}, show(item.rating)),
+        el("td", {}, show(item.ratingCount))
+      );
+    });
+    return block("消費者口碑",
+      dataTable(["平台", "連結", "分數", "則數"], rows),
+      el("p", { class: "mini" }, "常被稱讚"),
+      el("ul", {}, (reviews.commonPraise || []).map(function (item) { return el("li", {}, item); })),
+      el("p", { class: "mini" }, "常被抱怨"),
+      el("ul", {}, (reviews.commonComplaints || []).map(function (item) { return el("li", {}, item); })),
+      el("p", { class: "scout" }, "觀察日 " + show(reviews.observedDate))
+    );
+  }
+
+  function renderPopularity(product) {
+    const popularity = product.popularity || {};
+    const sold = popularity.soldCount || {};
+    const talk = popularity.discussionVolume || {};
+    const rows = (popularity.rankings || []).map(function (item) {
+      return el("tr", {},
+        el("td", {}, show(item.platform)),
+        el("td", {}, show(item.list)),
+        el("td", {}, show(item.rank)),
+        el("td", {}, item.url ? extLink(item.url, "連結") : "待確認")
+      );
+    });
+    return block("熱度數據",
+      el("p", {}, "銷量 " + show(sold.count) + " · " + show(sold.platform) + " · ", sold.url ? extLink(sold.url, "出處") : "出處待確認"),
+      el("p", {}, "討論量 " + show(talk.summary)),
+      el("p", { class: "scout" }, "討論出處 " + show(talk.source)),
+      el("p", { class: "mini" }, "排行"),
+      dataTable(["平台", "榜單", "名次", "連結"], rows),
+      el("p", { class: "scout" }, "觀察日 " + show(popularity.observedDate))
+    );
+  }
+
+  function renderMarketing(product) {
+    const marketing = product.marketing || {};
+    const collabs = (marketing.influencerCollabs || []).map(function (item) {
+      const label = [item.name, PLATFORM[item.platform] || item.platform, item.followers ? "粉絲 " + item.followers : ""].filter(Boolean).join(" · ");
+      return el("li", {}, item.url ? extLink(item.url, label || "合作") : show(label));
+    });
+    const promos = (marketing.promotions || []).map(function (item) { return el("li", {}, item); });
+    const ads = (marketing.adCreatives || []).map(function (item) {
+      return el("li", {}, item.url ? extLink(item.url, item.description || "素材") : show(item.description));
+    });
+    return block("行銷手法",
+      el("p", {}, "主要溝通：" + show(marketing.keyMessaging)),
+      el("p", { class: "mini" }, "網紅或合作"),
+      collabs.length ? el("ul", {}, collabs) : el("p", { class: "scout" }, "待確認"),
+      el("p", { class: "mini" }, "促銷"),
+      promos.length ? el("ul", {}, promos) : el("p", { class: "scout" }, "待確認"),
+      el("p", { class: "mini" }, "廣告素材"),
+      ads.length ? el("ul", {}, ads) : el("p", { class: "scout" }, "待確認")
+    );
+  }
+
+  function renderCompetitors(product) {
+    const rows = ((product.competitorTable || {}).rows || []).map(function (item) {
+      return el("tr", { class: item.isThisProduct ? "is-self" : "" },
+        el("td", {}, (item.isThisProduct ? "本品 · " : "") + show(item.name)),
+        el("td", {}, show(item.brand)),
+        el("td", {}, show(item.keyIngredients)),
+        el("td", {}, FORM[item.formFactor] || show(item.formFactor)),
+        el("td", {}, show(item.price)),
+        el("td", {}, show(item.pricePerServing)),
+        el("td", {}, item.url ? extLink(item.url, "連結") : "待確認")
+      );
+    });
+    return block("競品對照表",
+      dataTable(["產品", "品牌", "成分與含量", "劑型", "價格", "每份", "連結"], rows)
+    );
+  }
+
+  function renderPackaging(product) {
+    const pack = product.packaging || {};
+    const list = function (items) {
+      return (items || []).length ? items.join("、") : "待確認";
+    };
+    return block("劑型與包裝",
+      el("dl", { class: "facts" },
+        fact("劑型", FORM[pack.formFactor] || show(pack.formFactor)),
+        fact("包裝", show(pack.packSize)),
+        fact("份數", show(pack.servings)),
+        fact("口味", list(pack.flavours), true),
+        fact("規格", list(pack.variants), true),
+        fact("包裝註記", show(pack.packagingNotes), true),
+        fact("使用體驗", show(pack.userExperience), true)
+      )
+    );
+  }
+
+  function renderDevSuggestion(product) {
+    const items = ((product.devSuggestion || {}).suggestions || []).map(function (item) {
+      return el("li", {}, item);
+    });
+    return block("開發建議",
+      items.length ? el("ol", {}, items) : el("p", {}, "待確認")
+    );
+  }
+
+  function renderPatent(product) {
+    const patent = product.patent;
+    if (!patent) return null;
+    const refs = patent.refs || [];
+    return el("section", { class: "after" },
+      el("h3", {}, "專利"),
+      el("p", {}, (TRI[patent.status] || patent.status || "未知") + (patent.note ? " · " + patent.note : "")),
+      refs.length ? el("ul", {}, refs.map(function (ref) { return el("li", {}, String(ref)); })) : null
+    );
   }
 
   function sourceItem(source) {
@@ -496,57 +614,6 @@
       el("h3", {}, "圖片"),
       el("p", { class: "scout" }, "買家秀與使用者分享可作為產品照，也可看包裝上的成分標示。標成「成分標示」的圖是營養或成分面板。"),
       images.map(renderFigure)
-    );
-  }
-
-  function renderEvidence(product) {
-    const evidence = product.evidence || {};
-    const patent = evidence.patent || {};
-    const literature = evidence.literature || {};
-    const patentRefs = patent.refs || [];
-    const literatureRefs = literature.refs || [];
-    return el("section", { class: "after" },
-      el("h3", {}, "證據"),
-      el("dl", { class: "facts" },
-        fact("專利", (TRI[patent.status] || patent.status || "—") + (patent.note ? " · " + patent.note : "")),
-        fact("文獻", (TRI[literature.status] || literature.status || "—") + (literature.note ? " · " + literature.note : "")),
-        fact("證據等級", evidenceNodes(evidence.evidenceLevels), true),
-        fact("證據範圍", SCOPE[evidence.evidenceScope] || evidence.evidenceScope || "—")
-      ),
-      patentRefs.length ? el("ul", {}, patentRefs.map(function (ref) { return el("li", {}, String(ref)); })) : null,
-      literatureRefs.length ? el("ul", {}, literatureRefs.map(function (ref) { return el("li", {}, String(ref)); })) : null
-    );
-  }
-
-  function renderTfda(product) {
-    const tfda = product.tfda || {};
-    const items = (tfda.ingredients || []).map(function (item) {
-      return el("li", {},
-        (item.name || "成分") + " · ",
-        el("span", { class: "stamp " + (item.usable || "") }, TFDA[item.usable] || item.usable || "未填")
-      );
-    });
-    const queries = [];
-    (tfda.ingredients || []).forEach(function (item) {
-      (item.queries || []).forEach(function (query) {
-        const count = query.resultCount === null || query.resultCount === undefined ? "未填" : String(query.resultCount);
-        queries.push(el("li", {},
-          (item.name || "") + "／" + (TAB[query.tab] || query.tab) + "／" + (query.keyword || "（無關鍵字）") + "／" + count + " 筆",
-          query.note ? el("div", { class: "scout" }, query.note) : null
-        ));
-      });
-    });
-    return el("section", { class: "after" },
-      el("h3", {}, "TFDA"),
-      el("p", {}, tfda.evidenceNotes || ""),
-      items.length ? el("ul", {}, items) : null,
-      el("p", { class: "scout" }, "查詢日 " + (tfda.lookupDate || "—") + " · 助手 " ,
-        tfda.lookupToolUrl ? extLink(tfda.lookupToolUrl, "TFDA 查詢助手") : "未填查詢助手"),
-      el("details", { class: "fold" },
-        el("summary", {}, "TFDA 查詢紀錄"),
-        el("ul", {}, queries),
-        el("p", { class: "scout" }, (tfda.officialCrosscheck && tfda.officialCrosscheck.notes) || "")
-      )
     );
   }
 
@@ -619,6 +686,16 @@
 
   function render() {
     const day = currentDay();
+    if (!day) {
+      $("banner").replaceChildren();
+      const date = $("date");
+      if (date && !date.options.length) date.append(el("option", { value: "" }, "尚無日期"));
+      $("list").replaceChildren(el("p", { class: "loading" }, "還沒有日報。"));
+      $("dock-tally").textContent = "還沒有可投的產品";
+      const session = $("session-copy");
+      if (session) session.textContent = "目前沒有產品可以表態。";
+      return;
+    }
     const dateChanged = state.teamDate !== day.date;
     state.date = day.date;
     if (dateChanged) {
@@ -645,7 +722,11 @@
   }
 
   function localSummary() {
-    const tally = VoteModel.tally(state.votes, state.date, idsOf(currentDay()));
+    const day = currentDay();
+    if (!day) {
+      return { tally: { approve: 0, oppose: 0, voted: 0, total: 0 }, text: "還沒有可投的產品" };
+    }
+    const tally = VoteModel.tally(state.votes, state.date, idsOf(day));
     return {
       tally: tally,
       text: "本機已表態 " + tally.voted + "/" + tally.total + " · 贊成 " + tally.approve + " · 反對 " + tally.oppose
@@ -1646,7 +1727,7 @@
     } else {
       readme.hidden = true;
     }
-    if (!state.catalog || !Array.isArray(state.catalog.days) || !state.catalog.days.length) {
+    if (!state.catalog || !Array.isArray(state.catalog.days) || !Array.isArray(state.catalog.products)) {
       $("list").textContent = "讀不到產品目錄。請在專案根目錄執行 node scripts/build-catalog.mjs，再用網頁伺服器開啟這個資料夾。";
       $("dock-tally").textContent = "目錄讀取失敗";
       const searchInput = $("product-search");
@@ -1654,6 +1735,12 @@
       return;
     }
     if (window.SearchModel) state.searchIndex = SearchModel.buildIndex(state.catalog.days);
+    if (!state.catalog.days.length) {
+      bindSearch();
+      render();
+      state.ready = true;
+      return;
+    }
     const select = $("date");
     state.catalog.days.forEach(function (day) {
       select.append(el("option", { value: day.date }, day.date + " " + (day.title || "") + (day.example ? "（練習）" : "")));

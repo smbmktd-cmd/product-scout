@@ -4,14 +4,14 @@
 
 空白底稿：`templates/product.blank.json`、`templates/day.blank.json`。研究時先用 `templates/product-dossier.md`。
 
-卡片上優先顯示七塊：配方、成分、價格、廠商、連結來源、主打方向、市場洞察分析。TFDA、證據與圖片放在後面。
+卡片先顯示七塊：配方、成分、價格、廠商、連結來源、主打方向、市場洞察分析。接著是消費者口碑、熱度數據、行銷手法、競品對照表、劑型與包裝、開發建議。圖片放在後面。有填專利時才顯示專利。
 
 ## 產品
 
 | 欄位 | 必填 | 說明 |
 | --- | --- | --- |
 | `id` | 是 | 小寫英文、數字、連字號。檔名必須是 `<id>.json`。 |
-| `example` | 是 | 虛構練習檔為 `true`。練習檔的 TFDA 狀態只能是 `example_only`，品名、品牌、配方全文、效益、主打與市場洞察要出現「虛構」，網址只用 `example.com`（TFDA 助手與官方頁網址除外）。 |
+| `example` | 是 | 虛構練習檔為 `true`。品名、品牌、配方全文、效益、主打與市場洞察要出現「虛構」，網址只用 `example.com`。 |
 | `names.productZh` | 是 | 產品中文名。 |
 | `names.productEn` | 是 | 產品英文名。沒有英文名就寫「無英文品名」與原因。 |
 | `names.brand` | 是 | 品牌。 |
@@ -46,15 +46,16 @@
 | `positioning.mainSellingPoints` | 正式檔必填 | 字串陣列，至少一條核心賣點。 |
 | `positioning.marketingAngle` | 正式檔必填 | 一句話的行銷角度。 |
 | `marketInsight.analysis` | 正式檔必填 | 3 到 6 句，以「。」「！」「？」斷句。要寫：為什麼現在熱、在台灣類似品裡的價格帶、差異、對我們的機會與風險。 |
-| `marketInsight.similarProductsInTaiwan` | 正式檔要有陣列 | 可為空陣列。有項目時每筆含 `name`、`brand`、`price`，`url` 有填就必須是 http(s)。 |
 | `claims.claimedBenefits` | 是 | 至少一則。寫成宣稱，讓人看得出是品牌說法，不是結論。 |
 | `claims.certifications` | 是 | 字串陣列，沒有就空陣列。 |
 | `claims.claimRiskNote` | 欄位要在 | 若文句像台灣不允許的療效宣稱，留一句風險註記。沒有疑慮可留空字串。 |
-| `evidence.patent.status` | 是 | `yes`、`no`、`unknown`。`yes` 時 `refs` 至少一筆。沒查過用 `unknown`。 |
-| `evidence.literature.status` | 是 | 同上。 |
-| `evidence.evidenceLevels` | 是 | `in_vitro`、`cell`、`animal`、`clinical`。沒有就空陣列。含 `clinical` 時文獻狀態必須是 `yes`。 |
-| `evidence.evidenceScope` | 是 | `product` 證據是這項成品，或 `ingredient` 證據只到某個成分。 |
-| `tfda` | 是 | 依每個關鍵成分各查一次。結構沿用原料偵察的查詢紀錄，見下方。 |
+| `patent` | 否 | 選填。有填時含 `status`（`yes`／`no`／`unknown`）、`refs`、`note`。`yes` 時 `refs` 至少一筆。沒查過就不要寫這塊，或 `status` 用 `unknown`。 |
+| `reviews` | 正式檔必填 | 消費者口碑。見下方。各欄可寫「待確認」或 `unknown`，不要捏造。 |
+| `popularity` | 正式檔必填 | 熱度數據。見下方。 |
+| `marketing` | 正式檔必填 | 行銷手法。見下方。 |
+| `competitorTable` | 正式檔必填 | 競品對照。正式檔除了本品，至少再列 2 列。 |
+| `packaging` | 正式檔必填 | 劑型與包裝。 |
+| `devSuggestion` | 正式檔必填 | 2 到 4 條具體開發建議。 |
 | `images` | 是 | 陣列，可為空。每筆含 `url`、`localPath`、`caption`、`source`。`labelImage` 為選填布林。 |
 | `sources` | 是 | 至少兩筆。每筆含 `title`、`url`、`publisher`、`channel`、`accessed`、`whatItContributes`。 |
 | `discovery.channel` | 是 | 這筆產品的主管道：`social`、`ecommerce`、`influencer`、`news`、`brand_pr`。 |
@@ -77,30 +78,47 @@
 
 `images[].source` 還可以是 `brand_site`、`ecommerce`、`social`、`other`。本地圖放在 `docs/assets/`，`localPath` 寫 `assets/...`。
 
-### TFDA
-
-對 `formula.keyIngredients` 裡每一個成分名，在 `tfda.ingredients` 留一筆同名紀錄。
+### 消費者口碑 `reviews`
 
 | 欄位 | 說明 |
 | --- | --- |
-| `tfda.lookupToolUrl` | 保持 `https://yoyosu890524-byte.github.io/tfda-lookup/`。 |
-| `tfda.lookupDate` | `YYYY-MM-DD`。 |
-| `tfda.evidenceNotes` | 2 到 4 句。寫查了什麼、結果、還有什麼限制。正式檔不要寫成已核准。 |
-| `tfda.ingredients[].usable` | 見下方狀態。練習檔只能是 `example_only`。 |
-| `tfda.ingredients[].queries` | 至少含食品原料與食品添加物各一筆。每筆含 `tab`（`ingredient`、`additive`、`history`）、`keyword`、`category`、`resultCount`（整數或 `null`）、`matchedName`、`restrictionNote`、`unconfirmedSafety`、`note`。 |
-| `tfda.officialCrosscheck` | 兩個官方網址維持範本。`done` 為布林。任一成分做成「有列名」或「未確認不得使用」時，`done` 必須是 `true`。 |
+| `platforms` | 陣列。每筆含 `platform`、`url`、`rating`、`ratingCount`。分數與則數可以是數字或文字。查不到寫「待確認」。 |
+| `commonPraise` | 常被稱讚的點，字串陣列。 |
+| `commonComplaints` | 常被抱怨的點，字串陣列。 |
+| `observedDate` | `YYYY-MM-DD`，或「待確認」。 |
 
-| 代碼 | 意思 |
+### 熱度數據 `popularity`
+
+| 欄位 | 說明 |
 | --- | --- |
-| `listed_food_ingredient` | 食品原料查詢有這一筆，且不是「未確認安全性」分類。仍要抄限制。 |
-| `unconfirmed_not_for_food_use` | 畫面出現未確認安全性、尚不得作為食品原料。 |
-| `listed_food_additive` | 食品添加物規格有這一筆。使用時要符合範圍與限量。 |
-| `not_found` | 原料與添加物都沒有這一筆。這不是准用，也不是禁用結論。 |
-| `lookup_blocked` | 助手或官方頁打不開，這次還沒查完。 |
-| `needs_review` | 多筆近似，或原料與添加物都命中。 |
-| `example_only` | 只給虛構範例使用。 |
+| `soldCount.count` | 銷量。可以是數字或「待確認」。 |
+| `soldCount.platform` | 這個銷量來自哪個平台。 |
+| `soldCount.url` | 出處。沒有就空字串。 |
+| `discussionVolume.summary` | 討論量，例如貼文數或 hashtag 則數。 |
+| `discussionVolume.source` | 這個數字的出處或平台。 |
+| `rankings` | 陣列，可為空。每筆含 `platform`、`list`、`rank`、`url`。 |
+| `observedDate` | `YYYY-MM-DD`，或「待確認」。 |
 
-這個流程查的是食品原料與食品添加物，不是健康食品許可證。許可證號不要填進 `usable`。
+### 行銷手法 `marketing`
+
+| 欄位 | 說明 |
+| --- | --- |
+| `influencerCollabs` | 陣列。每筆含 `name`、`platform`、`url`。`followers` 可省略。 |
+| `promotions` | 字串陣列。組合、折扣、直播優惠等。沒看到寫「待確認」。 |
+| `adCreatives` | 陣列。每筆含 `description`、`url`。 |
+| `keyMessaging` | 主要溝通句子。 |
+
+### 競品對照 `competitorTable`
+
+`rows` 每一列含 `name`、`brand`、`keyIngredients`（成分與含量）、`formFactor`、`price`、`pricePerServing`、`url`。本品那一列設 `isThisProduct: true`。正式檔除了本品，至少再列 2 列。價格或含量查不到寫「待確認」，不要估。
+
+### 劑型與包裝 `packaging`
+
+`formFactor`、`packSize`、`servings`、`flavours`、`variants`、`packagingNotes`、`userExperience`。`userExperience` 寫口味、口感、好不好吃或好不好用，並註明來自評價。沒有評價就寫「待確認」。
+
+### 開發建議 `devSuggestion`
+
+`suggestions` 為 2 到 4 句具體建議：配方、劑量、劑型、價格帶或主打可以怎麼做出差異。查不到的依據寫「待確認」，不要把猜測寫成事實。
 
 ## 當日名單
 

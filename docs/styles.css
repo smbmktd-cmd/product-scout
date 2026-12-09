@@ -352,6 +352,7 @@ svg.search-glyph {
 }
 .ing-table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 0; }
 .ing-table th, .ing-table td { text-align: left; vertical-align: top; padding: 4px 8px 4px 0; border-bottom: 1px solid var(--line); }
+.ing-table tr.is-self td { font-weight: 700; background: #f6f1e7; }
 .priority-block .facts { margin: 0; }
 
 .kicker, .tags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }

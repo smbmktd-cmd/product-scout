@@ -23,7 +23,7 @@ body:
       options:
         - label: 每筆都有兩個以上來源，而且不是超過 3 年的長青品
           required: true
-        - label: 已留下上市日依據、TFDA 查詢日與結果，沒有把查不到寫成核准
+        - label: 已留下上市日依據，查不到的價格、口碑與銷量寫成待確認，沒有把查不到寫成核准
           required: true
         - label: 內文沒有姓名、電話、帳號或信箱
           required: true

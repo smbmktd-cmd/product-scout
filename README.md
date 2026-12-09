@@ -2,7 +2,7 @@
 
 業務同事每天從公開資訊裡挑 5 項正在台灣市場變熱的保健產品（含最近熱門的進口品），做成可投票的卡片，讓業務與企劃決定哪些值得再看。這個儲存庫放產品資料與一份不用登入的投票頁。
 
-目前 `data/` 裡只有一筆虛構練習產品與一天練習日報，用來確認頁面與檢查腳本。正式日報不要引用 `example: true` 的產品。練習檔的名稱要含「虛構」，不能寫成已核准或已有臨床結論。
+目前 `data/` 還沒有產品或日報，投票頁會顯示還沒有日報。正式日報不要引用 `example: true` 的練習產品。若之後再放練習檔，名稱要含「虛構」，不能寫成已核准。
 
 ## 每天產出什麼
 
@@ -18,7 +18,7 @@
 
 投票頁讓知道連結的同事對每一張卡片按 **贊成** 或 **反對**，也可以留一句備註。沒有密碼，也不詢問姓名。
 
-卡片優先呈現七件事：配方全文、成分含量、價格（每包與每份）、廠商（品牌擁有者、製造／OEM、台灣關聯廠商）、連結來源、主打方向、市場洞察分析。TFDA、專利文獻與圖片放在後面。
+卡片先呈現七件事：配方全文、成分含量、價格（每包與每份）、廠商（品牌擁有者、製造／OEM、台灣關聯廠商）、連結來源、主打方向、市場洞察分析。接著是消費者口碑、熱度數據、行銷手法、競品對照表、劑型與包裝、開發建議。查不到的數字寫「待確認」，不要捏造。圖片放在後面。專利可以不填。
 
 ## 目錄
 
@@ -53,27 +53,12 @@
 | 主打對象、賣點、角度 | `positioning` |
 | 市場洞察與台灣類似品 | `marketInsight` |
 | 宣稱與療效宣稱風險 | `claims.claimedBenefits`、`claims.claimRiskNote` |
-| 專利、文獻、證據等級 | `evidence` |
-| 每個關鍵成分的 TFDA 查詢 | `tfda` |
+| 專利（選填） | `patent` |
+| 口碑、熱度、行銷、競品、包裝、開發建議 | `reviews`、`popularity`、`marketing`、`competitorTable`、`packaging`、`devSuggestion` |
 | 圖片。買家秀可當產品照，也可讀成分標示 | `images`（`source: buyer_review`，面板照另設 `labelImage: true`） |
 | 至少兩個來源 | `sources` |
 
 台灣關聯廠商寫查到的台灣公司。只有真的查完沒有，才寫「查無」。製造廠不知道就寫「未知」。
-
-## TFDA 怎麼查
-
-食品原料與添加物先用查詢助手：
-
-<https://yoyosu890524-byte.github.io/tfda-lookup/>
-
-對配方裡每個關鍵成分各查一次，食品原料與食品添加物分頁都留下關鍵字和筆數。證據註記寫 2 到 4 句。這不是在查健康食品許可證。
-
-官方頁：
-
-- 食品原料整合查詢平臺：<https://consumer.fda.gov.tw/Food/Material.aspx?nodeID=160>
-- 食品添加物使用範圍及限量暨規格標準：<https://consumer.fda.gov.tw/Law/FoodAdditivesList.aspx?nodeID=521>
-
-查無資料填 `not_found`。頁面打不開填 `lookup_blocked`。不要為了補資料去爬這個助手或食藥署網站。
 
 ## 每日要填的內容
 
@@ -100,7 +85,7 @@ node scripts/build-catalog.mjs
 python3 -m http.server 8765
 ```
 
-瀏覽器開 <http://127.0.0.1:8765/docs/?date=2026-12-09>。這一天是虛構練習。
+目前還沒有日報。頁面會顯示「還沒有日報」。之後有 `data/days/YYYY-MM-DD.json` 時，瀏覽器開 <http://127.0.0.1:8765/docs/?date=YYYY-MM-DD>。
 
 直接雙擊 `docs/index.html` 通常也可以，因為目錄是用 `<script>` 載入的。若畫面寫讀不到目錄，改用上面的指令。
 
@@ -120,7 +105,7 @@ python3 -m http.server 8765
 當日連結把日期換成 `data/days/` 的檔名：
 
 ```text
-https://smbmktd-cmd.github.io/product-scout/?date=2026-12-09
+https://smbmktd-cmd.github.io/product-scout/?date=YYYY-MM-DD
 ```
 
 日期選單一次看一天。上方關鍵字會搜尋**每一天**的產品，不限目前這一天。可打中文名、英文名、品牌、成分、功效、台灣關聯廠商或其他卡片上的文字。
@@ -148,7 +133,7 @@ https://smbmktd-cmd.github.io/product-scout/?date=2026-12-09
 1. 建立空白 Google 試算表。用該試算表的 **擴充功能 → Apps Script** 貼上 `Code.gs`。
 2. **部署 → 新增部署 → 網頁應用程式**。執行身分選 **我**，存取權選 **任何人**。不要選「任何人（Google 帳戶）」。
 3. 複製以 `/exec` 結尾的網址，貼到 `docs/config.js` 的 `tallyEndpoint`。
-4. 用瀏覽器打開 `網址?date=2026-12-09`，應看到 JSON，而不是 Google 登入頁。
+4. 用瀏覽器打開 `網址?date=YYYY-MM-DD`，應看到 JSON，而不是 Google 登入頁。
 5. 改了 `Code.gs` 之後要部署新版本，線上的 `/exec` 才會換。
 
 試算表欄位是 `receivedAt`、`ballotId`、`date`、`productId`、`choice`、`note`。POST 本文是 `{kind:"product-scout-votes", date, ballotId, votes:[{productId, choice, note}]}`。同一票號再投會覆寫。GET `?date=YYYY-MM-DD` 回傳當天的贊成、反對與備註，不含票號。
@@ -165,6 +150,6 @@ node scripts/validate.mjs
 
 `package.json` 裡的 `npm test` 也是這道指令。沒有需要安裝的套件。拉取請求會跑 `.github/workflows/validate.yml`。
 
-檢查包含：必填欄位、上市日是否在日報往回 3 年內、正式日報是否剛好 5 筆且管道沒有全部相同、同品牌同品名是否重複、專利與文獻、臨床是否附文獻、TFDA、練習檔是否仍標成虛構、`docs/catalog.js` 是否與 `data/` 一致，以及投票檔是否含有姓名、信箱或帳號。
+檢查包含：必填欄位、上市日是否在日報往回 3 年內、正式日報是否剛好 5 筆且管道沒有全部相同、同品牌同品名是否重複、有填專利時是否附出處、正式產品的口碑與競品對照、練習檔是否仍標成虛構、`docs/catalog.js` 是否與 `data/` 一致，以及投票檔是否含有姓名、信箱或帳號。
 
 改資料的方式見 `CONTRIBUTING.md`。授權是 MIT，見 `LICENSE`。
