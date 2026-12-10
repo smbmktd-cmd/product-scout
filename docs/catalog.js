@@ -8,6 +8,1410 @@ window.PRODUCT_CATALOG = {
         "influencer",
         "news"
       ],
+      "date": "2026-12-11",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-11往回3年內。管道是品牌新聞稿、電商、網紅、新聞。黑松魚油是2025-05-08，超過偏好的12個月、仍在3年內，因為營養標示與價格齊，仍列入。恩基兩款是2026年9月同一系列的不同配方，GABA是夜間複方，視葉瞬是葉黃素複方，不是換口味。遠東兩支是2026-04-22同一則稿的鋅級藍藻與鐵粉綠藻，品牌頁仍另列特級藍藻與特級綠藻，所以標成升級新規格，舊款第一代日期沒有查到。未列入：寶齡鎂舒眠EX的3月17日新聞寫推出，Yahoo評價已有2026-02-05，上市日對不上。克寧活力EX魚油UC-II官網頁是2025-12-01，中華日報與蕃新聞2025-11-27已寫即日起開賣，跨月。威納力香瓜複方11月新聞寫推出，SGS頁2026-08-05已公開、製造日2026-05-18。大研化晶解風2026-03-13論壇已有人說吃過，6月股東會才寫推出。大研頂級雙效葉黃素DHA魚油有成分與價格，沒有上市日。倍鮮SUPER複方藻油5月15日文寫新品，檢驗頁內報告日期是2025-10-01。卡蘿琳葉黃素蝦紅素2025-08-25已有媽咪拜分享。威德睡前益生菌2022年就有，2025年調配方沒有對到月份。星鏈南極磷蝦油只有同一則轉載，沒有價格與含量。優尼康藻安康2代、幼康純好益生菌、台糖好漾黑珍珠沿用前兩日，這次仍沒補齊。IG、FB、X、Threads、抖音、露天沒有找到可核對的上市貼文。趨勢訊號用食力、momo、FindPrice上的蝦皮價格、開箱文、中央社與全聯。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [
+              "品牌稿寫原料通過FOS海洋之友、GOED、MarinTrust",
+              "momo標題寫A.A.三星潔淨，商品頁內文這次沒有展開證書"
+            ],
+            "claimRiskNote": "循環順暢、邏輯清晰、調節生理機能若寫成治療循環或認知疾病，有療效宣稱風險。魚油加黑種草油優於單方的句子來自品牌轉述的研究，不是這次看到的試驗報告。",
+            "claimedBenefits": [
+              "官網問答說Omega-3有助促進新陳代謝、調節生理機能，EPA幫助維持日常循環順暢，DHA有助健康維持和邏輯清晰。",
+              "品牌稿說魚油加黑種草油調節生理機能的效力優於單獨補充，並說打嗝帶草本香。",
+              "品牌稿引營養師張彤芬，說這款適合忙碌時補Omega-3。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "黑松生技H+",
+                "formFactor": "軟膠囊",
+                "isThisProduct": true,
+                "keyIngredients": "每2顆Omega-3 1020毫克、EPA 576毫克、DHA 384毫克、維生素E 13毫克。黑種草油毫克待確認。",
+                "name": "黑松黑種草魚油軟膠囊",
+                "price": "TWD 1380／60顆",
+                "pricePerServing": "TWD 46（每日2顆）",
+                "url": "https://health.heysong.com.tw/products/54829509"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "商品頁只寫魚油、混合濃縮生育醇。EPA、DHA毫克待確認。系列新聞寫85%挪威魚油。",
+                "name": "初抗抗挪威頂級魚油",
+                "price": "官網TWD 1080／60粒，劃線1100",
+                "pricePerServing": "待確認。頁面寫每日2次、每次1到2粒，份數沒有定死。",
+                "url": "https://www.enkibio.com/products/omega3"
+              },
+              {
+                "brand": "倍鮮",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "躍獅頁：藻油（DHA 80%藻油、混合生育醇），500毫克／粒（含軟膠囊200毫克）。每粒DHA毫克沒有另寫。",
+                "name": "80%高濃度DHA藻油",
+                "price": "躍獅TWD 1680／60粒",
+                "pricePerServing": "待確認。頁面寫每日1到2粒。",
+                "url": "https://www.yesnet.com.tw/products/doubled%E5%80%8D%E9%AE%AE-80dha%E9%AB%98%E6%BF%83%E5%BA%A6%E8%97%BB%E6%B2%B9-60%E7%B2%92%E7%9B%92"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "黑種草油與百里醌沒有每份毫克。同路線若要比較，應把黑種草油毫克和百里醌寫進營養標示，和EPA 576毫克、DHA 384毫克放在一起。",
+              "官網一日46元、愛買一日約33.7元。可做30粒入門盒，讓一日成本靠近30元，保留rTG與草本香。",
+              "小顆軟膠囊已是賣點。若改咀嚼或果凍，要先處理魚油氧化味，這次沒有看到黑松以外的咀嚼魚油標示可對。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從黑松2025-05-08新聞稿看到新品，食力2025-05-13與MoneyDJ同日稿都寫今年推出。成分與30份營養標示改讀樂天愛買頁，價格再用官網1380元與momo三盒2419元對過。沒有找到2025年5月以前的同名商品。IG、FB、X、Threads、抖音、露天沒有打開可核對的上市貼文。蝦皮只在FindPrice看到大樹藥局1380元，沒有進內頁。",
+            "scoutDate": "2026-12-11"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "樂天愛買頁：本產品含魚油，生產線亦生產含有甲殼類、大豆、魚類之產品。體質特殊、嬰幼兒、孕婦、哺乳婦女、血小板凝集功能不佳及正在服用抗凝血劑藥物者，使用前請諮詢專業人士。含明膠，不是全素。",
+            "fullIngredientList": "樂天愛買頁內容物：魚油（魚油、混合濃縮生育醇（抗氧化劑））、膠囊皮（明膠、甘油、純水）、黑種草油（黑種草油（含百里醌）、葵花油）、維生素E。每顆835毫克，60顆／盒。營養標示以每一份量2顆、本包裝30份：維生素E 13毫克α-TE、ω-脂肪酸1020毫克、EPA 576毫克、DHA 384毫克。黑種草油與百里醌的每份毫克，營養標示沒有寫。官網問答寫黑種草油含3%百里醌，原料名VivoMega rTG魚油、TriNutra黑種草油，Omega-3濃度85%以上。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "1020毫克／2顆",
+                "brandedIngredient": "VivoMega rTG魚油",
+                "name": "ω-脂肪酸（Omega-3）"
+              },
+              {
+                "amountPerServing": "576毫克／2顆",
+                "brandedIngredient": "",
+                "name": "EPA"
+              },
+              {
+                "amountPerServing": "384毫克／2顆",
+                "brandedIngredient": "",
+                "name": "DHA"
+              },
+              {
+                "amountPerServing": "13毫克α-TE／2顆",
+                "brandedIngredient": "",
+                "name": "維生素E"
+              },
+              {
+                "amountPerServing": "待確認。成分表有列，營養標示沒有毫克。官網寫黑種草油含3%百里醌。",
+                "brandedIngredient": "TriNutra",
+                "name": "黑種草油（含百里醌）"
+              }
+            ],
+            "suggestedUsage": "樂天愛買頁：每日2顆，搭配溫開水於飯後食用，一日請勿超過4顆。官網問答另寫2到10歲可兩天1顆，這句是品牌建議，不是包裝上的每日份量。"
+          },
+          "id": "heysong-black-seed-fish-oil",
+          "images": [
+            {
+              "caption": "黑松生技H+官網商品主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn1-next.cybassets.com/media/W1siZiIsIjE0NTE0L3Byb2R1Y3RzLzU0ODI5NTA5LzE3NDcyMTAzODBfNDUxOWVlNTM4ZmY0ZTg0MmQ4NTUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=42b5b651f3ccc215"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2025-05-08",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.heysong.com.tw/20250508news/",
+              "https://www.foodnext.net/life/recipes/dessert/paper/6971082932"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣（魚油原料頁面寫挪威VivoMega，黑種草油寫以色列TriNutra）",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60顆",
+                "platform": "黑松生技H+官網",
+                "price": 1380,
+                "url": "https://health.heysong.com.tw/products/54829509"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60顆×3盒，共180顆",
+                "platform": "momo",
+                "price": 2419,
+                "url": "https://www.momoshop.com.tw/product/15129323"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60顆",
+                "platform": "樂天市場愛買",
+                "price": 1010,
+                "url": "https://www.rakuten.com.tw/shop/amart/product/930659/"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2025年5月8日品牌稿與5月13日食力都寫這是新上市，2026年12月官網仍賣1380元、momo三盒2419元，代表母親節首購價結束後還在架上。一日兩顆46元，以60粒高濃度魚油來看落在中價，樂天愛買單盒降到1010元。差異是rTG魚油再加黑種草油，溝通放在草本香，EPA與DHA毫克則寫在愛買的營養標示。機會是怕腥的人比較願意每天吃，風險是黑種草油毫克沒有進營養標示，以及調節生理機能、循環順暢的句子。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌稿主視覺是rTG魚油加黑種草油、無腥草本香。",
+                "url": "https://www.heysong.com.tw/20250508news/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "張彤芬（新聞稿稱健康管理營養師）",
+                "platform": "品牌新聞稿",
+                "url": "https://www.heysong.com.tw/20250508news/"
+              }
+            ],
+            "keyMessaging": "85%挪威魚油加黑種草，打嗝是草本香。",
+            "promotions": [
+              "2025-05-08至05-31首購價1280元。5月13日前全館滿2500折100、滿5000折520。",
+              "2026-12-11官網1380元、樂天愛買1010元、momo三盒2419元。"
+            ]
+          },
+          "names": {
+            "brand": "黑松生技H+",
+            "formFactor": "capsule",
+            "productEn": "Heysong Black Seed Fish Oil Soft Capsule",
+            "productZh": "黑松黑種草魚油軟膠囊",
+            "variant": "60顆，835毫克／顆"
+          },
+          "packaging": {
+            "flavours": [
+              "無調味。品牌說咬破與打嗝有類似奧勒岡的草本香。"
+            ],
+            "formFactor": "軟膠囊",
+            "packSize": "60顆，每顆835毫克",
+            "packagingNotes": "盒裝軟膠囊。品牌品評文寫小顆、表面滑順。鋁箔或瓶裝這次沒有寫明，待確認。",
+            "servings": "30份，每日2顆",
+            "userExperience": "品牌2025-09-05的21人品評寫較好吞、咬破與打嗝較無腥味。通路買家原文待確認。",
+            "variants": [
+              "單盒60顆",
+              "momo 3盒180顆"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "momo商品頁與黑松品評文",
+              "summary": "通路評價則數待確認。品牌品評文寫21位受測者。社群貼文則數待確認。"
+            },
+            "observedDate": "2026-12-11",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15129323"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "85% Omega-3的rTG魚油，每2顆EPA 576毫克、DHA 384毫克",
+              "加入含百里醌的黑種草油，主打打嗝帶草本香",
+              "小顆軟膠囊，品牌品評寫較好吞"
+            ],
+            "marketingAngle": "魚油不要只有濃度，還要吃完不會一口腥。",
+            "targetAudience": "想補Omega-3、又在意魚腥味與打嗝的成人。新聞稿也提到學生與中高齡。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60顆",
+            "price": 1380,
+            "priceNote": "2026-12-11官網單盒1380元、劃線1580元。樂天愛買頁寫每日2顆、本包裝30份，1380/30=46。2025-05-08新聞稿的首購價1280元只到2025-05-31，不當現價。momo三盒2419元是組合價。樂天愛買單盒1010元、劃線1580元，是通路價。",
+            "pricePerServing": 46,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "momo與樂天頁這次沒有展開負評，具體抱怨待確認。"
+            ],
+            "commonPraise": [
+              "品牌2025-09-05品評文寫21位24到64歲品評員，這款在吞嚥容易度、咬破後的腥味、打嗝氣味拿較高分。這是品牌測試，不是通路星等。"
+            ],
+            "observedDate": "2026-12-11",
+            "platforms": [
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15129323"
+              },
+              {
+                "platform": "樂天市場愛買",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.rakuten.com.tw/shop/amart/product/930659/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_pr",
+              "publisher": "黑松",
+              "title": "高濃度魚油「黑松黑種草魚油」新上市",
+              "url": "https://www.heysong.com.tw/20250508news/",
+              "whatItContributes": "2025-05-08新上市、rTG與黑種草油、首購價1280元至5月31日。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "launch_news",
+              "publisher": "食力",
+              "title": "高濃度rTG魚油＋黑種草草本香",
+              "url": "https://www.foodnext.net/life/recipes/dessert/paper/6971082932",
+              "whatItContributes": "2025-05-13交叉核對同一個5月上市，並寫業績數字。文末註明內容由黑松生技提供。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "ecommerce",
+              "publisher": "樂天市場愛買",
+              "title": "黑松黑種草魚油軟膠囊60顆，愛買",
+              "url": "https://www.rakuten.com.tw/shop/amart/product/930659/",
+              "whatItContributes": "完整成分、營養標示、每日2顆、1010元、過敏原與廠商地址。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_site",
+              "publisher": "黑松生技H+",
+              "title": "黑種草魚油軟膠囊商品頁",
+              "url": "https://health.heysong.com.tw/products/54829509",
+              "whatItContributes": "現價1380元、劃線1580元、每日2顆1020毫克Omega-3、原料問答。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-11",
+                "platform": "google",
+                "signal": "食力2025-05-13寫黑松生技H+推出這款，並寫到2025年4月業績年增15%。",
+                "url": "https://www.foodnext.net/life/recipes/dessert/paper/6971082932"
+              },
+              {
+                "observedDate": "2026-12-11",
+                "platform": "momo",
+                "signal": "momo三盒180顆組，比價頁2026-12-07記售價2419元。星等與銷量這次沒有讀到。",
+                "url": "https://www.momoshop.com.tw/product/15129323"
+              },
+              {
+                "observedDate": "2026-12-11",
+                "platform": "other",
+                "signal": "FindPrice列出蝦皮商城大樹藥局單盒1380元，以及momo三盒。沒有打開蝦皮內頁。",
+                "url": "https://www.findprice.com.tw/g/%E9%BB%91%E6%9D%BE%E7%94%9F%E6%8A%80%E8%86%A0%E5%9B%8A"
+              }
+            ],
+            "whyTrending": "2025年5月黑松百年把rTG魚油和黑種草油做成無腥軟膠囊，2026年12月官網與momo仍在賣。"
+          },
+          "vendor": {
+            "brandOwner": "黑松股份有限公司",
+            "manufacturer": "黑松股份有限公司（樂天愛買頁的廠商欄，地址在桃園市中壢區中園路178號；沒有另列代工廠名稱）",
+            "taiwanImporterOrDistributor": "黑松股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "幫助入睡、安穩熟睡若寫成治療失眠，有療效宣稱風險。五百篇試驗是品牌對原料的說法，這次沒有對到這盒的人體報告。美周報已寫本篇不是醫療、不能取代藥物。",
+            "claimedBenefits": [
+              "商品頁說安穩熟睡、幫助入眠、調整體質。",
+              "系列稿說有助增進神經系統健康、夜夜好入睡。",
+              "開箱文說躺下後思緒比較少、隔天較有精神。這是個人體感。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "恩基生醫",
+                "formFactor": "膠囊",
+                "isThisProduct": true,
+                "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、Aquamin F、Next IgY、KeepCalm益生菌。每份毫克待確認。",
+                "name": "初抗抗GABA鎂益夜",
+                "price": "TWD 1080／60粒",
+                "pricePerServing": "TWD 36（每日2粒）",
+                "url": "https://www.enkibio.com/products/magensium"
+              },
+              {
+                "brand": "寶齡富錦",
+                "formFactor": "植物膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "甘胺酸鎂、含GABA的麩胺酸發酵物。每2顆鎂71毫克。GABA毫克待確認。賣點寫甘胺酸鎂500毫克。",
+                "name": "鎂舒眠EX PREMIUM",
+                "price": "官網TWD 1299／60粒，劃線1680",
+                "pricePerServing": "1299/30約TWD 43.3（每日2粒）",
+                "url": "https://www.pbfbio.com.tw/products/%E5%AF%B6%E9%BD%A1%E5%AF%8C%E9%8C%A6%E9%8E%82%E8%88%92%E7%9C%A0ex-premium-%E9%AB%98%E6%95%88%E8%9E%AF%E5%90%88%E9%8E%8260%E7%B2%92%E5%85%A5"
+              },
+              {
+                "brand": "威德",
+                "formFactor": "膜衣錠",
+                "isThisProduct": false,
+                "keyIngredients": "商品頁寫每日2粒可達：ProGA28 450毫克（含GABA 90毫克）、Sensoril南非醉茄250毫克、色胺酸70毫克、芝麻萃取物10毫克。另有氧化鎂，元素鎂毫克待確認。",
+                "name": "益生菌好眠專用",
+                "price": "官網優惠TWD 1480／60粒，劃線1990",
+                "pricePerServing": "若每日2粒，1480/30約TWD 49.33。頁面允許1到2粒。",
+                "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics-sleep-support"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "GABA、甘胺酸鎂、芝麻素的毫克都在包裝圖，文字頁寫詳閱。開發頁應直接印每日2粒的毫克，否則無法和寶齡的鎂71毫克或威德的GABA 90毫克比。",
+              "一天36元和寶齡接近。差異可放在蛋黃粉與益生菌是否要留，不要再把GABA數字堆高。",
+              "幫助入睡的句子要改成營養補充語氣。製造地址目前是公司樓層，進開發前先確認實際工廠。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "先從Kiki 2026-11-05開箱看到品名，再對上官網2026-09-30文章與好視新聞2026-10-20，兩則都寫2026年9月推出系列，沒有寫到幾號，所以上市日只到月份。商品頁英文拼成Magensium。製造地址是復興路186號20樓，和同品牌益生菌一樣不像工廠，製造廠填未知。官網商品圖這次被網站擋住，圖用開箱文。蝦皮、momo、IG單則貼文沒有對到。",
+            "scoutDate": "2026-12-11"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "商品頁：含蛋、芝麻及其製品。應避免同時飲酒或服用降血壓、鎮靜及癲癇等藥物。孕婦、授乳者、嬰幼兒須諮詢醫師。膠囊含明膠與二氧化鈦。",
+            "fullIngredientList": "官網商品頁：甘胺酸鎂、NextIgY蛋黃粉（含IgY免疫球蛋白）、麩胺酸鈉發酵物（含γ-胺基丁酸（GABA））〔氧化澱粉、麩胺酸鈉發酵物〕、菊苣纖維、硬脂酸鎂、二氧化矽、SynbÆctive KeepCalm紓壓複合益生菌〔玉米澱粉、羅伊氏乳酸桿菌Lactobacillus reuteri、短雙歧乳桿菌Bifidobacterium breve〕、海藻鈣Aquamin F、碳酸鈣、阿拉伯膠、芝麻萃取物（含芝麻素）〔芝麻萃取物、麥芽糊精〕、維生素B6、維生素B12〔麥芽糊精、檸檬酸鈉、檸檬酸、維生素B12〕。膠囊：明膠、硫酸月桂酯鈉、二氧化鈦、純水、甘油。各成分毫克數頁面寫詳閱商品包裝說明，這次沒有讀到數字。Kiki開箱另寫核心是PharmaGABA，商品頁的發酵物名稱沒有寫PharmaGABA。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "商品頁寫麩胺酸鈉發酵物；開箱文寫PharmaGABA",
+                "name": "γ-胺基丁酸（GABA）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "甘胺酸鎂"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "芝麻萃取物（含芝麻素）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Aquamin F",
+                "name": "海藻鈣"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Next IgY",
+                "name": "NextIgY蛋黃粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "SynbÆctive KeepCalm",
+                "name": "紓壓複合益生菌"
+              }
+            ],
+            "suggestedUsage": "每日1次、1次2粒，晚餐飯後或睡前搭配開水，一日勿超過2粒。美周報2026-11-06另寫建議12歲以上，孕婦不建議，與藥物間隔至少2小時。這句出現在心得文，不是商品頁原文。"
+          },
+          "id": "enki-gaba-magnesium",
+          "images": [
+            {
+              "caption": "Kiki 2026-11-05開箱文的頁面圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "social",
+              "url": "https://kikifunlife.com/wp-content/uploads/2026/10/enkibio.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+              "https://newsday.tw/news/596837"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "恩基生醫官網",
+                "price": 1080,
+                "url": "https://www.enkibio.com/products/magensium"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年9月和益生菌、葉黃素、魚油同一波推出，11月5日已有開箱寫睡前兩粒。官網1080元、一天約36元，和寶齡鎂舒眠官網1299元、一天約43元接近，這盒多了芝麻素與蛋黃粉。差異是夜間複方加吸收故事，GABA、鎂、芝麻素的毫克卻寫詳閱包裝。機會是不想分瓶買的人，風險是幫助入睡和五百篇試驗的句子，以及製造地址是復興路20樓的公司樓層，沒有工廠名。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "Kiki文寫外盒是夜空深紫色，睡前兩顆搭配暖光。",
+                "url": "https://kikifunlife.com/enkibio/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "Kiki",
+                "platform": "個人部落格",
+                "url": "https://kikifunlife.com/enkibio/"
+              }
+            ],
+            "keyMessaging": "鎂益夜都好眠，每天兩顆。",
+            "promotions": [
+              "單盒1080元、劃線1100元。兩盒組頁2160元。"
+            ]
+          },
+          "names": {
+            "brand": "恩基生醫",
+            "formFactor": "capsule",
+            "productEn": "Choukang GABA Magensium",
+            "productZh": "初抗抗GABA鎂益夜",
+            "variant": "60粒／盒"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "膠囊",
+            "packSize": "60粒／盒",
+            "packagingNotes": "Kiki寫外盒是夜空深紫色。瓶或鋁箔、膠囊顏色，商品頁沒有寫，待確認。保存期限720天。",
+            "servings": "30份，每日2粒",
+            "userExperience": "Kiki 2026-11-05寫好吞、沒有藥味。其他人口感待確認。",
+            "variants": [
+              "單盒60粒",
+              "兩盒組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "開箱文與美周報",
+              "summary": "看到Kiki 2026-11-05與美周報2026-11-06兩篇心得。蝦皮、momo則數待確認。"
+            },
+            "observedDate": "2026-12-11",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "恩基生醫官網",
+              "url": "https://www.enkibio.com/products/magensium"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "GABA、甘胺酸鎂、芝麻素、海藻鈣放在同一盒",
+              "加上Next IgY蛋黃粉與KeepCalm益生菌",
+              "每日2粒，60粒約一個月"
+            ],
+            "marketingAngle": "睡前不要分瓶補鎂和GABA，一盒收進夜間配方。",
+            "targetAudience": "睡前難放鬆的上班族。開箱文也寫給作息不固定的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "price": 1080,
+            "priceNote": "2026-12-11官網顯示1080元、劃線1100元。每日2粒、60粒為30份，1080/30=36。兩盒組頁寫2160元，不是單盒現價。蝦皮、momo、全聯這次沒有對到同款單盒。",
+            "pricePerServing": 36,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "沒有看到集中負評，具體抱怨待確認。"
+            ],
+            "commonPraise": [
+              "Kiki 2026-11-05寫膠囊大小適中、好吞、沒有藥味，睡前緊繃感比較少。"
+            ],
+            "observedDate": "2026-12-11",
+            "platforms": [
+              {
+                "platform": "Kiki開箱",
+                "rating": "待確認",
+                "ratingCount": "1篇心得",
+                "url": "https://kikifunlife.com/enkibio/"
+              },
+              {
+                "platform": "美周報",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://news.ibeautyreport.com/blog/MiniDaily/posts/1189-cnygaba"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_site",
+              "publisher": "恩基生醫",
+              "title": "恩基生醫高吸收NextIgY益生菌",
+              "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+              "whatItContributes": "頁面日期2026-09-30，寫2026年9月推出系列，並點名初抗抗GABA鎂益夜。文首說摘要轉載自經濟日報。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "launch_news",
+              "publisher": "好視新聞",
+              "title": "初抗抗系列重磅上市",
+              "url": "https://newsday.tw/news/596837",
+              "whatItContributes": "2026-10-20交叉核對2026年9月上市，並列出鎂益夜GABA的成分方向。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_site",
+              "publisher": "恩基生醫",
+              "title": "初抗抗GABA商品頁",
+              "url": "https://www.enkibio.com/products/magensium",
+              "whatItContributes": "成分全文、1080元、每日2粒、過敏原。毫克數寫詳閱包裝。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "influencer",
+              "publisher": "Kiki",
+              "title": "初抗抗GABA開箱",
+              "url": "https://kikifunlife.com/enkibio/",
+              "whatItContributes": "2026-11-05使用感受、60粒、膠囊口感。沒有寫上市日。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-11",
+                "platform": "influencer",
+                "signal": "Kiki 2026-11-05開箱，寫60顆、每日2顆、膠囊好吞、沒有藥味。",
+                "url": "https://kikifunlife.com/enkibio/"
+              },
+              {
+                "observedDate": "2026-12-11",
+                "platform": "google",
+                "signal": "好視新聞2026-10-20列出系列四款，其中一款是鎂益夜GABA。",
+                "url": "https://newsday.tw/news/596837"
+              }
+            ],
+            "whyTrending": "2026年9月初抗抗系列把GABA、甘胺酸鎂和芝麻素放進同一盒，11月已有開箱文。"
+          },
+          "vendor": {
+            "brandOwner": "恩基生醫股份有限公司",
+            "manufacturer": "未知",
+            "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "聚焦、水潤舒適若寫成改善視力或治療眼疾，有療效宣稱風險。10：2只出現在系列稿，商品頁沒有毫克，不能當成這盒已標示的比例。",
+            "claimedBenefits": [
+              "商品頁說聚焦、守護3C族與上班族水潤舒適。",
+              "系列稿說以葉黃素與玉米黃素10：2為基礎，再加山桑子、蝦紅素與智利酒果。",
+              "商品頁說超過500篇功效臨床試驗。這是品牌對原料的說法。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "恩基生醫",
+                "formFactor": "膠囊",
+                "isThisProduct": true,
+                "keyIngredients": "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果、Next IgY。每份毫克待確認。",
+                "name": "初抗抗葉黃素視葉瞬",
+                "price": "TWD 780／60粒",
+                "pricePerServing": "TWD 26（每日2粒）",
+                "url": "https://www.enkibio.com/products/lutein"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "官網問答寫每顆葉黃素約10毫克、玉米黃素約2毫克。另有智利酒果、山桑子、蝦紅素。每日1到2粒。",
+                "name": "視易適葉黃素",
+                "price": "建議售價TWD 1980、優惠價TWD 1320／30粒",
+                "pricePerServing": "優惠價每日1粒 TWD 44",
+                "url": "https://www.daikenshop.com/product.php?code=0000000000028"
+              },
+              {
+                "brand": "悠活原力",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "頁面寫FloraGLO葉黃素30毫克、Zanthin蝦紅素2毫克，另有玉米黃素、玻尿酸鈉、維生素。每日1粒。",
+                "name": "金盞花萃取葉黃素加蝦紅素",
+                "price": "TWD 1180／30粒",
+                "pricePerServing": "TWD 39.33",
+                "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "葉黃素、玉米黃素、蝦紅素的毫克要印在商品頁。沒有數字時，一天26元無法和視易適的10毫克或悠活的30毫克比。",
+              "這盒膠囊含蛋、明膠與色素。若要和全素葉黃素區隔，可做不含蛋的植物膠囊，但先確認蝦紅素載體裡的卵磷脂來源。",
+              "系列稿的10：2不要直接搬到廣告。比例要以這盒每2粒的實測或標示為準，這次標示數字待確認。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "系列新聞先點名視葉瞬，完整成分與780元是從官網商品頁讀的，所以主管道記電商。商品頁標題寫適葉瞬，9月文章與10月新聞寫視葉瞬，品名採新聞用字，並在包裝註記差異。上市月兩則都是2026年9月，沒有寫到日。製造地址與GABA同一間公司樓層，工廠名未知。商品圖網址這次被擋住，圖用系列文章。沒有找到這盒在2026年9月以前的頁面。",
+            "scoutDate": "2026-12-11"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "商品頁：含蛋、大豆及其製品。膠囊含明膠、二氧化鈦、食用黃色四號、食用紅色六號。維生素A醋酸鹽載體也寫有明膠。",
+            "fullIngredientList": "官網商品頁：NextIgY蛋黃粉（含IgY免疫球蛋白）、山桑子萃取物（含花青素）〔山桑子萃取、麥芽糊精〕、菊苣纖維、碳酸鈣、硬脂酸鎂、玉米澱粉、阿拉伯膠、智利酒果萃取物、L-抗壞血酸（維生素C）、二氧化矽、金盞花萃取物（含葉黃素）〔麥芽糊精、金盞花萃取〕、維生素E〔維生素E、麥芽糊精、辛烯基丁二酸鈉澱粉、二氧化矽〕、紅藻萃取物（含蝦紅素）〔雨生紅球藻、麥芽糊精、卵磷脂、二氧化矽、抗壞血酸棕櫚酸酯（抗氧化劑）、迷迭香萃取物（抗氧化劑）、混合濃縮生育醇（抗氧化劑）〕、金盞花萃取物（含玉米黃素）〔麥芽寡糖、阿拉伯膠、金盞花萃取物（含玉米黃素）、維生素E（抗氧化劑）、二氧化矽、L-抗壞血酸棕櫚酸酯（抗氧化劑）〕、維生素A醋酸鹽〔明膠、玉米澱粉、維生素A醋酸鹽、蔗糖、二丁基羥基甲苯（抗氧化劑）〕。膠囊：明膠、純水、二氧化鈦、硫酸月桂酯鈉、甘油、食用黃色四號、食用紅色六號。葉黃素、玉米黃素、蝦紅素的毫克，頁面寫詳閱營養標示，這次沒有讀到數字。系列稿說葉黃素與玉米黃素10：2，商品頁沒有重寫這個比例。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "金盞花萃取物（含葉黃素）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "金盞花萃取物（含玉米黃素）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "紅藻萃取物（含蝦紅素）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "山桑子萃取物（含花青素）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "智利酒果萃取物"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Next IgY",
+                "name": "NextIgY蛋黃粉"
+              }
+            ],
+            "suggestedUsage": "每日1次、1次2粒，早上飯後搭配開水。一日勿超過2粒。"
+          },
+          "id": "enki-lutein-vision",
+          "images": [
+            {
+              "caption": "官網2026-09-30系列文章的頁面圖。內文同時寫益生菌、葉黃素與GABA，不是視葉瞬單盒的確認照。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/6abcc253783887e652737992/original.jpg?1790755410=&owner_id=697331f70a8bee0052ba05ef"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+              "https://newsday.tw/news/596837"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "恩基生醫官網",
+                "price": 780,
+                "url": "https://www.enkibio.com/products/lutein"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年9月系列稿把葉黃素獨立成視葉瞬，官網現在780元、一天兩粒約26元。大研視易適優惠1320元30粒、一天一粒約44元，悠活原力1180元30粒、一天一粒約39元，這盒單日較低，但葉黃素毫克沒有寫在文字頁。配方一次放進葉黃素、玉米黃素、蝦紅素、山桑子與智利酒果，膠囊含蛋與色素。機會是要葉黃素複方、又想壓低單日成本的人，風險是新聞的10：2比例沒有出現在商品頁，廣告若直接寫黃金比例，毫克對不上。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "商品頁主標是適葉瞬、聚焦事業都很順，並寫每天2顆。",
+                "url": "https://www.enkibio.com/products/lutein"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "上班晶亮，每天兩顆。",
+            "promotions": [
+              "單盒780元、劃線800元。"
+            ]
+          },
+          "names": {
+            "brand": "恩基生醫",
+            "formFactor": "capsule",
+            "productEn": "Choukang Lutein",
+            "productZh": "初抗抗葉黃素視葉瞬",
+            "variant": "60粒／盒"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "膠囊",
+            "packSize": "60粒／盒",
+            "packagingNotes": "膠囊含黃色四號與紅色六號。盒型、瓶或鋁箔這次沒有看到，待確認。保存期限720天。商品頁標題寫適葉瞬，系列稿寫視葉瞬。",
+            "servings": "30份，每日2粒",
+            "userExperience": "待確認。沒有讀到口味或吞服心得。",
+            "variants": [
+              "單盒60粒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "好視新聞與官網",
+              "summary": "系列新聞有提到這款。單品開箱則數待確認。"
+            },
+            "observedDate": "2026-12-11",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "恩基生醫官網",
+              "url": "https://www.enkibio.com/products/lutein"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果放在同一盒",
+              "加入Next IgY蛋黃粉",
+              "每日2粒，60粒約一個月，官網780元"
+            ],
+            "marketingAngle": "3C族的葉黃素要連蝦紅素和花青素一起補。",
+            "targetAudience": "長時間看電腦與手機的上班族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "price": 780,
+            "priceNote": "2026-12-11官網780元、劃線800元。每日2粒、60粒為30份，780/30=26。蝦皮與momo沒有對到同款單盒。",
+            "pricePerServing": 26,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到視葉瞬的買家留言。"
+            ],
+            "observedDate": "2026-12-11",
+            "platforms": [
+              {
+                "platform": "恩基生醫官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.enkibio.com/products/lutein"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_site",
+              "publisher": "恩基生醫",
+              "title": "恩基生醫高吸收NextIgY益生菌",
+              "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+              "whatItContributes": "2026-09-30文章寫2026年9月推出，並把葉黃素命名為視葉瞬，提到10：2與山桑子、蝦紅素、智利酒果。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "launch_news",
+              "publisher": "好視新聞",
+              "title": "初抗抗系列重磅上市",
+              "url": "https://newsday.tw/news/596837",
+              "whatItContributes": "2026-10-20交叉核對9月上市，列出視葉瞬為四款之一。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "ecommerce",
+              "publisher": "恩基生醫",
+              "title": "初抗抗葉黃素商品頁",
+              "url": "https://www.enkibio.com/products/lutein",
+              "whatItContributes": "成分全文、780元、每日2粒、過敏原。標題用字是適葉瞬。毫克數待確認。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-11",
+                "platform": "google",
+                "signal": "好視新聞2026-10-20把視葉瞬列為系列四款之一，寫給長時間看螢幕的人。",
+                "url": "https://newsday.tw/news/596837"
+              },
+              {
+                "observedDate": "2026-12-11",
+                "platform": "other",
+                "signal": "官網商品頁標題寫適葉瞬，售價780元、劃線800元。和新聞的視葉瞬是同一頁。",
+                "url": "https://www.enkibio.com/products/lutein"
+              }
+            ],
+            "whyTrending": "2026年9月初抗抗把葉黃素、玉米黃素、蝦紅素做成視葉瞬，官網現在賣780元。"
+          },
+          "vendor": {
+            "brandOwner": "恩基生醫股份有限公司",
+            "manufacturer": "未知",
+            "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "促進新陳代謝、調整體質、養顏若寫成治療貧血或補血，有療效宣稱風險。B12與鐵的毫克這次沒有在文字標示看到。",
+            "claimedBenefits": [
+              "官網說微藻鐵養顏美容好氣色、微藻鎂調節生理機能、膳食纖維使排便順暢。",
+              "中央社稿說鐵粉綠藻強調微藻來源鐵、鎂、B12及膳食纖維，主打促進新陳代謝與調整體質。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "遠東生技",
+                "formFactor": "錠劑",
+                "isThisProduct": true,
+                "keyIngredients": "特級綠藻粉（含鐵）、BPO水解綠藻蛋白。每錠500毫克。鐵毫克待確認。",
+                "name": "鐵粉綠藻錠",
+                "price": "TWD 1050／150錠",
+                "pricePerServing": "TWD 42（每日6錠）",
+                "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg"
+              },
+              {
+                "brand": "遠東生技",
+                "formFactor": "錠劑",
+                "isThisProduct": false,
+                "keyIngredients": "特級藍藻粉（含鋅、鉻、硒）、APO微米化藍藻蛋白。賣點寫鋅15毫克。硒、鉻毫克待確認。",
+                "name": "鋅級藍藻錠",
+                "price": "TWD 1310／150錠",
+                "pricePerServing": "TWD 52.4（每日6錠）",
+                "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "杏一活動頁只寫品名。鐵毫克與完整成分待確認。",
+                "name": "黑棗補鐵精華飲",
+                "price": "杏一3盒組TWD 1990，劃線3960。單盒價待確認。",
+                "pricePerServing": "待確認",
+                "url": "https://www.medfirst.com.tw/v2/official/SalePageCategory/591782"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "鐵的毫克要標在每6錠。沒有數字時，含鐵綠藻粉和特級綠藻的差別只剩BPO這一行。",
+              "一天6錠顆數多。若做每日2錠，必須先有濃縮後的鐵毫克，不能只縮小瓶。",
+              "42元一天是低價錠。主標放微藻食物，不要把新聞裡的調整體質改成補血。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從中央社2026-04-23訊息追到品牌2026-04-22稿，兩則都把鐵粉綠藻寫成這次推出的升級新品。成分與1050元讀官網，120錠704元讀全聯。品牌頁仍另列特級綠藻，所以這支標成改版新規格，原長銷品的第一代日期沒有查到。沒有找到2026年4月以前的鐵粉綠藻商品頁。IG、蝦皮內頁、露天沒有對到上市貼文。鐵毫克只在賣點寫微藻鐵，沒有數字。",
+            "scoutDate": "2026-12-11"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "頁面寫微藻為天然原料，顏色與味道可能因批次不同。過敏原名單這次沒有看到，待確認。",
+            "fullIngredientList": "官網規格：特級綠藻粉（含鐵）、BPO水解綠藻蛋白（含綠藻胜肽）。賦型劑：二氧化矽、脂肪酸蔗糖酯。容量75公克（0.5公克／錠×150錠）。鐵、鎂、維生素B12的每份毫克，文字標示沒有寫。全聯120錠頁的成分句相同。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "錠重500毫克。鐵的毫克待確認。",
+                "brandedIngredient": "",
+                "name": "特級綠藻粉（含鐵）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "BPO",
+                "name": "BPO水解綠藻蛋白（含綠藻胜肽）"
+              }
+            ],
+            "suggestedUsage": "每日6錠，可分次，餐前食用較佳。兒童酌量減半。官網沒有寫每日上限。"
+          },
+          "id": "febico-iron-chlorella",
+          "images": [
+            {
+              "caption": "遠東生技官網鐵粉綠藻錠150錠商品主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjkyMzIvcHJvZHVjdHMvNjY5MTM4ODcvMTc5NjAxMTY3NF83YWRiOWUyMzQ1Y2E1YTBkNzM5NC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=290826c899af6b70"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-04-22",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://shop.febico.com.tw/blogs/article_news/260422",
+              "https://www.cna.com.tw/postwrite/chi/431535"
+            ],
+            "originalLaunch": "遠東特級綠藻是長銷品，公司1990年成立，第一代精確上市日這次沒有查到。鐵粉綠藻這列的公開推出日是2026-04-22。",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "500毫克×150錠",
+                "platform": "遠東生技官網",
+                "price": 1050,
+                "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "120錠",
+                "platform": "全聯全電商",
+                "price": 704,
+                "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年4月22日品牌稿與隔日中央社都把鐵粉綠藻和鋅級藍藻一起稱作升級新品，吳淡如代言。150錠1050元、一天6錠是42元，全聯120錠704元，屬於日常錠劑價。成分是含鐵綠藻粉加BPO水解綠藻蛋白，鐵的毫克沒有出現在這次讀到的文字。官網品牌頁仍把特級綠藻和鐵粉綠藻分成兩列。機會是用微藻講鐵與鎂，風險是新聞裡的促進新陳代謝、調整體質若被寫成補血，以及鐵含量沒標會讓專業比較直接略過。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "吳淡如與鋅級、鐵粉兩瓶同框，主標全營養補給。",
+                "url": "https://shop.febico.com.tw/blogs/article_news/260422"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "吳淡如",
+                "platform": "代言，見中央社訊息平台",
+                "url": "https://www.cna.com.tw/postwrite/chi/431535"
+              },
+              {
+                "name": "郁菁營養師",
+                "platform": "品牌轉載粉絲專頁",
+                "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+              }
+            ],
+            "keyMessaging": "微藻鐵，每日6錠。",
+            "promotions": [
+              "官網150錠1050元、劃線1320元。",
+              "商品頁有2入贈30錠的組合，組合價以頁面為準，這次沒有當成單瓶現價。"
+            ]
+          },
+          "names": {
+            "brand": "遠東生技",
+            "formFactor": "tablet",
+            "productEn": "無英文品名。官網標題用 +Fe 與小球藻，沒有獨立英文品名。",
+            "productZh": "鐵粉綠藻錠",
+            "variant": "500毫克，150錠"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "錠劑",
+            "packSize": "500毫克×150錠，75公克",
+            "packagingNotes": "瓶裝錠劑。開瓶後拴緊，置陰涼乾燥處。保存期限三年。",
+            "servings": "25份，每日6錠",
+            "userExperience": "待確認。沒有讀到口味、藻腥味或錠劑大小的評價。",
+            "variants": [
+              "150錠",
+              "120錠（全聯）",
+              "30錠加價購"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "中央社訊息平台與遠東生技部落格",
+              "summary": "4月新聞與5月營養師轉載有提到早藍晚綠。商品評價則數待確認。"
+            },
+            "observedDate": "2026-12-11",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全聯全電商",
+              "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "綠藻粉標成含鐵，並加BPO水解綠藻蛋白",
+              "每日6錠，吳淡如代言",
+              "和特級綠藻分成不同商品列"
+            ],
+            "marketingAngle": "用綠藻錠補鐵，不要先想到藥品鐵劑。",
+            "targetAudience": "想用食物型微藻補充鐵、鎂的人。新聞稿提到氣色與外食族，沒有限定性別。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "150錠",
+            "price": 1050,
+            "priceNote": "2026-12-11官網150錠1050元、劃線1320元。食用方式每日6錠，150/6=25份，1050/25=42。全聯120錠704元是另一規格。30錠加價購頁曾看到300元，不當代表價。",
+            "pricePerServing": 42,
+            "servings": 25
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。每日6錠是否被嫌多，沒有看到留言。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有展開買家留言。"
+            ],
+            "observedDate": "2026-12-11",
+            "platforms": [
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+              },
+              {
+                "platform": "遠東生技官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_pr",
+              "publisher": "遠東生技",
+              "title": "吳淡如代言，遠東生技推微藻全營養新品",
+              "url": "https://shop.febico.com.tw/blogs/article_news/260422",
+              "whatItContributes": "2026-04-22宣布推出鐵粉綠藻錠與鋅級藍藻錠，並寫吳淡如代言。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "launch_news",
+              "publisher": "中央社訊息平台",
+              "title": "吳淡如代言，遠東生技推微藻營養新品",
+              "url": "https://www.cna.com.tw/postwrite/chi/431535",
+              "whatItContributes": "2026-04-23交叉核對同一波推出，並寫鐵、鎂、B12與膳食纖維的方向。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_site",
+              "publisher": "遠東生技",
+              "title": "鐵粉綠藻錠500毫克150錠",
+              "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg",
+              "whatItContributes": "成分全文、1050元、每日6錠、150錠。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "鐵粉綠藻錠120錠",
+              "url": "https://pxbox.es.pxmart.com.tw/product/1014841",
+              "whatItContributes": "120錠704元，成分句與產地台灣，負責廠商為遠東生物科技。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-11",
+                "platform": "google",
+                "signal": "中央社訊息平台2026-04-23報導鐵粉綠藻錠與鋅級藍藻錠一起推出。",
+                "url": "https://www.cna.com.tw/postwrite/chi/431535"
+              },
+              {
+                "observedDate": "2026-12-11",
+                "platform": "pchome",
+                "signal": "全聯全電商120錠售價704元。星等這次沒有讀到。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+              }
+            ],
+            "whyTrending": "2026年4月遠東把含鐵綠藻錠和鋅級藍藻一起推，吳淡如代言，官網與全聯都有貨。"
+          },
+          "vendor": {
+            "brandOwner": "遠東生物科技股份有限公司",
+            "manufacturer": "遠東生物科技股份有限公司（全聯頁列為製造廠商或國內負責廠商，地址是台北市南港區園區街3號13樓；實際培育廠區名稱沒有另列）",
+            "taiwanImporterOrDistributor": "遠東生物科技股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "精神旺盛、幫助醣類代謝、增進皮膚健康若寫成治療代謝疾病或皮膚病，有療效宣稱風險。鋅15毫克目前是賣點句，不是這次看到的營養標示表格。",
+            "claimedBenefits": [
+              "官網說鋅15毫克足量、硒有助抗氧化、鉻幫助醣類代謝與調節生理機能。",
+              "中央社稿說鋅級藍藻結合微藻來源鋅、硒、鉻與蛋白質，鎖定上班族體力。",
+              "營養師轉載說鋅增進皮膚健康、早起維持精神旺盛。這是轉載說法。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "遠東生技",
+                "formFactor": "錠劑",
+                "isThisProduct": true,
+                "keyIngredients": "藍藻粉含鋅、鉻、硒，APO微米化藍藻蛋白。賣點鋅15毫克。硒、鉻待確認。",
+                "name": "鋅級藍藻錠",
+                "price": "TWD 1310／150錠",
+                "pricePerServing": "TWD 52.4（每日6錠）",
+                "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+              },
+              {
+                "brand": "遠東生技",
+                "formFactor": "錠劑",
+                "isThisProduct": false,
+                "keyIngredients": "綠藻粉含鐵、BPO水解綠藻蛋白。鐵毫克待確認。每錠500毫克。",
+                "name": "鐵粉綠藻錠",
+                "price": "TWD 1050／150錠",
+                "pricePerServing": "TWD 42（每日6錠）",
+                "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg"
+              },
+              {
+                "brand": "山立樹",
+                "formFactor": "錠劑",
+                "isThisProduct": false,
+                "keyIngredients": "每顆鋅15毫克。成分含包覆鋅（氧化鋅、脂肪酸蔗糖酯、預糊化米澱粉、向日葵卵磷脂等），商品名寫Sucrosomial。每日1顆。",
+                "name": "全能鋅",
+                "price": "TWD 490／60顆",
+                "pricePerServing": "490/60約TWD 8.17（每日1顆）",
+                "url": "https://www.shanlishu.com/zh-TW/products/ms013zt060a"
+              },
+              {
+                "brand": "BHK's",
+                "formFactor": "錠劑",
+                "isThisProduct": false,
+                "keyIngredients": "每粒鋅15毫克。成分含鋅酵母、蕎麥粉、果寡糖等。每日1粒，加強2粒。",
+                "name": "歐洲酵母鋅錠",
+                "price": "官網顯示TWD 590到1090，60粒。單入與多入沒有在這次拆開。",
+                "pricePerServing": "若以590元、每日1粒計，約TWD 9.83。實際結帳價待確認。",
+                "url": "https://www.bhks.com.tw/product/detail/1367518"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "鋅15毫克要放進營養標示的每一份，並註明那一份是不是6錠。硒和鉻的毫克現在是空白。",
+              "一天6錠、52.4元。若3錠就能到15毫克鋅，顆數會比現在好賣，但必須先有濃縮依據，這次沒有看到。",
+              "早藍晚綠把鋅和鐵拆成兩瓶。自有品牌若做一錠同時有鋅與鐵，要先處理兩種礦物質的劑量，不要沿用精神旺盛的句子。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從郁菁營養師的早藍晚綠轉載看到鋅級藍藻，再對上2026-04-22品牌稿與2026-04-23中央社，兩則都寫這波推出。成分與1310元讀官網。特級藍藻仍另列，所以標成升級新規格。營養師文的錠數和商品頁不同，食用方式以商品頁每日6錠為準。沒有找到2026年4月以前的鋅級藍藻頁。IG、蝦皮、露天沒有對到單則上市貼文。",
+            "scoutDate": "2026-12-11"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "頁面寫微藻顏色與味道可能因批次不同。過敏原名單這次沒有看到，待確認。",
+            "fullIngredientList": "官網：特級藍藻粉（含鋅、鉻、硒）、APO微米化藍藻蛋白（含藍藻胜肽）。賦型劑：二氧化矽、脂肪酸蔗糖酯。規格75公克（500毫克×150錠）。賣點寫鋅15毫克、達每日參考值100%。硒與鉻的毫克沒有寫。營養師轉載寫每份含15毫克微藻來源鋅，並另寫早晚各6錠，和商品頁每日6錠不一致，含量以商品頁的15毫克賣點為準，份量定義仍待確認是否剛好等於6錠。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "賣點寫15毫克，並寫達每日參考值100%。是否正好等於6錠，頁面沒有做成營養表。",
+                "brandedIngredient": "",
+                "name": "鋅"
+              },
+              {
+                "amountPerServing": "錠重500毫克。硒、鉻毫克待確認。",
+                "brandedIngredient": "",
+                "name": "特級藍藻粉（含鋅、鉻、硒）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "APO",
+                "name": "APO微米化藍藻蛋白（含藍藻胜肽）"
+              }
+            ],
+            "suggestedUsage": "商品介紹：早上餐前3顆、晚上餐前3顆。規格說明：每日6錠，可分次，餐前較佳，兒童酌量減半。"
+          },
+          "id": "febico-zinc-spirulina",
+          "images": [
+            {
+              "caption": "遠東生技官網鋅級藍藻錠150錠商品主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjkyMzIvcHJvZHVjdHMvNjY5MzI1MTQvMTc5NjAxMTgzN18wNDM3YmI1ODNhYmM0ZDNlMDI2MS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=7c81adc29976489e"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-04-22",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://shop.febico.com.tw/blogs/article_news/260422",
+              "https://www.cna.com.tw/postwrite/chi/431535"
+            ],
+            "originalLaunch": "遠東特級藍藻是長銷品，公司1990年成立，第一代精確上市日這次沒有查到。鋅級藍藻這列的公開推出日是2026-04-22。",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "500毫克×150錠",
+                "platform": "遠東生技官網",
+                "price": 1310,
+                "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年4月22日與鐵粉綠藻同一則新聞推出，5月4日營養師轉載仍把鋅級藍藻放在早起。150錠1310元、一天6錠約52.4元，比同品牌鐵粉綠藻的42元高一階。成分是含鋅鉻硒的藍藻粉加APO蛋白，硒和鉻沒有毫克。機會是上班族要的是看得到的鋅15毫克，風險是精神旺盛、幫助醣類代謝的句子，以及15毫克還沒做成營養表上的每一份，轉載文的早晚各6錠也和商品頁不一致。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "早藍晚綠：早上鋅級藍藻、晚上鐵粉綠藻。",
+                "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "吳淡如",
+                "platform": "代言，見中央社訊息平台",
+                "url": "https://www.cna.com.tw/postwrite/chi/431535"
+              },
+              {
+                "name": "郁菁營養師",
+                "platform": "品牌轉載粉絲專頁",
+                "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+              }
+            ],
+            "keyMessaging": "鋅15毫克，早上3顆、晚上3顆。",
+            "promotions": [
+              "150錠1310元、劃線1640元。",
+              "2入2400元、4入贈30錠的組合另計，不當單瓶現價。"
+            ]
+          },
+          "names": {
+            "brand": "遠東生技",
+            "formFactor": "tablet",
+            "productEn": "無英文品名。官網標題用 +Zn 與螺旋藻，沒有獨立英文品名。",
+            "productZh": "鋅級藍藻錠",
+            "variant": "500毫克，150錠"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "錠劑",
+            "packSize": "500毫克×150錠，75公克",
+            "packagingNotes": "瓶裝。開瓶後拴緊，置乾燥陰涼處。保存期限三年。",
+            "servings": "25份，每日6錠",
+            "userExperience": "待確認。沒有讀到藻味或錠劑大小的評價。",
+            "variants": [
+              "150錠",
+              "30錠",
+              "2入與4入組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "中央社訊息平台與遠東生技部落格",
+              "summary": "4月新聞與5月4日營養師轉載有提到。商品評價則數待確認。"
+            },
+            "observedDate": "2026-12-11",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "遠東生技官網",
+              "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "賣點寫鋅15毫克，達每日參考值100%",
+              "藍藻粉含鋅、鉻、硒，並加APO微米化藍藻蛋白",
+              "吳淡如代言，和鐵粉綠藻分成兩支"
+            ],
+            "marketingAngle": "早上吃藍藻錠，把鋅補到參考值。",
+            "targetAudience": "飲食不均、想補鋅硒鉻的上班族。品牌用早藍晚綠把這支放在早上。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "150錠",
+            "price": 1310,
+            "priceNote": "2026-12-11官網150錠1310元、劃線1640元。商品介紹寫早上3顆、晚上3顆，規格說明寫每日6錠。150/6=25份，1310/25=52.4。30錠頁400元、2入2400元是其他規格。",
+            "pricePerServing": 52.4,
+            "servings": 25
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。"
+            ],
+            "commonPraise": [
+              "待確認。營養師文是推薦，不是買家星等。"
+            ],
+            "observedDate": "2026-12-11",
+            "platforms": [
+              {
+                "platform": "遠東生技官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_pr",
+              "publisher": "遠東生技",
+              "title": "吳淡如代言，遠東生技推微藻全營養新品",
+              "url": "https://shop.febico.com.tw/blogs/article_news/260422",
+              "whatItContributes": "2026-04-22宣布鋅級藍藻錠，寫鋅、硒、鉻與蛋白質。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "launch_news",
+              "publisher": "中央社訊息平台",
+              "title": "吳淡如代言，遠東生技推微藻營養新品",
+              "url": "https://www.cna.com.tw/postwrite/chi/431535",
+              "whatItContributes": "2026-04-23交叉核對同一天推出的兩支微藻錠。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "brand_site",
+              "publisher": "遠東生技",
+              "title": "鋅級藍藻錠500毫克150錠",
+              "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg",
+              "whatItContributes": "成分全文、1310元、鋅15毫克賣點、早晚各3顆。"
+            },
+            {
+              "accessed": "2026-12-11",
+              "channel": "influencer",
+              "publisher": "遠東生技轉載郁菁",
+              "title": "營養師早藍晚綠轉載",
+              "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb",
+              "whatItContributes": "2026-05-04仍在推這支。文內早晚各6錠和商品頁每日6錠不一致，不當食用方式。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-11",
+                "platform": "influencer",
+                "signal": "2026-05-04品牌轉載郁菁營養師，把鋅級藍藻放在早起、鐵粉綠藻放在晚上。",
+                "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+              },
+              {
+                "observedDate": "2026-12-11",
+                "platform": "google",
+                "signal": "中央社訊息平台2026-04-23點名鋅級藍藻錠，寫鋅、硒、鉻與蛋白質。",
+                "url": "https://www.cna.com.tw/postwrite/chi/431535"
+              }
+            ],
+            "whyTrending": "2026年4月和鐵粉綠藻同一波上市，賣點寫每日鋅15毫克，5月營養師轉載仍在推早藍晚綠。"
+          },
+          "vendor": {
+            "brandOwner": "遠東生物科技股份有限公司",
+            "manufacturer": "遠東生物科技股份有限公司（與鐵粉綠藻同一公司；商品頁沒有另列工廠名稱）",
+            "taiwanImporterOrDistributor": "遠東生物科技股份有限公司"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-11 保健新品"
+    },
+    {
+      "channelsCovered": [
+        "brand_pr",
+        "ecommerce",
+        "influencer",
+        "news"
+      ],
       "date": "2026-12-10",
       "example": false,
       "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-10往回3年內。管道是品牌新聞稿兩筆、電商、網紅、新聞，沒有五筆同一管道。葡萄王兩款是同一天新聞稿的不同配方，飲是12000毫克膠原加燕窩，粉是穀胱甘肽加5200毫克膠原，不是換口味。未列入：幼康純好益生菌只有工商時報2026-11-11一則，沒有價格與第二個商品頁。m2超能膠原新生飲有1380元與成分，但沒有單一日的上市日，2026-03-22已有試用文，4月稿只說是新品。米森分離乳清是好市多黑五補貨，不是新品。Gloré軟糖、NARUKO OUT荳飲、百醫膠原蛋餅粉只出現在2026-10-16同一篇整理，沒有完整標示與上市日。比菲多益生菌顆粒粉有2026-03-27官網新聞，成分與標價沒有對完。昨日已排除的台糖好漾黑珍珠、克寧UC-II、禾寶藍、白蘭氏養蔘元氣凍、比菲多冰糖軟糖、KINDA便便順、優尼康2代、威瑪舒培、未來森活PRO，這次沒有新的含量與價格可補，仍不收。IG、FB、X、Threads、抖音、momo、露天沒有找到可核對的上市貼文。趨勢訊號用品牌稿、Yahoo、PChome商品頁、全聯全電商、柯夢波丹、FindPrice上的蝦皮官方店價格。",
@@ -3248,6 +4652,1094 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "幫助入睡、安穩熟睡若寫成治療失眠，有療效宣稱風險。五百篇試驗是品牌對原料的說法，這次沒有對到這盒的人體報告。美周報已寫本篇不是醫療、不能取代藥物。",
+        "claimedBenefits": [
+          "商品頁說安穩熟睡、幫助入眠、調整體質。",
+          "系列稿說有助增進神經系統健康、夜夜好入睡。",
+          "開箱文說躺下後思緒比較少、隔天較有精神。這是個人體感。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "恩基生醫",
+            "formFactor": "膠囊",
+            "isThisProduct": true,
+            "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、Aquamin F、Next IgY、KeepCalm益生菌。每份毫克待確認。",
+            "name": "初抗抗GABA鎂益夜",
+            "price": "TWD 1080／60粒",
+            "pricePerServing": "TWD 36（每日2粒）",
+            "url": "https://www.enkibio.com/products/magensium"
+          },
+          {
+            "brand": "寶齡富錦",
+            "formFactor": "植物膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "甘胺酸鎂、含GABA的麩胺酸發酵物。每2顆鎂71毫克。GABA毫克待確認。賣點寫甘胺酸鎂500毫克。",
+            "name": "鎂舒眠EX PREMIUM",
+            "price": "官網TWD 1299／60粒，劃線1680",
+            "pricePerServing": "1299/30約TWD 43.3（每日2粒）",
+            "url": "https://www.pbfbio.com.tw/products/%E5%AF%B6%E9%BD%A1%E5%AF%8C%E9%8C%A6%E9%8E%82%E8%88%92%E7%9C%A0ex-premium-%E9%AB%98%E6%95%88%E8%9E%AF%E5%90%88%E9%8E%8260%E7%B2%92%E5%85%A5"
+          },
+          {
+            "brand": "威德",
+            "formFactor": "膜衣錠",
+            "isThisProduct": false,
+            "keyIngredients": "商品頁寫每日2粒可達：ProGA28 450毫克（含GABA 90毫克）、Sensoril南非醉茄250毫克、色胺酸70毫克、芝麻萃取物10毫克。另有氧化鎂，元素鎂毫克待確認。",
+            "name": "益生菌好眠專用",
+            "price": "官網優惠TWD 1480／60粒，劃線1990",
+            "pricePerServing": "若每日2粒，1480/30約TWD 49.33。頁面允許1到2粒。",
+            "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics-sleep-support"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "GABA、甘胺酸鎂、芝麻素的毫克都在包裝圖，文字頁寫詳閱。開發頁應直接印每日2粒的毫克，否則無法和寶齡的鎂71毫克或威德的GABA 90毫克比。",
+          "一天36元和寶齡接近。差異可放在蛋黃粉與益生菌是否要留，不要再把GABA數字堆高。",
+          "幫助入睡的句子要改成營養補充語氣。製造地址目前是公司樓層，進開發前先確認實際工廠。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "先從Kiki 2026-11-05開箱看到品名，再對上官網2026-09-30文章與好視新聞2026-10-20，兩則都寫2026年9月推出系列，沒有寫到幾號，所以上市日只到月份。商品頁英文拼成Magensium。製造地址是復興路186號20樓，和同品牌益生菌一樣不像工廠，製造廠填未知。官網商品圖這次被網站擋住，圖用開箱文。蝦皮、momo、IG單則貼文沒有對到。",
+        "scoutDate": "2026-12-11"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "商品頁：含蛋、芝麻及其製品。應避免同時飲酒或服用降血壓、鎮靜及癲癇等藥物。孕婦、授乳者、嬰幼兒須諮詢醫師。膠囊含明膠與二氧化鈦。",
+        "fullIngredientList": "官網商品頁：甘胺酸鎂、NextIgY蛋黃粉（含IgY免疫球蛋白）、麩胺酸鈉發酵物（含γ-胺基丁酸（GABA））〔氧化澱粉、麩胺酸鈉發酵物〕、菊苣纖維、硬脂酸鎂、二氧化矽、SynbÆctive KeepCalm紓壓複合益生菌〔玉米澱粉、羅伊氏乳酸桿菌Lactobacillus reuteri、短雙歧乳桿菌Bifidobacterium breve〕、海藻鈣Aquamin F、碳酸鈣、阿拉伯膠、芝麻萃取物（含芝麻素）〔芝麻萃取物、麥芽糊精〕、維生素B6、維生素B12〔麥芽糊精、檸檬酸鈉、檸檬酸、維生素B12〕。膠囊：明膠、硫酸月桂酯鈉、二氧化鈦、純水、甘油。各成分毫克數頁面寫詳閱商品包裝說明，這次沒有讀到數字。Kiki開箱另寫核心是PharmaGABA，商品頁的發酵物名稱沒有寫PharmaGABA。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "商品頁寫麩胺酸鈉發酵物；開箱文寫PharmaGABA",
+            "name": "γ-胺基丁酸（GABA）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "甘胺酸鎂"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "芝麻萃取物（含芝麻素）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Aquamin F",
+            "name": "海藻鈣"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Next IgY",
+            "name": "NextIgY蛋黃粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "SynbÆctive KeepCalm",
+            "name": "紓壓複合益生菌"
+          }
+        ],
+        "suggestedUsage": "每日1次、1次2粒，晚餐飯後或睡前搭配開水，一日勿超過2粒。美周報2026-11-06另寫建議12歲以上，孕婦不建議，與藥物間隔至少2小時。這句出現在心得文，不是商品頁原文。"
+      },
+      "id": "enki-gaba-magnesium",
+      "images": [
+        {
+          "caption": "Kiki 2026-11-05開箱文的頁面圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "social",
+          "url": "https://kikifunlife.com/wp-content/uploads/2026/10/enkibio.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+          "https://newsday.tw/news/596837"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "恩基生醫官網",
+            "price": 1080,
+            "url": "https://www.enkibio.com/products/magensium"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年9月和益生菌、葉黃素、魚油同一波推出，11月5日已有開箱寫睡前兩粒。官網1080元、一天約36元，和寶齡鎂舒眠官網1299元、一天約43元接近，這盒多了芝麻素與蛋黃粉。差異是夜間複方加吸收故事，GABA、鎂、芝麻素的毫克卻寫詳閱包裝。機會是不想分瓶買的人，風險是幫助入睡和五百篇試驗的句子，以及製造地址是復興路20樓的公司樓層，沒有工廠名。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "Kiki文寫外盒是夜空深紫色，睡前兩顆搭配暖光。",
+            "url": "https://kikifunlife.com/enkibio/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "Kiki",
+            "platform": "個人部落格",
+            "url": "https://kikifunlife.com/enkibio/"
+          }
+        ],
+        "keyMessaging": "鎂益夜都好眠，每天兩顆。",
+        "promotions": [
+          "單盒1080元、劃線1100元。兩盒組頁2160元。"
+        ]
+      },
+      "names": {
+        "brand": "恩基生醫",
+        "formFactor": "capsule",
+        "productEn": "Choukang GABA Magensium",
+        "productZh": "初抗抗GABA鎂益夜",
+        "variant": "60粒／盒"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "膠囊",
+        "packSize": "60粒／盒",
+        "packagingNotes": "Kiki寫外盒是夜空深紫色。瓶或鋁箔、膠囊顏色，商品頁沒有寫，待確認。保存期限720天。",
+        "servings": "30份，每日2粒",
+        "userExperience": "Kiki 2026-11-05寫好吞、沒有藥味。其他人口感待確認。",
+        "variants": [
+          "單盒60粒",
+          "兩盒組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "開箱文與美周報",
+          "summary": "看到Kiki 2026-11-05與美周報2026-11-06兩篇心得。蝦皮、momo則數待確認。"
+        },
+        "observedDate": "2026-12-11",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "恩基生醫官網",
+          "url": "https://www.enkibio.com/products/magensium"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "GABA、甘胺酸鎂、芝麻素、海藻鈣放在同一盒",
+          "加上Next IgY蛋黃粉與KeepCalm益生菌",
+          "每日2粒，60粒約一個月"
+        ],
+        "marketingAngle": "睡前不要分瓶補鎂和GABA，一盒收進夜間配方。",
+        "targetAudience": "睡前難放鬆的上班族。開箱文也寫給作息不固定的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒",
+        "price": 1080,
+        "priceNote": "2026-12-11官網顯示1080元、劃線1100元。每日2粒、60粒為30份，1080/30=36。兩盒組頁寫2160元，不是單盒現價。蝦皮、momo、全聯這次沒有對到同款單盒。",
+        "pricePerServing": 36,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "沒有看到集中負評，具體抱怨待確認。"
+        ],
+        "commonPraise": [
+          "Kiki 2026-11-05寫膠囊大小適中、好吞、沒有藥味，睡前緊繃感比較少。"
+        ],
+        "observedDate": "2026-12-11",
+        "platforms": [
+          {
+            "platform": "Kiki開箱",
+            "rating": "待確認",
+            "ratingCount": "1篇心得",
+            "url": "https://kikifunlife.com/enkibio/"
+          },
+          {
+            "platform": "美周報",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://news.ibeautyreport.com/blog/MiniDaily/posts/1189-cnygaba"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_site",
+          "publisher": "恩基生醫",
+          "title": "恩基生醫高吸收NextIgY益生菌",
+          "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+          "whatItContributes": "頁面日期2026-09-30，寫2026年9月推出系列，並點名初抗抗GABA鎂益夜。文首說摘要轉載自經濟日報。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "launch_news",
+          "publisher": "好視新聞",
+          "title": "初抗抗系列重磅上市",
+          "url": "https://newsday.tw/news/596837",
+          "whatItContributes": "2026-10-20交叉核對2026年9月上市，並列出鎂益夜GABA的成分方向。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_site",
+          "publisher": "恩基生醫",
+          "title": "初抗抗GABA商品頁",
+          "url": "https://www.enkibio.com/products/magensium",
+          "whatItContributes": "成分全文、1080元、每日2粒、過敏原。毫克數寫詳閱包裝。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "influencer",
+          "publisher": "Kiki",
+          "title": "初抗抗GABA開箱",
+          "url": "https://kikifunlife.com/enkibio/",
+          "whatItContributes": "2026-11-05使用感受、60粒、膠囊口感。沒有寫上市日。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-11",
+            "platform": "influencer",
+            "signal": "Kiki 2026-11-05開箱，寫60顆、每日2顆、膠囊好吞、沒有藥味。",
+            "url": "https://kikifunlife.com/enkibio/"
+          },
+          {
+            "observedDate": "2026-12-11",
+            "platform": "google",
+            "signal": "好視新聞2026-10-20列出系列四款，其中一款是鎂益夜GABA。",
+            "url": "https://newsday.tw/news/596837"
+          }
+        ],
+        "whyTrending": "2026年9月初抗抗系列把GABA、甘胺酸鎂和芝麻素放進同一盒，11月已有開箱文。"
+      },
+      "vendor": {
+        "brandOwner": "恩基生醫股份有限公司",
+        "manufacturer": "未知",
+        "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "聚焦、水潤舒適若寫成改善視力或治療眼疾，有療效宣稱風險。10：2只出現在系列稿，商品頁沒有毫克，不能當成這盒已標示的比例。",
+        "claimedBenefits": [
+          "商品頁說聚焦、守護3C族與上班族水潤舒適。",
+          "系列稿說以葉黃素與玉米黃素10：2為基礎，再加山桑子、蝦紅素與智利酒果。",
+          "商品頁說超過500篇功效臨床試驗。這是品牌對原料的說法。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "恩基生醫",
+            "formFactor": "膠囊",
+            "isThisProduct": true,
+            "keyIngredients": "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果、Next IgY。每份毫克待確認。",
+            "name": "初抗抗葉黃素視葉瞬",
+            "price": "TWD 780／60粒",
+            "pricePerServing": "TWD 26（每日2粒）",
+            "url": "https://www.enkibio.com/products/lutein"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "官網問答寫每顆葉黃素約10毫克、玉米黃素約2毫克。另有智利酒果、山桑子、蝦紅素。每日1到2粒。",
+            "name": "視易適葉黃素",
+            "price": "建議售價TWD 1980、優惠價TWD 1320／30粒",
+            "pricePerServing": "優惠價每日1粒 TWD 44",
+            "url": "https://www.daikenshop.com/product.php?code=0000000000028"
+          },
+          {
+            "brand": "悠活原力",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "頁面寫FloraGLO葉黃素30毫克、Zanthin蝦紅素2毫克，另有玉米黃素、玻尿酸鈉、維生素。每日1粒。",
+            "name": "金盞花萃取葉黃素加蝦紅素",
+            "price": "TWD 1180／30粒",
+            "pricePerServing": "TWD 39.33",
+            "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "葉黃素、玉米黃素、蝦紅素的毫克要印在商品頁。沒有數字時，一天26元無法和視易適的10毫克或悠活的30毫克比。",
+          "這盒膠囊含蛋、明膠與色素。若要和全素葉黃素區隔，可做不含蛋的植物膠囊，但先確認蝦紅素載體裡的卵磷脂來源。",
+          "系列稿的10：2不要直接搬到廣告。比例要以這盒每2粒的實測或標示為準，這次標示數字待確認。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "系列新聞先點名視葉瞬，完整成分與780元是從官網商品頁讀的，所以主管道記電商。商品頁標題寫適葉瞬，9月文章與10月新聞寫視葉瞬，品名採新聞用字，並在包裝註記差異。上市月兩則都是2026年9月，沒有寫到日。製造地址與GABA同一間公司樓層，工廠名未知。商品圖網址這次被擋住，圖用系列文章。沒有找到這盒在2026年9月以前的頁面。",
+        "scoutDate": "2026-12-11"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "商品頁：含蛋、大豆及其製品。膠囊含明膠、二氧化鈦、食用黃色四號、食用紅色六號。維生素A醋酸鹽載體也寫有明膠。",
+        "fullIngredientList": "官網商品頁：NextIgY蛋黃粉（含IgY免疫球蛋白）、山桑子萃取物（含花青素）〔山桑子萃取、麥芽糊精〕、菊苣纖維、碳酸鈣、硬脂酸鎂、玉米澱粉、阿拉伯膠、智利酒果萃取物、L-抗壞血酸（維生素C）、二氧化矽、金盞花萃取物（含葉黃素）〔麥芽糊精、金盞花萃取〕、維生素E〔維生素E、麥芽糊精、辛烯基丁二酸鈉澱粉、二氧化矽〕、紅藻萃取物（含蝦紅素）〔雨生紅球藻、麥芽糊精、卵磷脂、二氧化矽、抗壞血酸棕櫚酸酯（抗氧化劑）、迷迭香萃取物（抗氧化劑）、混合濃縮生育醇（抗氧化劑）〕、金盞花萃取物（含玉米黃素）〔麥芽寡糖、阿拉伯膠、金盞花萃取物（含玉米黃素）、維生素E（抗氧化劑）、二氧化矽、L-抗壞血酸棕櫚酸酯（抗氧化劑）〕、維生素A醋酸鹽〔明膠、玉米澱粉、維生素A醋酸鹽、蔗糖、二丁基羥基甲苯（抗氧化劑）〕。膠囊：明膠、純水、二氧化鈦、硫酸月桂酯鈉、甘油、食用黃色四號、食用紅色六號。葉黃素、玉米黃素、蝦紅素的毫克，頁面寫詳閱營養標示，這次沒有讀到數字。系列稿說葉黃素與玉米黃素10：2，商品頁沒有重寫這個比例。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "金盞花萃取物（含葉黃素）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "金盞花萃取物（含玉米黃素）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "紅藻萃取物（含蝦紅素）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "山桑子萃取物（含花青素）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "智利酒果萃取物"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Next IgY",
+            "name": "NextIgY蛋黃粉"
+          }
+        ],
+        "suggestedUsage": "每日1次、1次2粒，早上飯後搭配開水。一日勿超過2粒。"
+      },
+      "id": "enki-lutein-vision",
+      "images": [
+        {
+          "caption": "官網2026-09-30系列文章的頁面圖。內文同時寫益生菌、葉黃素與GABA，不是視葉瞬單盒的確認照。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/6abcc253783887e652737992/original.jpg?1790755410=&owner_id=697331f70a8bee0052ba05ef"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+          "https://newsday.tw/news/596837"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "恩基生醫官網",
+            "price": 780,
+            "url": "https://www.enkibio.com/products/lutein"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年9月系列稿把葉黃素獨立成視葉瞬，官網現在780元、一天兩粒約26元。大研視易適優惠1320元30粒、一天一粒約44元，悠活原力1180元30粒、一天一粒約39元，這盒單日較低，但葉黃素毫克沒有寫在文字頁。配方一次放進葉黃素、玉米黃素、蝦紅素、山桑子與智利酒果，膠囊含蛋與色素。機會是要葉黃素複方、又想壓低單日成本的人，風險是新聞的10：2比例沒有出現在商品頁，廣告若直接寫黃金比例，毫克對不上。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "商品頁主標是適葉瞬、聚焦事業都很順，並寫每天2顆。",
+            "url": "https://www.enkibio.com/products/lutein"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "上班晶亮，每天兩顆。",
+        "promotions": [
+          "單盒780元、劃線800元。"
+        ]
+      },
+      "names": {
+        "brand": "恩基生醫",
+        "formFactor": "capsule",
+        "productEn": "Choukang Lutein",
+        "productZh": "初抗抗葉黃素視葉瞬",
+        "variant": "60粒／盒"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "膠囊",
+        "packSize": "60粒／盒",
+        "packagingNotes": "膠囊含黃色四號與紅色六號。盒型、瓶或鋁箔這次沒有看到，待確認。保存期限720天。商品頁標題寫適葉瞬，系列稿寫視葉瞬。",
+        "servings": "30份，每日2粒",
+        "userExperience": "待確認。沒有讀到口味或吞服心得。",
+        "variants": [
+          "單盒60粒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "好視新聞與官網",
+          "summary": "系列新聞有提到這款。單品開箱則數待確認。"
+        },
+        "observedDate": "2026-12-11",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "恩基生醫官網",
+          "url": "https://www.enkibio.com/products/lutein"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果放在同一盒",
+          "加入Next IgY蛋黃粉",
+          "每日2粒，60粒約一個月，官網780元"
+        ],
+        "marketingAngle": "3C族的葉黃素要連蝦紅素和花青素一起補。",
+        "targetAudience": "長時間看電腦與手機的上班族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒",
+        "price": 780,
+        "priceNote": "2026-12-11官網780元、劃線800元。每日2粒、60粒為30份，780/30=26。蝦皮與momo沒有對到同款單盒。",
+        "pricePerServing": 26,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到視葉瞬的買家留言。"
+        ],
+        "observedDate": "2026-12-11",
+        "platforms": [
+          {
+            "platform": "恩基生醫官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.enkibio.com/products/lutein"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_site",
+          "publisher": "恩基生醫",
+          "title": "恩基生醫高吸收NextIgY益生菌",
+          "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+          "whatItContributes": "2026-09-30文章寫2026年9月推出，並把葉黃素命名為視葉瞬，提到10：2與山桑子、蝦紅素、智利酒果。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "launch_news",
+          "publisher": "好視新聞",
+          "title": "初抗抗系列重磅上市",
+          "url": "https://newsday.tw/news/596837",
+          "whatItContributes": "2026-10-20交叉核對9月上市，列出視葉瞬為四款之一。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "ecommerce",
+          "publisher": "恩基生醫",
+          "title": "初抗抗葉黃素商品頁",
+          "url": "https://www.enkibio.com/products/lutein",
+          "whatItContributes": "成分全文、780元、每日2粒、過敏原。標題用字是適葉瞬。毫克數待確認。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-11",
+            "platform": "google",
+            "signal": "好視新聞2026-10-20把視葉瞬列為系列四款之一，寫給長時間看螢幕的人。",
+            "url": "https://newsday.tw/news/596837"
+          },
+          {
+            "observedDate": "2026-12-11",
+            "platform": "other",
+            "signal": "官網商品頁標題寫適葉瞬，售價780元、劃線800元。和新聞的視葉瞬是同一頁。",
+            "url": "https://www.enkibio.com/products/lutein"
+          }
+        ],
+        "whyTrending": "2026年9月初抗抗把葉黃素、玉米黃素、蝦紅素做成視葉瞬，官網現在賣780元。"
+      },
+      "vendor": {
+        "brandOwner": "恩基生醫股份有限公司",
+        "manufacturer": "未知",
+        "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "促進新陳代謝、調整體質、養顏若寫成治療貧血或補血，有療效宣稱風險。B12與鐵的毫克這次沒有在文字標示看到。",
+        "claimedBenefits": [
+          "官網說微藻鐵養顏美容好氣色、微藻鎂調節生理機能、膳食纖維使排便順暢。",
+          "中央社稿說鐵粉綠藻強調微藻來源鐵、鎂、B12及膳食纖維，主打促進新陳代謝與調整體質。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "遠東生技",
+            "formFactor": "錠劑",
+            "isThisProduct": true,
+            "keyIngredients": "特級綠藻粉（含鐵）、BPO水解綠藻蛋白。每錠500毫克。鐵毫克待確認。",
+            "name": "鐵粉綠藻錠",
+            "price": "TWD 1050／150錠",
+            "pricePerServing": "TWD 42（每日6錠）",
+            "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg"
+          },
+          {
+            "brand": "遠東生技",
+            "formFactor": "錠劑",
+            "isThisProduct": false,
+            "keyIngredients": "特級藍藻粉（含鋅、鉻、硒）、APO微米化藍藻蛋白。賣點寫鋅15毫克。硒、鉻毫克待確認。",
+            "name": "鋅級藍藻錠",
+            "price": "TWD 1310／150錠",
+            "pricePerServing": "TWD 52.4（每日6錠）",
+            "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "杏一活動頁只寫品名。鐵毫克與完整成分待確認。",
+            "name": "黑棗補鐵精華飲",
+            "price": "杏一3盒組TWD 1990，劃線3960。單盒價待確認。",
+            "pricePerServing": "待確認",
+            "url": "https://www.medfirst.com.tw/v2/official/SalePageCategory/591782"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "鐵的毫克要標在每6錠。沒有數字時，含鐵綠藻粉和特級綠藻的差別只剩BPO這一行。",
+          "一天6錠顆數多。若做每日2錠，必須先有濃縮後的鐵毫克，不能只縮小瓶。",
+          "42元一天是低價錠。主標放微藻食物，不要把新聞裡的調整體質改成補血。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從中央社2026-04-23訊息追到品牌2026-04-22稿，兩則都把鐵粉綠藻寫成這次推出的升級新品。成分與1050元讀官網，120錠704元讀全聯。品牌頁仍另列特級綠藻，所以這支標成改版新規格，原長銷品的第一代日期沒有查到。沒有找到2026年4月以前的鐵粉綠藻商品頁。IG、蝦皮內頁、露天沒有對到上市貼文。鐵毫克只在賣點寫微藻鐵，沒有數字。",
+        "scoutDate": "2026-12-11"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "頁面寫微藻為天然原料，顏色與味道可能因批次不同。過敏原名單這次沒有看到，待確認。",
+        "fullIngredientList": "官網規格：特級綠藻粉（含鐵）、BPO水解綠藻蛋白（含綠藻胜肽）。賦型劑：二氧化矽、脂肪酸蔗糖酯。容量75公克（0.5公克／錠×150錠）。鐵、鎂、維生素B12的每份毫克，文字標示沒有寫。全聯120錠頁的成分句相同。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "錠重500毫克。鐵的毫克待確認。",
+            "brandedIngredient": "",
+            "name": "特級綠藻粉（含鐵）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "BPO",
+            "name": "BPO水解綠藻蛋白（含綠藻胜肽）"
+          }
+        ],
+        "suggestedUsage": "每日6錠，可分次，餐前食用較佳。兒童酌量減半。官網沒有寫每日上限。"
+      },
+      "id": "febico-iron-chlorella",
+      "images": [
+        {
+          "caption": "遠東生技官網鐵粉綠藻錠150錠商品主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjkyMzIvcHJvZHVjdHMvNjY5MTM4ODcvMTc5NjAxMTY3NF83YWRiOWUyMzQ1Y2E1YTBkNzM5NC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=290826c899af6b70"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-04-22",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://shop.febico.com.tw/blogs/article_news/260422",
+          "https://www.cna.com.tw/postwrite/chi/431535"
+        ],
+        "originalLaunch": "遠東特級綠藻是長銷品，公司1990年成立，第一代精確上市日這次沒有查到。鐵粉綠藻這列的公開推出日是2026-04-22。",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "500毫克×150錠",
+            "platform": "遠東生技官網",
+            "price": 1050,
+            "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "120錠",
+            "platform": "全聯全電商",
+            "price": 704,
+            "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年4月22日品牌稿與隔日中央社都把鐵粉綠藻和鋅級藍藻一起稱作升級新品，吳淡如代言。150錠1050元、一天6錠是42元，全聯120錠704元，屬於日常錠劑價。成分是含鐵綠藻粉加BPO水解綠藻蛋白，鐵的毫克沒有出現在這次讀到的文字。官網品牌頁仍把特級綠藻和鐵粉綠藻分成兩列。機會是用微藻講鐵與鎂，風險是新聞裡的促進新陳代謝、調整體質若被寫成補血，以及鐵含量沒標會讓專業比較直接略過。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "吳淡如與鋅級、鐵粉兩瓶同框，主標全營養補給。",
+            "url": "https://shop.febico.com.tw/blogs/article_news/260422"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "吳淡如",
+            "platform": "代言，見中央社訊息平台",
+            "url": "https://www.cna.com.tw/postwrite/chi/431535"
+          },
+          {
+            "name": "郁菁營養師",
+            "platform": "品牌轉載粉絲專頁",
+            "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+          }
+        ],
+        "keyMessaging": "微藻鐵，每日6錠。",
+        "promotions": [
+          "官網150錠1050元、劃線1320元。",
+          "商品頁有2入贈30錠的組合，組合價以頁面為準，這次沒有當成單瓶現價。"
+        ]
+      },
+      "names": {
+        "brand": "遠東生技",
+        "formFactor": "tablet",
+        "productEn": "無英文品名。官網標題用 +Fe 與小球藻，沒有獨立英文品名。",
+        "productZh": "鐵粉綠藻錠",
+        "variant": "500毫克，150錠"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "錠劑",
+        "packSize": "500毫克×150錠，75公克",
+        "packagingNotes": "瓶裝錠劑。開瓶後拴緊，置陰涼乾燥處。保存期限三年。",
+        "servings": "25份，每日6錠",
+        "userExperience": "待確認。沒有讀到口味、藻腥味或錠劑大小的評價。",
+        "variants": [
+          "150錠",
+          "120錠（全聯）",
+          "30錠加價購"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "中央社訊息平台與遠東生技部落格",
+          "summary": "4月新聞與5月營養師轉載有提到早藍晚綠。商品評價則數待確認。"
+        },
+        "observedDate": "2026-12-11",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全聯全電商",
+          "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "綠藻粉標成含鐵，並加BPO水解綠藻蛋白",
+          "每日6錠，吳淡如代言",
+          "和特級綠藻分成不同商品列"
+        ],
+        "marketingAngle": "用綠藻錠補鐵，不要先想到藥品鐵劑。",
+        "targetAudience": "想用食物型微藻補充鐵、鎂的人。新聞稿提到氣色與外食族，沒有限定性別。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "150錠",
+        "price": 1050,
+        "priceNote": "2026-12-11官網150錠1050元、劃線1320元。食用方式每日6錠，150/6=25份，1050/25=42。全聯120錠704元是另一規格。30錠加價購頁曾看到300元，不當代表價。",
+        "pricePerServing": 42,
+        "servings": 25
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。每日6錠是否被嫌多，沒有看到留言。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有展開買家留言。"
+        ],
+        "observedDate": "2026-12-11",
+        "platforms": [
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+          },
+          {
+            "platform": "遠東生技官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_pr",
+          "publisher": "遠東生技",
+          "title": "吳淡如代言，遠東生技推微藻全營養新品",
+          "url": "https://shop.febico.com.tw/blogs/article_news/260422",
+          "whatItContributes": "2026-04-22宣布推出鐵粉綠藻錠與鋅級藍藻錠，並寫吳淡如代言。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "launch_news",
+          "publisher": "中央社訊息平台",
+          "title": "吳淡如代言，遠東生技推微藻營養新品",
+          "url": "https://www.cna.com.tw/postwrite/chi/431535",
+          "whatItContributes": "2026-04-23交叉核對同一波推出，並寫鐵、鎂、B12與膳食纖維的方向。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_site",
+          "publisher": "遠東生技",
+          "title": "鐵粉綠藻錠500毫克150錠",
+          "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg",
+          "whatItContributes": "成分全文、1050元、每日6錠、150錠。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "鐵粉綠藻錠120錠",
+          "url": "https://pxbox.es.pxmart.com.tw/product/1014841",
+          "whatItContributes": "120錠704元，成分句與產地台灣，負責廠商為遠東生物科技。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-11",
+            "platform": "google",
+            "signal": "中央社訊息平台2026-04-23報導鐵粉綠藻錠與鋅級藍藻錠一起推出。",
+            "url": "https://www.cna.com.tw/postwrite/chi/431535"
+          },
+          {
+            "observedDate": "2026-12-11",
+            "platform": "pchome",
+            "signal": "全聯全電商120錠售價704元。星等這次沒有讀到。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+          }
+        ],
+        "whyTrending": "2026年4月遠東把含鐵綠藻錠和鋅級藍藻一起推，吳淡如代言，官網與全聯都有貨。"
+      },
+      "vendor": {
+        "brandOwner": "遠東生物科技股份有限公司",
+        "manufacturer": "遠東生物科技股份有限公司（全聯頁列為製造廠商或國內負責廠商，地址是台北市南港區園區街3號13樓；實際培育廠區名稱沒有另列）",
+        "taiwanImporterOrDistributor": "遠東生物科技股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "精神旺盛、幫助醣類代謝、增進皮膚健康若寫成治療代謝疾病或皮膚病，有療效宣稱風險。鋅15毫克目前是賣點句，不是這次看到的營養標示表格。",
+        "claimedBenefits": [
+          "官網說鋅15毫克足量、硒有助抗氧化、鉻幫助醣類代謝與調節生理機能。",
+          "中央社稿說鋅級藍藻結合微藻來源鋅、硒、鉻與蛋白質，鎖定上班族體力。",
+          "營養師轉載說鋅增進皮膚健康、早起維持精神旺盛。這是轉載說法。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "遠東生技",
+            "formFactor": "錠劑",
+            "isThisProduct": true,
+            "keyIngredients": "藍藻粉含鋅、鉻、硒，APO微米化藍藻蛋白。賣點鋅15毫克。硒、鉻待確認。",
+            "name": "鋅級藍藻錠",
+            "price": "TWD 1310／150錠",
+            "pricePerServing": "TWD 52.4（每日6錠）",
+            "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+          },
+          {
+            "brand": "遠東生技",
+            "formFactor": "錠劑",
+            "isThisProduct": false,
+            "keyIngredients": "綠藻粉含鐵、BPO水解綠藻蛋白。鐵毫克待確認。每錠500毫克。",
+            "name": "鐵粉綠藻錠",
+            "price": "TWD 1050／150錠",
+            "pricePerServing": "TWD 42（每日6錠）",
+            "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg"
+          },
+          {
+            "brand": "山立樹",
+            "formFactor": "錠劑",
+            "isThisProduct": false,
+            "keyIngredients": "每顆鋅15毫克。成分含包覆鋅（氧化鋅、脂肪酸蔗糖酯、預糊化米澱粉、向日葵卵磷脂等），商品名寫Sucrosomial。每日1顆。",
+            "name": "全能鋅",
+            "price": "TWD 490／60顆",
+            "pricePerServing": "490/60約TWD 8.17（每日1顆）",
+            "url": "https://www.shanlishu.com/zh-TW/products/ms013zt060a"
+          },
+          {
+            "brand": "BHK's",
+            "formFactor": "錠劑",
+            "isThisProduct": false,
+            "keyIngredients": "每粒鋅15毫克。成分含鋅酵母、蕎麥粉、果寡糖等。每日1粒，加強2粒。",
+            "name": "歐洲酵母鋅錠",
+            "price": "官網顯示TWD 590到1090，60粒。單入與多入沒有在這次拆開。",
+            "pricePerServing": "若以590元、每日1粒計，約TWD 9.83。實際結帳價待確認。",
+            "url": "https://www.bhks.com.tw/product/detail/1367518"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "鋅15毫克要放進營養標示的每一份，並註明那一份是不是6錠。硒和鉻的毫克現在是空白。",
+          "一天6錠、52.4元。若3錠就能到15毫克鋅，顆數會比現在好賣，但必須先有濃縮依據，這次沒有看到。",
+          "早藍晚綠把鋅和鐵拆成兩瓶。自有品牌若做一錠同時有鋅與鐵，要先處理兩種礦物質的劑量，不要沿用精神旺盛的句子。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從郁菁營養師的早藍晚綠轉載看到鋅級藍藻，再對上2026-04-22品牌稿與2026-04-23中央社，兩則都寫這波推出。成分與1310元讀官網。特級藍藻仍另列，所以標成升級新規格。營養師文的錠數和商品頁不同，食用方式以商品頁每日6錠為準。沒有找到2026年4月以前的鋅級藍藻頁。IG、蝦皮、露天沒有對到單則上市貼文。",
+        "scoutDate": "2026-12-11"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "頁面寫微藻顏色與味道可能因批次不同。過敏原名單這次沒有看到，待確認。",
+        "fullIngredientList": "官網：特級藍藻粉（含鋅、鉻、硒）、APO微米化藍藻蛋白（含藍藻胜肽）。賦型劑：二氧化矽、脂肪酸蔗糖酯。規格75公克（500毫克×150錠）。賣點寫鋅15毫克、達每日參考值100%。硒與鉻的毫克沒有寫。營養師轉載寫每份含15毫克微藻來源鋅，並另寫早晚各6錠，和商品頁每日6錠不一致，含量以商品頁的15毫克賣點為準，份量定義仍待確認是否剛好等於6錠。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "賣點寫15毫克，並寫達每日參考值100%。是否正好等於6錠，頁面沒有做成營養表。",
+            "brandedIngredient": "",
+            "name": "鋅"
+          },
+          {
+            "amountPerServing": "錠重500毫克。硒、鉻毫克待確認。",
+            "brandedIngredient": "",
+            "name": "特級藍藻粉（含鋅、鉻、硒）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "APO",
+            "name": "APO微米化藍藻蛋白（含藍藻胜肽）"
+          }
+        ],
+        "suggestedUsage": "商品介紹：早上餐前3顆、晚上餐前3顆。規格說明：每日6錠，可分次，餐前較佳，兒童酌量減半。"
+      },
+      "id": "febico-zinc-spirulina",
+      "images": [
+        {
+          "caption": "遠東生技官網鋅級藍藻錠150錠商品主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjkyMzIvcHJvZHVjdHMvNjY5MzI1MTQvMTc5NjAxMTgzN18wNDM3YmI1ODNhYmM0ZDNlMDI2MS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=7c81adc29976489e"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-04-22",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://shop.febico.com.tw/blogs/article_news/260422",
+          "https://www.cna.com.tw/postwrite/chi/431535"
+        ],
+        "originalLaunch": "遠東特級藍藻是長銷品，公司1990年成立，第一代精確上市日這次沒有查到。鋅級藍藻這列的公開推出日是2026-04-22。",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "500毫克×150錠",
+            "platform": "遠東生技官網",
+            "price": 1310,
+            "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年4月22日與鐵粉綠藻同一則新聞推出，5月4日營養師轉載仍把鋅級藍藻放在早起。150錠1310元、一天6錠約52.4元，比同品牌鐵粉綠藻的42元高一階。成分是含鋅鉻硒的藍藻粉加APO蛋白，硒和鉻沒有毫克。機會是上班族要的是看得到的鋅15毫克，風險是精神旺盛、幫助醣類代謝的句子，以及15毫克還沒做成營養表上的每一份，轉載文的早晚各6錠也和商品頁不一致。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "早藍晚綠：早上鋅級藍藻、晚上鐵粉綠藻。",
+            "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "吳淡如",
+            "platform": "代言，見中央社訊息平台",
+            "url": "https://www.cna.com.tw/postwrite/chi/431535"
+          },
+          {
+            "name": "郁菁營養師",
+            "platform": "品牌轉載粉絲專頁",
+            "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+          }
+        ],
+        "keyMessaging": "鋅15毫克，早上3顆、晚上3顆。",
+        "promotions": [
+          "150錠1310元、劃線1640元。",
+          "2入2400元、4入贈30錠的組合另計，不當單瓶現價。"
+        ]
+      },
+      "names": {
+        "brand": "遠東生技",
+        "formFactor": "tablet",
+        "productEn": "無英文品名。官網標題用 +Zn 與螺旋藻，沒有獨立英文品名。",
+        "productZh": "鋅級藍藻錠",
+        "variant": "500毫克，150錠"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "錠劑",
+        "packSize": "500毫克×150錠，75公克",
+        "packagingNotes": "瓶裝。開瓶後拴緊，置乾燥陰涼處。保存期限三年。",
+        "servings": "25份，每日6錠",
+        "userExperience": "待確認。沒有讀到藻味或錠劑大小的評價。",
+        "variants": [
+          "150錠",
+          "30錠",
+          "2入與4入組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "中央社訊息平台與遠東生技部落格",
+          "summary": "4月新聞與5月4日營養師轉載有提到。商品評價則數待確認。"
+        },
+        "observedDate": "2026-12-11",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "遠東生技官網",
+          "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "賣點寫鋅15毫克，達每日參考值100%",
+          "藍藻粉含鋅、鉻、硒，並加APO微米化藍藻蛋白",
+          "吳淡如代言，和鐵粉綠藻分成兩支"
+        ],
+        "marketingAngle": "早上吃藍藻錠，把鋅補到參考值。",
+        "targetAudience": "飲食不均、想補鋅硒鉻的上班族。品牌用早藍晚綠把這支放在早上。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "150錠",
+        "price": 1310,
+        "priceNote": "2026-12-11官網150錠1310元、劃線1640元。商品介紹寫早上3顆、晚上3顆，規格說明寫每日6錠。150/6=25份，1310/25=52.4。30錠頁400元、2入2400元是其他規格。",
+        "pricePerServing": 52.4,
+        "servings": 25
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。"
+        ],
+        "commonPraise": [
+          "待確認。營養師文是推薦，不是買家星等。"
+        ],
+        "observedDate": "2026-12-11",
+        "platforms": [
+          {
+            "platform": "遠東生技官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_pr",
+          "publisher": "遠東生技",
+          "title": "吳淡如代言，遠東生技推微藻全營養新品",
+          "url": "https://shop.febico.com.tw/blogs/article_news/260422",
+          "whatItContributes": "2026-04-22宣布鋅級藍藻錠，寫鋅、硒、鉻與蛋白質。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "launch_news",
+          "publisher": "中央社訊息平台",
+          "title": "吳淡如代言，遠東生技推微藻營養新品",
+          "url": "https://www.cna.com.tw/postwrite/chi/431535",
+          "whatItContributes": "2026-04-23交叉核對同一天推出的兩支微藻錠。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_site",
+          "publisher": "遠東生技",
+          "title": "鋅級藍藻錠500毫克150錠",
+          "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg",
+          "whatItContributes": "成分全文、1310元、鋅15毫克賣點、早晚各3顆。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "influencer",
+          "publisher": "遠東生技轉載郁菁",
+          "title": "營養師早藍晚綠轉載",
+          "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb",
+          "whatItContributes": "2026-05-04仍在推這支。文內早晚各6錠和商品頁每日6錠不一致，不當食用方式。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-11",
+            "platform": "influencer",
+            "signal": "2026-05-04品牌轉載郁菁營養師，把鋅級藍藻放在早起、鐵粉綠藻放在晚上。",
+            "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+          },
+          {
+            "observedDate": "2026-12-11",
+            "platform": "google",
+            "signal": "中央社訊息平台2026-04-23點名鋅級藍藻錠，寫鋅、硒、鉻與蛋白質。",
+            "url": "https://www.cna.com.tw/postwrite/chi/431535"
+          }
+        ],
+        "whyTrending": "2026年4月和鐵粉綠藻同一波上市，賣點寫每日鋅15毫克，5月營養師轉載仍在推早藍晚綠。"
+      },
+      "vendor": {
+        "brandOwner": "遠東生物科技股份有限公司",
+        "manufacturer": "遠東生物科技股份有限公司（與鐵粉綠藻同一公司；商品頁沒有另列工廠名稱）",
+        "taiwanImporterOrDistributor": "遠東生物科技股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "4週有感、8週蛻變、彈性提升7%都像美容效果。食品廣告若把這些句子寫成保證改變膚況，有療效或誇大宣稱風險。百分比的試驗報告本次沒有核對。",
         "claimedBenefits": [
           "品牌說一天補充膠原蛋白12000毫克，並寫4週水潤有感、8週進一步感受極光蛻變。",
@@ -3800,6 +6292,307 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "葡萄王生技股份有限公司",
         "manufacturer": "葡萄王生技股份有限公司",
         "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "品牌稿寫原料通過FOS海洋之友、GOED、MarinTrust",
+          "momo標題寫A.A.三星潔淨，商品頁內文這次沒有展開證書"
+        ],
+        "claimRiskNote": "循環順暢、邏輯清晰、調節生理機能若寫成治療循環或認知疾病，有療效宣稱風險。魚油加黑種草油優於單方的句子來自品牌轉述的研究，不是這次看到的試驗報告。",
+        "claimedBenefits": [
+          "官網問答說Omega-3有助促進新陳代謝、調節生理機能，EPA幫助維持日常循環順暢，DHA有助健康維持和邏輯清晰。",
+          "品牌稿說魚油加黑種草油調節生理機能的效力優於單獨補充，並說打嗝帶草本香。",
+          "品牌稿引營養師張彤芬，說這款適合忙碌時補Omega-3。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "黑松生技H+",
+            "formFactor": "軟膠囊",
+            "isThisProduct": true,
+            "keyIngredients": "每2顆Omega-3 1020毫克、EPA 576毫克、DHA 384毫克、維生素E 13毫克。黑種草油毫克待確認。",
+            "name": "黑松黑種草魚油軟膠囊",
+            "price": "TWD 1380／60顆",
+            "pricePerServing": "TWD 46（每日2顆）",
+            "url": "https://health.heysong.com.tw/products/54829509"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "商品頁只寫魚油、混合濃縮生育醇。EPA、DHA毫克待確認。系列新聞寫85%挪威魚油。",
+            "name": "初抗抗挪威頂級魚油",
+            "price": "官網TWD 1080／60粒，劃線1100",
+            "pricePerServing": "待確認。頁面寫每日2次、每次1到2粒，份數沒有定死。",
+            "url": "https://www.enkibio.com/products/omega3"
+          },
+          {
+            "brand": "倍鮮",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "躍獅頁：藻油（DHA 80%藻油、混合生育醇），500毫克／粒（含軟膠囊200毫克）。每粒DHA毫克沒有另寫。",
+            "name": "80%高濃度DHA藻油",
+            "price": "躍獅TWD 1680／60粒",
+            "pricePerServing": "待確認。頁面寫每日1到2粒。",
+            "url": "https://www.yesnet.com.tw/products/doubled%E5%80%8D%E9%AE%AE-80dha%E9%AB%98%E6%BF%83%E5%BA%A6%E8%97%BB%E6%B2%B9-60%E7%B2%92%E7%9B%92"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "黑種草油與百里醌沒有每份毫克。同路線若要比較，應把黑種草油毫克和百里醌寫進營養標示，和EPA 576毫克、DHA 384毫克放在一起。",
+          "官網一日46元、愛買一日約33.7元。可做30粒入門盒，讓一日成本靠近30元，保留rTG與草本香。",
+          "小顆軟膠囊已是賣點。若改咀嚼或果凍，要先處理魚油氧化味，這次沒有看到黑松以外的咀嚼魚油標示可對。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從黑松2025-05-08新聞稿看到新品，食力2025-05-13與MoneyDJ同日稿都寫今年推出。成分與30份營養標示改讀樂天愛買頁，價格再用官網1380元與momo三盒2419元對過。沒有找到2025年5月以前的同名商品。IG、FB、X、Threads、抖音、露天沒有打開可核對的上市貼文。蝦皮只在FindPrice看到大樹藥局1380元，沒有進內頁。",
+        "scoutDate": "2026-12-11"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "樂天愛買頁：本產品含魚油，生產線亦生產含有甲殼類、大豆、魚類之產品。體質特殊、嬰幼兒、孕婦、哺乳婦女、血小板凝集功能不佳及正在服用抗凝血劑藥物者，使用前請諮詢專業人士。含明膠，不是全素。",
+        "fullIngredientList": "樂天愛買頁內容物：魚油（魚油、混合濃縮生育醇（抗氧化劑））、膠囊皮（明膠、甘油、純水）、黑種草油（黑種草油（含百里醌）、葵花油）、維生素E。每顆835毫克，60顆／盒。營養標示以每一份量2顆、本包裝30份：維生素E 13毫克α-TE、ω-脂肪酸1020毫克、EPA 576毫克、DHA 384毫克。黑種草油與百里醌的每份毫克，營養標示沒有寫。官網問答寫黑種草油含3%百里醌，原料名VivoMega rTG魚油、TriNutra黑種草油，Omega-3濃度85%以上。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "1020毫克／2顆",
+            "brandedIngredient": "VivoMega rTG魚油",
+            "name": "ω-脂肪酸（Omega-3）"
+          },
+          {
+            "amountPerServing": "576毫克／2顆",
+            "brandedIngredient": "",
+            "name": "EPA"
+          },
+          {
+            "amountPerServing": "384毫克／2顆",
+            "brandedIngredient": "",
+            "name": "DHA"
+          },
+          {
+            "amountPerServing": "13毫克α-TE／2顆",
+            "brandedIngredient": "",
+            "name": "維生素E"
+          },
+          {
+            "amountPerServing": "待確認。成分表有列，營養標示沒有毫克。官網寫黑種草油含3%百里醌。",
+            "brandedIngredient": "TriNutra",
+            "name": "黑種草油（含百里醌）"
+          }
+        ],
+        "suggestedUsage": "樂天愛買頁：每日2顆，搭配溫開水於飯後食用，一日請勿超過4顆。官網問答另寫2到10歲可兩天1顆，這句是品牌建議，不是包裝上的每日份量。"
+      },
+      "id": "heysong-black-seed-fish-oil",
+      "images": [
+        {
+          "caption": "黑松生技H+官網商品主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn1-next.cybassets.com/media/W1siZiIsIjE0NTE0L3Byb2R1Y3RzLzU0ODI5NTA5LzE3NDcyMTAzODBfNDUxOWVlNTM4ZmY0ZTg0MmQ4NTUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=42b5b651f3ccc215"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2025-05-08",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.heysong.com.tw/20250508news/",
+          "https://www.foodnext.net/life/recipes/dessert/paper/6971082932"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣（魚油原料頁面寫挪威VivoMega，黑種草油寫以色列TriNutra）",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60顆",
+            "platform": "黑松生技H+官網",
+            "price": 1380,
+            "url": "https://health.heysong.com.tw/products/54829509"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60顆×3盒，共180顆",
+            "platform": "momo",
+            "price": 2419,
+            "url": "https://www.momoshop.com.tw/product/15129323"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60顆",
+            "platform": "樂天市場愛買",
+            "price": 1010,
+            "url": "https://www.rakuten.com.tw/shop/amart/product/930659/"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2025年5月8日品牌稿與5月13日食力都寫這是新上市，2026年12月官網仍賣1380元、momo三盒2419元，代表母親節首購價結束後還在架上。一日兩顆46元，以60粒高濃度魚油來看落在中價，樂天愛買單盒降到1010元。差異是rTG魚油再加黑種草油，溝通放在草本香，EPA與DHA毫克則寫在愛買的營養標示。機會是怕腥的人比較願意每天吃，風險是黑種草油毫克沒有進營養標示，以及調節生理機能、循環順暢的句子。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌稿主視覺是rTG魚油加黑種草油、無腥草本香。",
+            "url": "https://www.heysong.com.tw/20250508news/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "張彤芬（新聞稿稱健康管理營養師）",
+            "platform": "品牌新聞稿",
+            "url": "https://www.heysong.com.tw/20250508news/"
+          }
+        ],
+        "keyMessaging": "85%挪威魚油加黑種草，打嗝是草本香。",
+        "promotions": [
+          "2025-05-08至05-31首購價1280元。5月13日前全館滿2500折100、滿5000折520。",
+          "2026-12-11官網1380元、樂天愛買1010元、momo三盒2419元。"
+        ]
+      },
+      "names": {
+        "brand": "黑松生技H+",
+        "formFactor": "capsule",
+        "productEn": "Heysong Black Seed Fish Oil Soft Capsule",
+        "productZh": "黑松黑種草魚油軟膠囊",
+        "variant": "60顆，835毫克／顆"
+      },
+      "packaging": {
+        "flavours": [
+          "無調味。品牌說咬破與打嗝有類似奧勒岡的草本香。"
+        ],
+        "formFactor": "軟膠囊",
+        "packSize": "60顆，每顆835毫克",
+        "packagingNotes": "盒裝軟膠囊。品牌品評文寫小顆、表面滑順。鋁箔或瓶裝這次沒有寫明，待確認。",
+        "servings": "30份，每日2顆",
+        "userExperience": "品牌2025-09-05的21人品評寫較好吞、咬破與打嗝較無腥味。通路買家原文待確認。",
+        "variants": [
+          "單盒60顆",
+          "momo 3盒180顆"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "momo商品頁與黑松品評文",
+          "summary": "通路評價則數待確認。品牌品評文寫21位受測者。社群貼文則數待確認。"
+        },
+        "observedDate": "2026-12-11",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15129323"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "85% Omega-3的rTG魚油，每2顆EPA 576毫克、DHA 384毫克",
+          "加入含百里醌的黑種草油，主打打嗝帶草本香",
+          "小顆軟膠囊，品牌品評寫較好吞"
+        ],
+        "marketingAngle": "魚油不要只有濃度，還要吃完不會一口腥。",
+        "targetAudience": "想補Omega-3、又在意魚腥味與打嗝的成人。新聞稿也提到學生與中高齡。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60顆",
+        "price": 1380,
+        "priceNote": "2026-12-11官網單盒1380元、劃線1580元。樂天愛買頁寫每日2顆、本包裝30份，1380/30=46。2025-05-08新聞稿的首購價1280元只到2025-05-31，不當現價。momo三盒2419元是組合價。樂天愛買單盒1010元、劃線1580元，是通路價。",
+        "pricePerServing": 46,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "momo與樂天頁這次沒有展開負評，具體抱怨待確認。"
+        ],
+        "commonPraise": [
+          "品牌2025-09-05品評文寫21位24到64歲品評員，這款在吞嚥容易度、咬破後的腥味、打嗝氣味拿較高分。這是品牌測試，不是通路星等。"
+        ],
+        "observedDate": "2026-12-11",
+        "platforms": [
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15129323"
+          },
+          {
+            "platform": "樂天市場愛買",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.rakuten.com.tw/shop/amart/product/930659/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_pr",
+          "publisher": "黑松",
+          "title": "高濃度魚油「黑松黑種草魚油」新上市",
+          "url": "https://www.heysong.com.tw/20250508news/",
+          "whatItContributes": "2025-05-08新上市、rTG與黑種草油、首購價1280元至5月31日。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "launch_news",
+          "publisher": "食力",
+          "title": "高濃度rTG魚油＋黑種草草本香",
+          "url": "https://www.foodnext.net/life/recipes/dessert/paper/6971082932",
+          "whatItContributes": "2025-05-13交叉核對同一個5月上市，並寫業績數字。文末註明內容由黑松生技提供。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "ecommerce",
+          "publisher": "樂天市場愛買",
+          "title": "黑松黑種草魚油軟膠囊60顆，愛買",
+          "url": "https://www.rakuten.com.tw/shop/amart/product/930659/",
+          "whatItContributes": "完整成分、營養標示、每日2顆、1010元、過敏原與廠商地址。"
+        },
+        {
+          "accessed": "2026-12-11",
+          "channel": "brand_site",
+          "publisher": "黑松生技H+",
+          "title": "黑種草魚油軟膠囊商品頁",
+          "url": "https://health.heysong.com.tw/products/54829509",
+          "whatItContributes": "現價1380元、劃線1580元、每日2顆1020毫克Omega-3、原料問答。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-11",
+            "platform": "google",
+            "signal": "食力2025-05-13寫黑松生技H+推出這款，並寫到2025年4月業績年增15%。",
+            "url": "https://www.foodnext.net/life/recipes/dessert/paper/6971082932"
+          },
+          {
+            "observedDate": "2026-12-11",
+            "platform": "momo",
+            "signal": "momo三盒180顆組，比價頁2026-12-07記售價2419元。星等與銷量這次沒有讀到。",
+            "url": "https://www.momoshop.com.tw/product/15129323"
+          },
+          {
+            "observedDate": "2026-12-11",
+            "platform": "other",
+            "signal": "FindPrice列出蝦皮商城大樹藥局單盒1380元，以及momo三盒。沒有打開蝦皮內頁。",
+            "url": "https://www.findprice.com.tw/g/%E9%BB%91%E6%9D%BE%E7%94%9F%E6%8A%80%E8%86%A0%E5%9B%8A"
+          }
+        ],
+        "whyTrending": "2025年5月黑松百年把rTG魚油和黑種草油做成無腥軟膠囊，2026年12月官網與momo仍在賣。"
+      },
+      "vendor": {
+        "brandOwner": "黑松股份有限公司",
+        "manufacturer": "黑松股份有限公司（樂天愛買頁的廠商欄，地址在桃園市中壢區中園路178號；沒有另列代工廠名稱）",
+        "taiwanImporterOrDistributor": "黑松股份有限公司"
       }
     },
     {

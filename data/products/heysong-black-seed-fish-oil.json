@@ -1,0 +1,301 @@
+{
+  "id": "heysong-black-seed-fish-oil",
+  "example": false,
+  "names": {
+    "productZh": "黑松黑種草魚油軟膠囊",
+    "productEn": "Heysong Black Seed Fish Oil Soft Capsule",
+    "brand": "黑松生技H+",
+    "formFactor": "capsule",
+    "variant": "60顆，835毫克／顆"
+  },
+  "vendor": {
+    "brandOwner": "黑松股份有限公司",
+    "manufacturer": "黑松股份有限公司（樂天愛買頁的廠商欄，地址在桃園市中壢區中園路178號；沒有另列代工廠名稱）",
+    "taiwanImporterOrDistributor": "黑松股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2025-05-08",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.heysong.com.tw/20250508news/",
+      "https://www.foodnext.net/life/recipes/dessert/paper/6971082932"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2025年5月黑松百年把rTG魚油和黑種草油做成無腥軟膠囊，2026年12月官網與momo仍在賣。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.foodnext.net/life/recipes/dessert/paper/6971082932",
+        "signal": "食力2025-05-13寫黑松生技H+推出這款，並寫到2025年4月業績年增15%。",
+        "observedDate": "2026-12-11"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15129323",
+        "signal": "momo三盒180顆組，比價頁2026-12-07記售價2419元。星等與銷量這次沒有讀到。",
+        "observedDate": "2026-12-11"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.findprice.com.tw/g/%E9%BB%91%E6%9D%BE%E7%94%9F%E6%8A%80%E8%86%A0%E5%9B%8A",
+        "signal": "FindPrice列出蝦皮商城大樹藥局單盒1380元，以及momo三盒。沒有打開蝦皮內頁。",
+        "observedDate": "2026-12-11"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣（魚油原料頁面寫挪威VivoMega，黑種草油寫以色列TriNutra）",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "黑松生技H+官網",
+        "url": "https://health.heysong.com.tw/products/54829509",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "60顆"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15129323",
+        "price": 2419,
+        "currency": "TWD",
+        "packSize": "60顆×3盒，共180顆"
+      },
+      {
+        "platform": "樂天市場愛買",
+        "url": "https://www.rakuten.com.tw/shop/amart/product/930659/",
+        "price": 1010,
+        "currency": "TWD",
+        "packSize": "60顆"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "60顆",
+    "servings": 30,
+    "pricePerServing": 46,
+    "priceNote": "2026-12-11官網單盒1380元、劃線1580元。樂天愛買頁寫每日2顆、本包裝30份，1380/30=46。2025-05-08新聞稿的首購價1280元只到2025-05-31，不當現價。momo三盒2419元是組合價。樂天愛買單盒1010元、劃線1580元，是通路價。"
+  },
+  "formula": {
+    "fullIngredientList": "樂天愛買頁內容物：魚油（魚油、混合濃縮生育醇（抗氧化劑））、膠囊皮（明膠、甘油、純水）、黑種草油（黑種草油（含百里醌）、葵花油）、維生素E。每顆835毫克，60顆／盒。營養標示以每一份量2顆、本包裝30份：維生素E 13毫克α-TE、ω-脂肪酸1020毫克、EPA 576毫克、DHA 384毫克。黑種草油與百里醌的每份毫克，營養標示沒有寫。官網問答寫黑種草油含3%百里醌，原料名VivoMega rTG魚油、TriNutra黑種草油，Omega-3濃度85%以上。",
+    "keyIngredients": [
+      {
+        "name": "ω-脂肪酸（Omega-3）",
+        "brandedIngredient": "VivoMega rTG魚油",
+        "amountPerServing": "1020毫克／2顆"
+      },
+      {
+        "name": "EPA",
+        "brandedIngredient": "",
+        "amountPerServing": "576毫克／2顆"
+      },
+      {
+        "name": "DHA",
+        "brandedIngredient": "",
+        "amountPerServing": "384毫克／2顆"
+      },
+      {
+        "name": "維生素E",
+        "brandedIngredient": "",
+        "amountPerServing": "13毫克α-TE／2顆"
+      },
+      {
+        "name": "黑種草油（含百里醌）",
+        "brandedIngredient": "TriNutra",
+        "amountPerServing": "待確認。成分表有列，營養標示沒有毫克。官網寫黑種草油含3%百里醌。"
+      }
+    ],
+    "suggestedUsage": "樂天愛買頁：每日2顆，搭配溫開水於飯後食用，一日請勿超過4顆。官網問答另寫2到10歲可兩天1顆，這句是品牌建議，不是包裝上的每日份量。",
+    "allergensOrWarnings": "樂天愛買頁：本產品含魚油，生產線亦生產含有甲殼類、大豆、魚類之產品。體質特殊、嬰幼兒、孕婦、哺乳婦女、血小板凝集功能不佳及正在服用抗凝血劑藥物者，使用前請諮詢專業人士。含明膠，不是全素。"
+  },
+  "positioning": {
+    "targetAudience": "想補Omega-3、又在意魚腥味與打嗝的成人。新聞稿也提到學生與中高齡。",
+    "mainSellingPoints": [
+      "85% Omega-3的rTG魚油，每2顆EPA 576毫克、DHA 384毫克",
+      "加入含百里醌的黑種草油，主打打嗝帶草本香",
+      "小顆軟膠囊，品牌品評寫較好吞"
+    ],
+    "marketingAngle": "魚油不要只有濃度，還要吃完不會一口腥。"
+  },
+  "marketInsight": {
+    "analysis": "2025年5月8日品牌稿與5月13日食力都寫這是新上市，2026年12月官網仍賣1380元、momo三盒2419元，代表母親節首購價結束後還在架上。一日兩顆46元，以60粒高濃度魚油來看落在中價，樂天愛買單盒降到1010元。差異是rTG魚油再加黑種草油，溝通放在草本香，EPA與DHA毫克則寫在愛買的營養標示。機會是怕腥的人比較願意每天吃，風險是黑種草油毫克沒有進營養標示，以及調節生理機能、循環順暢的句子。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網問答說Omega-3有助促進新陳代謝、調節生理機能，EPA幫助維持日常循環順暢，DHA有助健康維持和邏輯清晰。",
+      "品牌稿說魚油加黑種草油調節生理機能的效力優於單獨補充，並說打嗝帶草本香。",
+      "品牌稿引營養師張彤芬，說這款適合忙碌時補Omega-3。"
+    ],
+    "certifications": [
+      "品牌稿寫原料通過FOS海洋之友、GOED、MarinTrust",
+      "momo標題寫A.A.三星潔淨，商品頁內文這次沒有展開證書"
+    ],
+    "claimRiskNote": "循環順暢、邏輯清晰、調節生理機能若寫成治療循環或認知疾病，有療效宣稱風險。魚油加黑種草油優於單方的句子來自品牌轉述的研究，不是這次看到的試驗報告。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15129323",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "樂天市場愛買",
+        "url": "https://www.rakuten.com.tw/shop/amart/product/930659/",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "品牌2025-09-05品評文寫21位24到64歲品評員，這款在吞嚥容易度、咬破後的腥味、打嗝氣味拿較高分。這是品牌測試，不是通路星等。"
+    ],
+    "commonComplaints": [
+      "momo與樂天頁這次沒有展開負評，具體抱怨待確認。"
+    ],
+    "observedDate": "2026-12-11"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15129323"
+    },
+    "discussionVolume": {
+      "summary": "通路評價則數待確認。品牌品評文寫21位受測者。社群貼文則數待確認。",
+      "source": "momo商品頁與黑松品評文"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-11"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "張彤芬（新聞稿稱健康管理營養師）",
+        "platform": "品牌新聞稿",
+        "url": "https://www.heysong.com.tw/20250508news/"
+      }
+    ],
+    "promotions": [
+      "2025-05-08至05-31首購價1280元。5月13日前全館滿2500折100、滿5000折520。",
+      "2026-12-11官網1380元、樂天愛買1010元、momo三盒2419元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌稿主視覺是rTG魚油加黑種草油、無腥草本香。",
+        "url": "https://www.heysong.com.tw/20250508news/"
+      }
+    ],
+    "keyMessaging": "85%挪威魚油加黑種草，打嗝是草本香。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "黑松黑種草魚油軟膠囊",
+        "brand": "黑松生技H+",
+        "keyIngredients": "每2顆Omega-3 1020毫克、EPA 576毫克、DHA 384毫克、維生素E 13毫克。黑種草油毫克待確認。",
+        "formFactor": "軟膠囊",
+        "price": "TWD 1380／60顆",
+        "pricePerServing": "TWD 46（每日2顆）",
+        "url": "https://health.heysong.com.tw/products/54829509",
+        "isThisProduct": true
+      },
+      {
+        "name": "初抗抗挪威頂級魚油",
+        "brand": "恩基生醫",
+        "keyIngredients": "商品頁只寫魚油、混合濃縮生育醇。EPA、DHA毫克待確認。系列新聞寫85%挪威魚油。",
+        "formFactor": "軟膠囊",
+        "price": "官網TWD 1080／60粒，劃線1100",
+        "pricePerServing": "待確認。頁面寫每日2次、每次1到2粒，份數沒有定死。",
+        "url": "https://www.enkibio.com/products/omega3",
+        "isThisProduct": false
+      },
+      {
+        "name": "80%高濃度DHA藻油",
+        "brand": "倍鮮",
+        "keyIngredients": "躍獅頁：藻油（DHA 80%藻油、混合生育醇），500毫克／粒（含軟膠囊200毫克）。每粒DHA毫克沒有另寫。",
+        "formFactor": "軟膠囊",
+        "price": "躍獅TWD 1680／60粒",
+        "pricePerServing": "待確認。頁面寫每日1到2粒。",
+        "url": "https://www.yesnet.com.tw/products/doubled%E5%80%8D%E9%AE%AE-80dha%E9%AB%98%E6%BF%83%E5%BA%A6%E8%97%BB%E6%B2%B9-60%E7%B2%92%E7%9B%92",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "軟膠囊",
+    "packSize": "60顆，每顆835毫克",
+    "servings": "30份，每日2顆",
+    "flavours": [
+      "無調味。品牌說咬破與打嗝有類似奧勒岡的草本香。"
+    ],
+    "variants": [
+      "單盒60顆",
+      "momo 3盒180顆"
+    ],
+    "packagingNotes": "盒裝軟膠囊。品牌品評文寫小顆、表面滑順。鋁箔或瓶裝這次沒有寫明，待確認。",
+    "userExperience": "品牌2025-09-05的21人品評寫較好吞、咬破與打嗝較無腥味。通路買家原文待確認。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "黑種草油與百里醌沒有每份毫克。同路線若要比較，應把黑種草油毫克和百里醌寫進營養標示，和EPA 576毫克、DHA 384毫克放在一起。",
+      "官網一日46元、愛買一日約33.7元。可做30粒入門盒，讓一日成本靠近30元，保留rTG與草本香。",
+      "小顆軟膠囊已是賣點。若改咀嚼或果凍，要先處理魚油氧化味，這次沒有看到黑松以外的咀嚼魚油標示可對。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn1-next.cybassets.com/media/W1siZiIsIjE0NTE0L3Byb2R1Y3RzLzU0ODI5NTA5LzE3NDcyMTAzODBfNDUxOWVlNTM4ZmY0ZTg0MmQ4NTUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=42b5b651f3ccc215",
+      "localPath": "",
+      "caption": "黑松生技H+官網商品主圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "高濃度魚油「黑松黑種草魚油」新上市",
+      "url": "https://www.heysong.com.tw/20250508news/",
+      "publisher": "黑松",
+      "channel": "brand_pr",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2025-05-08新上市、rTG與黑種草油、首購價1280元至5月31日。"
+    },
+    {
+      "title": "高濃度rTG魚油＋黑種草草本香",
+      "url": "https://www.foodnext.net/life/recipes/dessert/paper/6971082932",
+      "publisher": "食力",
+      "channel": "launch_news",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2025-05-13交叉核對同一個5月上市，並寫業績數字。文末註明內容由黑松生技提供。"
+    },
+    {
+      "title": "黑松黑種草魚油軟膠囊60顆，愛買",
+      "url": "https://www.rakuten.com.tw/shop/amart/product/930659/",
+      "publisher": "樂天市場愛買",
+      "channel": "ecommerce",
+      "accessed": "2026-12-11",
+      "whatItContributes": "完整成分、營養標示、每日2顆、1010元、過敏原與廠商地址。"
+    },
+    {
+      "title": "黑種草魚油軟膠囊商品頁",
+      "url": "https://health.heysong.com.tw/products/54829509",
+      "publisher": "黑松生技H+",
+      "channel": "brand_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "現價1380元、劃線1580元、每日2顆1020毫克Omega-3、原料問答。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-11",
+    "notes": "從黑松2025-05-08新聞稿看到新品，食力2025-05-13與MoneyDJ同日稿都寫今年推出。成分與30份營養標示改讀樂天愛買頁，價格再用官網1380元與momo三盒2419元對過。沒有找到2025年5月以前的同名商品。IG、FB、X、Threads、抖音、露天沒有打開可核對的上市貼文。蝦皮只在FindPrice看到大樹藥局1380元，沒有進內頁。"
+  }
+}

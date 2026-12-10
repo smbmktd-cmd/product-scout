@@ -1,0 +1,280 @@
+{
+  "id": "enki-gaba-magnesium",
+  "example": false,
+  "names": {
+    "productZh": "初抗抗GABA鎂益夜",
+    "productEn": "Choukang GABA Magensium",
+    "brand": "恩基生醫",
+    "formFactor": "capsule",
+    "variant": "60粒／盒"
+  },
+  "vendor": {
+    "brandOwner": "恩基生醫股份有限公司",
+    "manufacturer": "未知",
+    "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-09",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+      "https://newsday.tw/news/596837"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年9月初抗抗系列把GABA、甘胺酸鎂和芝麻素放進同一盒，11月已有開箱文。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "https://kikifunlife.com/enkibio/",
+        "signal": "Kiki 2026-11-05開箱，寫60顆、每日2顆、膠囊好吞、沒有藥味。",
+        "observedDate": "2026-12-11"
+      },
+      {
+        "platform": "google",
+        "url": "https://newsday.tw/news/596837",
+        "signal": "好視新聞2026-10-20列出系列四款，其中一款是鎂益夜GABA。",
+        "observedDate": "2026-12-11"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "恩基生醫官網",
+        "url": "https://www.enkibio.com/products/magensium",
+        "price": 1080,
+        "currency": "TWD",
+        "packSize": "60粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1080,
+    "currency": "TWD",
+    "packSize": "60粒",
+    "servings": 30,
+    "pricePerServing": 36,
+    "priceNote": "2026-12-11官網顯示1080元、劃線1100元。每日2粒、60粒為30份，1080/30=36。兩盒組頁寫2160元，不是單盒現價。蝦皮、momo、全聯這次沒有對到同款單盒。"
+  },
+  "formula": {
+    "fullIngredientList": "官網商品頁：甘胺酸鎂、NextIgY蛋黃粉（含IgY免疫球蛋白）、麩胺酸鈉發酵物（含γ-胺基丁酸（GABA））〔氧化澱粉、麩胺酸鈉發酵物〕、菊苣纖維、硬脂酸鎂、二氧化矽、SynbÆctive KeepCalm紓壓複合益生菌〔玉米澱粉、羅伊氏乳酸桿菌Lactobacillus reuteri、短雙歧乳桿菌Bifidobacterium breve〕、海藻鈣Aquamin F、碳酸鈣、阿拉伯膠、芝麻萃取物（含芝麻素）〔芝麻萃取物、麥芽糊精〕、維生素B6、維生素B12〔麥芽糊精、檸檬酸鈉、檸檬酸、維生素B12〕。膠囊：明膠、硫酸月桂酯鈉、二氧化鈦、純水、甘油。各成分毫克數頁面寫詳閱商品包裝說明，這次沒有讀到數字。Kiki開箱另寫核心是PharmaGABA，商品頁的發酵物名稱沒有寫PharmaGABA。",
+    "keyIngredients": [
+      {
+        "name": "γ-胺基丁酸（GABA）",
+        "brandedIngredient": "商品頁寫麩胺酸鈉發酵物；開箱文寫PharmaGABA",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "甘胺酸鎂",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "芝麻萃取物（含芝麻素）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "海藻鈣",
+        "brandedIngredient": "Aquamin F",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "NextIgY蛋黃粉",
+        "brandedIngredient": "Next IgY",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "紓壓複合益生菌",
+        "brandedIngredient": "SynbÆctive KeepCalm",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日1次、1次2粒，晚餐飯後或睡前搭配開水，一日勿超過2粒。美周報2026-11-06另寫建議12歲以上，孕婦不建議，與藥物間隔至少2小時。這句出現在心得文，不是商品頁原文。",
+    "allergensOrWarnings": "商品頁：含蛋、芝麻及其製品。應避免同時飲酒或服用降血壓、鎮靜及癲癇等藥物。孕婦、授乳者、嬰幼兒須諮詢醫師。膠囊含明膠與二氧化鈦。"
+  },
+  "positioning": {
+    "targetAudience": "睡前難放鬆的上班族。開箱文也寫給作息不固定的人。",
+    "mainSellingPoints": [
+      "GABA、甘胺酸鎂、芝麻素、海藻鈣放在同一盒",
+      "加上Next IgY蛋黃粉與KeepCalm益生菌",
+      "每日2粒，60粒約一個月"
+    ],
+    "marketingAngle": "睡前不要分瓶補鎂和GABA，一盒收進夜間配方。"
+  },
+  "marketInsight": {
+    "analysis": "2026年9月和益生菌、葉黃素、魚油同一波推出，11月5日已有開箱寫睡前兩粒。官網1080元、一天約36元，和寶齡鎂舒眠官網1299元、一天約43元接近，這盒多了芝麻素與蛋黃粉。差異是夜間複方加吸收故事，GABA、鎂、芝麻素的毫克卻寫詳閱包裝。機會是不想分瓶買的人，風險是幫助入睡和五百篇試驗的句子，以及製造地址是復興路20樓的公司樓層，沒有工廠名。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "商品頁說安穩熟睡、幫助入眠、調整體質。",
+      "系列稿說有助增進神經系統健康、夜夜好入睡。",
+      "開箱文說躺下後思緒比較少、隔天較有精神。這是個人體感。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "幫助入睡、安穩熟睡若寫成治療失眠，有療效宣稱風險。五百篇試驗是品牌對原料的說法，這次沒有對到這盒的人體報告。美周報已寫本篇不是醫療、不能取代藥物。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "Kiki開箱",
+        "url": "https://kikifunlife.com/enkibio/",
+        "rating": "待確認",
+        "ratingCount": "1篇心得"
+      },
+      {
+        "platform": "美周報",
+        "url": "https://news.ibeautyreport.com/blog/MiniDaily/posts/1189-cnygaba",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "Kiki 2026-11-05寫膠囊大小適中、好吞、沒有藥味，睡前緊繃感比較少。"
+    ],
+    "commonComplaints": [
+      "沒有看到集中負評，具體抱怨待確認。"
+    ],
+    "observedDate": "2026-12-11"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "恩基生醫官網",
+      "url": "https://www.enkibio.com/products/magensium"
+    },
+    "discussionVolume": {
+      "summary": "看到Kiki 2026-11-05與美周報2026-11-06兩篇心得。蝦皮、momo則數待確認。",
+      "source": "開箱文與美周報"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-11"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "Kiki",
+        "platform": "個人部落格",
+        "url": "https://kikifunlife.com/enkibio/"
+      }
+    ],
+    "promotions": [
+      "單盒1080元、劃線1100元。兩盒組頁2160元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "Kiki文寫外盒是夜空深紫色，睡前兩顆搭配暖光。",
+        "url": "https://kikifunlife.com/enkibio/"
+      }
+    ],
+    "keyMessaging": "鎂益夜都好眠，每天兩顆。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "初抗抗GABA鎂益夜",
+        "brand": "恩基生醫",
+        "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、Aquamin F、Next IgY、KeepCalm益生菌。每份毫克待確認。",
+        "formFactor": "膠囊",
+        "price": "TWD 1080／60粒",
+        "pricePerServing": "TWD 36（每日2粒）",
+        "url": "https://www.enkibio.com/products/magensium",
+        "isThisProduct": true
+      },
+      {
+        "name": "鎂舒眠EX PREMIUM",
+        "brand": "寶齡富錦",
+        "keyIngredients": "甘胺酸鎂、含GABA的麩胺酸發酵物。每2顆鎂71毫克。GABA毫克待確認。賣點寫甘胺酸鎂500毫克。",
+        "formFactor": "植物膠囊",
+        "price": "官網TWD 1299／60粒，劃線1680",
+        "pricePerServing": "1299/30約TWD 43.3（每日2粒）",
+        "url": "https://www.pbfbio.com.tw/products/%E5%AF%B6%E9%BD%A1%E5%AF%8C%E9%8C%A6%E9%8E%82%E8%88%92%E7%9C%A0ex-premium-%E9%AB%98%E6%95%88%E8%9E%AF%E5%90%88%E9%8E%8260%E7%B2%92%E5%85%A5",
+        "isThisProduct": false
+      },
+      {
+        "name": "益生菌好眠專用",
+        "brand": "威德",
+        "keyIngredients": "商品頁寫每日2粒可達：ProGA28 450毫克（含GABA 90毫克）、Sensoril南非醉茄250毫克、色胺酸70毫克、芝麻萃取物10毫克。另有氧化鎂，元素鎂毫克待確認。",
+        "formFactor": "膜衣錠",
+        "price": "官網優惠TWD 1480／60粒，劃線1990",
+        "pricePerServing": "若每日2粒，1480/30約TWD 49.33。頁面允許1到2粒。",
+        "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics-sleep-support",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "膠囊",
+    "packSize": "60粒／盒",
+    "servings": "30份，每日2粒",
+    "flavours": [],
+    "variants": [
+      "單盒60粒",
+      "兩盒組"
+    ],
+    "packagingNotes": "Kiki寫外盒是夜空深紫色。瓶或鋁箔、膠囊顏色，商品頁沒有寫，待確認。保存期限720天。",
+    "userExperience": "Kiki 2026-11-05寫好吞、沒有藥味。其他人口感待確認。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "GABA、甘胺酸鎂、芝麻素的毫克都在包裝圖，文字頁寫詳閱。開發頁應直接印每日2粒的毫克，否則無法和寶齡的鎂71毫克或威德的GABA 90毫克比。",
+      "一天36元和寶齡接近。差異可放在蛋黃粉與益生菌是否要留，不要再把GABA數字堆高。",
+      "幫助入睡的句子要改成營養補充語氣。製造地址目前是公司樓層，進開發前先確認實際工廠。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://kikifunlife.com/wp-content/uploads/2026/10/enkibio.png",
+      "localPath": "",
+      "caption": "Kiki 2026-11-05開箱文的頁面圖。",
+      "source": "social",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "恩基生醫高吸收NextIgY益生菌",
+      "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+      "publisher": "恩基生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "頁面日期2026-09-30，寫2026年9月推出系列，並點名初抗抗GABA鎂益夜。文首說摘要轉載自經濟日報。"
+    },
+    {
+      "title": "初抗抗系列重磅上市",
+      "url": "https://newsday.tw/news/596837",
+      "publisher": "好視新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-10-20交叉核對2026年9月上市，並列出鎂益夜GABA的成分方向。"
+    },
+    {
+      "title": "初抗抗GABA商品頁",
+      "url": "https://www.enkibio.com/products/magensium",
+      "publisher": "恩基生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "成分全文、1080元、每日2粒、過敏原。毫克數寫詳閱包裝。"
+    },
+    {
+      "title": "初抗抗GABA開箱",
+      "url": "https://kikifunlife.com/enkibio/",
+      "publisher": "Kiki",
+      "channel": "influencer",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-11-05使用感受、60粒、膠囊口感。沒有寫上市日。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-11",
+    "notes": "先從Kiki 2026-11-05開箱看到品名，再對上官網2026-09-30文章與好視新聞2026-10-20，兩則都寫2026年9月推出系列，沒有寫到幾號，所以上市日只到月份。商品頁英文拼成Magensium。製造地址是復興路186號20樓，和同品牌益生菌一樣不像工廠，製造廠填未知。官網商品圖這次被網站擋住，圖用開箱文。蝦皮、momo、IG單則貼文沒有對到。"
+  }
+}
