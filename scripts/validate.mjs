@@ -604,22 +604,60 @@ function checkSearchModel() {
   assertSearch(olderText.length === 1 && olderText[0].id === "shared-berry" && olderText[0].date === "2026-10-02", "只有舊日內文命中時，應打開舊的那天");
   const fullwidth = SearchModel.search(index, "ＧＡＢＡ");
   assertSearch(fullwidth.some((hit) => hit.id === "pharmagaba-capsule"), "全形英數應與半形對上");
-
-  const catalog = buildCatalog(loadRaw(root));
-  assertSearch(catalog.products.length === 10 && catalog.days.length === 2, "正式目錄應有 10 筆產品與 2 天日報");
-  assertSearch(catalog.days[0].date === "2026-12-10" && catalog.days[0].example === false, "較新的日報應是 2026-12-10 且不是練習日");
-  assertSearch(catalog.days[0].picks.length === 5, "2026-12-10 應有 5 筆");
-  const previousDay = catalog.days.find((day) => day.date === "2026-12-09");
-  assertSearch(previousDay && previousDay.example === false && previousDay.picks.length === 5, "2026-12-09 應仍是 5 筆正式日報");
-  const live = SearchModel.buildIndex(catalog.days);
-  assertSearch(SearchModel.search(live, "極光莓").length === 0, "已刪除的練習產品不應被搜到");
-  assertSearch(SearchModel.search(live, "芝麻素").some((hit) => hit.id === "klim-sesamin-ex" && hit.date === "2026-12-09"), "2026-12-09 的品名要能被搜到");
-  assertSearch(SearchModel.search(live, "明金清").some((hit) => hit.id === "startbio-mingjinqing" && hit.date === "2026-12-10"), "2026-12-10 的品名要能被搜到");
   const hidden = productFixture("hidden-note", { productZh: "乾淨品名" });
   hidden.tfda = { evidenceNotes: "不該被搜到的紫蘇醛查核" };
   hidden.literature = { note: "不該被搜到的文獻句子" };
   assertSearch(SearchModel.search(SearchModel.buildIndex([{ date: "2026-01-01", picks: [hidden] }]), "紫蘇醛").length === 0, "已移除欄位不應進搜尋");
-  assertSearch(live.length === catalog.days.reduce((sum, day) => sum + day.picks.length, 0), "搜尋索引應涵蓋每一天的名單");
+
+  checkLiveCatalog();
+}
+
+function checkLiveCatalog() {
+  const catalog = buildCatalog(loadRaw(root));
+  const days = catalog.days;
+  for (let i = 1; i < days.length; i += 1) {
+    assertSearch(days[i - 1].date > days[i].date, "日報應由新到舊排列，且日期不重複");
+  }
+  const productIds = new Set(catalog.products.map((product) => product.id));
+  const referenced = new Set();
+  let pickCount = 0;
+  for (const day of days) {
+    const picks = Array.isArray(day.picks) ? day.picks : [];
+    if (day.example === false) {
+      assertSearch(picks.length === 5, day.date + " 正式日報應剛好 5 筆");
+    }
+    for (const pick of picks) {
+      pickCount += 1;
+      const id = pick && pick.id;
+      assertSearch(Boolean(id) && productIds.has(id), day.date + " 引用了不存在的產品 " + (id || ""));
+      if (id) referenced.add(id);
+    }
+  }
+  assertSearch(
+    catalog.products.length === referenced.size && catalog.products.every((product) => referenced.has(product.id)),
+    "產品數應等於日報引用的不重複產品數"
+  );
+  const live = SearchModel.buildIndex(days);
+  assertSearch(live.length === pickCount, "搜尋索引應涵蓋每一天的每一筆");
+  for (const day of days) {
+    for (const pick of day.picks || []) {
+      assertSearch(
+        live.some((entry) => entry.id === pick.id && entry.date === day.date),
+        "搜尋索引應含 " + day.date + " 的 " + (pick && pick.id)
+      );
+    }
+  }
+  assertSearch(SearchModel.search(live, "極光莓").length === 0, "已刪除的練習產品不應被搜到");
+  for (const day of days) {
+    for (const pick of day.picks || []) {
+      const name = pick && pick.names && pick.names.productZh;
+      assertSearch(typeof name === "string" && name.trim() !== "", (pick && pick.id) + " 要有可搜尋的品名");
+      if (typeof name !== "string" || !name.trim()) continue;
+      const hit = SearchModel.search(live, name).find((item) => item.id === pick.id);
+      const onThisDay = Boolean(hit && hit.dates && hit.dates.includes(day.date));
+      assertSearch(onThisDay && hit.date >= day.date, day.date + " 的「" + name + "」要能被搜到，並開到當天或更新的日報");
+    }
+  }
 }
 
 function validReal(id = "sample-glow") {
