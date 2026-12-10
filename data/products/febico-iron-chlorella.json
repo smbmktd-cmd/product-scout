@@ -1,0 +1,273 @@
+{
+  "id": "febico-iron-chlorella",
+  "example": false,
+  "names": {
+    "productZh": "鐵粉綠藻錠",
+    "productEn": "無英文品名。官網標題用 +Fe 與小球藻，沒有獨立英文品名。",
+    "brand": "遠東生技",
+    "formFactor": "tablet",
+    "variant": "500毫克，150錠"
+  },
+  "vendor": {
+    "brandOwner": "遠東生物科技股份有限公司",
+    "manufacturer": "遠東生物科技股份有限公司（全聯頁列為製造廠商或國內負責廠商，地址是台北市南港區園區街3號13樓；實際培育廠區名稱沒有另列）",
+    "taiwanImporterOrDistributor": "遠東生物科技股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-04-22",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://shop.febico.com.tw/blogs/article_news/260422",
+      "https://www.cna.com.tw/postwrite/chi/431535"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "遠東特級綠藻是長銷品，公司1990年成立，第一代精確上市日這次沒有查到。鐵粉綠藻這列的公開推出日是2026-04-22。"
+  },
+  "trend": {
+    "whyTrending": "2026年4月遠東把含鐵綠藻錠和鋅級藍藻一起推，吳淡如代言，官網與全聯都有貨。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.cna.com.tw/postwrite/chi/431535",
+        "signal": "中央社訊息平台2026-04-23報導鐵粉綠藻錠與鋅級藍藻錠一起推出。",
+        "observedDate": "2026-12-11"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1014841",
+        "signal": "全聯全電商120錠售價704元。星等這次沒有讀到。",
+        "observedDate": "2026-12-11"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "遠東生技官網",
+        "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg",
+        "price": 1050,
+        "currency": "TWD",
+        "packSize": "500毫克×150錠"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1014841",
+        "price": 704,
+        "currency": "TWD",
+        "packSize": "120錠"
+      }
+    ]
+  },
+  "price": {
+    "price": 1050,
+    "currency": "TWD",
+    "packSize": "150錠",
+    "servings": 25,
+    "pricePerServing": 42,
+    "priceNote": "2026-12-11官網150錠1050元、劃線1320元。食用方式每日6錠，150/6=25份，1050/25=42。全聯120錠704元是另一規格。30錠加價購頁曾看到300元，不當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "官網規格：特級綠藻粉（含鐵）、BPO水解綠藻蛋白（含綠藻胜肽）。賦型劑：二氧化矽、脂肪酸蔗糖酯。容量75公克（0.5公克／錠×150錠）。鐵、鎂、維生素B12的每份毫克，文字標示沒有寫。全聯120錠頁的成分句相同。",
+    "keyIngredients": [
+      {
+        "name": "特級綠藻粉（含鐵）",
+        "brandedIngredient": "",
+        "amountPerServing": "錠重500毫克。鐵的毫克待確認。"
+      },
+      {
+        "name": "BPO水解綠藻蛋白（含綠藻胜肽）",
+        "brandedIngredient": "BPO",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日6錠，可分次，餐前食用較佳。兒童酌量減半。官網沒有寫每日上限。",
+    "allergensOrWarnings": "頁面寫微藻為天然原料，顏色與味道可能因批次不同。過敏原名單這次沒有看到，待確認。"
+  },
+  "positioning": {
+    "targetAudience": "想用食物型微藻補充鐵、鎂的人。新聞稿提到氣色與外食族，沒有限定性別。",
+    "mainSellingPoints": [
+      "綠藻粉標成含鐵，並加BPO水解綠藻蛋白",
+      "每日6錠，吳淡如代言",
+      "和特級綠藻分成不同商品列"
+    ],
+    "marketingAngle": "用綠藻錠補鐵，不要先想到藥品鐵劑。"
+  },
+  "marketInsight": {
+    "analysis": "2026年4月22日品牌稿與隔日中央社都把鐵粉綠藻和鋅級藍藻一起稱作升級新品，吳淡如代言。150錠1050元、一天6錠是42元，全聯120錠704元，屬於日常錠劑價。成分是含鐵綠藻粉加BPO水解綠藻蛋白，鐵的毫克沒有出現在這次讀到的文字。官網品牌頁仍把特級綠藻和鐵粉綠藻分成兩列。機會是用微藻講鐵與鎂，風險是新聞裡的促進新陳代謝、調整體質若被寫成補血，以及鐵含量沒標會讓專業比較直接略過。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網說微藻鐵養顏美容好氣色、微藻鎂調節生理機能、膳食纖維使排便順暢。",
+      "中央社稿說鐵粉綠藻強調微藻來源鐵、鎂、B12及膳食纖維，主打促進新陳代謝與調整體質。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "促進新陳代謝、調整體質、養顏若寫成治療貧血或補血，有療效宣稱風險。B12與鐵的毫克這次沒有在文字標示看到。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1014841",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "遠東生技官網",
+        "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有展開買家留言。"
+    ],
+    "commonComplaints": [
+      "待確認。每日6錠是否被嫌多，沒有看到留言。"
+    ],
+    "observedDate": "2026-12-11"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯全電商",
+      "url": "https://pxbox.es.pxmart.com.tw/product/1014841"
+    },
+    "discussionVolume": {
+      "summary": "4月新聞與5月營養師轉載有提到早藍晚綠。商品評價則數待確認。",
+      "source": "中央社訊息平台與遠東生技部落格"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-11"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "吳淡如",
+        "platform": "代言，見中央社訊息平台",
+        "url": "https://www.cna.com.tw/postwrite/chi/431535"
+      },
+      {
+        "name": "郁菁營養師",
+        "platform": "品牌轉載粉絲專頁",
+        "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+      }
+    ],
+    "promotions": [
+      "官網150錠1050元、劃線1320元。",
+      "商品頁有2入贈30錠的組合，組合價以頁面為準，這次沒有當成單瓶現價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "吳淡如與鋅級、鐵粉兩瓶同框，主標全營養補給。",
+        "url": "https://shop.febico.com.tw/blogs/article_news/260422"
+      }
+    ],
+    "keyMessaging": "微藻鐵，每日6錠。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "鐵粉綠藻錠",
+        "brand": "遠東生技",
+        "keyIngredients": "特級綠藻粉（含鐵）、BPO水解綠藻蛋白。每錠500毫克。鐵毫克待確認。",
+        "formFactor": "錠劑",
+        "price": "TWD 1050／150錠",
+        "pricePerServing": "TWD 42（每日6錠）",
+        "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg",
+        "isThisProduct": true
+      },
+      {
+        "name": "鋅級藍藻錠",
+        "brand": "遠東生技",
+        "keyIngredients": "特級藍藻粉（含鋅、鉻、硒）、APO微米化藍藻蛋白。賣點寫鋅15毫克。硒、鉻毫克待確認。",
+        "formFactor": "錠劑",
+        "price": "TWD 1310／150錠",
+        "pricePerServing": "TWD 52.4（每日6錠）",
+        "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg",
+        "isThisProduct": false
+      },
+      {
+        "name": "黑棗補鐵精華飲",
+        "brand": "大研生醫",
+        "keyIngredients": "杏一活動頁只寫品名。鐵毫克與完整成分待確認。",
+        "formFactor": "飲品",
+        "price": "杏一3盒組TWD 1990，劃線3960。單盒價待確認。",
+        "pricePerServing": "待確認",
+        "url": "https://www.medfirst.com.tw/v2/official/SalePageCategory/591782",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "錠劑",
+    "packSize": "500毫克×150錠，75公克",
+    "servings": "25份，每日6錠",
+    "flavours": [],
+    "variants": [
+      "150錠",
+      "120錠（全聯）",
+      "30錠加價購"
+    ],
+    "packagingNotes": "瓶裝錠劑。開瓶後拴緊，置陰涼乾燥處。保存期限三年。",
+    "userExperience": "待確認。沒有讀到口味、藻腥味或錠劑大小的評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "鐵的毫克要標在每6錠。沒有數字時，含鐵綠藻粉和特級綠藻的差別只剩BPO這一行。",
+      "一天6錠顆數多。若做每日2錠，必須先有濃縮後的鐵毫克，不能只縮小瓶。",
+      "42元一天是低價錠。主標放微藻食物，不要把新聞裡的調整體質改成補血。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjkyMzIvcHJvZHVjdHMvNjY5MTM4ODcvMTc5NjAxMTY3NF83YWRiOWUyMzQ1Y2E1YTBkNzM5NC5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=290826c899af6b70",
+      "localPath": "",
+      "caption": "遠東生技官網鐵粉綠藻錠150錠商品主圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "吳淡如代言，遠東生技推微藻全營養新品",
+      "url": "https://shop.febico.com.tw/blogs/article_news/260422",
+      "publisher": "遠東生技",
+      "channel": "brand_pr",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-04-22宣布推出鐵粉綠藻錠與鋅級藍藻錠，並寫吳淡如代言。"
+    },
+    {
+      "title": "吳淡如代言，遠東生技推微藻營養新品",
+      "url": "https://www.cna.com.tw/postwrite/chi/431535",
+      "publisher": "中央社訊息平台",
+      "channel": "launch_news",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-04-23交叉核對同一波推出，並寫鐵、鎂、B12與膳食纖維的方向。"
+    },
+    {
+      "title": "鐵粉綠藻錠500毫克150錠",
+      "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg",
+      "publisher": "遠東生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "成分全文、1050元、每日6錠、150錠。"
+    },
+    {
+      "title": "鐵粉綠藻錠120錠",
+      "url": "https://pxbox.es.pxmart.com.tw/product/1014841",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-11",
+      "whatItContributes": "120錠704元，成分句與產地台灣，負責廠商為遠東生物科技。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-11",
+    "notes": "從中央社2026-04-23訊息追到品牌2026-04-22稿，兩則都把鐵粉綠藻寫成這次推出的升級新品。成分與1050元讀官網，120錠704元讀全聯。品牌頁仍另列特級綠藻，所以這支標成改版新規格，原長銷品的第一代日期沒有查到。沒有找到2026年4月以前的鐵粉綠藻商品頁。IG、蝦皮內頁、露天沒有對到上市貼文。鐵毫克只在賣點寫微藻鐵，沒有數字。"
+  }
+}

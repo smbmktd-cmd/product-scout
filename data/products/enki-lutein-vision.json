@@ -1,0 +1,259 @@
+{
+  "id": "enki-lutein-vision",
+  "example": false,
+  "names": {
+    "productZh": "初抗抗葉黃素視葉瞬",
+    "productEn": "Choukang Lutein",
+    "brand": "恩基生醫",
+    "formFactor": "capsule",
+    "variant": "60粒／盒"
+  },
+  "vendor": {
+    "brandOwner": "恩基生醫股份有限公司",
+    "manufacturer": "未知",
+    "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-09",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+      "https://newsday.tw/news/596837"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年9月初抗抗把葉黃素、玉米黃素、蝦紅素做成視葉瞬，官網現在賣780元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://newsday.tw/news/596837",
+        "signal": "好視新聞2026-10-20把視葉瞬列為系列四款之一，寫給長時間看螢幕的人。",
+        "observedDate": "2026-12-11"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.enkibio.com/products/lutein",
+        "signal": "官網商品頁標題寫適葉瞬，售價780元、劃線800元。和新聞的視葉瞬是同一頁。",
+        "observedDate": "2026-12-11"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "恩基生醫官網",
+        "url": "https://www.enkibio.com/products/lutein",
+        "price": 780,
+        "currency": "TWD",
+        "packSize": "60粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 780,
+    "currency": "TWD",
+    "packSize": "60粒",
+    "servings": 30,
+    "pricePerServing": 26,
+    "priceNote": "2026-12-11官網780元、劃線800元。每日2粒、60粒為30份，780/30=26。蝦皮與momo沒有對到同款單盒。"
+  },
+  "formula": {
+    "fullIngredientList": "官網商品頁：NextIgY蛋黃粉（含IgY免疫球蛋白）、山桑子萃取物（含花青素）〔山桑子萃取、麥芽糊精〕、菊苣纖維、碳酸鈣、硬脂酸鎂、玉米澱粉、阿拉伯膠、智利酒果萃取物、L-抗壞血酸（維生素C）、二氧化矽、金盞花萃取物（含葉黃素）〔麥芽糊精、金盞花萃取〕、維生素E〔維生素E、麥芽糊精、辛烯基丁二酸鈉澱粉、二氧化矽〕、紅藻萃取物（含蝦紅素）〔雨生紅球藻、麥芽糊精、卵磷脂、二氧化矽、抗壞血酸棕櫚酸酯（抗氧化劑）、迷迭香萃取物（抗氧化劑）、混合濃縮生育醇（抗氧化劑）〕、金盞花萃取物（含玉米黃素）〔麥芽寡糖、阿拉伯膠、金盞花萃取物（含玉米黃素）、維生素E（抗氧化劑）、二氧化矽、L-抗壞血酸棕櫚酸酯（抗氧化劑）〕、維生素A醋酸鹽〔明膠、玉米澱粉、維生素A醋酸鹽、蔗糖、二丁基羥基甲苯（抗氧化劑）〕。膠囊：明膠、純水、二氧化鈦、硫酸月桂酯鈉、甘油、食用黃色四號、食用紅色六號。葉黃素、玉米黃素、蝦紅素的毫克，頁面寫詳閱營養標示，這次沒有讀到數字。系列稿說葉黃素與玉米黃素10：2，商品頁沒有重寫這個比例。",
+    "keyIngredients": [
+      {
+        "name": "金盞花萃取物（含葉黃素）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "金盞花萃取物（含玉米黃素）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "紅藻萃取物（含蝦紅素）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "山桑子萃取物（含花青素）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "智利酒果萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "NextIgY蛋黃粉",
+        "brandedIngredient": "Next IgY",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日1次、1次2粒，早上飯後搭配開水。一日勿超過2粒。",
+    "allergensOrWarnings": "商品頁：含蛋、大豆及其製品。膠囊含明膠、二氧化鈦、食用黃色四號、食用紅色六號。維生素A醋酸鹽載體也寫有明膠。"
+  },
+  "positioning": {
+    "targetAudience": "長時間看電腦與手機的上班族。",
+    "mainSellingPoints": [
+      "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果放在同一盒",
+      "加入Next IgY蛋黃粉",
+      "每日2粒，60粒約一個月，官網780元"
+    ],
+    "marketingAngle": "3C族的葉黃素要連蝦紅素和花青素一起補。"
+  },
+  "marketInsight": {
+    "analysis": "2026年9月系列稿把葉黃素獨立成視葉瞬，官網現在780元、一天兩粒約26元。大研視易適優惠1320元30粒、一天一粒約44元，悠活原力1180元30粒、一天一粒約39元，這盒單日較低，但葉黃素毫克沒有寫在文字頁。配方一次放進葉黃素、玉米黃素、蝦紅素、山桑子與智利酒果，膠囊含蛋與色素。機會是要葉黃素複方、又想壓低單日成本的人，風險是新聞的10：2比例沒有出現在商品頁，廣告若直接寫黃金比例，毫克對不上。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "商品頁說聚焦、守護3C族與上班族水潤舒適。",
+      "系列稿說以葉黃素與玉米黃素10：2為基礎，再加山桑子、蝦紅素與智利酒果。",
+      "商品頁說超過500篇功效臨床試驗。這是品牌對原料的說法。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "聚焦、水潤舒適若寫成改善視力或治療眼疾，有療效宣稱風險。10：2只出現在系列稿，商品頁沒有毫克，不能當成這盒已標示的比例。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "恩基生醫官網",
+        "url": "https://www.enkibio.com/products/lutein",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到視葉瞬的買家留言。"
+    ],
+    "commonComplaints": [
+      "待確認。"
+    ],
+    "observedDate": "2026-12-11"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "恩基生醫官網",
+      "url": "https://www.enkibio.com/products/lutein"
+    },
+    "discussionVolume": {
+      "summary": "系列新聞有提到這款。單品開箱則數待確認。",
+      "source": "好視新聞與官網"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-11"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "單盒780元、劃線800元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "商品頁主標是適葉瞬、聚焦事業都很順，並寫每天2顆。",
+        "url": "https://www.enkibio.com/products/lutein"
+      }
+    ],
+    "keyMessaging": "上班晶亮，每天兩顆。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "初抗抗葉黃素視葉瞬",
+        "brand": "恩基生醫",
+        "keyIngredients": "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果、Next IgY。每份毫克待確認。",
+        "formFactor": "膠囊",
+        "price": "TWD 780／60粒",
+        "pricePerServing": "TWD 26（每日2粒）",
+        "url": "https://www.enkibio.com/products/lutein",
+        "isThisProduct": true
+      },
+      {
+        "name": "視易適葉黃素",
+        "brand": "大研生醫",
+        "keyIngredients": "官網問答寫每顆葉黃素約10毫克、玉米黃素約2毫克。另有智利酒果、山桑子、蝦紅素。每日1到2粒。",
+        "formFactor": "軟膠囊",
+        "price": "建議售價TWD 1980、優惠價TWD 1320／30粒",
+        "pricePerServing": "優惠價每日1粒 TWD 44",
+        "url": "https://www.daikenshop.com/product.php?code=0000000000028",
+        "isThisProduct": false
+      },
+      {
+        "name": "金盞花萃取葉黃素加蝦紅素",
+        "brand": "悠活原力",
+        "keyIngredients": "頁面寫FloraGLO葉黃素30毫克、Zanthin蝦紅素2毫克，另有玉米黃素、玻尿酸鈉、維生素。每日1粒。",
+        "formFactor": "軟膠囊",
+        "price": "TWD 1180／30粒",
+        "pricePerServing": "TWD 39.33",
+        "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "膠囊",
+    "packSize": "60粒／盒",
+    "servings": "30份，每日2粒",
+    "flavours": [],
+    "variants": [
+      "單盒60粒"
+    ],
+    "packagingNotes": "膠囊含黃色四號與紅色六號。盒型、瓶或鋁箔這次沒有看到，待確認。保存期限720天。商品頁標題寫適葉瞬，系列稿寫視葉瞬。",
+    "userExperience": "待確認。沒有讀到口味或吞服心得。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "葉黃素、玉米黃素、蝦紅素的毫克要印在商品頁。沒有數字時，一天26元無法和視易適的10毫克或悠活的30毫克比。",
+      "這盒膠囊含蛋、明膠與色素。若要和全素葉黃素區隔，可做不含蛋的植物膠囊，但先確認蝦紅素載體裡的卵磷脂來源。",
+      "系列稿的10：2不要直接搬到廣告。比例要以這盒每2粒的實測或標示為準，這次標示數字待確認。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.shoplineapp.com/media/image_clips/6abcc253783887e652737992/original.jpg?1790755410=&owner_id=697331f70a8bee0052ba05ef",
+      "localPath": "",
+      "caption": "官網2026-09-30系列文章的頁面圖。內文同時寫益生菌、葉黃素與GABA，不是視葉瞬單盒的確認照。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "恩基生醫高吸收NextIgY益生菌",
+      "url": "https://www.enkibio.com/blog/posts/%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E9%AB%98%E5%90%B8%E6%94%B6nextigy%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BD%9C%E5%BC%B7%E5%8B%A2%E5%B8%83%E5%B1%80%E3%80%8C%E8%85%B8%E9%81%93%E8%8F%8C%E7%9B%B8%E5%B9%B3%E8%A1%A1%E3%80%8D",
+      "publisher": "恩基生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-09-30文章寫2026年9月推出，並把葉黃素命名為視葉瞬，提到10：2與山桑子、蝦紅素、智利酒果。"
+    },
+    {
+      "title": "初抗抗系列重磅上市",
+      "url": "https://newsday.tw/news/596837",
+      "publisher": "好視新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-10-20交叉核對9月上市，列出視葉瞬為四款之一。"
+    },
+    {
+      "title": "初抗抗葉黃素商品頁",
+      "url": "https://www.enkibio.com/products/lutein",
+      "publisher": "恩基生醫",
+      "channel": "ecommerce",
+      "accessed": "2026-12-11",
+      "whatItContributes": "成分全文、780元、每日2粒、過敏原。標題用字是適葉瞬。毫克數待確認。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-11",
+    "notes": "系列新聞先點名視葉瞬，完整成分與780元是從官網商品頁讀的，所以主管道記電商。商品頁標題寫適葉瞬，9月文章與10月新聞寫視葉瞬，品名採新聞用字，並在包裝註記差異。上市月兩則都是2026年9月，沒有寫到日。製造地址與GABA同一間公司樓層，工廠名未知。商品圖網址這次被擋住，圖用系列文章。沒有找到這盒在2026年9月以前的頁面。"
+  }
+}

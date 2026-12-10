@@ -1,0 +1,276 @@
+{
+  "id": "febico-zinc-spirulina",
+  "example": false,
+  "names": {
+    "productZh": "鋅級藍藻錠",
+    "productEn": "無英文品名。官網標題用 +Zn 與螺旋藻，沒有獨立英文品名。",
+    "brand": "遠東生技",
+    "formFactor": "tablet",
+    "variant": "500毫克，150錠"
+  },
+  "vendor": {
+    "brandOwner": "遠東生物科技股份有限公司",
+    "manufacturer": "遠東生物科技股份有限公司（與鐵粉綠藻同一公司；商品頁沒有另列工廠名稱）",
+    "taiwanImporterOrDistributor": "遠東生物科技股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-04-22",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://shop.febico.com.tw/blogs/article_news/260422",
+      "https://www.cna.com.tw/postwrite/chi/431535"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "遠東特級藍藻是長銷品，公司1990年成立，第一代精確上市日這次沒有查到。鋅級藍藻這列的公開推出日是2026-04-22。"
+  },
+  "trend": {
+    "whyTrending": "2026年4月和鐵粉綠藻同一波上市，賣點寫每日鋅15毫克，5月營養師轉載仍在推早藍晚綠。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb",
+        "signal": "2026-05-04品牌轉載郁菁營養師，把鋅級藍藻放在早起、鐵粉綠藻放在晚上。",
+        "observedDate": "2026-12-11"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.cna.com.tw/postwrite/chi/431535",
+        "signal": "中央社訊息平台2026-04-23點名鋅級藍藻錠，寫鋅、硒、鉻與蛋白質。",
+        "observedDate": "2026-12-11"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "遠東生技官網",
+        "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg",
+        "price": 1310,
+        "currency": "TWD",
+        "packSize": "500毫克×150錠"
+      }
+    ]
+  },
+  "price": {
+    "price": 1310,
+    "currency": "TWD",
+    "packSize": "150錠",
+    "servings": 25,
+    "pricePerServing": 52.4,
+    "priceNote": "2026-12-11官網150錠1310元、劃線1640元。商品介紹寫早上3顆、晚上3顆，規格說明寫每日6錠。150/6=25份，1310/25=52.4。30錠頁400元、2入2400元是其他規格。"
+  },
+  "formula": {
+    "fullIngredientList": "官網：特級藍藻粉（含鋅、鉻、硒）、APO微米化藍藻蛋白（含藍藻胜肽）。賦型劑：二氧化矽、脂肪酸蔗糖酯。規格75公克（500毫克×150錠）。賣點寫鋅15毫克、達每日參考值100%。硒與鉻的毫克沒有寫。營養師轉載寫每份含15毫克微藻來源鋅，並另寫早晚各6錠，和商品頁每日6錠不一致，含量以商品頁的15毫克賣點為準，份量定義仍待確認是否剛好等於6錠。",
+    "keyIngredients": [
+      {
+        "name": "鋅",
+        "brandedIngredient": "",
+        "amountPerServing": "賣點寫15毫克，並寫達每日參考值100%。是否正好等於6錠，頁面沒有做成營養表。"
+      },
+      {
+        "name": "特級藍藻粉（含鋅、鉻、硒）",
+        "brandedIngredient": "",
+        "amountPerServing": "錠重500毫克。硒、鉻毫克待確認。"
+      },
+      {
+        "name": "APO微米化藍藻蛋白（含藍藻胜肽）",
+        "brandedIngredient": "APO",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "商品介紹：早上餐前3顆、晚上餐前3顆。規格說明：每日6錠，可分次，餐前較佳，兒童酌量減半。",
+    "allergensOrWarnings": "頁面寫微藻顏色與味道可能因批次不同。過敏原名單這次沒有看到，待確認。"
+  },
+  "positioning": {
+    "targetAudience": "飲食不均、想補鋅硒鉻的上班族。品牌用早藍晚綠把這支放在早上。",
+    "mainSellingPoints": [
+      "賣點寫鋅15毫克，達每日參考值100%",
+      "藍藻粉含鋅、鉻、硒，並加APO微米化藍藻蛋白",
+      "吳淡如代言，和鐵粉綠藻分成兩支"
+    ],
+    "marketingAngle": "早上吃藍藻錠，把鋅補到參考值。"
+  },
+  "marketInsight": {
+    "analysis": "2026年4月22日與鐵粉綠藻同一則新聞推出，5月4日營養師轉載仍把鋅級藍藻放在早起。150錠1310元、一天6錠約52.4元，比同品牌鐵粉綠藻的42元高一階。成分是含鋅鉻硒的藍藻粉加APO蛋白，硒和鉻沒有毫克。機會是上班族要的是看得到的鋅15毫克，風險是精神旺盛、幫助醣類代謝的句子，以及15毫克還沒做成營養表上的每一份，轉載文的早晚各6錠也和商品頁不一致。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網說鋅15毫克足量、硒有助抗氧化、鉻幫助醣類代謝與調節生理機能。",
+      "中央社稿說鋅級藍藻結合微藻來源鋅、硒、鉻與蛋白質，鎖定上班族體力。",
+      "營養師轉載說鋅增進皮膚健康、早起維持精神旺盛。這是轉載說法。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "精神旺盛、幫助醣類代謝、增進皮膚健康若寫成治療代謝疾病或皮膚病，有療效宣稱風險。鋅15毫克目前是賣點句，不是這次看到的營養標示表格。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "遠東生技官網",
+        "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。營養師文是推薦，不是買家星等。"
+    ],
+    "commonComplaints": [
+      "待確認。"
+    ],
+    "observedDate": "2026-12-11"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "遠東生技官網",
+      "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg"
+    },
+    "discussionVolume": {
+      "summary": "4月新聞與5月4日營養師轉載有提到。商品評價則數待確認。",
+      "source": "中央社訊息平台與遠東生技部落格"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-11"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "吳淡如",
+        "platform": "代言，見中央社訊息平台",
+        "url": "https://www.cna.com.tw/postwrite/chi/431535"
+      },
+      {
+        "name": "郁菁營養師",
+        "platform": "品牌轉載粉絲專頁",
+        "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+      }
+    ],
+    "promotions": [
+      "150錠1310元、劃線1640元。",
+      "2入2400元、4入贈30錠的組合另計，不當單瓶現價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "早藍晚綠：早上鋅級藍藻、晚上鐵粉綠藻。",
+        "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb"
+      }
+    ],
+    "keyMessaging": "鋅15毫克，早上3顆、晚上3顆。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "鋅級藍藻錠",
+        "brand": "遠東生技",
+        "keyIngredients": "藍藻粉含鋅、鉻、硒，APO微米化藍藻蛋白。賣點鋅15毫克。硒、鉻待確認。",
+        "formFactor": "錠劑",
+        "price": "TWD 1310／150錠",
+        "pricePerServing": "TWD 52.4（每日6錠）",
+        "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg",
+        "isThisProduct": true
+      },
+      {
+        "name": "鐵粉綠藻錠",
+        "brand": "遠東生技",
+        "keyIngredients": "綠藻粉含鐵、BPO水解綠藻蛋白。鐵毫克待確認。每錠500毫克。",
+        "formFactor": "錠劑",
+        "price": "TWD 1050／150錠",
+        "pricePerServing": "TWD 42（每日6錠）",
+        "url": "https://shop.febico.com.tw/products/fe_chlorella_500mg",
+        "isThisProduct": false
+      },
+      {
+        "name": "全能鋅",
+        "brand": "山立樹",
+        "keyIngredients": "每顆鋅15毫克。成分含包覆鋅（氧化鋅、脂肪酸蔗糖酯、預糊化米澱粉、向日葵卵磷脂等），商品名寫Sucrosomial。每日1顆。",
+        "formFactor": "錠劑",
+        "price": "TWD 490／60顆",
+        "pricePerServing": "490/60約TWD 8.17（每日1顆）",
+        "url": "https://www.shanlishu.com/zh-TW/products/ms013zt060a",
+        "isThisProduct": false
+      },
+      {
+        "name": "歐洲酵母鋅錠",
+        "brand": "BHK's",
+        "keyIngredients": "每粒鋅15毫克。成分含鋅酵母、蕎麥粉、果寡糖等。每日1粒，加強2粒。",
+        "formFactor": "錠劑",
+        "price": "官網顯示TWD 590到1090，60粒。單入與多入沒有在這次拆開。",
+        "pricePerServing": "若以590元、每日1粒計，約TWD 9.83。實際結帳價待確認。",
+        "url": "https://www.bhks.com.tw/product/detail/1367518",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "錠劑",
+    "packSize": "500毫克×150錠，75公克",
+    "servings": "25份，每日6錠",
+    "flavours": [],
+    "variants": [
+      "150錠",
+      "30錠",
+      "2入與4入組"
+    ],
+    "packagingNotes": "瓶裝。開瓶後拴緊，置乾燥陰涼處。保存期限三年。",
+    "userExperience": "待確認。沒有讀到藻味或錠劑大小的評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "鋅15毫克要放進營養標示的每一份，並註明那一份是不是6錠。硒和鉻的毫克現在是空白。",
+      "一天6錠、52.4元。若3錠就能到15毫克鋅，顆數會比現在好賣，但必須先有濃縮依據，這次沒有看到。",
+      "早藍晚綠把鋅和鐵拆成兩瓶。自有品牌若做一錠同時有鋅與鐵，要先處理兩種礦物質的劑量，不要沿用精神旺盛的句子。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjkyMzIvcHJvZHVjdHMvNjY5MzI1MTQvMTc5NjAxMTgzN18wNDM3YmI1ODNhYmM0ZDNlMDI2MS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=7c81adc29976489e",
+      "localPath": "",
+      "caption": "遠東生技官網鋅級藍藻錠150錠商品主圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "吳淡如代言，遠東生技推微藻全營養新品",
+      "url": "https://shop.febico.com.tw/blogs/article_news/260422",
+      "publisher": "遠東生技",
+      "channel": "brand_pr",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-04-22宣布鋅級藍藻錠，寫鋅、硒、鉻與蛋白質。"
+    },
+    {
+      "title": "吳淡如代言，遠東生技推微藻營養新品",
+      "url": "https://www.cna.com.tw/postwrite/chi/431535",
+      "publisher": "中央社訊息平台",
+      "channel": "launch_news",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-04-23交叉核對同一天推出的兩支微藻錠。"
+    },
+    {
+      "title": "鋅級藍藻錠500毫克150錠",
+      "url": "https://shop.febico.com.tw/products/zn_spirulina_500mg",
+      "publisher": "遠東生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-11",
+      "whatItContributes": "成分全文、1310元、鋅15毫克賣點、早晚各3顆。"
+    },
+    {
+      "title": "營養師早藍晚綠轉載",
+      "url": "https://shop.febico.com.tw/blogs/article_comment/260504_yumeetb",
+      "publisher": "遠東生技轉載郁菁",
+      "channel": "influencer",
+      "accessed": "2026-12-11",
+      "whatItContributes": "2026-05-04仍在推這支。文內早晚各6錠和商品頁每日6錠不一致，不當食用方式。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-11",
+    "notes": "從郁菁營養師的早藍晚綠轉載看到鋅級藍藻，再對上2026-04-22品牌稿與2026-04-23中央社，兩則都寫這波推出。成分與1310元讀官網。特級藍藻仍另列，所以標成升級新規格。營養師文的錠數和商品頁不同，食用方式以商品頁每日6錠為準。沒有找到2026年4月以前的鋅級藍藻頁。IG、蝦皮、露天沒有對到單則上市貼文。"
+  }
+}
