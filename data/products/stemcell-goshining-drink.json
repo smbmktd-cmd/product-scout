@@ -1,0 +1,266 @@
+{
+  "id": "stemcell-goshining-drink",
+  "example": false,
+  "names": {
+    "productZh": "顧神薴本草飲",
+    "productEn": "GO SHINING Herbal Drink",
+    "brand": "史坦賽薾",
+    "formFactor": "drink",
+    "variant": "30毫升×30包"
+  },
+  "vendor": {
+    "brandOwner": "史坦賽薾生醫股份有限公司",
+    "manufacturer": "史坦賽薾生醫股份有限公司（上市文寫台灣研發製造、負責廠商為該公司。沒有另列代工廠名稱）",
+    "taiwanImporterOrDistributor": "史坦賽薾生醫股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-05-27",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+      "https://stemcell-bgh.tw/zh-TW/blogs/%E9%9B%99%E5%96%9C%E8%87%A8%E9%96%80%E9%A1%A7%E7%A5%9E%E8%96%B4%E6%9C%AC%E8%8D%89%E9%A3%B2%E7%8D%B2%E5%8F%B0%E7%81%A3%E7%99%BC%E6%98%8E%E5%B0%88%E5%88%A9%E5%86%8D%E5%A5%AA%E5%A4%A7%E8%85%A6%E4%BF%9D%E5%81%A5%E5%89%B5%E6%96%B0%E7%94%A2%E5%93%81%E7%8D%8E"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "品牌2026年5月27日公告這款七味草本飲上市，4月還寫當時尚未上市。12月公開頁仍只有品牌自己的上市文與市售價2980元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+        "signal": "2026-05-27品牌文寫新品上市，30毫升×30包，市售價2980元，並列出完整成分句。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.linkedin.com/posts/stemcell-biotech_goshining-goshining-goshining-activity-7441053947810938881-A8SZ",
+        "signal": "品牌LinkedIn 2026-03-21寫2026年5月即將上市。這次沒有讀到按讚或留言數。",
+        "observedDate": "2026-12-12"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "史坦賽薾官網上市文",
+        "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+        "price": 2980,
+        "currency": "TWD",
+        "packSize": "30毫升×30包"
+      }
+    ]
+  },
+  "price": {
+    "price": 2980,
+    "currency": "TWD",
+    "packSize": "30毫升×30包",
+    "servings": 30,
+    "pricePerServing": 99.33,
+    "priceNote": "上市文寫市售價2980元、每盒30包。建議每日1到2包。這裡以每日1包為1份，2980/30=99.333，記入99.33。若每日2包，一盒是15天，一天約198.67元。12月12日沒有找到momo、蝦皮或PChome商品頁，現貨是不是仍只走官網或Line，待確認。"
+  },
+  "formula": {
+    "fullIngredientList": "品牌2026-05-27上市文：植萃液（水、魚針草、艾葉、蛹蟲草、黃耆、當歸、丹參、金線蓮）、羅漢果醣苷萃取物（羅漢果醣苷萃取物、麥芽糊精）、玉米醣膠、檸檬酸、薄荷粉（辛煸基丁二酸鈉澱粉、薄荷腦、香料、丙二醇）。各味草藥的毫克或萃取比例沒有寫。文內另寫不額外添加糖、不添加防腐劑、不添加人工色素。薄荷粉括號裡有香料。",
+    "keyIngredients": [
+      {
+        "name": "魚針草",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "艾葉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "蛹蟲草",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "黃耆",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "當歸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "丹參",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "金線蓮",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "建議每日1到2包，鋁袋拆封後直接喝。喝前搖勻，開封後儘速喝完。",
+    "allergensOrWarnings": "不建議嬰幼兒、兒童、孕婦與真菌過敏者。體質虛寒、腸胃弱者不宜多食。孕婦、哺乳、特殊體質或服藥者，食用前先問專業人員。文內寫全素可食。保存期限寫24個月。"
+  },
+  "positioning": {
+    "targetAudience": "長時間用腦、熬夜、高壓工作的成人。頁面排除嬰幼兒、兒童、孕婦與真菌過敏者。",
+    "mainSellingPoints": [
+      "七味草本液，30毫升鋁袋，每日1到2包",
+      "品牌寫不額外加糖、不加防腐劑與人工色素",
+      "品牌寫台灣發明專利I922252，公報這次沒有打開"
+    ],
+    "marketingAngle": "用一包草本飲代替瓶瓶罐罐，放進用腦的日子。"
+  },
+  "marketInsight": {
+    "analysis": "品牌2026年4月24日寫預計5月上市，5月27日同一網站公告新品上市，市售價2980元、30包、每包30毫升。以每日1包計約99.33元，若喝到頁面寫的每日2包則一天約198.67元，高於恩基GABA鎂益夜一天36元。差異是七味草本的液態隨身包，各味毫克沒有寫，品牌另寫專利I922252，公報這次沒有打開。機會是做成含量看得到的草本飲。風險是專注與腦霧的句子有宣稱風險，而且交叉來源目前都還是品牌自己的頁。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "上市文寫幫助維持專注與精神活力。",
+      "同文把思緒混亂、腦霧、睡不好列成日常困擾，不是寫成療效結果。",
+      "同文寫本產品是一般食品，沒有疾病診斷、治療或預防效能。"
+    ],
+    "certifications": [
+      "品牌寫SGS 410項農藥與重金屬檢驗通過",
+      "品牌寫已投保2000萬產品責任險，投保金額不是理賠金額"
+    ],
+    "claimRiskNote": "專注、腦霧、大腦保健、精神活力，容易被看成療效。頁面自己也寫沒有醫療效能。專利號是品牌公告，這次沒有打開公報。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [
+      "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+    ],
+    "note": "品牌寫台灣發明專利I922252。這次沒有打開專利公報，所以不標成已核對的有。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "史坦賽薾官網",
+        "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+        "rating": "待確認",
+        "ratingCount": "待確認。上市文沒有評價區。"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到買家原文。"],
+    "commonComplaints": ["待確認。這次沒有讀到買家原文。"],
+    "observedDate": "2026-12-12"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "史坦賽薾官網",
+      "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+    },
+    "discussionVolume": {
+      "summary": "待確認。公開頁主要是品牌2026年3月到5月的三則預告與上市文，沒有貼文則數。",
+      "source": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-12"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": ["待確認。上市文只寫市售價2980元，沒有看到折扣。"],
+    "adCreatives": [
+      {
+        "description": "上市文用七味草本、不額外加糖、隨身鋁袋當主視覺說明。",
+        "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+      }
+    ],
+    "keyMessaging": "日日滋養，為專注生活而生。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "顧神薴本草飲",
+        "brand": "史坦賽薾",
+        "keyIngredients": "魚針草、艾葉、蛹蟲草、黃耆、當歸、丹參、金線蓮。每包毫克待確認。",
+        "formFactor": "液態飲",
+        "price": "TWD 2980／30包",
+        "pricePerServing": "以每日1包計約99.33元",
+        "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+        "isThisProduct": true
+      },
+      {
+        "name": "初抗抗GABA鎂益夜",
+        "brand": "恩基生醫",
+        "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、海藻鈣、Next IgY、KeepCalm益生菌。毫克待確認。",
+        "formFactor": "膠囊",
+        "price": "TWD 1080／60粒",
+        "pricePerServing": "TWD 36（每日2粒）",
+        "url": "https://www.enkibio.com/products/magensium",
+        "isThisProduct": false
+      },
+      {
+        "name": "益生菌睡前專用",
+        "brand": "威德",
+        "keyIngredients": "官網寫GABA、色胺酸、南非醉茄、芝麻萃取、維生素E。每包GABA 45毫克、色胺酸35毫克見商品說明的一包用量。",
+        "formFactor": "細顆粒",
+        "price": "官網優惠售價TWD 1550／30包",
+        "pricePerServing": "以每日1包計約51.67元",
+        "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "液態鋁袋",
+    "packSize": "30毫升×30包",
+    "servings": "以每日1包計為30份。頁面允許每日2包。",
+    "flavours": ["頁面寫薄荷粉，沒有另列口味名"],
+    "variants": ["30包盒裝"],
+    "packagingNotes": "鋁袋，拆封直接喝，喝前搖勻。4月文寫一日份鋁袋。沒有吸嘴的描述。",
+    "userExperience": "待確認。沒有讀到買家對味道或口感的描述。成分有薄荷粉與羅漢果醣苷。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "七味都沒有每包毫克。若做同類草本飲，應把每味萃取量印出來，否則無法比較。",
+      "2980元、每日1包約99.33元，每日2包約198.67元，高於膠囊型的一天36到52元。入門可做10到15包，或寫清一天1包的理由。",
+      "專注、腦霧、大腦保健不要當主標。頁面已經寫是一般食品，賣點可以留在七味名稱、無額外加糖與鋁袋。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://stemcell-bgh.tw/uploads/seo_meta_tag/image/34/%E9%A1%A7%E7%A5%9E%E8%96%B4%E7%B6%B2%E9%A0%81%E5%9C%96-04.webp",
+      "localPath": "",
+      "caption": "品牌上市文的網頁分享圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "顧神薴本草飲新品上市",
+      "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+      "publisher": "史坦賽薾生醫",
+      "channel": "brand_pr",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-05-27上市、2980元、30包、完整成分句、食用方式與警語。"
+    },
+    {
+      "title": "獲專利與大腦保健創新產品獎",
+      "url": "https://stemcell-bgh.tw/zh-TW/blogs/%E9%9B%99%E5%96%9C%E8%87%A8%E9%96%80%E9%A1%A7%E7%A5%9E%E8%96%B4%E6%9C%AC%E8%8D%89%E9%A3%B2%E7%8D%B2%E5%8F%B0%E7%81%A3%E7%99%BC%E6%98%8E%E5%B0%88%E5%88%A9%E5%86%8D%E5%A5%AA%E5%A4%A7%E8%85%A6%E4%BF%9D%E5%81%A5%E5%89%B5%E6%96%B0%E7%94%A2%E5%93%81%E7%8D%8E",
+      "publisher": "史坦賽薾生醫",
+      "channel": "brand_pr",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-04-24寫當時尚未上市、預計2026年5月上市，與5月27日不矛盾。"
+    },
+    {
+      "title": "品牌LinkedIn預告",
+      "url": "https://www.linkedin.com/posts/stemcell-biotech_goshining-goshining-goshining-activity-7441053947810938881-A8SZ",
+      "publisher": "史坦賽薾生醫",
+      "channel": "social",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-03-21貼文寫5月即將上市。搜尋摘要看得到這句，完整貼文互動數沒有讀到。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-12",
+    "notes": "從品牌2026-05-27上市文開始，對到4月24日「預計5月」與LinkedIn 3月「5月即將上市」，三則都指向2026年5月，沒有找到更早的販售頁。momo、蝦皮、PChome這次沒有對到商品頁。各味毫克與買家評價沒有讀到，含量與口碑寫待確認。專利公報沒有打開。"
+  }
+}

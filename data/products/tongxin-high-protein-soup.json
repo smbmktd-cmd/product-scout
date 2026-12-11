@@ -1,0 +1,253 @@
+{
+  "id": "tongxin-high-protein-soup",
+  "example": false,
+  "names": {
+    "productZh": "高蛋白五行精力湯",
+    "productEn": "無英文品名。工商時報與momo頁都只用中文品名。",
+    "brand": "統欣生技",
+    "formFactor": "powder",
+    "variant": "每包24公克。每盒包數頁面不一致"
+  },
+  "vendor": {
+    "brandOwner": "統欣生技股份有限公司",
+    "manufacturer": "統欣生技股份有限公司（momo頁製造廠商欄，地址台南市安南區科技五路71號）",
+    "taiwanImporterOrDistributor": "統欣生技股份有限公司"
+  },
+  "launch": {
+    "launchDate": "2026-11-27",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ctee.com.tw/news/20261127700490-431207",
+      "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年11月統欣在經典精力湯之外推出加了豌豆蛋白與大豆分離蛋白的全素款，11月27日見報，momo購物台有三盒組。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ctee.com.tw/news/20261127700490-431207",
+        "signal": "工商時報2026-11-27寫推出全素高蛋白精力湯，大豆蛋白、豌豆蛋白與78種植萃。沒有寫價格。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "momo",
+        "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891",
+        "signal": "momo購物台三盒組標特價2000元。規格欄同時出現15包/盒與12包/盒。沒有讀到銷量或星等。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech",
+        "signal": "該頁列出2026-11-14的貼文，寫找100位體驗者，並稱高蛋白五行精力湯全新升級。沒有讀到原貼的按讚數。",
+        "observedDate": "2026-12-12"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "momo購物台",
+        "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891",
+        "price": 2000,
+        "currency": "TWD",
+        "packSize": "3盒組。單盒包數頁面寫15包與12包，不一致"
+      }
+    ]
+  },
+  "price": {
+    "price": 2000,
+    "currency": "TWD",
+    "packSize": "3盒組（單盒包數未定）",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "2026-12-12 momo購物台三盒組特價2000元。規格欄第1點寫15包/盒×3，第3點寫24公克/包、12包/盒。包數矛盾，所以不算每份價格，單盒價也待確認。官網這次只看到經典蔬果五行精力湯590元15包，沒有高蛋白款的單盒價。"
+  },
+  "formula": {
+    "fullIngredientList": "momo購物台內容物：燕麥粉、葡萄糖、難消化性麥芽糊精(玉米來源可溶性纖維)、豌豆蛋白、複合穀粉(紅小麥、非基因黃豆、燕麥片、玉米、小米、糙米、黑糯米、紅豆、黑豆、綠豆、淮山、薏仁、大麥仁、蕎麥)、雜糧粉(狼尾草、黑芝麻、明日葉、菠菜、芹菜、糙米、高麗菜、大麥草、杏仁、紅蘿蔔、番茄、黑糯米、南瓜、蓮子、牛蒡、紫山藥、香菇)、大豆分離蛋白(大豆分離蛋白、大豆卵磷脂)、綠茶粉、關華豆膠、極萃野菜青汁蔬菜粉(大麥若葉、桑葉、極萃野菜青汁(菠菜、羽衣甘藍、高麗菜、小松菜、青江菜、青油菜、地瓜葉、小白菜、廣島菜、小芥菜、山筒蒿、黑葉白菜、莧菜、蘿蔓、青花菜、芹菜、味美菜、優愛菜、甜菜心、苜蓿芽、青花苗、紅高麗苗、蘿蔔嬰)、小麥若葉、明日葉、辣木葉)、綜合果汁粉(砂糖、麥芽糊精、綜合水果濃縮汁、檸檬酸、檸檬酸鈉、香料、蘋果酸、β-胡蘿蔔素)、植物萃取粉(微結晶狀α-纖維素、玉米澱粉、紅景天、丹參、決明子、洛神花、桑葉、荷葉、山楂、甘草)、紅棗枸杞萃取粉(微結晶狀α-纖維素、玉米澱粉、麥芽糊精、西洋參、紅棗、枸杞、黃耆、甘草)、蕎麥粉(含維生素B)。每包24公克。蛋白質公克、熱量與維生素B毫克，這次頁面沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "豌豆蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "大豆分離蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。括號寫含大豆卵磷脂。"
+      },
+      {
+        "name": "難消化性麥芽糊精",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。頁面寫玉米來源可溶性纖維。"
+      }
+    ],
+    "suggestedUsage": "每包沖120到150毫升溫開水，濃淡自調。可加牛奶或豆漿。沒有寫每日包數上限。",
+    "allergensOrWarnings": "momo備註：食用不適即停並詢問專業人員。特殊體質或服藥者先問醫師。懷孕或哺乳中婦女及對主要成分過敏者忌食。含大豆、麩質穀類、芝麻、堅果、芒果。沉澱物為穀物蔬果纖維。新聞稿寫全素，但加牛奶就不是全素吃法，那是頁面的沖泡建議。"
+  },
+  "positioning": {
+    "targetAudience": "想在穀物精力湯裡多補植物蛋白的人，含全素飲食者。孕婦與哺乳頁面寫忌食。",
+    "mainSellingPoints": [
+      "豌豆蛋白加大豆分離蛋白",
+      "新聞稿寫78種植萃，沿用精力湯的穀物蔬果",
+      "獨立包，可沖水、牛奶或豆漿"
+    ],
+    "marketingAngle": "熟悉的精力湯風味，多一份植物蛋白。"
+  },
+  "marketInsight": {
+    "analysis": "工商時報2026年11月27日寫統欣推出全素高蛋白精力湯，11月14日已有體驗貼文把同一品名稱為全新升級。12月12日momo購物台三盒組2000元，規格欄同時寫每盒15包和每盒12包，蛋白質公克沒有，所以每份價格這次不算。對照桂格飲料系分離乳清PChome 249元5包、每份蛋白質15公克。差異是在穀物精力湯上加入豌豆蛋白與大豆分離蛋白，經典蔬果五行官網仍以590元在賣。機會是全素、可沖泡的植物蛋白。風險是包數矛盾，而且成分含麩質穀類，不能直接說成所有素食者都能無負擔喝。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "工商時報引業者的說法：補充植物性蛋白質，並保留穀物蔬果風味。",
+      "momo頁寫補充蛋白質、膳食纖維與多元植物，全素可食。",
+      "新聞稿比較經典款較輕盈、高蛋白款較有豆香與飽足。這是品牌對口感的描述。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "這次看到的是蛋白質與膳食纖維的營養描述，沒有寫治療疾病。頁面沒有蛋白質公克，不宜自己補上高蛋白的克數。全素與加牛奶的沖泡建議要分開說。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "momo購物台",
+        "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認。11月14日貼文在找體驗者，這次沒有讀到完成後的買家原文。"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-12"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo購物台",
+      "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+    },
+    "discussionVolume": {
+      "summary": "待確認。看到工商時報一則，以及11月14日、11月20日使用這個品名的貼文，沒有則數。",
+      "source": "https://www.ctee.com.tw/news/20261127700490-431207"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-12"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "momo購物台標三盒組特價2000元，頁面寫直播限定。",
+      "11月14日貼文寫限量100名免費體驗3包，分享心得再送正裝1盒。表單連結不收進這份資料。"
+    ],
+    "adCreatives": [
+      {
+        "description": "工商時報配圖註明業者提供，內文比較經典款與高蛋白款的口感。",
+        "url": "https://www.ctee.com.tw/news/20261127700490-431207"
+      }
+    ],
+    "keyMessaging": "雙植物蛋白搭配78種植萃，全素可沖。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "高蛋白五行精力湯",
+        "brand": "統欣生技",
+        "keyIngredients": "豌豆蛋白、大豆分離蛋白、難消化性麥芽糊精與穀物蔬果。每包24公克。蛋白質公克待確認。",
+        "formFactor": "沖泡粉",
+        "price": "momo三盒組TWD 2000。單盒價待確認。",
+        "pricePerServing": "待確認。每盒包數頁面不一致。",
+        "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891",
+        "isThisProduct": true
+      },
+      {
+        "name": "飲料系分離乳清蛋白",
+        "brand": "桂格",
+        "keyIngredients": "分離乳清蛋白。PChome頁寫每份蛋白質15公克、BCAA 4000毫克。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 249／5包",
+        "pricePerServing": "TWD 49.8",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+        "isThisProduct": false
+      },
+      {
+        "name": "蔬果五行精力湯",
+        "brand": "統欣生技",
+        "keyIngredients": "官網寫55種穀麥蔬果與膳食纖維。沒有把豌豆蛋白或大豆分離蛋白寫成這款的主標。",
+        "formFactor": "沖泡粉",
+        "price": "官網TWD 590／15包。會員價529元。",
+        "pricePerServing": "以590元、15包計約39.33元",
+        "url": "https://www.uni-biotech.com/zh-tw/goods.php?act=view&id=29",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "沖泡粉，獨立包",
+    "packSize": "每包24公克。momo同時寫15包/盒與12包/盒。",
+    "servings": "待確認",
+    "flavours": ["新聞稿寫高蛋白款有豆香，經典款較清爽。沒有另列水果口味名。"],
+    "variants": ["momo三盒組"],
+    "packagingNotes": "獨立包，沖120到150毫升。三盒是直播組。單盒是不是15包或12包，頁面沒有統一。",
+    "userExperience": "待確認。新聞稿寫入口有豆香、口感綿密，那是品牌說法。體驗活動的心得這次沒有讀到。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "上架前先把每盒包數定成一個數字，並標每包蛋白質公克。現在無法和桂格每份15公克蛋白質比較。",
+      "公開單盒價。現在只看到三盒2000元，經典蔬果五行是590元15包，高蛋白款多付多少看不出來。",
+      "成分有小麥、燕麥、芝麻、堅果、芒果。若要給較多素食者，做一個少麩質、少堅果的版本，並把全素和加牛奶分成兩種吃法。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://images.ctee.com.tw/newsphoto/2026-11-27/1024/20261127700493.jpg",
+      "localPath": "",
+      "caption": "工商時報2026-11-27配圖，註明業者提供。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "統欣推出全素高蛋白精力湯",
+      "url": "https://www.ctee.com.tw/news/20261127700490-431207",
+      "publisher": "工商時報",
+      "channel": "launch_news",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-11-27寫推出、雙植物蛋白與78種植萃，並與經典款、舒眠款區隔。"
+    },
+    {
+      "title": "momo購物台三盒組",
+      "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-12",
+      "whatItContributes": "完整成分、每包24公克、三盒2000元、廠商地址，以及15包和12包的矛盾。"
+    },
+    {
+      "title": "統欣貼文彙整頁",
+      "url": "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech",
+      "publisher": "Gleauty收錄的統欣貼文",
+      "channel": "social",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-11-14體驗文已用高蛋白五行精力湯這個品名，並寫全新升級。用來對到11月，不是另一個上市月。"
+    },
+    {
+      "title": "經典蔬果五行精力湯",
+      "url": "https://www.uni-biotech.com/zh-tw/goods.php?act=view&id=29",
+      "publisher": "統欣生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-12",
+      "whatItContributes": "經典款仍在官網，590元15包、55種穀麥蔬果。高蛋白款沒有出現在這頁。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-12",
+    "notes": "從工商時報2026-11-27的推出稿找到品名，momo購物台補上成分與三盒價格，Gleauty上的11月14日貼文對到同一個11月，沒有更早的上架日。經典款仍在官網，所以這款當成新配方的新品項，不是只換口味。蛋白質公克與每盒包數沒有統一，每份價格留空。官網商城這次沒有打開高蛋白款的單盒頁。"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "id": "damtuh-walnut-almond-adlay",
+  "example": false,
+  "names": {
+    "productZh": "核桃杏仁薏仁飲",
+    "productEn": "無英文品名。全聯頁標題是 DAMTUH 核桃杏仁薏仁飲，沒有另列完整英文品名。",
+    "brand": "丹特 DAMTUH",
+    "formFactor": "powder",
+    "variant": "18公克×15入"
+  },
+  "vendor": {
+    "brandOwner": "丹特 DAMTUH（韓國品牌。經濟日報沒有寫韓國公司的法律名稱）",
+    "manufacturer": "未知。全聯頁只寫國內負責廠商，沒有寫韓國製造廠名稱。",
+    "taiwanImporterOrDistributor": "金車公司（經濟日報2026-07-21寫正式代理）。全聯商品頁的國內負責廠商欄是聯運股份有限公司。這次沒有查到兩名稱是不是同一家，所以兩筆都留下。"
+  },
+  "launch": {
+    "launchDate": "2026-07-21",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://money.udn.com/money/story/7843/9641383",
+      "https://zeekmagazine.com/archives/261313"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年7月金車把韓國穀物沖泡飲丹特送進全聯，並由安芝儇代言；12月全聯全電商仍標180元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/7843/9641383",
+        "signal": "經濟日報2026-07-21寫即日起於全聯、大全聯、萬家福、愛買及金車線上購開賣，核桃杏仁薏仁飲建議售價180元、15入。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9",
+        "signal": "壹蘋2026-08-14寫安芝儇代言，並說練舞後喝核桃杏仁薏仁飲。沒有看到她的粉絲數。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "signal": "全聯全電商商品頁標價180元、18公克×15入。這次沒有讀到星等、評價則數或已售數。",
+        "observedDate": "2026-12-12"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "price": 180,
+        "currency": "TWD",
+        "packSize": "18公克×15入"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV",
+        "price": 180,
+        "currency": "TWD",
+        "packSize": "核桃杏仁薏仁飲18公克×15入，與綜合什穀山藥飲同頁可選"
+      }
+    ]
+  },
+  "price": {
+    "price": 180,
+    "currency": "TWD",
+    "packSize": "18公克×15入",
+    "servings": 15,
+    "pricePerServing": 12,
+    "priceNote": "2026-12-12全聯全電商與PChome都標180元。全聯營養標示寫每一份量18公克、本包裝15份，180/15=12。經濟日報寫建議售價180元，另寫上市期間有嚐鮮價，金額寫以通路為準；這次全聯看到的就是180元。"
+  },
+  "formula": {
+    "fullIngredientList": "全聯全電商頁：糖、米粉、花生粉[玉米糖漿、花生醬(花生、卵磷脂)、棕櫚油、乾酪素鈉、磷酸氫二鉀、卵磷脂、鹽、關華豆膠、脂肪酸甘油酯、二氧化矽、香料]、花生粉[玉米糖漿、花生醬、棕櫚油、乾酪素鈉、磷酸氫二鉀、鹽、脂肪酸甘油酯、二氧化矽、脂肪酸山梨醇酐酯]、大豆粉、花生粉[玉米糖漿、花生醬(花生、脂肪酸甘油酯)、棕櫚油、乾酪素鈉、磷酸氫二鉀、鹽、焦糖色素(玉米糖漿、焦糖色素)、預拌粉(糊精、羧甲基纖維素鈉、鹿角菜膠、關華豆膠、刺槐豆膠)、二氧化矽、脂肪酸甘油酯、卵磷脂、香料]、杏仁、核桃、鹽、薏仁粉、南瓜籽。營養標示每一份量18公克、本包裝15份：熱量83.9大卡、蛋白質2.9公克、脂肪2.9公克、飽和脂肪0.7公克、反式脂肪0公克、碳水化合物11.7公克、糖5.5公克、膳食纖維1.7公克、鈉125.3毫克。核桃、杏仁、薏仁、花生各自的公克數沒有分開寫。",
+    "keyIngredients": [
+      {
+        "name": "糖",
+        "brandedIngredient": "",
+        "amountPerServing": "5.5公克"
+      },
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "2.9公克"
+      },
+      {
+        "name": "膳食纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "1.7公克"
+      },
+      {
+        "name": "杏仁、核桃、薏仁粉、花生",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分表有列，沒有各自公克數。"
+      }
+    ],
+    "suggestedUsage": "全聯頁寫沖泡後飲用，沒有寫水量與每日上限。",
+    "allergensOrWarnings": "全聯頁素食別為非素食。成分含花生、大豆、乾酪素鈉（乳來源）、杏仁、核桃。乾酪素鈉代表含乳成分。"
+  },
+  "positioning": {
+    "targetAudience": "想要早餐或午後一杯穀物沖泡、又希望買到韓國原裝代理貨的人。新聞寫適合全家，但成分有多種過敏原。",
+    "mainSellingPoints": [
+      "韓國原裝，金車代理，全聯買得到",
+      "核桃、杏仁、薏仁的穀物沖泡，15包180元",
+      "安芝儇代言"
+    ],
+    "marketingAngle": "少找代購，用一杯韓國穀物飲當每天的方便早餐。"
+  },
+  "marketInsight": {
+    "analysis": "2026年7月21日經濟日報寫金車代理的丹特即日起在全聯等通路開賣，8月仍有同一波代言稿，12月12日全聯全電商還標180元。每盒15包180元、每份12元，和全聯萬歲牌燕麥堅果飲109元10包、每包10.9元落在同一個便利沖泡價。差異是韓國原裝加上啦啦隊代言，但成分第一位是糖，每份糖5.5公克，核桃、杏仁、薏仁沒有各自克數。機會是進口穀物飲已經進全聯，不必走代購。風險是它比較像加糖沖泡飲，不是標得出毫克的保健配方，而且同時含花生、堅果、大豆和乳。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "經濟日報引金車的說法：濃郁堅果香、滑順口感，可當早餐、午後或工作空檔。",
+      "全聯頁寫經典穀物堅果配方、適合全家享用。",
+      "壹蘋引安芝儇的說法：練舞後用來補充元氣。這是代言人的話。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "這次看到的句子是風味與方便，沒有寫治療或預防疾病。若把它說成補充元氣、保健，會超出全聯頁的食品標示。糖是成分第一位，也不適合寫成低糖。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次頁面沒有讀到星等或則數。"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到買家原文。"],
+    "commonComplaints": ["待確認。這次沒有讀到買家原文。"],
+    "observedDate": "2026-12-12"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯全電商",
+      "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+    },
+    "discussionVolume": {
+      "summary": "待確認。7月到8月有經濟日報、ZEEK、壹蘋三則上市稿，沒有看到貼文則數或hashtag數。",
+      "source": "https://money.udn.com/money/story/7843/9641383"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-12"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "安芝儇",
+        "platform": "代言，見經濟日報與壹蘋",
+        "url": "https://money.udn.com/money/story/7843/9641383"
+      }
+    ],
+    "promotions": [
+      "經濟日報寫上市期間有新品嚐鮮價，金額以各通路公告為準。",
+      "2026-12-12全聯全電商與PChome標價都是180元，與建議售價相同。"
+    ],
+    "adCreatives": [
+      {
+        "description": "經濟日報配圖是安芝儇與兩款丹特包裝，文案是金車提供。",
+        "url": "https://money.udn.com/money/story/7843/9641383"
+      }
+    ],
+    "keyMessaging": "韓國國民穀物飲正式代理，不用再找代購。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "核桃杏仁薏仁飲",
+        "brand": "丹特 DAMTUH",
+        "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。杏仁、核桃、薏仁各自克數待確認。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 180／15包",
+        "pricePerServing": "TWD 12",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "isThisProduct": true
+      },
+      {
+        "name": "燕麥堅果飲-杏仁蓮子燕麥",
+        "brand": "萬歲牌",
+        "keyIngredients": "燕麥片、糖、麥芽糊精、豆漿粉、杏仁果、珍珠大麥、蓮子等。32公克×10包。每包營養數字頁面寫如圖示，這次沒有讀到。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 109／10包",
+        "pricePerServing": "TWD 10.9",
+        "url": "https://pxbox.es.pxmart.com.tw/product/12253",
+        "isThisProduct": false
+      },
+      {
+        "name": "纖蔬燕麥飲",
+        "brand": "萬歲牌",
+        "keyIngredients": "燕麥、糙米、玉米、腰果、小米、杏仁、薏仁、黃豆等。32公克×10包。每包營養數字頁面寫如圖示，這次沒有讀到。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 99／10包",
+        "pricePerServing": "TWD 9.9",
+        "url": "https://pxbox.es.pxmart.com.tw/product/4713",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "沖泡粉，獨立包",
+    "packSize": "18公克×15入",
+    "servings": "15份，全聯營養標示寫本包裝15份",
+    "flavours": ["核桃杏仁薏仁。同品牌另有綜合什穀山藥飲，不是這一盒。"],
+    "variants": ["單盒15入", "PChome同頁可選山藥款"],
+    "packagingNotes": "盒裝獨立包。新聞寫冷熱與牛奶都能沖，全聯頁只寫沖泡後飲用，水量沒有寫。",
+    "userExperience": "待確認。新聞稿寫堅果香、滑順，那是品牌說法。這次沒有讀到買家描述。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "糖是成分第一位，每份5.5公克。若要放進保健價帶，應另做減糖或無糖版，並把糖克數放在主標。",
+      "核桃、杏仁、薏仁、花生沒有各自克數。同價帶若標出堅果克數，才有辦法跟萬歲牌燕麥堅果飲比較。",
+      "180元15包已經是便利價格。差異可以放在少一點過敏原，這一款同時有花生、堅果、大豆和乳。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/00483711/80d40d9eef614f63b1f8e4f0febd2d90.jpg",
+      "localPath": "",
+      "caption": "全聯全電商商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "金車代理韓國穀物品牌丹特",
+      "url": "https://money.udn.com/money/story/7843/9641383",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-07-21寫即日起開賣、15入180元、通路與安芝儇代言。"
+    },
+    {
+      "title": "金車代理丹特在台開賣",
+      "url": "https://zeekmagazine.com/archives/261313",
+      "publisher": "ZEEK玩家誌",
+      "channel": "launch_news",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-08-03仍寫兩款已在通路上架、售價180元。文末註明新聞資料來自金車。"
+    },
+    {
+      "title": "DAMTUH核桃杏仁薏仁飲",
+      "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-12",
+      "whatItContributes": "完整成分、營養標示、180元、國內負責廠商聯運股份有限公司、非素食。"
+    },
+    {
+      "title": "安芝儇代言丹特",
+      "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9",
+      "publisher": "壹蘋新聞網",
+      "channel": "influencer",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-08-14交叉寫同一波登台，並記下代言人說練舞後喝這一款。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-12",
+    "notes": "從安芝儇代言的壹蘋與經濟日報看到韓國穀物飲登台，再用ZEEK同一則金車稿對到7月到8月，成分與180元改讀全聯全電商。韓國品牌本身已賣多年，這次收的是2026年7月21日的台灣代理上市。沒有找到2026年7月以前的台灣官方上架日。PChome同頁180元。IG、蝦皮內頁這次沒有打開。"
+  }
+}
