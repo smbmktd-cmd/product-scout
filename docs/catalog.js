@@ -3,6 +3,1413 @@ window.PRODUCT_CATALOG = {
   "days": [
     {
       "channelsCovered": [
+        "influencer",
+        "news",
+        "brand_pr",
+        "ecommerce"
+      ],
+      "date": "2026-12-12",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-12往回3年內。管道是網紅、新聞、品牌新聞稿、電商。丹特是2026-07-21金車代理的韓國進口穀物飲，安芝儇代言。艾蔻法ARKORELAX是2026-11-16登台稿裡的法國進口錠，台灣頁沒有毫克，不把義大利官網的毫克抄進來。顧神薴是2026-05-27品牌上市文，4月24日同一網站寫預計5月，兩則不矛盾，但都還是品牌自己的頁。統欣高蛋白五行精力湯是2026-11-27見報，11月14日已有體驗貼文，momo成分有了，每盒包數15與12衝突，每份價格留空。捍幽適用2025-11-17與2025-11-19，略超出偏好的12個月、仍在3年內，因為成分、鋅與麩醯胺酸毫克、1880元都對得上。品牌2026-03-25的文章是轉載，不拿來當上市日。未列入：新鎂多口溶粉12月10到11日有登台稿，但藥局頁已在賣，上市日沒有對成同一天。紐崔萊悅齡錠iShare寫12月3日、60錠1650元，公開頁沒有完整成分表。港香蘭變大人精華凍11月3日新聞寫新品，品牌3月9日頁已在介紹同一款。威納力香瓜複方沿用前一日，11月新聞和更早的檢驗頁對不上。幼康純好益生菌仍只有一則新聞、沒有價格。FORCAPIL 9月15日已有登台稿，11月16日又寫進首波，月份不採用。CSD WATERHIGH這次是新口味與換包裝。天麗速活氧只有12月2日預購公告，沒有成分與價格。GNM只簽代理意向。m2、Gloré、NARUKO、百醫沿用10月16日那篇整理，這次沒有補到單日上市與完整標示。檢查腳本裡的2026-12-09是測試樣本的對照日，不是只准那一天，所以沒有改腳本。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "這次看到的句子是風味與方便，沒有寫治療或預防疾病。若把它說成補充元氣、保健，會超出全聯頁的食品標示。糖是成分第一位，也不適合寫成低糖。",
+            "claimedBenefits": [
+              "經濟日報引金車的說法：濃郁堅果香、滑順口感，可當早餐、午後或工作空檔。",
+              "全聯頁寫經典穀物堅果配方、適合全家享用。",
+              "壹蘋引安芝儇的說法：練舞後用來補充元氣。這是代言人的話。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "丹特 DAMTUH",
+                "formFactor": "沖泡粉",
+                "isThisProduct": true,
+                "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。杏仁、核桃、薏仁各自克數待確認。",
+                "name": "核桃杏仁薏仁飲",
+                "price": "TWD 180／15包",
+                "pricePerServing": "TWD 12",
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              },
+              {
+                "brand": "萬歲牌",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "燕麥片、糖、麥芽糊精、豆漿粉、杏仁果、珍珠大麥、蓮子等。32公克×10包。每包營養數字頁面寫如圖示，這次沒有讀到。",
+                "name": "燕麥堅果飲-杏仁蓮子燕麥",
+                "price": "TWD 109／10包",
+                "pricePerServing": "TWD 10.9",
+                "url": "https://pxbox.es.pxmart.com.tw/product/12253"
+              },
+              {
+                "brand": "萬歲牌",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "燕麥、糙米、玉米、腰果、小米、杏仁、薏仁、黃豆等。32公克×10包。每包營養數字頁面寫如圖示，這次沒有讀到。",
+                "name": "纖蔬燕麥飲",
+                "price": "TWD 99／10包",
+                "pricePerServing": "TWD 9.9",
+                "url": "https://pxbox.es.pxmart.com.tw/product/4713"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "糖是成分第一位，每份5.5公克。若要放進保健價帶，應另做減糖或無糖版，並把糖克數放在主標。",
+              "核桃、杏仁、薏仁、花生沒有各自克數。同價帶若標出堅果克數，才有辦法跟萬歲牌燕麥堅果飲比較。",
+              "180元15包已經是便利價格。差異可以放在少一點過敏原，這一款同時有花生、堅果、大豆和乳。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從安芝儇代言的壹蘋與經濟日報看到韓國穀物飲登台，再用ZEEK同一則金車稿對到7月到8月，成分與180元改讀全聯全電商。韓國品牌本身已賣多年，這次收的是2026年7月21日的台灣代理上市。沒有找到2026年7月以前的台灣官方上架日。PChome同頁180元。IG、蝦皮內頁這次沒有打開。",
+            "scoutDate": "2026-12-12"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全聯頁素食別為非素食。成分含花生、大豆、乾酪素鈉（乳來源）、杏仁、核桃。乾酪素鈉代表含乳成分。",
+            "fullIngredientList": "全聯全電商頁：糖、米粉、花生粉[玉米糖漿、花生醬(花生、卵磷脂)、棕櫚油、乾酪素鈉、磷酸氫二鉀、卵磷脂、鹽、關華豆膠、脂肪酸甘油酯、二氧化矽、香料]、花生粉[玉米糖漿、花生醬、棕櫚油、乾酪素鈉、磷酸氫二鉀、鹽、脂肪酸甘油酯、二氧化矽、脂肪酸山梨醇酐酯]、大豆粉、花生粉[玉米糖漿、花生醬(花生、脂肪酸甘油酯)、棕櫚油、乾酪素鈉、磷酸氫二鉀、鹽、焦糖色素(玉米糖漿、焦糖色素)、預拌粉(糊精、羧甲基纖維素鈉、鹿角菜膠、關華豆膠、刺槐豆膠)、二氧化矽、脂肪酸甘油酯、卵磷脂、香料]、杏仁、核桃、鹽、薏仁粉、南瓜籽。營養標示每一份量18公克、本包裝15份：熱量83.9大卡、蛋白質2.9公克、脂肪2.9公克、飽和脂肪0.7公克、反式脂肪0公克、碳水化合物11.7公克、糖5.5公克、膳食纖維1.7公克、鈉125.3毫克。核桃、杏仁、薏仁、花生各自的公克數沒有分開寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "5.5公克",
+                "brandedIngredient": "",
+                "name": "糖"
+              },
+              {
+                "amountPerServing": "2.9公克",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "1.7公克",
+                "brandedIngredient": "",
+                "name": "膳食纖維"
+              },
+              {
+                "amountPerServing": "待確認。成分表有列，沒有各自公克數。",
+                "brandedIngredient": "",
+                "name": "杏仁、核桃、薏仁粉、花生"
+              }
+            ],
+            "suggestedUsage": "全聯頁寫沖泡後飲用，沒有寫水量與每日上限。"
+          },
+          "id": "damtuh-walnut-almond-adlay",
+          "images": [
+            {
+              "caption": "全聯全電商商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/00483711/80d40d9eef614f63b1f8e4f0febd2d90.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07-21",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://money.udn.com/money/story/7843/9641383",
+              "https://zeekmagazine.com/archives/261313"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "18公克×15入",
+                "platform": "全聯全電商",
+                "price": 180,
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "核桃杏仁薏仁飲18公克×15入，與綜合什穀山藥飲同頁可選",
+                "platform": "PChome 24h",
+                "price": 180,
+                "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年7月21日經濟日報寫金車代理的丹特即日起在全聯等通路開賣，8月仍有同一波代言稿，12月12日全聯全電商還標180元。每盒15包180元、每份12元，和全聯萬歲牌燕麥堅果飲109元10包、每包10.9元落在同一個便利沖泡價。差異是韓國原裝加上啦啦隊代言，但成分第一位是糖，每份糖5.5公克，核桃、杏仁、薏仁沒有各自克數。機會是進口穀物飲已經進全聯，不必走代購。風險是它比較像加糖沖泡飲，不是標得出毫克的保健配方，而且同時含花生、堅果、大豆和乳。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "經濟日報配圖是安芝儇與兩款丹特包裝，文案是金車提供。",
+                "url": "https://money.udn.com/money/story/7843/9641383"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "安芝儇",
+                "platform": "代言，見經濟日報與壹蘋",
+                "url": "https://money.udn.com/money/story/7843/9641383"
+              }
+            ],
+            "keyMessaging": "韓國國民穀物飲正式代理，不用再找代購。",
+            "promotions": [
+              "經濟日報寫上市期間有新品嚐鮮價，金額以各通路公告為準。",
+              "2026-12-12全聯全電商與PChome標價都是180元，與建議售價相同。"
+            ]
+          },
+          "names": {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "powder",
+            "productEn": "無英文品名。全聯頁標題是 DAMTUH 核桃杏仁薏仁飲，沒有另列完整英文品名。",
+            "productZh": "核桃杏仁薏仁飲",
+            "variant": "18公克×15入"
+          },
+          "packaging": {
+            "flavours": [
+              "核桃杏仁薏仁。同品牌另有綜合什穀山藥飲，不是這一盒。"
+            ],
+            "formFactor": "沖泡粉，獨立包",
+            "packSize": "18公克×15入",
+            "packagingNotes": "盒裝獨立包。新聞寫冷熱與牛奶都能沖，全聯頁只寫沖泡後飲用，水量沒有寫。",
+            "servings": "15份，全聯營養標示寫本包裝15份",
+            "userExperience": "待確認。新聞稿寫堅果香、滑順，那是品牌說法。這次沒有讀到買家描述。",
+            "variants": [
+              "單盒15入",
+              "PChome同頁可選山藥款"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://money.udn.com/money/story/7843/9641383",
+              "summary": "待確認。7月到8月有經濟日報、ZEEK、壹蘋三則上市稿，沒有看到貼文則數或hashtag數。"
+            },
+            "observedDate": "2026-12-12",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全聯全電商",
+              "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "韓國原裝，金車代理，全聯買得到",
+              "核桃、杏仁、薏仁的穀物沖泡，15包180元",
+              "安芝儇代言"
+            ],
+            "marketingAngle": "少找代購，用一杯韓國穀物飲當每天的方便早餐。",
+            "targetAudience": "想要早餐或午後一杯穀物沖泡、又希望買到韓國原裝代理貨的人。新聞寫適合全家，但成分有多種過敏原。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "18公克×15入",
+            "price": 180,
+            "priceNote": "2026-12-12全聯全電商與PChome都標180元。全聯營養標示寫每一份量18公克、本包裝15份，180/15=12。經濟日報寫建議售價180元，另寫上市期間有嚐鮮價，金額寫以通路為準；這次全聯看到的就是180元。",
+            "pricePerServing": 12,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-12",
+            "platforms": [
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認。這次頁面沒有讀到星等或則數。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              },
+              {
+                "platform": "PChome 24h",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "金車代理韓國穀物品牌丹特",
+              "url": "https://money.udn.com/money/story/7843/9641383",
+              "whatItContributes": "2026-07-21寫即日起開賣、15入180元、通路與安芝儇代言。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "launch_news",
+              "publisher": "ZEEK玩家誌",
+              "title": "金車代理丹特在台開賣",
+              "url": "https://zeekmagazine.com/archives/261313",
+              "whatItContributes": "2026-08-03仍寫兩款已在通路上架、售價180元。文末註明新聞資料來自金車。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "DAMTUH核桃杏仁薏仁飲",
+              "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+              "whatItContributes": "完整成分、營養標示、180元、國內負責廠商聯運股份有限公司、非素食。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "influencer",
+              "publisher": "壹蘋新聞網",
+              "title": "安芝儇代言丹特",
+              "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9",
+              "whatItContributes": "2026-08-14交叉寫同一波登台，並記下代言人說練舞後喝這一款。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-12",
+                "platform": "google",
+                "signal": "經濟日報2026-07-21寫即日起於全聯、大全聯、萬家福、愛買及金車線上購開賣，核桃杏仁薏仁飲建議售價180元、15入。",
+                "url": "https://money.udn.com/money/story/7843/9641383"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "influencer",
+                "signal": "壹蘋2026-08-14寫安芝儇代言，並說練舞後喝核桃杏仁薏仁飲。沒有看到她的粉絲數。",
+                "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "other",
+                "signal": "全聯全電商商品頁標價180元、18公克×15入。這次沒有讀到星等、評價則數或已售數。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              }
+            ],
+            "whyTrending": "2026年7月金車把韓國穀物沖泡飲丹特送進全聯，並由安芝儇代言；12月全聯全電商仍標180元。"
+          },
+          "vendor": {
+            "brandOwner": "丹特 DAMTUH（韓國品牌。經濟日報沒有寫韓國公司的法律名稱）",
+            "manufacturer": "未知。全聯頁只寫國內負責廠商，沒有寫韓國製造廠名稱。",
+            "taiwanImporterOrDistributor": "金車公司（經濟日報2026-07-21寫正式代理）。全聯商品頁的國內負責廠商欄是聯運股份有限公司。這次沒有查到兩名稱是不是同一家，所以兩筆都留下。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "調節生理機能、好心情、神經系統健康，若產品不是查驗登記的健康食品，這些句子有被看成療效或健康食品宣稱的風險。台灣頁沒有毫克，不能把國外包裝的毫克當成台灣標示。",
+            "claimedBenefits": [
+              "官網寫維生素B6有助於增進神經系統的健康。",
+              "官網寫調節生理機能，由內而外散發好心情。",
+              "中華日報寫這是每日Chill營養補充，不是藥。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "Arkopharma 艾蔻法",
+                "formFactor": "錠劑",
+                "isThisProduct": true,
+                "keyIngredients": "色胺酸、酪胺酸、紅景天、番紅花、維生素B6。台灣頁毫克待確認。",
+                "name": "ARKORELAX法式植萃Chill嗨嗨配方錠",
+                "price": "TWD 1690／60錠",
+                "pricePerServing": "TWD 56.33（每日2錠）",
+                "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+              },
+              {
+                "brand": "威德",
+                "formFactor": "細顆粒",
+                "isThisProduct": false,
+                "keyIngredients": "商品說明的一包用量寫GABA 45毫克、色胺酸35毫克。每日2包的區塊寫GABA 90毫克、色胺酸70毫克、南非醉茄250毫克。30包。",
+                "name": "益生菌睡前專用",
+                "price": "官網優惠售價TWD 1550／30包。同頁另寫一件9折1480元。",
+                "pricePerServing": "以1550元、每日1包計約51.67元",
+                "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、海藻鈣、Next IgY、KeepCalm益生菌。毫克數商品頁寫詳閱包裝。",
+                "name": "初抗抗GABA鎂益夜",
+                "price": "TWD 1080／60粒",
+                "pricePerServing": "TWD 36（每日2粒）",
+                "url": "https://www.enkibio.com/products/magensium"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "台灣頁沒有毫克。自己的產品應把每2錠的色胺酸、酪胺酸、紅景天、番紅花、維生素B6毫克印在商品頁，不要只寫有添加。",
+              "現價一天約56.33元，靠近威德睡前一包約51.67元，而威德已經寫出色胺酸35毫克。要做出差異，先把含量寫出來，或把一天價格放到50元附近。",
+              "調節生理機能、好心情不適合當一般食品的主標。文案可以改成早晨2錠、五個成分名稱與食用注意。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從中華日報2026-11-16的品牌登台稿看到ARKORELAX，Style-TC 11月19日對到同一週。成分名稱、1690元與30天份改讀台灣官網。9月15日另有FORCAPIL的登台稿，那篇沒有寫這款錠，所以這款用11月16日。義大利官網的毫克沒有抄進來。蝦皮、momo、IG這次沒有對到同款。",
+            "scoutDate": "2026-12-12"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "頁面寫無麩質。18歲以下、孕期與哺乳期不建議。乳製品與高蛋白餐的間隔是食用提示，不是過敏原宣告。其他過敏原待確認。",
+            "fullIngredientList": "台灣官網沒有完整輔料表，也沒有每2錠毫克。頁面點名的成分是色胺酸、酪胺酸（文內另寫左旋酪胺酸、L-色胺酸）、紅景天、番紅花、維生素B6。頁面寫無麩質、無防腐劑、無化學色素，並註明因應台灣標示，實品包裝文字可能與網頁圖片不同，請以實品為主。義大利官網有另一份成分與毫克，不抄成台灣標示。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。台灣頁只寫有添加，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "色胺酸"
+              },
+              {
+                "amountPerServing": "待確認。台灣頁只寫有添加，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "酪胺酸"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "紅景天"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "番紅花"
+              },
+              {
+                "amountPerServing": "待確認。頁面只寫有助於增進神經系統的健康，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "維生素B6"
+              }
+            ],
+            "suggestedUsage": "每日早晨配約250c.c.開水，一次2錠。避免與大量乳製品或高蛋白餐同時食用。僅18歲以上。不建議孕期或哺乳期。"
+          },
+          "id": "arkopharma-arkorelax-chill",
+          "images": [
+            {
+              "caption": "艾蔻法官網商品圖。頁面說實品標示可能與網頁圖不同。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/6a7c1072143a06a97cea1bd3/original.png?1786515568=&owner_id=6a02d48df36f26003d678301"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-16",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.cdns.com.tw/articles/1491373",
+              "https://www.styletc.com/article/507463"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "法國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60錠",
+                "platform": "艾蔻法官網",
+                "price": 1690,
+                "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年11月16日中華日報與11月19日Style-TC都寫艾蔻法登台商品含這款Chill錠，12月12日官網現價1690元、劃線1880元。60錠標成30天份，1690除以30約56.33元，靠近威德睡前30包1550元、以一包計約51.67元。差異是法國原裝，把色胺酸、酪胺酸、紅景天、番紅花與維生素B6放在早晨錠，但台灣頁沒有毫克。機會是把每2錠含量印出來，才有辦法跟已標色胺酸35毫克的產品比。風險是官網寫調節生理機能與好心情，這類句子在一般食品有宣稱風險。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "中華日報是上市體驗會，法國在台協會商務處處長與禾麗陽總經理出席，ARKORELAX被寫進首波四大系列。",
+                "url": "https://www.cdns.com.tw/articles/1491373"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "每日早晨2錠，色胺酸、酪胺酸、紅景天、番紅花與維生素B6。",
+            "promotions": [
+              "官網現價1690元、劃線1880元。",
+              "2026-12-12頁面標售完。"
+            ]
+          },
+          "names": {
+            "brand": "Arkopharma 艾蔻法",
+            "formFactor": "tablet",
+            "productEn": "ARKORELAX",
+            "productZh": "ARKORELAX法式植萃Chill嗨嗨配方錠",
+            "variant": "60錠，標成30天份"
+          },
+          "packaging": {
+            "flavours": [
+              "頁面沒有寫口味"
+            ],
+            "formFactor": "錠劑",
+            "packSize": "60錠",
+            "packagingNotes": "官網寫法國原裝，台灣標示可能與網頁圖不同。瓶或鋁箔這次沒有寫明。",
+            "servings": "30份，每日2錠",
+            "userExperience": "待確認。沒有讀到買家描述。食用方式是早晨配水吞服，不是口溶。",
+            "variants": [
+              "60錠單盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cdns.com.tw/articles/1491373",
+              "summary": "待確認。11月16日與11月19日有兩則登台稿，沒有貼文則數。"
+            },
+            "observedDate": "2026-12-12",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "艾蔻法官網",
+              "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "法國原裝，每日早晨2錠",
+              "色胺酸、酪胺酸、紅景天、番紅花、維生素B6放在同一錠",
+              "60錠標成30天份"
+            ],
+            "marketingAngle": "早上兩錠，把白天與夜間的營養故事收成一顆法國錠。",
+            "targetAudience": "會議多、熬夜、容易緊繃的成人。頁面排除未滿18歲、孕期與哺乳期。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60錠",
+            "price": 1690,
+            "priceNote": "2026-12-12官網現價1690元、劃線1880元，並標售完。頁面寫60錠、30天份、每日早晨2錠，1690/30=56.333，記入56.33。沒有看到momo或蝦皮同款價。",
+            "pricePerServing": 56.33,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-12",
+            "platforms": [
+              {
+                "platform": "艾蔻法官網",
+                "rating": "待確認",
+                "ratingCount": "待確認。頁面的評價區塊沒有讀到數字，並標售完。",
+                "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "launch_news",
+              "publisher": "中華日報",
+              "title": "艾蔻法正式登台",
+              "url": "https://www.cdns.com.tw/articles/1491373",
+              "whatItContributes": "2026-11-16上市體驗會，點名ARKORELAX每日2錠與五個成分，總代理出場。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "launch_news",
+              "publisher": "Style-TC",
+              "title": "2026美妝新品牌登台",
+              "url": "https://www.styletc.com/article/507463",
+              "whatItContributes": "2026-11-19交叉寫同一波登台含這款Chill錠與同一組成分。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "brand_site",
+              "publisher": "Arkopharma台灣官網",
+              "title": "ARKORELAX商品頁",
+              "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1",
+              "whatItContributes": "現價1690元、60錠30天份、食用方式、18歲與孕期限制、總代理禾麗陽。沒有毫克。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-12",
+                "platform": "google",
+                "signal": "中華日報2026-11-16寫上市體驗會，ARKORELAX每日2錠，成分點名色胺酸、酪胺酸、紅景天、番紅花、維生素B6。",
+                "url": "https://www.cdns.com.tw/articles/1491373"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "google",
+                "signal": "Style-TC 2026-11-19再次寫首波含ARKORELAX Chill嗨嗨配方錠，成分與中華日報同一組。",
+                "url": "https://www.styletc.com/article/507463"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "other",
+                "signal": "台灣官網現價1690元、劃線1880元，頁面標售完。沒有讀到星等或則數。",
+                "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+              }
+            ],
+            "whyTrending": "2026年11月中法國植萃品牌艾蔻法登台，這款把色胺酸、酪胺酸、紅景天、番紅花和維生素B6做成早晨錠，12月官網仍標1690元。"
+          },
+          "vendor": {
+            "brandOwner": "Arkopharma（中華日報寫品牌創立於1980年，總部在法國Carros）",
+            "manufacturer": "未知個別工廠名。台灣官網寫法國原裝進口，中華日報寫總部在法國Carros，沒有另列代工廠。",
+            "taiwanImporterOrDistributor": "禾麗陽生技股份有限公司（官網頁尾總代理，地址寫台北市內湖區內湖路一段88號）"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "品牌寫SGS 410項農藥與重金屬檢驗通過",
+              "品牌寫已投保2000萬產品責任險，投保金額不是理賠金額"
+            ],
+            "claimRiskNote": "專注、腦霧、大腦保健、精神活力，容易被看成療效。頁面自己也寫沒有醫療效能。專利號是品牌公告，這次沒有打開公報。",
+            "claimedBenefits": [
+              "上市文寫幫助維持專注與精神活力。",
+              "同文把思緒混亂、腦霧、睡不好列成日常困擾，不是寫成療效結果。",
+              "同文寫本產品是一般食品，沒有疾病診斷、治療或預防效能。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "史坦賽薾",
+                "formFactor": "液態飲",
+                "isThisProduct": true,
+                "keyIngredients": "魚針草、艾葉、蛹蟲草、黃耆、當歸、丹參、金線蓮。每包毫克待確認。",
+                "name": "顧神薴本草飲",
+                "price": "TWD 2980／30包",
+                "pricePerServing": "以每日1包計約99.33元",
+                "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、海藻鈣、Next IgY、KeepCalm益生菌。毫克待確認。",
+                "name": "初抗抗GABA鎂益夜",
+                "price": "TWD 1080／60粒",
+                "pricePerServing": "TWD 36（每日2粒）",
+                "url": "https://www.enkibio.com/products/magensium"
+              },
+              {
+                "brand": "威德",
+                "formFactor": "細顆粒",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫GABA、色胺酸、南非醉茄、芝麻萃取、維生素E。每包GABA 45毫克、色胺酸35毫克見商品說明的一包用量。",
+                "name": "益生菌睡前專用",
+                "price": "官網優惠售價TWD 1550／30包",
+                "pricePerServing": "以每日1包計約51.67元",
+                "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "七味都沒有每包毫克。若做同類草本飲，應把每味萃取量印出來，否則無法比較。",
+              "2980元、每日1包約99.33元，每日2包約198.67元，高於膠囊型的一天36到52元。入門可做10到15包，或寫清一天1包的理由。",
+              "專注、腦霧、大腦保健不要當主標。頁面已經寫是一般食品，賣點可以留在七味名稱、無額外加糖與鋁袋。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從品牌2026-05-27上市文開始，對到4月24日「預計5月」與LinkedIn 3月「5月即將上市」，三則都指向2026年5月，沒有找到更早的販售頁。momo、蝦皮、PChome這次沒有對到商品頁。各味毫克與買家評價沒有讀到，含量與口碑寫待確認。專利公報沒有打開。",
+            "scoutDate": "2026-12-12"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "不建議嬰幼兒、兒童、孕婦與真菌過敏者。體質虛寒、腸胃弱者不宜多食。孕婦、哺乳、特殊體質或服藥者，食用前先問專業人員。文內寫全素可食。保存期限寫24個月。",
+            "fullIngredientList": "品牌2026-05-27上市文：植萃液（水、魚針草、艾葉、蛹蟲草、黃耆、當歸、丹參、金線蓮）、羅漢果醣苷萃取物（羅漢果醣苷萃取物、麥芽糊精）、玉米醣膠、檸檬酸、薄荷粉（辛煸基丁二酸鈉澱粉、薄荷腦、香料、丙二醇）。各味草藥的毫克或萃取比例沒有寫。文內另寫不額外添加糖、不添加防腐劑、不添加人工色素。薄荷粉括號裡有香料。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "魚針草"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "艾葉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "蛹蟲草"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "黃耆"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "當歸"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "丹參"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "金線蓮"
+              }
+            ],
+            "suggestedUsage": "建議每日1到2包，鋁袋拆封後直接喝。喝前搖勻，開封後儘速喝完。"
+          },
+          "id": "stemcell-goshining-drink",
+          "images": [
+            {
+              "caption": "品牌上市文的網頁分享圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://stemcell-bgh.tw/uploads/seo_meta_tag/image/34/%E9%A1%A7%E7%A5%9E%E8%96%B4%E7%B6%B2%E9%A0%81%E5%9C%96-04.webp"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-27",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+              "https://stemcell-bgh.tw/zh-TW/blogs/%E9%9B%99%E5%96%9C%E8%87%A8%E9%96%80%E9%A1%A7%E7%A5%9E%E8%96%B4%E6%9C%AC%E8%8D%89%E9%A3%B2%E7%8D%B2%E5%8F%B0%E7%81%A3%E7%99%BC%E6%98%8E%E5%B0%88%E5%88%A9%E5%86%8D%E5%A5%AA%E5%A4%A7%E8%85%A6%E4%BF%9D%E5%81%A5%E5%89%B5%E6%96%B0%E7%94%A2%E5%93%81%E7%8D%8E"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30毫升×30包",
+                "platform": "史坦賽薾官網上市文",
+                "price": 2980,
+                "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "品牌2026年4月24日寫預計5月上市，5月27日同一網站公告新品上市，市售價2980元、30包、每包30毫升。以每日1包計約99.33元，若喝到頁面寫的每日2包則一天約198.67元，高於恩基GABA鎂益夜一天36元。差異是七味草本的液態隨身包，各味毫克沒有寫，品牌另寫專利I922252，公報這次沒有打開。機會是做成含量看得到的草本飲。風險是專注與腦霧的句子有宣稱風險，而且交叉來源目前都還是品牌自己的頁。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "上市文用七味草本、不額外加糖、隨身鋁袋當主視覺說明。",
+                "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "日日滋養，為專注生活而生。",
+            "promotions": [
+              "待確認。上市文只寫市售價2980元，沒有看到折扣。"
+            ]
+          },
+          "names": {
+            "brand": "史坦賽薾",
+            "formFactor": "drink",
+            "productEn": "GO SHINING Herbal Drink",
+            "productZh": "顧神薴本草飲",
+            "variant": "30毫升×30包"
+          },
+          "packaging": {
+            "flavours": [
+              "頁面寫薄荷粉，沒有另列口味名"
+            ],
+            "formFactor": "液態鋁袋",
+            "packSize": "30毫升×30包",
+            "packagingNotes": "鋁袋，拆封直接喝，喝前搖勻。4月文寫一日份鋁袋。沒有吸嘴的描述。",
+            "servings": "以每日1包計為30份。頁面允許每日2包。",
+            "userExperience": "待確認。沒有讀到買家對味道或口感的描述。成分有薄荷粉與羅漢果醣苷。",
+            "variants": [
+              "30包盒裝"
+            ]
+          },
+          "patent": {
+            "note": "品牌寫台灣發明專利I922252。這次沒有打開專利公報，所以不標成已核對的有。",
+            "refs": [
+              "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+            ],
+            "status": "unknown"
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+              "summary": "待確認。公開頁主要是品牌2026年3月到5月的三則預告與上市文，沒有貼文則數。"
+            },
+            "observedDate": "2026-12-12",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "史坦賽薾官網",
+              "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "七味草本液，30毫升鋁袋，每日1到2包",
+              "品牌寫不額外加糖、不加防腐劑與人工色素",
+              "品牌寫台灣發明專利I922252，公報這次沒有打開"
+            ],
+            "marketingAngle": "用一包草本飲代替瓶瓶罐罐，放進用腦的日子。",
+            "targetAudience": "長時間用腦、熬夜、高壓工作的成人。頁面排除嬰幼兒、兒童、孕婦與真菌過敏者。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30毫升×30包",
+            "price": 2980,
+            "priceNote": "上市文寫市售價2980元、每盒30包。建議每日1到2包。這裡以每日1包為1份，2980/30=99.333，記入99.33。若每日2包，一盒是15天，一天約198.67元。12月12日沒有找到momo、蝦皮或PChome商品頁，現貨是不是仍只走官網或Line，待確認。",
+            "pricePerServing": 99.33,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-12",
+            "platforms": [
+              {
+                "platform": "史坦賽薾官網",
+                "rating": "待確認",
+                "ratingCount": "待確認。上市文沒有評價區。",
+                "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "brand_pr",
+              "publisher": "史坦賽薾生醫",
+              "title": "顧神薴本草飲新品上市",
+              "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+              "whatItContributes": "2026-05-27上市、2980元、30包、完整成分句、食用方式與警語。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "brand_pr",
+              "publisher": "史坦賽薾生醫",
+              "title": "獲專利與大腦保健創新產品獎",
+              "url": "https://stemcell-bgh.tw/zh-TW/blogs/%E9%9B%99%E5%96%9C%E8%87%A8%E9%96%80%E9%A1%A7%E7%A5%9E%E8%96%B4%E6%9C%AC%E8%8D%89%E9%A3%B2%E7%8D%B2%E5%8F%B0%E7%81%A3%E7%99%BC%E6%98%8E%E5%B0%88%E5%88%A9%E5%86%8D%E5%A5%AA%E5%A4%A7%E8%85%A6%E4%BF%9D%E5%81%A5%E5%89%B5%E6%96%B0%E7%94%A2%E5%93%81%E7%8D%8E",
+              "whatItContributes": "2026-04-24寫當時尚未上市、預計2026年5月上市，與5月27日不矛盾。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "social",
+              "publisher": "史坦賽薾生醫",
+              "title": "品牌LinkedIn預告",
+              "url": "https://www.linkedin.com/posts/stemcell-biotech_goshining-goshining-goshining-activity-7441053947810938881-A8SZ",
+              "whatItContributes": "2026-03-21貼文寫5月即將上市。搜尋摘要看得到這句，完整貼文互動數沒有讀到。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-12",
+                "platform": "other",
+                "signal": "2026-05-27品牌文寫新品上市，30毫升×30包，市售價2980元，並列出完整成分句。",
+                "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "other",
+                "signal": "品牌LinkedIn 2026-03-21寫2026年5月即將上市。這次沒有讀到按讚或留言數。",
+                "url": "https://www.linkedin.com/posts/stemcell-biotech_goshining-goshining-goshining-activity-7441053947810938881-A8SZ"
+              }
+            ],
+            "whyTrending": "品牌2026年5月27日公告這款七味草本飲上市，4月還寫當時尚未上市。12月公開頁仍只有品牌自己的上市文與市售價2980元。"
+          },
+          "vendor": {
+            "brandOwner": "史坦賽薾生醫股份有限公司",
+            "manufacturer": "史坦賽薾生醫股份有限公司（上市文寫台灣研發製造、負責廠商為該公司。沒有另列代工廠名稱）",
+            "taiwanImporterOrDistributor": "史坦賽薾生醫股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "這次看到的是蛋白質與膳食纖維的營養描述，沒有寫治療疾病。頁面沒有蛋白質公克，不宜自己補上高蛋白的克數。全素與加牛奶的沖泡建議要分開說。",
+            "claimedBenefits": [
+              "工商時報引業者的說法：補充植物性蛋白質，並保留穀物蔬果風味。",
+              "momo頁寫補充蛋白質、膳食纖維與多元植物，全素可食。",
+              "新聞稿比較經典款較輕盈、高蛋白款較有豆香與飽足。這是品牌對口感的描述。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "統欣生技",
+                "formFactor": "沖泡粉",
+                "isThisProduct": true,
+                "keyIngredients": "豌豆蛋白、大豆分離蛋白、難消化性麥芽糊精與穀物蔬果。每包24公克。蛋白質公克待確認。",
+                "name": "高蛋白五行精力湯",
+                "price": "momo三盒組TWD 2000。單盒價待確認。",
+                "pricePerServing": "待確認。每盒包數頁面不一致。",
+                "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "分離乳清蛋白。PChome頁寫每份蛋白質15公克、BCAA 4000毫克。",
+                "name": "飲料系分離乳清蛋白",
+                "price": "TWD 249／5包",
+                "pricePerServing": "TWD 49.8",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+              },
+              {
+                "brand": "統欣生技",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫55種穀麥蔬果與膳食纖維。沒有把豌豆蛋白或大豆分離蛋白寫成這款的主標。",
+                "name": "蔬果五行精力湯",
+                "price": "官網TWD 590／15包。會員價529元。",
+                "pricePerServing": "以590元、15包計約39.33元",
+                "url": "https://www.uni-biotech.com/zh-tw/goods.php?act=view&id=29"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "上架前先把每盒包數定成一個數字，並標每包蛋白質公克。現在無法和桂格每份15公克蛋白質比較。",
+              "公開單盒價。現在只看到三盒2000元，經典蔬果五行是590元15包，高蛋白款多付多少看不出來。",
+              "成分有小麥、燕麥、芝麻、堅果、芒果。若要給較多素食者，做一個少麩質、少堅果的版本，並把全素和加牛奶分成兩種吃法。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從工商時報2026-11-27的推出稿找到品名，momo購物台補上成分與三盒價格，Gleauty上的11月14日貼文對到同一個11月，沒有更早的上架日。經典款仍在官網，所以這款當成新配方的新品項，不是只換口味。蛋白質公克與每盒包數沒有統一，每份價格留空。官網商城這次沒有打開高蛋白款的單盒頁。",
+            "scoutDate": "2026-12-12"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "momo備註：食用不適即停並詢問專業人員。特殊體質或服藥者先問醫師。懷孕或哺乳中婦女及對主要成分過敏者忌食。含大豆、麩質穀類、芝麻、堅果、芒果。沉澱物為穀物蔬果纖維。新聞稿寫全素，但加牛奶就不是全素吃法，那是頁面的沖泡建議。",
+            "fullIngredientList": "momo購物台內容物：燕麥粉、葡萄糖、難消化性麥芽糊精(玉米來源可溶性纖維)、豌豆蛋白、複合穀粉(紅小麥、非基因黃豆、燕麥片、玉米、小米、糙米、黑糯米、紅豆、黑豆、綠豆、淮山、薏仁、大麥仁、蕎麥)、雜糧粉(狼尾草、黑芝麻、明日葉、菠菜、芹菜、糙米、高麗菜、大麥草、杏仁、紅蘿蔔、番茄、黑糯米、南瓜、蓮子、牛蒡、紫山藥、香菇)、大豆分離蛋白(大豆分離蛋白、大豆卵磷脂)、綠茶粉、關華豆膠、極萃野菜青汁蔬菜粉(大麥若葉、桑葉、極萃野菜青汁(菠菜、羽衣甘藍、高麗菜、小松菜、青江菜、青油菜、地瓜葉、小白菜、廣島菜、小芥菜、山筒蒿、黑葉白菜、莧菜、蘿蔓、青花菜、芹菜、味美菜、優愛菜、甜菜心、苜蓿芽、青花苗、紅高麗苗、蘿蔔嬰)、小麥若葉、明日葉、辣木葉)、綜合果汁粉(砂糖、麥芽糊精、綜合水果濃縮汁、檸檬酸、檸檬酸鈉、香料、蘋果酸、β-胡蘿蔔素)、植物萃取粉(微結晶狀α-纖維素、玉米澱粉、紅景天、丹參、決明子、洛神花、桑葉、荷葉、山楂、甘草)、紅棗枸杞萃取粉(微結晶狀α-纖維素、玉米澱粉、麥芽糊精、西洋參、紅棗、枸杞、黃耆、甘草)、蕎麥粉(含維生素B)。每包24公克。蛋白質公克、熱量與維生素B毫克，這次頁面沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "豌豆蛋白"
+              },
+              {
+                "amountPerServing": "待確認。括號寫含大豆卵磷脂。",
+                "brandedIngredient": "",
+                "name": "大豆分離蛋白"
+              },
+              {
+                "amountPerServing": "待確認。頁面寫玉米來源可溶性纖維。",
+                "brandedIngredient": "",
+                "name": "難消化性麥芽糊精"
+              }
+            ],
+            "suggestedUsage": "每包沖120到150毫升溫開水，濃淡自調。可加牛奶或豆漿。沒有寫每日包數上限。"
+          },
+          "id": "tongxin-high-protein-soup",
+          "images": [
+            {
+              "caption": "工商時報2026-11-27配圖，註明業者提供。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://images.ctee.com.tw/newsphoto/2026-11-27/1024/20261127700493.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-27",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ctee.com.tw/news/20261127700490-431207",
+              "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "3盒組。單盒包數頁面寫15包與12包，不一致",
+                "platform": "momo購物台",
+                "price": 2000,
+                "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "工商時報2026年11月27日寫統欣推出全素高蛋白精力湯，11月14日已有體驗貼文把同一品名稱為全新升級。12月12日momo購物台三盒組2000元，規格欄同時寫每盒15包和每盒12包，蛋白質公克沒有，所以每份價格這次不算。對照桂格飲料系分離乳清PChome 249元5包、每份蛋白質15公克。差異是在穀物精力湯上加入豌豆蛋白與大豆分離蛋白，經典蔬果五行官網仍以590元在賣。機會是全素、可沖泡的植物蛋白。風險是包數矛盾，而且成分含麩質穀類，不能直接說成所有素食者都能無負擔喝。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "工商時報配圖註明業者提供，內文比較經典款與高蛋白款的口感。",
+                "url": "https://www.ctee.com.tw/news/20261127700490-431207"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "雙植物蛋白搭配78種植萃，全素可沖。",
+            "promotions": [
+              "momo購物台標三盒組特價2000元，頁面寫直播限定。",
+              "11月14日貼文寫限量100名免費體驗3包，分享心得再送正裝1盒。表單連結不收進這份資料。"
+            ]
+          },
+          "names": {
+            "brand": "統欣生技",
+            "formFactor": "powder",
+            "productEn": "無英文品名。工商時報與momo頁都只用中文品名。",
+            "productZh": "高蛋白五行精力湯",
+            "variant": "每包24公克。每盒包數頁面不一致"
+          },
+          "packaging": {
+            "flavours": [
+              "新聞稿寫高蛋白款有豆香，經典款較清爽。沒有另列水果口味名。"
+            ],
+            "formFactor": "沖泡粉，獨立包",
+            "packSize": "每包24公克。momo同時寫15包/盒與12包/盒。",
+            "packagingNotes": "獨立包，沖120到150毫升。三盒是直播組。單盒是不是15包或12包，頁面沒有統一。",
+            "servings": "待確認",
+            "userExperience": "待確認。新聞稿寫入口有豆香、口感綿密，那是品牌說法。體驗活動的心得這次沒有讀到。",
+            "variants": [
+              "momo三盒組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.ctee.com.tw/news/20261127700490-431207",
+              "summary": "待確認。看到工商時報一則，以及11月14日、11月20日使用這個品名的貼文，沒有則數。"
+            },
+            "observedDate": "2026-12-12",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo購物台",
+              "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "豌豆蛋白加大豆分離蛋白",
+              "新聞稿寫78種植萃，沿用精力湯的穀物蔬果",
+              "獨立包，可沖水、牛奶或豆漿"
+            ],
+            "marketingAngle": "熟悉的精力湯風味，多一份植物蛋白。",
+            "targetAudience": "想在穀物精力湯裡多補植物蛋白的人，含全素飲食者。孕婦與哺乳頁面寫忌食。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "3盒組（單盒包數未定）",
+            "price": 2000,
+            "priceNote": "2026-12-12 momo購物台三盒組特價2000元。規格欄第1點寫15包/盒×3，第3點寫24公克/包、12包/盒。包數矛盾，所以不算每份價格，單盒價也待確認。官網這次只看到經典蔬果五行精力湯590元15包，沒有高蛋白款的單盒價。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。11月14日貼文在找體驗者，這次沒有讀到完成後的買家原文。"
+            ],
+            "observedDate": "2026-12-12",
+            "platforms": [
+              {
+                "platform": "momo購物台",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "launch_news",
+              "publisher": "工商時報",
+              "title": "統欣推出全素高蛋白精力湯",
+              "url": "https://www.ctee.com.tw/news/20261127700490-431207",
+              "whatItContributes": "2026-11-27寫推出、雙植物蛋白與78種植萃，並與經典款、舒眠款區隔。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo購物台三盒組",
+              "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891",
+              "whatItContributes": "完整成分、每包24公克、三盒2000元、廠商地址，以及15包和12包的矛盾。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "social",
+              "publisher": "Gleauty收錄的統欣貼文",
+              "title": "統欣貼文彙整頁",
+              "url": "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech",
+              "whatItContributes": "2026-11-14體驗文已用高蛋白五行精力湯這個品名，並寫全新升級。用來對到11月，不是另一個上市月。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "brand_site",
+              "publisher": "統欣生技",
+              "title": "經典蔬果五行精力湯",
+              "url": "https://www.uni-biotech.com/zh-tw/goods.php?act=view&id=29",
+              "whatItContributes": "經典款仍在官網，590元15包、55種穀麥蔬果。高蛋白款沒有出現在這頁。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-12",
+                "platform": "google",
+                "signal": "工商時報2026-11-27寫推出全素高蛋白精力湯，大豆蛋白、豌豆蛋白與78種植萃。沒有寫價格。",
+                "url": "https://www.ctee.com.tw/news/20261127700490-431207"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "momo",
+                "signal": "momo購物台三盒組標特價2000元。規格欄同時出現15包/盒與12包/盒。沒有讀到銷量或星等。",
+                "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "other",
+                "signal": "該頁列出2026-11-14的貼文，寫找100位體驗者，並稱高蛋白五行精力湯全新升級。沒有讀到原貼的按讚數。",
+                "url": "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech"
+              }
+            ],
+            "whyTrending": "2026年11月統欣在經典精力湯之外推出加了豌豆蛋白與大豆分離蛋白的全素款，11月27日見報，momo購物台有三盒組。"
+          },
+          "vendor": {
+            "brandOwner": "統欣生技股份有限公司",
+            "manufacturer": "統欣生技股份有限公司（momo頁製造廠商欄，地址台南市安南區科技五路71號）",
+            "taiwanImporterOrDistributor": "統欣生技股份有限公司"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "專攻壞菌、修護、調節生理機能、無藥物副作用、病後補養，這些句子有療效或藥品暗示的風險。好食課已寫產品非藥物。專利與500篇試驗是品牌頁的話，公報與論文這次沒有打開。",
+            "claimedBenefits": [
+              "官網寫調整內在、高麗菜精全力支援、綜合酵素提高消化吸收率。",
+              "大樹文案寫不怕漲漲、灼燒、悶堵，並寫提升修護力、維持消化道機能平穩。",
+              "官網問答寫無藥物副作用、不會產生依賴。這是品牌說法。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "恩基生醫",
+                "formFactor": "錠劑",
+                "isThisProduct": true,
+                "keyIngredients": "每錠鋅3.3毫克、麩醯胺酸50毫克。蛋黃粉、高麗菜萃取、綜合消化酵素有列名，毫克待確認。",
+                "name": "捍幽適",
+                "price": "TWD 1880／60錠",
+                "pricePerServing": "依標示1錠為一份，約31.33元",
+                "url": "https://www.enkibio.com/products/aegisllent"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "粉劑",
+                "isThisProduct": false,
+                "keyIngredients": "蜂蜜粉、高鉀氧基果膠、大豆發酵物、碳酸鈣、NextIgY-HP蛋黃粉、丁香花蕾萃取物、陳皮萃取物。毫克頁面寫詳閱包裝。",
+                "name": "捍速適",
+                "price": "TWD 388／6包",
+                "pricePerServing": "單包約64.67元。頁面寫每日2次、每次1包，則一天約129.33元。",
+                "url": "https://www.enkibio.com/products/aegistant"
+              },
+              {
+                "brand": "健康好時光",
+                "formFactor": "粉劑",
+                "isThisProduct": false,
+                "keyIngredients": "八株有菌號的益生菌、Fibryxa玉米纖維、菊苣纖維、益生菌發酵粉。每包菌數待確認。",
+                "name": "純淨暢快益生菌",
+                "price": "Yahoo商品頁TWD 299／30包",
+                "pricePerServing": "以每日1包計約9.97元",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "每天吃1錠或2錠要定成一個，並和營養標示的一份對上。現在標示、2025年藥師句、2026年文案三處不一樣。",
+              "鋅和麩醯胺酸有毫克，蛋黃粉、高麗菜萃取、五種酵素沒有。同類錠應把這三項的每錠毫克補上。",
+              "1880元若一天2錠約62.67元，已高於同牌捍速適的單包價。第一屏應寫一天成本，而不是只寫50萬顆。",
+              "壞菌、修護、無副作用不要當主標。過敏原要寫成看得到的蛋、乳、大豆，不要出現對不上的「大牛奶」。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從經濟日報2025-11-19與好食課2025-11-17對上同一個上市週。品牌站2026-03-25的文章註明轉載，不拿來當上市日。成分、1880元與每錠鋅、麩醯胺酸改讀官網，再用大樹頁對過。50萬顆只當品牌句。每天1錠或2錠沒有統一。IG、蝦皮、momo這次沒有對到同款銷量。",
+            "scoutDate": "2026-12-12"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "成分有蛋黃粉、乳糖、分離大豆蛋白。大樹頁寫「含大牛奶、大豆及其製品」，「大牛奶」和成分對不上，蛋是否被寫進去待確認。官網投保字號寫17336字第14ML001315號，大樹頁寫17336字第13ML001123號，兩頁不一致。孕婦及授乳婦大樹頁寫食用前問醫藥人員。",
+            "fullIngredientList": "官網與大樹成分相同這一段：微結晶狀α-纖維素、乳糖(乳糖、麥芽糊精)、脂肪酸甘油酯、蛋黃粉（大樹寫NEXTIGY蛋黃粉）、高麗菜萃取粉(高麗菜萃取物、麥芽糊精)、二氧化矽、麩醯胺酸、分離大豆蛋白、鹿角菜膠、羥丙基甲基纖維素、聚乙二醇99.99%(聚乙二醇、二丁基羥基甲苯(抗氧化劑))、聚乙烯吡咯烷酮、麥芽糊精、綜合消化酵素(麥芽糊精、綜合消化酵素(α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶))、葡萄糖酸鋅、硬脂酸鎂。營養標示：每一份量1錠，本包裝60份，每份鋅3.3毫克、麩醯胺酸50毫克。蛋黃粉、高麗菜萃取、酵素的毫克沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "3.3毫克／1錠",
+                "brandedIngredient": "葡萄糖酸鋅",
+                "name": "鋅"
+              },
+              {
+                "amountPerServing": "50毫克／1錠",
+                "brandedIngredient": "",
+                "name": "麩醯胺酸"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Next-IgY。大樹標NEXTIGY，官網成分欄寫蛋黃粉。",
+                "name": "蛋黃粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "新聞稿寫VitU高麗菜精華",
+                "name": "高麗菜萃取粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "新聞稿寫DigeZyme。成分欄寫α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶。",
+                "name": "綜合消化酵素"
+              }
+            ],
+            "suggestedUsage": "營養標示的一份是1錠。官網與大樹文案寫每天2錠。2025-11-17好食課引蔡翔宥說建議每日一顆。三處不一致，這份以標示的1錠為一份，每天實際吃幾錠待品牌統一。"
+          },
+          "id": "enki-hanyou-tablet",
+          "images": [
+            {
+              "caption": "恩基官網商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/6a5d9a406884d171d6f37671/original.jpg?1784519232=&owner_id=697331f70a8bee0052ba05ef"
+            },
+            {
+              "caption": "大樹健康購物網商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://photo.greattree.com.tw/Photo/189391/189391-00-02_s.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2025-11-17",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/",
+              "https://money.udn.com/money/story/11800/9148791"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60錠",
+                "platform": "恩基生醫官網",
+                "price": 1880,
+                "url": "https://www.enkibio.com/products/aegisllent"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60錠",
+                "platform": "大樹健康購物網",
+                "price": 1880,
+                "url": "https://shop.greattree.com.tw/product?SaleID=2504290001"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "好食課2025年11月17日與經濟日報2025年11月19日都寫捍幽適上市，2026年3月的品牌文是轉載，不拿來當上市日。12月12日官網與大樹標價都是1880元、60錠，營養標示一份1錠含鋅3.3毫克與麩醯胺酸50毫克，文案另寫每天2錠。照標示60份計算約31.33元，若依每天2錠則約62.67元，同牌捍速適是388元6包。差異是錠劑加上蛋黃粉、高麗菜萃取、麩醯胺酸、鋅和綜合消化酵素，不是益生菌粉。機會是藥局通路與成分表已經公開。風險是壞菌、修護、調節生理機能等句子有宣稱風險，過敏原文字也和大樹頁不一致。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網主標是守護消化道、每天2錠、開賣狂銷50萬顆。",
+                "url": "https://www.enkibio.com/products/aegisllent"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "蔡翔宥",
+                "platform": "好食課合作文，文中職稱是大樹藥局藥師",
+                "url": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/"
+              }
+            ],
+            "keyMessaging": "長效補給，每天吃錠，成分含蛋黃粉、高麗菜、麩醯胺酸、鋅與消化酵素。",
+            "promotions": [
+              "單盒1880元、劃線2350元。",
+              "官網多組價寫2盒每盒1830元、6盒每盒1425元、10盒每盒1215元。"
+            ]
+          },
+          "names": {
+            "brand": "恩基生醫",
+            "formFactor": "tablet",
+            "productEn": "無英文品名。官網路徑有 aegisllent，商品標題沒有把這個字寫成英文品名。",
+            "productZh": "捍幽適",
+            "variant": "60錠"
+          },
+          "packaging": {
+            "flavours": [
+              "頁面沒有寫口味"
+            ],
+            "formFactor": "錠劑",
+            "packSize": "60錠",
+            "packagingNotes": "盒裝錠劑。瓶裝或鋁箔這次沒有寫明。保存寫25度C以下、避免受潮。保存期限720天。",
+            "servings": "營養標示寫60份。文案的每天2錠會變成30天。",
+            "userExperience": "待確認。沒有讀到買家對吞服或味道的描述。它是配水吞的錠，不是粉包。",
+            "variants": [
+              "60錠單盒",
+              "2盒、6盒、10盒組"
+            ]
+          },
+          "patent": {
+            "note": "頁面寫美國、德國、日本、台灣多項專利，以及Next-IgY、SoteGuard。這次沒有打開公報，不標成已核對的有。",
+            "refs": [
+              "https://www.enkibio.com/products/aegisllent"
+            ],
+            "status": "unknown"
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/",
+              "summary": "待確認。2025年11月有好食課與經濟日報，2026年3月品牌站轉載同一題，沒有貼文則數。"
+            },
+            "observedDate": "2026-12-12",
+            "rankings": [],
+            "soldCount": {
+              "count": "官網寫開賣狂銷50萬顆。這是品牌頁句子，不是大樹或momo的已售計數。",
+              "platform": "恩基生醫官網",
+              "url": "https://www.enkibio.com/products/aegisllent"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "60錠，標示每錠鋅3.3毫克、麩醯胺酸50毫克",
+              "蛋黃粉、高麗菜萃取、綜合消化酵素放在同一錠",
+              "大樹與官網現價都是1880元"
+            ],
+            "marketingAngle": "把長效消化錠放在藥局，和同牌的粉包分成兩種用法。",
+            "targetAudience": "外食、吃太快、想做較長期消化保養的成人。好食課也點名銀髮與聚餐，那是通路文的說法。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60錠",
+            "price": 1880,
+            "priceNote": "2026-12-12官網與大樹都是1880元，官網劃線2350元。營養標示寫每一份量1錠、本包裝60份，1880/60=31.333，記入31.33。官網與大樹文案另寫每天2錠，若照2錠，一盒30天、一天約62.67元。2025-11-17好食課引藥師說建議每日一顆，和現在的2錠文案不同。多盒價官網寫2盒1830元、6盒1425元、10盒1215元，都是每盒單價。",
+            "pricePerServing": 31.33,
+            "servings": 60
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-12",
+            "platforms": [
+              {
+                "platform": "恩基生醫官網",
+                "rating": "待確認",
+                "ratingCount": "待確認。評價區沒有讀到則數。",
+                "url": "https://www.enkibio.com/products/aegisllent"
+              },
+              {
+                "platform": "大樹健康購物網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://shop.greattree.com.tw/product?SaleID=2504290001"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-12",
+              "channel": "launch_news",
+              "publisher": "好食課",
+              "title": "好食課：捍速適、捍幽適上市",
+              "url": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/",
+              "whatItContributes": "發佈日期2025-11-17，寫兩款新品上市，並引藥師建議每日一顆。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "大樹攜手臺大食科所推出恩基",
+              "url": "https://money.udn.com/money/story/11800/9148791",
+              "whatItContributes": "2025-11-19交叉寫同一波首發含捍幽適，並點名酵素、高麗菜、麩醯胺酸與鋅。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "brand_site",
+              "publisher": "恩基生醫",
+              "title": "捍幽適商品頁",
+              "url": "https://www.enkibio.com/products/aegisllent",
+              "whatItContributes": "1880元、完整成分、每錠鋅3.3毫克與麩醯胺酸50毫克、每天2錠文案、多盒價格。"
+            },
+            {
+              "accessed": "2026-12-12",
+              "channel": "ecommerce",
+              "publisher": "大樹健康購物網",
+              "title": "大樹商品頁",
+              "url": "https://shop.greattree.com.tw/product?SaleID=2504290001",
+              "whatItContributes": "同樣1880元與同一段成分、營養標示，以及過敏原句子和投保字號與官網不完全相同。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-12",
+                "platform": "google",
+                "signal": "經濟日報2025-11-19寫大樹與臺大食科所推出恩基，首波含捍幽適，並點名Next-IgY、DigeZyme、高麗菜精華、麩醯胺酸與鋅。",
+                "url": "https://money.udn.com/money/story/11800/9148791"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "other",
+                "signal": "大樹健康購物網標價1880元、60錠。行銷句寫每天2錠。這次沒有讀到星等或已售數。",
+                "url": "https://shop.greattree.com.tw/product?SaleID=2504290001"
+              },
+              {
+                "observedDate": "2026-12-12",
+                "platform": "other",
+                "signal": "官網現價1880元、劃線2350元，並寫開賣狂銷50萬顆。這句是品牌頁文字，不是通路計數。評價區沒有讀到則數。",
+                "url": "https://www.enkibio.com/products/aegisllent"
+              }
+            ],
+            "whyTrending": "2025年11月大樹與恩基把捍幽適當長效消化錠推出，2026年12月官網與大樹仍標1880元，文案繼續寫每天2錠。"
+          },
+          "vendor": {
+            "brandOwner": "恩基生醫股份有限公司",
+            "manufacturer": "恩基生醫股份有限公司（大樹與官網的製造或負責廠商欄都是這家，地址桃園市桃園區復興路186號20樓。沒有另列工廠名）",
+            "taiwanImporterOrDistributor": "恩基生醫股份有限公司。大樹藥局是2025年11月新聞寫的上市通路。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-12 保健新品"
+    },
+    {
+      "channelsCovered": [
         "brand_pr",
         "ecommerce",
         "influencer",
@@ -4357,6 +5764,555 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "調節生理機能、好心情、神經系統健康，若產品不是查驗登記的健康食品，這些句子有被看成療效或健康食品宣稱的風險。台灣頁沒有毫克，不能把國外包裝的毫克當成台灣標示。",
+        "claimedBenefits": [
+          "官網寫維生素B6有助於增進神經系統的健康。",
+          "官網寫調節生理機能，由內而外散發好心情。",
+          "中華日報寫這是每日Chill營養補充，不是藥。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "Arkopharma 艾蔻法",
+            "formFactor": "錠劑",
+            "isThisProduct": true,
+            "keyIngredients": "色胺酸、酪胺酸、紅景天、番紅花、維生素B6。台灣頁毫克待確認。",
+            "name": "ARKORELAX法式植萃Chill嗨嗨配方錠",
+            "price": "TWD 1690／60錠",
+            "pricePerServing": "TWD 56.33（每日2錠）",
+            "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+          },
+          {
+            "brand": "威德",
+            "formFactor": "細顆粒",
+            "isThisProduct": false,
+            "keyIngredients": "商品說明的一包用量寫GABA 45毫克、色胺酸35毫克。每日2包的區塊寫GABA 90毫克、色胺酸70毫克、南非醉茄250毫克。30包。",
+            "name": "益生菌睡前專用",
+            "price": "官網優惠售價TWD 1550／30包。同頁另寫一件9折1480元。",
+            "pricePerServing": "以1550元、每日1包計約51.67元",
+            "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、海藻鈣、Next IgY、KeepCalm益生菌。毫克數商品頁寫詳閱包裝。",
+            "name": "初抗抗GABA鎂益夜",
+            "price": "TWD 1080／60粒",
+            "pricePerServing": "TWD 36（每日2粒）",
+            "url": "https://www.enkibio.com/products/magensium"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "台灣頁沒有毫克。自己的產品應把每2錠的色胺酸、酪胺酸、紅景天、番紅花、維生素B6毫克印在商品頁，不要只寫有添加。",
+          "現價一天約56.33元，靠近威德睡前一包約51.67元，而威德已經寫出色胺酸35毫克。要做出差異，先把含量寫出來，或把一天價格放到50元附近。",
+          "調節生理機能、好心情不適合當一般食品的主標。文案可以改成早晨2錠、五個成分名稱與食用注意。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從中華日報2026-11-16的品牌登台稿看到ARKORELAX，Style-TC 11月19日對到同一週。成分名稱、1690元與30天份改讀台灣官網。9月15日另有FORCAPIL的登台稿，那篇沒有寫這款錠，所以這款用11月16日。義大利官網的毫克沒有抄進來。蝦皮、momo、IG這次沒有對到同款。",
+        "scoutDate": "2026-12-12"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "頁面寫無麩質。18歲以下、孕期與哺乳期不建議。乳製品與高蛋白餐的間隔是食用提示，不是過敏原宣告。其他過敏原待確認。",
+        "fullIngredientList": "台灣官網沒有完整輔料表，也沒有每2錠毫克。頁面點名的成分是色胺酸、酪胺酸（文內另寫左旋酪胺酸、L-色胺酸）、紅景天、番紅花、維生素B6。頁面寫無麩質、無防腐劑、無化學色素，並註明因應台灣標示，實品包裝文字可能與網頁圖片不同，請以實品為主。義大利官網有另一份成分與毫克，不抄成台灣標示。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。台灣頁只寫有添加，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "色胺酸"
+          },
+          {
+            "amountPerServing": "待確認。台灣頁只寫有添加，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "酪胺酸"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "紅景天"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "番紅花"
+          },
+          {
+            "amountPerServing": "待確認。頁面只寫有助於增進神經系統的健康，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "維生素B6"
+          }
+        ],
+        "suggestedUsage": "每日早晨配約250c.c.開水，一次2錠。避免與大量乳製品或高蛋白餐同時食用。僅18歲以上。不建議孕期或哺乳期。"
+      },
+      "id": "arkopharma-arkorelax-chill",
+      "images": [
+        {
+          "caption": "艾蔻法官網商品圖。頁面說實品標示可能與網頁圖不同。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/6a7c1072143a06a97cea1bd3/original.png?1786515568=&owner_id=6a02d48df36f26003d678301"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-16",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.cdns.com.tw/articles/1491373",
+          "https://www.styletc.com/article/507463"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "法國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60錠",
+            "platform": "艾蔻法官網",
+            "price": 1690,
+            "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年11月16日中華日報與11月19日Style-TC都寫艾蔻法登台商品含這款Chill錠，12月12日官網現價1690元、劃線1880元。60錠標成30天份，1690除以30約56.33元，靠近威德睡前30包1550元、以一包計約51.67元。差異是法國原裝，把色胺酸、酪胺酸、紅景天、番紅花與維生素B6放在早晨錠，但台灣頁沒有毫克。機會是把每2錠含量印出來，才有辦法跟已標色胺酸35毫克的產品比。風險是官網寫調節生理機能與好心情，這類句子在一般食品有宣稱風險。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "中華日報是上市體驗會，法國在台協會商務處處長與禾麗陽總經理出席，ARKORELAX被寫進首波四大系列。",
+            "url": "https://www.cdns.com.tw/articles/1491373"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "每日早晨2錠，色胺酸、酪胺酸、紅景天、番紅花與維生素B6。",
+        "promotions": [
+          "官網現價1690元、劃線1880元。",
+          "2026-12-12頁面標售完。"
+        ]
+      },
+      "names": {
+        "brand": "Arkopharma 艾蔻法",
+        "formFactor": "tablet",
+        "productEn": "ARKORELAX",
+        "productZh": "ARKORELAX法式植萃Chill嗨嗨配方錠",
+        "variant": "60錠，標成30天份"
+      },
+      "packaging": {
+        "flavours": [
+          "頁面沒有寫口味"
+        ],
+        "formFactor": "錠劑",
+        "packSize": "60錠",
+        "packagingNotes": "官網寫法國原裝，台灣標示可能與網頁圖不同。瓶或鋁箔這次沒有寫明。",
+        "servings": "30份，每日2錠",
+        "userExperience": "待確認。沒有讀到買家描述。食用方式是早晨配水吞服，不是口溶。",
+        "variants": [
+          "60錠單盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cdns.com.tw/articles/1491373",
+          "summary": "待確認。11月16日與11月19日有兩則登台稿，沒有貼文則數。"
+        },
+        "observedDate": "2026-12-12",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "艾蔻法官網",
+          "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "法國原裝，每日早晨2錠",
+          "色胺酸、酪胺酸、紅景天、番紅花、維生素B6放在同一錠",
+          "60錠標成30天份"
+        ],
+        "marketingAngle": "早上兩錠，把白天與夜間的營養故事收成一顆法國錠。",
+        "targetAudience": "會議多、熬夜、容易緊繃的成人。頁面排除未滿18歲、孕期與哺乳期。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60錠",
+        "price": 1690,
+        "priceNote": "2026-12-12官網現價1690元、劃線1880元，並標售完。頁面寫60錠、30天份、每日早晨2錠，1690/30=56.333，記入56.33。沒有看到momo或蝦皮同款價。",
+        "pricePerServing": 56.33,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-12",
+        "platforms": [
+          {
+            "platform": "艾蔻法官網",
+            "rating": "待確認",
+            "ratingCount": "待確認。頁面的評價區塊沒有讀到數字，並標售完。",
+            "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "launch_news",
+          "publisher": "中華日報",
+          "title": "艾蔻法正式登台",
+          "url": "https://www.cdns.com.tw/articles/1491373",
+          "whatItContributes": "2026-11-16上市體驗會，點名ARKORELAX每日2錠與五個成分，總代理出場。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "launch_news",
+          "publisher": "Style-TC",
+          "title": "2026美妝新品牌登台",
+          "url": "https://www.styletc.com/article/507463",
+          "whatItContributes": "2026-11-19交叉寫同一波登台含這款Chill錠與同一組成分。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "brand_site",
+          "publisher": "Arkopharma台灣官網",
+          "title": "ARKORELAX商品頁",
+          "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1",
+          "whatItContributes": "現價1690元、60錠30天份、食用方式、18歲與孕期限制、總代理禾麗陽。沒有毫克。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-12",
+            "platform": "google",
+            "signal": "中華日報2026-11-16寫上市體驗會，ARKORELAX每日2錠，成分點名色胺酸、酪胺酸、紅景天、番紅花、維生素B6。",
+            "url": "https://www.cdns.com.tw/articles/1491373"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "google",
+            "signal": "Style-TC 2026-11-19再次寫首波含ARKORELAX Chill嗨嗨配方錠，成分與中華日報同一組。",
+            "url": "https://www.styletc.com/article/507463"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "other",
+            "signal": "台灣官網現價1690元、劃線1880元，頁面標售完。沒有讀到星等或則數。",
+            "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+          }
+        ],
+        "whyTrending": "2026年11月中法國植萃品牌艾蔻法登台，這款把色胺酸、酪胺酸、紅景天、番紅花和維生素B6做成早晨錠，12月官網仍標1690元。"
+      },
+      "vendor": {
+        "brandOwner": "Arkopharma（中華日報寫品牌創立於1980年，總部在法國Carros）",
+        "manufacturer": "未知個別工廠名。台灣官網寫法國原裝進口，中華日報寫總部在法國Carros，沒有另列代工廠。",
+        "taiwanImporterOrDistributor": "禾麗陽生技股份有限公司（官網頁尾總代理，地址寫台北市內湖區內湖路一段88號）"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "這次看到的句子是風味與方便，沒有寫治療或預防疾病。若把它說成補充元氣、保健，會超出全聯頁的食品標示。糖是成分第一位，也不適合寫成低糖。",
+        "claimedBenefits": [
+          "經濟日報引金車的說法：濃郁堅果香、滑順口感，可當早餐、午後或工作空檔。",
+          "全聯頁寫經典穀物堅果配方、適合全家享用。",
+          "壹蘋引安芝儇的說法：練舞後用來補充元氣。這是代言人的話。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "沖泡粉",
+            "isThisProduct": true,
+            "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。杏仁、核桃、薏仁各自克數待確認。",
+            "name": "核桃杏仁薏仁飲",
+            "price": "TWD 180／15包",
+            "pricePerServing": "TWD 12",
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          },
+          {
+            "brand": "萬歲牌",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "燕麥片、糖、麥芽糊精、豆漿粉、杏仁果、珍珠大麥、蓮子等。32公克×10包。每包營養數字頁面寫如圖示，這次沒有讀到。",
+            "name": "燕麥堅果飲-杏仁蓮子燕麥",
+            "price": "TWD 109／10包",
+            "pricePerServing": "TWD 10.9",
+            "url": "https://pxbox.es.pxmart.com.tw/product/12253"
+          },
+          {
+            "brand": "萬歲牌",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "燕麥、糙米、玉米、腰果、小米、杏仁、薏仁、黃豆等。32公克×10包。每包營養數字頁面寫如圖示，這次沒有讀到。",
+            "name": "纖蔬燕麥飲",
+            "price": "TWD 99／10包",
+            "pricePerServing": "TWD 9.9",
+            "url": "https://pxbox.es.pxmart.com.tw/product/4713"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "糖是成分第一位，每份5.5公克。若要放進保健價帶，應另做減糖或無糖版，並把糖克數放在主標。",
+          "核桃、杏仁、薏仁、花生沒有各自克數。同價帶若標出堅果克數，才有辦法跟萬歲牌燕麥堅果飲比較。",
+          "180元15包已經是便利價格。差異可以放在少一點過敏原，這一款同時有花生、堅果、大豆和乳。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從安芝儇代言的壹蘋與經濟日報看到韓國穀物飲登台，再用ZEEK同一則金車稿對到7月到8月，成分與180元改讀全聯全電商。韓國品牌本身已賣多年，這次收的是2026年7月21日的台灣代理上市。沒有找到2026年7月以前的台灣官方上架日。PChome同頁180元。IG、蝦皮內頁這次沒有打開。",
+        "scoutDate": "2026-12-12"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全聯頁素食別為非素食。成分含花生、大豆、乾酪素鈉（乳來源）、杏仁、核桃。乾酪素鈉代表含乳成分。",
+        "fullIngredientList": "全聯全電商頁：糖、米粉、花生粉[玉米糖漿、花生醬(花生、卵磷脂)、棕櫚油、乾酪素鈉、磷酸氫二鉀、卵磷脂、鹽、關華豆膠、脂肪酸甘油酯、二氧化矽、香料]、花生粉[玉米糖漿、花生醬、棕櫚油、乾酪素鈉、磷酸氫二鉀、鹽、脂肪酸甘油酯、二氧化矽、脂肪酸山梨醇酐酯]、大豆粉、花生粉[玉米糖漿、花生醬(花生、脂肪酸甘油酯)、棕櫚油、乾酪素鈉、磷酸氫二鉀、鹽、焦糖色素(玉米糖漿、焦糖色素)、預拌粉(糊精、羧甲基纖維素鈉、鹿角菜膠、關華豆膠、刺槐豆膠)、二氧化矽、脂肪酸甘油酯、卵磷脂、香料]、杏仁、核桃、鹽、薏仁粉、南瓜籽。營養標示每一份量18公克、本包裝15份：熱量83.9大卡、蛋白質2.9公克、脂肪2.9公克、飽和脂肪0.7公克、反式脂肪0公克、碳水化合物11.7公克、糖5.5公克、膳食纖維1.7公克、鈉125.3毫克。核桃、杏仁、薏仁、花生各自的公克數沒有分開寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "5.5公克",
+            "brandedIngredient": "",
+            "name": "糖"
+          },
+          {
+            "amountPerServing": "2.9公克",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "1.7公克",
+            "brandedIngredient": "",
+            "name": "膳食纖維"
+          },
+          {
+            "amountPerServing": "待確認。成分表有列，沒有各自公克數。",
+            "brandedIngredient": "",
+            "name": "杏仁、核桃、薏仁粉、花生"
+          }
+        ],
+        "suggestedUsage": "全聯頁寫沖泡後飲用，沒有寫水量與每日上限。"
+      },
+      "id": "damtuh-walnut-almond-adlay",
+      "images": [
+        {
+          "caption": "全聯全電商商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/00483711/80d40d9eef614f63b1f8e4f0febd2d90.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07-21",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://money.udn.com/money/story/7843/9641383",
+          "https://zeekmagazine.com/archives/261313"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "18公克×15入",
+            "platform": "全聯全電商",
+            "price": 180,
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "核桃杏仁薏仁飲18公克×15入，與綜合什穀山藥飲同頁可選",
+            "platform": "PChome 24h",
+            "price": 180,
+            "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年7月21日經濟日報寫金車代理的丹特即日起在全聯等通路開賣，8月仍有同一波代言稿，12月12日全聯全電商還標180元。每盒15包180元、每份12元，和全聯萬歲牌燕麥堅果飲109元10包、每包10.9元落在同一個便利沖泡價。差異是韓國原裝加上啦啦隊代言，但成分第一位是糖，每份糖5.5公克，核桃、杏仁、薏仁沒有各自克數。機會是進口穀物飲已經進全聯，不必走代購。風險是它比較像加糖沖泡飲，不是標得出毫克的保健配方，而且同時含花生、堅果、大豆和乳。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "經濟日報配圖是安芝儇與兩款丹特包裝，文案是金車提供。",
+            "url": "https://money.udn.com/money/story/7843/9641383"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "安芝儇",
+            "platform": "代言，見經濟日報與壹蘋",
+            "url": "https://money.udn.com/money/story/7843/9641383"
+          }
+        ],
+        "keyMessaging": "韓國國民穀物飲正式代理，不用再找代購。",
+        "promotions": [
+          "經濟日報寫上市期間有新品嚐鮮價，金額以各通路公告為準。",
+          "2026-12-12全聯全電商與PChome標價都是180元，與建議售價相同。"
+        ]
+      },
+      "names": {
+        "brand": "丹特 DAMTUH",
+        "formFactor": "powder",
+        "productEn": "無英文品名。全聯頁標題是 DAMTUH 核桃杏仁薏仁飲，沒有另列完整英文品名。",
+        "productZh": "核桃杏仁薏仁飲",
+        "variant": "18公克×15入"
+      },
+      "packaging": {
+        "flavours": [
+          "核桃杏仁薏仁。同品牌另有綜合什穀山藥飲，不是這一盒。"
+        ],
+        "formFactor": "沖泡粉，獨立包",
+        "packSize": "18公克×15入",
+        "packagingNotes": "盒裝獨立包。新聞寫冷熱與牛奶都能沖，全聯頁只寫沖泡後飲用，水量沒有寫。",
+        "servings": "15份，全聯營養標示寫本包裝15份",
+        "userExperience": "待確認。新聞稿寫堅果香、滑順，那是品牌說法。這次沒有讀到買家描述。",
+        "variants": [
+          "單盒15入",
+          "PChome同頁可選山藥款"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://money.udn.com/money/story/7843/9641383",
+          "summary": "待確認。7月到8月有經濟日報、ZEEK、壹蘋三則上市稿，沒有看到貼文則數或hashtag數。"
+        },
+        "observedDate": "2026-12-12",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全聯全電商",
+          "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "韓國原裝，金車代理，全聯買得到",
+          "核桃、杏仁、薏仁的穀物沖泡，15包180元",
+          "安芝儇代言"
+        ],
+        "marketingAngle": "少找代購，用一杯韓國穀物飲當每天的方便早餐。",
+        "targetAudience": "想要早餐或午後一杯穀物沖泡、又希望買到韓國原裝代理貨的人。新聞寫適合全家，但成分有多種過敏原。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "18公克×15入",
+        "price": 180,
+        "priceNote": "2026-12-12全聯全電商與PChome都標180元。全聯營養標示寫每一份量18公克、本包裝15份，180/15=12。經濟日報寫建議售價180元，另寫上市期間有嚐鮮價，金額寫以通路為準；這次全聯看到的就是180元。",
+        "pricePerServing": 12,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-12",
+        "platforms": [
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認。這次頁面沒有讀到星等或則數。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          },
+          {
+            "platform": "PChome 24h",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "金車代理韓國穀物品牌丹特",
+          "url": "https://money.udn.com/money/story/7843/9641383",
+          "whatItContributes": "2026-07-21寫即日起開賣、15入180元、通路與安芝儇代言。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "launch_news",
+          "publisher": "ZEEK玩家誌",
+          "title": "金車代理丹特在台開賣",
+          "url": "https://zeekmagazine.com/archives/261313",
+          "whatItContributes": "2026-08-03仍寫兩款已在通路上架、售價180元。文末註明新聞資料來自金車。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "DAMTUH核桃杏仁薏仁飲",
+          "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+          "whatItContributes": "完整成分、營養標示、180元、國內負責廠商聯運股份有限公司、非素食。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "influencer",
+          "publisher": "壹蘋新聞網",
+          "title": "安芝儇代言丹特",
+          "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9",
+          "whatItContributes": "2026-08-14交叉寫同一波登台，並記下代言人說練舞後喝這一款。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-12",
+            "platform": "google",
+            "signal": "經濟日報2026-07-21寫即日起於全聯、大全聯、萬家福、愛買及金車線上購開賣，核桃杏仁薏仁飲建議售價180元、15入。",
+            "url": "https://money.udn.com/money/story/7843/9641383"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "influencer",
+            "signal": "壹蘋2026-08-14寫安芝儇代言，並說練舞後喝核桃杏仁薏仁飲。沒有看到她的粉絲數。",
+            "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "other",
+            "signal": "全聯全電商商品頁標價180元、18公克×15入。這次沒有讀到星等、評價則數或已售數。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          }
+        ],
+        "whyTrending": "2026年7月金車把韓國穀物沖泡飲丹特送進全聯，並由安芝儇代言；12月全聯全電商仍標180元。"
+      },
+      "vendor": {
+        "brandOwner": "丹特 DAMTUH（韓國品牌。經濟日報沒有寫韓國公司的法律名稱）",
+        "manufacturer": "未知。全聯頁只寫國內負責廠商，沒有寫韓國製造廠名稱。",
+        "taiwanImporterOrDistributor": "金車公司（經濟日報2026-07-21寫正式代理）。全聯商品頁的國內負責廠商欄是聯運股份有限公司。這次沒有查到兩名稱是不是同一家，所以兩筆都留下。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "免疫、調整體質、排便順暢與臨床試驗字樣同時出現。一般食品若寫成治療或保證吸收，有宣稱風險。菌數未標，也不能用高菌數去對標。",
         "claimedBenefits": [
           "品牌說調整體質、維護消化道機能、維持排便順暢。",
@@ -4927,6 +6883,312 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "恩基生醫股份有限公司",
         "manufacturer": "未知",
         "taiwanImporterOrDistributor": "恩基生醫股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "專攻壞菌、修護、調節生理機能、無藥物副作用、病後補養，這些句子有療效或藥品暗示的風險。好食課已寫產品非藥物。專利與500篇試驗是品牌頁的話，公報與論文這次沒有打開。",
+        "claimedBenefits": [
+          "官網寫調整內在、高麗菜精全力支援、綜合酵素提高消化吸收率。",
+          "大樹文案寫不怕漲漲、灼燒、悶堵，並寫提升修護力、維持消化道機能平穩。",
+          "官網問答寫無藥物副作用、不會產生依賴。這是品牌說法。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "恩基生醫",
+            "formFactor": "錠劑",
+            "isThisProduct": true,
+            "keyIngredients": "每錠鋅3.3毫克、麩醯胺酸50毫克。蛋黃粉、高麗菜萃取、綜合消化酵素有列名，毫克待確認。",
+            "name": "捍幽適",
+            "price": "TWD 1880／60錠",
+            "pricePerServing": "依標示1錠為一份，約31.33元",
+            "url": "https://www.enkibio.com/products/aegisllent"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "粉劑",
+            "isThisProduct": false,
+            "keyIngredients": "蜂蜜粉、高鉀氧基果膠、大豆發酵物、碳酸鈣、NextIgY-HP蛋黃粉、丁香花蕾萃取物、陳皮萃取物。毫克頁面寫詳閱包裝。",
+            "name": "捍速適",
+            "price": "TWD 388／6包",
+            "pricePerServing": "單包約64.67元。頁面寫每日2次、每次1包，則一天約129.33元。",
+            "url": "https://www.enkibio.com/products/aegistant"
+          },
+          {
+            "brand": "健康好時光",
+            "formFactor": "粉劑",
+            "isThisProduct": false,
+            "keyIngredients": "八株有菌號的益生菌、Fibryxa玉米纖維、菊苣纖維、益生菌發酵粉。每包菌數待確認。",
+            "name": "純淨暢快益生菌",
+            "price": "Yahoo商品頁TWD 299／30包",
+            "pricePerServing": "以每日1包計約9.97元",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "每天吃1錠或2錠要定成一個，並和營養標示的一份對上。現在標示、2025年藥師句、2026年文案三處不一樣。",
+          "鋅和麩醯胺酸有毫克，蛋黃粉、高麗菜萃取、五種酵素沒有。同類錠應把這三項的每錠毫克補上。",
+          "1880元若一天2錠約62.67元，已高於同牌捍速適的單包價。第一屏應寫一天成本，而不是只寫50萬顆。",
+          "壞菌、修護、無副作用不要當主標。過敏原要寫成看得到的蛋、乳、大豆，不要出現對不上的「大牛奶」。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從經濟日報2025-11-19與好食課2025-11-17對上同一個上市週。品牌站2026-03-25的文章註明轉載，不拿來當上市日。成分、1880元與每錠鋅、麩醯胺酸改讀官網，再用大樹頁對過。50萬顆只當品牌句。每天1錠或2錠沒有統一。IG、蝦皮、momo這次沒有對到同款銷量。",
+        "scoutDate": "2026-12-12"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "成分有蛋黃粉、乳糖、分離大豆蛋白。大樹頁寫「含大牛奶、大豆及其製品」，「大牛奶」和成分對不上，蛋是否被寫進去待確認。官網投保字號寫17336字第14ML001315號，大樹頁寫17336字第13ML001123號，兩頁不一致。孕婦及授乳婦大樹頁寫食用前問醫藥人員。",
+        "fullIngredientList": "官網與大樹成分相同這一段：微結晶狀α-纖維素、乳糖(乳糖、麥芽糊精)、脂肪酸甘油酯、蛋黃粉（大樹寫NEXTIGY蛋黃粉）、高麗菜萃取粉(高麗菜萃取物、麥芽糊精)、二氧化矽、麩醯胺酸、分離大豆蛋白、鹿角菜膠、羥丙基甲基纖維素、聚乙二醇99.99%(聚乙二醇、二丁基羥基甲苯(抗氧化劑))、聚乙烯吡咯烷酮、麥芽糊精、綜合消化酵素(麥芽糊精、綜合消化酵素(α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶))、葡萄糖酸鋅、硬脂酸鎂。營養標示：每一份量1錠，本包裝60份，每份鋅3.3毫克、麩醯胺酸50毫克。蛋黃粉、高麗菜萃取、酵素的毫克沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "3.3毫克／1錠",
+            "brandedIngredient": "葡萄糖酸鋅",
+            "name": "鋅"
+          },
+          {
+            "amountPerServing": "50毫克／1錠",
+            "brandedIngredient": "",
+            "name": "麩醯胺酸"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Next-IgY。大樹標NEXTIGY，官網成分欄寫蛋黃粉。",
+            "name": "蛋黃粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "新聞稿寫VitU高麗菜精華",
+            "name": "高麗菜萃取粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "新聞稿寫DigeZyme。成分欄寫α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶。",
+            "name": "綜合消化酵素"
+          }
+        ],
+        "suggestedUsage": "營養標示的一份是1錠。官網與大樹文案寫每天2錠。2025-11-17好食課引蔡翔宥說建議每日一顆。三處不一致，這份以標示的1錠為一份，每天實際吃幾錠待品牌統一。"
+      },
+      "id": "enki-hanyou-tablet",
+      "images": [
+        {
+          "caption": "恩基官網商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/6a5d9a406884d171d6f37671/original.jpg?1784519232=&owner_id=697331f70a8bee0052ba05ef"
+        },
+        {
+          "caption": "大樹健康購物網商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://photo.greattree.com.tw/Photo/189391/189391-00-02_s.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2025-11-17",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/",
+          "https://money.udn.com/money/story/11800/9148791"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60錠",
+            "platform": "恩基生醫官網",
+            "price": 1880,
+            "url": "https://www.enkibio.com/products/aegisllent"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60錠",
+            "platform": "大樹健康購物網",
+            "price": 1880,
+            "url": "https://shop.greattree.com.tw/product?SaleID=2504290001"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "好食課2025年11月17日與經濟日報2025年11月19日都寫捍幽適上市，2026年3月的品牌文是轉載，不拿來當上市日。12月12日官網與大樹標價都是1880元、60錠，營養標示一份1錠含鋅3.3毫克與麩醯胺酸50毫克，文案另寫每天2錠。照標示60份計算約31.33元，若依每天2錠則約62.67元，同牌捍速適是388元6包。差異是錠劑加上蛋黃粉、高麗菜萃取、麩醯胺酸、鋅和綜合消化酵素，不是益生菌粉。機會是藥局通路與成分表已經公開。風險是壞菌、修護、調節生理機能等句子有宣稱風險，過敏原文字也和大樹頁不一致。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網主標是守護消化道、每天2錠、開賣狂銷50萬顆。",
+            "url": "https://www.enkibio.com/products/aegisllent"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "蔡翔宥",
+            "platform": "好食課合作文，文中職稱是大樹藥局藥師",
+            "url": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/"
+          }
+        ],
+        "keyMessaging": "長效補給，每天吃錠，成分含蛋黃粉、高麗菜、麩醯胺酸、鋅與消化酵素。",
+        "promotions": [
+          "單盒1880元、劃線2350元。",
+          "官網多組價寫2盒每盒1830元、6盒每盒1425元、10盒每盒1215元。"
+        ]
+      },
+      "names": {
+        "brand": "恩基生醫",
+        "formFactor": "tablet",
+        "productEn": "無英文品名。官網路徑有 aegisllent，商品標題沒有把這個字寫成英文品名。",
+        "productZh": "捍幽適",
+        "variant": "60錠"
+      },
+      "packaging": {
+        "flavours": [
+          "頁面沒有寫口味"
+        ],
+        "formFactor": "錠劑",
+        "packSize": "60錠",
+        "packagingNotes": "盒裝錠劑。瓶裝或鋁箔這次沒有寫明。保存寫25度C以下、避免受潮。保存期限720天。",
+        "servings": "營養標示寫60份。文案的每天2錠會變成30天。",
+        "userExperience": "待確認。沒有讀到買家對吞服或味道的描述。它是配水吞的錠，不是粉包。",
+        "variants": [
+          "60錠單盒",
+          "2盒、6盒、10盒組"
+        ]
+      },
+      "patent": {
+        "note": "頁面寫美國、德國、日本、台灣多項專利，以及Next-IgY、SoteGuard。這次沒有打開公報，不標成已核對的有。",
+        "refs": [
+          "https://www.enkibio.com/products/aegisllent"
+        ],
+        "status": "unknown"
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/",
+          "summary": "待確認。2025年11月有好食課與經濟日報，2026年3月品牌站轉載同一題，沒有貼文則數。"
+        },
+        "observedDate": "2026-12-12",
+        "rankings": [],
+        "soldCount": {
+          "count": "官網寫開賣狂銷50萬顆。這是品牌頁句子，不是大樹或momo的已售計數。",
+          "platform": "恩基生醫官網",
+          "url": "https://www.enkibio.com/products/aegisllent"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "60錠，標示每錠鋅3.3毫克、麩醯胺酸50毫克",
+          "蛋黃粉、高麗菜萃取、綜合消化酵素放在同一錠",
+          "大樹與官網現價都是1880元"
+        ],
+        "marketingAngle": "把長效消化錠放在藥局，和同牌的粉包分成兩種用法。",
+        "targetAudience": "外食、吃太快、想做較長期消化保養的成人。好食課也點名銀髮與聚餐，那是通路文的說法。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60錠",
+        "price": 1880,
+        "priceNote": "2026-12-12官網與大樹都是1880元，官網劃線2350元。營養標示寫每一份量1錠、本包裝60份，1880/60=31.333，記入31.33。官網與大樹文案另寫每天2錠，若照2錠，一盒30天、一天約62.67元。2025-11-17好食課引藥師說建議每日一顆，和現在的2錠文案不同。多盒價官網寫2盒1830元、6盒1425元、10盒1215元，都是每盒單價。",
+        "pricePerServing": 31.33,
+        "servings": 60
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-12",
+        "platforms": [
+          {
+            "platform": "恩基生醫官網",
+            "rating": "待確認",
+            "ratingCount": "待確認。評價區沒有讀到則數。",
+            "url": "https://www.enkibio.com/products/aegisllent"
+          },
+          {
+            "platform": "大樹健康購物網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://shop.greattree.com.tw/product?SaleID=2504290001"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "launch_news",
+          "publisher": "好食課",
+          "title": "好食課：捍速適、捍幽適上市",
+          "url": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/",
+          "whatItContributes": "發佈日期2025-11-17，寫兩款新品上市，並引藥師建議每日一顆。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "大樹攜手臺大食科所推出恩基",
+          "url": "https://money.udn.com/money/story/11800/9148791",
+          "whatItContributes": "2025-11-19交叉寫同一波首發含捍幽適，並點名酵素、高麗菜、麩醯胺酸與鋅。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "brand_site",
+          "publisher": "恩基生醫",
+          "title": "捍幽適商品頁",
+          "url": "https://www.enkibio.com/products/aegisllent",
+          "whatItContributes": "1880元、完整成分、每錠鋅3.3毫克與麩醯胺酸50毫克、每天2錠文案、多盒價格。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "ecommerce",
+          "publisher": "大樹健康購物網",
+          "title": "大樹商品頁",
+          "url": "https://shop.greattree.com.tw/product?SaleID=2504290001",
+          "whatItContributes": "同樣1880元與同一段成分、營養標示，以及過敏原句子和投保字號與官網不完全相同。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-12",
+            "platform": "google",
+            "signal": "經濟日報2025-11-19寫大樹與臺大食科所推出恩基，首波含捍幽適，並點名Next-IgY、DigeZyme、高麗菜精華、麩醯胺酸與鋅。",
+            "url": "https://money.udn.com/money/story/11800/9148791"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "other",
+            "signal": "大樹健康購物網標價1880元、60錠。行銷句寫每天2錠。這次沒有讀到星等或已售數。",
+            "url": "https://shop.greattree.com.tw/product?SaleID=2504290001"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "other",
+            "signal": "官網現價1880元、劃線2350元，並寫開賣狂銷50萬顆。這句是品牌頁文字，不是通路計數。評價區沒有讀到則數。",
+            "url": "https://www.enkibio.com/products/aegisllent"
+          }
+        ],
+        "whyTrending": "2025年11月大樹與恩基把捍幽適當長效消化錠推出，2026年12月官網與大樹仍標1880元，文案繼續寫每天2錠。"
+      },
+      "vendor": {
+        "brandOwner": "恩基生醫股份有限公司",
+        "manufacturer": "恩基生醫股份有限公司（大樹與官網的製造或負責廠商欄都是這家，地址桃園市桃園區復興路186號20樓。沒有另列工廠名）",
+        "taiwanImporterOrDistributor": "恩基生醫股份有限公司。大樹藥局是2025年11月新聞寫的上市通路。"
       }
     },
     {
@@ -8106,6 +10368,282 @@ window.PRODUCT_CATALOG = {
     },
     {
       "claims": {
+        "certifications": [
+          "品牌寫SGS 410項農藥與重金屬檢驗通過",
+          "品牌寫已投保2000萬產品責任險，投保金額不是理賠金額"
+        ],
+        "claimRiskNote": "專注、腦霧、大腦保健、精神活力，容易被看成療效。頁面自己也寫沒有醫療效能。專利號是品牌公告，這次沒有打開公報。",
+        "claimedBenefits": [
+          "上市文寫幫助維持專注與精神活力。",
+          "同文把思緒混亂、腦霧、睡不好列成日常困擾，不是寫成療效結果。",
+          "同文寫本產品是一般食品，沒有疾病診斷、治療或預防效能。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "史坦賽薾",
+            "formFactor": "液態飲",
+            "isThisProduct": true,
+            "keyIngredients": "魚針草、艾葉、蛹蟲草、黃耆、當歸、丹參、金線蓮。每包毫克待確認。",
+            "name": "顧神薴本草飲",
+            "price": "TWD 2980／30包",
+            "pricePerServing": "以每日1包計約99.33元",
+            "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、海藻鈣、Next IgY、KeepCalm益生菌。毫克待確認。",
+            "name": "初抗抗GABA鎂益夜",
+            "price": "TWD 1080／60粒",
+            "pricePerServing": "TWD 36（每日2粒）",
+            "url": "https://www.enkibio.com/products/magensium"
+          },
+          {
+            "brand": "威德",
+            "formFactor": "細顆粒",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫GABA、色胺酸、南非醉茄、芝麻萃取、維生素E。每包GABA 45毫克、色胺酸35毫克見商品說明的一包用量。",
+            "name": "益生菌睡前專用",
+            "price": "官網優惠售價TWD 1550／30包",
+            "pricePerServing": "以每日1包計約51.67元",
+            "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "七味都沒有每包毫克。若做同類草本飲，應把每味萃取量印出來，否則無法比較。",
+          "2980元、每日1包約99.33元，每日2包約198.67元，高於膠囊型的一天36到52元。入門可做10到15包，或寫清一天1包的理由。",
+          "專注、腦霧、大腦保健不要當主標。頁面已經寫是一般食品，賣點可以留在七味名稱、無額外加糖與鋁袋。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從品牌2026-05-27上市文開始，對到4月24日「預計5月」與LinkedIn 3月「5月即將上市」，三則都指向2026年5月，沒有找到更早的販售頁。momo、蝦皮、PChome這次沒有對到商品頁。各味毫克與買家評價沒有讀到，含量與口碑寫待確認。專利公報沒有打開。",
+        "scoutDate": "2026-12-12"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "不建議嬰幼兒、兒童、孕婦與真菌過敏者。體質虛寒、腸胃弱者不宜多食。孕婦、哺乳、特殊體質或服藥者，食用前先問專業人員。文內寫全素可食。保存期限寫24個月。",
+        "fullIngredientList": "品牌2026-05-27上市文：植萃液（水、魚針草、艾葉、蛹蟲草、黃耆、當歸、丹參、金線蓮）、羅漢果醣苷萃取物（羅漢果醣苷萃取物、麥芽糊精）、玉米醣膠、檸檬酸、薄荷粉（辛煸基丁二酸鈉澱粉、薄荷腦、香料、丙二醇）。各味草藥的毫克或萃取比例沒有寫。文內另寫不額外添加糖、不添加防腐劑、不添加人工色素。薄荷粉括號裡有香料。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "魚針草"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "艾葉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "蛹蟲草"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "黃耆"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "當歸"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "丹參"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "金線蓮"
+          }
+        ],
+        "suggestedUsage": "建議每日1到2包，鋁袋拆封後直接喝。喝前搖勻，開封後儘速喝完。"
+      },
+      "id": "stemcell-goshining-drink",
+      "images": [
+        {
+          "caption": "品牌上市文的網頁分享圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://stemcell-bgh.tw/uploads/seo_meta_tag/image/34/%E9%A1%A7%E7%A5%9E%E8%96%B4%E7%B6%B2%E9%A0%81%E5%9C%96-04.webp"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-27",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+          "https://stemcell-bgh.tw/zh-TW/blogs/%E9%9B%99%E5%96%9C%E8%87%A8%E9%96%80%E9%A1%A7%E7%A5%9E%E8%96%B4%E6%9C%AC%E8%8D%89%E9%A3%B2%E7%8D%B2%E5%8F%B0%E7%81%A3%E7%99%BC%E6%98%8E%E5%B0%88%E5%88%A9%E5%86%8D%E5%A5%AA%E5%A4%A7%E8%85%A6%E4%BF%9D%E5%81%A5%E5%89%B5%E6%96%B0%E7%94%A2%E5%93%81%E7%8D%8E"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30毫升×30包",
+            "platform": "史坦賽薾官網上市文",
+            "price": 2980,
+            "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "品牌2026年4月24日寫預計5月上市，5月27日同一網站公告新品上市，市售價2980元、30包、每包30毫升。以每日1包計約99.33元，若喝到頁面寫的每日2包則一天約198.67元，高於恩基GABA鎂益夜一天36元。差異是七味草本的液態隨身包，各味毫克沒有寫，品牌另寫專利I922252，公報這次沒有打開。機會是做成含量看得到的草本飲。風險是專注與腦霧的句子有宣稱風險，而且交叉來源目前都還是品牌自己的頁。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "上市文用七味草本、不額外加糖、隨身鋁袋當主視覺說明。",
+            "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "日日滋養，為專注生活而生。",
+        "promotions": [
+          "待確認。上市文只寫市售價2980元，沒有看到折扣。"
+        ]
+      },
+      "names": {
+        "brand": "史坦賽薾",
+        "formFactor": "drink",
+        "productEn": "GO SHINING Herbal Drink",
+        "productZh": "顧神薴本草飲",
+        "variant": "30毫升×30包"
+      },
+      "packaging": {
+        "flavours": [
+          "頁面寫薄荷粉，沒有另列口味名"
+        ],
+        "formFactor": "液態鋁袋",
+        "packSize": "30毫升×30包",
+        "packagingNotes": "鋁袋，拆封直接喝，喝前搖勻。4月文寫一日份鋁袋。沒有吸嘴的描述。",
+        "servings": "以每日1包計為30份。頁面允許每日2包。",
+        "userExperience": "待確認。沒有讀到買家對味道或口感的描述。成分有薄荷粉與羅漢果醣苷。",
+        "variants": [
+          "30包盒裝"
+        ]
+      },
+      "patent": {
+        "note": "品牌寫台灣發明專利I922252。這次沒有打開專利公報，所以不標成已核對的有。",
+        "refs": [
+          "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+        ],
+        "status": "unknown"
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+          "summary": "待確認。公開頁主要是品牌2026年3月到5月的三則預告與上市文，沒有貼文則數。"
+        },
+        "observedDate": "2026-12-12",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "史坦賽薾官網",
+          "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "七味草本液，30毫升鋁袋，每日1到2包",
+          "品牌寫不額外加糖、不加防腐劑與人工色素",
+          "品牌寫台灣發明專利I922252，公報這次沒有打開"
+        ],
+        "marketingAngle": "用一包草本飲代替瓶瓶罐罐，放進用腦的日子。",
+        "targetAudience": "長時間用腦、熬夜、高壓工作的成人。頁面排除嬰幼兒、兒童、孕婦與真菌過敏者。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30毫升×30包",
+        "price": 2980,
+        "priceNote": "上市文寫市售價2980元、每盒30包。建議每日1到2包。這裡以每日1包為1份，2980/30=99.333，記入99.33。若每日2包，一盒是15天，一天約198.67元。12月12日沒有找到momo、蝦皮或PChome商品頁，現貨是不是仍只走官網或Line，待確認。",
+        "pricePerServing": 99.33,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-12",
+        "platforms": [
+          {
+            "platform": "史坦賽薾官網",
+            "rating": "待確認",
+            "ratingCount": "待確認。上市文沒有評價區。",
+            "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "brand_pr",
+          "publisher": "史坦賽薾生醫",
+          "title": "顧神薴本草飲新品上市",
+          "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release",
+          "whatItContributes": "2026-05-27上市、2980元、30包、完整成分句、食用方式與警語。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "brand_pr",
+          "publisher": "史坦賽薾生醫",
+          "title": "獲專利與大腦保健創新產品獎",
+          "url": "https://stemcell-bgh.tw/zh-TW/blogs/%E9%9B%99%E5%96%9C%E8%87%A8%E9%96%80%E9%A1%A7%E7%A5%9E%E8%96%B4%E6%9C%AC%E8%8D%89%E9%A3%B2%E7%8D%B2%E5%8F%B0%E7%81%A3%E7%99%BC%E6%98%8E%E5%B0%88%E5%88%A9%E5%86%8D%E5%A5%AA%E5%A4%A7%E8%85%A6%E4%BF%9D%E5%81%A5%E5%89%B5%E6%96%B0%E7%94%A2%E5%93%81%E7%8D%8E",
+          "whatItContributes": "2026-04-24寫當時尚未上市、預計2026年5月上市，與5月27日不矛盾。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "social",
+          "publisher": "史坦賽薾生醫",
+          "title": "品牌LinkedIn預告",
+          "url": "https://www.linkedin.com/posts/stemcell-biotech_goshining-goshining-goshining-activity-7441053947810938881-A8SZ",
+          "whatItContributes": "2026-03-21貼文寫5月即將上市。搜尋摘要看得到這句，完整貼文互動數沒有讀到。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-12",
+            "platform": "other",
+            "signal": "2026-05-27品牌文寫新品上市，30毫升×30包，市售價2980元，並列出完整成分句。",
+            "url": "https://stemcell-bgh.tw/zh-TW/blogs/goshining-new_release"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "other",
+            "signal": "品牌LinkedIn 2026-03-21寫2026年5月即將上市。這次沒有讀到按讚或留言數。",
+            "url": "https://www.linkedin.com/posts/stemcell-biotech_goshining-goshining-goshining-activity-7441053947810938881-A8SZ"
+          }
+        ],
+        "whyTrending": "品牌2026年5月27日公告這款七味草本飲上市，4月還寫當時尚未上市。12月公開頁仍只有品牌自己的上市文與市售價2980元。"
+      },
+      "vendor": {
+        "brandOwner": "史坦賽薾生醫股份有限公司",
+        "manufacturer": "史坦賽薾生醫股份有限公司（上市文寫台灣研發製造、負責廠商為該公司。沒有另列代工廠名稱）",
+        "taiwanImporterOrDistributor": "史坦賽薾生醫股份有限公司"
+      }
+    },
+    {
+      "claims": {
         "certifications": [],
         "claimRiskNote": "代謝、穩控、調整澱粉轉換、醣類代謝都靠近血糖與疾病管理。一般食品做成這種句子，有療效宣稱風險。頁面還寫細胞及動物試驗，本研究沒有查試驗。",
         "claimedBenefits": [
@@ -8367,6 +10905,267 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "太景生醫（太景*-KY，4157）",
         "manufacturer": "未知",
         "taiwanImporterOrDistributor": "太景生醫（官網自售，未見另外代理商名）"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "這次看到的是蛋白質與膳食纖維的營養描述，沒有寫治療疾病。頁面沒有蛋白質公克，不宜自己補上高蛋白的克數。全素與加牛奶的沖泡建議要分開說。",
+        "claimedBenefits": [
+          "工商時報引業者的說法：補充植物性蛋白質，並保留穀物蔬果風味。",
+          "momo頁寫補充蛋白質、膳食纖維與多元植物，全素可食。",
+          "新聞稿比較經典款較輕盈、高蛋白款較有豆香與飽足。這是品牌對口感的描述。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "統欣生技",
+            "formFactor": "沖泡粉",
+            "isThisProduct": true,
+            "keyIngredients": "豌豆蛋白、大豆分離蛋白、難消化性麥芽糊精與穀物蔬果。每包24公克。蛋白質公克待確認。",
+            "name": "高蛋白五行精力湯",
+            "price": "momo三盒組TWD 2000。單盒價待確認。",
+            "pricePerServing": "待確認。每盒包數頁面不一致。",
+            "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "分離乳清蛋白。PChome頁寫每份蛋白質15公克、BCAA 4000毫克。",
+            "name": "飲料系分離乳清蛋白",
+            "price": "TWD 249／5包",
+            "pricePerServing": "TWD 49.8",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+          },
+          {
+            "brand": "統欣生技",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫55種穀麥蔬果與膳食纖維。沒有把豌豆蛋白或大豆分離蛋白寫成這款的主標。",
+            "name": "蔬果五行精力湯",
+            "price": "官網TWD 590／15包。會員價529元。",
+            "pricePerServing": "以590元、15包計約39.33元",
+            "url": "https://www.uni-biotech.com/zh-tw/goods.php?act=view&id=29"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "上架前先把每盒包數定成一個數字，並標每包蛋白質公克。現在無法和桂格每份15公克蛋白質比較。",
+          "公開單盒價。現在只看到三盒2000元，經典蔬果五行是590元15包，高蛋白款多付多少看不出來。",
+          "成分有小麥、燕麥、芝麻、堅果、芒果。若要給較多素食者，做一個少麩質、少堅果的版本，並把全素和加牛奶分成兩種吃法。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從工商時報2026-11-27的推出稿找到品名，momo購物台補上成分與三盒價格，Gleauty上的11月14日貼文對到同一個11月，沒有更早的上架日。經典款仍在官網，所以這款當成新配方的新品項，不是只換口味。蛋白質公克與每盒包數沒有統一，每份價格留空。官網商城這次沒有打開高蛋白款的單盒頁。",
+        "scoutDate": "2026-12-12"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "momo備註：食用不適即停並詢問專業人員。特殊體質或服藥者先問醫師。懷孕或哺乳中婦女及對主要成分過敏者忌食。含大豆、麩質穀類、芝麻、堅果、芒果。沉澱物為穀物蔬果纖維。新聞稿寫全素，但加牛奶就不是全素吃法，那是頁面的沖泡建議。",
+        "fullIngredientList": "momo購物台內容物：燕麥粉、葡萄糖、難消化性麥芽糊精(玉米來源可溶性纖維)、豌豆蛋白、複合穀粉(紅小麥、非基因黃豆、燕麥片、玉米、小米、糙米、黑糯米、紅豆、黑豆、綠豆、淮山、薏仁、大麥仁、蕎麥)、雜糧粉(狼尾草、黑芝麻、明日葉、菠菜、芹菜、糙米、高麗菜、大麥草、杏仁、紅蘿蔔、番茄、黑糯米、南瓜、蓮子、牛蒡、紫山藥、香菇)、大豆分離蛋白(大豆分離蛋白、大豆卵磷脂)、綠茶粉、關華豆膠、極萃野菜青汁蔬菜粉(大麥若葉、桑葉、極萃野菜青汁(菠菜、羽衣甘藍、高麗菜、小松菜、青江菜、青油菜、地瓜葉、小白菜、廣島菜、小芥菜、山筒蒿、黑葉白菜、莧菜、蘿蔓、青花菜、芹菜、味美菜、優愛菜、甜菜心、苜蓿芽、青花苗、紅高麗苗、蘿蔔嬰)、小麥若葉、明日葉、辣木葉)、綜合果汁粉(砂糖、麥芽糊精、綜合水果濃縮汁、檸檬酸、檸檬酸鈉、香料、蘋果酸、β-胡蘿蔔素)、植物萃取粉(微結晶狀α-纖維素、玉米澱粉、紅景天、丹參、決明子、洛神花、桑葉、荷葉、山楂、甘草)、紅棗枸杞萃取粉(微結晶狀α-纖維素、玉米澱粉、麥芽糊精、西洋參、紅棗、枸杞、黃耆、甘草)、蕎麥粉(含維生素B)。每包24公克。蛋白質公克、熱量與維生素B毫克，這次頁面沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "豌豆蛋白"
+          },
+          {
+            "amountPerServing": "待確認。括號寫含大豆卵磷脂。",
+            "brandedIngredient": "",
+            "name": "大豆分離蛋白"
+          },
+          {
+            "amountPerServing": "待確認。頁面寫玉米來源可溶性纖維。",
+            "brandedIngredient": "",
+            "name": "難消化性麥芽糊精"
+          }
+        ],
+        "suggestedUsage": "每包沖120到150毫升溫開水，濃淡自調。可加牛奶或豆漿。沒有寫每日包數上限。"
+      },
+      "id": "tongxin-high-protein-soup",
+      "images": [
+        {
+          "caption": "工商時報2026-11-27配圖，註明業者提供。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://images.ctee.com.tw/newsphoto/2026-11-27/1024/20261127700493.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-27",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ctee.com.tw/news/20261127700490-431207",
+          "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "3盒組。單盒包數頁面寫15包與12包，不一致",
+            "platform": "momo購物台",
+            "price": 2000,
+            "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "工商時報2026年11月27日寫統欣推出全素高蛋白精力湯，11月14日已有體驗貼文把同一品名稱為全新升級。12月12日momo購物台三盒組2000元，規格欄同時寫每盒15包和每盒12包，蛋白質公克沒有，所以每份價格這次不算。對照桂格飲料系分離乳清PChome 249元5包、每份蛋白質15公克。差異是在穀物精力湯上加入豌豆蛋白與大豆分離蛋白，經典蔬果五行官網仍以590元在賣。機會是全素、可沖泡的植物蛋白。風險是包數矛盾，而且成分含麩質穀類，不能直接說成所有素食者都能無負擔喝。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "工商時報配圖註明業者提供，內文比較經典款與高蛋白款的口感。",
+            "url": "https://www.ctee.com.tw/news/20261127700490-431207"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "雙植物蛋白搭配78種植萃，全素可沖。",
+        "promotions": [
+          "momo購物台標三盒組特價2000元，頁面寫直播限定。",
+          "11月14日貼文寫限量100名免費體驗3包，分享心得再送正裝1盒。表單連結不收進這份資料。"
+        ]
+      },
+      "names": {
+        "brand": "統欣生技",
+        "formFactor": "powder",
+        "productEn": "無英文品名。工商時報與momo頁都只用中文品名。",
+        "productZh": "高蛋白五行精力湯",
+        "variant": "每包24公克。每盒包數頁面不一致"
+      },
+      "packaging": {
+        "flavours": [
+          "新聞稿寫高蛋白款有豆香，經典款較清爽。沒有另列水果口味名。"
+        ],
+        "formFactor": "沖泡粉，獨立包",
+        "packSize": "每包24公克。momo同時寫15包/盒與12包/盒。",
+        "packagingNotes": "獨立包，沖120到150毫升。三盒是直播組。單盒是不是15包或12包，頁面沒有統一。",
+        "servings": "待確認",
+        "userExperience": "待確認。新聞稿寫入口有豆香、口感綿密，那是品牌說法。體驗活動的心得這次沒有讀到。",
+        "variants": [
+          "momo三盒組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.ctee.com.tw/news/20261127700490-431207",
+          "summary": "待確認。看到工商時報一則，以及11月14日、11月20日使用這個品名的貼文，沒有則數。"
+        },
+        "observedDate": "2026-12-12",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo購物台",
+          "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "豌豆蛋白加大豆分離蛋白",
+          "新聞稿寫78種植萃，沿用精力湯的穀物蔬果",
+          "獨立包，可沖水、牛奶或豆漿"
+        ],
+        "marketingAngle": "熟悉的精力湯風味，多一份植物蛋白。",
+        "targetAudience": "想在穀物精力湯裡多補植物蛋白的人，含全素飲食者。孕婦與哺乳頁面寫忌食。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "3盒組（單盒包數未定）",
+        "price": 2000,
+        "priceNote": "2026-12-12 momo購物台三盒組特價2000元。規格欄第1點寫15包/盒×3，第3點寫24公克/包、12包/盒。包數矛盾，所以不算每份價格，單盒價也待確認。官網這次只看到經典蔬果五行精力湯590元15包，沒有高蛋白款的單盒價。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。11月14日貼文在找體驗者，這次沒有讀到完成後的買家原文。"
+        ],
+        "observedDate": "2026-12-12",
+        "platforms": [
+          {
+            "platform": "momo購物台",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-12",
+          "channel": "launch_news",
+          "publisher": "工商時報",
+          "title": "統欣推出全素高蛋白精力湯",
+          "url": "https://www.ctee.com.tw/news/20261127700490-431207",
+          "whatItContributes": "2026-11-27寫推出、雙植物蛋白與78種植萃，並與經典款、舒眠款區隔。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo購物台三盒組",
+          "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891",
+          "whatItContributes": "完整成分、每包24公克、三盒2000元、廠商地址，以及15包和12包的矛盾。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "social",
+          "publisher": "Gleauty收錄的統欣貼文",
+          "title": "統欣貼文彙整頁",
+          "url": "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech",
+          "whatItContributes": "2026-11-14體驗文已用高蛋白五行精力湯這個品名，並寫全新升級。用來對到11月，不是另一個上市月。"
+        },
+        {
+          "accessed": "2026-12-12",
+          "channel": "brand_site",
+          "publisher": "統欣生技",
+          "title": "經典蔬果五行精力湯",
+          "url": "https://www.uni-biotech.com/zh-tw/goods.php?act=view&id=29",
+          "whatItContributes": "經典款仍在官網，590元15包、55種穀麥蔬果。高蛋白款沒有出現在這頁。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-12",
+            "platform": "google",
+            "signal": "工商時報2026-11-27寫推出全素高蛋白精力湯，大豆蛋白、豌豆蛋白與78種植萃。沒有寫價格。",
+            "url": "https://www.ctee.com.tw/news/20261127700490-431207"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "momo",
+            "signal": "momo購物台三盒組標特價2000元。規格欄同時出現15包/盒與12包/盒。沒有讀到銷量或星等。",
+            "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+          },
+          {
+            "observedDate": "2026-12-12",
+            "platform": "other",
+            "signal": "該頁列出2026-11-14的貼文，寫找100位體驗者，並稱高蛋白五行精力湯全新升級。沒有讀到原貼的按讚數。",
+            "url": "https://www.gleauty.com/TW/Tainan/190561087662083/%E7%B5%B1%E6%AC%A3%E7%94%9F%E6%8A%80-Uni-Biotech"
+          }
+        ],
+        "whyTrending": "2026年11月統欣在經典精力湯之外推出加了豌豆蛋白與大豆分離蛋白的全素款，11月27日見報，momo購物台有三盒組。"
+      },
+      "vendor": {
+        "brandOwner": "統欣生技股份有限公司",
+        "manufacturer": "統欣生技股份有限公司（momo頁製造廠商欄，地址台南市安南區科技五路71號）",
+        "taiwanImporterOrDistributor": "統欣生技股份有限公司"
       }
     },
     {

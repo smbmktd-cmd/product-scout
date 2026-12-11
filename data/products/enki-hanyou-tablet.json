@@ -1,0 +1,297 @@
+{
+  "id": "enki-hanyou-tablet",
+  "example": false,
+  "names": {
+    "productZh": "捍幽適",
+    "productEn": "無英文品名。官網路徑有 aegisllent，商品標題沒有把這個字寫成英文品名。",
+    "brand": "恩基生醫",
+    "formFactor": "tablet",
+    "variant": "60錠"
+  },
+  "vendor": {
+    "brandOwner": "恩基生醫股份有限公司",
+    "manufacturer": "恩基生醫股份有限公司（大樹與官網的製造或負責廠商欄都是這家，地址桃園市桃園區復興路186號20樓。沒有另列工廠名）",
+    "taiwanImporterOrDistributor": "恩基生醫股份有限公司。大樹藥局是2025年11月新聞寫的上市通路。"
+  },
+  "launch": {
+    "launchDate": "2025-11-17",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/",
+      "https://money.udn.com/money/story/11800/9148791"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2025年11月大樹與恩基把捍幽適當長效消化錠推出，2026年12月官網與大樹仍標1880元，文案繼續寫每天2錠。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/11800/9148791",
+        "signal": "經濟日報2025-11-19寫大樹與臺大食科所推出恩基，首波含捍幽適，並點名Next-IgY、DigeZyme、高麗菜精華、麩醯胺酸與鋅。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.greattree.com.tw/product?SaleID=2504290001",
+        "signal": "大樹健康購物網標價1880元、60錠。行銷句寫每天2錠。這次沒有讀到星等或已售數。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.enkibio.com/products/aegisllent",
+        "signal": "官網現價1880元、劃線2350元，並寫開賣狂銷50萬顆。這句是品牌頁文字，不是通路計數。評價區沒有讀到則數。",
+        "observedDate": "2026-12-12"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "恩基生醫官網",
+        "url": "https://www.enkibio.com/products/aegisllent",
+        "price": 1880,
+        "currency": "TWD",
+        "packSize": "60錠"
+      },
+      {
+        "platform": "大樹健康購物網",
+        "url": "https://shop.greattree.com.tw/product?SaleID=2504290001",
+        "price": 1880,
+        "currency": "TWD",
+        "packSize": "60錠"
+      }
+    ]
+  },
+  "price": {
+    "price": 1880,
+    "currency": "TWD",
+    "packSize": "60錠",
+    "servings": 60,
+    "pricePerServing": 31.33,
+    "priceNote": "2026-12-12官網與大樹都是1880元，官網劃線2350元。營養標示寫每一份量1錠、本包裝60份，1880/60=31.333，記入31.33。官網與大樹文案另寫每天2錠，若照2錠，一盒30天、一天約62.67元。2025-11-17好食課引藥師說建議每日一顆，和現在的2錠文案不同。多盒價官網寫2盒1830元、6盒1425元、10盒1215元，都是每盒單價。"
+  },
+  "formula": {
+    "fullIngredientList": "官網與大樹成分相同這一段：微結晶狀α-纖維素、乳糖(乳糖、麥芽糊精)、脂肪酸甘油酯、蛋黃粉（大樹寫NEXTIGY蛋黃粉）、高麗菜萃取粉(高麗菜萃取物、麥芽糊精)、二氧化矽、麩醯胺酸、分離大豆蛋白、鹿角菜膠、羥丙基甲基纖維素、聚乙二醇99.99%(聚乙二醇、二丁基羥基甲苯(抗氧化劑))、聚乙烯吡咯烷酮、麥芽糊精、綜合消化酵素(麥芽糊精、綜合消化酵素(α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶))、葡萄糖酸鋅、硬脂酸鎂。營養標示：每一份量1錠，本包裝60份，每份鋅3.3毫克、麩醯胺酸50毫克。蛋黃粉、高麗菜萃取、酵素的毫克沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "鋅",
+        "brandedIngredient": "葡萄糖酸鋅",
+        "amountPerServing": "3.3毫克／1錠"
+      },
+      {
+        "name": "麩醯胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "50毫克／1錠"
+      },
+      {
+        "name": "蛋黃粉",
+        "brandedIngredient": "Next-IgY。大樹標NEXTIGY，官網成分欄寫蛋黃粉。",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "高麗菜萃取粉",
+        "brandedIngredient": "新聞稿寫VitU高麗菜精華",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "綜合消化酵素",
+        "brandedIngredient": "新聞稿寫DigeZyme。成分欄寫α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶。",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "營養標示的一份是1錠。官網與大樹文案寫每天2錠。2025-11-17好食課引蔡翔宥說建議每日一顆。三處不一致，這份以標示的1錠為一份，每天實際吃幾錠待品牌統一。",
+    "allergensOrWarnings": "成分有蛋黃粉、乳糖、分離大豆蛋白。大樹頁寫「含大牛奶、大豆及其製品」，「大牛奶」和成分對不上，蛋是否被寫進去待確認。官網投保字號寫17336字第14ML001315號，大樹頁寫17336字第13ML001123號，兩頁不一致。孕婦及授乳婦大樹頁寫食用前問醫藥人員。"
+  },
+  "positioning": {
+    "targetAudience": "外食、吃太快、想做較長期消化保養的成人。好食課也點名銀髮與聚餐，那是通路文的說法。",
+    "mainSellingPoints": [
+      "60錠，標示每錠鋅3.3毫克、麩醯胺酸50毫克",
+      "蛋黃粉、高麗菜萃取、綜合消化酵素放在同一錠",
+      "大樹與官網現價都是1880元"
+    ],
+    "marketingAngle": "把長效消化錠放在藥局，和同牌的粉包分成兩種用法。"
+  },
+  "marketInsight": {
+    "analysis": "好食課2025年11月17日與經濟日報2025年11月19日都寫捍幽適上市，2026年3月的品牌文是轉載，不拿來當上市日。12月12日官網與大樹標價都是1880元、60錠，營養標示一份1錠含鋅3.3毫克與麩醯胺酸50毫克，文案另寫每天2錠。照標示60份計算約31.33元，若依每天2錠則約62.67元，同牌捍速適是388元6包。差異是錠劑加上蛋黃粉、高麗菜萃取、麩醯胺酸、鋅和綜合消化酵素，不是益生菌粉。機會是藥局通路與成分表已經公開。風險是壞菌、修護、調節生理機能等句子有宣稱風險，過敏原文字也和大樹頁不一致。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫調整內在、高麗菜精全力支援、綜合酵素提高消化吸收率。",
+      "大樹文案寫不怕漲漲、灼燒、悶堵，並寫提升修護力、維持消化道機能平穩。",
+      "官網問答寫無藥物副作用、不會產生依賴。這是品牌說法。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "專攻壞菌、修護、調節生理機能、無藥物副作用、病後補養，這些句子有療效或藥品暗示的風險。好食課已寫產品非藥物。專利與500篇試驗是品牌頁的話，公報與論文這次沒有打開。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [
+      "https://www.enkibio.com/products/aegisllent"
+    ],
+    "note": "頁面寫美國、德國、日本、台灣多項專利，以及Next-IgY、SoteGuard。這次沒有打開公報，不標成已核對的有。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "恩基生醫官網",
+        "url": "https://www.enkibio.com/products/aegisllent",
+        "rating": "待確認",
+        "ratingCount": "待確認。評價區沒有讀到則數。"
+      },
+      {
+        "platform": "大樹健康購物網",
+        "url": "https://shop.greattree.com.tw/product?SaleID=2504290001",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到買家原文。"],
+    "commonComplaints": ["待確認。這次沒有讀到買家原文。"],
+    "observedDate": "2026-12-12"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "官網寫開賣狂銷50萬顆。這是品牌頁句子，不是大樹或momo的已售計數。",
+      "platform": "恩基生醫官網",
+      "url": "https://www.enkibio.com/products/aegisllent"
+    },
+    "discussionVolume": {
+      "summary": "待確認。2025年11月有好食課與經濟日報，2026年3月品牌站轉載同一題，沒有貼文則數。",
+      "source": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-12"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "蔡翔宥",
+        "platform": "好食課合作文，文中職稱是大樹藥局藥師",
+        "url": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/"
+      }
+    ],
+    "promotions": [
+      "單盒1880元、劃線2350元。",
+      "官網多組價寫2盒每盒1830元、6盒每盒1425元、10盒每盒1215元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網主標是守護消化道、每天2錠、開賣狂銷50萬顆。",
+        "url": "https://www.enkibio.com/products/aegisllent"
+      }
+    ],
+    "keyMessaging": "長效補給，每天吃錠，成分含蛋黃粉、高麗菜、麩醯胺酸、鋅與消化酵素。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "捍幽適",
+        "brand": "恩基生醫",
+        "keyIngredients": "每錠鋅3.3毫克、麩醯胺酸50毫克。蛋黃粉、高麗菜萃取、綜合消化酵素有列名，毫克待確認。",
+        "formFactor": "錠劑",
+        "price": "TWD 1880／60錠",
+        "pricePerServing": "依標示1錠為一份，約31.33元",
+        "url": "https://www.enkibio.com/products/aegisllent",
+        "isThisProduct": true
+      },
+      {
+        "name": "捍速適",
+        "brand": "恩基生醫",
+        "keyIngredients": "蜂蜜粉、高鉀氧基果膠、大豆發酵物、碳酸鈣、NextIgY-HP蛋黃粉、丁香花蕾萃取物、陳皮萃取物。毫克頁面寫詳閱包裝。",
+        "formFactor": "粉劑",
+        "price": "TWD 388／6包",
+        "pricePerServing": "單包約64.67元。頁面寫每日2次、每次1包，則一天約129.33元。",
+        "url": "https://www.enkibio.com/products/aegistant",
+        "isThisProduct": false
+      },
+      {
+        "name": "純淨暢快益生菌",
+        "brand": "健康好時光",
+        "keyIngredients": "八株有菌號的益生菌、Fibryxa玉米纖維、菊苣纖維、益生菌發酵粉。每包菌數待確認。",
+        "formFactor": "粉劑",
+        "price": "Yahoo商品頁TWD 299／30包",
+        "pricePerServing": "以每日1包計約9.97元",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "錠劑",
+    "packSize": "60錠",
+    "servings": "營養標示寫60份。文案的每天2錠會變成30天。",
+    "flavours": ["頁面沒有寫口味"],
+    "variants": ["60錠單盒", "2盒、6盒、10盒組"],
+    "packagingNotes": "盒裝錠劑。瓶裝或鋁箔這次沒有寫明。保存寫25度C以下、避免受潮。保存期限720天。",
+    "userExperience": "待確認。沒有讀到買家對吞服或味道的描述。它是配水吞的錠，不是粉包。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "每天吃1錠或2錠要定成一個，並和營養標示的一份對上。現在標示、2025年藥師句、2026年文案三處不一樣。",
+      "鋅和麩醯胺酸有毫克，蛋黃粉、高麗菜萃取、五種酵素沒有。同類錠應把這三項的每錠毫克補上。",
+      "1880元若一天2錠約62.67元，已高於同牌捍速適的單包價。第一屏應寫一天成本，而不是只寫50萬顆。",
+      "壞菌、修護、無副作用不要當主標。過敏原要寫成看得到的蛋、乳、大豆，不要出現對不上的「大牛奶」。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.shoplineapp.com/media/image_clips/6a5d9a406884d171d6f37671/original.jpg?1784519232=&owner_id=697331f70a8bee0052ba05ef",
+      "localPath": "",
+      "caption": "恩基官網商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://photo.greattree.com.tw/Photo/189391/189391-00-02_s.jpg",
+      "localPath": "",
+      "caption": "大樹健康購物網商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好食課：捍速適、捍幽適上市",
+      "url": "https://views.learneating.com/cooperation/great-tree-pharmacy-enki/",
+      "publisher": "好食課",
+      "channel": "launch_news",
+      "accessed": "2026-12-12",
+      "whatItContributes": "發佈日期2025-11-17，寫兩款新品上市，並引藥師建議每日一顆。"
+    },
+    {
+      "title": "大樹攜手臺大食科所推出恩基",
+      "url": "https://money.udn.com/money/story/11800/9148791",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2025-11-19交叉寫同一波首發含捍幽適，並點名酵素、高麗菜、麩醯胺酸與鋅。"
+    },
+    {
+      "title": "捍幽適商品頁",
+      "url": "https://www.enkibio.com/products/aegisllent",
+      "publisher": "恩基生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-12",
+      "whatItContributes": "1880元、完整成分、每錠鋅3.3毫克與麩醯胺酸50毫克、每天2錠文案、多盒價格。"
+    },
+    {
+      "title": "大樹商品頁",
+      "url": "https://shop.greattree.com.tw/product?SaleID=2504290001",
+      "publisher": "大樹健康購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-12",
+      "whatItContributes": "同樣1880元與同一段成分、營養標示，以及過敏原句子和投保字號與官網不完全相同。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-12",
+    "notes": "從經濟日報2025-11-19與好食課2025-11-17對上同一個上市週。品牌站2026-03-25的文章註明轉載，不拿來當上市日。成分、1880元與每錠鋅、麩醯胺酸改讀官網，再用大樹頁對過。50萬顆只當品牌句。每天1錠或2錠沒有統一。IG、蝦皮、momo這次沒有對到同款銷量。"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "id": "arkopharma-arkorelax-chill",
+  "example": false,
+  "names": {
+    "productZh": "ARKORELAX法式植萃Chill嗨嗨配方錠",
+    "productEn": "ARKORELAX",
+    "brand": "Arkopharma 艾蔻法",
+    "formFactor": "tablet",
+    "variant": "60錠，標成30天份"
+  },
+  "vendor": {
+    "brandOwner": "Arkopharma（中華日報寫品牌創立於1980年，總部在法國Carros）",
+    "manufacturer": "未知個別工廠名。台灣官網寫法國原裝進口，中華日報寫總部在法國Carros，沒有另列代工廠。",
+    "taiwanImporterOrDistributor": "禾麗陽生技股份有限公司（官網頁尾總代理，地址寫台北市內湖區內湖路一段88號）"
+  },
+  "launch": {
+    "launchDate": "2026-11-16",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.cdns.com.tw/articles/1491373",
+      "https://www.styletc.com/article/507463"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年11月中法國植萃品牌艾蔻法登台，這款把色胺酸、酪胺酸、紅景天、番紅花和維生素B6做成早晨錠，12月官網仍標1690元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.cdns.com.tw/articles/1491373",
+        "signal": "中華日報2026-11-16寫上市體驗會，ARKORELAX每日2錠，成分點名色胺酸、酪胺酸、紅景天、番紅花、維生素B6。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.styletc.com/article/507463",
+        "signal": "Style-TC 2026-11-19再次寫首波含ARKORELAX Chill嗨嗨配方錠，成分與中華日報同一組。",
+        "observedDate": "2026-12-12"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1",
+        "signal": "台灣官網現價1690元、劃線1880元，頁面標售完。沒有讀到星等或則數。",
+        "observedDate": "2026-12-12"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "法國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "艾蔻法官網",
+        "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1",
+        "price": 1690,
+        "currency": "TWD",
+        "packSize": "60錠"
+      }
+    ]
+  },
+  "price": {
+    "price": 1690,
+    "currency": "TWD",
+    "packSize": "60錠",
+    "servings": 30,
+    "pricePerServing": 56.33,
+    "priceNote": "2026-12-12官網現價1690元、劃線1880元，並標售完。頁面寫60錠、30天份、每日早晨2錠，1690/30=56.333，記入56.33。沒有看到momo或蝦皮同款價。"
+  },
+  "formula": {
+    "fullIngredientList": "台灣官網沒有完整輔料表，也沒有每2錠毫克。頁面點名的成分是色胺酸、酪胺酸（文內另寫左旋酪胺酸、L-色胺酸）、紅景天、番紅花、維生素B6。頁面寫無麩質、無防腐劑、無化學色素，並註明因應台灣標示，實品包裝文字可能與網頁圖片不同，請以實品為主。義大利官網有另一份成分與毫克，不抄成台灣標示。",
+    "keyIngredients": [
+      {
+        "name": "色胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。台灣頁只寫有添加，沒有毫克。"
+      },
+      {
+        "name": "酪胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。台灣頁只寫有添加，沒有毫克。"
+      },
+      {
+        "name": "紅景天",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "番紅花",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "維生素B6",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。頁面只寫有助於增進神經系統的健康，沒有毫克。"
+      }
+    ],
+    "suggestedUsage": "每日早晨配約250c.c.開水，一次2錠。避免與大量乳製品或高蛋白餐同時食用。僅18歲以上。不建議孕期或哺乳期。",
+    "allergensOrWarnings": "頁面寫無麩質。18歲以下、孕期與哺乳期不建議。乳製品與高蛋白餐的間隔是食用提示，不是過敏原宣告。其他過敏原待確認。"
+  },
+  "positioning": {
+    "targetAudience": "會議多、熬夜、容易緊繃的成人。頁面排除未滿18歲、孕期與哺乳期。",
+    "mainSellingPoints": [
+      "法國原裝，每日早晨2錠",
+      "色胺酸、酪胺酸、紅景天、番紅花、維生素B6放在同一錠",
+      "60錠標成30天份"
+    ],
+    "marketingAngle": "早上兩錠，把白天與夜間的營養故事收成一顆法國錠。"
+  },
+  "marketInsight": {
+    "analysis": "2026年11月16日中華日報與11月19日Style-TC都寫艾蔻法登台商品含這款Chill錠，12月12日官網現價1690元、劃線1880元。60錠標成30天份，1690除以30約56.33元，靠近威德睡前30包1550元、以一包計約51.67元。差異是法國原裝，把色胺酸、酪胺酸、紅景天、番紅花與維生素B6放在早晨錠，但台灣頁沒有毫克。機會是把每2錠含量印出來，才有辦法跟已標色胺酸35毫克的產品比。風險是官網寫調節生理機能與好心情，這類句子在一般食品有宣稱風險。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫維生素B6有助於增進神經系統的健康。",
+      "官網寫調節生理機能，由內而外散發好心情。",
+      "中華日報寫這是每日Chill營養補充，不是藥。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調節生理機能、好心情、神經系統健康，若產品不是查驗登記的健康食品，這些句子有被看成療效或健康食品宣稱的風險。台灣頁沒有毫克，不能把國外包裝的毫克當成台灣標示。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "艾蔻法官網",
+        "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1",
+        "rating": "待確認",
+        "ratingCount": "待確認。頁面的評價區塊沒有讀到數字，並標售完。"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到買家原文。"],
+    "commonComplaints": ["待確認。這次沒有讀到買家原文。"],
+    "observedDate": "2026-12-12"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "艾蔻法官網",
+      "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1"
+    },
+    "discussionVolume": {
+      "summary": "待確認。11月16日與11月19日有兩則登台稿，沒有貼文則數。",
+      "source": "https://www.cdns.com.tw/articles/1491373"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-12"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網現價1690元、劃線1880元。",
+      "2026-12-12頁面標售完。"
+    ],
+    "adCreatives": [
+      {
+        "description": "中華日報是上市體驗會，法國在台協會商務處處長與禾麗陽總經理出席，ARKORELAX被寫進首波四大系列。",
+        "url": "https://www.cdns.com.tw/articles/1491373"
+      }
+    ],
+    "keyMessaging": "每日早晨2錠，色胺酸、酪胺酸、紅景天、番紅花與維生素B6。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "ARKORELAX法式植萃Chill嗨嗨配方錠",
+        "brand": "Arkopharma 艾蔻法",
+        "keyIngredients": "色胺酸、酪胺酸、紅景天、番紅花、維生素B6。台灣頁毫克待確認。",
+        "formFactor": "錠劑",
+        "price": "TWD 1690／60錠",
+        "pricePerServing": "TWD 56.33（每日2錠）",
+        "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1",
+        "isThisProduct": true
+      },
+      {
+        "name": "益生菌睡前專用",
+        "brand": "威德",
+        "keyIngredients": "商品說明的一包用量寫GABA 45毫克、色胺酸35毫克。每日2包的區塊寫GABA 90毫克、色胺酸70毫克、南非醉茄250毫克。30包。",
+        "formFactor": "細顆粒",
+        "price": "官網優惠售價TWD 1550／30包。同頁另寫一件9折1480元。",
+        "pricePerServing": "以1550元、每日1包計約51.67元",
+        "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics",
+        "isThisProduct": false
+      },
+      {
+        "name": "初抗抗GABA鎂益夜",
+        "brand": "恩基生醫",
+        "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、海藻鈣、Next IgY、KeepCalm益生菌。毫克數商品頁寫詳閱包裝。",
+        "formFactor": "膠囊",
+        "price": "TWD 1080／60粒",
+        "pricePerServing": "TWD 36（每日2粒）",
+        "url": "https://www.enkibio.com/products/magensium",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "錠劑",
+    "packSize": "60錠",
+    "servings": "30份，每日2錠",
+    "flavours": ["頁面沒有寫口味"],
+    "variants": ["60錠單盒"],
+    "packagingNotes": "官網寫法國原裝，台灣標示可能與網頁圖不同。瓶或鋁箔這次沒有寫明。",
+    "userExperience": "待確認。沒有讀到買家描述。食用方式是早晨配水吞服，不是口溶。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "台灣頁沒有毫克。自己的產品應把每2錠的色胺酸、酪胺酸、紅景天、番紅花、維生素B6毫克印在商品頁，不要只寫有添加。",
+      "現價一天約56.33元，靠近威德睡前一包約51.67元，而威德已經寫出色胺酸35毫克。要做出差異，先把含量寫出來，或把一天價格放到50元附近。",
+      "調節生理機能、好心情不適合當一般食品的主標。文案可以改成早晨2錠、五個成分名稱與食用注意。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.shoplineapp.com/media/image_clips/6a7c1072143a06a97cea1bd3/original.png?1786515568=&owner_id=6a02d48df36f26003d678301",
+      "localPath": "",
+      "caption": "艾蔻法官網商品圖。頁面說實品標示可能與網頁圖不同。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "艾蔻法正式登台",
+      "url": "https://www.cdns.com.tw/articles/1491373",
+      "publisher": "中華日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-11-16上市體驗會，點名ARKORELAX每日2錠與五個成分，總代理出場。"
+    },
+    {
+      "title": "2026美妝新品牌登台",
+      "url": "https://www.styletc.com/article/507463",
+      "publisher": "Style-TC",
+      "channel": "launch_news",
+      "accessed": "2026-12-12",
+      "whatItContributes": "2026-11-19交叉寫同一波登台含這款Chill錠與同一組成分。"
+    },
+    {
+      "title": "ARKORELAX商品頁",
+      "url": "https://www.arkopharma.com.tw/products/arkorelax-morale--1",
+      "publisher": "Arkopharma台灣官網",
+      "channel": "brand_site",
+      "accessed": "2026-12-12",
+      "whatItContributes": "現價1690元、60錠30天份、食用方式、18歲與孕期限制、總代理禾麗陽。沒有毫克。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-12",
+    "notes": "從中華日報2026-11-16的品牌登台稿看到ARKORELAX，Style-TC 11月19日對到同一週。成分名稱、1690元與30天份改讀台灣官網。9月15日另有FORCAPIL的登台稿，那篇沒有寫這款錠，所以這款用11月16日。義大利官網的毫克沒有抄進來。蝦皮、momo、IG這次沒有對到同款。"
+  }
+}
