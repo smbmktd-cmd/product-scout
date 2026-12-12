@@ -2,6 +2,1465 @@
   "days": [
     {
       "channelsCovered": [
+        "news",
+        "brand_pr",
+        "ecommerce"
+      ],
+      "date": "2026-12-13",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-13往回3年內，也都在近12個月。管道是新聞、品牌新聞稿、電商。志瑞亞是2025-12-22記者會的日本原裝錠，1月17日報導寫即日起官網上架，沒有另一個首日。活沛多孅見樂是 @cosme 的2026-09-18，蕃新聞9月17日寫即日起，差一天、沒有跨月。超控力與超覺醒都是2026-05-13首波的不同配方，一是蔓越莓南瓜籽粉，一是日間雷公根粉。超鋅生是2026-11-06的生物素顆，11月10日仍是同一波優惠。三款超前專科配方不同，不是換口味。未列入：超燃力與超鋅生同一則11月稿，STYLETC 寫餐前兩顆，官網顆數與毫克沒打開。超速沉、超速導是5月13日同波，這次沒有再各立一筆。英雄本攝只有 LinkedIn 2026-11-10 寫新品已在康是美，官網網址含20250924，沒有第二則把上市日對成同一天；成分與1680元有，仍不收。太陽星關鍵行動益生菌中時2026-06-04與品牌頁、轉載是同一則稿，PChome 有成分與1800元，毫克與第二個獨立日期沒有，只拿來當志瑞亞的競品。健好衛官網有成分與1320元，股東會只說今年已推出，沒有單日。天麗速活氧12月11日只公告第一批到貨，仍沒有成分與價格。正官庄活氣人蔘飲 Kakao 聯名是換包裝與進全聯。前幾日已排除的台糖好漾黑珍珠、克寧UC-II、禾寶藍、白蘭氏養蔘元氣凍、比菲多冰糖軟糖、KINDA便便順、優尼康、威瑪舒培、未來森活PRO、幼康純好益生菌、m2、米森、Gloré、NARUKO、百醫、比菲多顆粒粉、寶齡鎂舒眠EX、克寧活力EX魚油、威納力香瓜、大研化晶解風、大研葉黃素DHA、倍鮮藻油、卡蘿琳、威德睡前、星鏈磷蝦油、新鎂多、紐崔萊悅齡、港香蘭變大人、FORCAPIL、CSD、GNM，這次沒有新的上市日與完整標示可補，仍不收。IG、FB、X、Threads、抖音、蝦皮、露天、momo 這次沒有找到可核對的上市貼文。趨勢訊號用新聞、@cosme、PChome、大樹、三友與官網。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "「維持身體關鍵行動靈活」若被說成治療關節炎、修復軟骨或取代藥物，就超出食品可以說的範圍。葡萄糖胺只有每份10毫克，也不適合寫成高劑量葡萄糖胺。",
+            "claimedBenefits": [
+              "PChome 頁寫日本製造原裝進口、BCAA綜效配方、迷你錠狀。",
+              "同一頁寫軟骨素維持身體關鍵行動靈活。這是商品頁的句子。",
+              "2026-01-17報導引進方的說法是日常營養補充，並點名軟骨素、BCAA、MSM、葡萄糖胺與維生素B1、B6。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "志瑞亞 Zeria",
+                "formFactor": "錠劑",
+                "isThisProduct": true,
+                "keyIngredients": "每6錠：豬軟骨萃取500毫克（硫酸軟骨素400毫克）、MSM 100毫克、葡萄糖胺鹽酸鹽10毫克、白胺酸50毫克、纈胺酸25毫克、異白胺酸25毫克、維生素B1與B6各1毫克。",
+                "name": "穩固關豬軟骨萃取軟骨素",
+                "price": "TWD 1680／180錠",
+                "pricePerServing": "TWD 56（6錠為一份）",
+                "url": "https://www.tomods.com.tw/products/78562"
+              },
+              {
+                "brand": "悠活原力",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "每粒 UC-II 40毫克、玻尿酸鈉80毫克。頁面另列 MSM、C3薑黃、貓爪藤、橄欖萃取，這幾項沒有毫克。每日40毫克對得上1粒。",
+                "name": "悠活關健EX複方膠囊",
+                "price": "TWD 1680優惠／標價1780，30粒",
+                "pricePerServing": "TWD 56（以優惠價、每日1粒計）",
+                "url": "https://www.yohopower.tw/products/uc2-ha-capsules"
+              },
+              {
+                "brand": "太陽星",
+                "formFactor": "粉包",
+                "isThisProduct": false,
+                "keyIngredients": "每包2.5公克。成分有魚膠原、N-乙醯基-D-葡萄糖胺、鯊魚軟骨粉、雞冠萃取物、非變性二型膠原、MSM與兩株熱激化菌。各項毫克待確認。",
+                "name": "關鍵行動益生菌",
+                "price": "TWD 1800／30包（同頁另看到1980）",
+                "pricePerServing": "TWD 60（每日1包）",
+                "url": "https://24h.pchome.com.tw/prod/DBAV0N-A900K3CPW"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "葡萄糖胺只有每份10毫克。若要做同類錠，應把葡萄糖胺毫克放到主標，或乾脆不要把葡萄糖胺寫成賣點。",
+              "軟骨素400毫克是這款算得清的數字。同價帶可以用UC-II 40毫克的一天一粒來對照，並把每日3錠與6錠的花費同時標出來。",
+              "蝦蟹來源要放在第一眼。做不含甲殼的版本，才吃得到對蝦蟹過敏、又想補軟骨素的人。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從2026年1月的兩則新聞看到日本軟骨素登台，記者會日是2025-12-22。1月17日那則只寫即日起官網上架，沒有改寫另一個首日。成分毫克改讀 PChome，標價用三友1680元，12月特賣用大樹1499元。日本公司1955年就有軟骨素產品，這次收的是台灣這次上市的180錠規格。頁面寫獨家升級配方，沒有查到台灣先前賣過同一品名，所以不標成改版。大樹商品編號看起來像日期，這次沒有把它當成上市日。IG、蝦皮、momo、露天這次沒有打開可核對的首發貼文。",
+            "scoutDate": "2026-12-13"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "大樹頁寫含蝦蟹及其相關製品。並寫本品含MSM，避免睡前食用；孕婦及哺乳期婦女使用前先諮詢醫師。久億頁寫葡萄糖胺鹽酸鹽來自蝦蟹萃取。",
+            "fullIngredientList": "久億頁的成分順序：微結晶狀a-纖維素、豬軟骨萃取物、麥芽糖、甲基硫醯基甲烷、L-白胺酸、羧甲基纖維素鈣、L-a胺基異戊酸、L-異白胺酸、硬脂酸鈣、葡萄糖胺鹽酸鹽（來自蝦蟹萃取）、硝酸硫胺明（維生素B1）、鹽酸吡哆辛（維生素B6）。大樹頁把食品添加物另列為微結晶狀α-纖維素、羧甲基纖維素鈣、硬脂酸鈣，主成分寫豬軟骨萃取物（含硫酸軟骨素400毫克、二型膠原蛋白）、BCAA、MSM、葡萄糖胺、維生素B1、維生素B6。PChome 四盒頁寫每一份量6錠、本包裝30份。每份：豬軟骨萃取物500毫克（含硫酸軟骨素400毫克、二型膠原蛋白）、甲基硫醯基甲烷100毫克、葡萄糖胺鹽酸鹽10毫克、白胺酸50毫克、纈胺酸25毫克、異白胺酸25毫克、維生素B1 1毫克、維生素B6 1毫克、鈉34毫克。二型膠原蛋白沒有單獨毫克。內容量50.4克（280毫克×180錠）。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "500毫克（其中硫酸軟骨素400毫克，另含二型膠原蛋白，膠原毫克待確認）",
+                "brandedIngredient": "",
+                "name": "豬軟骨萃取物"
+              },
+              {
+                "amountPerServing": "100毫克",
+                "brandedIngredient": "",
+                "name": "甲基硫醯基甲烷"
+              },
+              {
+                "amountPerServing": "10毫克",
+                "brandedIngredient": "",
+                "name": "葡萄糖胺鹽酸鹽"
+              },
+              {
+                "amountPerServing": "50毫克",
+                "brandedIngredient": "",
+                "name": "白胺酸"
+              },
+              {
+                "amountPerServing": "25毫克",
+                "brandedIngredient": "",
+                "name": "纈胺酸"
+              },
+              {
+                "amountPerServing": "25毫克",
+                "brandedIngredient": "",
+                "name": "異白胺酸"
+              },
+              {
+                "amountPerServing": "1毫克",
+                "brandedIngredient": "",
+                "name": "維生素B1"
+              },
+              {
+                "amountPerServing": "1毫克",
+                "brandedIngredient": "",
+                "name": "維生素B6"
+              }
+            ],
+            "suggestedUsage": "PChome 四盒頁與久億頁都寫每日3到6錠，分次配開水，一日不超過6錠。"
+          },
+          "id": "zeria-stable-chondroitin",
+          "images": [
+            {
+              "caption": "三友藥妝商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMxNTI0L3Byb2R1Y3RzLzY2NDEzOTExLzE3NzMyMjQzMzdfMTM5OGQxNjBkZTRlOGZmNGM0OGUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f709d35d6d682f31"
+            },
+            {
+              "caption": "大樹健康購物網商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://photo.greattree.com.tw/Photo/194175/194175-00-02_s.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2025-12-22",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://twline365.com/2026/01/1089154/",
+              "https://sunmedia.tw/news/Industry-information/%E9%8A%80%E9%AB%AE%E6%97%8F%E8%A1%8C%E5%8B%95%E4%BF%9D%E9%A4%8A%E9%9C%80%E6%B1%82%E5%8D%87%E6%BA%AB%E3%80%80%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9D%E8%BB%9F%E9%AA%A8%E7%B4%A0%E6%96%B0%E5%93%81%E7%99%BB%E5%8F%B0%E5%BC%95%E9%97%9C%E6%B3%A8-1768615651249"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日本",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "180錠",
+                "platform": "三友藥妝",
+                "price": 1680,
+                "url": "https://www.tomods.com.tw/products/78562"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "180錠",
+                "platform": "大樹健康購物網",
+                "price": 1499,
+                "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "180顆，分類頁同時標1680",
+                "platform": "科懋官方商城",
+                "price": 1499,
+                "url": "https://shop.excelsior-bpi.com.tw/v2/official/SalePageCategory/579081"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2025年12月22日的記者會是目前查到的台灣首發日，2026年1月17日的報導寫官方商城即日起可買，12月13日大樹還掛著當月特賣。標價1680元、6錠一份是56元；每天若吃3錠約28元，和悠活關健EX優惠價1680元、每日1粒約56元比，一天可以更低，路線卻不同。差異是每份豬軟骨萃取500毫克、其中硫酸軟骨素400毫克，加上MSM 100毫克與BCAA，葡萄糖胺只有10毫克，不是UC-II 40毫克。機會是迷你錠、日本廠名印在頁上，熟齡比較好吞。風險是含蝦蟹，頁面把行動靈活寫得很滿，葡萄糖胺這個劑量也很難拿來跟高劑量葡萄糖胺錠比。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "三友頁主標是日本製造原裝進口、BCAA與迷你錠。",
+                "url": "https://www.tomods.com.tw/products/78562"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "日本原裝迷你錠，軟骨素搭配BCAA。",
+            "promotions": [
+              "2026-12-13大樹標2026/12特賣，1680元活動價1499元。",
+              "科懋分類頁單盒同樣是1680與1499，另有2盒、3盒、5盒、8盒組。",
+              "上市報導有運動員站台。姓名不寫進這份檔案。"
+            ]
+          },
+          "names": {
+            "brand": "志瑞亞 Zeria",
+            "formFactor": "tablet",
+            "productEn": "無英文品名。三友與大樹頁用中文品名，品牌英文是 Zeria，沒有另列完整英文品名。",
+            "productZh": "穩固關豬軟骨萃取軟骨素",
+            "variant": "180錠"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "迷你錠",
+            "packSize": "180錠，50.4克，每錠280毫克",
+            "packagingNotes": "盒裝錠劑。商品頁強調顆粒小。開封後盡速食用，避免受潮。大樹寫保存於25°C以下。",
+            "servings": "30份（包裝把6錠當一份）",
+            "userExperience": "待確認。這次沒有讀到買家描述好不好吞。商品頁自己寫迷你錠、好吞不費勁。",
+            "variants": [
+              "單盒180錠",
+              "PChome另有180錠×4"
+            ]
+          },
+          "patent": {
+            "note": "這次沒有查產品專利號碼。原料名稱沒有看到另掛的商標原料名。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://twline365.com/2026/01/1089154/",
+              "summary": "待確認。看到2026-01-03與2026-01-17兩則上市報導，沒有貼文則數或已售數。"
+            },
+            "observedDate": "2026-12-13",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "大樹健康購物網",
+              "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "日本製造、科懋引進的180錠迷你錠",
+              "每6錠有硫酸軟骨素400毫克，另有BCAA與MSM",
+              "標價1680元，12月大樹活動價1499元"
+            ],
+            "marketingAngle": "用日本原廠的小錠，把軟骨素、支鏈胺基酸和MSM放在同一天。",
+            "targetAudience": "想補軟骨素、又在意錠劑大小的中壯年與熟齡。報導把久坐上班與銀髮放在同一批。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "180錠",
+            "price": 1680,
+            "priceNote": "代表標價用三友頁的1680元。PChome 四盒6720元，單盒也是1680元。2026-12-13大樹活動價1499元、標價1680元；科懋分類頁同樣是1680與1499。三友頁寫庫存不足。營養標示把6錠當一份、一盒30份，1680/30=56。食用方式是每日3到6錠，若每天只吃3錠，一天是28元。這次用包裝上的一份來算每份價格。",
+            "pricePerServing": 56,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-13",
+            "platforms": [
+              {
+                "platform": "三友藥妝",
+                "rating": "待確認",
+                "ratingCount": "待確認。頁面沒有讀到星等或則數，供貨寫庫存不足。",
+                "url": "https://www.tomods.com.tw/products/78562"
+              },
+              {
+                "platform": "大樹健康購物網",
+                "rating": "待確認",
+                "ratingCount": "待確認。這次沒有讀到評價則數。",
+                "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "launch_news",
+              "publisher": "台灣線報",
+              "title": "志瑞亞穩固關登台記者會",
+              "url": "https://twline365.com/2026/01/1089154/",
+              "whatItContributes": "寫2025-12-22在台北辦新品上市記者會，科懋代理，配方點名軟骨素、BCAA、MSM、葡萄糖胺與維生素B1、B6。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "launch_news",
+              "publisher": "商傳媒",
+              "title": "日本原裝軟骨素新品登台",
+              "url": "https://sunmedia.tw/news/Industry-information/%E9%8A%80%E9%AB%AE%E6%97%8F%E8%A1%8C%E5%8B%95%E4%BF%9D%E9%A4%8A%E9%9C%80%E6%B1%82%E5%8D%87%E6%BA%AB%E3%80%80%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9D%E8%BB%9F%E9%AA%A8%E7%B4%A0%E6%96%B0%E5%93%81%E7%99%BB%E5%8F%B0%E5%BC%95%E9%97%9C%E6%B3%A8-1768615651249",
+              "whatItContributes": "2026-01-17寫近日引進、即日起官方商城可看。沒有寫另一個首賣日，與12月22日的記者會不衝突。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "三友藥妝",
+              "title": "三友志瑞亞穩固關180粒",
+              "url": "https://www.tomods.com.tw/products/78562",
+              "whatItContributes": "標價1680元、日本製造、進口商科懋、添加物名稱。這次庫存不足。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "大樹健康購物網",
+              "title": "大樹穩固關180錠",
+              "url": "https://shop.greattree.com.tw/product?SaleID=2601060002",
+              "whatItContributes": "2026年12月特賣1499元、標價1680元，並寫硫酸軟骨素400毫克與蝦蟹警語。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "PChome 24h",
+              "title": "PChome 穩固關180錠四盒",
+              "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD",
+              "whatItContributes": "每6錠的毫克、一盒30份、每日3到6錠。四盒6720元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-13",
+                "platform": "google",
+                "signal": "2026-01-03的報導寫上市記者會是2025-12-22，地點在台北的飯店，並寫科懋取得台灣獨家代理。",
+                "url": "https://twline365.com/2026/01/1089154/"
+              },
+              {
+                "observedDate": "2026-12-13",
+                "platform": "pchome",
+                "signal": "PChome 四盒組標6720元，換算單盒1680元，與三友標價相同。頁上有每6錠的成分毫克。",
+                "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD"
+              },
+              {
+                "observedDate": "2026-12-13",
+                "platform": "other",
+                "signal": "大樹商品頁標活動保健2026/12特賣，標價1680元、活動價1499元。",
+                "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+              }
+            ],
+            "whyTrending": "日本軟骨素廠的台灣規格在2025年12月22日辦上市記者會，2026年12月大樹仍把180錠放在當月特賣。"
+          },
+          "vendor": {
+            "brandOwner": "Zeria Pharmaceutical Co., Ltd.（三友頁寫的日本廠商名稱）",
+            "manufacturer": "Zeria Pharmaceutical Co., Ltd.。三友頁的製造廠商地址寫東京中央區日本橋小舟町。PChome 四盒頁另寫原產地日本埼玉縣，兩處這次沒有對成同一座工廠。",
+            "taiwanImporterOrDistributor": "科懋生物科技股份有限公司（三友頁寫進口廠商，大樹頁寫國內負責廠商，地址都是台北市南港區忠孝東路七段508號5樓）。食品業者登錄字號 A-123024594-00000-7 印在商品頁上。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "屈臣氏頁索引在成分段附近出現「吃的瘦瘦針」「吃的瘦瘦筆」。這次沒有重新打開頁面核對是不是正文。若商品頁用這些字，會把食品說成藥。鉻的句子應停在維持醣類正常代謝，不能寫成降血糖或減重藥。",
+            "claimedBenefits": [
+              "蕃新聞寫餐前飽足、協助掌握飲食份量。這是品牌在新聞稿裡的說法。",
+              "同一則寫鉻有助於維持醣類正常代謝。",
+              "@cosme 問答寫 SugarLock 以餐後智慧鎖定為概念。沒有寫成已經證實的療效。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "活沛多 NutriPlus",
+                "formFactor": "錠劑",
+                "isThisProduct": true,
+                "keyIngredients": "每份3錠：專利乳酸菌發酵複合粉800毫克。SugarLock 花生膜萃取與酵母鉻的毫克待確認。",
+                "name": "孅見樂錠",
+                "price": "TWD 1200／90錠",
+                "pricePerServing": "TWD 40",
+                "url": "https://www.cosme.net.tw/products/129788"
+              },
+              {
+                "brand": "魔立奇肌",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "頁面列專利天堂椒、柑橘與瓜拿納、白腎豆、專利毛喉鞘蕊花、綜合消化酵素、專利超級纖維。各項毫克待確認。每日2顆。",
+                "name": "日日燃膠囊",
+                "price": "TWD 2380／30錠",
+                "pricePerServing": "TWD 158.67（每日2顆、15份）",
+                "url": "https://www.zhongfu-bcl.com.tw/products/fat-burn-pro"
+              },
+              {
+                "brand": "超前專科",
+                "formFactor": "顆，頁面沒有寫膠囊或錠",
+                "isThisProduct": false,
+                "keyIngredients": "妞新聞列 Forslean 毛喉鞘蕊花、Finzelberg 紅葡萄葉、Slimbean 白腎豆鉻、法國綠咖啡豆萃取。毫克待確認。STYLETC 寫餐前2顆，官網顆數這次沒打開。",
+                "name": "超燃力曲線輕盈鞘蕊花",
+                "price": "TWD 1980／60顆",
+                "pricePerServing": "待確認",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "SugarLock 與鉻的毫克要印在主標。現在對外看得到的只有發酵複合粉800毫克，很難跟白腎豆或鉻錠比。",
+              "一天40元已經低於2380元的30錠代謝膠囊。差異可以放在花生過敏原寫清楚，以及不要使用針劑、筆劑這類字。",
+              "完整輔料表這次沒有公開。若做同類餐前錠，把過敏原與每錠毫克放在商品頁文字，不要只放在圖上。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "先從蕃新聞看到屈臣氏獨家，上市日改採 @cosme 商品頁的2026.09.18。9月17日寫即日起，和18日差一天，沒有更早的上架日，也沒有跨月的另一個日期。完整輔料表與12月屈臣氏成交價沒有讀完。製造商名稱來自屈臣氏頁索引。",
+            "scoutDate": "2026-12-13"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "@cosme 問答寫含麩質之穀物、奶類、大豆、花生及其製品。孕婦、授乳中、服藥或身體不適者先問醫師。",
+            "fullIngredientList": "這次打開的頁面沒有完整輔料表。@cosme 商品說明與蕃新聞寫的主成分是專利乳酸菌發酵複合粉、SugarLock 花生膜萃取粉、酵母鉻。每份（餐前3錠）專利乳酸菌發酵複合粉800毫克。SugarLock 與鉻的毫克沒有寫。@cosme 問答寫含麩質之穀物、奶類、大豆、花生及其製品。屈臣氏頁索引的規格是90錠、淨重100公克、原產地台灣。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "800毫克",
+                "brandedIngredient": "",
+                "name": "專利乳酸菌發酵複合粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "SugarLock",
+                "name": "花生膜萃取粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "酵母鉻"
+              }
+            ],
+            "suggestedUsage": "蕃新聞問答與屈臣氏頁索引都寫每日一次、餐前3錠，配開水。實際仍以包裝為準。"
+          },
+          "id": "nutriplus-xianjianle",
+          "images": [
+            {
+              "caption": "@cosme 商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/129788/1/129788_20260921024017dQqecEreTM.jpg"
+            },
+            {
+              "caption": "蕃新聞2026-09-17配圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://ni.yam.com/20260917/SugarLock--4d9a6487e048f9e8.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09-18",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/products/129788",
+              "https://n.yam.com/Article/20260917870930"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "90錠。9月新聞寫優惠990元；這次沒有重新打開結帳價，所以通路價格留空",
+                "platform": "屈臣氏",
+                "price": null,
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "90錠",
+                "platform": "@cosme",
+                "price": 1200,
+                "url": "https://www.cosme.net.tw/products/129788"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "@cosme 把上市日寫成2026年9月18日，蕃新聞在9月17日寫屈臣氏即日起獨家，12月13日 @cosme 仍標1200元、心得0則。90錠、餐前3錠是30天，一天40元；9月優惠990元的話一天是33元。魔立奇肌日日燃標價2380元、30錠、一天2顆約158.7元，這款低一截，但公開毫克只有發酵複合粉800毫克，SugarLock 與鉻沒有數字。機會是屈臣氏獨家、餐前這個動作好懂，製造寫大江生醫。風險是完整輔料表沒讀到，而且商品頁索引出現把食品說成針劑的字，鉻只能停在維持醣類正常代謝。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "蕃新聞配圖是產品與中秋飲食管理的品牌稿。",
+                "url": "https://n.yam.com/Article/20260917870930"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "餐前3錠，屈臣氏獨家的飲食節奏。",
+            "promotions": [
+              "2026-09-17蕃新聞寫原價1200元、中秋優惠990元。",
+              "2026-12-13 @cosme 仍標1200元。屈臣氏當日結帳價這次沒有讀到。"
+            ]
+          },
+          "names": {
+            "brand": "活沛多 NutriPlus",
+            "formFactor": "tablet",
+            "productEn": "無英文品名。@cosme 與屈臣氏頁用中文品名孅見樂錠，品牌英文是 NUTRIPLUS。",
+            "productZh": "孅見樂錠",
+            "variant": "90錠"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "錠劑",
+            "packSize": "90錠",
+            "packagingNotes": "屈臣氏頁索引寫深寬高6.5×6.5×11.9公分、淨重100公克、室溫保存。瓶或盒這次沒有看清。",
+            "servings": "30份（每日3錠）",
+            "userExperience": "待確認。@cosme 心得0則，沒有人寫好不好吞。",
+            "variants": [
+              "90錠"
+            ]
+          },
+          "patent": {
+            "note": "SugarLock 與乳酸菌發酵複合粉被寫成專利原料。這次沒有查專利號碼。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/129788",
+              "summary": "@cosme 人氣50、心得0。9月有蕃新聞與 @cosme 美妝稿，沒有另計貼文則數。"
+            },
+            "observedDate": "2026-12-13",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "屈臣氏",
+              "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "屈臣氏獨家，90錠標價1200元",
+              "餐前3錠，每份800毫克專利乳酸菌發酵複合粉",
+              "加上 SugarLock 花生膜萃取與酵母鉻"
+            ],
+            "marketingAngle": "大餐之前先吃3錠，把飲食管理說成每天的節奏，而不是節慶才用。",
+            "targetAudience": "外食、聚餐多、想在餐前有一個固定動作的人。新聞用中秋月餅當情境。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "90錠",
+            "price": 1200,
+            "priceNote": "2026-12-13 @cosme 標1200元。蕃新聞與 @cosme 美妝新聞在9月寫原價1200元、優惠價990元。90錠、每日1次3錠，是30份。1200/30=40。若用9月的990元，一天是33元。屈臣氏活頁這次抓取逾時，沒有把990元當成12月的成交價。",
+            "pricePerServing": 40,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。@cosme 寫沒有心得。"
+            ],
+            "commonPraise": [
+              "待確認。@cosme 寫沒有心得。"
+            ],
+            "observedDate": "2026-12-13",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "待確認",
+                "ratingCount": "心得0則。人氣50、升火0、買過0。人氣不是星等。",
+                "url": "https://www.cosme.net.tw/products/129788"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme 孅見樂錠",
+              "url": "https://www.cosme.net.tw/products/129788",
+              "whatItContributes": "上市日期2026.09.18、價格1200元、人氣50、心得0。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "launch_news",
+              "publisher": "蕃新聞",
+              "title": "屈臣氏推活沛多孅見樂",
+              "url": "https://n.yam.com/Article/20260917870930",
+              "whatItContributes": "2026-09-17寫即日起屈臣氏獨家，原價1200元、優惠990元，每份800毫克發酵複合粉。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "brand_pr",
+              "publisher": "@cosme",
+              "title": "@cosme 美妝新聞",
+              "url": "https://www.cosme.net.tw/beautynews/31098",
+              "whatItContributes": "2026.09.21仍寫即日起屈臣氏獨家、1200與990元，並寫過敏原與餐前3錠。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "屈臣氏",
+              "title": "屈臣氏孅見樂錠90錠",
+              "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975",
+              "whatItContributes": "索引內容有製造商大江生醫、原產地台灣、90錠、餐前3錠。活頁重新抓取逾時。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-13",
+                "platform": "google",
+                "signal": "蕃新聞2026-09-17寫即日起屈臣氏獨家，原價1200元、優惠價990元，每份專利乳酸菌發酵複合粉800毫克。",
+                "url": "https://n.yam.com/Article/20260917870930"
+              },
+              {
+                "observedDate": "2026-12-13",
+                "platform": "other",
+                "signal": "@cosme 上市日期2026.09.18，價格1200元，人氣50，心得0則，標籤仍是新品。",
+                "url": "https://www.cosme.net.tw/products/129788"
+              }
+            ],
+            "whyTrending": "@cosme 把上市日寫成2026年9月18日，中秋前後屈臣氏用餐前管理在推，12月商品頁仍標新品。"
+          },
+          "vendor": {
+            "brandOwner": "台灣屈臣氏個人用品商店股份有限公司（屈臣氏頁的藥商欄。活沛多是其獨家保健品牌）",
+            "manufacturer": "大江生醫股份有限公司（屈臣氏商品頁製造商名稱。這次重新抓頁逾時，名稱來自該頁索引）",
+            "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司。製造在台灣，不是進口成品。食品業者登錄字號 T-112292039-00002-7 出現在同一則商品頁索引。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "「緊鎖止漏」「滴滴答答」這種句子會被理解成處理漏尿或感染。食品不能寫成治療。柿子去味也不能寫成治療異味疾病。",
+            "claimedBenefits": [
+              "官網問答寫給次數過多、夜間干擾、急迫感的人做日常補充。",
+              "上市稿寫強健緊泌、舒緩頻率、淨化異味。這是品牌句子。",
+              "@cosme 寫 Flowens 調節頻率、GO-LESS 建立彈性、柿子帶走氣味。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "粉包",
+                "isThisProduct": true,
+                "keyIngredients": "Flowens 蔓越莓全果、GO-LESS 南瓜籽、日本柿子植萃。毫克待確認。",
+                "name": "超控力緊泌莓果南瓜籽",
+                "price": "TWD 1580／30包",
+                "pricePerServing": "TWD 52.67",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+              },
+              {
+                "brand": "BHK's",
+                "formFactor": "粉包",
+                "isThisProduct": false,
+                "keyIngredients": "博客來寫美國蔓越莓萃取、320倍蔓越莓萃取、專利複合乳酸菌，並寫 A 型前花青素40毫克。每包2克、每日1包。",
+                "name": "PACs蔓越莓益生菌粉",
+                "price": "TWD 590優惠／定價990，30包",
+                "pricePerServing": "TWD 19.67（以590元、每日1包計）",
+                "url": "https://www.books.com.tw/products/N001349346"
+              },
+              {
+                "brand": "台塑生醫",
+                "formFactor": "粉包",
+                "isThisProduct": false,
+                "keyIngredients": "每份3公克：蔓越莓萃取粉（含原花青素）60毫克、甘露糖1000毫克、維生素C 50毫克。另有6株益生菌與洛神花，菌數待確認。",
+                "name": "醫之方蔓越莓益生菌",
+                "price": "TWD 880（屈臣氏，標價990）／30包",
+                "pricePerServing": "TWD 29.33（以880元、每日1包計）",
+                "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "一天52.67元對上19到33元的30包蔓越莓粉，貴在複方。Flowens、GO-LESS、柿子要各自寫毫克，不然只是名稱比較貴。",
+              "台塑生醫已經把甘露糖1000毫克與原花青素60毫克寫在每份。若做相近粉包，至少要有一個看得到的毫克。",
+              "文案不要用止漏、滴滴答答。改寫頻率與氣味時，保留食品可以說的範圍，並補上過敏原。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從 @cosme 2026-05-17 的品牌上市稿看到5月13日首波四款，再用商品頁的上市日期欄對到同一天。毫克沒有寫在打開的頁面。同日還有超覺醒、超速沉、超速導，這份只收這一款粉包，另外兩款日夜產品另案，超速導沒有收。IG、蝦皮、momo 這次沒有對到首發貼文。",
+            "scoutDate": "2026-12-13"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "未見完整過敏原標示。官網只寫特殊體質先諮詢醫師。全素。",
+            "fullIngredientList": "官網與 @cosme 沒有完整輔料表，也沒有各項毫克。寫出來的原料是 Flowens 法國蔓越莓全果萃取、GO-LESS 奧地利南瓜籽萃取、日本專利柿子植萃。上市稿另寫熱帶水果風味，可直接吃或配冷溫開水。毫克待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Flowens",
+                "name": "蔓越莓全果萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "GO-LESS",
+                "name": "南瓜籽萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "柿子植萃"
+              }
+            ],
+            "suggestedUsage": "官網寫每日1包，加強2包，直接吃或配冷溫開水。建議週期3到6個月。特殊體質先問醫師。"
+          },
+          "id": "foreceed-cranberry-pumpkin",
+          "images": [
+            {
+              "caption": "@cosme 商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128178/1/128178_20260716072915WMyTewyuDK.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-13",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/beautynews/30503",
+              "https://www.cosme.net.tw/products/128178"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包。商品頁同時出現1538與1580",
+                "platform": "超前專科官網",
+                "price": 1580,
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30入",
+                "platform": "@cosme",
+                "price": 1580,
+                "url": "https://www.cosme.net.tw/products/128178"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "上市稿與 @cosme 都把這款放在2026年5月13日，12月官網仍看得到1580元。一天一包約52.67元，博客來上的 BHK's PACs 蔓越莓優惠590元、30包約19.67元，屈臣氏台塑生醫蔓越莓益生菌880元、30包約29.33元，這款單包明顯更貴。差異是它同時寫南瓜籽與柿子，不是甘露糖加益生菌，但 Flowens 與 GO-LESS 沒有毫克。機會是粉包直接吃，對象寫成35歲以上的頻率困擾。風險是上市稿用了緊鎖、止漏這類句子，聽起來像在處理漏尿；毫克沒補上，也很難證明比40毫克原花青素的粉包多加了什麼。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "上市稿把這款寫成熱帶水果風味、可當成果汁般食用。",
+                "url": "https://www.cosme.net.tw/beautynews/30503"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "35歲以後，用一包蔓越莓南瓜籽把頻率穩住。",
+            "promotions": [
+              "上市稿寫5月13日到5月31日的上市優惠，含滿額贈與抽獎。",
+              "2026-12-13商品頁看到1538與1580，活動頁仍標1580。",
+              "上市稿有活動嘉賓。姓名不寫進這份檔案。"
+            ]
+          },
+          "names": {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "powder",
+            "productEn": "Ultra-Stabilizing Formula with Cranberry & Pumpkin Seed",
+            "productZh": "超控力緊泌莓果南瓜籽",
+            "variant": "30包"
+          },
+          "packaging": {
+            "flavours": [
+              "上市稿寫熱帶水果風味。官網商品頁沒有再寫口味名。"
+            ],
+            "formFactor": "粉包，可直接吃",
+            "packSize": "30包",
+            "packagingNotes": "獨立包。可以直接吃或配冷溫開水。不可寄送國外，寫在商品頁。",
+            "servings": "30份（每日1包）",
+            "userExperience": "待確認。@cosme 沒有心得。口味描述來自上市稿，不是買家。",
+            "variants": [
+              "30包"
+            ]
+          },
+          "patent": {
+            "note": "Flowens 與 GO-LESS 是原料商標。這次沒有查產品專利號碼。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/128178",
+              "summary": "@cosme 人氣41、心得0。5月有一則品牌上市稿，沒有貼文則數。"
+            },
+            "observedDate": "2026-12-13",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "超前專科官網",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "2026年5月13日品牌首波",
+              "Flowens 蔓越莓、GO-LESS 南瓜籽、柿子植萃",
+              "30包1580元，一天一包"
+            ],
+            "marketingAngle": "把說不出口的頻率問題，做成可以直接吃的水果粉。",
+            "targetAudience": "35歲以上、在意次數、急迫或氣味，又不想只吃單方蔓越莓的人。官方用女性日常補充來寫。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包",
+            "price": 1580,
+            "priceNote": "代表標價用 @cosme 與官網活動頁的1580元。商品頁同時看到1538與1580，1538這次沒有當成標價。每日1包、30包，1580/30=52.666…，記入52.67。加強是一天2包，那會變成15天。",
+            "pricePerServing": 52.67,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。@cosme 沒有心得。"
+            ],
+            "commonPraise": [
+              "待確認。@cosme 沒有心得。"
+            ],
+            "observedDate": "2026-12-13",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "待確認",
+                "ratingCount": "心得0則。人氣41、升火0、買過0。",
+                "url": "https://www.cosme.net.tw/products/128178"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "brand_pr",
+              "publisher": "@cosme",
+              "title": "超前專科跨界上市",
+              "url": "https://www.cosme.net.tw/beautynews/30503",
+              "whatItContributes": "2026-05-17寫品牌於13日推出，超控力在首波，優惠5月13日到31日。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme 超控力",
+              "url": "https://www.cosme.net.tw/products/128178",
+              "whatItContributes": "上市日期2026.05.13、價格1580元、英文品名、人氣41、心得0。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "brand_site",
+              "publisher": "超前專科",
+              "title": "官網超控力30包",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/",
+              "whatItContributes": "每日1包或加強2包、全素、1538與1580元。沒有毫克。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "博客來",
+              "title": "博客來 BHK's PACs 蔓越莓",
+              "url": "https://www.books.com.tw/products/N001349346",
+              "whatItContributes": "競品。30包定價990元、優惠590元，寫 A 型前花青素40毫克。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "屈臣氏",
+              "title": "屈臣氏台塑生醫蔓越莓益生菌",
+              "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031",
+              "whatItContributes": "競品售價。屈臣氏標880元、原價990元、30包、每日1包。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "台塑購物網",
+              "title": "台塑購物網蔓越莓益生菌",
+              "url": "https://www.fpgshopping.com.tw/fsbc/cus/cat/Cc1c02.do?dc_cargxuid_0=PA06001080&dc_cateid_0=",
+              "whatItContributes": "競品每份含量。蔓越莓萃取粉60毫克、甘露糖1000毫克、維生素C 50毫克。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-13",
+                "platform": "google",
+                "signal": "2026-05-17的上市稿寫品牌於13日推出，優惠從5月13日到5月31日，超控力在首波四款裡。",
+                "url": "https://www.cosme.net.tw/beautynews/30503"
+              },
+              {
+                "observedDate": "2026-12-13",
+                "platform": "other",
+                "signal": "@cosme 上市日期2026.05.13，價格1580元，人氣41，心得0。",
+                "url": "https://www.cosme.net.tw/products/128178"
+              }
+            ],
+            "whyTrending": "愛康在2026年5月13日把保健品牌超前專科送上路，這款蔓越莓南瓜籽粉在12月仍掛1580元。"
+          },
+          "vendor": {
+            "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+            "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+            "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "「判斷力」「零延遲」「覺醒快充」若被說成治療疲勞、改善認知或取代睡眠，就超出食品可以說的範圍。B群可以寫補充，不能寫成治療疾病。",
+            "claimedBenefits": [
+              "@cosme 寫維持判斷力、撥開沉重、維持穩定輸出。這是商品說明的句子。",
+              "上市稿寫 B 群 DRIs 100%，並把蝦紅素寫成任務轉換更順。",
+              "官網問答寫一天1包，狀況不好可2包。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "粉包",
+                "isThisProduct": true,
+                "keyIngredients": "BRANCARE 雷公根、綜合B群（上市稿寫 DRIs 100%）、AstaPure 蝦紅素、磷脂醯絲胺酸、濱海松樹皮、聖羅勒。除 B 群比例外，毫克待確認。",
+                "name": "超覺醒日間快充專利CICA",
+                "price": "TWD 1580／30包",
+                "pricePerServing": "TWD 52.67",
+                "url": "https://www.cosme.net.tw/products/128180"
+              },
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "錠",
+                "isThisProduct": false,
+                "keyIngredients": "上市稿寫 PharmaGABA、ETAS 蘆筍萃取、番紅花、複合甘胺酸鎂、蛋殼鈣、芝麻萃取、香蜂草。毫克待確認。30錠，活動頁1380元。每天幾錠這次沒讀到。",
+                "name": "超速沉夜間釋壓高濃度GABA",
+                "price": "TWD 1380／30錠",
+                "pricePerServing": "待確認",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/"
+              },
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "粉包",
+                "isThisProduct": false,
+                "keyIngredients": "Flowens 蔓越莓、GO-LESS 南瓜籽、柿子植萃。毫克待確認。同天首波的另一條配方，不是日間專注。",
+                "name": "超控力緊泌莓果南瓜籽",
+                "price": "TWD 1580／30包",
+                "pricePerServing": "TWD 52.67",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "B群以外的毫克都沒寫。做日間粉時，蝦紅素與磷脂醯絲胺酸的毫克要比 DRIs 100% 更早出現。",
+              "1580元對上同品牌夜間錠1380元。若要做差異，口味與大豆過敏原要放在第一眼，而不是只寫快充。",
+              "不要把判斷力、零延遲寫成療效。可以留在午後粉包、全素、一天一包這三個看得到的點。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "先從 @cosme 商品頁的上市日期欄看到2026.05.13，再用5月17日的品牌稿確認它在當天首波名單裡。和超控力是同一天的不同配方。毫克除了 B 群的 DRIs 比例以外都沒有。IG、蝦皮、momo 這次沒有對到首發貼文。",
+            "scoutDate": "2026-12-13"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫本產品含有大豆及其製品。特殊體質的其他警語這次沒有看到完整表。",
+            "fullIngredientList": "打開的頁面沒有完整輔料表，也沒有各原料毫克。@cosme 與上市稿點名的原料是 BRANCARE 日本雷公根萃取、綜合 B 群、AstaPure 以色列蝦紅素、磷脂醯絲胺酸。上市稿另寫濱海松樹皮萃取與聖羅勒萃取，並寫綜合 B 群為 DRIs 100%（文內說依31到50歲參考攝取量）。風味是麝香葡萄薄荷。各項毫克待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "BRANCARE",
+                "name": "雷公根萃取"
+              },
+              {
+                "amountPerServing": "上市稿寫 DRIs 100%。各別維生素毫克待確認",
+                "brandedIngredient": "",
+                "name": "綜合B群"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "AstaPure",
+                "name": "蝦紅素"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "磷脂醯絲胺酸"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "濱海松樹皮萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "聖羅勒萃取"
+              }
+            ],
+            "suggestedUsage": "官網寫感到疲倦、沒精神時使用。每日1包，直接吃或配冷溫開水。狀況特別不好可一天2包。建議週期6週。全素。"
+          },
+          "id": "foreceed-cica-awake",
+          "images": [
+            {
+              "caption": "@cosme 商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128180/1/128180_20260716072853lPJzDziVem.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-13",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/products/128180",
+              "https://www.cosme.net.tw/beautynews/30503"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包。這一讀是1538；@cosme 與活動頁標1580",
+                "platform": "超前專科官網",
+                "price": 1538,
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30入",
+                "platform": "@cosme",
+                "price": 1580,
+                "url": "https://www.cosme.net.tw/products/128180"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "@cosme 與5月17日的上市稿都把超覺醒放在2026年5月13日，12月人氣64、標價仍是1580元。一天一包約52.67元，和同品牌夜間的超速沉1380元、30錠比，日間粉更貴，功能也不同。差異是粉包口味寫成麝香葡萄薄荷，並把雷公根、蝦紅素和磷脂醯絲胺酸放在一起，B群只寫到 DRIs 100%，其他毫克沒有。機會是上班族一天一包、全素，但含大豆。風險是上市稿把判斷力、零延遲寫得很滿，不能寫成治療疲勞；毫克沒公開時，也很難跟單方蝦紅素或 B 群錠比含量。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "上市稿把這款寫成麝香葡萄薄荷、入口提神的日間粉。",
+                "url": "https://www.cosme.net.tw/beautynews/30503"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "午後不要只靠咖啡，一天一包日間粉。",
+            "promotions": [
+              "上市稿寫5月13日到5月31日的上市優惠。",
+              "2026-12-13官網商品頁讀到1538元，@cosme 標1580元。"
+            ]
+          },
+          "names": {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "powder",
+            "productEn": "Super-Awake Focus Boost Formula with CICA",
+            "productZh": "超覺醒日間快充專利CICA",
+            "variant": "30包"
+          },
+          "packaging": {
+            "flavours": [
+              "上市稿寫麝香葡萄薄荷。"
+            ],
+            "formFactor": "粉包",
+            "packSize": "30包",
+            "packagingNotes": "獨立包，可直接吃或配冷溫開水。商品頁寫不可國外配送這次沒有在超覺醒頁重讀，超控力頁有寫。",
+            "servings": "30份（每日1包）",
+            "userExperience": "待確認。@cosme 沒有心得。涼感與薄荷是上市稿的說法。",
+            "variants": [
+              "30包"
+            ]
+          },
+          "patent": {
+            "note": "BRANCARE 與 AstaPure 是原料商標。這次沒有查產品專利號碼。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/128180",
+              "summary": "@cosme 人氣64、升火1、心得0。沒有另計貼文則數。"
+            },
+            "observedDate": "2026-12-13",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "超前專科官網",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "2026年5月13日首波的日間粉",
+              "雷公根、B群、蝦紅素、磷脂醯絲胺酸",
+              "麝香葡萄薄荷，一天一包1580元"
+            ],
+            "marketingAngle": "把下午的專注補成一口涼的粉，而不是再喝一杯咖啡。",
+            "targetAudience": "35歲以上、午後容易斷線、想用粉包而不是咖啡因的人。官方寫高壓女性。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包",
+            "price": 1580,
+            "priceNote": "代表標價用 @cosme 的1580元。官網商品頁這次讀到1538元，活動頁標1580元。每日1包、30包，1580/30=52.666…，記入52.67。加強一天2包時，一盒是15天。",
+            "pricePerServing": 52.67,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。@cosme 沒有心得。"
+            ],
+            "commonPraise": [
+              "待確認。@cosme 沒有心得。"
+            ],
+            "observedDate": "2026-12-13",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "待確認",
+                "ratingCount": "心得0則。人氣64、升火1、買過0。",
+                "url": "https://www.cosme.net.tw/products/128180"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme 超覺醒",
+              "url": "https://www.cosme.net.tw/products/128180",
+              "whatItContributes": "上市日期2026.05.13、價格1580元、英文品名、人氣64、心得0。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "brand_pr",
+              "publisher": "@cosme",
+              "title": "超前專科跨界上市",
+              "url": "https://www.cosme.net.tw/beautynews/30503",
+              "whatItContributes": "2026-05-17寫13日首波含超覺醒，並寫 B 群 DRIs 100%、麝香葡萄薄荷，以及松樹皮與聖羅勒。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "brand_site",
+              "publisher": "超前專科",
+              "title": "官網超覺醒30包",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/",
+              "whatItContributes": "每日1包、可加強到2包、全素、含大豆、商品頁價格1538元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-13",
+                "platform": "other",
+                "signal": "@cosme 上市日期2026.05.13，價格1580元，人氣64，升火1，心得0，買過0。",
+                "url": "https://www.cosme.net.tw/products/128180"
+              },
+              {
+                "observedDate": "2026-12-13",
+                "platform": "google",
+                "signal": "2026-05-17上市稿把超覺醒放進13日首波，並寫麝香葡萄薄荷風味與 B 群 DRIs 100%。",
+                "url": "https://www.cosme.net.tw/beautynews/30503"
+              }
+            ],
+            "whyTrending": "超前專科2026年5月13日的首波就有這包日間粉，12月 @cosme 人氣64、仍標1580元。"
+          },
+          "vendor": {
+            "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+            "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+            "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "官網問答寫全系列通過 SGS 第三方西藥成分檢測、不含雌激素。報告這次沒有打開。"
+            ],
+            "claimRiskNote": "「落量」「豐盈」「生髮」若被說成治療落髮或讓頭髮長出來，就超出食品可以說的範圍。生物素可以寫補充，不能寫成療效。",
+            "claimedBenefits": [
+              "官網問答寫給落量變多、質地變細的人，補充鋅、生物素、維生素D3，維持根源。",
+              "妞新聞寫5000微克生物素，搭配菱角殼、甘胺酸鋅、維生素D3與正矽酸。",
+              "STYLETC 寫高劑量5000微克生物素搭配專利甘胺酸鋅。這是專題裡的品牌說法。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "顆。官網沒有寫膠囊或錠，這份先歸在膠囊",
+                "isThisProduct": true,
+                "keyIngredients": "上市稿寫生物素5000微克。另列菱角殼、甘胺酸鋅、維生素D3、正矽酸、蘋果萃取，毫克待確認。",
+                "name": "超鋅生法絲彈韌生物素",
+                "price": "TWD 1980／30顆",
+                "pricePerServing": "TWD 66",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+              },
+              {
+                "brand": "BHK's",
+                "formFactor": "素食膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "每粒生物素5000微克、MSM 500毫克。全成分：MSM（含二氧化矽）、植物膠囊、異麥芽糊精、生物素、硬脂酸鎂。",
+                "name": "生物素+MSM 素食膠囊",
+                "price": "TWD 690優惠／標價1090，60粒（分類頁）",
+                "pricePerServing": "TWD 11.5（以690元、每日1粒、60份計）",
+                "url": "https://www.bhks.com.tw/product/detail/2517580"
+              },
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "60顆",
+                "isThisProduct": false,
+                "keyIngredients": "同一則11月稿的另一款：Forslean、紅葡萄葉、白腎豆鉻、綠咖啡豆萃取。毫克待確認。不是生物素。",
+                "name": "超燃力曲線輕盈鞘蕊花",
+                "price": "TWD 1980／60顆",
+                "pricePerServing": "待確認",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "5000微克生物素和 BHK's 一樣，但一天66元對上約11.5元。若要做同劑量，要嘛把鋅的毫克寫出來，要嘛把價格拉近60粒、一天一粒的帶。",
+              "菱角殼、正矽酸、蘋果萃取現在只有名稱。主標至少要有一個除了生物素以外的毫克。",
+              "不要寫生髮或治療落髮。全素與一天一顆已經夠用，再補上完整輔料與過敏原。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從妞新聞2026-11-06看到11月新品與到12月10日的優惠，再用 STYLETC 11月10日對到同一波。官網沒有寫生物素微克，5000微克只出現在這兩則稿。同稿還有超燃力，官網顆數與毫克沒打開，所以沒有另立一筆，只放進競品表。劑型頁面寫顆、沒有寫膠囊或錠，這份先用膠囊。IG、蝦皮、momo 這次沒有對到首發貼文。",
+            "scoutDate": "2026-12-13"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "未見完整過敏原標示。官網寫全素，並寫特殊體質先諮詢醫師。問答說系列通過 SGS 西藥成分檢測、不含雌激素，這次沒有打開報告。",
+            "fullIngredientList": "官網沒有完整輔料表。列出的原料是 Hayashikane 日本菱角殼、NovoMin 甘胺酸鋅、AlgeD3 維生素D3、比利時專利正矽酸、義大利專利蘋果萃取、生物素。妞新聞與 STYLETC 都寫生物素5000微克。鋅、維生素D3、正矽酸、菱角殼、蘋果萃取的毫克，官網與這兩則稿都沒有寫。全素。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "5000微克（妞新聞與 STYLETC；官網沒有寫微克）",
+                "brandedIngredient": "",
+                "name": "生物素"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "NovoMin",
+                "name": "甘胺酸鋅"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Hayashikane",
+                "name": "菱角殼萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "AlgeD3",
+                "name": "維生素D3"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "正矽酸"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "蘋果萃取"
+              }
+            ],
+            "suggestedUsage": "官網寫隨時可吃，飯後尤佳。每日1顆，一日不超過1顆。建議連續3個月。特殊體質先問醫師。官網問答寫哺乳中要先把成分給醫師看。"
+          },
+          "id": "foreceed-zinc-biotin",
+          "images": [
+            {
+              "caption": "官網商品頁帶出的產品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_超鋅生_30天(3).png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-06",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.niusnews.com/=P2cydy5d0",
+              "https://www.styletc.com/article/504664"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30顆",
+                "platform": "超前專科官網",
+                "price": 1980,
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "妞新聞2026年11月6日寫這顆是11月新品，STYLETC 在11月10日還寫同一波優惠到12月10日，12月13日官網標價1980元、一天66元。生物素5000微克寫在兩則稿，沒有寫在打開的商品頁；鋅、D3、矽、菱角殼、蘋果都沒有毫克。BHK's 生物素加 MSM 同樣寫每粒生物素5000微克，另有 MSM 500毫克，分類頁優惠690元、60粒，一天約11.5元，這顆貴上許多。機會是全素、一天一顆，還多了矽與菱角殼的名稱。風險是5000微克若被講成生髮或治療落髮，就超出食品可以說的範圍，而且完整成分表沒有從包裝抄到。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "妞新聞用35歲以後的代謝與分線當開頭，圖說是品牌提供。",
+                "url": "https://www.niusnews.com/=P2cydy5d0"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "一天一顆5000微克生物素，給35歲以後的髮根。",
+            "promotions": [
+              "妞新聞寫即日起至2026-12-10 10:59 單品9折、3盒84折，下單送日夜體驗組。",
+              "2026-12-13官網看到的標價是1980元，9折這次沒有再出現。"
+            ]
+          },
+          "names": {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "capsule",
+            "productEn": "無英文品名。官網與妞新聞都用中文品名，沒有另列完整英文品名。",
+            "productZh": "超鋅生法絲彈韌生物素",
+            "variant": "30顆"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "顆。官網寫30顆，沒有寫膠囊或錠",
+            "packSize": "30顆",
+            "packagingNotes": "商品頁寫不可國外配送。飯後吃。沒有寫瓶或鋁箔。",
+            "servings": "30份（每日1顆）",
+            "userExperience": "待確認。這次沒有讀到買家說好不好吞。",
+            "variants": [
+              "30顆"
+            ]
+          },
+          "patent": {
+            "note": "NovoMin、Hayashikane、AlgeD3 是原料商標。這次沒有查產品專利號碼。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.niusnews.com/=P2cydy5d0",
+              "summary": "11月6日與11月10日各一則專題，沒有貼文則數或已售數。"
+            },
+            "observedDate": "2026-12-13",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "超前專科官網",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "2026年11月的新品，30顆1980元",
+              "上市稿寫生物素5000微克",
+              "另列菱角殼、甘胺酸鋅、維生素D3、正矽酸、蘋果萃取"
+            ],
+            "marketingAngle": "一天一顆，把生物素和鋅放在35歲以後的髮根保養。",
+            "targetAudience": "35歲以上、在意分線與髮量、想一天只吃一顆的人。官方用女性寫。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "price": 1980,
+            "priceNote": "官網商品頁1980元，沒有看到另一個較低的標價。每日1顆、30顆，1980/30=66。妞新聞寫到12月10日單品9折，折後約1782元；12月13日頁面看到的是1980元，所以不用9折價。",
+            "pricePerServing": 66,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-13",
+            "platforms": [
+              {
+                "platform": "超前專科官網",
+                "rating": "待確認",
+                "ratingCount": "待確認。商品頁沒有讀到星等或則數。",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-13",
+              "channel": "launch_news",
+              "publisher": "妞新聞",
+              "title": "超前專科兩款11月新品",
+              "url": "https://www.niusnews.com/=P2cydy5d0",
+              "whatItContributes": "2026-11-06寫11月推出，生物素5000微克，優惠到12月10日。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "launch_news",
+              "publisher": "STYLETC",
+              "title": "STYLETC 口服保養專題",
+              "url": "https://www.styletc.com/article/504664",
+              "whatItContributes": "2026-11-10仍寫同一波9折到12月10日，並寫5000微克生物素與甘胺酸鋅。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "brand_site",
+              "publisher": "超前專科",
+              "title": "官網超鋅生30顆",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/",
+              "whatItContributes": "1980元、每日1顆、全素，以及菱角殼、甘胺酸鋅、D3、正矽酸、蘋果萃取的名稱。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "brand_site",
+              "publisher": "BHK's",
+              "title": "BHK's 生物素+MSM",
+              "url": "https://www.bhks.com.tw/product/detail/2517580",
+              "whatItContributes": "競品成分。每粒生物素5000微克、MSM 500毫克、每日1粒、60粒。"
+            },
+            {
+              "accessed": "2026-12-13",
+              "channel": "ecommerce",
+              "publisher": "BHK's",
+              "title": "BHK's 新品分類頁",
+              "url": "https://www.bhks.com.tw/category/970",
+              "whatItContributes": "競品價格。生物素+MSM 分類頁標價1090元、優惠690元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-13",
+                "platform": "google",
+                "signal": "2026-11-06寫11月推出，生物素5000微克，單品9折到12月10日10:59，90天組84折。",
+                "url": "https://www.niusnews.com/=P2cydy5d0"
+              },
+              {
+                "observedDate": "2026-12-13",
+                "platform": "other",
+                "signal": "STYLETC 2026-11-10仍寫同一波優惠到12月10日，並寫5000微克生物素與甘胺酸鋅。",
+                "url": "https://www.styletc.com/article/504664"
+              },
+              {
+                "observedDate": "2026-12-13",
+                "platform": "other",
+                "signal": "官網商品頁標1980元、30顆、每日1顆、全素。",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+              }
+            ],
+            "whyTrending": "妞新聞2026年11月6日把這顆生物素寫成當月新品，優惠寫到12月10日，12月官網仍標1980元。"
+          },
+          "vendor": {
+            "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+            "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+            "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-13 保健新品"
+    },
+    {
+      "channelsCovered": [
         "influencer",
         "news",
         "brand_pr",
@@ -8001,6 +9460,853 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "「判斷力」「零延遲」「覺醒快充」若被說成治療疲勞、改善認知或取代睡眠，就超出食品可以說的範圍。B群可以寫補充，不能寫成治療疾病。",
+        "claimedBenefits": [
+          "@cosme 寫維持判斷力、撥開沉重、維持穩定輸出。這是商品說明的句子。",
+          "上市稿寫 B 群 DRIs 100%，並把蝦紅素寫成任務轉換更順。",
+          "官網問答寫一天1包，狀況不好可2包。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "粉包",
+            "isThisProduct": true,
+            "keyIngredients": "BRANCARE 雷公根、綜合B群（上市稿寫 DRIs 100%）、AstaPure 蝦紅素、磷脂醯絲胺酸、濱海松樹皮、聖羅勒。除 B 群比例外，毫克待確認。",
+            "name": "超覺醒日間快充專利CICA",
+            "price": "TWD 1580／30包",
+            "pricePerServing": "TWD 52.67",
+            "url": "https://www.cosme.net.tw/products/128180"
+          },
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "錠",
+            "isThisProduct": false,
+            "keyIngredients": "上市稿寫 PharmaGABA、ETAS 蘆筍萃取、番紅花、複合甘胺酸鎂、蛋殼鈣、芝麻萃取、香蜂草。毫克待確認。30錠，活動頁1380元。每天幾錠這次沒讀到。",
+            "name": "超速沉夜間釋壓高濃度GABA",
+            "price": "TWD 1380／30錠",
+            "pricePerServing": "待確認",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/"
+          },
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "粉包",
+            "isThisProduct": false,
+            "keyIngredients": "Flowens 蔓越莓、GO-LESS 南瓜籽、柿子植萃。毫克待確認。同天首波的另一條配方，不是日間專注。",
+            "name": "超控力緊泌莓果南瓜籽",
+            "price": "TWD 1580／30包",
+            "pricePerServing": "TWD 52.67",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "B群以外的毫克都沒寫。做日間粉時，蝦紅素與磷脂醯絲胺酸的毫克要比 DRIs 100% 更早出現。",
+          "1580元對上同品牌夜間錠1380元。若要做差異，口味與大豆過敏原要放在第一眼，而不是只寫快充。",
+          "不要把判斷力、零延遲寫成療效。可以留在午後粉包、全素、一天一包這三個看得到的點。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "先從 @cosme 商品頁的上市日期欄看到2026.05.13，再用5月17日的品牌稿確認它在當天首波名單裡。和超控力是同一天的不同配方。毫克除了 B 群的 DRIs 比例以外都沒有。IG、蝦皮、momo 這次沒有對到首發貼文。",
+        "scoutDate": "2026-12-13"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫本產品含有大豆及其製品。特殊體質的其他警語這次沒有看到完整表。",
+        "fullIngredientList": "打開的頁面沒有完整輔料表，也沒有各原料毫克。@cosme 與上市稿點名的原料是 BRANCARE 日本雷公根萃取、綜合 B 群、AstaPure 以色列蝦紅素、磷脂醯絲胺酸。上市稿另寫濱海松樹皮萃取與聖羅勒萃取，並寫綜合 B 群為 DRIs 100%（文內說依31到50歲參考攝取量）。風味是麝香葡萄薄荷。各項毫克待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "BRANCARE",
+            "name": "雷公根萃取"
+          },
+          {
+            "amountPerServing": "上市稿寫 DRIs 100%。各別維生素毫克待確認",
+            "brandedIngredient": "",
+            "name": "綜合B群"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "AstaPure",
+            "name": "蝦紅素"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "磷脂醯絲胺酸"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "濱海松樹皮萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "聖羅勒萃取"
+          }
+        ],
+        "suggestedUsage": "官網寫感到疲倦、沒精神時使用。每日1包，直接吃或配冷溫開水。狀況特別不好可一天2包。建議週期6週。全素。"
+      },
+      "id": "foreceed-cica-awake",
+      "images": [
+        {
+          "caption": "@cosme 商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128180/1/128180_20260716072853lPJzDziVem.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-13",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/products/128180",
+          "https://www.cosme.net.tw/beautynews/30503"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包。這一讀是1538；@cosme 與活動頁標1580",
+            "platform": "超前專科官網",
+            "price": 1538,
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30入",
+            "platform": "@cosme",
+            "price": 1580,
+            "url": "https://www.cosme.net.tw/products/128180"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "@cosme 與5月17日的上市稿都把超覺醒放在2026年5月13日，12月人氣64、標價仍是1580元。一天一包約52.67元，和同品牌夜間的超速沉1380元、30錠比，日間粉更貴，功能也不同。差異是粉包口味寫成麝香葡萄薄荷，並把雷公根、蝦紅素和磷脂醯絲胺酸放在一起，B群只寫到 DRIs 100%，其他毫克沒有。機會是上班族一天一包、全素，但含大豆。風險是上市稿把判斷力、零延遲寫得很滿，不能寫成治療疲勞；毫克沒公開時，也很難跟單方蝦紅素或 B 群錠比含量。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "上市稿把這款寫成麝香葡萄薄荷、入口提神的日間粉。",
+            "url": "https://www.cosme.net.tw/beautynews/30503"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "午後不要只靠咖啡，一天一包日間粉。",
+        "promotions": [
+          "上市稿寫5月13日到5月31日的上市優惠。",
+          "2026-12-13官網商品頁讀到1538元，@cosme 標1580元。"
+        ]
+      },
+      "names": {
+        "brand": "超前專科 Foreceed",
+        "formFactor": "powder",
+        "productEn": "Super-Awake Focus Boost Formula with CICA",
+        "productZh": "超覺醒日間快充專利CICA",
+        "variant": "30包"
+      },
+      "packaging": {
+        "flavours": [
+          "上市稿寫麝香葡萄薄荷。"
+        ],
+        "formFactor": "粉包",
+        "packSize": "30包",
+        "packagingNotes": "獨立包，可直接吃或配冷溫開水。商品頁寫不可國外配送這次沒有在超覺醒頁重讀，超控力頁有寫。",
+        "servings": "30份（每日1包）",
+        "userExperience": "待確認。@cosme 沒有心得。涼感與薄荷是上市稿的說法。",
+        "variants": [
+          "30包"
+        ]
+      },
+      "patent": {
+        "note": "BRANCARE 與 AstaPure 是原料商標。這次沒有查產品專利號碼。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/128180",
+          "summary": "@cosme 人氣64、升火1、心得0。沒有另計貼文則數。"
+        },
+        "observedDate": "2026-12-13",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "超前專科官網",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "2026年5月13日首波的日間粉",
+          "雷公根、B群、蝦紅素、磷脂醯絲胺酸",
+          "麝香葡萄薄荷，一天一包1580元"
+        ],
+        "marketingAngle": "把下午的專注補成一口涼的粉，而不是再喝一杯咖啡。",
+        "targetAudience": "35歲以上、午後容易斷線、想用粉包而不是咖啡因的人。官方寫高壓女性。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包",
+        "price": 1580,
+        "priceNote": "代表標價用 @cosme 的1580元。官網商品頁這次讀到1538元，活動頁標1580元。每日1包、30包，1580/30=52.666…，記入52.67。加強一天2包時，一盒是15天。",
+        "pricePerServing": 52.67,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。@cosme 沒有心得。"
+        ],
+        "commonPraise": [
+          "待確認。@cosme 沒有心得。"
+        ],
+        "observedDate": "2026-12-13",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "待確認",
+            "ratingCount": "心得0則。人氣64、升火1、買過0。",
+            "url": "https://www.cosme.net.tw/products/128180"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme 超覺醒",
+          "url": "https://www.cosme.net.tw/products/128180",
+          "whatItContributes": "上市日期2026.05.13、價格1580元、英文品名、人氣64、心得0。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "brand_pr",
+          "publisher": "@cosme",
+          "title": "超前專科跨界上市",
+          "url": "https://www.cosme.net.tw/beautynews/30503",
+          "whatItContributes": "2026-05-17寫13日首波含超覺醒，並寫 B 群 DRIs 100%、麝香葡萄薄荷，以及松樹皮與聖羅勒。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "brand_site",
+          "publisher": "超前專科",
+          "title": "官網超覺醒30包",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/",
+          "whatItContributes": "每日1包、可加強到2包、全素、含大豆、商品頁價格1538元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-13",
+            "platform": "other",
+            "signal": "@cosme 上市日期2026.05.13，價格1580元，人氣64，升火1，心得0，買過0。",
+            "url": "https://www.cosme.net.tw/products/128180"
+          },
+          {
+            "observedDate": "2026-12-13",
+            "platform": "google",
+            "signal": "2026-05-17上市稿把超覺醒放進13日首波，並寫麝香葡萄薄荷風味與 B 群 DRIs 100%。",
+            "url": "https://www.cosme.net.tw/beautynews/30503"
+          }
+        ],
+        "whyTrending": "超前專科2026年5月13日的首波就有這包日間粉，12月 @cosme 人氣64、仍標1580元。"
+      },
+      "vendor": {
+        "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+        "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+        "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "「緊鎖止漏」「滴滴答答」這種句子會被理解成處理漏尿或感染。食品不能寫成治療。柿子去味也不能寫成治療異味疾病。",
+        "claimedBenefits": [
+          "官網問答寫給次數過多、夜間干擾、急迫感的人做日常補充。",
+          "上市稿寫強健緊泌、舒緩頻率、淨化異味。這是品牌句子。",
+          "@cosme 寫 Flowens 調節頻率、GO-LESS 建立彈性、柿子帶走氣味。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "粉包",
+            "isThisProduct": true,
+            "keyIngredients": "Flowens 蔓越莓全果、GO-LESS 南瓜籽、日本柿子植萃。毫克待確認。",
+            "name": "超控力緊泌莓果南瓜籽",
+            "price": "TWD 1580／30包",
+            "pricePerServing": "TWD 52.67",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+          },
+          {
+            "brand": "BHK's",
+            "formFactor": "粉包",
+            "isThisProduct": false,
+            "keyIngredients": "博客來寫美國蔓越莓萃取、320倍蔓越莓萃取、專利複合乳酸菌，並寫 A 型前花青素40毫克。每包2克、每日1包。",
+            "name": "PACs蔓越莓益生菌粉",
+            "price": "TWD 590優惠／定價990，30包",
+            "pricePerServing": "TWD 19.67（以590元、每日1包計）",
+            "url": "https://www.books.com.tw/products/N001349346"
+          },
+          {
+            "brand": "台塑生醫",
+            "formFactor": "粉包",
+            "isThisProduct": false,
+            "keyIngredients": "每份3公克：蔓越莓萃取粉（含原花青素）60毫克、甘露糖1000毫克、維生素C 50毫克。另有6株益生菌與洛神花，菌數待確認。",
+            "name": "醫之方蔓越莓益生菌",
+            "price": "TWD 880（屈臣氏，標價990）／30包",
+            "pricePerServing": "TWD 29.33（以880元、每日1包計）",
+            "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "一天52.67元對上19到33元的30包蔓越莓粉，貴在複方。Flowens、GO-LESS、柿子要各自寫毫克，不然只是名稱比較貴。",
+          "台塑生醫已經把甘露糖1000毫克與原花青素60毫克寫在每份。若做相近粉包，至少要有一個看得到的毫克。",
+          "文案不要用止漏、滴滴答答。改寫頻率與氣味時，保留食品可以說的範圍，並補上過敏原。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從 @cosme 2026-05-17 的品牌上市稿看到5月13日首波四款，再用商品頁的上市日期欄對到同一天。毫克沒有寫在打開的頁面。同日還有超覺醒、超速沉、超速導，這份只收這一款粉包，另外兩款日夜產品另案，超速導沒有收。IG、蝦皮、momo 這次沒有對到首發貼文。",
+        "scoutDate": "2026-12-13"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "未見完整過敏原標示。官網只寫特殊體質先諮詢醫師。全素。",
+        "fullIngredientList": "官網與 @cosme 沒有完整輔料表，也沒有各項毫克。寫出來的原料是 Flowens 法國蔓越莓全果萃取、GO-LESS 奧地利南瓜籽萃取、日本專利柿子植萃。上市稿另寫熱帶水果風味，可直接吃或配冷溫開水。毫克待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Flowens",
+            "name": "蔓越莓全果萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "GO-LESS",
+            "name": "南瓜籽萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "柿子植萃"
+          }
+        ],
+        "suggestedUsage": "官網寫每日1包，加強2包，直接吃或配冷溫開水。建議週期3到6個月。特殊體質先問醫師。"
+      },
+      "id": "foreceed-cranberry-pumpkin",
+      "images": [
+        {
+          "caption": "@cosme 商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128178/1/128178_20260716072915WMyTewyuDK.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-13",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/beautynews/30503",
+          "https://www.cosme.net.tw/products/128178"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包。商品頁同時出現1538與1580",
+            "platform": "超前專科官網",
+            "price": 1580,
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30入",
+            "platform": "@cosme",
+            "price": 1580,
+            "url": "https://www.cosme.net.tw/products/128178"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "上市稿與 @cosme 都把這款放在2026年5月13日，12月官網仍看得到1580元。一天一包約52.67元，博客來上的 BHK's PACs 蔓越莓優惠590元、30包約19.67元，屈臣氏台塑生醫蔓越莓益生菌880元、30包約29.33元，這款單包明顯更貴。差異是它同時寫南瓜籽與柿子，不是甘露糖加益生菌，但 Flowens 與 GO-LESS 沒有毫克。機會是粉包直接吃，對象寫成35歲以上的頻率困擾。風險是上市稿用了緊鎖、止漏這類句子，聽起來像在處理漏尿；毫克沒補上，也很難證明比40毫克原花青素的粉包多加了什麼。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "上市稿把這款寫成熱帶水果風味、可當成果汁般食用。",
+            "url": "https://www.cosme.net.tw/beautynews/30503"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "35歲以後，用一包蔓越莓南瓜籽把頻率穩住。",
+        "promotions": [
+          "上市稿寫5月13日到5月31日的上市優惠，含滿額贈與抽獎。",
+          "2026-12-13商品頁看到1538與1580，活動頁仍標1580。",
+          "上市稿有活動嘉賓。姓名不寫進這份檔案。"
+        ]
+      },
+      "names": {
+        "brand": "超前專科 Foreceed",
+        "formFactor": "powder",
+        "productEn": "Ultra-Stabilizing Formula with Cranberry & Pumpkin Seed",
+        "productZh": "超控力緊泌莓果南瓜籽",
+        "variant": "30包"
+      },
+      "packaging": {
+        "flavours": [
+          "上市稿寫熱帶水果風味。官網商品頁沒有再寫口味名。"
+        ],
+        "formFactor": "粉包，可直接吃",
+        "packSize": "30包",
+        "packagingNotes": "獨立包。可以直接吃或配冷溫開水。不可寄送國外，寫在商品頁。",
+        "servings": "30份（每日1包）",
+        "userExperience": "待確認。@cosme 沒有心得。口味描述來自上市稿，不是買家。",
+        "variants": [
+          "30包"
+        ]
+      },
+      "patent": {
+        "note": "Flowens 與 GO-LESS 是原料商標。這次沒有查產品專利號碼。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/128178",
+          "summary": "@cosme 人氣41、心得0。5月有一則品牌上市稿，沒有貼文則數。"
+        },
+        "observedDate": "2026-12-13",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "超前專科官網",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "2026年5月13日品牌首波",
+          "Flowens 蔓越莓、GO-LESS 南瓜籽、柿子植萃",
+          "30包1580元，一天一包"
+        ],
+        "marketingAngle": "把說不出口的頻率問題，做成可以直接吃的水果粉。",
+        "targetAudience": "35歲以上、在意次數、急迫或氣味，又不想只吃單方蔓越莓的人。官方用女性日常補充來寫。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包",
+        "price": 1580,
+        "priceNote": "代表標價用 @cosme 與官網活動頁的1580元。商品頁同時看到1538與1580，1538這次沒有當成標價。每日1包、30包，1580/30=52.666…，記入52.67。加強是一天2包，那會變成15天。",
+        "pricePerServing": 52.67,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。@cosme 沒有心得。"
+        ],
+        "commonPraise": [
+          "待確認。@cosme 沒有心得。"
+        ],
+        "observedDate": "2026-12-13",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "待確認",
+            "ratingCount": "心得0則。人氣41、升火0、買過0。",
+            "url": "https://www.cosme.net.tw/products/128178"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "brand_pr",
+          "publisher": "@cosme",
+          "title": "超前專科跨界上市",
+          "url": "https://www.cosme.net.tw/beautynews/30503",
+          "whatItContributes": "2026-05-17寫品牌於13日推出，超控力在首波，優惠5月13日到31日。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme 超控力",
+          "url": "https://www.cosme.net.tw/products/128178",
+          "whatItContributes": "上市日期2026.05.13、價格1580元、英文品名、人氣41、心得0。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "brand_site",
+          "publisher": "超前專科",
+          "title": "官網超控力30包",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/",
+          "whatItContributes": "每日1包或加強2包、全素、1538與1580元。沒有毫克。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "博客來",
+          "title": "博客來 BHK's PACs 蔓越莓",
+          "url": "https://www.books.com.tw/products/N001349346",
+          "whatItContributes": "競品。30包定價990元、優惠590元，寫 A 型前花青素40毫克。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "屈臣氏",
+          "title": "屈臣氏台塑生醫蔓越莓益生菌",
+          "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031",
+          "whatItContributes": "競品售價。屈臣氏標880元、原價990元、30包、每日1包。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "台塑購物網",
+          "title": "台塑購物網蔓越莓益生菌",
+          "url": "https://www.fpgshopping.com.tw/fsbc/cus/cat/Cc1c02.do?dc_cargxuid_0=PA06001080&dc_cateid_0=",
+          "whatItContributes": "競品每份含量。蔓越莓萃取粉60毫克、甘露糖1000毫克、維生素C 50毫克。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-13",
+            "platform": "google",
+            "signal": "2026-05-17的上市稿寫品牌於13日推出，優惠從5月13日到5月31日，超控力在首波四款裡。",
+            "url": "https://www.cosme.net.tw/beautynews/30503"
+          },
+          {
+            "observedDate": "2026-12-13",
+            "platform": "other",
+            "signal": "@cosme 上市日期2026.05.13，價格1580元，人氣41，心得0。",
+            "url": "https://www.cosme.net.tw/products/128178"
+          }
+        ],
+        "whyTrending": "愛康在2026年5月13日把保健品牌超前專科送上路，這款蔓越莓南瓜籽粉在12月仍掛1580元。"
+      },
+      "vendor": {
+        "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+        "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+        "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "官網問答寫全系列通過 SGS 第三方西藥成分檢測、不含雌激素。報告這次沒有打開。"
+        ],
+        "claimRiskNote": "「落量」「豐盈」「生髮」若被說成治療落髮或讓頭髮長出來，就超出食品可以說的範圍。生物素可以寫補充，不能寫成療效。",
+        "claimedBenefits": [
+          "官網問答寫給落量變多、質地變細的人，補充鋅、生物素、維生素D3，維持根源。",
+          "妞新聞寫5000微克生物素，搭配菱角殼、甘胺酸鋅、維生素D3與正矽酸。",
+          "STYLETC 寫高劑量5000微克生物素搭配專利甘胺酸鋅。這是專題裡的品牌說法。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "顆。官網沒有寫膠囊或錠，這份先歸在膠囊",
+            "isThisProduct": true,
+            "keyIngredients": "上市稿寫生物素5000微克。另列菱角殼、甘胺酸鋅、維生素D3、正矽酸、蘋果萃取，毫克待確認。",
+            "name": "超鋅生法絲彈韌生物素",
+            "price": "TWD 1980／30顆",
+            "pricePerServing": "TWD 66",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+          },
+          {
+            "brand": "BHK's",
+            "formFactor": "素食膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "每粒生物素5000微克、MSM 500毫克。全成分：MSM（含二氧化矽）、植物膠囊、異麥芽糊精、生物素、硬脂酸鎂。",
+            "name": "生物素+MSM 素食膠囊",
+            "price": "TWD 690優惠／標價1090，60粒（分類頁）",
+            "pricePerServing": "TWD 11.5（以690元、每日1粒、60份計）",
+            "url": "https://www.bhks.com.tw/product/detail/2517580"
+          },
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "60顆",
+            "isThisProduct": false,
+            "keyIngredients": "同一則11月稿的另一款：Forslean、紅葡萄葉、白腎豆鉻、綠咖啡豆萃取。毫克待確認。不是生物素。",
+            "name": "超燃力曲線輕盈鞘蕊花",
+            "price": "TWD 1980／60顆",
+            "pricePerServing": "待確認",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "5000微克生物素和 BHK's 一樣，但一天66元對上約11.5元。若要做同劑量，要嘛把鋅的毫克寫出來，要嘛把價格拉近60粒、一天一粒的帶。",
+          "菱角殼、正矽酸、蘋果萃取現在只有名稱。主標至少要有一個除了生物素以外的毫克。",
+          "不要寫生髮或治療落髮。全素與一天一顆已經夠用，再補上完整輔料與過敏原。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從妞新聞2026-11-06看到11月新品與到12月10日的優惠，再用 STYLETC 11月10日對到同一波。官網沒有寫生物素微克，5000微克只出現在這兩則稿。同稿還有超燃力，官網顆數與毫克沒打開，所以沒有另立一筆，只放進競品表。劑型頁面寫顆、沒有寫膠囊或錠，這份先用膠囊。IG、蝦皮、momo 這次沒有對到首發貼文。",
+        "scoutDate": "2026-12-13"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "未見完整過敏原標示。官網寫全素，並寫特殊體質先諮詢醫師。問答說系列通過 SGS 西藥成分檢測、不含雌激素，這次沒有打開報告。",
+        "fullIngredientList": "官網沒有完整輔料表。列出的原料是 Hayashikane 日本菱角殼、NovoMin 甘胺酸鋅、AlgeD3 維生素D3、比利時專利正矽酸、義大利專利蘋果萃取、生物素。妞新聞與 STYLETC 都寫生物素5000微克。鋅、維生素D3、正矽酸、菱角殼、蘋果萃取的毫克，官網與這兩則稿都沒有寫。全素。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "5000微克（妞新聞與 STYLETC；官網沒有寫微克）",
+            "brandedIngredient": "",
+            "name": "生物素"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "NovoMin",
+            "name": "甘胺酸鋅"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Hayashikane",
+            "name": "菱角殼萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "AlgeD3",
+            "name": "維生素D3"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "正矽酸"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "蘋果萃取"
+          }
+        ],
+        "suggestedUsage": "官網寫隨時可吃，飯後尤佳。每日1顆，一日不超過1顆。建議連續3個月。特殊體質先問醫師。官網問答寫哺乳中要先把成分給醫師看。"
+      },
+      "id": "foreceed-zinc-biotin",
+      "images": [
+        {
+          "caption": "官網商品頁帶出的產品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_超鋅生_30天(3).png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-06",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.niusnews.com/=P2cydy5d0",
+          "https://www.styletc.com/article/504664"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "platform": "超前專科官網",
+            "price": 1980,
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "妞新聞2026年11月6日寫這顆是11月新品，STYLETC 在11月10日還寫同一波優惠到12月10日，12月13日官網標價1980元、一天66元。生物素5000微克寫在兩則稿，沒有寫在打開的商品頁；鋅、D3、矽、菱角殼、蘋果都沒有毫克。BHK's 生物素加 MSM 同樣寫每粒生物素5000微克，另有 MSM 500毫克，分類頁優惠690元、60粒，一天約11.5元，這顆貴上許多。機會是全素、一天一顆，還多了矽與菱角殼的名稱。風險是5000微克若被講成生髮或治療落髮，就超出食品可以說的範圍，而且完整成分表沒有從包裝抄到。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "妞新聞用35歲以後的代謝與分線當開頭，圖說是品牌提供。",
+            "url": "https://www.niusnews.com/=P2cydy5d0"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "一天一顆5000微克生物素，給35歲以後的髮根。",
+        "promotions": [
+          "妞新聞寫即日起至2026-12-10 10:59 單品9折、3盒84折，下單送日夜體驗組。",
+          "2026-12-13官網看到的標價是1980元，9折這次沒有再出現。"
+        ]
+      },
+      "names": {
+        "brand": "超前專科 Foreceed",
+        "formFactor": "capsule",
+        "productEn": "無英文品名。官網與妞新聞都用中文品名，沒有另列完整英文品名。",
+        "productZh": "超鋅生法絲彈韌生物素",
+        "variant": "30顆"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "顆。官網寫30顆，沒有寫膠囊或錠",
+        "packSize": "30顆",
+        "packagingNotes": "商品頁寫不可國外配送。飯後吃。沒有寫瓶或鋁箔。",
+        "servings": "30份（每日1顆）",
+        "userExperience": "待確認。這次沒有讀到買家說好不好吞。",
+        "variants": [
+          "30顆"
+        ]
+      },
+      "patent": {
+        "note": "NovoMin、Hayashikane、AlgeD3 是原料商標。這次沒有查產品專利號碼。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.niusnews.com/=P2cydy5d0",
+          "summary": "11月6日與11月10日各一則專題，沒有貼文則數或已售數。"
+        },
+        "observedDate": "2026-12-13",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "超前專科官網",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "2026年11月的新品，30顆1980元",
+          "上市稿寫生物素5000微克",
+          "另列菱角殼、甘胺酸鋅、維生素D3、正矽酸、蘋果萃取"
+        ],
+        "marketingAngle": "一天一顆，把生物素和鋅放在35歲以後的髮根保養。",
+        "targetAudience": "35歲以上、在意分線與髮量、想一天只吃一顆的人。官方用女性寫。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30顆",
+        "price": 1980,
+        "priceNote": "官網商品頁1980元，沒有看到另一個較低的標價。每日1顆、30顆，1980/30=66。妞新聞寫到12月10日單品9折，折後約1782元；12月13日頁面看到的是1980元，所以不用9折價。",
+        "pricePerServing": 66,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-13",
+        "platforms": [
+          {
+            "platform": "超前專科官網",
+            "rating": "待確認",
+            "ratingCount": "待確認。商品頁沒有讀到星等或則數。",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "launch_news",
+          "publisher": "妞新聞",
+          "title": "超前專科兩款11月新品",
+          "url": "https://www.niusnews.com/=P2cydy5d0",
+          "whatItContributes": "2026-11-06寫11月推出，生物素5000微克，優惠到12月10日。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "launch_news",
+          "publisher": "STYLETC",
+          "title": "STYLETC 口服保養專題",
+          "url": "https://www.styletc.com/article/504664",
+          "whatItContributes": "2026-11-10仍寫同一波9折到12月10日，並寫5000微克生物素與甘胺酸鋅。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "brand_site",
+          "publisher": "超前專科",
+          "title": "官網超鋅生30顆",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/",
+          "whatItContributes": "1980元、每日1顆、全素，以及菱角殼、甘胺酸鋅、D3、正矽酸、蘋果萃取的名稱。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "brand_site",
+          "publisher": "BHK's",
+          "title": "BHK's 生物素+MSM",
+          "url": "https://www.bhks.com.tw/product/detail/2517580",
+          "whatItContributes": "競品成分。每粒生物素5000微克、MSM 500毫克、每日1粒、60粒。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "BHK's",
+          "title": "BHK's 新品分類頁",
+          "url": "https://www.bhks.com.tw/category/970",
+          "whatItContributes": "競品價格。生物素+MSM 分類頁標價1090元、優惠690元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-13",
+            "platform": "google",
+            "signal": "2026-11-06寫11月推出，生物素5000微克，單品9折到12月10日10:59，90天組84折。",
+            "url": "https://www.niusnews.com/=P2cydy5d0"
+          },
+          {
+            "observedDate": "2026-12-13",
+            "platform": "other",
+            "signal": "STYLETC 2026-11-10仍寫同一波優惠到12月10日，並寫5000微克生物素與甘胺酸鋅。",
+            "url": "https://www.styletc.com/article/504664"
+          },
+          {
+            "observedDate": "2026-12-13",
+            "platform": "other",
+            "signal": "官網商品頁標1980元、30顆、每日1顆、全素。",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+          }
+        ],
+        "whyTrending": "妞新聞2026年11月6日把這顆生物素寫成當月新品，優惠寫到12月10日，12月官網仍標1980元。"
+      },
+      "vendor": {
+        "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+        "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+        "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "4週有感、8週蛻變、彈性提升7%都像美容效果。食品廣告若把這些句子寫成保證改變膚況，有療效或誇大宣稱風險。百分比的試驗報告本次沒有核對。",
         "claimedBenefits": [
           "品牌說一天補充膠原蛋白12000毫克，並寫4週水潤有感、8週進一步感受極光蛻變。",
@@ -9771,6 +12077,278 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "屈臣氏頁索引在成分段附近出現「吃的瘦瘦針」「吃的瘦瘦筆」。這次沒有重新打開頁面核對是不是正文。若商品頁用這些字，會把食品說成藥。鉻的句子應停在維持醣類正常代謝，不能寫成降血糖或減重藥。",
+        "claimedBenefits": [
+          "蕃新聞寫餐前飽足、協助掌握飲食份量。這是品牌在新聞稿裡的說法。",
+          "同一則寫鉻有助於維持醣類正常代謝。",
+          "@cosme 問答寫 SugarLock 以餐後智慧鎖定為概念。沒有寫成已經證實的療效。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "活沛多 NutriPlus",
+            "formFactor": "錠劑",
+            "isThisProduct": true,
+            "keyIngredients": "每份3錠：專利乳酸菌發酵複合粉800毫克。SugarLock 花生膜萃取與酵母鉻的毫克待確認。",
+            "name": "孅見樂錠",
+            "price": "TWD 1200／90錠",
+            "pricePerServing": "TWD 40",
+            "url": "https://www.cosme.net.tw/products/129788"
+          },
+          {
+            "brand": "魔立奇肌",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "頁面列專利天堂椒、柑橘與瓜拿納、白腎豆、專利毛喉鞘蕊花、綜合消化酵素、專利超級纖維。各項毫克待確認。每日2顆。",
+            "name": "日日燃膠囊",
+            "price": "TWD 2380／30錠",
+            "pricePerServing": "TWD 158.67（每日2顆、15份）",
+            "url": "https://www.zhongfu-bcl.com.tw/products/fat-burn-pro"
+          },
+          {
+            "brand": "超前專科",
+            "formFactor": "顆，頁面沒有寫膠囊或錠",
+            "isThisProduct": false,
+            "keyIngredients": "妞新聞列 Forslean 毛喉鞘蕊花、Finzelberg 紅葡萄葉、Slimbean 白腎豆鉻、法國綠咖啡豆萃取。毫克待確認。STYLETC 寫餐前2顆，官網顆數這次沒打開。",
+            "name": "超燃力曲線輕盈鞘蕊花",
+            "price": "TWD 1980／60顆",
+            "pricePerServing": "待確認",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "SugarLock 與鉻的毫克要印在主標。現在對外看得到的只有發酵複合粉800毫克，很難跟白腎豆或鉻錠比。",
+          "一天40元已經低於2380元的30錠代謝膠囊。差異可以放在花生過敏原寫清楚，以及不要使用針劑、筆劑這類字。",
+          "完整輔料表這次沒有公開。若做同類餐前錠，把過敏原與每錠毫克放在商品頁文字，不要只放在圖上。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "先從蕃新聞看到屈臣氏獨家，上市日改採 @cosme 商品頁的2026.09.18。9月17日寫即日起，和18日差一天，沒有更早的上架日，也沒有跨月的另一個日期。完整輔料表與12月屈臣氏成交價沒有讀完。製造商名稱來自屈臣氏頁索引。",
+        "scoutDate": "2026-12-13"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "@cosme 問答寫含麩質之穀物、奶類、大豆、花生及其製品。孕婦、授乳中、服藥或身體不適者先問醫師。",
+        "fullIngredientList": "這次打開的頁面沒有完整輔料表。@cosme 商品說明與蕃新聞寫的主成分是專利乳酸菌發酵複合粉、SugarLock 花生膜萃取粉、酵母鉻。每份（餐前3錠）專利乳酸菌發酵複合粉800毫克。SugarLock 與鉻的毫克沒有寫。@cosme 問答寫含麩質之穀物、奶類、大豆、花生及其製品。屈臣氏頁索引的規格是90錠、淨重100公克、原產地台灣。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "800毫克",
+            "brandedIngredient": "",
+            "name": "專利乳酸菌發酵複合粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "SugarLock",
+            "name": "花生膜萃取粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "酵母鉻"
+          }
+        ],
+        "suggestedUsage": "蕃新聞問答與屈臣氏頁索引都寫每日一次、餐前3錠，配開水。實際仍以包裝為準。"
+      },
+      "id": "nutriplus-xianjianle",
+      "images": [
+        {
+          "caption": "@cosme 商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/129788/1/129788_20260921024017dQqecEreTM.jpg"
+        },
+        {
+          "caption": "蕃新聞2026-09-17配圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://ni.yam.com/20260917/SugarLock--4d9a6487e048f9e8.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09-18",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/products/129788",
+          "https://n.yam.com/Article/20260917870930"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "90錠。9月新聞寫優惠990元；這次沒有重新打開結帳價，所以通路價格留空",
+            "platform": "屈臣氏",
+            "price": null,
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "90錠",
+            "platform": "@cosme",
+            "price": 1200,
+            "url": "https://www.cosme.net.tw/products/129788"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "@cosme 把上市日寫成2026年9月18日，蕃新聞在9月17日寫屈臣氏即日起獨家，12月13日 @cosme 仍標1200元、心得0則。90錠、餐前3錠是30天，一天40元；9月優惠990元的話一天是33元。魔立奇肌日日燃標價2380元、30錠、一天2顆約158.7元，這款低一截，但公開毫克只有發酵複合粉800毫克，SugarLock 與鉻沒有數字。機會是屈臣氏獨家、餐前這個動作好懂，製造寫大江生醫。風險是完整輔料表沒讀到，而且商品頁索引出現把食品說成針劑的字，鉻只能停在維持醣類正常代謝。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "蕃新聞配圖是產品與中秋飲食管理的品牌稿。",
+            "url": "https://n.yam.com/Article/20260917870930"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "餐前3錠，屈臣氏獨家的飲食節奏。",
+        "promotions": [
+          "2026-09-17蕃新聞寫原價1200元、中秋優惠990元。",
+          "2026-12-13 @cosme 仍標1200元。屈臣氏當日結帳價這次沒有讀到。"
+        ]
+      },
+      "names": {
+        "brand": "活沛多 NutriPlus",
+        "formFactor": "tablet",
+        "productEn": "無英文品名。@cosme 與屈臣氏頁用中文品名孅見樂錠，品牌英文是 NUTRIPLUS。",
+        "productZh": "孅見樂錠",
+        "variant": "90錠"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "錠劑",
+        "packSize": "90錠",
+        "packagingNotes": "屈臣氏頁索引寫深寬高6.5×6.5×11.9公分、淨重100公克、室溫保存。瓶或盒這次沒有看清。",
+        "servings": "30份（每日3錠）",
+        "userExperience": "待確認。@cosme 心得0則，沒有人寫好不好吞。",
+        "variants": [
+          "90錠"
+        ]
+      },
+      "patent": {
+        "note": "SugarLock 與乳酸菌發酵複合粉被寫成專利原料。這次沒有查專利號碼。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/129788",
+          "summary": "@cosme 人氣50、心得0。9月有蕃新聞與 @cosme 美妝稿，沒有另計貼文則數。"
+        },
+        "observedDate": "2026-12-13",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "屈臣氏",
+          "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "屈臣氏獨家，90錠標價1200元",
+          "餐前3錠，每份800毫克專利乳酸菌發酵複合粉",
+          "加上 SugarLock 花生膜萃取與酵母鉻"
+        ],
+        "marketingAngle": "大餐之前先吃3錠，把飲食管理說成每天的節奏，而不是節慶才用。",
+        "targetAudience": "外食、聚餐多、想在餐前有一個固定動作的人。新聞用中秋月餅當情境。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "90錠",
+        "price": 1200,
+        "priceNote": "2026-12-13 @cosme 標1200元。蕃新聞與 @cosme 美妝新聞在9月寫原價1200元、優惠價990元。90錠、每日1次3錠，是30份。1200/30=40。若用9月的990元，一天是33元。屈臣氏活頁這次抓取逾時，沒有把990元當成12月的成交價。",
+        "pricePerServing": 40,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。@cosme 寫沒有心得。"
+        ],
+        "commonPraise": [
+          "待確認。@cosme 寫沒有心得。"
+        ],
+        "observedDate": "2026-12-13",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "待確認",
+            "ratingCount": "心得0則。人氣50、升火0、買過0。人氣不是星等。",
+            "url": "https://www.cosme.net.tw/products/129788"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme 孅見樂錠",
+          "url": "https://www.cosme.net.tw/products/129788",
+          "whatItContributes": "上市日期2026.09.18、價格1200元、人氣50、心得0。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "launch_news",
+          "publisher": "蕃新聞",
+          "title": "屈臣氏推活沛多孅見樂",
+          "url": "https://n.yam.com/Article/20260917870930",
+          "whatItContributes": "2026-09-17寫即日起屈臣氏獨家，原價1200元、優惠990元，每份800毫克發酵複合粉。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "brand_pr",
+          "publisher": "@cosme",
+          "title": "@cosme 美妝新聞",
+          "url": "https://www.cosme.net.tw/beautynews/31098",
+          "whatItContributes": "2026.09.21仍寫即日起屈臣氏獨家、1200與990元，並寫過敏原與餐前3錠。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "屈臣氏",
+          "title": "屈臣氏孅見樂錠90錠",
+          "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975",
+          "whatItContributes": "索引內容有製造商大江生醫、原產地台灣、90錠、餐前3錠。活頁重新抓取逾時。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-13",
+            "platform": "google",
+            "signal": "蕃新聞2026-09-17寫即日起屈臣氏獨家，原價1200元、優惠價990元，每份專利乳酸菌發酵複合粉800毫克。",
+            "url": "https://n.yam.com/Article/20260917870930"
+          },
+          {
+            "observedDate": "2026-12-13",
+            "platform": "other",
+            "signal": "@cosme 上市日期2026.09.18，價格1200元，人氣50，心得0則，標籤仍是新品。",
+            "url": "https://www.cosme.net.tw/products/129788"
+          }
+        ],
+        "whyTrending": "@cosme 把上市日寫成2026年9月18日，中秋前後屈臣氏用餐前管理在推，12月商品頁仍標新品。"
+      },
+      "vendor": {
+        "brandOwner": "台灣屈臣氏個人用品商店股份有限公司（屈臣氏頁的藥商欄。活沛多是其獨家保健品牌）",
+        "manufacturer": "大江生醫股份有限公司（屈臣氏商品頁製造商名稱。這次重新抓頁逾時，名稱來自該頁索引）",
+        "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司。製造在台灣，不是進口成品。食品業者登錄字號 T-112292039-00002-7 出現在同一則商品頁索引。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "幫助肌肉生長若寫成運動表現保證，有宣稱風險。0乳糖、0脂肪應以營養標示為準，本次看到的是賣點句，不是完整營養表。",
         "claimedBenefits": [
           "品牌說蛋白質幫助肌肉生長，每份15公克。",
@@ -11456,6 +14034,332 @@
         "brandOwner": "統一企業股份有限公司",
         "manufacturer": "統一企業股份有限公司",
         "taiwanImporterOrDistributor": "統一企業股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "「維持身體關鍵行動靈活」若被說成治療關節炎、修復軟骨或取代藥物，就超出食品可以說的範圍。葡萄糖胺只有每份10毫克，也不適合寫成高劑量葡萄糖胺。",
+        "claimedBenefits": [
+          "PChome 頁寫日本製造原裝進口、BCAA綜效配方、迷你錠狀。",
+          "同一頁寫軟骨素維持身體關鍵行動靈活。這是商品頁的句子。",
+          "2026-01-17報導引進方的說法是日常營養補充，並點名軟骨素、BCAA、MSM、葡萄糖胺與維生素B1、B6。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "志瑞亞 Zeria",
+            "formFactor": "錠劑",
+            "isThisProduct": true,
+            "keyIngredients": "每6錠：豬軟骨萃取500毫克（硫酸軟骨素400毫克）、MSM 100毫克、葡萄糖胺鹽酸鹽10毫克、白胺酸50毫克、纈胺酸25毫克、異白胺酸25毫克、維生素B1與B6各1毫克。",
+            "name": "穩固關豬軟骨萃取軟骨素",
+            "price": "TWD 1680／180錠",
+            "pricePerServing": "TWD 56（6錠為一份）",
+            "url": "https://www.tomods.com.tw/products/78562"
+          },
+          {
+            "brand": "悠活原力",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "每粒 UC-II 40毫克、玻尿酸鈉80毫克。頁面另列 MSM、C3薑黃、貓爪藤、橄欖萃取，這幾項沒有毫克。每日40毫克對得上1粒。",
+            "name": "悠活關健EX複方膠囊",
+            "price": "TWD 1680優惠／標價1780，30粒",
+            "pricePerServing": "TWD 56（以優惠價、每日1粒計）",
+            "url": "https://www.yohopower.tw/products/uc2-ha-capsules"
+          },
+          {
+            "brand": "太陽星",
+            "formFactor": "粉包",
+            "isThisProduct": false,
+            "keyIngredients": "每包2.5公克。成分有魚膠原、N-乙醯基-D-葡萄糖胺、鯊魚軟骨粉、雞冠萃取物、非變性二型膠原、MSM與兩株熱激化菌。各項毫克待確認。",
+            "name": "關鍵行動益生菌",
+            "price": "TWD 1800／30包（同頁另看到1980）",
+            "pricePerServing": "TWD 60（每日1包）",
+            "url": "https://24h.pchome.com.tw/prod/DBAV0N-A900K3CPW"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "葡萄糖胺只有每份10毫克。若要做同類錠，應把葡萄糖胺毫克放到主標，或乾脆不要把葡萄糖胺寫成賣點。",
+          "軟骨素400毫克是這款算得清的數字。同價帶可以用UC-II 40毫克的一天一粒來對照，並把每日3錠與6錠的花費同時標出來。",
+          "蝦蟹來源要放在第一眼。做不含甲殼的版本，才吃得到對蝦蟹過敏、又想補軟骨素的人。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從2026年1月的兩則新聞看到日本軟骨素登台，記者會日是2025-12-22。1月17日那則只寫即日起官網上架，沒有改寫另一個首日。成分毫克改讀 PChome，標價用三友1680元，12月特賣用大樹1499元。日本公司1955年就有軟骨素產品，這次收的是台灣這次上市的180錠規格。頁面寫獨家升級配方，沒有查到台灣先前賣過同一品名，所以不標成改版。大樹商品編號看起來像日期，這次沒有把它當成上市日。IG、蝦皮、momo、露天這次沒有打開可核對的首發貼文。",
+        "scoutDate": "2026-12-13"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "大樹頁寫含蝦蟹及其相關製品。並寫本品含MSM，避免睡前食用；孕婦及哺乳期婦女使用前先諮詢醫師。久億頁寫葡萄糖胺鹽酸鹽來自蝦蟹萃取。",
+        "fullIngredientList": "久億頁的成分順序：微結晶狀a-纖維素、豬軟骨萃取物、麥芽糖、甲基硫醯基甲烷、L-白胺酸、羧甲基纖維素鈣、L-a胺基異戊酸、L-異白胺酸、硬脂酸鈣、葡萄糖胺鹽酸鹽（來自蝦蟹萃取）、硝酸硫胺明（維生素B1）、鹽酸吡哆辛（維生素B6）。大樹頁把食品添加物另列為微結晶狀α-纖維素、羧甲基纖維素鈣、硬脂酸鈣，主成分寫豬軟骨萃取物（含硫酸軟骨素400毫克、二型膠原蛋白）、BCAA、MSM、葡萄糖胺、維生素B1、維生素B6。PChome 四盒頁寫每一份量6錠、本包裝30份。每份：豬軟骨萃取物500毫克（含硫酸軟骨素400毫克、二型膠原蛋白）、甲基硫醯基甲烷100毫克、葡萄糖胺鹽酸鹽10毫克、白胺酸50毫克、纈胺酸25毫克、異白胺酸25毫克、維生素B1 1毫克、維生素B6 1毫克、鈉34毫克。二型膠原蛋白沒有單獨毫克。內容量50.4克（280毫克×180錠）。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "500毫克（其中硫酸軟骨素400毫克，另含二型膠原蛋白，膠原毫克待確認）",
+            "brandedIngredient": "",
+            "name": "豬軟骨萃取物"
+          },
+          {
+            "amountPerServing": "100毫克",
+            "brandedIngredient": "",
+            "name": "甲基硫醯基甲烷"
+          },
+          {
+            "amountPerServing": "10毫克",
+            "brandedIngredient": "",
+            "name": "葡萄糖胺鹽酸鹽"
+          },
+          {
+            "amountPerServing": "50毫克",
+            "brandedIngredient": "",
+            "name": "白胺酸"
+          },
+          {
+            "amountPerServing": "25毫克",
+            "brandedIngredient": "",
+            "name": "纈胺酸"
+          },
+          {
+            "amountPerServing": "25毫克",
+            "brandedIngredient": "",
+            "name": "異白胺酸"
+          },
+          {
+            "amountPerServing": "1毫克",
+            "brandedIngredient": "",
+            "name": "維生素B1"
+          },
+          {
+            "amountPerServing": "1毫克",
+            "brandedIngredient": "",
+            "name": "維生素B6"
+          }
+        ],
+        "suggestedUsage": "PChome 四盒頁與久億頁都寫每日3到6錠，分次配開水，一日不超過6錠。"
+      },
+      "id": "zeria-stable-chondroitin",
+      "images": [
+        {
+          "caption": "三友藥妝商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMxNTI0L3Byb2R1Y3RzLzY2NDEzOTExLzE3NzMyMjQzMzdfMTM5OGQxNjBkZTRlOGZmNGM0OGUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f709d35d6d682f31"
+        },
+        {
+          "caption": "大樹健康購物網商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://photo.greattree.com.tw/Photo/194175/194175-00-02_s.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2025-12-22",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://twline365.com/2026/01/1089154/",
+          "https://sunmedia.tw/news/Industry-information/%E9%8A%80%E9%AB%AE%E6%97%8F%E8%A1%8C%E5%8B%95%E4%BF%9D%E9%A4%8A%E9%9C%80%E6%B1%82%E5%8D%87%E6%BA%AB%E3%80%80%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9D%E8%BB%9F%E9%AA%A8%E7%B4%A0%E6%96%B0%E5%93%81%E7%99%BB%E5%8F%B0%E5%BC%95%E9%97%9C%E6%B3%A8-1768615651249"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日本",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "180錠",
+            "platform": "三友藥妝",
+            "price": 1680,
+            "url": "https://www.tomods.com.tw/products/78562"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "180錠",
+            "platform": "大樹健康購物網",
+            "price": 1499,
+            "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "180顆，分類頁同時標1680",
+            "platform": "科懋官方商城",
+            "price": 1499,
+            "url": "https://shop.excelsior-bpi.com.tw/v2/official/SalePageCategory/579081"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2025年12月22日的記者會是目前查到的台灣首發日，2026年1月17日的報導寫官方商城即日起可買，12月13日大樹還掛著當月特賣。標價1680元、6錠一份是56元；每天若吃3錠約28元，和悠活關健EX優惠價1680元、每日1粒約56元比，一天可以更低，路線卻不同。差異是每份豬軟骨萃取500毫克、其中硫酸軟骨素400毫克，加上MSM 100毫克與BCAA，葡萄糖胺只有10毫克，不是UC-II 40毫克。機會是迷你錠、日本廠名印在頁上，熟齡比較好吞。風險是含蝦蟹，頁面把行動靈活寫得很滿，葡萄糖胺這個劑量也很難拿來跟高劑量葡萄糖胺錠比。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "三友頁主標是日本製造原裝進口、BCAA與迷你錠。",
+            "url": "https://www.tomods.com.tw/products/78562"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "日本原裝迷你錠，軟骨素搭配BCAA。",
+        "promotions": [
+          "2026-12-13大樹標2026/12特賣，1680元活動價1499元。",
+          "科懋分類頁單盒同樣是1680與1499，另有2盒、3盒、5盒、8盒組。",
+          "上市報導有運動員站台。姓名不寫進這份檔案。"
+        ]
+      },
+      "names": {
+        "brand": "志瑞亞 Zeria",
+        "formFactor": "tablet",
+        "productEn": "無英文品名。三友與大樹頁用中文品名，品牌英文是 Zeria，沒有另列完整英文品名。",
+        "productZh": "穩固關豬軟骨萃取軟骨素",
+        "variant": "180錠"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "迷你錠",
+        "packSize": "180錠，50.4克，每錠280毫克",
+        "packagingNotes": "盒裝錠劑。商品頁強調顆粒小。開封後盡速食用，避免受潮。大樹寫保存於25°C以下。",
+        "servings": "30份（包裝把6錠當一份）",
+        "userExperience": "待確認。這次沒有讀到買家描述好不好吞。商品頁自己寫迷你錠、好吞不費勁。",
+        "variants": [
+          "單盒180錠",
+          "PChome另有180錠×4"
+        ]
+      },
+      "patent": {
+        "note": "這次沒有查產品專利號碼。原料名稱沒有看到另掛的商標原料名。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://twline365.com/2026/01/1089154/",
+          "summary": "待確認。看到2026-01-03與2026-01-17兩則上市報導，沒有貼文則數或已售數。"
+        },
+        "observedDate": "2026-12-13",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "大樹健康購物網",
+          "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "日本製造、科懋引進的180錠迷你錠",
+          "每6錠有硫酸軟骨素400毫克，另有BCAA與MSM",
+          "標價1680元，12月大樹活動價1499元"
+        ],
+        "marketingAngle": "用日本原廠的小錠，把軟骨素、支鏈胺基酸和MSM放在同一天。",
+        "targetAudience": "想補軟骨素、又在意錠劑大小的中壯年與熟齡。報導把久坐上班與銀髮放在同一批。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "180錠",
+        "price": 1680,
+        "priceNote": "代表標價用三友頁的1680元。PChome 四盒6720元，單盒也是1680元。2026-12-13大樹活動價1499元、標價1680元；科懋分類頁同樣是1680與1499。三友頁寫庫存不足。營養標示把6錠當一份、一盒30份，1680/30=56。食用方式是每日3到6錠，若每天只吃3錠，一天是28元。這次用包裝上的一份來算每份價格。",
+        "pricePerServing": 56,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-13",
+        "platforms": [
+          {
+            "platform": "三友藥妝",
+            "rating": "待確認",
+            "ratingCount": "待確認。頁面沒有讀到星等或則數，供貨寫庫存不足。",
+            "url": "https://www.tomods.com.tw/products/78562"
+          },
+          {
+            "platform": "大樹健康購物網",
+            "rating": "待確認",
+            "ratingCount": "待確認。這次沒有讀到評價則數。",
+            "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-13",
+          "channel": "launch_news",
+          "publisher": "台灣線報",
+          "title": "志瑞亞穩固關登台記者會",
+          "url": "https://twline365.com/2026/01/1089154/",
+          "whatItContributes": "寫2025-12-22在台北辦新品上市記者會，科懋代理，配方點名軟骨素、BCAA、MSM、葡萄糖胺與維生素B1、B6。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "launch_news",
+          "publisher": "商傳媒",
+          "title": "日本原裝軟骨素新品登台",
+          "url": "https://sunmedia.tw/news/Industry-information/%E9%8A%80%E9%AB%AE%E6%97%8F%E8%A1%8C%E5%8B%95%E4%BF%9D%E9%A4%8A%E9%9C%80%E6%B1%82%E5%8D%87%E6%BA%AB%E3%80%80%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9D%E8%BB%9F%E9%AA%A8%E7%B4%A0%E6%96%B0%E5%93%81%E7%99%BB%E5%8F%B0%E5%BC%95%E9%97%9C%E6%B3%A8-1768615651249",
+          "whatItContributes": "2026-01-17寫近日引進、即日起官方商城可看。沒有寫另一個首賣日，與12月22日的記者會不衝突。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "三友藥妝",
+          "title": "三友志瑞亞穩固關180粒",
+          "url": "https://www.tomods.com.tw/products/78562",
+          "whatItContributes": "標價1680元、日本製造、進口商科懋、添加物名稱。這次庫存不足。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "大樹健康購物網",
+          "title": "大樹穩固關180錠",
+          "url": "https://shop.greattree.com.tw/product?SaleID=2601060002",
+          "whatItContributes": "2026年12月特賣1499元、標價1680元，並寫硫酸軟骨素400毫克與蝦蟹警語。"
+        },
+        {
+          "accessed": "2026-12-13",
+          "channel": "ecommerce",
+          "publisher": "PChome 24h",
+          "title": "PChome 穩固關180錠四盒",
+          "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD",
+          "whatItContributes": "每6錠的毫克、一盒30份、每日3到6錠。四盒6720元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-13",
+            "platform": "google",
+            "signal": "2026-01-03的報導寫上市記者會是2025-12-22，地點在台北的飯店，並寫科懋取得台灣獨家代理。",
+            "url": "https://twline365.com/2026/01/1089154/"
+          },
+          {
+            "observedDate": "2026-12-13",
+            "platform": "pchome",
+            "signal": "PChome 四盒組標6720元，換算單盒1680元，與三友標價相同。頁上有每6錠的成分毫克。",
+            "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD"
+          },
+          {
+            "observedDate": "2026-12-13",
+            "platform": "other",
+            "signal": "大樹商品頁標活動保健2026/12特賣，標價1680元、活動價1499元。",
+            "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+          }
+        ],
+        "whyTrending": "日本軟骨素廠的台灣規格在2025年12月22日辦上市記者會，2026年12月大樹仍把180錠放在當月特賣。"
+      },
+      "vendor": {
+        "brandOwner": "Zeria Pharmaceutical Co., Ltd.（三友頁寫的日本廠商名稱）",
+        "manufacturer": "Zeria Pharmaceutical Co., Ltd.。三友頁的製造廠商地址寫東京中央區日本橋小舟町。PChome 四盒頁另寫原產地日本埼玉縣，兩處這次沒有對成同一座工廠。",
+        "taiwanImporterOrDistributor": "科懋生物科技股份有限公司（三友頁寫進口廠商，大樹頁寫國內負責廠商，地址都是台北市南港區忠孝東路七段508號5樓）。食品業者登錄字號 A-123024594-00000-7 印在商品頁上。"
       }
     }
   ],

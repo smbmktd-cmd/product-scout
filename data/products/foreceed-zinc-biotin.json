@@ -1,0 +1,283 @@
+{
+  "id": "foreceed-zinc-biotin",
+  "example": false,
+  "names": {
+    "productZh": "超鋅生法絲彈韌生物素",
+    "productEn": "無英文品名。官網與妞新聞都用中文品名，沒有另列完整英文品名。",
+    "brand": "超前專科 Foreceed",
+    "formFactor": "capsule",
+    "variant": "30顆"
+  },
+  "vendor": {
+    "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+    "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+    "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-11-06",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.niusnews.com/=P2cydy5d0",
+      "https://www.styletc.com/article/504664"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "妞新聞2026年11月6日把這顆生物素寫成當月新品，優惠寫到12月10日，12月官網仍標1980元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.niusnews.com/=P2cydy5d0",
+        "signal": "2026-11-06寫11月推出，生物素5000微克，單品9折到12月10日10:59，90天組84折。",
+        "observedDate": "2026-12-13"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.styletc.com/article/504664",
+        "signal": "STYLETC 2026-11-10仍寫同一波優惠到12月10日，並寫5000微克生物素與甘胺酸鋅。",
+        "observedDate": "2026-12-13"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/",
+        "signal": "官網商品頁標1980元、30顆、每日1顆、全素。",
+        "observedDate": "2026-12-13"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "超前專科官網",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/",
+        "price": 1980,
+        "currency": "TWD",
+        "packSize": "30顆"
+      }
+    ]
+  },
+  "price": {
+    "price": 1980,
+    "currency": "TWD",
+    "packSize": "30顆",
+    "servings": 30,
+    "pricePerServing": 66,
+    "priceNote": "官網商品頁1980元，沒有看到另一個較低的標價。每日1顆、30顆，1980/30=66。妞新聞寫到12月10日單品9折，折後約1782元；12月13日頁面看到的是1980元，所以不用9折價。"
+  },
+  "formula": {
+    "fullIngredientList": "官網沒有完整輔料表。列出的原料是 Hayashikane 日本菱角殼、NovoMin 甘胺酸鋅、AlgeD3 維生素D3、比利時專利正矽酸、義大利專利蘋果萃取、生物素。妞新聞與 STYLETC 都寫生物素5000微克。鋅、維生素D3、正矽酸、菱角殼、蘋果萃取的毫克，官網與這兩則稿都沒有寫。全素。",
+    "keyIngredients": [
+      {
+        "name": "生物素",
+        "brandedIngredient": "",
+        "amountPerServing": "5000微克（妞新聞與 STYLETC；官網沒有寫微克）"
+      },
+      {
+        "name": "甘胺酸鋅",
+        "brandedIngredient": "NovoMin",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "菱角殼萃取",
+        "brandedIngredient": "Hayashikane",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "維生素D3",
+        "brandedIngredient": "AlgeD3",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "正矽酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "蘋果萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "官網寫隨時可吃，飯後尤佳。每日1顆，一日不超過1顆。建議連續3個月。特殊體質先問醫師。官網問答寫哺乳中要先把成分給醫師看。",
+    "allergensOrWarnings": "未見完整過敏原標示。官網寫全素，並寫特殊體質先諮詢醫師。問答說系列通過 SGS 西藥成分檢測、不含雌激素，這次沒有打開報告。"
+  },
+  "positioning": {
+    "targetAudience": "35歲以上、在意分線與髮量、想一天只吃一顆的人。官方用女性寫。",
+    "mainSellingPoints": [
+      "2026年11月的新品，30顆1980元",
+      "上市稿寫生物素5000微克",
+      "另列菱角殼、甘胺酸鋅、維生素D3、正矽酸、蘋果萃取"
+    ],
+    "marketingAngle": "一天一顆，把生物素和鋅放在35歲以後的髮根保養。"
+  },
+  "marketInsight": {
+    "analysis": "妞新聞2026年11月6日寫這顆是11月新品，STYLETC 在11月10日還寫同一波優惠到12月10日，12月13日官網標價1980元、一天66元。生物素5000微克寫在兩則稿，沒有寫在打開的商品頁；鋅、D3、矽、菱角殼、蘋果都沒有毫克。BHK's 生物素加 MSM 同樣寫每粒生物素5000微克，另有 MSM 500毫克，分類頁優惠690元、60粒，一天約11.5元，這顆貴上許多。機會是全素、一天一顆，還多了矽與菱角殼的名稱。風險是5000微克若被講成生髮或治療落髮，就超出食品可以說的範圍，而且完整成分表沒有從包裝抄到。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網問答寫給落量變多、質地變細的人，補充鋅、生物素、維生素D3，維持根源。",
+      "妞新聞寫5000微克生物素，搭配菱角殼、甘胺酸鋅、維生素D3與正矽酸。",
+      "STYLETC 寫高劑量5000微克生物素搭配專利甘胺酸鋅。這是專題裡的品牌說法。"
+    ],
+    "certifications": [
+      "官網問答寫全系列通過 SGS 第三方西藥成分檢測、不含雌激素。報告這次沒有打開。"
+    ],
+    "claimRiskNote": "「落量」「豐盈」「生髮」若被說成治療落髮或讓頭髮長出來，就超出食品可以說的範圍。生物素可以寫補充，不能寫成療效。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "NovoMin、Hayashikane、AlgeD3 是原料商標。這次沒有查產品專利號碼。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "超前專科官網",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/",
+        "rating": "待確認",
+        "ratingCount": "待確認。商品頁沒有讀到星等或則數。"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到買家原文。"],
+    "commonComplaints": ["待確認。這次沒有讀到買家原文。"],
+    "observedDate": "2026-12-13"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "超前專科官網",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/"
+    },
+    "discussionVolume": {
+      "summary": "11月6日與11月10日各一則專題，沒有貼文則數或已售數。",
+      "source": "https://www.niusnews.com/=P2cydy5d0"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-13"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "妞新聞寫即日起至2026-12-10 10:59 單品9折、3盒84折，下單送日夜體驗組。",
+      "2026-12-13官網看到的標價是1980元，9折這次沒有再出現。"
+    ],
+    "adCreatives": [
+      {
+        "description": "妞新聞用35歲以後的代謝與分線當開頭，圖說是品牌提供。",
+        "url": "https://www.niusnews.com/=P2cydy5d0"
+      }
+    ],
+    "keyMessaging": "一天一顆5000微克生物素，給35歲以後的髮根。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "超鋅生法絲彈韌生物素",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "上市稿寫生物素5000微克。另列菱角殼、甘胺酸鋅、維生素D3、正矽酸、蘋果萃取，毫克待確認。",
+        "formFactor": "顆。官網沒有寫膠囊或錠，這份先歸在膠囊",
+        "price": "TWD 1980／30顆",
+        "pricePerServing": "TWD 66",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/",
+        "isThisProduct": true
+      },
+      {
+        "name": "生物素+MSM 素食膠囊",
+        "brand": "BHK's",
+        "keyIngredients": "每粒生物素5000微克、MSM 500毫克。全成分：MSM（含二氧化矽）、植物膠囊、異麥芽糊精、生物素、硬脂酸鎂。",
+        "formFactor": "素食膠囊",
+        "price": "TWD 690優惠／標價1090，60粒（分類頁）",
+        "pricePerServing": "TWD 11.5（以690元、每日1粒、60份計）",
+        "url": "https://www.bhks.com.tw/product/detail/2517580",
+        "isThisProduct": false
+      },
+      {
+        "name": "超燃力曲線輕盈鞘蕊花",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "同一則11月稿的另一款：Forslean、紅葡萄葉、白腎豆鉻、綠咖啡豆萃取。毫克待確認。不是生物素。",
+        "formFactor": "60顆",
+        "price": "TWD 1980／60顆",
+        "pricePerServing": "待確認",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "顆。官網寫30顆，沒有寫膠囊或錠",
+    "packSize": "30顆",
+    "servings": "30份（每日1顆）",
+    "flavours": [],
+    "variants": ["30顆"],
+    "packagingNotes": "商品頁寫不可國外配送。飯後吃。沒有寫瓶或鋁箔。",
+    "userExperience": "待確認。這次沒有讀到買家說好不好吞。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "5000微克生物素和 BHK's 一樣，但一天66元對上約11.5元。若要做同劑量，要嘛把鋅的毫克寫出來，要嘛把價格拉近60粒、一天一粒的帶。",
+      "菱角殼、正矽酸、蘋果萃取現在只有名稱。主標至少要有一個除了生物素以外的毫克。",
+      "不要寫生髮或治療落髮。全素與一天一顆已經夠用，再補上完整輔料與過敏原。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_超鋅生_30天(3).png",
+      "localPath": "",
+      "caption": "官網商品頁帶出的產品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "超前專科兩款11月新品",
+      "url": "https://www.niusnews.com/=P2cydy5d0",
+      "publisher": "妞新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-11-06寫11月推出，生物素5000微克，優惠到12月10日。"
+    },
+    {
+      "title": "STYLETC 口服保養專題",
+      "url": "https://www.styletc.com/article/504664",
+      "publisher": "STYLETC",
+      "channel": "launch_news",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-11-10仍寫同一波9折到12月10日，並寫5000微克生物素與甘胺酸鋅。"
+    },
+    {
+      "title": "官網超鋅生30顆",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPBTN60X01/",
+      "publisher": "超前專科",
+      "channel": "brand_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "1980元、每日1顆、全素，以及菱角殼、甘胺酸鋅、D3、正矽酸、蘋果萃取的名稱。"
+    },
+    {
+      "title": "BHK's 生物素+MSM",
+      "url": "https://www.bhks.com.tw/product/detail/2517580",
+      "publisher": "BHK's",
+      "channel": "brand_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "競品成分。每粒生物素5000微克、MSM 500毫克、每日1粒、60粒。"
+    },
+    {
+      "title": "BHK's 新品分類頁",
+      "url": "https://www.bhks.com.tw/category/970",
+      "publisher": "BHK's",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "競品價格。生物素+MSM 分類頁標價1090元、優惠690元。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-13",
+    "notes": "從妞新聞2026-11-06看到11月新品與到12月10日的優惠，再用 STYLETC 11月10日對到同一波。官網沒有寫生物素微克，5000微克只出現在這兩則稿。同稿還有超燃力，官網顆數與毫克沒打開，所以沒有另立一筆，只放進競品表。劑型頁面寫顆、沒有寫膠囊或錠，這份先用膠囊。IG、蝦皮、momo 這次沒有對到首發貼文。"
+  }
+}

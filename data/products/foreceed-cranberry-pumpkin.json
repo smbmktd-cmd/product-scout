@@ -1,0 +1,276 @@
+{
+  "id": "foreceed-cranberry-pumpkin",
+  "example": false,
+  "names": {
+    "productZh": "超控力緊泌莓果南瓜籽",
+    "productEn": "Ultra-Stabilizing Formula with Cranberry & Pumpkin Seed",
+    "brand": "超前專科 Foreceed",
+    "formFactor": "powder",
+    "variant": "30包"
+  },
+  "vendor": {
+    "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+    "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+    "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-05-13",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/beautynews/30503",
+      "https://www.cosme.net.tw/products/128178"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "愛康在2026年5月13日把保健品牌超前專科送上路，這款蔓越莓南瓜籽粉在12月仍掛1580元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.cosme.net.tw/beautynews/30503",
+        "signal": "2026-05-17的上市稿寫品牌於13日推出，優惠從5月13日到5月31日，超控力在首波四款裡。",
+        "observedDate": "2026-12-13"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/128178",
+        "signal": "@cosme 上市日期2026.05.13，價格1580元，人氣41，心得0。",
+        "observedDate": "2026-12-13"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "超前專科官網",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/",
+        "price": 1580,
+        "currency": "TWD",
+        "packSize": "30包。商品頁同時出現1538與1580"
+      },
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/128178",
+        "price": 1580,
+        "currency": "TWD",
+        "packSize": "30入"
+      }
+    ]
+  },
+  "price": {
+    "price": 1580,
+    "currency": "TWD",
+    "packSize": "30包",
+    "servings": 30,
+    "pricePerServing": 52.67,
+    "priceNote": "代表標價用 @cosme 與官網活動頁的1580元。商品頁同時看到1538與1580，1538這次沒有當成標價。每日1包、30包，1580/30=52.666…，記入52.67。加強是一天2包，那會變成15天。"
+  },
+  "formula": {
+    "fullIngredientList": "官網與 @cosme 沒有完整輔料表，也沒有各項毫克。寫出來的原料是 Flowens 法國蔓越莓全果萃取、GO-LESS 奧地利南瓜籽萃取、日本專利柿子植萃。上市稿另寫熱帶水果風味，可直接吃或配冷溫開水。毫克待確認。",
+    "keyIngredients": [
+      {
+        "name": "蔓越莓全果萃取",
+        "brandedIngredient": "Flowens",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "南瓜籽萃取",
+        "brandedIngredient": "GO-LESS",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "柿子植萃",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "官網寫每日1包，加強2包，直接吃或配冷溫開水。建議週期3到6個月。特殊體質先問醫師。",
+    "allergensOrWarnings": "未見完整過敏原標示。官網只寫特殊體質先諮詢醫師。全素。"
+  },
+  "positioning": {
+    "targetAudience": "35歲以上、在意次數、急迫或氣味，又不想只吃單方蔓越莓的人。官方用女性日常補充來寫。",
+    "mainSellingPoints": [
+      "2026年5月13日品牌首波",
+      "Flowens 蔓越莓、GO-LESS 南瓜籽、柿子植萃",
+      "30包1580元，一天一包"
+    ],
+    "marketingAngle": "把說不出口的頻率問題，做成可以直接吃的水果粉。"
+  },
+  "marketInsight": {
+    "analysis": "上市稿與 @cosme 都把這款放在2026年5月13日，12月官網仍看得到1580元。一天一包約52.67元，博客來上的 BHK's PACs 蔓越莓優惠590元、30包約19.67元，屈臣氏台塑生醫蔓越莓益生菌880元、30包約29.33元，這款單包明顯更貴。差異是它同時寫南瓜籽與柿子，不是甘露糖加益生菌，但 Flowens 與 GO-LESS 沒有毫克。機會是粉包直接吃，對象寫成35歲以上的頻率困擾。風險是上市稿用了緊鎖、止漏這類句子，聽起來像在處理漏尿；毫克沒補上，也很難證明比40毫克原花青素的粉包多加了什麼。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網問答寫給次數過多、夜間干擾、急迫感的人做日常補充。",
+      "上市稿寫強健緊泌、舒緩頻率、淨化異味。這是品牌句子。",
+      "@cosme 寫 Flowens 調節頻率、GO-LESS 建立彈性、柿子帶走氣味。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "「緊鎖止漏」「滴滴答答」這種句子會被理解成處理漏尿或感染。食品不能寫成治療。柿子去味也不能寫成治療異味疾病。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "Flowens 與 GO-LESS 是原料商標。這次沒有查產品專利號碼。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/128178",
+        "rating": "待確認",
+        "ratingCount": "心得0則。人氣41、升火0、買過0。"
+      }
+    ],
+    "commonPraise": ["待確認。@cosme 沒有心得。"],
+    "commonComplaints": ["待確認。@cosme 沒有心得。"],
+    "observedDate": "2026-12-13"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "超前專科官網",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/"
+    },
+    "discussionVolume": {
+      "summary": "@cosme 人氣41、心得0。5月有一則品牌上市稿，沒有貼文則數。",
+      "source": "https://www.cosme.net.tw/products/128178"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-13"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "上市稿寫5月13日到5月31日的上市優惠，含滿額贈與抽獎。",
+      "2026-12-13商品頁看到1538與1580，活動頁仍標1580。",
+      "上市稿有活動嘉賓。姓名不寫進這份檔案。"
+    ],
+    "adCreatives": [
+      {
+        "description": "上市稿把這款寫成熱帶水果風味、可當成果汁般食用。",
+        "url": "https://www.cosme.net.tw/beautynews/30503"
+      }
+    ],
+    "keyMessaging": "35歲以後，用一包蔓越莓南瓜籽把頻率穩住。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "超控力緊泌莓果南瓜籽",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "Flowens 蔓越莓全果、GO-LESS 南瓜籽、日本柿子植萃。毫克待確認。",
+        "formFactor": "粉包",
+        "price": "TWD 1580／30包",
+        "pricePerServing": "TWD 52.67",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/",
+        "isThisProduct": true
+      },
+      {
+        "name": "PACs蔓越莓益生菌粉",
+        "brand": "BHK's",
+        "keyIngredients": "博客來寫美國蔓越莓萃取、320倍蔓越莓萃取、專利複合乳酸菌，並寫 A 型前花青素40毫克。每包2克、每日1包。",
+        "formFactor": "粉包",
+        "price": "TWD 590優惠／定價990，30包",
+        "pricePerServing": "TWD 19.67（以590元、每日1包計）",
+        "url": "https://www.books.com.tw/products/N001349346",
+        "isThisProduct": false
+      },
+      {
+        "name": "醫之方蔓越莓益生菌",
+        "brand": "台塑生醫",
+        "keyIngredients": "每份3公克：蔓越莓萃取粉（含原花青素）60毫克、甘露糖1000毫克、維生素C 50毫克。另有6株益生菌與洛神花，菌數待確認。",
+        "formFactor": "粉包",
+        "price": "TWD 880（屈臣氏，標價990）／30包",
+        "pricePerServing": "TWD 29.33（以880元、每日1包計）",
+        "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉包，可直接吃",
+    "packSize": "30包",
+    "servings": "30份（每日1包）",
+    "flavours": ["上市稿寫熱帶水果風味。官網商品頁沒有再寫口味名。"],
+    "variants": ["30包"],
+    "packagingNotes": "獨立包。可以直接吃或配冷溫開水。不可寄送國外，寫在商品頁。",
+    "userExperience": "待確認。@cosme 沒有心得。口味描述來自上市稿，不是買家。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "一天52.67元對上19到33元的30包蔓越莓粉，貴在複方。Flowens、GO-LESS、柿子要各自寫毫克，不然只是名稱比較貴。",
+      "台塑生醫已經把甘露糖1000毫克與原花青素60毫克寫在每份。若做相近粉包，至少要有一個看得到的毫克。",
+      "文案不要用止漏、滴滴答答。改寫頻率與氣味時，保留食品可以說的範圍，並補上過敏原。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128178/1/128178_20260716072915WMyTewyuDK.jpg",
+      "localPath": "",
+      "caption": "@cosme 商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "超前專科跨界上市",
+      "url": "https://www.cosme.net.tw/beautynews/30503",
+      "publisher": "@cosme",
+      "channel": "brand_pr",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-05-17寫品牌於13日推出，超控力在首波，優惠5月13日到31日。"
+    },
+    {
+      "title": "@cosme 超控力",
+      "url": "https://www.cosme.net.tw/products/128178",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "上市日期2026.05.13、價格1580元、英文品名、人氣41、心得0。"
+    },
+    {
+      "title": "官網超控力30包",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/",
+      "publisher": "超前專科",
+      "channel": "brand_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "每日1包或加強2包、全素、1538與1580元。沒有毫克。"
+    },
+    {
+      "title": "博客來 BHK's PACs 蔓越莓",
+      "url": "https://www.books.com.tw/products/N001349346",
+      "publisher": "博客來",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "競品。30包定價990元、優惠590元，寫 A 型前花青素40毫克。"
+    },
+    {
+      "title": "屈臣氏台塑生醫蔓越莓益生菌",
+      "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031",
+      "publisher": "屈臣氏",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "競品售價。屈臣氏標880元、原價990元、30包、每日1包。"
+    },
+    {
+      "title": "台塑購物網蔓越莓益生菌",
+      "url": "https://www.fpgshopping.com.tw/fsbc/cus/cat/Cc1c02.do?dc_cargxuid_0=PA06001080&dc_cateid_0=",
+      "publisher": "台塑購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "競品每份含量。蔓越莓萃取粉60毫克、甘露糖1000毫克、維生素C 50毫克。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-13",
+    "notes": "從 @cosme 2026-05-17 的品牌上市稿看到5月13日首波四款，再用商品頁的上市日期欄對到同一天。毫克沒有寫在打開的頁面。同日還有超覺醒、超速沉、超速導，這份只收這一款粉包，另外兩款日夜產品另案，超速導沒有收。IG、蝦皮、momo 這次沒有對到首發貼文。"
+  }
+}
