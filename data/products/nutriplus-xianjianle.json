@@ -1,0 +1,266 @@
+{
+  "id": "nutriplus-xianjianle",
+  "example": false,
+  "names": {
+    "productZh": "孅見樂錠",
+    "productEn": "無英文品名。@cosme 與屈臣氏頁用中文品名孅見樂錠，品牌英文是 NUTRIPLUS。",
+    "brand": "活沛多 NutriPlus",
+    "formFactor": "tablet",
+    "variant": "90錠"
+  },
+  "vendor": {
+    "brandOwner": "台灣屈臣氏個人用品商店股份有限公司（屈臣氏頁的藥商欄。活沛多是其獨家保健品牌）",
+    "manufacturer": "大江生醫股份有限公司（屈臣氏商品頁製造商名稱。這次重新抓頁逾時，名稱來自該頁索引）",
+    "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司。製造在台灣，不是進口成品。食品業者登錄字號 T-112292039-00002-7 出現在同一則商品頁索引。"
+  },
+  "launch": {
+    "launchDate": "2026-09-18",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/products/129788",
+      "https://n.yam.com/Article/20260917870930"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "@cosme 把上市日寫成2026年9月18日，中秋前後屈臣氏用餐前管理在推，12月商品頁仍標新品。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://n.yam.com/Article/20260917870930",
+        "signal": "蕃新聞2026-09-17寫即日起屈臣氏獨家，原價1200元、優惠價990元，每份專利乳酸菌發酵複合粉800毫克。",
+        "observedDate": "2026-12-13"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/129788",
+        "signal": "@cosme 上市日期2026.09.18，價格1200元，人氣50，心得0則，標籤仍是新品。",
+        "observedDate": "2026-12-13"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "90錠。9月新聞寫優惠990元；這次沒有重新打開結帳價，所以通路價格留空"
+      },
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/129788",
+        "price": 1200,
+        "currency": "TWD",
+        "packSize": "90錠"
+      }
+    ]
+  },
+  "price": {
+    "price": 1200,
+    "currency": "TWD",
+    "packSize": "90錠",
+    "servings": 30,
+    "pricePerServing": 40,
+    "priceNote": "2026-12-13 @cosme 標1200元。蕃新聞與 @cosme 美妝新聞在9月寫原價1200元、優惠價990元。90錠、每日1次3錠，是30份。1200/30=40。若用9月的990元，一天是33元。屈臣氏活頁這次抓取逾時，沒有把990元當成12月的成交價。"
+  },
+  "formula": {
+    "fullIngredientList": "這次打開的頁面沒有完整輔料表。@cosme 商品說明與蕃新聞寫的主成分是專利乳酸菌發酵複合粉、SugarLock 花生膜萃取粉、酵母鉻。每份（餐前3錠）專利乳酸菌發酵複合粉800毫克。SugarLock 與鉻的毫克沒有寫。@cosme 問答寫含麩質之穀物、奶類、大豆、花生及其製品。屈臣氏頁索引的規格是90錠、淨重100公克、原產地台灣。",
+    "keyIngredients": [
+      {
+        "name": "專利乳酸菌發酵複合粉",
+        "brandedIngredient": "",
+        "amountPerServing": "800毫克"
+      },
+      {
+        "name": "花生膜萃取粉",
+        "brandedIngredient": "SugarLock",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "酵母鉻",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "蕃新聞問答與屈臣氏頁索引都寫每日一次、餐前3錠，配開水。實際仍以包裝為準。",
+    "allergensOrWarnings": "@cosme 問答寫含麩質之穀物、奶類、大豆、花生及其製品。孕婦、授乳中、服藥或身體不適者先問醫師。"
+  },
+  "positioning": {
+    "targetAudience": "外食、聚餐多、想在餐前有一個固定動作的人。新聞用中秋月餅當情境。",
+    "mainSellingPoints": [
+      "屈臣氏獨家，90錠標價1200元",
+      "餐前3錠，每份800毫克專利乳酸菌發酵複合粉",
+      "加上 SugarLock 花生膜萃取與酵母鉻"
+    ],
+    "marketingAngle": "大餐之前先吃3錠，把飲食管理說成每天的節奏，而不是節慶才用。"
+  },
+  "marketInsight": {
+    "analysis": "@cosme 把上市日寫成2026年9月18日，蕃新聞在9月17日寫屈臣氏即日起獨家，12月13日 @cosme 仍標1200元、心得0則。90錠、餐前3錠是30天，一天40元；9月優惠990元的話一天是33元。魔立奇肌日日燃標價2380元、30錠、一天2顆約158.7元，這款低一截，但公開毫克只有發酵複合粉800毫克，SugarLock 與鉻沒有數字。機會是屈臣氏獨家、餐前這個動作好懂，製造寫大江生醫。風險是完整輔料表沒讀到，而且商品頁索引出現把食品說成針劑的字，鉻只能停在維持醣類正常代謝。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "蕃新聞寫餐前飽足、協助掌握飲食份量。這是品牌在新聞稿裡的說法。",
+      "同一則寫鉻有助於維持醣類正常代謝。",
+      "@cosme 問答寫 SugarLock 以餐後智慧鎖定為概念。沒有寫成已經證實的療效。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "屈臣氏頁索引在成分段附近出現「吃的瘦瘦針」「吃的瘦瘦筆」。這次沒有重新打開頁面核對是不是正文。若商品頁用這些字，會把食品說成藥。鉻的句子應停在維持醣類正常代謝，不能寫成降血糖或減重藥。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "SugarLock 與乳酸菌發酵複合粉被寫成專利原料。這次沒有查專利號碼。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/129788",
+        "rating": "待確認",
+        "ratingCount": "心得0則。人氣50、升火0、買過0。人氣不是星等。"
+      }
+    ],
+    "commonPraise": ["待確認。@cosme 寫沒有心得。"],
+    "commonComplaints": ["待確認。@cosme 寫沒有心得。"],
+    "observedDate": "2026-12-13"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "屈臣氏",
+      "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975"
+    },
+    "discussionVolume": {
+      "summary": "@cosme 人氣50、心得0。9月有蕃新聞與 @cosme 美妝稿，沒有另計貼文則數。",
+      "source": "https://www.cosme.net.tw/products/129788"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-13"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026-09-17蕃新聞寫原價1200元、中秋優惠990元。",
+      "2026-12-13 @cosme 仍標1200元。屈臣氏當日結帳價這次沒有讀到。"
+    ],
+    "adCreatives": [
+      {
+        "description": "蕃新聞配圖是產品與中秋飲食管理的品牌稿。",
+        "url": "https://n.yam.com/Article/20260917870930"
+      }
+    ],
+    "keyMessaging": "餐前3錠，屈臣氏獨家的飲食節奏。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "孅見樂錠",
+        "brand": "活沛多 NutriPlus",
+        "keyIngredients": "每份3錠：專利乳酸菌發酵複合粉800毫克。SugarLock 花生膜萃取與酵母鉻的毫克待確認。",
+        "formFactor": "錠劑",
+        "price": "TWD 1200／90錠",
+        "pricePerServing": "TWD 40",
+        "url": "https://www.cosme.net.tw/products/129788",
+        "isThisProduct": true
+      },
+      {
+        "name": "日日燃膠囊",
+        "brand": "魔立奇肌",
+        "keyIngredients": "頁面列專利天堂椒、柑橘與瓜拿納、白腎豆、專利毛喉鞘蕊花、綜合消化酵素、專利超級纖維。各項毫克待確認。每日2顆。",
+        "formFactor": "膠囊",
+        "price": "TWD 2380／30錠",
+        "pricePerServing": "TWD 158.67（每日2顆、15份）",
+        "url": "https://www.zhongfu-bcl.com.tw/products/fat-burn-pro",
+        "isThisProduct": false
+      },
+      {
+        "name": "超燃力曲線輕盈鞘蕊花",
+        "brand": "超前專科",
+        "keyIngredients": "妞新聞列 Forslean 毛喉鞘蕊花、Finzelberg 紅葡萄葉、Slimbean 白腎豆鉻、法國綠咖啡豆萃取。毫克待確認。STYLETC 寫餐前2顆，官網顆數這次沒打開。",
+        "formFactor": "顆，頁面沒有寫膠囊或錠",
+        "price": "TWD 1980／60顆",
+        "pricePerServing": "待確認",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "錠劑",
+    "packSize": "90錠",
+    "servings": "30份（每日3錠）",
+    "flavours": [],
+    "variants": ["90錠"],
+    "packagingNotes": "屈臣氏頁索引寫深寬高6.5×6.5×11.9公分、淨重100公克、室溫保存。瓶或盒這次沒有看清。",
+    "userExperience": "待確認。@cosme 心得0則，沒有人寫好不好吞。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "SugarLock 與鉻的毫克要印在主標。現在對外看得到的只有發酵複合粉800毫克，很難跟白腎豆或鉻錠比。",
+      "一天40元已經低於2380元的30錠代謝膠囊。差異可以放在花生過敏原寫清楚，以及不要使用針劑、筆劑這類字。",
+      "完整輔料表這次沒有公開。若做同類餐前錠，把過敏原與每錠毫克放在商品頁文字，不要只放在圖上。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/129788/1/129788_20260921024017dQqecEreTM.jpg",
+      "localPath": "",
+      "caption": "@cosme 商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://ni.yam.com/20260917/SugarLock--4d9a6487e048f9e8.jpg",
+      "localPath": "",
+      "caption": "蕃新聞2026-09-17配圖。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "@cosme 孅見樂錠",
+      "url": "https://www.cosme.net.tw/products/129788",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "上市日期2026.09.18、價格1200元、人氣50、心得0。"
+    },
+    {
+      "title": "屈臣氏推活沛多孅見樂",
+      "url": "https://n.yam.com/Article/20260917870930",
+      "publisher": "蕃新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-09-17寫即日起屈臣氏獨家，原價1200元、優惠990元，每份800毫克發酵複合粉。"
+    },
+    {
+      "title": "@cosme 美妝新聞",
+      "url": "https://www.cosme.net.tw/beautynews/31098",
+      "publisher": "@cosme",
+      "channel": "brand_pr",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026.09.21仍寫即日起屈臣氏獨家、1200與990元，並寫過敏原與餐前3錠。"
+    },
+    {
+      "title": "屈臣氏孅見樂錠90錠",
+      "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%AD%85%E8%A6%8B%E6%A8%82%E9%8C%A090%E9%8C%A0/p/BP_328975",
+      "publisher": "屈臣氏",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "索引內容有製造商大江生醫、原產地台灣、90錠、餐前3錠。活頁重新抓取逾時。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-13",
+    "notes": "先從蕃新聞看到屈臣氏獨家，上市日改採 @cosme 商品頁的2026.09.18。9月17日寫即日起，和18日差一天，沒有更早的上架日，也沒有跨月的另一個日期。完整輔料表與12月屈臣氏成交價沒有讀完。製造商名稱來自屈臣氏頁索引。"
+  }
+}

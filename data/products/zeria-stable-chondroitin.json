@@ -1,0 +1,319 @@
+{
+  "id": "zeria-stable-chondroitin",
+  "example": false,
+  "names": {
+    "productZh": "穩固關豬軟骨萃取軟骨素",
+    "productEn": "無英文品名。三友與大樹頁用中文品名，品牌英文是 Zeria，沒有另列完整英文品名。",
+    "brand": "志瑞亞 Zeria",
+    "formFactor": "tablet",
+    "variant": "180錠"
+  },
+  "vendor": {
+    "brandOwner": "Zeria Pharmaceutical Co., Ltd.（三友頁寫的日本廠商名稱）",
+    "manufacturer": "Zeria Pharmaceutical Co., Ltd.。三友頁的製造廠商地址寫東京中央區日本橋小舟町。PChome 四盒頁另寫原產地日本埼玉縣，兩處這次沒有對成同一座工廠。",
+    "taiwanImporterOrDistributor": "科懋生物科技股份有限公司（三友頁寫進口廠商，大樹頁寫國內負責廠商，地址都是台北市南港區忠孝東路七段508號5樓）。食品業者登錄字號 A-123024594-00000-7 印在商品頁上。"
+  },
+  "launch": {
+    "launchDate": "2025-12-22",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://twline365.com/2026/01/1089154/",
+      "https://sunmedia.tw/news/Industry-information/%E9%8A%80%E9%AB%AE%E6%97%8F%E8%A1%8C%E5%8B%95%E4%BF%9D%E9%A4%8A%E9%9C%80%E6%B1%82%E5%8D%87%E6%BA%AB%E3%80%80%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9D%E8%BB%9F%E9%AA%A8%E7%B4%A0%E6%96%B0%E5%93%81%E7%99%BB%E5%8F%B0%E5%BC%95%E9%97%9C%E6%B3%A8-1768615651249"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "日本軟骨素廠的台灣規格在2025年12月22日辦上市記者會，2026年12月大樹仍把180錠放在當月特賣。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://twline365.com/2026/01/1089154/",
+        "signal": "2026-01-03的報導寫上市記者會是2025-12-22，地點在台北的飯店，並寫科懋取得台灣獨家代理。",
+        "observedDate": "2026-12-13"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD",
+        "signal": "PChome 四盒組標6720元，換算單盒1680元，與三友標價相同。頁上有每6錠的成分毫克。",
+        "observedDate": "2026-12-13"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.greattree.com.tw/product?SaleID=2601060002",
+        "signal": "大樹商品頁標活動保健2026/12特賣，標價1680元、活動價1499元。",
+        "observedDate": "2026-12-13"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日本",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "三友藥妝",
+        "url": "https://www.tomods.com.tw/products/78562",
+        "price": 1680,
+        "currency": "TWD",
+        "packSize": "180錠"
+      },
+      {
+        "platform": "大樹健康購物網",
+        "url": "https://shop.greattree.com.tw/product?SaleID=2601060002",
+        "price": 1499,
+        "currency": "TWD",
+        "packSize": "180錠"
+      },
+      {
+        "platform": "科懋官方商城",
+        "url": "https://shop.excelsior-bpi.com.tw/v2/official/SalePageCategory/579081",
+        "price": 1499,
+        "currency": "TWD",
+        "packSize": "180顆，分類頁同時標1680"
+      }
+    ]
+  },
+  "price": {
+    "price": 1680,
+    "currency": "TWD",
+    "packSize": "180錠",
+    "servings": 30,
+    "pricePerServing": 56,
+    "priceNote": "代表標價用三友頁的1680元。PChome 四盒6720元，單盒也是1680元。2026-12-13大樹活動價1499元、標價1680元；科懋分類頁同樣是1680與1499。三友頁寫庫存不足。營養標示把6錠當一份、一盒30份，1680/30=56。食用方式是每日3到6錠，若每天只吃3錠，一天是28元。這次用包裝上的一份來算每份價格。"
+  },
+  "formula": {
+    "fullIngredientList": "久億頁的成分順序：微結晶狀a-纖維素、豬軟骨萃取物、麥芽糖、甲基硫醯基甲烷、L-白胺酸、羧甲基纖維素鈣、L-a胺基異戊酸、L-異白胺酸、硬脂酸鈣、葡萄糖胺鹽酸鹽（來自蝦蟹萃取）、硝酸硫胺明（維生素B1）、鹽酸吡哆辛（維生素B6）。大樹頁把食品添加物另列為微結晶狀α-纖維素、羧甲基纖維素鈣、硬脂酸鈣，主成分寫豬軟骨萃取物（含硫酸軟骨素400毫克、二型膠原蛋白）、BCAA、MSM、葡萄糖胺、維生素B1、維生素B6。PChome 四盒頁寫每一份量6錠、本包裝30份。每份：豬軟骨萃取物500毫克（含硫酸軟骨素400毫克、二型膠原蛋白）、甲基硫醯基甲烷100毫克、葡萄糖胺鹽酸鹽10毫克、白胺酸50毫克、纈胺酸25毫克、異白胺酸25毫克、維生素B1 1毫克、維生素B6 1毫克、鈉34毫克。二型膠原蛋白沒有單獨毫克。內容量50.4克（280毫克×180錠）。",
+    "keyIngredients": [
+      {
+        "name": "豬軟骨萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "500毫克（其中硫酸軟骨素400毫克，另含二型膠原蛋白，膠原毫克待確認）"
+      },
+      {
+        "name": "甲基硫醯基甲烷",
+        "brandedIngredient": "",
+        "amountPerServing": "100毫克"
+      },
+      {
+        "name": "葡萄糖胺鹽酸鹽",
+        "brandedIngredient": "",
+        "amountPerServing": "10毫克"
+      },
+      {
+        "name": "白胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "50毫克"
+      },
+      {
+        "name": "纈胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "25毫克"
+      },
+      {
+        "name": "異白胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "25毫克"
+      },
+      {
+        "name": "維生素B1",
+        "brandedIngredient": "",
+        "amountPerServing": "1毫克"
+      },
+      {
+        "name": "維生素B6",
+        "brandedIngredient": "",
+        "amountPerServing": "1毫克"
+      }
+    ],
+    "suggestedUsage": "PChome 四盒頁與久億頁都寫每日3到6錠，分次配開水，一日不超過6錠。",
+    "allergensOrWarnings": "大樹頁寫含蝦蟹及其相關製品。並寫本品含MSM，避免睡前食用；孕婦及哺乳期婦女使用前先諮詢醫師。久億頁寫葡萄糖胺鹽酸鹽來自蝦蟹萃取。"
+  },
+  "positioning": {
+    "targetAudience": "想補軟骨素、又在意錠劑大小的中壯年與熟齡。報導把久坐上班與銀髮放在同一批。",
+    "mainSellingPoints": [
+      "日本製造、科懋引進的180錠迷你錠",
+      "每6錠有硫酸軟骨素400毫克，另有BCAA與MSM",
+      "標價1680元，12月大樹活動價1499元"
+    ],
+    "marketingAngle": "用日本原廠的小錠，把軟骨素、支鏈胺基酸和MSM放在同一天。"
+  },
+  "marketInsight": {
+    "analysis": "2025年12月22日的記者會是目前查到的台灣首發日，2026年1月17日的報導寫官方商城即日起可買，12月13日大樹還掛著當月特賣。標價1680元、6錠一份是56元；每天若吃3錠約28元，和悠活關健EX優惠價1680元、每日1粒約56元比，一天可以更低，路線卻不同。差異是每份豬軟骨萃取500毫克、其中硫酸軟骨素400毫克，加上MSM 100毫克與BCAA，葡萄糖胺只有10毫克，不是UC-II 40毫克。機會是迷你錠、日本廠名印在頁上，熟齡比較好吞。風險是含蝦蟹，頁面把行動靈活寫得很滿，葡萄糖胺這個劑量也很難拿來跟高劑量葡萄糖胺錠比。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "PChome 頁寫日本製造原裝進口、BCAA綜效配方、迷你錠狀。",
+      "同一頁寫軟骨素維持身體關鍵行動靈活。這是商品頁的句子。",
+      "2026-01-17報導引進方的說法是日常營養補充，並點名軟骨素、BCAA、MSM、葡萄糖胺與維生素B1、B6。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "「維持身體關鍵行動靈活」若被說成治療關節炎、修復軟骨或取代藥物，就超出食品可以說的範圍。葡萄糖胺只有每份10毫克，也不適合寫成高劑量葡萄糖胺。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次沒有查產品專利號碼。原料名稱沒有看到另掛的商標原料名。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "三友藥妝",
+        "url": "https://www.tomods.com.tw/products/78562",
+        "rating": "待確認",
+        "ratingCount": "待確認。頁面沒有讀到星等或則數，供貨寫庫存不足。"
+      },
+      {
+        "platform": "大樹健康購物網",
+        "url": "https://shop.greattree.com.tw/product?SaleID=2601060002",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有讀到評價則數。"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到買家原文。"],
+    "commonComplaints": ["待確認。這次沒有讀到買家原文。"],
+    "observedDate": "2026-12-13"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "大樹健康購物網",
+      "url": "https://shop.greattree.com.tw/product?SaleID=2601060002"
+    },
+    "discussionVolume": {
+      "summary": "待確認。看到2026-01-03與2026-01-17兩則上市報導，沒有貼文則數或已售數。",
+      "source": "https://twline365.com/2026/01/1089154/"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-13"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026-12-13大樹標2026/12特賣，1680元活動價1499元。",
+      "科懋分類頁單盒同樣是1680與1499，另有2盒、3盒、5盒、8盒組。",
+      "上市報導有運動員站台。姓名不寫進這份檔案。"
+    ],
+    "adCreatives": [
+      {
+        "description": "三友頁主標是日本製造原裝進口、BCAA與迷你錠。",
+        "url": "https://www.tomods.com.tw/products/78562"
+      }
+    ],
+    "keyMessaging": "日本原裝迷你錠，軟骨素搭配BCAA。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "穩固關豬軟骨萃取軟骨素",
+        "brand": "志瑞亞 Zeria",
+        "keyIngredients": "每6錠：豬軟骨萃取500毫克（硫酸軟骨素400毫克）、MSM 100毫克、葡萄糖胺鹽酸鹽10毫克、白胺酸50毫克、纈胺酸25毫克、異白胺酸25毫克、維生素B1與B6各1毫克。",
+        "formFactor": "錠劑",
+        "price": "TWD 1680／180錠",
+        "pricePerServing": "TWD 56（6錠為一份）",
+        "url": "https://www.tomods.com.tw/products/78562",
+        "isThisProduct": true
+      },
+      {
+        "name": "悠活關健EX複方膠囊",
+        "brand": "悠活原力",
+        "keyIngredients": "每粒 UC-II 40毫克、玻尿酸鈉80毫克。頁面另列 MSM、C3薑黃、貓爪藤、橄欖萃取，這幾項沒有毫克。每日40毫克對得上1粒。",
+        "formFactor": "膠囊",
+        "price": "TWD 1680優惠／標價1780，30粒",
+        "pricePerServing": "TWD 56（以優惠價、每日1粒計）",
+        "url": "https://www.yohopower.tw/products/uc2-ha-capsules",
+        "isThisProduct": false
+      },
+      {
+        "name": "關鍵行動益生菌",
+        "brand": "太陽星",
+        "keyIngredients": "每包2.5公克。成分有魚膠原、N-乙醯基-D-葡萄糖胺、鯊魚軟骨粉、雞冠萃取物、非變性二型膠原、MSM與兩株熱激化菌。各項毫克待確認。",
+        "formFactor": "粉包",
+        "price": "TWD 1800／30包（同頁另看到1980）",
+        "pricePerServing": "TWD 60（每日1包）",
+        "url": "https://24h.pchome.com.tw/prod/DBAV0N-A900K3CPW",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "迷你錠",
+    "packSize": "180錠，50.4克，每錠280毫克",
+    "servings": "30份（包裝把6錠當一份）",
+    "flavours": [],
+    "variants": ["單盒180錠", "PChome另有180錠×4"],
+    "packagingNotes": "盒裝錠劑。商品頁強調顆粒小。開封後盡速食用，避免受潮。大樹寫保存於25°C以下。",
+    "userExperience": "待確認。這次沒有讀到買家描述好不好吞。商品頁自己寫迷你錠、好吞不費勁。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "葡萄糖胺只有每份10毫克。若要做同類錠，應把葡萄糖胺毫克放到主標，或乾脆不要把葡萄糖胺寫成賣點。",
+      "軟骨素400毫克是這款算得清的數字。同價帶可以用UC-II 40毫克的一天一粒來對照，並把每日3錠與6錠的花費同時標出來。",
+      "蝦蟹來源要放在第一眼。做不含甲殼的版本，才吃得到對蝦蟹過敏、又想補軟骨素的人。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMxNTI0L3Byb2R1Y3RzLzY2NDEzOTExLzE3NzMyMjQzMzdfMTM5OGQxNjBkZTRlOGZmNGM0OGUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f709d35d6d682f31",
+      "localPath": "",
+      "caption": "三友藥妝商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://photo.greattree.com.tw/Photo/194175/194175-00-02_s.jpg",
+      "localPath": "",
+      "caption": "大樹健康購物網商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "志瑞亞穩固關登台記者會",
+      "url": "https://twline365.com/2026/01/1089154/",
+      "publisher": "台灣線報",
+      "channel": "launch_news",
+      "accessed": "2026-12-13",
+      "whatItContributes": "寫2025-12-22在台北辦新品上市記者會，科懋代理，配方點名軟骨素、BCAA、MSM、葡萄糖胺與維生素B1、B6。"
+    },
+    {
+      "title": "日本原裝軟骨素新品登台",
+      "url": "https://sunmedia.tw/news/Industry-information/%E9%8A%80%E9%AB%AE%E6%97%8F%E8%A1%8C%E5%8B%95%E4%BF%9D%E9%A4%8A%E9%9C%80%E6%B1%82%E5%8D%87%E6%BA%AB%E3%80%80%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9D%E8%BB%9F%E9%AA%A8%E7%B4%A0%E6%96%B0%E5%93%81%E7%99%BB%E5%8F%B0%E5%BC%95%E9%97%9C%E6%B3%A8-1768615651249",
+      "publisher": "商傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-01-17寫近日引進、即日起官方商城可看。沒有寫另一個首賣日，與12月22日的記者會不衝突。"
+    },
+    {
+      "title": "三友志瑞亞穩固關180粒",
+      "url": "https://www.tomods.com.tw/products/78562",
+      "publisher": "三友藥妝",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "標價1680元、日本製造、進口商科懋、添加物名稱。這次庫存不足。"
+    },
+    {
+      "title": "大樹穩固關180錠",
+      "url": "https://shop.greattree.com.tw/product?SaleID=2601060002",
+      "publisher": "大樹健康購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026年12月特賣1499元、標價1680元，並寫硫酸軟骨素400毫克與蝦蟹警語。"
+    },
+    {
+      "title": "PChome 穩固關180錠四盒",
+      "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD",
+      "publisher": "PChome 24h",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "每6錠的毫克、一盒30份、每日3到6錠。四盒6720元。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-13",
+    "notes": "從2026年1月的兩則新聞看到日本軟骨素登台，記者會日是2025-12-22。1月17日那則只寫即日起官網上架，沒有改寫另一個首日。成分毫克改讀 PChome，標價用三友1680元，12月特賣用大樹1499元。日本公司1955年就有軟骨素產品，這次收的是台灣這次上市的180錠規格。頁面寫獨家升級配方，沒有查到台灣先前賣過同一品名，所以不標成改版。大樹商品編號看起來像日期，這次沒有把它當成上市日。IG、蝦皮、momo、露天這次沒有打開可核對的首發貼文。"
+  }
+}

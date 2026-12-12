@@ -1,0 +1,266 @@
+{
+  "id": "foreceed-cica-awake",
+  "example": false,
+  "names": {
+    "productZh": "超覺醒日間快充專利CICA",
+    "productEn": "Super-Awake Focus Boost Formula with CICA",
+    "brand": "超前專科 Foreceed",
+    "formFactor": "powder",
+    "variant": "30包"
+  },
+  "vendor": {
+    "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+    "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+    "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-05-13",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/products/128180",
+      "https://www.cosme.net.tw/beautynews/30503"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "超前專科2026年5月13日的首波就有這包日間粉，12月 @cosme 人氣64、仍標1580元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/128180",
+        "signal": "@cosme 上市日期2026.05.13，價格1580元，人氣64，升火1，心得0，買過0。",
+        "observedDate": "2026-12-13"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.cosme.net.tw/beautynews/30503",
+        "signal": "2026-05-17上市稿把超覺醒放進13日首波，並寫麝香葡萄薄荷風味與 B 群 DRIs 100%。",
+        "observedDate": "2026-12-13"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "超前專科官網",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/",
+        "price": 1538,
+        "currency": "TWD",
+        "packSize": "30包。這一讀是1538；@cosme 與活動頁標1580"
+      },
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/128180",
+        "price": 1580,
+        "currency": "TWD",
+        "packSize": "30入"
+      }
+    ]
+  },
+  "price": {
+    "price": 1580,
+    "currency": "TWD",
+    "packSize": "30包",
+    "servings": 30,
+    "pricePerServing": 52.67,
+    "priceNote": "代表標價用 @cosme 的1580元。官網商品頁這次讀到1538元，活動頁標1580元。每日1包、30包，1580/30=52.666…，記入52.67。加強一天2包時，一盒是15天。"
+  },
+  "formula": {
+    "fullIngredientList": "打開的頁面沒有完整輔料表，也沒有各原料毫克。@cosme 與上市稿點名的原料是 BRANCARE 日本雷公根萃取、綜合 B 群、AstaPure 以色列蝦紅素、磷脂醯絲胺酸。上市稿另寫濱海松樹皮萃取與聖羅勒萃取，並寫綜合 B 群為 DRIs 100%（文內說依31到50歲參考攝取量）。風味是麝香葡萄薄荷。各項毫克待確認。",
+    "keyIngredients": [
+      {
+        "name": "雷公根萃取",
+        "brandedIngredient": "BRANCARE",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "綜合B群",
+        "brandedIngredient": "",
+        "amountPerServing": "上市稿寫 DRIs 100%。各別維生素毫克待確認"
+      },
+      {
+        "name": "蝦紅素",
+        "brandedIngredient": "AstaPure",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "磷脂醯絲胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "濱海松樹皮萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "聖羅勒萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "官網寫感到疲倦、沒精神時使用。每日1包，直接吃或配冷溫開水。狀況特別不好可一天2包。建議週期6週。全素。",
+    "allergensOrWarnings": "官網寫本產品含有大豆及其製品。特殊體質的其他警語這次沒有看到完整表。"
+  },
+  "positioning": {
+    "targetAudience": "35歲以上、午後容易斷線、想用粉包而不是咖啡因的人。官方寫高壓女性。",
+    "mainSellingPoints": [
+      "2026年5月13日首波的日間粉",
+      "雷公根、B群、蝦紅素、磷脂醯絲胺酸",
+      "麝香葡萄薄荷，一天一包1580元"
+    ],
+    "marketingAngle": "把下午的專注補成一口涼的粉，而不是再喝一杯咖啡。"
+  },
+  "marketInsight": {
+    "analysis": "@cosme 與5月17日的上市稿都把超覺醒放在2026年5月13日，12月人氣64、標價仍是1580元。一天一包約52.67元，和同品牌夜間的超速沉1380元、30錠比，日間粉更貴，功能也不同。差異是粉包口味寫成麝香葡萄薄荷，並把雷公根、蝦紅素和磷脂醯絲胺酸放在一起，B群只寫到 DRIs 100%，其他毫克沒有。機會是上班族一天一包、全素，但含大豆。風險是上市稿把判斷力、零延遲寫得很滿，不能寫成治療疲勞；毫克沒公開時，也很難跟單方蝦紅素或 B 群錠比含量。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "@cosme 寫維持判斷力、撥開沉重、維持穩定輸出。這是商品說明的句子。",
+      "上市稿寫 B 群 DRIs 100%，並把蝦紅素寫成任務轉換更順。",
+      "官網問答寫一天1包，狀況不好可2包。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "「判斷力」「零延遲」「覺醒快充」若被說成治療疲勞、改善認知或取代睡眠，就超出食品可以說的範圍。B群可以寫補充，不能寫成治療疾病。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "BRANCARE 與 AstaPure 是原料商標。這次沒有查產品專利號碼。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/128180",
+        "rating": "待確認",
+        "ratingCount": "心得0則。人氣64、升火1、買過0。"
+      }
+    ],
+    "commonPraise": ["待確認。@cosme 沒有心得。"],
+    "commonComplaints": ["待確認。@cosme 沒有心得。"],
+    "observedDate": "2026-12-13"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "超前專科官網",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/"
+    },
+    "discussionVolume": {
+      "summary": "@cosme 人氣64、升火1、心得0。沒有另計貼文則數。",
+      "source": "https://www.cosme.net.tw/products/128180"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-13"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "上市稿寫5月13日到5月31日的上市優惠。",
+      "2026-12-13官網商品頁讀到1538元，@cosme 標1580元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "上市稿把這款寫成麝香葡萄薄荷、入口提神的日間粉。",
+        "url": "https://www.cosme.net.tw/beautynews/30503"
+      }
+    ],
+    "keyMessaging": "午後不要只靠咖啡，一天一包日間粉。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "超覺醒日間快充專利CICA",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "BRANCARE 雷公根、綜合B群（上市稿寫 DRIs 100%）、AstaPure 蝦紅素、磷脂醯絲胺酸、濱海松樹皮、聖羅勒。除 B 群比例外，毫克待確認。",
+        "formFactor": "粉包",
+        "price": "TWD 1580／30包",
+        "pricePerServing": "TWD 52.67",
+        "url": "https://www.cosme.net.tw/products/128180",
+        "isThisProduct": true
+      },
+      {
+        "name": "超速沉夜間釋壓高濃度GABA",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "上市稿寫 PharmaGABA、ETAS 蘆筍萃取、番紅花、複合甘胺酸鎂、蛋殼鈣、芝麻萃取、香蜂草。毫克待確認。30錠，活動頁1380元。每天幾錠這次沒讀到。",
+        "formFactor": "錠",
+        "price": "TWD 1380／30錠",
+        "pricePerServing": "待確認",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/activities4/event-2611AB/",
+        "isThisProduct": false
+      },
+      {
+        "name": "超控力緊泌莓果南瓜籽",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "Flowens 蔓越莓、GO-LESS 南瓜籽、柿子植萃。毫克待確認。同天首波的另一條配方，不是日間專注。",
+        "formFactor": "粉包",
+        "price": "TWD 1580／30包",
+        "pricePerServing": "TWD 52.67",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPUMP30X01/",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉包",
+    "packSize": "30包",
+    "servings": "30份（每日1包）",
+    "flavours": ["上市稿寫麝香葡萄薄荷。"],
+    "variants": ["30包"],
+    "packagingNotes": "獨立包，可直接吃或配冷溫開水。商品頁寫不可國外配送這次沒有在超覺醒頁重讀，超控力頁有寫。",
+    "userExperience": "待確認。@cosme 沒有心得。涼感與薄荷是上市稿的說法。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "B群以外的毫克都沒寫。做日間粉時，蝦紅素與磷脂醯絲胺酸的毫克要比 DRIs 100% 更早出現。",
+      "1580元對上同品牌夜間錠1380元。若要做差異，口味與大豆過敏原要放在第一眼，而不是只寫快充。",
+      "不要把判斷力、零延遲寫成療效。可以留在午後粉包、全素、一天一包這三個看得到的點。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128180/1/128180_20260716072853lPJzDziVem.jpg",
+      "localPath": "",
+      "caption": "@cosme 商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "@cosme 超覺醒",
+      "url": "https://www.cosme.net.tw/products/128180",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-13",
+      "whatItContributes": "上市日期2026.05.13、價格1580元、英文品名、人氣64、心得0。"
+    },
+    {
+      "title": "超前專科跨界上市",
+      "url": "https://www.cosme.net.tw/beautynews/30503",
+      "publisher": "@cosme",
+      "channel": "brand_pr",
+      "accessed": "2026-12-13",
+      "whatItContributes": "2026-05-17寫13日首波含超覺醒，並寫 B 群 DRIs 100%、麝香葡萄薄荷，以及松樹皮與聖羅勒。"
+    },
+    {
+      "title": "官網超覺醒30包",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCICA30X01/",
+      "publisher": "超前專科",
+      "channel": "brand_site",
+      "accessed": "2026-12-13",
+      "whatItContributes": "每日1包、可加強到2包、全素、含大豆、商品頁價格1538元。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-13",
+    "notes": "先從 @cosme 商品頁的上市日期欄看到2026.05.13，再用5月17日的品牌稿確認它在當天首波名單裡。和超控力是同一天的不同配方。毫克除了 B 群的 DRIs 比例以外都沒有。IG、蝦皮、momo 這次沒有對到首發貼文。"
+  }
+}
