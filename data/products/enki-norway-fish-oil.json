@@ -1,0 +1,269 @@
+{
+  "id": "enki-norway-fish-oil",
+  "example": false,
+  "names": {
+    "productZh": "初抗抗挪威頂級魚油",
+    "productEn": "無完整英文品名。商品頁標題用 Omega-3，沒有另列一句英文品名。",
+    "brand": "恩基生醫",
+    "formFactor": "capsule",
+    "variant": "60粒"
+  },
+  "vendor": {
+    "brandOwner": "恩基生醫股份有限公司",
+    "manufacturer": "未知。頁面把製造廠商或國內負責廠商寫成恩基生醫股份有限公司，地址是桃園市桃園區復興路186號20樓，沒有另寫充填廠。",
+    "taiwanImporterOrDistributor": "恩基生醫股份有限公司。食品業者登錄字號 H-193783366-00000-0。"
+  },
+  "launch": {
+    "launchDate": "2026-09",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://newsday.tw/news/596837",
+      "https://www.enkibio.com/blog/posts/%E5%A4%96%E9%A3%9F%E6%97%8F%E7%9B%8A%E7%94%9F%E8%8F%8C%E6%8E%A8%E8%96%A6%EF%BC%81%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E5%88%9D%E6%8A%97%E6%8A%97%E7%B3%BB%E5%88%97%E9%87%8D%E7%A3%85%E4%B8%8A%E5%B8%82%EF%BC%8C%E5%A5%BD%E5%90%B8%E6%94%B6%E5%B0%88%E5%88%A9next-igy%E8%9B%8B%E9%BB%83%E7%B2%89"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "初抗抗2026年9月的四款裡，魚油這支現在官網1080元、momo折後972元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://newsday.tw/news/596837",
+        "signal": "好視新聞2026-10-20把淨好游魚油列為9月系列四款之一，並寫85%挪威魚油。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15728617",
+        "signal": "momo單盒促銷價1080元、限時折後972元。頁面寫最快12月14日到貨，沒有寫評價分數。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.enkibio.com/products/omega3",
+        "signal": "官網劃線1100元、售價1080元。標題寫93% Omega-3、EPA+DHA 800毫克、rTG。成分欄仍只有魚油與混合濃縮生育醇。",
+        "observedDate": "2026-12-14"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "恩基生醫官網",
+        "url": "https://www.enkibio.com/products/omega3",
+        "price": 1080,
+        "currency": "TWD",
+        "packSize": "60粒"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15728617",
+        "price": 972,
+        "currency": "TWD",
+        "packSize": "60粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1080,
+    "currency": "TWD",
+    "packSize": "60粒",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表標價用官網1080元，劃線1100元。momo促銷價1080元、限時折後972元。官網另有一頁首購券寫970元，這次沒有核對券的條件。食用方式寫每日2次、每次1到2粒，一日是2到4粒，份數沒有定死，所以每份價格留空。若照標題的飯後2顆、60粒當30日，1080/30=36，這只是一種算法，沒有寫進每份價格。"
+  },
+  "formula": {
+    "fullIngredientList": "官網商品頁：主要成分魚油、混合濃縮生育醇(抗氧化劑)。膠囊成分明膠、甘油、純水。內容量60粒。注意事項寫本產品含有大豆、魚類及其製品。原產地台灣。標題另寫93% Omega-3、rTG、EPA+DHA 800毫克、黃金3:2。成分欄沒有把EPA與DHA拆開。2026-10-20新聞寫85%高濃度挪威魚油，沒有寫800毫克。85%與93%沒有對上。保存期限頁面寫2年。",
+    "keyIngredients": [
+      {
+        "name": "魚油",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。標題寫EPA+DHA 800毫克，沒有寫是每粒、每2粒或每日。EPA與DHA各自毫克待確認。"
+      },
+      {
+        "name": "混合濃縮生育醇",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日2次，每次1到2粒，搭配冷溫開水。標題另寫飯後2顆。一日上限沒有另寫，按每次最多2粒、每日2次，是4粒。",
+    "allergensOrWarnings": "含有大豆、魚類及其製品。膠囊含明膠，不是全素。"
+  },
+  "positioning": {
+    "targetAudience": "想補魚油、在意腥味與顆粒大小的上班族。新聞把這支放在初抗抗系列的油脂款，不是益生菌那包。",
+    "mainSellingPoints": [
+      "標題寫rTG、93% Omega-3",
+      "標題寫EPA+DHA 800毫克、3:2",
+      "小顆、無臭無味是頁面上的說法"
+    ],
+    "marketingAngle": "用高濃度與不腥來賣每日魚油，而不是再做一個益生菌。"
+  },
+  "marketInsight": {
+    "analysis": "好視新聞2026年10月20日與品牌轉載都把魚油寫進2026年9月的四款新品，沒有寫到9月裡的哪一天。官網現在賣1080元、60粒，momo折到972元，和黑松黑種草魚油60顆1380元比，標價低一截，但EPA、DHA沒有拆開。標題的93%和10月新聞的85%對不上，800毫克也沒有寫是一份還是一日。機會是價格比藥局魚油好進，風險是濃度兩種說法並存，而且一日粒數是區間，每份成本算不準。成品原產地寫台灣，原料被說成挪威，頁面沒有寫充填廠。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網標題寫高吸收、rTG、無臭無味、新鮮無腥。",
+      "2026-10-20新聞寫高品質純淨油脂，並寫促進新陳代謝、調節生理機能。"
+    ],
+    "certifications": ["頁面標題寫IFOS五星、A.A.三星。這次沒有打開證書。"],
+    "claimRiskNote": "新聞裡的促進新陳代謝、調節生理機能像功效句。高吸收是品牌說法，不是這次測到的結果。85%與93%並存，不要只留一個。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15728617",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "恩基生醫官網",
+        "url": "https://www.enkibio.com/products/omega3",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認。這次打開的頁面沒有評價內文。"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-14"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15728617"
+    },
+    "discussionVolume": {
+      "summary": "待確認",
+      "source": "待確認"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-14"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網1080元，劃線1100元。",
+      "momo限時折後972元。",
+      "官網另有一頁寫首購券970元，條件這次沒有核完。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網標題把93%、rTG、800毫克與無腥放在同一屏。",
+        "url": "https://www.enkibio.com/products/omega3"
+      }
+    ],
+    "keyMessaging": "93% Omega-3、rTG、EPA+DHA 800毫克、無腥。新聞則寫85%。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "初抗抗挪威頂級魚油",
+        "brand": "恩基生醫",
+        "keyIngredients": "成分欄：魚油、混合濃縮生育醇。標題寫EPA+DHA 800毫克，各自毫克待確認。新聞另寫85%。",
+        "formFactor": "軟膠囊",
+        "price": "官網TWD 1080／60粒，劃線1100。momo折後972。",
+        "pricePerServing": "待確認。一日2到4粒。",
+        "url": "https://www.enkibio.com/products/omega3",
+        "isThisProduct": true
+      },
+      {
+        "name": "黑松黑種草魚油軟膠囊",
+        "brand": "黑松生技H+",
+        "keyIngredients": "同倉庫2026-12-11讀到的商品頁：每2顆Omega-3 1020毫克、EPA 576毫克、DHA 384毫克、維生素E 13毫克。黑種草油毫克待確認。",
+        "formFactor": "軟膠囊",
+        "price": "TWD 1380／60顆",
+        "pricePerServing": "TWD 46（該頁以每日2顆計）",
+        "url": "https://health.heysong.com.tw/products/54829509",
+        "isThisProduct": false
+      },
+      {
+        "name": "80%高濃度DHA藻油",
+        "brand": "倍鮮",
+        "keyIngredients": "同倉庫2026-12-11讀到的躍獅頁：藻油（DHA 80%藻油、混合生育醇），500毫克／粒（含軟膠囊200毫克）。每粒DHA毫克沒有另寫。",
+        "formFactor": "軟膠囊",
+        "price": "躍獅TWD 1680／60粒",
+        "pricePerServing": "待確認。該頁寫每日1到2粒。",
+        "url": "https://www.yesnet.com.tw/products/doubled%E5%80%8D%E9%AE%AE-80dha%E9%AB%98%E6%BF%83%E5%BA%A6%E8%97%BB%E6%B2%B9-60%E7%B2%92%E7%9B%92",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "軟膠囊",
+    "packSize": "60粒",
+    "servings": "待確認。一日2到4粒，不能收成單一數字。",
+    "flavours": [],
+    "variants": ["60粒"],
+    "packagingNotes": "軟膠囊。頁面寫小顆。瓶或盒的材質這次沒有另寫。",
+    "userExperience": "待確認。頁面寫無臭無味，這是品牌說法。這次沒有看到買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把EPA與DHA的毫克寫成每粒與每日，並註明是1粒還是2粒。現在800毫克對不到食用方式。",
+      "85%與93%要留同一份規格。兩種濃度並存時，不要只挑高的那個。",
+      "一日粒數若是2到4粒，每份價格會差一倍。標示改成每日固定粒數，才比得過黑松的每日2顆46元。",
+      "原料寫挪威、成品原產地寫台灣。充填廠沒有名稱，標示要補。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.shoplineapp.com/media/image_clips/6ad1c0b077657d72065fb5d1/original.jpg?1792131248=&owner_id=697331f70a8bee0052ba05ef",
+      "localPath": "",
+      "caption": "官網商品主圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://i1.momoshop.com.tw/1796740706/goodsimg/0015/728/617/15728617_R_m.webp",
+      "localPath": "",
+      "caption": "momo商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好視新聞 初抗抗系列",
+      "url": "https://newsday.tw/news/596837",
+      "publisher": "好視新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-10-20寫2026年9月推出四款，其中包含淨好游魚油，並寫85%挪威魚油。"
+    },
+    {
+      "title": "恩基官網轉載同一則系列稿",
+      "url": "https://www.enkibio.com/blog/posts/%E5%A4%96%E9%A3%9F%E6%97%8F%E7%9B%8A%E7%94%9F%E8%8F%8C%E6%8E%A8%E8%96%A6%EF%BC%81%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E5%88%9D%E6%8A%97%E6%8A%97%E7%B3%BB%E5%88%97%E9%87%8D%E7%A3%85%E4%B8%8A%E5%B8%82%EF%BC%8C%E5%A5%BD%E5%90%B8%E6%94%B6%E5%B0%88%E5%88%A9next-igy%E8%9B%8B%E9%BB%83%E7%B2%89",
+      "publisher": "恩基生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-10-30的品牌頁寫轉載自好視新聞，同樣把魚油放在2026年9月的四款裡。"
+    },
+    {
+      "title": "初抗抗挪威頂級魚油商品頁",
+      "url": "https://www.enkibio.com/products/omega3",
+      "publisher": "恩基生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "成分、膠囊成分、60粒、食用方式、1080元、大豆與魚的警語、標題上的93%與800毫克。"
+    },
+    {
+      "title": "momo 初抗抗挪威頂級魚油",
+      "url": "https://www.momoshop.com.tw/product/15728617",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-14",
+      "whatItContributes": "折後972元、促銷價1080元。沒有讀到評價分數。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-14",
+    "notes": "從momo在賣的60粒魚油追到官網成分，再用2026-10-20好視新聞與品牌10月30日轉載，對到2026年9月系列。兩則上市稿是同一篇的轉載，月份一致，沒有寫到單日。濃度85%與頁面標題93%衝突，毫克不採新聞的數字。同系列的益生菌、GABA與葉黃素已經在較早的日報，這支配方不同，單獨列。沒有把個人姓名寫進來。"
+  }
+}
