@@ -1,0 +1,258 @@
+{
+  "id": "tiandi-lotus-jobstears-water",
+  "example": false,
+  "names": {
+    "productZh": "漢方水荷葉薏仁",
+    "productEn": "Herbal Water Lotus Leaf & Job's Tears",
+    "brand": "天地合補",
+    "formFactor": "drink",
+    "variant": "450毫升×24入"
+  },
+  "vendor": {
+    "brandOwner": "佳格食品股份有限公司",
+    "manufacturer": "佳格食品股份有限公司。好市多頁把製造/進口商寫成這家，地址是桃園市大園區和平西路一段369號。",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司。好市多頁食品業登錄字號 A-122102473-00000-9。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-08-03",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.sfworldwide.com/news-products-page452",
+      "https://howlife.cna.com.tw/life/20260804s003.aspx"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "佳格2026年8月把無糖漢方水放進好市多，12月14日這箱仍掛在保健通路，但已經缺貨。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.sfworldwide.com/news-products-page452",
+        "signal": "佳格2026-08-03稿寫即日起好市多獨家，450毫升、建議售價一箱24入729元、每瓶約5.6大卡。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "signal": "好市多商品159833標789元、一瓶32.88元，頁面狀態是缺貨。成分欄與8月稿的植物素材對得上，但沒有寫陳皮。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.daybuy.tw/costco/261782/",
+        "signal": "今購百科2026-08-02已貼這箱，原價729元，和新聞稿建議售價相同。頁上記的更新時間是2026-11-02。",
+        "observedDate": "2026-12-14"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好市多",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "price": 789,
+        "currency": "TWD",
+        "packSize": "450毫升×24入"
+      }
+    ]
+  },
+  "price": {
+    "price": 789,
+    "currency": "TWD",
+    "packSize": "450毫升×24入",
+    "servings": 24,
+    "pricePerServing": 32.88,
+    "priceNote": "代表標價用2026-12-14好市多的789元。頁面同時寫一瓶32.88元，789/24=32.875，差在四捨五入。8月3日品牌稿的建議售價是729元。今購百科8月2日也寫729元，11月2日有更新過價格欄，這次沒有看到它改成789。好市多頁狀態是缺貨。一份用一瓶450毫升，沒有另寫每日瓶數。"
+  },
+  "formula": {
+    "fullIngredientList": "好市多商品頁成分：水、荷葉薏仁萃取液(水、荷葉、甘草、山楂、薏苡仁、麥芽)、L-抗壞血酸鈉(抗氧化劑)、小蘇打、羅漢果萃取物。素食標示全素。過敏原資訊寫本產品含有含麩質之穀物，並寫與含魚（來自膠原蛋白）、奶類的產品於同一工廠或產線生產。8月3日品牌稿與8月4日中央社稿都寫荷葉、薏仁、山楂、麥芽、羅漢果、甘草，並寫每瓶450毫升約5.6大卡、無糖、無咖啡因、無香料。品牌稿後段另寫山楂、陳皮與麥芽，好市多成分欄沒有陳皮。各萃取物的毫克沒有標。",
+    "keyIngredients": [
+      {
+        "name": "荷葉薏仁萃取液",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分欄有荷葉、薏苡仁、甘草、山楂、麥芽，沒有各自毫克。"
+      },
+      {
+        "name": "羅漢果萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "熱量",
+        "brandedIngredient": "",
+        "amountPerServing": "品牌稿寫每瓶約5.6大卡。好市多頁沒有完整營養標示表。"
+      }
+    ],
+    "suggestedUsage": "品牌稿寫可搭配餐食、工作補水或日常飲用。沒有寫每日瓶數上限。",
+    "allergensOrWarnings": "好市多頁寫含麩質穀物。同廠或同線另有含魚（膠原蛋白）與奶類的產品。陳皮沒有出現在成分欄。"
+  },
+  "positioning": {
+    "targetAudience": "想用無糖、無咖啡因的草本水取代含糖飲料，又習慣在好市多整箱買的人。",
+    "mainSellingPoints": [
+      "無糖、無咖啡因、無香料，每瓶約5.6大卡",
+      "荷葉、薏仁、山楂、麥芽、甘草、羅漢果，成分表短",
+      "450毫升即飲，好市多24入"
+    ],
+    "marketingAngle": "把漢方做成每天可喝的水，而不是熬煮補湯。"
+  },
+  "marketInsight": {
+    "analysis": "佳格2026年8月3日稿寫即日起於好市多獨家開賣，隔天中央社樂活情報沿用品牌稿，措辭是預計8月上旬。今購百科8月2日已貼出729元，和建議售價相同，沒有跨到別的月份。12月14日好市多標789元、一瓶32.88元，落在機能飲料的平價帶，比桂格油切百香檸檬飲的單瓶建議售價39元還低，但要整箱買。差異是配方只有幾種植物與羅漢果，沒有標出萃取毫克，稿子提到的陳皮也沒有進成分欄。機會是無糖低熱量好解釋，風險是稿裡的消水腫與消化句子容易踩宣稱，而且現在缺貨、看不到評價。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "好市多頁寫嚴選山楂、麥芽，幫助消化好順暢。",
+      "好市多頁寫嚴選荷葉、薏仁，幫助新陳代謝好清爽。",
+      "品牌稿寫荷葉與薏仁順便帶走水分囤積、輕鬆消水腫，山楂、陳皮與麥芽幫助飯後消化順暢。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "消水腫、帶走水分囤積，以及幫助消化、幫助新陳代謝，都像功效句。成分欄沒有陳皮，不能把稿子裡的陳皮當成配方。這次沒有改寫成別的說法。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "好市多",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認。這次打開的好市多頁沒有評價。"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-14"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+    },
+    "discussionVolume": {
+      "summary": "待確認。這次沒有統計貼文數或hashtag。",
+      "source": "待確認"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-14"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": ["8月稿的建議售價是一箱729元。12月14日好市多標789元，沒有看到另寫折扣，頁面是缺貨。"],
+    "adCreatives": [
+      {
+        "description": "品牌稿產品圖是450毫升塑膠瓶，標題是漢方底蘊、純粹喝水。",
+        "url": "https://www.sfworldwide.com/news-products-page452"
+      }
+    ],
+    "keyMessaging": "漢方底蘊，純粹喝水。無糖、無咖啡因、無香料。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "漢方水荷葉薏仁",
+        "brand": "天地合補",
+        "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。各萃取毫克待確認。每瓶約5.6大卡。",
+        "formFactor": "飲品",
+        "price": "TWD 789／24瓶（2026-12-14好市多）。8月建議售價729。",
+        "pricePerServing": "TWD 32.88",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "isThisProduct": true
+      },
+      {
+        "name": "油切百香檸檬飲",
+        "brand": "桂格",
+        "keyIngredients": "每瓶難消化性麥芽糊精Fibersol-2 5400毫克，另有綠茶兒茶素EGCG與苦瓜萃取，毫克待確認。",
+        "formFactor": "飲品",
+        "price": "建議售價單瓶TWD 39。2026-12-14全聯4入標價124、特價98。",
+        "pricePerServing": "TWD 39（以單瓶建議售價計）",
+        "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+        "isThisProduct": false
+      },
+      {
+        "name": "核桃杏仁薏仁飲",
+        "brand": "丹特 DAMTUH",
+        "keyIngredients": "每份18公克：熱量83.9大卡、蛋白質2.9公克、糖5.5公克、膳食纖維1.7公克。核桃、杏仁、薏仁沒有各自公克。",
+        "formFactor": "粉狀沖泡",
+        "price": "TWD 180／15入",
+        "pricePerServing": "TWD 12",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "飲品",
+    "packSize": "450毫升×24入",
+    "servings": "24",
+    "flavours": ["荷葉薏仁"],
+    "variants": ["450毫升×24入"],
+    "packagingNotes": "好市多整箱。外箱尺寸頁面寫長41.4公分、寬27.6公分、高19.7公分，重量12.2公斤。單瓶是塑膠瓶，品牌稿的圖是450毫升。",
+    "userExperience": "待確認。品牌稿寫清爽、不苦、尾韻回甘，這是品牌說法。這次沒有看到買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把荷葉、薏仁、山楂、麥芽的萃取毫克補上。現在只有植物名稱和約5.6大卡，沒辦法跟其他草本飲比劑量。",
+      "文案若要寫陳皮，成分欄要真的有。好市多成分欄沒有陳皮。",
+      "消水腫這句先拿掉，改成無糖、無咖啡因、每瓶熱量，比較不容易踩宣稱。",
+      "好市多缺貨時，單瓶或6入會比較好試。24入789元對第一次喝的人門檻高。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260803/PIC1-1.jpg",
+      "localPath": "",
+      "caption": "佳格2026-08-03新聞稿的產品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://imgcdn.cna.com.tw/www/subwebphotos/800/2026/20260804/33173750.jpg",
+      "localPath": "",
+      "caption": "中央社樂活情報2026-08-04採用的產品圖。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "天地合補推出全新漢方水荷葉薏仁",
+      "url": "https://www.sfworldwide.com/news-products-page452",
+      "publisher": "佳格食品集團",
+      "channel": "brand_pr",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-08-03即日起好市多獨家、450毫升、建議售價729元、約5.6大卡，以及植物素材與消水腫句子。"
+    },
+    {
+      "title": "天地合補推全新漢方水荷葉薏仁",
+      "url": "https://howlife.cna.com.tw/life/20260804s003.aspx",
+      "publisher": "中央社樂活情報",
+      "channel": "launch_news",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-08-04發稿，文末註明文與圖來自天地合補，寫預計8月上旬於好市多獨家。熱量與植物素材和品牌稿相同。"
+    },
+    {
+      "title": "好市多 天地合補漢方水荷葉薏仁 159833",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+      "publisher": "好市多",
+      "channel": "ecommerce",
+      "accessed": "2026-12-14",
+      "whatItContributes": "成分全文、過敏原、製造/進口商與大園地址、789元、缺貨、一瓶32.88元。"
+    },
+    {
+      "title": "今購百科好市多159833",
+      "url": "https://www.daybuy.tw/costco/261782/",
+      "publisher": "今購百科",
+      "channel": "ecommerce",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-08-02已貼出這箱，原價729元，用來對建議售價。不是品牌自己的上市稿。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-14",
+    "notes": "從佳格2026-08-03新聞稿看到即日起好市多獨家，再到中央社8月4日的品牌供稿，以及今購百科8月2日的729元。成分與現價以好市多頁為準。稿子有陳皮，成分欄沒有，沒有把陳皮補進配方。沒有看到更早的同名商品頁。"
+  }
+}

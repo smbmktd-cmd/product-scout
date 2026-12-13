@@ -1,0 +1,271 @@
+{
+  "id": "quaker-passion-lemon-fiber",
+  "example": false,
+  "names": {
+    "productZh": "油切百香檸檬飲",
+    "productEn": "無英文品名。全聯與佳格商城都用中文品名，沒有另列完整英文品名。",
+    "brand": "桂格",
+    "formFactor": "drink",
+    "variant": "450毫升"
+  },
+  "vendor": {
+    "brandOwner": "佳格食品股份有限公司",
+    "manufacturer": "全聯與佳格商城把國內負責廠商寫成佳格食品股份有限公司，地址台北市內湖區瑞光路610號10樓。萬家福頁另寫宏全國際股份有限公司，地址台中市梧棲區經三路11號。兩頁沒有對成同一座工廠。",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司。全聯與佳格商城都這樣寫。沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-06-25",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ettoday.net/news/20260625/3180261.htm",
+      "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "桂格2026年6月25日把這瓶百香檸檬機能飲寫進輕保養系列，12月全聯4入仍掛特價98元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+        "signal": "ETtoday 2026-06-25企劃稿寫全新百香檸檬風味即日起上市，每瓶Fibersol-2 5400毫克，單入建議售價39元、4入156元，全聯單入特價29元。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html",
+        "signal": "民生頭條同日19:12的稿也寫即日起上市、5400毫克膳食纖維、單入39元。量販4入特價寫98元，通路名單和ETtoday不完全相同。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+        "signal": "全聯全電商4入標價124元、特價98元。成分順序與佳格商城相同。",
+        "observedDate": "2026-12-14"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+        "price": 98,
+        "currency": "TWD",
+        "packSize": "450毫升×4瓶"
+      },
+      {
+        "platform": "佳格商城",
+        "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513",
+        "price": 699,
+        "currency": "TWD",
+        "packSize": "450毫升×24瓶"
+      },
+      {
+        "platform": "萬家福",
+        "url": "https://online.uni-prosperity.com.tw/zh/%E6%A1%82%E6%A0%BC/1003406000104.html",
+        "price": 99,
+        "currency": "TWD",
+        "packSize": "450毫升×4瓶"
+      }
+    ]
+  },
+  "price": {
+    "price": 39,
+    "currency": "TWD",
+    "packSize": "450毫升",
+    "servings": 1,
+    "pricePerServing": 39,
+    "priceNote": "代表標價用2026-06-25兩則稿的單入建議售價39元。4入建議售價156元，也是一瓶39元。2026-12-14全聯4入標價124元、特價98元，特價一瓶24.5元。佳格商城24瓶劃線936元、售價699元，頁面寫售完。萬家福4瓶促銷價99元、另一欄129元。一份用一瓶。熱量這次沒有讀到數字。"
+  },
+  "formula": {
+    "fullIngredientList": "全聯全電商與佳格商城的成分順序相同：水、蘋果濃縮汁、難消化性麥芽糊精、百香果濃縮汁、檸檬酸、香料、檸檬濃縮汁、維生素C(抗氧化劑)、蔗糖素(甜味劑)、綠茶萃取物(含兒茶素EGCG)、苦瓜萃取物(苦瓜萃取物、麥芽糊精)。全聯另把食品添加物寫成檸檬酸、香料、維生素C、蔗糖素。全聯與商品頁都寫日本專利膳食纖維Fibersol-2每瓶5400毫克。綠茶兒茶素與苦瓜萃取的毫克沒有標。原產地台灣。",
+    "keyIngredients": [
+      {
+        "name": "難消化性麥芽糊精",
+        "brandedIngredient": "Fibersol-2",
+        "amountPerServing": "5400毫克／瓶"
+      },
+      {
+        "name": "綠茶萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。只寫含兒茶素EGCG，沒有毫克。"
+      },
+      {
+        "name": "苦瓜萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。列在抗氧化劑，沒有毫克。"
+      }
+    ],
+    "suggestedUsage": "上市稿寫適合大餐後喝。商品頁沒有寫每日瓶數上限。",
+    "allergensOrWarnings": "未見另列過敏原。成分有蘋果、百香果、檸檬濃縮汁，以及綠茶與苦瓜萃取。"
+  },
+  "positioning": {
+    "targetAudience": "外食後想喝酸甜飲料、又在意糖與熱量的人。上市稿把這瓶放在提神、美顏之外的輕盈情境。",
+    "mainSellingPoints": [
+      "每瓶5400毫克Fibersol-2",
+      "百香果與檸檬風味，無加蔗糖",
+      "另有綠茶兒茶素與苦瓜萃取"
+    ],
+    "marketingAngle": "把大餐後的酸飲做成有膳食纖維劑量的機能飲料。"
+  },
+  "marketInsight": {
+    "analysis": "兩則2026年6月25日的稿都寫輕保養果味飲即日起上市，百香檸檬是其中新風味，並寫出5400毫克Fibersol-2。系列文案有全新改版，同稿的養蔘蜂蜜飲是拿去和舊的補氣養蔘比濃縮液，這瓶沒有對到更早的同名頁，所以單獨列。單瓶建議售價39元，現在全聯4入特價98元，一瓶落到20多元，是便利商店與量販的低價帶，不是藥局保健的百元膠囊。差異是纖維毫克寫得出來，兒茶素與苦瓜沒有毫克，而且稿子用油切當品名。機會是劑量與通路都清楚，風險是油切與促進代謝的句子，以及兩家通路對負責廠商寫得不一樣。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "全聯頁寫苦瓜萃取物和綠茶萃取物含兒茶素EGCG，促進代謝。",
+      "上市稿把品名與情境寫成油切、餐後解膩、轉換油膩感。",
+      "PChome民生頭條稿寫5400毫克膳食纖維能幫助促進腸道蠕動。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "油切、促進代謝、促進腸道蠕動都像功效句。纖維5400毫克是含量，不是功效結論。這次沒有改寫品牌用詞。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "佳格商城",
+        "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-14"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯全電商",
+      "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+    },
+    "discussionVolume": {
+      "summary": "待確認",
+      "source": "待確認"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-14"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "6月25日稿：全聯單入特價29元、2件49元；量販4入特價98元。",
+      "2026-12-14全聯4入標價124元、特價98元。佳格商城24瓶699元，頁面寫售完。"
+    ],
+    "adCreatives": [
+      {
+        "description": "ETtoday企劃稿用系列三款果汁風味當主視覺，百香檸檬被放在大餐後的那一款。",
+        "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+      }
+    ],
+    "keyMessaging": "無加蔗糖、低卡，每瓶5400毫克膳食纖維，百香檸檬當餐後酸飲。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "油切百香檸檬飲",
+        "brand": "桂格",
+        "keyIngredients": "每瓶Fibersol-2 5400毫克。綠茶EGCG與苦瓜萃取毫克待確認。",
+        "formFactor": "飲品",
+        "price": "單瓶建議售價TWD 39。全聯4入特價98。",
+        "pricePerServing": "TWD 39",
+        "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+        "isThisProduct": true
+      },
+      {
+        "name": "漢方水荷葉薏仁",
+        "brand": "天地合補",
+        "keyIngredients": "荷葉、薏仁、山楂、麥芽、甘草、羅漢果。萃取毫克待確認。每瓶約5.6大卡。",
+        "formFactor": "飲品",
+        "price": "TWD 789／24瓶",
+        "pricePerServing": "TWD 32.88",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "isThisProduct": false
+      },
+      {
+        "name": "桂格飲料系分離乳清蛋白",
+        "brand": "桂格",
+        "keyIngredients": "同倉庫2026-05-07那筆。這瓶是另一個配方，不是百香檸檬。",
+        "formFactor": "飲品",
+        "price": "TWD 249／5包",
+        "pricePerServing": "待確認。同倉庫那筆的換算這次不重開頁。",
+        "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "飲品",
+    "packSize": "450毫升",
+    "servings": "1",
+    "flavours": ["百香檸檬"],
+    "variants": ["單瓶", "4入", "24入"],
+    "packagingNotes": "寶特瓶。全聯賣4入，佳格商城賣24瓶。保存期限佳格商城寫270天。",
+    "userExperience": "待確認。上市稿寫酸香、像手搖飲，這是品牌說法。這次沒有看到買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把兒茶素與苦瓜萃取的毫克寫出來。現在只有纖維5400毫克能比。",
+      "品名裡的油切改成膳食纖維與無加蔗糖，減少功效句。",
+      "單瓶39元的建議售價和全聯4入特價98元差很多。若做同類，要先決定走便利店單瓶還是量販多入。",
+      "國內負責廠商兩頁不一致。開發時把充填廠與負責廠商分開寫。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "桂格輕保養果味飲新登場",
+      "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+      "publisher": "ETtoday",
+      "channel": "launch_news",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-06-25即日起上市、5400毫克Fibersol-2、單入39元、4入156元，以及全聯嚐鮮價。"
+    },
+    {
+      "title": "桂格輕保養果味飲新登場",
+      "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html",
+      "publisher": "民生頭條",
+      "channel": "launch_news",
+      "accessed": "2026-12-14",
+      "whatItContributes": "同日另一則稿，上市日、纖維毫克與單入39元一致。量販通路寫法與ETtoday略有不同。"
+    },
+    {
+      "title": "全聯 油切百香檸檬飲4瓶",
+      "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-14",
+      "whatItContributes": "成分全文、5400毫克、標價124元與特價98元、佳格為國內負責廠商。"
+    },
+    {
+      "title": "佳格商城 油切百香檸檬飲24瓶",
+      "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513",
+      "publisher": "佳格商城",
+      "channel": "brand_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "成分與全聯相同，24瓶936元與699元，保存期限270天，頁面寫售完。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-14",
+    "notes": "從2026-06-25的ETtoday企劃稿看到即日起上市，再用同日民生頭條對日期與5400毫克。成分與現價改看全聯和佳格商城。系列稿寫全新改版，養蔘那款明確在跟舊品比，這瓶是稿子稱為全新風味、而且成分頁對得到的那一款，沒有查到更早的同名商品。萬家福把負責廠商寫成另一家，沒有併成同一座工廠。同系列的元氣養蔘蜂蜜飲與美顏膠原莓果飲這次沒有各立一筆，因為沒有讀到同樣完整的成分順序。"
+  }
+}

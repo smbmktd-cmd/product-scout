@@ -2,6 +2,1403 @@
   "days": [
     {
       "channelsCovered": [
+        "brand_pr",
+        "news",
+        "ecommerce",
+        "influencer"
+      ],
+      "date": "2026-12-14",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-14往回3年內，也都在近12個月。管道是品牌新聞稿、新聞、電商、網紅。天地合補漢方水是2026-08-03佳格稿的即日起，中央社8月4日仍寫預計8月上旬，今購百科8月2日已有729元，沒有跨月。桂格油切百香檸檬飲是2026-06-25兩則稿的即日起，成分頁對得到5400毫克纖維；同系列養蔘款明確在跟舊品比，這次不收。恩基魚油是2026年9月系列四款裡還沒進日報的那支，10月20日與品牌轉載是同一則稿，濃度85%與官網標題93%沒有對上，毫克留待確認。超燃力是2026-11-06，11月10日仍寫餐前兩顆，官網這次已經寫每日2顆、1980元，毫克仍沒有。翰方孅燃凍是2026-10-05與10-06的上市文，媽咪拜10月30日寫吃法，完整成分表沒有公開。未列入：天麗速活氧仍只有預購與到貨公告，沒有成分與價格。新鎂多12月11日登台稿和前一日一樣，藥局頁與上市日沒有對成同一天。統一健康3D紅麴是2019年就有的長銷品。百醫膠原粉漿蛋餅4月21日已有上市語氣，10月15日又寫正式發表，日期衝突。豐傑712D是2022年起的系列，2026無過敏原升級沒有和第二個獨立日期對成同一天。港香蘭變大人、幼康純好益生菌、威納力香瓜、LAC穩雪壓只有一則或沒有單日。DR.WU亮妍雙膠原有2025-09-17記者會，另一則@cosme寫2026-05-26，而且超出偏好的12個月。Nxely 10月5日只有品牌稿，沒有點名哪一支、也沒有第二個商品頁日期。茉迎茁比樂兩則8月11日稿像同一則，沒有完整成分與官網標價。正官庄、CSD、米森沿用前幾日，換包裝或不是新品。前幾日已收的25筆沒有再收。IG、FB、X、Threads、抖音、露天這次沒有找到可核對的上市貼文。趨勢訊號用品牌稿、新聞、好市多、全聯、momo、官網與媽咪拜。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "消水腫、帶走水分囤積，以及幫助消化、幫助新陳代謝，都像功效句。成分欄沒有陳皮，不能把稿子裡的陳皮當成配方。這次沒有改寫成別的說法。",
+            "claimedBenefits": [
+              "好市多頁寫嚴選山楂、麥芽，幫助消化好順暢。",
+              "好市多頁寫嚴選荷葉、薏仁，幫助新陳代謝好清爽。",
+              "品牌稿寫荷葉與薏仁順便帶走水分囤積、輕鬆消水腫，山楂、陳皮與麥芽幫助飯後消化順暢。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "天地合補",
+                "formFactor": "飲品",
+                "isThisProduct": true,
+                "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。各萃取毫克待確認。每瓶約5.6大卡。",
+                "name": "漢方水荷葉薏仁",
+                "price": "TWD 789／24瓶（2026-12-14好市多）。8月建議售價729。",
+                "pricePerServing": "TWD 32.88",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "每瓶難消化性麥芽糊精Fibersol-2 5400毫克，另有綠茶兒茶素EGCG與苦瓜萃取，毫克待確認。",
+                "name": "油切百香檸檬飲",
+                "price": "建議售價單瓶TWD 39。2026-12-14全聯4入標價124、特價98。",
+                "pricePerServing": "TWD 39（以單瓶建議售價計）",
+                "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+              },
+              {
+                "brand": "丹特 DAMTUH",
+                "formFactor": "粉狀沖泡",
+                "isThisProduct": false,
+                "keyIngredients": "每份18公克：熱量83.9大卡、蛋白質2.9公克、糖5.5公克、膳食纖維1.7公克。核桃、杏仁、薏仁沒有各自公克。",
+                "name": "核桃杏仁薏仁飲",
+                "price": "TWD 180／15入",
+                "pricePerServing": "TWD 12",
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把荷葉、薏仁、山楂、麥芽的萃取毫克補上。現在只有植物名稱和約5.6大卡，沒辦法跟其他草本飲比劑量。",
+              "文案若要寫陳皮，成分欄要真的有。好市多成分欄沒有陳皮。",
+              "消水腫這句先拿掉，改成無糖、無咖啡因、每瓶熱量，比較不容易踩宣稱。",
+              "好市多缺貨時，單瓶或6入會比較好試。24入789元對第一次喝的人門檻高。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從佳格2026-08-03新聞稿看到即日起好市多獨家，再到中央社8月4日的品牌供稿，以及今購百科8月2日的729元。成分與現價以好市多頁為準。稿子有陳皮，成分欄沒有，沒有把陳皮補進配方。沒有看到更早的同名商品頁。",
+            "scoutDate": "2026-12-14"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "好市多頁寫含麩質穀物。同廠或同線另有含魚（膠原蛋白）與奶類的產品。陳皮沒有出現在成分欄。",
+            "fullIngredientList": "好市多商品頁成分：水、荷葉薏仁萃取液(水、荷葉、甘草、山楂、薏苡仁、麥芽)、L-抗壞血酸鈉(抗氧化劑)、小蘇打、羅漢果萃取物。素食標示全素。過敏原資訊寫本產品含有含麩質之穀物，並寫與含魚（來自膠原蛋白）、奶類的產品於同一工廠或產線生產。8月3日品牌稿與8月4日中央社稿都寫荷葉、薏仁、山楂、麥芽、羅漢果、甘草，並寫每瓶450毫升約5.6大卡、無糖、無咖啡因、無香料。品牌稿後段另寫山楂、陳皮與麥芽，好市多成分欄沒有陳皮。各萃取物的毫克沒有標。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。成分欄有荷葉、薏苡仁、甘草、山楂、麥芽，沒有各自毫克。",
+                "brandedIngredient": "",
+                "name": "荷葉薏仁萃取液"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "羅漢果萃取物"
+              },
+              {
+                "amountPerServing": "品牌稿寫每瓶約5.6大卡。好市多頁沒有完整營養標示表。",
+                "brandedIngredient": "",
+                "name": "熱量"
+              }
+            ],
+            "suggestedUsage": "品牌稿寫可搭配餐食、工作補水或日常飲用。沒有寫每日瓶數上限。"
+          },
+          "id": "tiandi-lotus-jobstears-water",
+          "images": [
+            {
+              "caption": "佳格2026-08-03新聞稿的產品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260803/PIC1-1.jpg"
+            },
+            {
+              "caption": "中央社樂活情報2026-08-04採用的產品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://imgcdn.cna.com.tw/www/subwebphotos/800/2026/20260804/33173750.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-08-03",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.sfworldwide.com/news-products-page452",
+              "https://howlife.cna.com.tw/life/20260804s003.aspx"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "450毫升×24入",
+                "platform": "好市多",
+                "price": 789,
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "佳格2026年8月3日稿寫即日起於好市多獨家開賣，隔天中央社樂活情報沿用品牌稿，措辭是預計8月上旬。今購百科8月2日已貼出729元，和建議售價相同，沒有跨到別的月份。12月14日好市多標789元、一瓶32.88元，落在機能飲料的平價帶，比桂格油切百香檸檬飲的單瓶建議售價39元還低，但要整箱買。差異是配方只有幾種植物與羅漢果，沒有標出萃取毫克，稿子提到的陳皮也沒有進成分欄。機會是無糖低熱量好解釋，風險是稿裡的消水腫與消化句子容易踩宣稱，而且現在缺貨、看不到評價。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌稿產品圖是450毫升塑膠瓶，標題是漢方底蘊、純粹喝水。",
+                "url": "https://www.sfworldwide.com/news-products-page452"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "漢方底蘊，純粹喝水。無糖、無咖啡因、無香料。",
+            "promotions": [
+              "8月稿的建議售價是一箱729元。12月14日好市多標789元，沒有看到另寫折扣，頁面是缺貨。"
+            ]
+          },
+          "names": {
+            "brand": "天地合補",
+            "formFactor": "drink",
+            "productEn": "Herbal Water Lotus Leaf & Job's Tears",
+            "productZh": "漢方水荷葉薏仁",
+            "variant": "450毫升×24入"
+          },
+          "packaging": {
+            "flavours": [
+              "荷葉薏仁"
+            ],
+            "formFactor": "飲品",
+            "packSize": "450毫升×24入",
+            "packagingNotes": "好市多整箱。外箱尺寸頁面寫長41.4公分、寬27.6公分、高19.7公分，重量12.2公斤。單瓶是塑膠瓶，品牌稿的圖是450毫升。",
+            "servings": "24",
+            "userExperience": "待確認。品牌稿寫清爽、不苦、尾韻回甘，這是品牌說法。這次沒有看到買家評價。",
+            "variants": [
+              "450毫升×24入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "待確認",
+              "summary": "待確認。這次沒有統計貼文數或hashtag。"
+            },
+            "observedDate": "2026-12-14",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好市多",
+              "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "無糖、無咖啡因、無香料，每瓶約5.6大卡",
+              "荷葉、薏仁、山楂、麥芽、甘草、羅漢果，成分表短",
+              "450毫升即飲，好市多24入"
+            ],
+            "marketingAngle": "把漢方做成每天可喝的水，而不是熬煮補湯。",
+            "targetAudience": "想用無糖、無咖啡因的草本水取代含糖飲料，又習慣在好市多整箱買的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "450毫升×24入",
+            "price": 789,
+            "priceNote": "代表標價用2026-12-14好市多的789元。頁面同時寫一瓶32.88元，789/24=32.875，差在四捨五入。8月3日品牌稿的建議售價是729元。今購百科8月2日也寫729元，11月2日有更新過價格欄，這次沒有看到它改成789。好市多頁狀態是缺貨。一份用一瓶450毫升，沒有另寫每日瓶數。",
+            "pricePerServing": 32.88,
+            "servings": 24
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次打開的好市多頁沒有評價。"
+            ],
+            "observedDate": "2026-12-14",
+            "platforms": [
+              {
+                "platform": "好市多",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "brand_pr",
+              "publisher": "佳格食品集團",
+              "title": "天地合補推出全新漢方水荷葉薏仁",
+              "url": "https://www.sfworldwide.com/news-products-page452",
+              "whatItContributes": "2026-08-03即日起好市多獨家、450毫升、建議售價729元、約5.6大卡，以及植物素材與消水腫句子。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "launch_news",
+              "publisher": "中央社樂活情報",
+              "title": "天地合補推全新漢方水荷葉薏仁",
+              "url": "https://howlife.cna.com.tw/life/20260804s003.aspx",
+              "whatItContributes": "2026-08-04發稿，文末註明文與圖來自天地合補，寫預計8月上旬於好市多獨家。熱量與植物素材和品牌稿相同。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "ecommerce",
+              "publisher": "好市多",
+              "title": "好市多 天地合補漢方水荷葉薏仁 159833",
+              "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+              "whatItContributes": "成分全文、過敏原、製造/進口商與大園地址、789元、缺貨、一瓶32.88元。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "ecommerce",
+              "publisher": "今購百科",
+              "title": "今購百科好市多159833",
+              "url": "https://www.daybuy.tw/costco/261782/",
+              "whatItContributes": "2026-08-02已貼出這箱，原價729元，用來對建議售價。不是品牌自己的上市稿。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-14",
+                "platform": "google",
+                "signal": "佳格2026-08-03稿寫即日起好市多獨家，450毫升、建議售價一箱24入729元、每瓶約5.6大卡。",
+                "url": "https://www.sfworldwide.com/news-products-page452"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "other",
+                "signal": "好市多商品159833標789元、一瓶32.88元，頁面狀態是缺貨。成分欄與8月稿的植物素材對得上，但沒有寫陳皮。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "google",
+                "signal": "今購百科2026-08-02已貼這箱，原價729元，和新聞稿建議售價相同。頁上記的更新時間是2026-11-02。",
+                "url": "https://www.daybuy.tw/costco/261782/"
+              }
+            ],
+            "whyTrending": "佳格2026年8月把無糖漢方水放進好市多，12月14日這箱仍掛在保健通路，但已經缺貨。"
+          },
+          "vendor": {
+            "brandOwner": "佳格食品股份有限公司",
+            "manufacturer": "佳格食品股份有限公司。好市多頁把製造/進口商寫成這家，地址是桃園市大園區和平西路一段369號。",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司。好市多頁食品業登錄字號 A-122102473-00000-9。沒有另寫代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "油切、促進代謝、促進腸道蠕動都像功效句。纖維5400毫克是含量，不是功效結論。這次沒有改寫品牌用詞。",
+            "claimedBenefits": [
+              "全聯頁寫苦瓜萃取物和綠茶萃取物含兒茶素EGCG，促進代謝。",
+              "上市稿把品名與情境寫成油切、餐後解膩、轉換油膩感。",
+              "PChome民生頭條稿寫5400毫克膳食纖維能幫助促進腸道蠕動。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "桂格",
+                "formFactor": "飲品",
+                "isThisProduct": true,
+                "keyIngredients": "每瓶Fibersol-2 5400毫克。綠茶EGCG與苦瓜萃取毫克待確認。",
+                "name": "油切百香檸檬飲",
+                "price": "單瓶建議售價TWD 39。全聯4入特價98。",
+                "pricePerServing": "TWD 39",
+                "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "荷葉、薏仁、山楂、麥芽、甘草、羅漢果。萃取毫克待確認。每瓶約5.6大卡。",
+                "name": "漢方水荷葉薏仁",
+                "price": "TWD 789／24瓶",
+                "pricePerServing": "TWD 32.88",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "同倉庫2026-05-07那筆。這瓶是另一個配方，不是百香檸檬。",
+                "name": "桂格飲料系分離乳清蛋白",
+                "price": "TWD 249／5包",
+                "pricePerServing": "待確認。同倉庫那筆的換算這次不重開頁。",
+                "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把兒茶素與苦瓜萃取的毫克寫出來。現在只有纖維5400毫克能比。",
+              "品名裡的油切改成膳食纖維與無加蔗糖，減少功效句。",
+              "單瓶39元的建議售價和全聯4入特價98元差很多。若做同類，要先決定走便利店單瓶還是量販多入。",
+              "國內負責廠商兩頁不一致。開發時把充填廠與負責廠商分開寫。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從2026-06-25的ETtoday企劃稿看到即日起上市，再用同日民生頭條對日期與5400毫克。成分與現價改看全聯和佳格商城。系列稿寫全新改版，養蔘那款明確在跟舊品比，這瓶是稿子稱為全新風味、而且成分頁對得到的那一款，沒有查到更早的同名商品。萬家福把負責廠商寫成另一家，沒有併成同一座工廠。同系列的元氣養蔘蜂蜜飲與美顏膠原莓果飲這次沒有各立一筆，因為沒有讀到同樣完整的成分順序。",
+            "scoutDate": "2026-12-14"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "未見另列過敏原。成分有蘋果、百香果、檸檬濃縮汁，以及綠茶與苦瓜萃取。",
+            "fullIngredientList": "全聯全電商與佳格商城的成分順序相同：水、蘋果濃縮汁、難消化性麥芽糊精、百香果濃縮汁、檸檬酸、香料、檸檬濃縮汁、維生素C(抗氧化劑)、蔗糖素(甜味劑)、綠茶萃取物(含兒茶素EGCG)、苦瓜萃取物(苦瓜萃取物、麥芽糊精)。全聯另把食品添加物寫成檸檬酸、香料、維生素C、蔗糖素。全聯與商品頁都寫日本專利膳食纖維Fibersol-2每瓶5400毫克。綠茶兒茶素與苦瓜萃取的毫克沒有標。原產地台灣。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "5400毫克／瓶",
+                "brandedIngredient": "Fibersol-2",
+                "name": "難消化性麥芽糊精"
+              },
+              {
+                "amountPerServing": "待確認。只寫含兒茶素EGCG，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "綠茶萃取物"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "苦瓜萃取物"
+              },
+              {
+                "amountPerServing": "待確認。列在抗氧化劑，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              }
+            ],
+            "suggestedUsage": "上市稿寫適合大餐後喝。商品頁沒有寫每日瓶數上限。"
+          },
+          "id": "quaker-passion-lemon-fiber",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-06-25",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ettoday.net/news/20260625/3180261.htm",
+              "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "450毫升×4瓶",
+                "platform": "全聯全電商",
+                "price": 98,
+                "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "450毫升×24瓶",
+                "platform": "佳格商城",
+                "price": 699,
+                "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "450毫升×4瓶",
+                "platform": "萬家福",
+                "price": 99,
+                "url": "https://online.uni-prosperity.com.tw/zh/%E6%A1%82%E6%A0%BC/1003406000104.html"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "兩則2026年6月25日的稿都寫輕保養果味飲即日起上市，百香檸檬是其中新風味，並寫出5400毫克Fibersol-2。系列文案有全新改版，同稿的養蔘蜂蜜飲是拿去和舊的補氣養蔘比濃縮液，這瓶沒有對到更早的同名頁，所以單獨列。單瓶建議售價39元，現在全聯4入特價98元，一瓶落到20多元，是便利商店與量販的低價帶，不是藥局保健的百元膠囊。差異是纖維毫克寫得出來，兒茶素與苦瓜沒有毫克，而且稿子用油切當品名。機會是劑量與通路都清楚，風險是油切與促進代謝的句子，以及兩家通路對負責廠商寫得不一樣。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "ETtoday企劃稿用系列三款果汁風味當主視覺，百香檸檬被放在大餐後的那一款。",
+                "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "無加蔗糖、低卡，每瓶5400毫克膳食纖維，百香檸檬當餐後酸飲。",
+            "promotions": [
+              "6月25日稿：全聯單入特價29元、2件49元；量販4入特價98元。",
+              "2026-12-14全聯4入標價124元、特價98元。佳格商城24瓶699元，頁面寫售完。"
+            ]
+          },
+          "names": {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "productEn": "無英文品名。全聯與佳格商城都用中文品名，沒有另列完整英文品名。",
+            "productZh": "油切百香檸檬飲",
+            "variant": "450毫升"
+          },
+          "packaging": {
+            "flavours": [
+              "百香檸檬"
+            ],
+            "formFactor": "飲品",
+            "packSize": "450毫升",
+            "packagingNotes": "寶特瓶。全聯賣4入，佳格商城賣24瓶。保存期限佳格商城寫270天。",
+            "servings": "1",
+            "userExperience": "待確認。上市稿寫酸香、像手搖飲，這是品牌說法。這次沒有看到買家評價。",
+            "variants": [
+              "單瓶",
+              "4入",
+              "24入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "待確認",
+              "summary": "待確認"
+            },
+            "observedDate": "2026-12-14",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全聯全電商",
+              "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每瓶5400毫克Fibersol-2",
+              "百香果與檸檬風味，無加蔗糖",
+              "另有綠茶兒茶素與苦瓜萃取"
+            ],
+            "marketingAngle": "把大餐後的酸飲做成有膳食纖維劑量的機能飲料。",
+            "targetAudience": "外食後想喝酸甜飲料、又在意糖與熱量的人。上市稿把這瓶放在提神、美顏之外的輕盈情境。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "450毫升",
+            "price": 39,
+            "priceNote": "代表標價用2026-06-25兩則稿的單入建議售價39元。4入建議售價156元，也是一瓶39元。2026-12-14全聯4入標價124元、特價98元，特價一瓶24.5元。佳格商城24瓶劃線936元、售價699元，頁面寫售完。萬家福4瓶促銷價99元、另一欄129元。一份用一瓶。熱量這次沒有讀到數字。",
+            "pricePerServing": 39,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-14",
+            "platforms": [
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+              },
+              {
+                "platform": "佳格商城",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "launch_news",
+              "publisher": "ETtoday",
+              "title": "桂格輕保養果味飲新登場",
+              "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+              "whatItContributes": "2026-06-25即日起上市、5400毫克Fibersol-2、單入39元、4入156元，以及全聯嚐鮮價。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "launch_news",
+              "publisher": "民生頭條",
+              "title": "桂格輕保養果味飲新登場",
+              "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html",
+              "whatItContributes": "同日另一則稿，上市日、纖維毫克與單入39元一致。量販通路寫法與ETtoday略有不同。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯 油切百香檸檬飲4瓶",
+              "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+              "whatItContributes": "成分全文、5400毫克、標價124元與特價98元、佳格為國內負責廠商。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "brand_site",
+              "publisher": "佳格商城",
+              "title": "佳格商城 油切百香檸檬飲24瓶",
+              "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513",
+              "whatItContributes": "成分與全聯相同，24瓶936元與699元，保存期限270天，頁面寫售完。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-14",
+                "platform": "google",
+                "signal": "ETtoday 2026-06-25企劃稿寫全新百香檸檬風味即日起上市，每瓶Fibersol-2 5400毫克，單入建議售價39元、4入156元，全聯單入特價29元。",
+                "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "pchome",
+                "signal": "民生頭條同日19:12的稿也寫即日起上市、5400毫克膳食纖維、單入39元。量販4入特價寫98元，通路名單和ETtoday不完全相同。",
+                "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "other",
+                "signal": "全聯全電商4入標價124元、特價98元。成分順序與佳格商城相同。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+              }
+            ],
+            "whyTrending": "桂格2026年6月25日把這瓶百香檸檬機能飲寫進輕保養系列，12月全聯4入仍掛特價98元。"
+          },
+          "vendor": {
+            "brandOwner": "佳格食品股份有限公司",
+            "manufacturer": "全聯與佳格商城把國內負責廠商寫成佳格食品股份有限公司，地址台北市內湖區瑞光路610號10樓。萬家福頁另寫宏全國際股份有限公司，地址台中市梧棲區經三路11號。兩頁沒有對成同一座工廠。",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司。全聯與佳格商城都這樣寫。沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "頁面標題寫IFOS五星、A.A.三星。這次沒有打開證書。"
+            ],
+            "claimRiskNote": "新聞裡的促進新陳代謝、調節生理機能像功效句。高吸收是品牌說法，不是這次測到的結果。85%與93%並存，不要只留一個。",
+            "claimedBenefits": [
+              "官網標題寫高吸收、rTG、無臭無味、新鮮無腥。",
+              "2026-10-20新聞寫高品質純淨油脂，並寫促進新陳代謝、調節生理機能。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "恩基生醫",
+                "formFactor": "軟膠囊",
+                "isThisProduct": true,
+                "keyIngredients": "成分欄：魚油、混合濃縮生育醇。標題寫EPA+DHA 800毫克，各自毫克待確認。新聞另寫85%。",
+                "name": "初抗抗挪威頂級魚油",
+                "price": "官網TWD 1080／60粒，劃線1100。momo折後972。",
+                "pricePerServing": "待確認。一日2到4粒。",
+                "url": "https://www.enkibio.com/products/omega3"
+              },
+              {
+                "brand": "黑松生技H+",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "同倉庫2026-12-11讀到的商品頁：每2顆Omega-3 1020毫克、EPA 576毫克、DHA 384毫克、維生素E 13毫克。黑種草油毫克待確認。",
+                "name": "黑松黑種草魚油軟膠囊",
+                "price": "TWD 1380／60顆",
+                "pricePerServing": "TWD 46（該頁以每日2顆計）",
+                "url": "https://health.heysong.com.tw/products/54829509"
+              },
+              {
+                "brand": "倍鮮",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "同倉庫2026-12-11讀到的躍獅頁：藻油（DHA 80%藻油、混合生育醇），500毫克／粒（含軟膠囊200毫克）。每粒DHA毫克沒有另寫。",
+                "name": "80%高濃度DHA藻油",
+                "price": "躍獅TWD 1680／60粒",
+                "pricePerServing": "待確認。該頁寫每日1到2粒。",
+                "url": "https://www.yesnet.com.tw/products/doubled%E5%80%8D%E9%AE%AE-80dha%E9%AB%98%E6%BF%83%E5%BA%A6%E8%97%BB%E6%B2%B9-60%E7%B2%92%E7%9B%92"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把EPA與DHA的毫克寫成每粒與每日，並註明是1粒還是2粒。現在800毫克對不到食用方式。",
+              "85%與93%要留同一份規格。兩種濃度並存時，不要只挑高的那個。",
+              "一日粒數若是2到4粒，每份價格會差一倍。標示改成每日固定粒數，才比得過黑松的每日2顆46元。",
+              "原料寫挪威、成品原產地寫台灣。充填廠沒有名稱，標示要補。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從momo在賣的60粒魚油追到官網成分，再用2026-10-20好視新聞與品牌10月30日轉載，對到2026年9月系列。兩則上市稿是同一篇的轉載，月份一致，沒有寫到單日。濃度85%與頁面標題93%衝突，毫克不採新聞的數字。同系列的益生菌、GABA與葉黃素已經在較早的日報，這支配方不同，單獨列。沒有把個人姓名寫進來。",
+            "scoutDate": "2026-12-14"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含有大豆、魚類及其製品。膠囊含明膠，不是全素。",
+            "fullIngredientList": "官網商品頁：主要成分魚油、混合濃縮生育醇(抗氧化劑)。膠囊成分明膠、甘油、純水。內容量60粒。注意事項寫本產品含有大豆、魚類及其製品。原產地台灣。標題另寫93% Omega-3、rTG、EPA+DHA 800毫克、黃金3:2。成分欄沒有把EPA與DHA拆開。2026-10-20新聞寫85%高濃度挪威魚油，沒有寫800毫克。85%與93%沒有對上。保存期限頁面寫2年。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。標題寫EPA+DHA 800毫克，沒有寫是每粒、每2粒或每日。EPA與DHA各自毫克待確認。",
+                "brandedIngredient": "",
+                "name": "魚油"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "混合濃縮生育醇"
+              }
+            ],
+            "suggestedUsage": "每日2次，每次1到2粒，搭配冷溫開水。標題另寫飯後2顆。一日上限沒有另寫，按每次最多2粒、每日2次，是4粒。"
+          },
+          "id": "enki-norway-fish-oil",
+          "images": [
+            {
+              "caption": "官網商品主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/6ad1c0b077657d72065fb5d1/original.jpg?1792131248=&owner_id=697331f70a8bee0052ba05ef"
+            },
+            {
+              "caption": "momo商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i1.momoshop.com.tw/1796740706/goodsimg/0015/728/617/15728617_R_m.webp"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://newsday.tw/news/596837",
+              "https://www.enkibio.com/blog/posts/%E5%A4%96%E9%A3%9F%E6%97%8F%E7%9B%8A%E7%94%9F%E8%8F%8C%E6%8E%A8%E8%96%A6%EF%BC%81%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E5%88%9D%E6%8A%97%E6%8A%97%E7%B3%BB%E5%88%97%E9%87%8D%E7%A3%85%E4%B8%8A%E5%B8%82%EF%BC%8C%E5%A5%BD%E5%90%B8%E6%94%B6%E5%B0%88%E5%88%A9next-igy%E8%9B%8B%E9%BB%83%E7%B2%89"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "恩基生醫官網",
+                "price": 1080,
+                "url": "https://www.enkibio.com/products/omega3"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "momo",
+                "price": 972,
+                "url": "https://www.momoshop.com.tw/product/15728617"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "好視新聞2026年10月20日與品牌轉載都把魚油寫進2026年9月的四款新品，沒有寫到9月裡的哪一天。官網現在賣1080元、60粒，momo折到972元，和黑松黑種草魚油60顆1380元比，標價低一截，但EPA、DHA沒有拆開。標題的93%和10月新聞的85%對不上，800毫克也沒有寫是一份還是一日。機會是價格比藥局魚油好進，風險是濃度兩種說法並存，而且一日粒數是區間，每份成本算不準。成品原產地寫台灣，原料被說成挪威，頁面沒有寫充填廠。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網標題把93%、rTG、800毫克與無腥放在同一屏。",
+                "url": "https://www.enkibio.com/products/omega3"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "93% Omega-3、rTG、EPA+DHA 800毫克、無腥。新聞則寫85%。",
+            "promotions": [
+              "官網1080元，劃線1100元。",
+              "momo限時折後972元。",
+              "官網另有一頁寫首購券970元，條件這次沒有核完。"
+            ]
+          },
+          "names": {
+            "brand": "恩基生醫",
+            "formFactor": "capsule",
+            "productEn": "無完整英文品名。商品頁標題用 Omega-3，沒有另列一句英文品名。",
+            "productZh": "初抗抗挪威頂級魚油",
+            "variant": "60粒"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "軟膠囊",
+            "packSize": "60粒",
+            "packagingNotes": "軟膠囊。頁面寫小顆。瓶或盒的材質這次沒有另寫。",
+            "servings": "待確認。一日2到4粒，不能收成單一數字。",
+            "userExperience": "待確認。頁面寫無臭無味，這是品牌說法。這次沒有看到買家評價。",
+            "variants": [
+              "60粒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "待確認",
+              "summary": "待確認"
+            },
+            "observedDate": "2026-12-14",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15728617"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "標題寫rTG、93% Omega-3",
+              "標題寫EPA+DHA 800毫克、3:2",
+              "小顆、無臭無味是頁面上的說法"
+            ],
+            "marketingAngle": "用高濃度與不腥來賣每日魚油，而不是再做一個益生菌。",
+            "targetAudience": "想補魚油、在意腥味與顆粒大小的上班族。新聞把這支放在初抗抗系列的油脂款，不是益生菌那包。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "price": 1080,
+            "priceNote": "代表標價用官網1080元，劃線1100元。momo促銷價1080元、限時折後972元。官網另有一頁首購券寫970元，這次沒有核對券的條件。食用方式寫每日2次、每次1到2粒，一日是2到4粒，份數沒有定死，所以每份價格留空。若照標題的飯後2顆、60粒當30日，1080/30=36，這只是一種算法，沒有寫進每份價格。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次打開的頁面沒有評價內文。"
+            ],
+            "observedDate": "2026-12-14",
+            "platforms": [
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15728617"
+              },
+              {
+                "platform": "恩基生醫官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.enkibio.com/products/omega3"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "launch_news",
+              "publisher": "好視新聞",
+              "title": "好視新聞 初抗抗系列",
+              "url": "https://newsday.tw/news/596837",
+              "whatItContributes": "2026-10-20寫2026年9月推出四款，其中包含淨好游魚油，並寫85%挪威魚油。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "brand_site",
+              "publisher": "恩基生醫",
+              "title": "恩基官網轉載同一則系列稿",
+              "url": "https://www.enkibio.com/blog/posts/%E5%A4%96%E9%A3%9F%E6%97%8F%E7%9B%8A%E7%94%9F%E8%8F%8C%E6%8E%A8%E8%96%A6%EF%BC%81%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E5%88%9D%E6%8A%97%E6%8A%97%E7%B3%BB%E5%88%97%E9%87%8D%E7%A3%85%E4%B8%8A%E5%B8%82%EF%BC%8C%E5%A5%BD%E5%90%B8%E6%94%B6%E5%B0%88%E5%88%A9next-igy%E8%9B%8B%E9%BB%83%E7%B2%89",
+              "whatItContributes": "2026-10-30的品牌頁寫轉載自好視新聞，同樣把魚油放在2026年9月的四款裡。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "brand_site",
+              "publisher": "恩基生醫",
+              "title": "初抗抗挪威頂級魚油商品頁",
+              "url": "https://www.enkibio.com/products/omega3",
+              "whatItContributes": "成分、膠囊成分、60粒、食用方式、1080元、大豆與魚的警語、標題上的93%與800毫克。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo 初抗抗挪威頂級魚油",
+              "url": "https://www.momoshop.com.tw/product/15728617",
+              "whatItContributes": "折後972元、促銷價1080元。沒有讀到評價分數。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-14",
+                "platform": "google",
+                "signal": "好視新聞2026-10-20把淨好游魚油列為9月系列四款之一，並寫85%挪威魚油。",
+                "url": "https://newsday.tw/news/596837"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "momo",
+                "signal": "momo單盒促銷價1080元、限時折後972元。頁面寫最快12月14日到貨，沒有寫評價分數。",
+                "url": "https://www.momoshop.com.tw/product/15728617"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "other",
+                "signal": "官網劃線1100元、售價1080元。標題寫93% Omega-3、EPA+DHA 800毫克、rTG。成分欄仍只有魚油與混合濃縮生育醇。",
+                "url": "https://www.enkibio.com/products/omega3"
+              }
+            ],
+            "whyTrending": "初抗抗2026年9月的四款裡，魚油這支現在官網1080元、momo折後972元。"
+          },
+          "vendor": {
+            "brandOwner": "恩基生醫股份有限公司",
+            "manufacturer": "未知。頁面把製造廠商或國內負責廠商寫成恩基生醫股份有限公司，地址是桃園市桃園區復興路186號20樓，沒有另寫充填廠。",
+            "taiwanImporterOrDistributor": "恩基生醫股份有限公司。食品業者登錄字號 H-193783366-00000-0。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "開啟燃動、疏通循環、促進代謝、向浮腫說掰掰，都像功效或體態句。維持醣類正常代謝是營養素常見句，仍然是品牌說法。毫克沒有標，不能把足量寫成已經核對過的數字。",
+            "claimedBenefits": [
+              "妞新聞寫白腎豆鉻和綠咖啡豆萃取有助於維持醣類正常代謝。",
+              "官網FAQ寫針對停滯卡關、步伐沉重，開啟燃動、疏通循環、促進代謝。",
+              "STYLE寫靠毛喉鞘蕊花與德國紅葡萄葉把代謝循環重新開機。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "膠囊",
+                "isThisProduct": true,
+                "keyIngredients": "ForsLean、Finzelberg紅葡萄葉、Slimbean白腎豆鉻、法國綠咖啡豆萃取。毫克全部待確認。每日2顆。",
+                "name": "超燃力曲線輕盈鞘蕊花",
+                "price": "TWD 1980／60顆",
+                "pricePerServing": "TWD 66",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+              },
+              {
+                "brand": "活沛多 NutriPlus",
+                "formFactor": "錠劑",
+                "isThisProduct": false,
+                "keyIngredients": "同倉庫那筆：每份3錠專利乳酸菌發酵複合粉800毫克。SugarLock與酵母鉻毫克待確認。",
+                "name": "孅見樂錠",
+                "price": "TWD 1200／90錠",
+                "pricePerServing": "TWD 40",
+                "url": "https://www.cosme.net.tw/products/129788"
+              },
+              {
+                "brand": "魔立奇肌",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "同倉庫孅見樂那筆讀到的頁面：專利天堂椒、柑橘與瓜拿納、白腎豆、專利毛喉鞘蕊花、綜合消化酵素、專利超級纖維。各項毫克待確認。每日2顆。",
+                "name": "日日燃膠囊",
+                "price": "TWD 2380／30錠",
+                "pricePerServing": "TWD 158.67",
+                "url": "https://www.zhongfu-bcl.com.tw/products/fat-burn-pro"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把四個原料的每2顆毫克寫上。現在只有商品名，沒辦法核對是不是原廠建議量。",
+              "每日66元高於孅見樂的40元。若毫克補不出來，價格沒有理由站在這一層。",
+              "FAQ裡的燃燒、疏通循環先改成原料名稱與食用時間。",
+              "和同品牌11月的生物素分開賣是對的。不要做成同一盒的換口味。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從2026-11-06妞新聞看到新品，再用11月10日STYLE對餐前兩顆與同一波優惠。官網這次已經寫每日2顆，和STYLE一致，所以補進日報。毫克仍然沒有，含量寫待確認。同波的超鋅生已在12月13日的日報，配方不同，這次只收鞘蕊花。沒有寫個人姓名。",
+            "scoutDate": "2026-12-14"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全素。頁面寫特殊體質先問醫師。十二歲以下孩童、孕婦、消化不良與重大疾病患者不宜食用。",
+            "fullIngredientList": "官網商品頁沒有完整成分順序，只列四項：ForsLean毛喉鞘蕊花、Finzelberg德國紅葡萄葉、Slimbean Chromium白腎豆鉻、法國專利綠咖啡豆萃取。妞新聞2026-11-06的用詞相同，並寫白腎豆鉻和綠咖啡豆萃取有助於維持醣類正常代謝。各項毫克、鉻的微克、完整輔料都沒有出現在這兩頁。規格60顆。全素。十二歲以下、孕婦、消化不良與重大疾病患者不宜食用，這是頁面上的句子。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "ForsLean",
+                "name": "毛喉鞘蕊花"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Finzelberg",
+                "name": "紅葡萄葉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Slimbean Chromium",
+                "name": "白腎豆鉻"
+              },
+              {
+                "amountPerServing": "待確認。頁面只寫法國專利。",
+                "brandedIngredient": "",
+                "name": "綠咖啡豆萃取"
+              }
+            ],
+            "suggestedUsage": "每日2顆，餐前30分鐘，搭配冷溫開水。建議放在當天食量最大的一餐之前。每日最多2顆。頁面建議連續3個月，這是品牌建議，不是食用量。"
+          },
+          "id": "foreceed-forslean-curve",
+          "images": [
+            {
+              "caption": "官網商品圖，檔名寫30天。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_%E8%B6%85%E7%87%83%E5%8A%9B_30%E5%A4%A9(2).png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-06",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.niusnews.com/=P2cydy5d0",
+              "https://www.styletc.com/article/504664"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60顆",
+                "platform": "超前專科官網",
+                "price": 1980,
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "妞新聞2026年11月6日與STYLE 11月10日都把超燃力寫成當波新品，優惠截止日都是12月10日，粒數也對上官網的每日2顆。先前官網沒有寫出顆數，這次商品頁已經寫每日2顆、1980元。毫克仍然沒有。1980元、30日、每日66元，比活沛多孅見樂90錠1200元、每日40元高，比魔立奇肌日日燃30錠2380元低。差異是原料商品名寫得出來，含量寫不出來。機會是餐前膠囊好懂，風險是燃燒、疏通循環這類句子，以及沒有製造廠名稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "妞新聞用兩款新品並排，超燃力是餐前那一款。",
+                "url": "https://www.niusnews.com/=P2cydy5d0"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "35歲後的停滯，餐前兩顆，鞘蕊花加紅葡萄葉。",
+            "promotions": [
+              "11月6日稿：即日起至12月10日10:59，單品9折、90天組84折，下單送日夜雙效體驗組。",
+              "2026-12-14官網標價1980元，沒有再顯示那波折扣。"
+            ]
+          },
+          "names": {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "capsule",
+            "productEn": "無英文品名。官網用中文品名，品牌英文是 Foreceed。",
+            "productZh": "超燃力曲線輕盈鞘蕊花",
+            "variant": "60顆"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "膠囊",
+            "packSize": "60顆",
+            "packagingNotes": "官網圖是盒子。頁面沒有寫瓶或鋁箔。全素。",
+            "servings": "30",
+            "userExperience": "待確認。沒有看到口味或吞服的評價。",
+            "variants": [
+              "60顆"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "妞新聞、STYLE",
+              "summary": "待確認。11月有兩則上市稿，沒有統計貼文數。"
+            },
+            "observedDate": "2026-12-14",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "超前專科官網",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "四個有原料商品名的植萃",
+              "餐前2顆，60顆約30天",
+              "和同品牌生物素是不同配方"
+            ],
+            "marketingAngle": "用餐前兩顆的鞘蕊花複方，對35歲後覺得代謝卡住的人說話。",
+            "targetAudience": "35歲以上、覺得飲食和活動沒變但體態卡住的女性。品牌把這款放在代謝，不放在生物素那款。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60顆",
+            "price": 1980,
+            "priceNote": "代表標價用2026-12-14官網的1980元。頁面兩處都是1980，沒有再顯示9折。11月稿寫到12月10日10:59單品9折、3盒84折，檔期已過。每日2顆、60顆，1980/30=66。FAQ寫每日最多2顆。",
+            "pricePerServing": 66,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-14",
+            "platforms": [
+              {
+                "platform": "超前專科官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "launch_news",
+              "publisher": "妞新聞",
+              "title": "超前專科2款新品上市",
+              "url": "https://www.niusnews.com/=P2cydy5d0",
+              "whatItContributes": "2026-11-06把超燃力寫成新品，列出四個原料名，以及到12月10日的折扣。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "launch_news",
+              "publisher": "STYLE",
+              "title": "STYLE 口服保養整理",
+              "url": "https://www.styletc.com/article/504664",
+              "whatItContributes": "2026-11-10仍寫餐前兩顆，優惠截止日與妞新聞相同。同篇還有別的品牌，不是只轉載超前專科。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "brand_site",
+              "publisher": "超前專科",
+              "title": "超燃力商品頁",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/",
+              "whatItContributes": "1980元、60顆、每日2顆、餐前30分鐘、全素與不宜食用的句子。沒有毫克。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-14",
+                "platform": "google",
+                "signal": "妞新聞2026-11-06寫兩款新品，超燃力列Forslean、紅葡萄葉、白腎豆鉻與綠咖啡豆。優惠寫到12月10日10:59。",
+                "url": "https://www.niusnews.com/=P2cydy5d0"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "other",
+                "signal": "STYLE 2026-11-10寫餐前兩顆超燃力，優惠同樣寫到12月10日，單品9折、90天組84折。",
+                "url": "https://www.styletc.com/article/504664"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "other",
+                "signal": "官網商品頁標1980元、60顆、每日2顆、餐前30分鐘。沒有看到毫克。",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+              }
+            ],
+            "whyTrending": "超前專科11月6日把鞘蕊花和生物素一起推，12月14日官網仍把60顆標在1980元。"
+          },
+          "vendor": {
+            "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+            "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+            "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "降低吸收、燃燒脂肪、包覆油脂都像減重功效。維持醣類正常代謝是鉻的常見句，仍然是品牌說法。沒有毫克，不能把這些句子寫成已經對到的含量。",
+            "claimedBenefits": [
+              "10月5日品牌文的標題寫餐前一條降低吸收。",
+              "港澳10月6日文寫幫助燃燒脂肪、包覆油脂。",
+              "商品頁與10月30日文寫菸鹼酸鉻有助維持醣類正常代謝，奇亞籽增加飽足感。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "翰方御品",
+                "formFactor": "果凍",
+                "isThisProduct": true,
+                "keyIngredients": "非洲芒果籽、秋葵、摩洛血橙、天堂椒籽、山楂、荷葉、薏仁、奇亞籽、菸鹼酸鉻。毫克全部待確認。",
+                "name": "極萃代謝孅燃凍",
+                "price": "官網單盒標價TWD 1380／10入。兩盒優惠後一盒690。",
+                "pricePerServing": "TWD 138（以標價計）",
+                "url": "https://www.hanfangyupin.com.tw/product/776061"
+              },
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "ForsLean、紅葡萄葉、白腎豆鉻、綠咖啡豆萃取。毫克待確認。每日2顆。",
+                "name": "超燃力曲線輕盈鞘蕊花",
+                "price": "TWD 1980／60顆",
+                "pricePerServing": "TWD 66",
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+              },
+              {
+                "brand": "活沛多 NutriPlus",
+                "formFactor": "錠劑",
+                "isThisProduct": false,
+                "keyIngredients": "每份3錠專利乳酸菌發酵複合粉800毫克。其餘毫克待確認。",
+                "name": "孅見樂錠",
+                "price": "TWD 1200／90錠",
+                "pricePerServing": "TWD 40",
+                "url": "https://www.cosme.net.tw/products/129788"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "先補完整成分順序和每一條的毫克。現在只有原料名單，果凍好不好做無法從公開頁判斷。",
+              "標價一條138元偏高。兩盒優惠69元才接近超燃力的每日66元，單盒標價要有理由。",
+              "降低吸收、燃燒脂肪、包覆油脂先從標題拿掉，留下餐前一條與奇亞籽。",
+              "官網1380元、百利市1080元要對齊，不然比較表會失真。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從媽咪拜2026-10-30的吃法文追到品牌10月5日與港澳10月6日的上市文，再對官網價格與11月以後的留言。完整成分表與毫克沒有公開，含量寫待確認。圖片檔名260911與百利市品號沒有日期句子，不拿來改上市日。沒有寫個人姓名。",
+            "scoutDate": "2026-12-14"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "頁面寫全素。完整過敏原標示未見。孕婦、哺乳與治療中的提醒見商品頁問答。",
+            "fullIngredientList": "官網商品頁、10月5日品牌文、10月6日港澳文與10月30日媽咪拜文，都沒有完整成分順序，也沒有各原料毫克。已寫出的素材是：非洲芒果籽、秋葵（另寫法國秋葵萃取、Okralin）、摩洛血橙（另寫Morosil）、天堂椒籽、山楂、荷葉、紅薏仁或薏仁、奇亞籽、菸鹼酸鉻。10月30日文把非洲芒果種子萃取寫成IGOB131。全素。熱量、糖、鈉都待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "IGOB131",
+                "name": "非洲芒果種子萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Okralin",
+                "name": "秋葵萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Morosil",
+                "name": "摩洛血橙萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "天堂椒籽萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "菸鹼酸鉻"
+              }
+            ],
+            "suggestedUsage": "每日1條。10月5日文寫餐前15分鐘。商品頁問答寫餐前或餐後15分鐘內。孕婦、哺乳、特殊疾病或治療中，頁面寫先問醫師。"
+          },
+          "id": "hanfang-metabolism-jelly",
+          "images": [
+            {
+              "caption": "官網商品首圖。檔名有260911，沒有把它當成上市日。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.sa-gua.com/hanfangyupin/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81/%E5%AD%85%E7%87%83%E5%87%8D/%E5%95%86%E5%93%81%E5%9C%96/260911-%E5%AE%98%E7%B6%B2-%E9%A6%96%E5%9C%96%E5%AD%85%E7%87%83%E5%87%8D-02.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-05",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.hanfangyupin.com.tw/article/807058",
+              "https://hanfangyupinhk.com/article/195670"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "分類頁2盒售價1380元、劃線2760元，單盒標價依此為1380元",
+                "platform": "翰方御品官網",
+                "price": 1380,
+                "url": "https://www.hanfangyupin.com.tw/product-category/top-cat-394/pcat-2025"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "10包。原價1080元。",
+                "platform": "百利市",
+                "price": 873,
+                "url": "https://www.e-payless.com.tw/product/detail/168582"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "品牌2026年10月5日與港澳站10月6日都把這條寫成全新上市，媽咪拜10月30日仍在教餐前吃法，官網購買留言從11月17日開始出現。單盒標價1380元、10條、一條138元，兩盒優惠才落到69元。這比超燃力每日66元的標價還高，也高過活沛多孅見樂每日40元。差異是果凍與看得到的奇亞籽，但毫克與完整成分順序都沒有。機會是劑型好入口，風險是燃燒脂肪、降低吸收、包覆油脂這些句子，以及官網1380元和百利市1080元對不齊。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌文主圖是莓果果凍條，句子是餐前一條。",
+                "url": "https://www.hanfangyupin.com.tw/article/807058"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "待確認。10月30日是媽咪拜上的品牌分享，這次不記個人姓名。",
+                "platform": "媽咪拜",
+                "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80"
+              }
+            ],
+            "keyMessaging": "一天一條，餐前果凍，酸甜莓果加奇亞籽。",
+            "promotions": [
+              "10月5日文寫新品買1盒送1盒。",
+              "商品頁寫買1送1後一盒690元，買2送3後一盒552元。",
+              "百利市原價1080元、售價873元。"
+            ]
+          },
+          "names": {
+            "brand": "翰方御品",
+            "formFactor": "other",
+            "productEn": "無英文品名。官網與港澳站都用中文品名。",
+            "productZh": "極萃代謝孅燃凍",
+            "variant": "10入"
+          },
+          "packaging": {
+            "flavours": [
+              "莓果"
+            ],
+            "formFactor": "果凍條",
+            "packSize": "10入",
+            "packagingNotes": "獨立條裝，撕開即食。文案寫韓國果凍型態，沒有寫產地證明。全素。",
+            "servings": "10",
+            "userExperience": "官網留言寫好吃、晚餐前有飽足感。媽咪拜10月30日文寫酸甜莓果、有奇亞籽、淡淡蘋果味，那是分享文的說法。負評這次沒看到。",
+            "variants": [
+              "1盒",
+              "2盒",
+              "5盒",
+              "7盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "翰方御品商品頁",
+              "summary": "官網看得到2026-11-17、12-03、12-04、12-07、12-09的購買留言。總則數待確認。"
+            },
+            "observedDate": "2026-12-14",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "翰方御品官網",
+              "url": "https://www.hanfangyupin.com.tw/product/776061"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "果凍條，撕開即食",
+              "奇亞籽看得到",
+              "文案把多個植萃收成阻、燃、排"
+            ],
+            "marketingAngle": "把餐前管理做成酸甜果凍，而不是茶或膠囊。",
+            "targetAudience": "外食、聚餐多，想在餐前吃一條、又不想沖泡的成人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "10入",
+            "price": 1380,
+            "priceNote": "代表標價用官網分類頁。2盒1380元、劃線2760元，所以單盒標價1380元、兩盒優惠是一盒690元。5盒2760元、劃線6900元，同樣是一盒1380元。港澳商品頁寫1盒10入。每日1條，1380/10=138。百利市同規格原價1080元、售價873元，和官網標價不同。商品頁另寫買1送1後一盒690元、買2送3後一盒552元。",
+            "pricePerServing": 138,
+            "servings": 10
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次看到的留言沒有負評。"
+            ],
+            "commonPraise": [
+              "留言寫好吃。",
+              "有一則寫晚餐前吃一包、增加飽足感。",
+              "兩則寫第一次買新品。"
+            ],
+            "observedDate": "2026-12-14",
+            "platforms": [
+              {
+                "platform": "翰方御品官網",
+                "rating": "頁面上看得到的幾則都是5分",
+                "ratingCount": "待確認。沒有總則數。",
+                "url": "https://www.hanfangyupin.com.tw/product/776061"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-14",
+              "channel": "brand_pr",
+              "publisher": "翰方御品",
+              "title": "極萃代謝孅燃凍新品強勢登場",
+              "url": "https://www.hanfangyupin.com.tw/article/807058",
+              "whatItContributes": "2026-10-05寫正式上市、餐前一條，以及植物素材與買一送一。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "brand_site",
+              "publisher": "翰方御品港澳站",
+              "title": "港澳站新品文",
+              "url": "https://hanfangyupinhk.com/article/195670",
+              "whatItContributes": "2026-10-06寫全新推出，植物素材與台灣站同一組，並寫燃燒脂肪、包覆油脂。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "brand_site",
+              "publisher": "翰方御品",
+              "title": "商品頁",
+              "url": "https://www.hanfangyupin.com.tw/product/776061",
+              "whatItContributes": "食用時間、全素、買1送1與買2送3的單價，以及11月以後的購買留言。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "influencer",
+              "publisher": "媽咪拜",
+              "title": "媽咪拜餐前吃法",
+              "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80",
+              "whatItContributes": "2026-10-30的口味與奇亞籽描述，以及IGOB131、Okralin、Morosil這些原料商品名。"
+            },
+            {
+              "accessed": "2026-12-14",
+              "channel": "ecommerce",
+              "publisher": "百利市",
+              "title": "百利市10包",
+              "url": "https://www.e-payless.com.tw/product/detail/168582",
+              "whatItContributes": "10包原價1080元、售價873元。沒有成分表。品號沒有拿來當上市日。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-14",
+                "platform": "google",
+                "signal": "品牌文2026-10-05寫年度新品正式登場，買1盒送1盒。列出非洲芒果籽、秋葵、摩洛血橙、天堂椒籽、山楂、荷葉、紅薏仁、奇亞籽、菸鹼酸鉻。",
+                "url": "https://www.hanfangyupin.com.tw/article/807058"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "influencer",
+                "signal": "媽咪拜2026-10-30的分享文寫餐前15分鐘1條，並描述酸甜莓果與看得到奇亞籽。",
+                "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80"
+              },
+              {
+                "observedDate": "2026-12-14",
+                "platform": "other",
+                "signal": "商品頁看得到2026-11-17起的購買留言，其中兩則寫第一次買新品。顯示的分數都是5分，總則數沒有標。",
+                "url": "https://www.hanfangyupin.com.tw/product/776061"
+              }
+            ],
+            "whyTrending": "翰方2026年10月把餐前果凍寫成年度新品，12月官網仍看得到11月以後的購買留言。"
+          },
+          "vendor": {
+            "brandOwner": "翰方御品股份有限公司（官網頁尾。統一編號 83712764）",
+            "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。文案寫韓國果凍型態，沒有寫韓國工廠。",
+            "taiwanImporterOrDistributor": "翰方御品股份有限公司。頁尾地址台北市大安區忠孝東路四段212號8樓。沒有另寫代理商。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-14 保健新品"
+    },
+    {
+      "channelsCovered": [
         "news",
         "brand_pr",
         "ecommerce"
@@ -8910,6 +10307,283 @@
     },
     {
       "claims": {
+        "certifications": [
+          "頁面標題寫IFOS五星、A.A.三星。這次沒有打開證書。"
+        ],
+        "claimRiskNote": "新聞裡的促進新陳代謝、調節生理機能像功效句。高吸收是品牌說法，不是這次測到的結果。85%與93%並存，不要只留一個。",
+        "claimedBenefits": [
+          "官網標題寫高吸收、rTG、無臭無味、新鮮無腥。",
+          "2026-10-20新聞寫高品質純淨油脂，並寫促進新陳代謝、調節生理機能。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "恩基生醫",
+            "formFactor": "軟膠囊",
+            "isThisProduct": true,
+            "keyIngredients": "成分欄：魚油、混合濃縮生育醇。標題寫EPA+DHA 800毫克，各自毫克待確認。新聞另寫85%。",
+            "name": "初抗抗挪威頂級魚油",
+            "price": "官網TWD 1080／60粒，劃線1100。momo折後972。",
+            "pricePerServing": "待確認。一日2到4粒。",
+            "url": "https://www.enkibio.com/products/omega3"
+          },
+          {
+            "brand": "黑松生技H+",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "同倉庫2026-12-11讀到的商品頁：每2顆Omega-3 1020毫克、EPA 576毫克、DHA 384毫克、維生素E 13毫克。黑種草油毫克待確認。",
+            "name": "黑松黑種草魚油軟膠囊",
+            "price": "TWD 1380／60顆",
+            "pricePerServing": "TWD 46（該頁以每日2顆計）",
+            "url": "https://health.heysong.com.tw/products/54829509"
+          },
+          {
+            "brand": "倍鮮",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "同倉庫2026-12-11讀到的躍獅頁：藻油（DHA 80%藻油、混合生育醇），500毫克／粒（含軟膠囊200毫克）。每粒DHA毫克沒有另寫。",
+            "name": "80%高濃度DHA藻油",
+            "price": "躍獅TWD 1680／60粒",
+            "pricePerServing": "待確認。該頁寫每日1到2粒。",
+            "url": "https://www.yesnet.com.tw/products/doubled%E5%80%8D%E9%AE%AE-80dha%E9%AB%98%E6%BF%83%E5%BA%A6%E8%97%BB%E6%B2%B9-60%E7%B2%92%E7%9B%92"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把EPA與DHA的毫克寫成每粒與每日，並註明是1粒還是2粒。現在800毫克對不到食用方式。",
+          "85%與93%要留同一份規格。兩種濃度並存時，不要只挑高的那個。",
+          "一日粒數若是2到4粒，每份價格會差一倍。標示改成每日固定粒數，才比得過黑松的每日2顆46元。",
+          "原料寫挪威、成品原產地寫台灣。充填廠沒有名稱，標示要補。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從momo在賣的60粒魚油追到官網成分，再用2026-10-20好視新聞與品牌10月30日轉載，對到2026年9月系列。兩則上市稿是同一篇的轉載，月份一致，沒有寫到單日。濃度85%與頁面標題93%衝突，毫克不採新聞的數字。同系列的益生菌、GABA與葉黃素已經在較早的日報，這支配方不同，單獨列。沒有把個人姓名寫進來。",
+        "scoutDate": "2026-12-14"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含有大豆、魚類及其製品。膠囊含明膠，不是全素。",
+        "fullIngredientList": "官網商品頁：主要成分魚油、混合濃縮生育醇(抗氧化劑)。膠囊成分明膠、甘油、純水。內容量60粒。注意事項寫本產品含有大豆、魚類及其製品。原產地台灣。標題另寫93% Omega-3、rTG、EPA+DHA 800毫克、黃金3:2。成分欄沒有把EPA與DHA拆開。2026-10-20新聞寫85%高濃度挪威魚油，沒有寫800毫克。85%與93%沒有對上。保存期限頁面寫2年。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。標題寫EPA+DHA 800毫克，沒有寫是每粒、每2粒或每日。EPA與DHA各自毫克待確認。",
+            "brandedIngredient": "",
+            "name": "魚油"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "混合濃縮生育醇"
+          }
+        ],
+        "suggestedUsage": "每日2次，每次1到2粒，搭配冷溫開水。標題另寫飯後2顆。一日上限沒有另寫，按每次最多2粒、每日2次，是4粒。"
+      },
+      "id": "enki-norway-fish-oil",
+      "images": [
+        {
+          "caption": "官網商品主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/6ad1c0b077657d72065fb5d1/original.jpg?1792131248=&owner_id=697331f70a8bee0052ba05ef"
+        },
+        {
+          "caption": "momo商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i1.momoshop.com.tw/1796740706/goodsimg/0015/728/617/15728617_R_m.webp"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://newsday.tw/news/596837",
+          "https://www.enkibio.com/blog/posts/%E5%A4%96%E9%A3%9F%E6%97%8F%E7%9B%8A%E7%94%9F%E8%8F%8C%E6%8E%A8%E8%96%A6%EF%BC%81%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E5%88%9D%E6%8A%97%E6%8A%97%E7%B3%BB%E5%88%97%E9%87%8D%E7%A3%85%E4%B8%8A%E5%B8%82%EF%BC%8C%E5%A5%BD%E5%90%B8%E6%94%B6%E5%B0%88%E5%88%A9next-igy%E8%9B%8B%E9%BB%83%E7%B2%89"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "恩基生醫官網",
+            "price": 1080,
+            "url": "https://www.enkibio.com/products/omega3"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "momo",
+            "price": 972,
+            "url": "https://www.momoshop.com.tw/product/15728617"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "好視新聞2026年10月20日與品牌轉載都把魚油寫進2026年9月的四款新品，沒有寫到9月裡的哪一天。官網現在賣1080元、60粒，momo折到972元，和黑松黑種草魚油60顆1380元比，標價低一截，但EPA、DHA沒有拆開。標題的93%和10月新聞的85%對不上，800毫克也沒有寫是一份還是一日。機會是價格比藥局魚油好進，風險是濃度兩種說法並存，而且一日粒數是區間，每份成本算不準。成品原產地寫台灣，原料被說成挪威，頁面沒有寫充填廠。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網標題把93%、rTG、800毫克與無腥放在同一屏。",
+            "url": "https://www.enkibio.com/products/omega3"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "93% Omega-3、rTG、EPA+DHA 800毫克、無腥。新聞則寫85%。",
+        "promotions": [
+          "官網1080元，劃線1100元。",
+          "momo限時折後972元。",
+          "官網另有一頁寫首購券970元，條件這次沒有核完。"
+        ]
+      },
+      "names": {
+        "brand": "恩基生醫",
+        "formFactor": "capsule",
+        "productEn": "無完整英文品名。商品頁標題用 Omega-3，沒有另列一句英文品名。",
+        "productZh": "初抗抗挪威頂級魚油",
+        "variant": "60粒"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "軟膠囊",
+        "packSize": "60粒",
+        "packagingNotes": "軟膠囊。頁面寫小顆。瓶或盒的材質這次沒有另寫。",
+        "servings": "待確認。一日2到4粒，不能收成單一數字。",
+        "userExperience": "待確認。頁面寫無臭無味，這是品牌說法。這次沒有看到買家評價。",
+        "variants": [
+          "60粒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "待確認",
+          "summary": "待確認"
+        },
+        "observedDate": "2026-12-14",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15728617"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "標題寫rTG、93% Omega-3",
+          "標題寫EPA+DHA 800毫克、3:2",
+          "小顆、無臭無味是頁面上的說法"
+        ],
+        "marketingAngle": "用高濃度與不腥來賣每日魚油，而不是再做一個益生菌。",
+        "targetAudience": "想補魚油、在意腥味與顆粒大小的上班族。新聞把這支放在初抗抗系列的油脂款，不是益生菌那包。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒",
+        "price": 1080,
+        "priceNote": "代表標價用官網1080元，劃線1100元。momo促銷價1080元、限時折後972元。官網另有一頁首購券寫970元，這次沒有核對券的條件。食用方式寫每日2次、每次1到2粒，一日是2到4粒，份數沒有定死，所以每份價格留空。若照標題的飯後2顆、60粒當30日，1080/30=36，這只是一種算法，沒有寫進每份價格。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次打開的頁面沒有評價內文。"
+        ],
+        "observedDate": "2026-12-14",
+        "platforms": [
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15728617"
+          },
+          {
+            "platform": "恩基生醫官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.enkibio.com/products/omega3"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "launch_news",
+          "publisher": "好視新聞",
+          "title": "好視新聞 初抗抗系列",
+          "url": "https://newsday.tw/news/596837",
+          "whatItContributes": "2026-10-20寫2026年9月推出四款，其中包含淨好游魚油，並寫85%挪威魚油。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "brand_site",
+          "publisher": "恩基生醫",
+          "title": "恩基官網轉載同一則系列稿",
+          "url": "https://www.enkibio.com/blog/posts/%E5%A4%96%E9%A3%9F%E6%97%8F%E7%9B%8A%E7%94%9F%E8%8F%8C%E6%8E%A8%E8%96%A6%EF%BC%81%E6%81%A9%E5%9F%BA%E7%94%9F%E9%86%AB%E5%88%9D%E6%8A%97%E6%8A%97%E7%B3%BB%E5%88%97%E9%87%8D%E7%A3%85%E4%B8%8A%E5%B8%82%EF%BC%8C%E5%A5%BD%E5%90%B8%E6%94%B6%E5%B0%88%E5%88%A9next-igy%E8%9B%8B%E9%BB%83%E7%B2%89",
+          "whatItContributes": "2026-10-30的品牌頁寫轉載自好視新聞，同樣把魚油放在2026年9月的四款裡。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "brand_site",
+          "publisher": "恩基生醫",
+          "title": "初抗抗挪威頂級魚油商品頁",
+          "url": "https://www.enkibio.com/products/omega3",
+          "whatItContributes": "成分、膠囊成分、60粒、食用方式、1080元、大豆與魚的警語、標題上的93%與800毫克。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo 初抗抗挪威頂級魚油",
+          "url": "https://www.momoshop.com.tw/product/15728617",
+          "whatItContributes": "折後972元、促銷價1080元。沒有讀到評價分數。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-14",
+            "platform": "google",
+            "signal": "好視新聞2026-10-20把淨好游魚油列為9月系列四款之一，並寫85%挪威魚油。",
+            "url": "https://newsday.tw/news/596837"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "momo",
+            "signal": "momo單盒促銷價1080元、限時折後972元。頁面寫最快12月14日到貨，沒有寫評價分數。",
+            "url": "https://www.momoshop.com.tw/product/15728617"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "other",
+            "signal": "官網劃線1100元、售價1080元。標題寫93% Omega-3、EPA+DHA 800毫克、rTG。成分欄仍只有魚油與混合濃縮生育醇。",
+            "url": "https://www.enkibio.com/products/omega3"
+          }
+        ],
+        "whyTrending": "初抗抗2026年9月的四款裡，魚油這支現在官網1080元、momo折後972元。"
+      },
+      "vendor": {
+        "brandOwner": "恩基生醫股份有限公司",
+        "manufacturer": "未知。頁面把製造廠商或國內負責廠商寫成恩基生醫股份有限公司，地址是桃園市桃園區復興路186號20樓，沒有另寫充填廠。",
+        "taiwanImporterOrDistributor": "恩基生醫股份有限公司。食品業者登錄字號 H-193783366-00000-0。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [],
         "claimRiskNote": "促進新陳代謝、調整體質、養顏若寫成治療貧血或補血，有療效宣稱風險。B12與鐵的毫克這次沒有在文字標示看到。",
         "claimedBenefits": [
@@ -10017,6 +11691,263 @@
     },
     {
       "claims": {
+        "certifications": [],
+        "claimRiskNote": "開啟燃動、疏通循環、促進代謝、向浮腫說掰掰，都像功效或體態句。維持醣類正常代謝是營養素常見句，仍然是品牌說法。毫克沒有標，不能把足量寫成已經核對過的數字。",
+        "claimedBenefits": [
+          "妞新聞寫白腎豆鉻和綠咖啡豆萃取有助於維持醣類正常代謝。",
+          "官網FAQ寫針對停滯卡關、步伐沉重，開啟燃動、疏通循環、促進代謝。",
+          "STYLE寫靠毛喉鞘蕊花與德國紅葡萄葉把代謝循環重新開機。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "膠囊",
+            "isThisProduct": true,
+            "keyIngredients": "ForsLean、Finzelberg紅葡萄葉、Slimbean白腎豆鉻、法國綠咖啡豆萃取。毫克全部待確認。每日2顆。",
+            "name": "超燃力曲線輕盈鞘蕊花",
+            "price": "TWD 1980／60顆",
+            "pricePerServing": "TWD 66",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+          },
+          {
+            "brand": "活沛多 NutriPlus",
+            "formFactor": "錠劑",
+            "isThisProduct": false,
+            "keyIngredients": "同倉庫那筆：每份3錠專利乳酸菌發酵複合粉800毫克。SugarLock與酵母鉻毫克待確認。",
+            "name": "孅見樂錠",
+            "price": "TWD 1200／90錠",
+            "pricePerServing": "TWD 40",
+            "url": "https://www.cosme.net.tw/products/129788"
+          },
+          {
+            "brand": "魔立奇肌",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "同倉庫孅見樂那筆讀到的頁面：專利天堂椒、柑橘與瓜拿納、白腎豆、專利毛喉鞘蕊花、綜合消化酵素、專利超級纖維。各項毫克待確認。每日2顆。",
+            "name": "日日燃膠囊",
+            "price": "TWD 2380／30錠",
+            "pricePerServing": "TWD 158.67",
+            "url": "https://www.zhongfu-bcl.com.tw/products/fat-burn-pro"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把四個原料的每2顆毫克寫上。現在只有商品名，沒辦法核對是不是原廠建議量。",
+          "每日66元高於孅見樂的40元。若毫克補不出來，價格沒有理由站在這一層。",
+          "FAQ裡的燃燒、疏通循環先改成原料名稱與食用時間。",
+          "和同品牌11月的生物素分開賣是對的。不要做成同一盒的換口味。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從2026-11-06妞新聞看到新品，再用11月10日STYLE對餐前兩顆與同一波優惠。官網這次已經寫每日2顆，和STYLE一致，所以補進日報。毫克仍然沒有，含量寫待確認。同波的超鋅生已在12月13日的日報，配方不同，這次只收鞘蕊花。沒有寫個人姓名。",
+        "scoutDate": "2026-12-14"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全素。頁面寫特殊體質先問醫師。十二歲以下孩童、孕婦、消化不良與重大疾病患者不宜食用。",
+        "fullIngredientList": "官網商品頁沒有完整成分順序，只列四項：ForsLean毛喉鞘蕊花、Finzelberg德國紅葡萄葉、Slimbean Chromium白腎豆鉻、法國專利綠咖啡豆萃取。妞新聞2026-11-06的用詞相同，並寫白腎豆鉻和綠咖啡豆萃取有助於維持醣類正常代謝。各項毫克、鉻的微克、完整輔料都沒有出現在這兩頁。規格60顆。全素。十二歲以下、孕婦、消化不良與重大疾病患者不宜食用，這是頁面上的句子。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "ForsLean",
+            "name": "毛喉鞘蕊花"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Finzelberg",
+            "name": "紅葡萄葉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Slimbean Chromium",
+            "name": "白腎豆鉻"
+          },
+          {
+            "amountPerServing": "待確認。頁面只寫法國專利。",
+            "brandedIngredient": "",
+            "name": "綠咖啡豆萃取"
+          }
+        ],
+        "suggestedUsage": "每日2顆，餐前30分鐘，搭配冷溫開水。建議放在當天食量最大的一餐之前。每日最多2顆。頁面建議連續3個月，這是品牌建議，不是食用量。"
+      },
+      "id": "foreceed-forslean-curve",
+      "images": [
+        {
+          "caption": "官網商品圖，檔名寫30天。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_%E8%B6%85%E7%87%83%E5%8A%9B_30%E5%A4%A9(2).png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-06",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.niusnews.com/=P2cydy5d0",
+          "https://www.styletc.com/article/504664"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60顆",
+            "platform": "超前專科官網",
+            "price": 1980,
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "妞新聞2026年11月6日與STYLE 11月10日都把超燃力寫成當波新品，優惠截止日都是12月10日，粒數也對上官網的每日2顆。先前官網沒有寫出顆數，這次商品頁已經寫每日2顆、1980元。毫克仍然沒有。1980元、30日、每日66元，比活沛多孅見樂90錠1200元、每日40元高，比魔立奇肌日日燃30錠2380元低。差異是原料商品名寫得出來，含量寫不出來。機會是餐前膠囊好懂，風險是燃燒、疏通循環這類句子，以及沒有製造廠名稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "妞新聞用兩款新品並排，超燃力是餐前那一款。",
+            "url": "https://www.niusnews.com/=P2cydy5d0"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "35歲後的停滯，餐前兩顆，鞘蕊花加紅葡萄葉。",
+        "promotions": [
+          "11月6日稿：即日起至12月10日10:59，單品9折、90天組84折，下單送日夜雙效體驗組。",
+          "2026-12-14官網標價1980元，沒有再顯示那波折扣。"
+        ]
+      },
+      "names": {
+        "brand": "超前專科 Foreceed",
+        "formFactor": "capsule",
+        "productEn": "無英文品名。官網用中文品名，品牌英文是 Foreceed。",
+        "productZh": "超燃力曲線輕盈鞘蕊花",
+        "variant": "60顆"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "膠囊",
+        "packSize": "60顆",
+        "packagingNotes": "官網圖是盒子。頁面沒有寫瓶或鋁箔。全素。",
+        "servings": "30",
+        "userExperience": "待確認。沒有看到口味或吞服的評價。",
+        "variants": [
+          "60顆"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "妞新聞、STYLE",
+          "summary": "待確認。11月有兩則上市稿，沒有統計貼文數。"
+        },
+        "observedDate": "2026-12-14",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "超前專科官網",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "四個有原料商品名的植萃",
+          "餐前2顆，60顆約30天",
+          "和同品牌生物素是不同配方"
+        ],
+        "marketingAngle": "用餐前兩顆的鞘蕊花複方，對35歲後覺得代謝卡住的人說話。",
+        "targetAudience": "35歲以上、覺得飲食和活動沒變但體態卡住的女性。品牌把這款放在代謝，不放在生物素那款。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60顆",
+        "price": 1980,
+        "priceNote": "代表標價用2026-12-14官網的1980元。頁面兩處都是1980，沒有再顯示9折。11月稿寫到12月10日10:59單品9折、3盒84折，檔期已過。每日2顆、60顆，1980/30=66。FAQ寫每日最多2顆。",
+        "pricePerServing": 66,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-14",
+        "platforms": [
+          {
+            "platform": "超前專科官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "launch_news",
+          "publisher": "妞新聞",
+          "title": "超前專科2款新品上市",
+          "url": "https://www.niusnews.com/=P2cydy5d0",
+          "whatItContributes": "2026-11-06把超燃力寫成新品，列出四個原料名，以及到12月10日的折扣。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "launch_news",
+          "publisher": "STYLE",
+          "title": "STYLE 口服保養整理",
+          "url": "https://www.styletc.com/article/504664",
+          "whatItContributes": "2026-11-10仍寫餐前兩顆，優惠截止日與妞新聞相同。同篇還有別的品牌，不是只轉載超前專科。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "brand_site",
+          "publisher": "超前專科",
+          "title": "超燃力商品頁",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/",
+          "whatItContributes": "1980元、60顆、每日2顆、餐前30分鐘、全素與不宜食用的句子。沒有毫克。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-14",
+            "platform": "google",
+            "signal": "妞新聞2026-11-06寫兩款新品，超燃力列Forslean、紅葡萄葉、白腎豆鉻與綠咖啡豆。優惠寫到12月10日10:59。",
+            "url": "https://www.niusnews.com/=P2cydy5d0"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "other",
+            "signal": "STYLE 2026-11-10寫餐前兩顆超燃力，優惠同樣寫到12月10日，單品9折、90天組84折。",
+            "url": "https://www.styletc.com/article/504664"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "other",
+            "signal": "官網商品頁標1980元、60顆、每日2顆、餐前30分鐘。沒有看到毫克。",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+          }
+        ],
+        "whyTrending": "超前專科11月6日把鞘蕊花和生物素一起推，12月14日官網仍把60顆標在1980元。"
+      },
+      "vendor": {
+        "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+        "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+        "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [
           "官網問答寫全系列通過 SGS 第三方西藥成分檢測、不含雌激素。報告這次沒有打開。"
         ],
@@ -10859,6 +12790,305 @@
         "brandOwner": "葡萄王生技股份有限公司",
         "manufacturer": "葡萄王生技股份有限公司",
         "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "降低吸收、燃燒脂肪、包覆油脂都像減重功效。維持醣類正常代謝是鉻的常見句，仍然是品牌說法。沒有毫克，不能把這些句子寫成已經對到的含量。",
+        "claimedBenefits": [
+          "10月5日品牌文的標題寫餐前一條降低吸收。",
+          "港澳10月6日文寫幫助燃燒脂肪、包覆油脂。",
+          "商品頁與10月30日文寫菸鹼酸鉻有助維持醣類正常代謝，奇亞籽增加飽足感。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "翰方御品",
+            "formFactor": "果凍",
+            "isThisProduct": true,
+            "keyIngredients": "非洲芒果籽、秋葵、摩洛血橙、天堂椒籽、山楂、荷葉、薏仁、奇亞籽、菸鹼酸鉻。毫克全部待確認。",
+            "name": "極萃代謝孅燃凍",
+            "price": "官網單盒標價TWD 1380／10入。兩盒優惠後一盒690。",
+            "pricePerServing": "TWD 138（以標價計）",
+            "url": "https://www.hanfangyupin.com.tw/product/776061"
+          },
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "ForsLean、紅葡萄葉、白腎豆鉻、綠咖啡豆萃取。毫克待確認。每日2顆。",
+            "name": "超燃力曲線輕盈鞘蕊花",
+            "price": "TWD 1980／60顆",
+            "pricePerServing": "TWD 66",
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+          },
+          {
+            "brand": "活沛多 NutriPlus",
+            "formFactor": "錠劑",
+            "isThisProduct": false,
+            "keyIngredients": "每份3錠專利乳酸菌發酵複合粉800毫克。其餘毫克待確認。",
+            "name": "孅見樂錠",
+            "price": "TWD 1200／90錠",
+            "pricePerServing": "TWD 40",
+            "url": "https://www.cosme.net.tw/products/129788"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "先補完整成分順序和每一條的毫克。現在只有原料名單，果凍好不好做無法從公開頁判斷。",
+          "標價一條138元偏高。兩盒優惠69元才接近超燃力的每日66元，單盒標價要有理由。",
+          "降低吸收、燃燒脂肪、包覆油脂先從標題拿掉，留下餐前一條與奇亞籽。",
+          "官網1380元、百利市1080元要對齊，不然比較表會失真。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從媽咪拜2026-10-30的吃法文追到品牌10月5日與港澳10月6日的上市文，再對官網價格與11月以後的留言。完整成分表與毫克沒有公開，含量寫待確認。圖片檔名260911與百利市品號沒有日期句子，不拿來改上市日。沒有寫個人姓名。",
+        "scoutDate": "2026-12-14"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "頁面寫全素。完整過敏原標示未見。孕婦、哺乳與治療中的提醒見商品頁問答。",
+        "fullIngredientList": "官網商品頁、10月5日品牌文、10月6日港澳文與10月30日媽咪拜文，都沒有完整成分順序，也沒有各原料毫克。已寫出的素材是：非洲芒果籽、秋葵（另寫法國秋葵萃取、Okralin）、摩洛血橙（另寫Morosil）、天堂椒籽、山楂、荷葉、紅薏仁或薏仁、奇亞籽、菸鹼酸鉻。10月30日文把非洲芒果種子萃取寫成IGOB131。全素。熱量、糖、鈉都待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "IGOB131",
+            "name": "非洲芒果種子萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Okralin",
+            "name": "秋葵萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Morosil",
+            "name": "摩洛血橙萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "天堂椒籽萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "菸鹼酸鉻"
+          }
+        ],
+        "suggestedUsage": "每日1條。10月5日文寫餐前15分鐘。商品頁問答寫餐前或餐後15分鐘內。孕婦、哺乳、特殊疾病或治療中，頁面寫先問醫師。"
+      },
+      "id": "hanfang-metabolism-jelly",
+      "images": [
+        {
+          "caption": "官網商品首圖。檔名有260911，沒有把它當成上市日。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.sa-gua.com/hanfangyupin/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81/%E5%AD%85%E7%87%83%E5%87%8D/%E5%95%86%E5%93%81%E5%9C%96/260911-%E5%AE%98%E7%B6%B2-%E9%A6%96%E5%9C%96%E5%AD%85%E7%87%83%E5%87%8D-02.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-05",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.hanfangyupin.com.tw/article/807058",
+          "https://hanfangyupinhk.com/article/195670"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "分類頁2盒售價1380元、劃線2760元，單盒標價依此為1380元",
+            "platform": "翰方御品官網",
+            "price": 1380,
+            "url": "https://www.hanfangyupin.com.tw/product-category/top-cat-394/pcat-2025"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "10包。原價1080元。",
+            "platform": "百利市",
+            "price": 873,
+            "url": "https://www.e-payless.com.tw/product/detail/168582"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "品牌2026年10月5日與港澳站10月6日都把這條寫成全新上市，媽咪拜10月30日仍在教餐前吃法，官網購買留言從11月17日開始出現。單盒標價1380元、10條、一條138元，兩盒優惠才落到69元。這比超燃力每日66元的標價還高，也高過活沛多孅見樂每日40元。差異是果凍與看得到的奇亞籽，但毫克與完整成分順序都沒有。機會是劑型好入口，風險是燃燒脂肪、降低吸收、包覆油脂這些句子，以及官網1380元和百利市1080元對不齊。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌文主圖是莓果果凍條，句子是餐前一條。",
+            "url": "https://www.hanfangyupin.com.tw/article/807058"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "待確認。10月30日是媽咪拜上的品牌分享，這次不記個人姓名。",
+            "platform": "媽咪拜",
+            "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80"
+          }
+        ],
+        "keyMessaging": "一天一條，餐前果凍，酸甜莓果加奇亞籽。",
+        "promotions": [
+          "10月5日文寫新品買1盒送1盒。",
+          "商品頁寫買1送1後一盒690元，買2送3後一盒552元。",
+          "百利市原價1080元、售價873元。"
+        ]
+      },
+      "names": {
+        "brand": "翰方御品",
+        "formFactor": "other",
+        "productEn": "無英文品名。官網與港澳站都用中文品名。",
+        "productZh": "極萃代謝孅燃凍",
+        "variant": "10入"
+      },
+      "packaging": {
+        "flavours": [
+          "莓果"
+        ],
+        "formFactor": "果凍條",
+        "packSize": "10入",
+        "packagingNotes": "獨立條裝，撕開即食。文案寫韓國果凍型態，沒有寫產地證明。全素。",
+        "servings": "10",
+        "userExperience": "官網留言寫好吃、晚餐前有飽足感。媽咪拜10月30日文寫酸甜莓果、有奇亞籽、淡淡蘋果味，那是分享文的說法。負評這次沒看到。",
+        "variants": [
+          "1盒",
+          "2盒",
+          "5盒",
+          "7盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "翰方御品商品頁",
+          "summary": "官網看得到2026-11-17、12-03、12-04、12-07、12-09的購買留言。總則數待確認。"
+        },
+        "observedDate": "2026-12-14",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "翰方御品官網",
+          "url": "https://www.hanfangyupin.com.tw/product/776061"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "果凍條，撕開即食",
+          "奇亞籽看得到",
+          "文案把多個植萃收成阻、燃、排"
+        ],
+        "marketingAngle": "把餐前管理做成酸甜果凍，而不是茶或膠囊。",
+        "targetAudience": "外食、聚餐多，想在餐前吃一條、又不想沖泡的成人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "10入",
+        "price": 1380,
+        "priceNote": "代表標價用官網分類頁。2盒1380元、劃線2760元，所以單盒標價1380元、兩盒優惠是一盒690元。5盒2760元、劃線6900元，同樣是一盒1380元。港澳商品頁寫1盒10入。每日1條，1380/10=138。百利市同規格原價1080元、售價873元，和官網標價不同。商品頁另寫買1送1後一盒690元、買2送3後一盒552元。",
+        "pricePerServing": 138,
+        "servings": 10
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次看到的留言沒有負評。"
+        ],
+        "commonPraise": [
+          "留言寫好吃。",
+          "有一則寫晚餐前吃一包、增加飽足感。",
+          "兩則寫第一次買新品。"
+        ],
+        "observedDate": "2026-12-14",
+        "platforms": [
+          {
+            "platform": "翰方御品官網",
+            "rating": "頁面上看得到的幾則都是5分",
+            "ratingCount": "待確認。沒有總則數。",
+            "url": "https://www.hanfangyupin.com.tw/product/776061"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "brand_pr",
+          "publisher": "翰方御品",
+          "title": "極萃代謝孅燃凍新品強勢登場",
+          "url": "https://www.hanfangyupin.com.tw/article/807058",
+          "whatItContributes": "2026-10-05寫正式上市、餐前一條，以及植物素材與買一送一。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "brand_site",
+          "publisher": "翰方御品港澳站",
+          "title": "港澳站新品文",
+          "url": "https://hanfangyupinhk.com/article/195670",
+          "whatItContributes": "2026-10-06寫全新推出，植物素材與台灣站同一組，並寫燃燒脂肪、包覆油脂。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "brand_site",
+          "publisher": "翰方御品",
+          "title": "商品頁",
+          "url": "https://www.hanfangyupin.com.tw/product/776061",
+          "whatItContributes": "食用時間、全素、買1送1與買2送3的單價，以及11月以後的購買留言。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "influencer",
+          "publisher": "媽咪拜",
+          "title": "媽咪拜餐前吃法",
+          "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80",
+          "whatItContributes": "2026-10-30的口味與奇亞籽描述，以及IGOB131、Okralin、Morosil這些原料商品名。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "ecommerce",
+          "publisher": "百利市",
+          "title": "百利市10包",
+          "url": "https://www.e-payless.com.tw/product/detail/168582",
+          "whatItContributes": "10包原價1080元、售價873元。沒有成分表。品號沒有拿來當上市日。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-14",
+            "platform": "google",
+            "signal": "品牌文2026-10-05寫年度新品正式登場，買1盒送1盒。列出非洲芒果籽、秋葵、摩洛血橙、天堂椒籽、山楂、荷葉、紅薏仁、奇亞籽、菸鹼酸鉻。",
+            "url": "https://www.hanfangyupin.com.tw/article/807058"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "influencer",
+            "signal": "媽咪拜2026-10-30的分享文寫餐前15分鐘1條，並描述酸甜莓果與看得到奇亞籽。",
+            "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "other",
+            "signal": "商品頁看得到2026-11-17起的購買留言，其中兩則寫第一次買新品。顯示的分數都是5分，總則數沒有標。",
+            "url": "https://www.hanfangyupin.com.tw/product/776061"
+          }
+        ],
+        "whyTrending": "翰方2026年10月把餐前果凍寫成年度新品，12月官網仍看得到11月以後的購買留言。"
+      },
+      "vendor": {
+        "brandOwner": "翰方御品股份有限公司（官網頁尾。統一編號 83712764）",
+        "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。文案寫韓國果凍型態，沒有寫韓國工廠。",
+        "taiwanImporterOrDistributor": "翰方御品股份有限公司。頁尾地址台北市大安區忠孝東路四段212號8樓。沒有另寫代理商。"
       }
     },
     {
@@ -12642,6 +14872,287 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "油切、促進代謝、促進腸道蠕動都像功效句。纖維5400毫克是含量，不是功效結論。這次沒有改寫品牌用詞。",
+        "claimedBenefits": [
+          "全聯頁寫苦瓜萃取物和綠茶萃取物含兒茶素EGCG，促進代謝。",
+          "上市稿把品名與情境寫成油切、餐後解膩、轉換油膩感。",
+          "PChome民生頭條稿寫5400毫克膳食纖維能幫助促進腸道蠕動。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "桂格",
+            "formFactor": "飲品",
+            "isThisProduct": true,
+            "keyIngredients": "每瓶Fibersol-2 5400毫克。綠茶EGCG與苦瓜萃取毫克待確認。",
+            "name": "油切百香檸檬飲",
+            "price": "單瓶建議售價TWD 39。全聯4入特價98。",
+            "pricePerServing": "TWD 39",
+            "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "荷葉、薏仁、山楂、麥芽、甘草、羅漢果。萃取毫克待確認。每瓶約5.6大卡。",
+            "name": "漢方水荷葉薏仁",
+            "price": "TWD 789／24瓶",
+            "pricePerServing": "TWD 32.88",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "同倉庫2026-05-07那筆。這瓶是另一個配方，不是百香檸檬。",
+            "name": "桂格飲料系分離乳清蛋白",
+            "price": "TWD 249／5包",
+            "pricePerServing": "待確認。同倉庫那筆的換算這次不重開頁。",
+            "url": "https://mall.sfworldwide.com/products/milkpowder-whey-quaker-9404"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把兒茶素與苦瓜萃取的毫克寫出來。現在只有纖維5400毫克能比。",
+          "品名裡的油切改成膳食纖維與無加蔗糖，減少功效句。",
+          "單瓶39元的建議售價和全聯4入特價98元差很多。若做同類，要先決定走便利店單瓶還是量販多入。",
+          "國內負責廠商兩頁不一致。開發時把充填廠與負責廠商分開寫。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從2026-06-25的ETtoday企劃稿看到即日起上市，再用同日民生頭條對日期與5400毫克。成分與現價改看全聯和佳格商城。系列稿寫全新改版，養蔘那款明確在跟舊品比，這瓶是稿子稱為全新風味、而且成分頁對得到的那一款，沒有查到更早的同名商品。萬家福把負責廠商寫成另一家，沒有併成同一座工廠。同系列的元氣養蔘蜂蜜飲與美顏膠原莓果飲這次沒有各立一筆，因為沒有讀到同樣完整的成分順序。",
+        "scoutDate": "2026-12-14"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "未見另列過敏原。成分有蘋果、百香果、檸檬濃縮汁，以及綠茶與苦瓜萃取。",
+        "fullIngredientList": "全聯全電商與佳格商城的成分順序相同：水、蘋果濃縮汁、難消化性麥芽糊精、百香果濃縮汁、檸檬酸、香料、檸檬濃縮汁、維生素C(抗氧化劑)、蔗糖素(甜味劑)、綠茶萃取物(含兒茶素EGCG)、苦瓜萃取物(苦瓜萃取物、麥芽糊精)。全聯另把食品添加物寫成檸檬酸、香料、維生素C、蔗糖素。全聯與商品頁都寫日本專利膳食纖維Fibersol-2每瓶5400毫克。綠茶兒茶素與苦瓜萃取的毫克沒有標。原產地台灣。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "5400毫克／瓶",
+            "brandedIngredient": "Fibersol-2",
+            "name": "難消化性麥芽糊精"
+          },
+          {
+            "amountPerServing": "待確認。只寫含兒茶素EGCG，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "綠茶萃取物"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "苦瓜萃取物"
+          },
+          {
+            "amountPerServing": "待確認。列在抗氧化劑，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          }
+        ],
+        "suggestedUsage": "上市稿寫適合大餐後喝。商品頁沒有寫每日瓶數上限。"
+      },
+      "id": "quaker-passion-lemon-fiber",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-06-25",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ettoday.net/news/20260625/3180261.htm",
+          "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "450毫升×4瓶",
+            "platform": "全聯全電商",
+            "price": 98,
+            "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "450毫升×24瓶",
+            "platform": "佳格商城",
+            "price": 699,
+            "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "450毫升×4瓶",
+            "platform": "萬家福",
+            "price": 99,
+            "url": "https://online.uni-prosperity.com.tw/zh/%E6%A1%82%E6%A0%BC/1003406000104.html"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "兩則2026年6月25日的稿都寫輕保養果味飲即日起上市，百香檸檬是其中新風味，並寫出5400毫克Fibersol-2。系列文案有全新改版，同稿的養蔘蜂蜜飲是拿去和舊的補氣養蔘比濃縮液，這瓶沒有對到更早的同名頁，所以單獨列。單瓶建議售價39元，現在全聯4入特價98元，一瓶落到20多元，是便利商店與量販的低價帶，不是藥局保健的百元膠囊。差異是纖維毫克寫得出來，兒茶素與苦瓜沒有毫克，而且稿子用油切當品名。機會是劑量與通路都清楚，風險是油切與促進代謝的句子，以及兩家通路對負責廠商寫得不一樣。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "ETtoday企劃稿用系列三款果汁風味當主視覺，百香檸檬被放在大餐後的那一款。",
+            "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "無加蔗糖、低卡，每瓶5400毫克膳食纖維，百香檸檬當餐後酸飲。",
+        "promotions": [
+          "6月25日稿：全聯單入特價29元、2件49元；量販4入特價98元。",
+          "2026-12-14全聯4入標價124元、特價98元。佳格商城24瓶699元，頁面寫售完。"
+        ]
+      },
+      "names": {
+        "brand": "桂格",
+        "formFactor": "drink",
+        "productEn": "無英文品名。全聯與佳格商城都用中文品名，沒有另列完整英文品名。",
+        "productZh": "油切百香檸檬飲",
+        "variant": "450毫升"
+      },
+      "packaging": {
+        "flavours": [
+          "百香檸檬"
+        ],
+        "formFactor": "飲品",
+        "packSize": "450毫升",
+        "packagingNotes": "寶特瓶。全聯賣4入，佳格商城賣24瓶。保存期限佳格商城寫270天。",
+        "servings": "1",
+        "userExperience": "待確認。上市稿寫酸香、像手搖飲，這是品牌說法。這次沒有看到買家評價。",
+        "variants": [
+          "單瓶",
+          "4入",
+          "24入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "待確認",
+          "summary": "待確認"
+        },
+        "observedDate": "2026-12-14",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全聯全電商",
+          "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每瓶5400毫克Fibersol-2",
+          "百香果與檸檬風味，無加蔗糖",
+          "另有綠茶兒茶素與苦瓜萃取"
+        ],
+        "marketingAngle": "把大餐後的酸飲做成有膳食纖維劑量的機能飲料。",
+        "targetAudience": "外食後想喝酸甜飲料、又在意糖與熱量的人。上市稿把這瓶放在提神、美顏之外的輕盈情境。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "450毫升",
+        "price": 39,
+        "priceNote": "代表標價用2026-06-25兩則稿的單入建議售價39元。4入建議售價156元，也是一瓶39元。2026-12-14全聯4入標價124元、特價98元，特價一瓶24.5元。佳格商城24瓶劃線936元、售價699元，頁面寫售完。萬家福4瓶促銷價99元、另一欄129元。一份用一瓶。熱量這次沒有讀到數字。",
+        "pricePerServing": 39,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-14",
+        "platforms": [
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+          },
+          {
+            "platform": "佳格商城",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "launch_news",
+          "publisher": "ETtoday",
+          "title": "桂格輕保養果味飲新登場",
+          "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+          "whatItContributes": "2026-06-25即日起上市、5400毫克Fibersol-2、單入39元、4入156元，以及全聯嚐鮮價。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "launch_news",
+          "publisher": "民生頭條",
+          "title": "桂格輕保養果味飲新登場",
+          "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html",
+          "whatItContributes": "同日另一則稿，上市日、纖維毫克與單入39元一致。量販通路寫法與ETtoday略有不同。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯 油切百香檸檬飲4瓶",
+          "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+          "whatItContributes": "成分全文、5400毫克、標價124元與特價98元、佳格為國內負責廠商。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "brand_site",
+          "publisher": "佳格商城",
+          "title": "佳格商城 油切百香檸檬飲24瓶",
+          "url": "https://mall.sfworldwide.com/products/drink-energy-quaker-9513",
+          "whatItContributes": "成分與全聯相同，24瓶936元與699元，保存期限270天，頁面寫售完。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-14",
+            "platform": "google",
+            "signal": "ETtoday 2026-06-25企劃稿寫全新百香檸檬風味即日起上市，每瓶Fibersol-2 5400毫克，單入建議售價39元、4入156元，全聯單入特價29元。",
+            "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "pchome",
+            "signal": "民生頭條同日19:12的稿也寫即日起上市、5400毫克膳食纖維、單入39元。量販4入特價寫98元，通路名單和ETtoday不完全相同。",
+            "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "other",
+            "signal": "全聯全電商4入標價124元、特價98元。成分順序與佳格商城相同。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+          }
+        ],
+        "whyTrending": "桂格2026年6月25日把這瓶百香檸檬機能飲寫進輕保養系列，12月全聯4入仍掛特價98元。"
+      },
+      "vendor": {
+        "brandOwner": "佳格食品股份有限公司",
+        "manufacturer": "全聯與佳格商城把國內負責廠商寫成佳格食品股份有限公司，地址台北市內湖區瑞光路610號10樓。萬家福頁另寫宏全國際股份有限公司，地址台中市梧棲區經三路11號。兩頁沒有對成同一座工廠。",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司。全聯與佳格商城都這樣寫。沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "新聞已寫明不是藥品、沒有預防或治療效能。若後續廣告把明亮、晶亮寫成改善視力或治療眼疾，有療效宣稱風險。五項專利的號碼本次沒有核對。",
         "claimedBenefits": [
           "新聞說產品以鮑魚萃取結合漢方與五項專利原料，提供和葉黃素產品不同的營養補充。",
@@ -13482,6 +15993,274 @@
         "brandOwner": "太景生醫（太景*-KY，4157）",
         "manufacturer": "未知",
         "taiwanImporterOrDistributor": "太景生醫（官網自售，未見另外代理商名）"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "消水腫、帶走水分囤積，以及幫助消化、幫助新陳代謝，都像功效句。成分欄沒有陳皮，不能把稿子裡的陳皮當成配方。這次沒有改寫成別的說法。",
+        "claimedBenefits": [
+          "好市多頁寫嚴選山楂、麥芽，幫助消化好順暢。",
+          "好市多頁寫嚴選荷葉、薏仁，幫助新陳代謝好清爽。",
+          "品牌稿寫荷葉與薏仁順便帶走水分囤積、輕鬆消水腫，山楂、陳皮與麥芽幫助飯後消化順暢。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "天地合補",
+            "formFactor": "飲品",
+            "isThisProduct": true,
+            "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。各萃取毫克待確認。每瓶約5.6大卡。",
+            "name": "漢方水荷葉薏仁",
+            "price": "TWD 789／24瓶（2026-12-14好市多）。8月建議售價729。",
+            "pricePerServing": "TWD 32.88",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "每瓶難消化性麥芽糊精Fibersol-2 5400毫克，另有綠茶兒茶素EGCG與苦瓜萃取，毫克待確認。",
+            "name": "油切百香檸檬飲",
+            "price": "建議售價單瓶TWD 39。2026-12-14全聯4入標價124、特價98。",
+            "pricePerServing": "TWD 39（以單瓶建議售價計）",
+            "url": "https://pxbox.es.pxmart.com.tw/product/227101"
+          },
+          {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "粉狀沖泡",
+            "isThisProduct": false,
+            "keyIngredients": "每份18公克：熱量83.9大卡、蛋白質2.9公克、糖5.5公克、膳食纖維1.7公克。核桃、杏仁、薏仁沒有各自公克。",
+            "name": "核桃杏仁薏仁飲",
+            "price": "TWD 180／15入",
+            "pricePerServing": "TWD 12",
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把荷葉、薏仁、山楂、麥芽的萃取毫克補上。現在只有植物名稱和約5.6大卡，沒辦法跟其他草本飲比劑量。",
+          "文案若要寫陳皮，成分欄要真的有。好市多成分欄沒有陳皮。",
+          "消水腫這句先拿掉，改成無糖、無咖啡因、每瓶熱量，比較不容易踩宣稱。",
+          "好市多缺貨時，單瓶或6入會比較好試。24入789元對第一次喝的人門檻高。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從佳格2026-08-03新聞稿看到即日起好市多獨家，再到中央社8月4日的品牌供稿，以及今購百科8月2日的729元。成分與現價以好市多頁為準。稿子有陳皮，成分欄沒有，沒有把陳皮補進配方。沒有看到更早的同名商品頁。",
+        "scoutDate": "2026-12-14"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "好市多頁寫含麩質穀物。同廠或同線另有含魚（膠原蛋白）與奶類的產品。陳皮沒有出現在成分欄。",
+        "fullIngredientList": "好市多商品頁成分：水、荷葉薏仁萃取液(水、荷葉、甘草、山楂、薏苡仁、麥芽)、L-抗壞血酸鈉(抗氧化劑)、小蘇打、羅漢果萃取物。素食標示全素。過敏原資訊寫本產品含有含麩質之穀物，並寫與含魚（來自膠原蛋白）、奶類的產品於同一工廠或產線生產。8月3日品牌稿與8月4日中央社稿都寫荷葉、薏仁、山楂、麥芽、羅漢果、甘草，並寫每瓶450毫升約5.6大卡、無糖、無咖啡因、無香料。品牌稿後段另寫山楂、陳皮與麥芽，好市多成分欄沒有陳皮。各萃取物的毫克沒有標。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。成分欄有荷葉、薏苡仁、甘草、山楂、麥芽，沒有各自毫克。",
+            "brandedIngredient": "",
+            "name": "荷葉薏仁萃取液"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "羅漢果萃取物"
+          },
+          {
+            "amountPerServing": "品牌稿寫每瓶約5.6大卡。好市多頁沒有完整營養標示表。",
+            "brandedIngredient": "",
+            "name": "熱量"
+          }
+        ],
+        "suggestedUsage": "品牌稿寫可搭配餐食、工作補水或日常飲用。沒有寫每日瓶數上限。"
+      },
+      "id": "tiandi-lotus-jobstears-water",
+      "images": [
+        {
+          "caption": "佳格2026-08-03新聞稿的產品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260803/PIC1-1.jpg"
+        },
+        {
+          "caption": "中央社樂活情報2026-08-04採用的產品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://imgcdn.cna.com.tw/www/subwebphotos/800/2026/20260804/33173750.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-08-03",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.sfworldwide.com/news-products-page452",
+          "https://howlife.cna.com.tw/life/20260804s003.aspx"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "450毫升×24入",
+            "platform": "好市多",
+            "price": 789,
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "佳格2026年8月3日稿寫即日起於好市多獨家開賣，隔天中央社樂活情報沿用品牌稿，措辭是預計8月上旬。今購百科8月2日已貼出729元，和建議售價相同，沒有跨到別的月份。12月14日好市多標789元、一瓶32.88元，落在機能飲料的平價帶，比桂格油切百香檸檬飲的單瓶建議售價39元還低，但要整箱買。差異是配方只有幾種植物與羅漢果，沒有標出萃取毫克，稿子提到的陳皮也沒有進成分欄。機會是無糖低熱量好解釋，風險是稿裡的消水腫與消化句子容易踩宣稱，而且現在缺貨、看不到評價。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌稿產品圖是450毫升塑膠瓶，標題是漢方底蘊、純粹喝水。",
+            "url": "https://www.sfworldwide.com/news-products-page452"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "漢方底蘊，純粹喝水。無糖、無咖啡因、無香料。",
+        "promotions": [
+          "8月稿的建議售價是一箱729元。12月14日好市多標789元，沒有看到另寫折扣，頁面是缺貨。"
+        ]
+      },
+      "names": {
+        "brand": "天地合補",
+        "formFactor": "drink",
+        "productEn": "Herbal Water Lotus Leaf & Job's Tears",
+        "productZh": "漢方水荷葉薏仁",
+        "variant": "450毫升×24入"
+      },
+      "packaging": {
+        "flavours": [
+          "荷葉薏仁"
+        ],
+        "formFactor": "飲品",
+        "packSize": "450毫升×24入",
+        "packagingNotes": "好市多整箱。外箱尺寸頁面寫長41.4公分、寬27.6公分、高19.7公分，重量12.2公斤。單瓶是塑膠瓶，品牌稿的圖是450毫升。",
+        "servings": "24",
+        "userExperience": "待確認。品牌稿寫清爽、不苦、尾韻回甘，這是品牌說法。這次沒有看到買家評價。",
+        "variants": [
+          "450毫升×24入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "待確認",
+          "summary": "待確認。這次沒有統計貼文數或hashtag。"
+        },
+        "observedDate": "2026-12-14",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好市多",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "無糖、無咖啡因、無香料，每瓶約5.6大卡",
+          "荷葉、薏仁、山楂、麥芽、甘草、羅漢果，成分表短",
+          "450毫升即飲，好市多24入"
+        ],
+        "marketingAngle": "把漢方做成每天可喝的水，而不是熬煮補湯。",
+        "targetAudience": "想用無糖、無咖啡因的草本水取代含糖飲料，又習慣在好市多整箱買的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "450毫升×24入",
+        "price": 789,
+        "priceNote": "代表標價用2026-12-14好市多的789元。頁面同時寫一瓶32.88元，789/24=32.875，差在四捨五入。8月3日品牌稿的建議售價是729元。今購百科8月2日也寫729元，11月2日有更新過價格欄，這次沒有看到它改成789。好市多頁狀態是缺貨。一份用一瓶450毫升，沒有另寫每日瓶數。",
+        "pricePerServing": 32.88,
+        "servings": 24
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次打開的好市多頁沒有評價。"
+        ],
+        "observedDate": "2026-12-14",
+        "platforms": [
+          {
+            "platform": "好市多",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-14",
+          "channel": "brand_pr",
+          "publisher": "佳格食品集團",
+          "title": "天地合補推出全新漢方水荷葉薏仁",
+          "url": "https://www.sfworldwide.com/news-products-page452",
+          "whatItContributes": "2026-08-03即日起好市多獨家、450毫升、建議售價729元、約5.6大卡，以及植物素材與消水腫句子。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "launch_news",
+          "publisher": "中央社樂活情報",
+          "title": "天地合補推全新漢方水荷葉薏仁",
+          "url": "https://howlife.cna.com.tw/life/20260804s003.aspx",
+          "whatItContributes": "2026-08-04發稿，文末註明文與圖來自天地合補，寫預計8月上旬於好市多獨家。熱量與植物素材和品牌稿相同。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "ecommerce",
+          "publisher": "好市多",
+          "title": "好市多 天地合補漢方水荷葉薏仁 159833",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+          "whatItContributes": "成分全文、過敏原、製造/進口商與大園地址、789元、缺貨、一瓶32.88元。"
+        },
+        {
+          "accessed": "2026-12-14",
+          "channel": "ecommerce",
+          "publisher": "今購百科",
+          "title": "今購百科好市多159833",
+          "url": "https://www.daybuy.tw/costco/261782/",
+          "whatItContributes": "2026-08-02已貼出這箱，原價729元，用來對建議售價。不是品牌自己的上市稿。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-14",
+            "platform": "google",
+            "signal": "佳格2026-08-03稿寫即日起好市多獨家，450毫升、建議售價一箱24入729元、每瓶約5.6大卡。",
+            "url": "https://www.sfworldwide.com/news-products-page452"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "other",
+            "signal": "好市多商品159833標789元、一瓶32.88元，頁面狀態是缺貨。成分欄與8月稿的植物素材對得上，但沒有寫陳皮。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          },
+          {
+            "observedDate": "2026-12-14",
+            "platform": "google",
+            "signal": "今購百科2026-08-02已貼這箱，原價729元，和新聞稿建議售價相同。頁上記的更新時間是2026-11-02。",
+            "url": "https://www.daybuy.tw/costco/261782/"
+          }
+        ],
+        "whyTrending": "佳格2026年8月把無糖漢方水放進好市多，12月14日這箱仍掛在保健通路，但已經缺貨。"
+      },
+      "vendor": {
+        "brandOwner": "佳格食品股份有限公司",
+        "manufacturer": "佳格食品股份有限公司。好市多頁把製造/進口商寫成這家，地址是桃園市大園區和平西路一段369號。",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司。好市多頁食品業登錄字號 A-122102473-00000-9。沒有另寫代理商。"
       }
     },
     {

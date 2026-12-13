@@ -1,0 +1,251 @@
+{
+  "id": "foreceed-forslean-curve",
+  "example": false,
+  "names": {
+    "productZh": "超燃力曲線輕盈鞘蕊花",
+    "productEn": "無英文品名。官網用中文品名，品牌英文是 Foreceed。",
+    "brand": "超前專科 Foreceed",
+    "formFactor": "capsule",
+    "variant": "60顆"
+  },
+  "vendor": {
+    "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+    "manufacturer": "未知。商品頁沒有寫製造廠名稱。",
+    "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-11-06",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.niusnews.com/=P2cydy5d0",
+      "https://www.styletc.com/article/504664"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "超前專科11月6日把鞘蕊花和生物素一起推，12月14日官網仍把60顆標在1980元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.niusnews.com/=P2cydy5d0",
+        "signal": "妞新聞2026-11-06寫兩款新品，超燃力列Forslean、紅葡萄葉、白腎豆鉻與綠咖啡豆。優惠寫到12月10日10:59。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.styletc.com/article/504664",
+        "signal": "STYLE 2026-11-10寫餐前兩顆超燃力，優惠同樣寫到12月10日，單品9折、90天組84折。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/",
+        "signal": "官網商品頁標1980元、60顆、每日2顆、餐前30分鐘。沒有看到毫克。",
+        "observedDate": "2026-12-14"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "超前專科官網",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/",
+        "price": 1980,
+        "currency": "TWD",
+        "packSize": "60顆"
+      }
+    ]
+  },
+  "price": {
+    "price": 1980,
+    "currency": "TWD",
+    "packSize": "60顆",
+    "servings": 30,
+    "pricePerServing": 66,
+    "priceNote": "代表標價用2026-12-14官網的1980元。頁面兩處都是1980，沒有再顯示9折。11月稿寫到12月10日10:59單品9折、3盒84折，檔期已過。每日2顆、60顆，1980/30=66。FAQ寫每日最多2顆。"
+  },
+  "formula": {
+    "fullIngredientList": "官網商品頁沒有完整成分順序，只列四項：ForsLean毛喉鞘蕊花、Finzelberg德國紅葡萄葉、Slimbean Chromium白腎豆鉻、法國專利綠咖啡豆萃取。妞新聞2026-11-06的用詞相同，並寫白腎豆鉻和綠咖啡豆萃取有助於維持醣類正常代謝。各項毫克、鉻的微克、完整輔料都沒有出現在這兩頁。規格60顆。全素。十二歲以下、孕婦、消化不良與重大疾病患者不宜食用，這是頁面上的句子。",
+    "keyIngredients": [
+      {
+        "name": "毛喉鞘蕊花",
+        "brandedIngredient": "ForsLean",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "紅葡萄葉",
+        "brandedIngredient": "Finzelberg",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "白腎豆鉻",
+        "brandedIngredient": "Slimbean Chromium",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "綠咖啡豆萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。頁面只寫法國專利。"
+      }
+    ],
+    "suggestedUsage": "每日2顆，餐前30分鐘，搭配冷溫開水。建議放在當天食量最大的一餐之前。每日最多2顆。頁面建議連續3個月，這是品牌建議，不是食用量。",
+    "allergensOrWarnings": "全素。頁面寫特殊體質先問醫師。十二歲以下孩童、孕婦、消化不良與重大疾病患者不宜食用。"
+  },
+  "positioning": {
+    "targetAudience": "35歲以上、覺得飲食和活動沒變但體態卡住的女性。品牌把這款放在代謝，不放在生物素那款。",
+    "mainSellingPoints": [
+      "四個有原料商品名的植萃",
+      "餐前2顆，60顆約30天",
+      "和同品牌生物素是不同配方"
+    ],
+    "marketingAngle": "用餐前兩顆的鞘蕊花複方，對35歲後覺得代謝卡住的人說話。"
+  },
+  "marketInsight": {
+    "analysis": "妞新聞2026年11月6日與STYLE 11月10日都把超燃力寫成當波新品，優惠截止日都是12月10日，粒數也對上官網的每日2顆。先前官網沒有寫出顆數，這次商品頁已經寫每日2顆、1980元。毫克仍然沒有。1980元、30日、每日66元，比活沛多孅見樂90錠1200元、每日40元高，比魔立奇肌日日燃30錠2380元低。差異是原料商品名寫得出來，含量寫不出來。機會是餐前膠囊好懂，風險是燃燒、疏通循環這類句子，以及沒有製造廠名稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "妞新聞寫白腎豆鉻和綠咖啡豆萃取有助於維持醣類正常代謝。",
+      "官網FAQ寫針對停滯卡關、步伐沉重，開啟燃動、疏通循環、促進代謝。",
+      "STYLE寫靠毛喉鞘蕊花與德國紅葡萄葉把代謝循環重新開機。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "開啟燃動、疏通循環、促進代謝、向浮腫說掰掰，都像功效或體態句。維持醣類正常代謝是營養素常見句，仍然是品牌說法。毫克沒有標，不能把足量寫成已經核對過的數字。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "超前專科官網",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-14"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "超前專科官網",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/"
+    },
+    "discussionVolume": {
+      "summary": "待確認。11月有兩則上市稿，沒有統計貼文數。",
+      "source": "妞新聞、STYLE"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-14"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "11月6日稿：即日起至12月10日10:59，單品9折、90天組84折，下單送日夜雙效體驗組。",
+      "2026-12-14官網標價1980元，沒有再顯示那波折扣。"
+    ],
+    "adCreatives": [
+      {
+        "description": "妞新聞用兩款新品並排，超燃力是餐前那一款。",
+        "url": "https://www.niusnews.com/=P2cydy5d0"
+      }
+    ],
+    "keyMessaging": "35歲後的停滯，餐前兩顆，鞘蕊花加紅葡萄葉。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "超燃力曲線輕盈鞘蕊花",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "ForsLean、Finzelberg紅葡萄葉、Slimbean白腎豆鉻、法國綠咖啡豆萃取。毫克全部待確認。每日2顆。",
+        "formFactor": "膠囊",
+        "price": "TWD 1980／60顆",
+        "pricePerServing": "TWD 66",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/",
+        "isThisProduct": true
+      },
+      {
+        "name": "孅見樂錠",
+        "brand": "活沛多 NutriPlus",
+        "keyIngredients": "同倉庫那筆：每份3錠專利乳酸菌發酵複合粉800毫克。SugarLock與酵母鉻毫克待確認。",
+        "formFactor": "錠劑",
+        "price": "TWD 1200／90錠",
+        "pricePerServing": "TWD 40",
+        "url": "https://www.cosme.net.tw/products/129788",
+        "isThisProduct": false
+      },
+      {
+        "name": "日日燃膠囊",
+        "brand": "魔立奇肌",
+        "keyIngredients": "同倉庫孅見樂那筆讀到的頁面：專利天堂椒、柑橘與瓜拿納、白腎豆、專利毛喉鞘蕊花、綜合消化酵素、專利超級纖維。各項毫克待確認。每日2顆。",
+        "formFactor": "膠囊",
+        "price": "TWD 2380／30錠",
+        "pricePerServing": "TWD 158.67",
+        "url": "https://www.zhongfu-bcl.com.tw/products/fat-burn-pro",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "膠囊",
+    "packSize": "60顆",
+    "servings": "30",
+    "flavours": [],
+    "variants": ["60顆"],
+    "packagingNotes": "官網圖是盒子。頁面沒有寫瓶或鋁箔。全素。",
+    "userExperience": "待確認。沒有看到口味或吞服的評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把四個原料的每2顆毫克寫上。現在只有商品名，沒辦法核對是不是原廠建議量。",
+      "每日66元高於孅見樂的40元。若毫克補不出來，價格沒有理由站在這一層。",
+      "FAQ裡的燃燒、疏通循環先改成原料名稱與食用時間。",
+      "和同品牌11月的生物素分開賣是對的。不要做成同一盒的換口味。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_%E8%B6%85%E7%87%83%E5%8A%9B_30%E5%A4%A9(2).png",
+      "localPath": "",
+      "caption": "官網商品圖，檔名寫30天。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "超前專科2款新品上市",
+      "url": "https://www.niusnews.com/=P2cydy5d0",
+      "publisher": "妞新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-11-06把超燃力寫成新品，列出四個原料名，以及到12月10日的折扣。"
+    },
+    {
+      "title": "STYLE 口服保養整理",
+      "url": "https://www.styletc.com/article/504664",
+      "publisher": "STYLE",
+      "channel": "launch_news",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-11-10仍寫餐前兩顆，優惠截止日與妞新聞相同。同篇還有別的品牌，不是只轉載超前專科。"
+    },
+    {
+      "title": "超燃力商品頁",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/",
+      "publisher": "超前專科",
+      "channel": "brand_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "1980元、60顆、每日2顆、餐前30分鐘、全素與不宜食用的句子。沒有毫克。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-14",
+    "notes": "從2026-11-06妞新聞看到新品，再用11月10日STYLE對餐前兩顆與同一波優惠。官網這次已經寫每日2顆，和STYLE一致，所以補進日報。毫克仍然沒有，含量寫待確認。同波的超鋅生已在12月13日的日報，配方不同，這次只收鞘蕊花。沒有寫個人姓名。"
+  }
+}

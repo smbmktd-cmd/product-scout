@@ -1,0 +1,290 @@
+{
+  "id": "hanfang-metabolism-jelly",
+  "example": false,
+  "names": {
+    "productZh": "極萃代謝孅燃凍",
+    "productEn": "無英文品名。官網與港澳站都用中文品名。",
+    "brand": "翰方御品",
+    "formFactor": "other",
+    "variant": "10入"
+  },
+  "vendor": {
+    "brandOwner": "翰方御品股份有限公司（官網頁尾。統一編號 83712764）",
+    "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。文案寫韓國果凍型態，沒有寫韓國工廠。",
+    "taiwanImporterOrDistributor": "翰方御品股份有限公司。頁尾地址台北市大安區忠孝東路四段212號8樓。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-10-05",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.hanfangyupin.com.tw/article/807058",
+      "https://hanfangyupinhk.com/article/195670"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "翰方2026年10月把餐前果凍寫成年度新品，12月官網仍看得到11月以後的購買留言。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.hanfangyupin.com.tw/article/807058",
+        "signal": "品牌文2026-10-05寫年度新品正式登場，買1盒送1盒。列出非洲芒果籽、秋葵、摩洛血橙、天堂椒籽、山楂、荷葉、紅薏仁、奇亞籽、菸鹼酸鉻。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80",
+        "signal": "媽咪拜2026-10-30的分享文寫餐前15分鐘1條，並描述酸甜莓果與看得到奇亞籽。",
+        "observedDate": "2026-12-14"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.hanfangyupin.com.tw/product/776061",
+        "signal": "商品頁看得到2026-11-17起的購買留言，其中兩則寫第一次買新品。顯示的分數都是5分，總則數沒有標。",
+        "observedDate": "2026-12-14"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "翰方御品官網",
+        "url": "https://www.hanfangyupin.com.tw/product-category/top-cat-394/pcat-2025",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "分類頁2盒售價1380元、劃線2760元，單盒標價依此為1380元"
+      },
+      {
+        "platform": "百利市",
+        "url": "https://www.e-payless.com.tw/product/detail/168582",
+        "price": 873,
+        "currency": "TWD",
+        "packSize": "10包。原價1080元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "10入",
+    "servings": 10,
+    "pricePerServing": 138,
+    "priceNote": "代表標價用官網分類頁。2盒1380元、劃線2760元，所以單盒標價1380元、兩盒優惠是一盒690元。5盒2760元、劃線6900元，同樣是一盒1380元。港澳商品頁寫1盒10入。每日1條，1380/10=138。百利市同規格原價1080元、售價873元，和官網標價不同。商品頁另寫買1送1後一盒690元、買2送3後一盒552元。"
+  },
+  "formula": {
+    "fullIngredientList": "官網商品頁、10月5日品牌文、10月6日港澳文與10月30日媽咪拜文，都沒有完整成分順序，也沒有各原料毫克。已寫出的素材是：非洲芒果籽、秋葵（另寫法國秋葵萃取、Okralin）、摩洛血橙（另寫Morosil）、天堂椒籽、山楂、荷葉、紅薏仁或薏仁、奇亞籽、菸鹼酸鉻。10月30日文把非洲芒果種子萃取寫成IGOB131。全素。熱量、糖、鈉都待確認。",
+    "keyIngredients": [
+      {
+        "name": "非洲芒果種子萃取",
+        "brandedIngredient": "IGOB131",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "秋葵萃取",
+        "brandedIngredient": "Okralin",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "摩洛血橙萃取",
+        "brandedIngredient": "Morosil",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "天堂椒籽萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "菸鹼酸鉻",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日1條。10月5日文寫餐前15分鐘。商品頁問答寫餐前或餐後15分鐘內。孕婦、哺乳、特殊疾病或治療中，頁面寫先問醫師。",
+    "allergensOrWarnings": "頁面寫全素。完整過敏原標示未見。孕婦、哺乳與治療中的提醒見商品頁問答。"
+  },
+  "positioning": {
+    "targetAudience": "外食、聚餐多，想在餐前吃一條、又不想沖泡的成人。",
+    "mainSellingPoints": [
+      "果凍條，撕開即食",
+      "奇亞籽看得到",
+      "文案把多個植萃收成阻、燃、排"
+    ],
+    "marketingAngle": "把餐前管理做成酸甜果凍，而不是茶或膠囊。"
+  },
+  "marketInsight": {
+    "analysis": "品牌2026年10月5日與港澳站10月6日都把這條寫成全新上市，媽咪拜10月30日仍在教餐前吃法，官網購買留言從11月17日開始出現。單盒標價1380元、10條、一條138元，兩盒優惠才落到69元。這比超燃力每日66元的標價還高，也高過活沛多孅見樂每日40元。差異是果凍與看得到的奇亞籽，但毫克與完整成分順序都沒有。機會是劑型好入口，風險是燃燒脂肪、降低吸收、包覆油脂這些句子，以及官網1380元和百利市1080元對不齊。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "10月5日品牌文的標題寫餐前一條降低吸收。",
+      "港澳10月6日文寫幫助燃燒脂肪、包覆油脂。",
+      "商品頁與10月30日文寫菸鹼酸鉻有助維持醣類正常代謝，奇亞籽增加飽足感。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "降低吸收、燃燒脂肪、包覆油脂都像減重功效。維持醣類正常代謝是鉻的常見句，仍然是品牌說法。沒有毫克，不能把這些句子寫成已經對到的含量。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "翰方御品官網",
+        "url": "https://www.hanfangyupin.com.tw/product/776061",
+        "rating": "頁面上看得到的幾則都是5分",
+        "ratingCount": "待確認。沒有總則數。"
+      }
+    ],
+    "commonPraise": [
+      "留言寫好吃。",
+      "有一則寫晚餐前吃一包、增加飽足感。",
+      "兩則寫第一次買新品。"
+    ],
+    "commonComplaints": ["待確認。這次看到的留言沒有負評。"],
+    "observedDate": "2026-12-14"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "翰方御品官網",
+      "url": "https://www.hanfangyupin.com.tw/product/776061"
+    },
+    "discussionVolume": {
+      "summary": "官網看得到2026-11-17、12-03、12-04、12-07、12-09的購買留言。總則數待確認。",
+      "source": "翰方御品商品頁"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-14"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "待確認。10月30日是媽咪拜上的品牌分享，這次不記個人姓名。",
+        "platform": "媽咪拜",
+        "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80"
+      }
+    ],
+    "promotions": [
+      "10月5日文寫新品買1盒送1盒。",
+      "商品頁寫買1送1後一盒690元，買2送3後一盒552元。",
+      "百利市原價1080元、售價873元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌文主圖是莓果果凍條，句子是餐前一條。",
+        "url": "https://www.hanfangyupin.com.tw/article/807058"
+      }
+    ],
+    "keyMessaging": "一天一條，餐前果凍，酸甜莓果加奇亞籽。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "極萃代謝孅燃凍",
+        "brand": "翰方御品",
+        "keyIngredients": "非洲芒果籽、秋葵、摩洛血橙、天堂椒籽、山楂、荷葉、薏仁、奇亞籽、菸鹼酸鉻。毫克全部待確認。",
+        "formFactor": "果凍",
+        "price": "官網單盒標價TWD 1380／10入。兩盒優惠後一盒690。",
+        "pricePerServing": "TWD 138（以標價計）",
+        "url": "https://www.hanfangyupin.com.tw/product/776061",
+        "isThisProduct": true
+      },
+      {
+        "name": "超燃力曲線輕盈鞘蕊花",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "ForsLean、紅葡萄葉、白腎豆鉻、綠咖啡豆萃取。毫克待確認。每日2顆。",
+        "formFactor": "膠囊",
+        "price": "TWD 1980／60顆",
+        "pricePerServing": "TWD 66",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPCOFO60X01/",
+        "isThisProduct": false
+      },
+      {
+        "name": "孅見樂錠",
+        "brand": "活沛多 NutriPlus",
+        "keyIngredients": "每份3錠專利乳酸菌發酵複合粉800毫克。其餘毫克待確認。",
+        "formFactor": "錠劑",
+        "price": "TWD 1200／90錠",
+        "pricePerServing": "TWD 40",
+        "url": "https://www.cosme.net.tw/products/129788",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "果凍條",
+    "packSize": "10入",
+    "servings": "10",
+    "flavours": ["莓果"],
+    "variants": ["1盒", "2盒", "5盒", "7盒"],
+    "packagingNotes": "獨立條裝，撕開即食。文案寫韓國果凍型態，沒有寫產地證明。全素。",
+    "userExperience": "官網留言寫好吃、晚餐前有飽足感。媽咪拜10月30日文寫酸甜莓果、有奇亞籽、淡淡蘋果味，那是分享文的說法。負評這次沒看到。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "先補完整成分順序和每一條的毫克。現在只有原料名單，果凍好不好做無法從公開頁判斷。",
+      "標價一條138元偏高。兩盒優惠69元才接近超燃力的每日66元，單盒標價要有理由。",
+      "降低吸收、燃燒脂肪、包覆油脂先從標題拿掉，留下餐前一條與奇亞籽。",
+      "官網1380元、百利市1080元要對齊，不然比較表會失真。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.sa-gua.com/hanfangyupin/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81/%E5%AD%85%E7%87%83%E5%87%8D/%E5%95%86%E5%93%81%E5%9C%96/260911-%E5%AE%98%E7%B6%B2-%E9%A6%96%E5%9C%96%E5%AD%85%E7%87%83%E5%87%8D-02.jpg",
+      "localPath": "",
+      "caption": "官網商品首圖。檔名有260911，沒有把它當成上市日。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "極萃代謝孅燃凍新品強勢登場",
+      "url": "https://www.hanfangyupin.com.tw/article/807058",
+      "publisher": "翰方御品",
+      "channel": "brand_pr",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-10-05寫正式上市、餐前一條，以及植物素材與買一送一。"
+    },
+    {
+      "title": "港澳站新品文",
+      "url": "https://hanfangyupinhk.com/article/195670",
+      "publisher": "翰方御品港澳站",
+      "channel": "brand_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-10-06寫全新推出，植物素材與台灣站同一組，並寫燃燒脂肪、包覆油脂。"
+    },
+    {
+      "title": "商品頁",
+      "url": "https://www.hanfangyupin.com.tw/product/776061",
+      "publisher": "翰方御品",
+      "channel": "brand_site",
+      "accessed": "2026-12-14",
+      "whatItContributes": "食用時間、全素、買1送1與買2送3的單價，以及11月以後的購買留言。"
+    },
+    {
+      "title": "媽咪拜餐前吃法",
+      "url": "https://img.mamibuy.com.tw/talk/article/261538/%E7%BF%B0%E6%96%B9%E5%BE%A1%E5%93%81%E5%AD%85%E7%87%83%E5%87%8D%E6%80%8E%E9%BA%BC%E5%90%83%E6%89%8D%E6%9C%89%E6%95%88%E9%A4%90%E5%89%8D15%E5%88%86%E9%90%98%E4%B8%80",
+      "publisher": "媽咪拜",
+      "channel": "influencer",
+      "accessed": "2026-12-14",
+      "whatItContributes": "2026-10-30的口味與奇亞籽描述，以及IGOB131、Okralin、Morosil這些原料商品名。"
+    },
+    {
+      "title": "百利市10包",
+      "url": "https://www.e-payless.com.tw/product/detail/168582",
+      "publisher": "百利市",
+      "channel": "ecommerce",
+      "accessed": "2026-12-14",
+      "whatItContributes": "10包原價1080元、售價873元。沒有成分表。品號沒有拿來當上市日。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-14",
+    "notes": "從媽咪拜2026-10-30的吃法文追到品牌10月5日與港澳10月6日的上市文，再對官網價格與11月以後的留言。完整成分表與毫克沒有公開，含量寫待確認。圖片檔名260911與百利市品號沒有日期句子，不拿來改上市日。沒有寫個人姓名。"
+  }
+}
