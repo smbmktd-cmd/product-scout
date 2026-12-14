@@ -1,0 +1,303 @@
+{
+  "id": "quaker-five-black-sesame",
+  "example": false,
+  "names": {
+    "productZh": "5黑芝麻多穀飲",
+    "productEn": "無英文品名。佳格中文稿與商品頁都用中文品名。",
+    "brand": "桂格",
+    "formFactor": "drink",
+    "variant": "280毫升"
+  },
+  "vendor": {
+    "brandOwner": "佳格食品股份有限公司（新聞稿頁尾）",
+    "manufacturer": "未知。2026-05-08佳格稿與商品頁沒有寫這款的製造廠。",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產穀飲，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-05-07",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://playing.ltn.com.tw/article/32512",
+      "https://www.sfworldwide.com/news-products-page434"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "桂格2026年5月把黑白兩款穀飲一起上架，10月又拿下風味評鑑二星，全家8月仍把五黑原價寫成35元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://playing.ltn.com.tw/article/32512",
+        "signal": "自由時報2026-05-07 14:44寫雙新品即日起上架，超商兩件50元，920毫升量販嚐鮮59元。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.sfworldwide.com/news-products-page460",
+        "signal": "佳格2026-10-28稿寫5黑、5白獲 A.A. Taste Awards 二星，並稱它們是2026年新品，和既有喝的燕麥飲分開。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.nownews.com/news/6870690",
+        "signal": "NOWnews 2026-08-31寫全家8月31日至9月4日五黑買一送一，原價35元、特價18元。",
+        "observedDate": "2026-12-15"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全家便利商店",
+        "url": "https://www.nownews.com/news/6870690",
+        "price": 35,
+        "currency": "TWD",
+        "packSize": "280毫升。2026-08-31報導寫原價35元"
+      },
+      {
+        "platform": "7-ELEVEN",
+        "url": "https://www.sfworldwide.com/news-products-page434",
+        "price": 29,
+        "currency": "TWD",
+        "packSize": "上市嚐鮮單件29元，2026-05-08至05-12；兩件50元"
+      }
+    ]
+  },
+  "price": {
+    "price": 35,
+    "currency": "TWD",
+    "packSize": "280毫升",
+    "servings": 1,
+    "pricePerServing": 35,
+    "priceNote": "代表標價用 NOWnews 2026-08-31寫的全家原價35元，一瓶當一份，35/1=35。佳格2026-05-08稿寫7-ELEVEN即日起至5月12日單件嚐鮮29元、任選兩件50元；全聯、家樂福、愛買的920毫升嚐鮮59元。280毫升的常態價在5月稿沒有另外寫。LINE購物曾索引萬家福280毫升促銷28元，不拿來當原價。"
+  },
+  "formula": {
+    "fullIngredientList": "河馬眼睛標示收錄頁列出的280毫升成分順序：水、燕麥、黑芝麻粉、黑豆粉、黑藜麥粉、黑糯米粉、黑麥粉、結蘭膠。同站920毫升頁的順序是水、燕麥、黑芝麻粉、黑麥粉、黑豆粉、黑糯米粉、黑藜麥粉、結蘭膠，原料相同、次要穀粉順序不同。佳格商品頁沒有重貼這個順序，只寫黑芝麻、黑糯米、黑藜麥、黑麥、黑豆，以及燕麥顆粒、無加糖、無添加香料。280毫升標示數字：熱量121.5大卡、蛋白質3.6公克、脂肪4.5公克、飽和脂肪0.8公克、反式脂肪0公克、碳水化合物17.9公克、糖8.1公克、鈉14毫克。標示頁沒有寫這組數字的分母；920毫升頁寫每份306毫升、熱量132.9大卡，按280/306換算約為121.5大卡，所以這組數字和一瓶280毫升對得上。各穀粉公克數待確認。",
+    "keyIngredients": [
+      {
+        "name": "黑芝麻粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。標示有名稱，沒有公克。"
+      },
+      {
+        "name": "黑豆粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "黑藜麥粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "黑糯米粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "黑麥粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "燕麥",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。一瓶280毫升標示熱量121.5大卡、糖8.1公克、鈉14毫克。"
+      }
+    ],
+    "suggestedUsage": "開瓶即飲。佳格沒有寫每日瓶數。這次以一瓶280毫升當一份。",
+    "allergensOrWarnings": "成分有燕麥與黑麥，穀物過敏待確認。商品頁寫無加糖、無添加香料。沒有看到完整警語，待確認。"
+  },
+  "positioning": {
+    "targetAudience": "想喝得到穀物顆粒、又不要額外加糖的上班族。",
+    "mainSellingPoints": [
+      "黑芝麻、黑糯米、黑藜麥、黑麥、黑豆",
+      "無加糖、無添加香料",
+      "燕麥顆粒有嚼感"
+    ],
+    "marketingAngle": "把黑色穀物做成便利商店隨手一瓶的日常飲。"
+  },
+  "marketInsight": {
+    "analysis": "佳格在2026年5月7日的新聞與隔日品牌稿都寫即日起上架，10月再以風味獎把這瓶和既有燕麥飲分開，所以不是舊燕麥飲換口味。超商一瓶原價約35元、上市嚐鮮29元，和天地合補漢方水單瓶約30元同帶，比丹特15包180元的沖泡粉更接近隨手喝。差異是五種黑色穀粉加結蘭膠，甜味來自穀物本身，糖仍有8.1公克。機會是無加糖穀飲在超商還能做小瓶，風險是滋養、由內而外這類句子沒有核准功效，而且各穀粉沒有公克，沒辦法跟競品比營養密度。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說五種黑色食材提供深層滋養，讓烏黑細膩由內而外散發。",
+      "品牌說無加糖，甜味來自穀物水解。"
+    ],
+    "certifications": [
+      "佳格2026-10-28稿寫 A.A. Taste Awards 二星"
+    ],
+    "claimRiskNote": "深層滋養、烏黑由內而外不是食品許可的功效句。這是穀物飲，不要寫成變黑、養髮或治療。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "待確認",
+        "url": "待確認",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到超商或電商的星等與留言。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "待確認"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全家便利商店",
+      "url": "https://www.nownews.com/news/6870690"
+    },
+    "discussionVolume": {
+      "summary": "5月有自由、PChome、佳格三則上市稿，10月有風味獎稿，8月全家仍掛原價35元。沒有銷量或留言則數。",
+      "source": "自由時報、佳格、NOWnews"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-15"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "7-ELEVEN 2026-05-08至05-12單件29元、任選兩件50元。",
+      "全家、萊爾富至05-26任選兩件50元。",
+      "全聯、大全聯05-08至05-21，920毫升嚐鮮59元。家樂福05-20至06-02同樣59元。",
+      "全家2026-08-31至09-04買一送一，報導寫原價35元、特價18元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "佳格2026-05-08新聞稿封面，黑白兩瓶並排。",
+        "url": "https://www.sfworldwide.com/news-products-page434"
+      }
+    ],
+    "keyMessaging": "黑滋養，無加糖，喝得到燕麥顆粒。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "5黑芝麻多穀飲",
+        "brand": "桂格",
+        "keyIngredients": "水、燕麥、黑芝麻粉、黑豆粉、黑藜麥粉、黑糯米粉、黑麥粉、結蘭膠。280毫升熱量121.5大卡、糖8.1公克。各粉公克待確認。",
+        "formFactor": "飲料",
+        "price": "TWD 35／280毫升",
+        "pricePerServing": "TWD 35",
+        "url": "https://www.sfworldwide.com/quakercereal/555-224-product229",
+        "isThisProduct": true
+      },
+      {
+        "name": "漢方水荷葉薏仁",
+        "brand": "天地合補",
+        "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。各萃取毫克待確認。每瓶約5.6大卡。",
+        "formFactor": "飲料",
+        "price": "TWD 789／450毫升×24入",
+        "pricePerServing": "789/24約TWD 32.88",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "isThisProduct": false
+      },
+      {
+        "name": "核桃杏仁薏仁飲",
+        "brand": "丹特 DAMTUH",
+        "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 180／15包",
+        "pricePerServing": "TWD 12",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "280毫升，另有920毫升",
+    "servings": "280毫升以1瓶為1份",
+    "flavours": [
+      "黑芝麻穀香"
+    ],
+    "variants": [
+      "280毫升",
+      "920毫升"
+    ],
+    "packagingNotes": "超商賣280毫升，量販與全聯有920毫升。佳格寫有燕麥顆粒。瓶材質待確認。",
+    "userExperience": "待確認。沒有讀到消費者評語。品牌自己寫醇厚芝麻香、有咀嚼感。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把五種黑色穀粉的每瓶公克寫出來，現在只有名稱和整瓶熱量。",
+      "一瓶35元、糖8.1公克，若要打無加糖，可同時標每100毫升糖，避免和更低糖的漢方水比輸。",
+      "280與920毫升的成分順序在標示收錄頁不完全一樣，量產品應固定一種順序。",
+      "不要用烏黑由內而外當主標，改講無加糖與顆粒口感。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.sfworldwide.com/quakercereal/storage/architecture/product~223/PC/pro-2.png",
+      "localPath": "",
+      "caption": "桂格商品頁的5黑芝麻多穀飲",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260511/COVER.jpg",
+      "localPath": "",
+      "caption": "2026-05-08佳格新聞稿封面，黑白兩款並排",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "自由時報：桂格5黑5白雙新品",
+      "url": "https://playing.ltn.com.tw/article/32512",
+      "publisher": "自由時報",
+      "channel": "launch_news",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-05-07即日起上架，以及兩件50元、920毫升59元"
+    },
+    {
+      "title": "佳格新聞稿：5黑5白穀飲",
+      "url": "https://www.sfworldwide.com/news-products-page434",
+      "publisher": "佳格食品",
+      "channel": "brand_pr",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-05-08稿交叉核對即日起，7-ELEVEN單件29元，五種黑色食材與無加糖"
+    },
+    {
+      "title": "桂格5黑商品頁",
+      "url": "https://www.sfworldwide.com/quakercereal/555-224-product229",
+      "publisher": "佳格食品",
+      "channel": "brand_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "280與920毫升、通路名單、無加糖與燕麥顆粒"
+    },
+    {
+      "title": "河馬眼睛標示收錄",
+      "url": "https://app.littlehippobread.com.tw/green-list/af2de802-e0c8-46d4-b5f4-4bf5ed82b369",
+      "publisher": "河馬眼睛",
+      "channel": "buyer_review",
+      "accessed": "2026-12-15",
+      "whatItContributes": "280毫升成分順序與營養數字。頁面直接打開是空白殼，文字來自該頁索引。"
+    },
+    {
+      "title": "NOWnews 全家原價",
+      "url": "https://www.nownews.com/news/6870690",
+      "publisher": "NOWnews",
+      "channel": "launch_news",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-08-31五黑原價35元"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-15",
+    "notes": "從佳格2026-05-08新聞稿看到雙新品，再用自由時報2026-05-07的即日起交叉核對，沒有跨月。成分順序與營養數字來自河馬眼睛的標示收錄，官網沒有重貼完整成分表。原價用8月全家報導的35元，5月的29元標成嚐鮮價。5白是另一個配方，另立一筆。"
+  }
+}

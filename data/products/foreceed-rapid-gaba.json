@@ -1,0 +1,284 @@
+{
+  "id": "foreceed-rapid-gaba",
+  "example": false,
+  "names": {
+    "productZh": "超速沉夜間釋壓高濃度GABA",
+    "productEn": "Rapid-Sleep Stress Relief Formula with GABA",
+    "brand": "超前專科 Foreceed",
+    "formFactor": "tablet",
+    "variant": "30錠"
+  },
+  "vendor": {
+    "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+    "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。",
+    "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-05-13",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+      "https://www.cosme.net.tw/products/128179"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "超前專科2026年5月13日首波就把這錠寫成夜間配方，12月 @cosme 人氣77、標價仍是1380元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+        "signal": "早安健康2026-05-13寫品牌當日推出，超速沉用95% PharmaGABA、ETAS蘆筍、番紅花、甘胺酸鎂、蛋殼鈣、芝麻萃取與香蜂草，並寫速崩加緩釋雙層錠。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/128179",
+        "signal": "@cosme 上市日期2026.05.13，30入，價格1380元，人氣77，升火1，買過0。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.cosme.net.tw/beautynews/30503",
+        "signal": "@cosme 2026-05-17的上市稿把13日首波四款寫在一起，超速沉的原料名單與早安健康同日稿一致。",
+        "observedDate": "2026-12-15"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "超前專科官網",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPGABA30X01/",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "30錠。這一讀劃線1380、售價1339"
+      },
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/128179",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "30入"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "30錠",
+    "servings": 15,
+    "pricePerServing": 92,
+    "priceNote": "代表標價用 @cosme 與官網活動頁的1380元。商品頁這一讀售價1339元、劃線1380元。每日2錠、30錠是15份，1380/15=92。若用1339元，每份89.27元。FindPrice 在2026年11月的索引曾出現 iOPEN Mall 1000元，和官網標價不同，不拿來當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "官網商品頁、@cosme 與2026-05-13早安健康稿都沒有完整輔料順序，也沒有各原料毫克。已點名的原料是：95%高純度日本 PharmaGABA、北海道 ETAS 蘆筍萃取、Saffranat 番紅花萃取、美國專利複合甘胺酸鎂、西班牙專利蛋殼鈣、專利芝麻萃取物、香蜂草。劑型是速崩加緩釋雙層錠。各項毫克待確認。",
+    "keyIngredients": [
+      {
+        "name": "γ-胺基丁酸",
+        "brandedIngredient": "PharmaGABA",
+        "amountPerServing": "待確認。上市稿只寫95%高純度，沒有毫克。"
+      },
+      {
+        "name": "蘆筍萃取",
+        "brandedIngredient": "ETAS",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "番紅花萃取",
+        "brandedIngredient": "Saffranat",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "甘胺酸鎂",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。上市稿寫美國專利複合甘胺酸鎂。"
+      },
+      {
+        "name": "蛋殼鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。上市稿寫西班牙專利蛋殼鈣。"
+      }
+    ],
+    "suggestedUsage": "睡前半小時，每日2錠，搭配冷溫開水。一日請勿超過2錠。官網建議連續食用1個月。",
+    "allergensOrWarnings": "含芝麻、蛋及其製品。蛋素可食。避免同時飲酒，或與降血壓、鎮靜、癲癇藥物一起用。孕婦、授乳者、嬰幼兒須先問醫師。官網另寫不要和安眠藥一起用，除非醫師評估過。"
+  },
+  "positioning": {
+    "targetAudience": "35歲以上、夜間難關機的女性。",
+    "mainSellingPoints": [
+      "速崩加緩釋雙層錠",
+      "點名 PharmaGABA、ETAS 蘆筍與番紅花",
+      "睡前半小時2錠"
+    ],
+    "marketingAngle": "把睡前兩錠做成35歲以後的關機儀式。"
+  },
+  "marketInsight": {
+    "analysis": "這錠跟超前專科2026年5月13日的首波一起出來，12月 @cosme 人氣77，但買過仍是0，熱度停在瀏覽而不是評價。台灣助眠錠的每日成本，恩基60粒1080元、每日2粒是36元，威德好眠60粒優惠1480元、每日2粒約49元，這款30粒1380元、每日2粒是92元，落在更高的一檔。差異是雙層錠，並把 GABA、蘆筍與番紅花寫在同一顆，可是毫克沒有公開。機會是35歲以上女性的夜間劑型還能把含量寫清楚來拉開距離，風險是幫助入睡的句子若沒有健康食品標章很容易越線，而且完整成分表仍待確認。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說高純度 PharmaGABA 讓人進入安穩狀態。",
+      "品牌說 ETAS 蘆筍萃取用來穩住較長的沉靜。",
+      "品牌說雙層錠先快速釋放、睡眠期間再持續釋放。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "上市稿與商品頁有幫助入睡、關機、沒有依賴性等句子。這些不是藥品適應症，若沒有健康食品標章，生理功能廣告有風險。頁面沒有寫健康食品字號。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/128179",
+        "rating": "待確認",
+        "ratingCount": "人氣77、升火1、買過0。沒有星等。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。@cosme 買過0，沒有心得可整理。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-15"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "@cosme",
+      "url": "https://www.cosme.net.tw/products/128179"
+    },
+    "discussionVolume": {
+      "summary": "@cosme 人氣77、升火1、買過0。沒有看到銷售件數或社群則數。",
+      "source": "https://www.cosme.net.tw/products/128179"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-15"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "早安健康稿寫2026-05-13至05-31全館新品7折起，並有北海道機票抽獎。",
+      "2026-12-15商品頁售價1339元、劃線1380元；活動頁與 @cosme 仍標1380元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "早安健康2026-05-13的品牌上市稿，把超速沉放在首波四款裡。",
+        "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+      }
+    ],
+    "keyMessaging": "35歲以後，睡前兩錠把夜晚關掉。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "超速沉夜間釋壓高濃度GABA",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "PharmaGABA、ETAS蘆筍、Saffranat番紅花、甘胺酸鎂、蛋殼鈣。毫克待確認。",
+        "formFactor": "雙層錠",
+        "price": "TWD 1380／30錠",
+        "pricePerServing": "TWD 92（每日2錠）",
+        "url": "https://www.cosme.net.tw/products/128179",
+        "isThisProduct": true
+      },
+      {
+        "name": "初抗抗GABA鎂益夜",
+        "brand": "恩基生醫",
+        "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、Aquamin F。每份毫克在既有商品頁仍待確認。",
+        "formFactor": "膠囊",
+        "price": "TWD 1080／60粒",
+        "pricePerServing": "TWD 36（每日2粒）",
+        "url": "https://www.enkibio.com/products/magensium",
+        "isThisProduct": false
+      },
+      {
+        "name": "益生菌好眠專用",
+        "brand": "威德",
+        "keyIngredients": "商品頁寫每日2粒：ProGA28 450毫克（含GABA 90毫克）、Sensoril 250毫克、色胺酸70毫克、芝麻萃取物10毫克。",
+        "formFactor": "膜衣錠",
+        "price": "官網優惠TWD 1480／60粒，劃線1990",
+        "pricePerServing": "1480/30約TWD 49.33（每日2粒）",
+        "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics-sleep-support",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "tablet",
+    "packSize": "30錠",
+    "servings": "15份，每日2錠",
+    "flavours": [],
+    "variants": [
+      "30錠"
+    ],
+    "packagingNotes": "速崩加緩釋雙層錠。官網寫不可國外配送。盒型尺寸與瓶或鋁箔這次沒有寫。",
+    "userExperience": "待確認。@cosme 買過0，沒有口味或好不好吞的心得。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每2錠的 PharmaGABA、蘆筍、番紅花與鎂毫克寫上，現在只有原料名。",
+      "每日92元高於威德約49元與恩基36元，若含量沒有更高，價格要有對照表才站得住。",
+      "30錠只有15天，可做60錠把單日價格拉近一個月份。",
+      "文案改成營養補充，不要寫幫助入睡或沒有依賴性。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_261029_商品輪播圖_GABA_00.jpg",
+      "localPath": "",
+      "caption": "官網商品輪播的超速沉包裝",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128179/1/128179_20260716072905nJTSRFrmsD.jpg",
+      "localPath": "",
+      "caption": "@cosme 商品圖",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "愛康推出超前專科，首波含超速沉",
+      "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+      "publisher": "早安健康",
+      "channel": "launch_news",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-05-13當日推出，以及原料名稱與雙層錠"
+    },
+    {
+      "title": "@cosme 超速沉商品頁",
+      "url": "https://www.cosme.net.tw/products/128179",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-15",
+      "whatItContributes": "上市日期2026.05.13、1380元、人氣77、英文品名"
+    },
+    {
+      "title": "超速沉官網商品頁",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPGABA30X01/",
+      "publisher": "超前專科",
+      "channel": "brand_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "每日2錠、過敏原、1339與1380元、愛康公司資料"
+    },
+    {
+      "title": "@cosme 上市稿",
+      "url": "https://www.cosme.net.tw/beautynews/30503",
+      "publisher": "@cosme",
+      "channel": "brand_pr",
+      "accessed": "2026-12-15",
+      "whatItContributes": "交叉核對5月13日首波，原料名單與早安健康一致"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-15",
+    "notes": "從早安健康2026-05-13的品牌上市稿看到超速沉，再到 @cosme 商品頁對上同一個上市日與1380元，最後用官網核對吃法、過敏原與當日售價。毫克與完整成分表三個頁面都沒有，維持待確認。同日首波的超控力、超覺醒已在較早日報，這次只補還沒收的夜間錠。"
+  }
+}

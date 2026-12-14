@@ -1,0 +1,302 @@
+{
+  "id": "quaker-five-white-tremella",
+  "example": false,
+  "names": {
+    "productZh": "5白銀耳薏仁穀飲",
+    "productEn": "無英文品名。佳格中文稿與商品頁都用中文品名。",
+    "brand": "桂格",
+    "formFactor": "drink",
+    "variant": "920毫升"
+  },
+  "vendor": {
+    "brandOwner": "佳格食品股份有限公司（新聞稿頁尾）",
+    "manufacturer": "未知。2026-05-08佳格稿與商品頁沒有寫這款的製造廠。",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產穀飲，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-05-07",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html",
+      "https://www.sfworldwide.com/news-products-page434"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "這瓶和5黑同一天上市，配方是銀耳薏仁而不是黑芝麻，10月同樣拿到風味評鑑二星，萬家福仍標920毫升原價88元。",
+    "trendSignals": [
+      {
+        "platform": "pchome",
+        "url": "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html",
+        "signal": "PChome 新頭條2026-05-07 15:15寫雙新品即日起上架，並點名白薏仁、白芝麻、銀耳、山藥、蓮子。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.sfworldwide.com/news-products-page460",
+        "signal": "佳格2026-10-28稿把5白和5黑一起寫成2026年新品，同獲 A.A. Taste Awards 二星。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "other",
+        "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html",
+        "signal": "萬家福商品頁標920毫升促銷59元、原價88元。",
+        "observedDate": "2026-12-15"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "萬家福",
+        "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html",
+        "price": 88,
+        "currency": "TWD",
+        "packSize": "920毫升。促銷59元、原價88元"
+      },
+      {
+        "platform": "7-ELEVEN",
+        "url": "https://www.sfworldwide.com/news-products-page434",
+        "price": 29,
+        "currency": "TWD",
+        "packSize": "280毫升上市嚐鮮單件29元。常態價待確認"
+      }
+    ]
+  },
+  "price": {
+    "price": 88,
+    "currency": "TWD",
+    "packSize": "920毫升",
+    "servings": 3,
+    "pricePerServing": 29.33,
+    "priceNote": "代表標價用萬家福920毫升原價88元、促銷59元。河馬眼睛920毫升頁寫每份306毫升。920/306約3.01，以3份計，88/3=29.333…，記入29.33。280毫升在5月稿只有嚐鮮單件29元、兩件50元，全家8月報導只寫了五黑原價35元，五白280毫升常態價待確認。"
+  },
+  "formula": {
+    "fullIngredientList": "河馬眼睛280毫升標示收錄：水、燕麥、銀耳、烤焙小麥粉、白芝麻醬、結蘭膠、白薏仁粉、白芝麻粉、綜合核果粉（蓮子、大薏仁、紫米、山藥、百合、松子、核桃、南瓜子、白果）。同站920毫升頁原料相同，順序改成白薏仁粉較前、銀耳較後。佳格商品頁沒有重貼順序，只寫白薏仁、白芝麻、銀耳、山藥、蓮子，以及燕麥顆粒、銀耳顆粒、無加糖、無添加香料。280毫升標示數字：熱量95.7大卡、蛋白質3.1公克、脂肪3.1公克、飽和脂肪0.6公克、反式脂肪0公克、碳水化合物15.1公克、糖5.3公克、鈉14毫克。920毫升頁寫每份306毫升、熱量104.6大卡，按280/306換算約為95.7大卡。各原料公克數待確認。",
+    "keyIngredients": [
+      {
+        "name": "銀耳",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "白薏仁粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "白芝麻",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。標示分成白芝麻醬與白芝麻粉。"
+      },
+      {
+        "name": "山藥",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。寫在綜合核果粉裡。"
+      },
+      {
+        "name": "蓮子",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。寫在綜合核果粉裡。"
+      },
+      {
+        "name": "燕麥",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。280毫升標示熱量95.7大卡、糖5.3公克、鈉14毫克。"
+      }
+    ],
+    "suggestedUsage": "開瓶即飲。佳格沒有寫每日瓶數。920毫升依標示收錄頁每份306毫升，約3份。",
+    "allergensOrWarnings": "成分有小麥、燕麥、芝麻與堅果（松子、核桃、南瓜子、白果）。完整警語待確認。商品頁寫無加糖、無添加香料。"
+  },
+  "positioning": {
+    "targetAudience": "想喝銀耳薏仁、又要無加糖的日常補充者。",
+    "mainSellingPoints": [
+      "白薏仁、白芝麻、銀耳、山藥、蓮子",
+      "燕麥顆粒加銀耳顆粒",
+      "無加糖、無添加香料"
+    ],
+    "marketingAngle": "用白色穀物與銀耳顆粒，做一瓶滑順的無加糖穀飲。"
+  },
+  "marketInsight": {
+    "analysis": "5白和5黑在2026年5月7日同一波上市，原料從黑芝麻五穀換成銀耳薏仁與堅果粉，不是同一瓶換口味。920毫升萬家福原價88元、約3份、每份29元，和5黑280毫升35元一瓶接近，也和天地合補漢方水單瓶約33元同帶。差異是看得到銀耳，並把蓮子、山藥放進綜合粉，糖約5.3公克，低於5黑的8.1公克。機會是白色潤養在超商還能做家庭號，風險是植物膠質、柔潤這類句子沒有核准功效，而且綜合核果粉沒有拆開公克。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說白色食材提供天然植物膠質與多醣體，是日常柔潤滋養的選擇。",
+      "品牌說無加糖，甜味來自穀物水解。"
+    ],
+    "certifications": [
+      "佳格2026-10-28稿寫 A.A. Taste Awards 二星"
+    ],
+    "claimRiskNote": "柔潤滋養、植物膠質不是食品許可的美容或療效句。不要寫成美白、保濕或治療。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "待確認",
+        "url": "待確認",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到星等與留言。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "待確認"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "萬家福",
+      "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+    },
+    "discussionVolume": {
+      "summary": "5月上市稿與10月風味獎稿都把5白和5黑寫在一起。沒有單獨的銷量或留言則數。",
+      "source": "PChome 新頭條、佳格"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-15"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "7-ELEVEN 2026-05-08至05-12，280毫升單件29元、與5黑任選兩件50元。",
+      "全聯、大全聯05-08至05-21，920毫升嚐鮮59元。",
+      "萬家福這一讀920毫升促銷59元、原價88元，活動截止日待確認。"
+    ],
+    "adCreatives": [
+      {
+        "description": "佳格新聞稿內文圖是5白銀耳薏仁穀飲與燕麥、銀耳原料。",
+        "url": "https://www.sfworldwide.com/news-products-page434"
+      }
+    ],
+    "keyMessaging": "白潤養，銀耳顆粒，無加糖。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "5白銀耳薏仁穀飲",
+        "brand": "桂格",
+        "keyIngredients": "銀耳、白薏仁、白芝麻、山藥、蓮子、燕麥、結蘭膠。280毫升熱量95.7大卡、糖5.3公克。各原料公克待確認。",
+        "formFactor": "飲料",
+        "price": "TWD 88／920毫升",
+        "pricePerServing": "TWD 29.33（每份306毫升、約3份）",
+        "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html",
+        "isThisProduct": true
+      },
+      {
+        "name": "漢方水荷葉薏仁",
+        "brand": "天地合補",
+        "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。每瓶約5.6大卡。各萃取毫克待確認。",
+        "formFactor": "飲料",
+        "price": "TWD 789／450毫升×24入",
+        "pricePerServing": "789/24約TWD 32.88",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "isThisProduct": false
+      },
+      {
+        "name": "核桃杏仁薏仁飲",
+        "brand": "丹特 DAMTUH",
+        "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 180／15包",
+        "pricePerServing": "TWD 12",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "920毫升，另有280毫升",
+    "servings": "約3份（標示收錄頁每份306毫升）",
+    "flavours": [
+      "銀耳薏仁"
+    ],
+    "variants": [
+      "280毫升",
+      "920毫升"
+    ],
+    "packagingNotes": "佳格寫有燕麥顆粒與銀耳顆粒。萬家福頁寫冷藏、保存約12天，和常溫超商瓶是否同一溫層待確認。瓶材質待確認。",
+    "userExperience": "待確認。沒有讀到消費者評語。品牌自己寫清爽滑順、有銀耳咀嚼感。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把銀耳、薏仁、芝麻的每份公克從綜合粉裡拆開，現在只有整瓶熱量。",
+      "920毫升原價88元、每份約29元，可對照280毫升常態價；五白的280毫升原價這次沒有看到。",
+      "冷藏12天與常溫超商瓶若是不同規格，包裝要寫清楚，避免和家庭號混成同一保存條件。",
+      "主標放無加糖與銀耳顆粒，不要寫柔潤或美容。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.sfworldwide.com/quakercereal/storage/architecture/product~223/PC/pro-1.png",
+      "localPath": "",
+      "caption": "桂格商品頁的5白銀耳薏仁穀飲",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260511/COVER.jpg",
+      "localPath": "",
+      "caption": "2026-05-08佳格新聞稿封面",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "PChome 新頭條：五黑五白全新上市",
+      "url": "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html",
+      "publisher": "新頭條",
+      "channel": "launch_news",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-05-07即日起上架，以及白薏仁、白芝麻、銀耳、山藥、蓮子"
+    },
+    {
+      "title": "佳格新聞稿：5黑5白穀飲",
+      "url": "https://www.sfworldwide.com/news-products-page434",
+      "publisher": "佳格食品",
+      "channel": "brand_pr",
+      "accessed": "2026-12-15",
+      "whatItContributes": "隔日品牌稿交叉核對即日起，銀耳顆粒、無加糖、920毫升嚐鮮59元"
+    },
+    {
+      "title": "桂格5白商品頁",
+      "url": "https://www.sfworldwide.com/quakercereal/555-224-product230",
+      "publisher": "佳格食品",
+      "channel": "brand_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "280與920毫升、通路、無加糖"
+    },
+    {
+      "title": "萬家福920毫升價格",
+      "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html",
+      "publisher": "萬家福",
+      "channel": "ecommerce",
+      "accessed": "2026-12-15",
+      "whatItContributes": "原價88元、促銷59元"
+    },
+    {
+      "title": "河馬眼睛920毫升標示",
+      "url": "https://app.littlehippobread.com.tw/green-list/7c7b7b0f-3f90-4c26-965f-297cea10b874",
+      "publisher": "河馬眼睛",
+      "channel": "buyer_review",
+      "accessed": "2026-12-15",
+      "whatItContributes": "每份306毫升與營養數字。直接打開是空白殼，文字來自該頁索引。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-15",
+    "notes": "從 PChome 2026-05-07的雙新品稿看到5白，再用佳格隔日稿核對同一波即日起，沒有跨月。價格用萬家福920毫升原價88元，因為280毫升只看到嚐鮮29元。成分來自河馬眼睛標示收錄。和5黑原料不同，另立一筆。"
+  }
+}
