@@ -2,6 +2,1486 @@
   "days": [
     {
       "channelsCovered": [
+        "news",
+        "ecommerce",
+        "brand_pr"
+      ],
+      "date": "2026-12-15",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-15往回3年內，也都在近12個月。管道是新聞、電商、品牌新聞稿。超速沉與超速導都是2026-05-13首波，一是夜間雙層錠、一是私密粉，毫克都沒有公開。桂格5黑與5白是2026-05-07即日起，佳格稿在隔日，沒有跨月；5黑用全家8月原價35元，5白280毫升只有嚐鮮價，代表價用萬家福920毫升88元。每日衡好葉黃素是2026-06-08，經濟日報寫今日發表，互傳媒寫同一天與990元。未列入：葡萄王莓好關係只有6月12日業績稿說5月已在賣，官網網址含20260401但頁面沒有寫上市日，ELLE 6月15日沒有日期。益菌王EX順暢水放在9月業績，10月10日通路文寫即日起到10月27日，又寫升級版。UHA軟糖9月30日進7-ELEVEN，JUKSY寫台灣通路原本就買得到，是通路擴大。幼康純粹葉黃素與純好益生菌仍各只有一則工商時報，沒有價格與第二個日期。SAMĀ軟糖 @cosme 寫7月1日，9月21日活動頁仍寫全新推出，沒有重覆7月1日。威德EPA與甘淨只有屈臣氏製造日，不是上市日。大研雙倍養氣、山苦瓜雙層錠、超燃乳清、發泡錠、大豆異黃酮在官網新品區，11月9日財報只寫近期推出，沒有單日。DR.晶、薇佳一日營養、挺好D只有 @cosme 日期，薇佳通路頁還寫配方升級。比菲多冰糖軟糖3月26日寫口感升級。KCWINWIN 9月10日是迪士尼包裝系列，沒有看到新配方表。天麗、新鎂多、港香蘭、豐傑712D沿用前幾日。IG、FB、X、Threads、抖音、蝦皮、露天這次沒有找到可核對的上市貼文。趨勢訊號用早安健康、@cosme、佳格、自由、PChome、NOWnews、萬家福、經濟日報與婦女雜誌。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "上市稿與商品頁有幫助入睡、關機、沒有依賴性等句子。這些不是藥品適應症，若沒有健康食品標章，生理功能廣告有風險。頁面沒有寫健康食品字號。",
+            "claimedBenefits": [
+              "品牌說高純度 PharmaGABA 讓人進入安穩狀態。",
+              "品牌說 ETAS 蘆筍萃取用來穩住較長的沉靜。",
+              "品牌說雙層錠先快速釋放、睡眠期間再持續釋放。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "雙層錠",
+                "isThisProduct": true,
+                "keyIngredients": "PharmaGABA、ETAS蘆筍、Saffranat番紅花、甘胺酸鎂、蛋殼鈣。毫克待確認。",
+                "name": "超速沉夜間釋壓高濃度GABA",
+                "price": "TWD 1380／30錠",
+                "pricePerServing": "TWD 92（每日2錠）",
+                "url": "https://www.cosme.net.tw/products/128179"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、Aquamin F。每份毫克在既有商品頁仍待確認。",
+                "name": "初抗抗GABA鎂益夜",
+                "price": "TWD 1080／60粒",
+                "pricePerServing": "TWD 36（每日2粒）",
+                "url": "https://www.enkibio.com/products/magensium"
+              },
+              {
+                "brand": "威德",
+                "formFactor": "膜衣錠",
+                "isThisProduct": false,
+                "keyIngredients": "商品頁寫每日2粒：ProGA28 450毫克（含GABA 90毫克）、Sensoril 250毫克、色胺酸70毫克、芝麻萃取物10毫克。",
+                "name": "益生菌好眠專用",
+                "price": "官網優惠TWD 1480／60粒，劃線1990",
+                "pricePerServing": "1480/30約TWD 49.33（每日2粒）",
+                "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics-sleep-support"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每2錠的 PharmaGABA、蘆筍、番紅花與鎂毫克寫上，現在只有原料名。",
+              "每日92元高於威德約49元與恩基36元，若含量沒有更高，價格要有對照表才站得住。",
+              "30錠只有15天，可做60錠把單日價格拉近一個月份。",
+              "文案改成營養補充，不要寫幫助入睡或沒有依賴性。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從早安健康2026-05-13的品牌上市稿看到超速沉，再到 @cosme 商品頁對上同一個上市日與1380元，最後用官網核對吃法、過敏原與當日售價。毫克與完整成分表三個頁面都沒有，維持待確認。同日首波的超控力、超覺醒已在較早日報，這次只補還沒收的夜間錠。",
+            "scoutDate": "2026-12-15"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含芝麻、蛋及其製品。蛋素可食。避免同時飲酒，或與降血壓、鎮靜、癲癇藥物一起用。孕婦、授乳者、嬰幼兒須先問醫師。官網另寫不要和安眠藥一起用，除非醫師評估過。",
+            "fullIngredientList": "官網商品頁、@cosme 與2026-05-13早安健康稿都沒有完整輔料順序，也沒有各原料毫克。已點名的原料是：95%高純度日本 PharmaGABA、北海道 ETAS 蘆筍萃取、Saffranat 番紅花萃取、美國專利複合甘胺酸鎂、西班牙專利蛋殼鈣、專利芝麻萃取物、香蜂草。劑型是速崩加緩釋雙層錠。各項毫克待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。上市稿只寫95%高純度，沒有毫克。",
+                "brandedIngredient": "PharmaGABA",
+                "name": "γ-胺基丁酸"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "ETAS",
+                "name": "蘆筍萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Saffranat",
+                "name": "番紅花萃取"
+              },
+              {
+                "amountPerServing": "待確認。上市稿寫美國專利複合甘胺酸鎂。",
+                "brandedIngredient": "",
+                "name": "甘胺酸鎂"
+              },
+              {
+                "amountPerServing": "待確認。上市稿寫西班牙專利蛋殼鈣。",
+                "brandedIngredient": "",
+                "name": "蛋殼鈣"
+              }
+            ],
+            "suggestedUsage": "睡前半小時，每日2錠，搭配冷溫開水。一日請勿超過2錠。官網建議連續食用1個月。"
+          },
+          "id": "foreceed-rapid-gaba",
+          "images": [
+            {
+              "caption": "官網商品輪播的超速沉包裝",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_261029_商品輪播圖_GABA_00.jpg"
+            },
+            {
+              "caption": "@cosme 商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128179/1/128179_20260716072905nJTSRFrmsD.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-13",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+              "https://www.cosme.net.tw/products/128179"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30錠。這一讀劃線1380、售價1339",
+                "platform": "超前專科官網",
+                "price": 1380,
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPGABA30X01/"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30入",
+                "platform": "@cosme",
+                "price": 1380,
+                "url": "https://www.cosme.net.tw/products/128179"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這錠跟超前專科2026年5月13日的首波一起出來，12月 @cosme 人氣77，但買過仍是0，熱度停在瀏覽而不是評價。台灣助眠錠的每日成本，恩基60粒1080元、每日2粒是36元，威德好眠60粒優惠1480元、每日2粒約49元，這款30粒1380元、每日2粒是92元，落在更高的一檔。差異是雙層錠，並把 GABA、蘆筍與番紅花寫在同一顆，可是毫克沒有公開。機會是35歲以上女性的夜間劑型還能把含量寫清楚來拉開距離，風險是幫助入睡的句子若沒有健康食品標章很容易越線，而且完整成分表仍待確認。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "早安健康2026-05-13的品牌上市稿，把超速沉放在首波四款裡。",
+                "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "35歲以後，睡前兩錠把夜晚關掉。",
+            "promotions": [
+              "早安健康稿寫2026-05-13至05-31全館新品7折起，並有北海道機票抽獎。",
+              "2026-12-15商品頁售價1339元、劃線1380元；活動頁與 @cosme 仍標1380元。"
+            ]
+          },
+          "names": {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "tablet",
+            "productEn": "Rapid-Sleep Stress Relief Formula with GABA",
+            "productZh": "超速沉夜間釋壓高濃度GABA",
+            "variant": "30錠"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "tablet",
+            "packSize": "30錠",
+            "packagingNotes": "速崩加緩釋雙層錠。官網寫不可國外配送。盒型尺寸與瓶或鋁箔這次沒有寫。",
+            "servings": "15份，每日2錠",
+            "userExperience": "待確認。@cosme 買過0，沒有口味或好不好吞的心得。",
+            "variants": [
+              "30錠"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/128179",
+              "summary": "@cosme 人氣77、升火1、買過0。沒有看到銷售件數或社群則數。"
+            },
+            "observedDate": "2026-12-15",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "@cosme",
+              "url": "https://www.cosme.net.tw/products/128179"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "速崩加緩釋雙層錠",
+              "點名 PharmaGABA、ETAS 蘆筍與番紅花",
+              "睡前半小時2錠"
+            ],
+            "marketingAngle": "把睡前兩錠做成35歲以後的關機儀式。",
+            "targetAudience": "35歲以上、夜間難關機的女性。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30錠",
+            "price": 1380,
+            "priceNote": "代表標價用 @cosme 與官網活動頁的1380元。商品頁這一讀售價1339元、劃線1380元。每日2錠、30錠是15份，1380/15=92。若用1339元，每份89.27元。FindPrice 在2026年11月的索引曾出現 iOPEN Mall 1000元，和官網標價不同，不拿來當代表價。",
+            "pricePerServing": 92,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。@cosme 買過0，沒有心得可整理。"
+            ],
+            "observedDate": "2026-12-15",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "待確認",
+                "ratingCount": "人氣77、升火1、買過0。沒有星等。",
+                "url": "https://www.cosme.net.tw/products/128179"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "launch_news",
+              "publisher": "早安健康",
+              "title": "愛康推出超前專科，首波含超速沉",
+              "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+              "whatItContributes": "2026-05-13當日推出，以及原料名稱與雙層錠"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme 超速沉商品頁",
+              "url": "https://www.cosme.net.tw/products/128179",
+              "whatItContributes": "上市日期2026.05.13、1380元、人氣77、英文品名"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "brand_site",
+              "publisher": "超前專科",
+              "title": "超速沉官網商品頁",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPGABA30X01/",
+              "whatItContributes": "每日2錠、過敏原、1339與1380元、愛康公司資料"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "brand_pr",
+              "publisher": "@cosme",
+              "title": "@cosme 上市稿",
+              "url": "https://www.cosme.net.tw/beautynews/30503",
+              "whatItContributes": "交叉核對5月13日首波，原料名單與早安健康一致"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-15",
+                "platform": "google",
+                "signal": "早安健康2026-05-13寫品牌當日推出，超速沉用95% PharmaGABA、ETAS蘆筍、番紅花、甘胺酸鎂、蛋殼鈣、芝麻萃取與香蜂草，並寫速崩加緩釋雙層錠。",
+                "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "other",
+                "signal": "@cosme 上市日期2026.05.13，30入，價格1380元，人氣77，升火1，買過0。",
+                "url": "https://www.cosme.net.tw/products/128179"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "google",
+                "signal": "@cosme 2026-05-17的上市稿把13日首波四款寫在一起，超速沉的原料名單與早安健康同日稿一致。",
+                "url": "https://www.cosme.net.tw/beautynews/30503"
+              }
+            ],
+            "whyTrending": "超前專科2026年5月13日首波就把這錠寫成夜間配方，12月 @cosme 人氣77、標價仍是1380元。"
+          },
+          "vendor": {
+            "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+            "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。",
+            "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "改變菌叢、私密防護、潔淨防線都像生理功能或醫療暗示。頁面沒有健康食品字號。廣告應停在營養補充，不要寫成治療私密不適。",
+            "claimedBenefits": [
+              "品牌說 Astarte 用來改變菌叢生態。",
+              "品牌說玻尿酸鈉與神經醯胺延續水潤。",
+              "品牌說 D-甘露糖與洛神花形成潔淨防線。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "超前專科 Foreceed",
+                "formFactor": "粉包",
+                "isThisProduct": true,
+                "keyIngredients": "Astarte、Hyapex、activeCera、Silkorin、D-甘露糖、洛神花。毫克與菌數待確認。",
+                "name": "超速導私密水膜益生菌",
+                "price": "TWD 1580／30包",
+                "pricePerServing": "TWD 52.67（每日1包）",
+                "url": "https://www.cosme.net.tw/products/128177"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "粉條",
+                "isThisProduct": false,
+                "keyIngredients": "每日2包：D-甘露糖1000毫克、A型原花青素65毫克、260億舒密菌。另有洛神花萼、西印度櫻桃、柿子萃取。",
+                "name": "莓好關係蔓越莓甘露糖益生菌",
+                "price": "官網原價TWD 1380、嚐鮮1180／30條",
+                "pricePerServing": "原價1380/15=TWD 92（每日2條）",
+                "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics"
+              },
+              {
+                "brand": "台塑生醫",
+                "formFactor": "粉包",
+                "isThisProduct": false,
+                "keyIngredients": "每份3公克：蔓越莓萃取粉（含原花青素）60毫克、甘露糖1000毫克、維生素C 50毫克。另有洛神花，菌數待確認。",
+                "name": "醫之方蔓越莓益生菌",
+                "price": "屈臣氏TWD 880，標價990／30包",
+                "pricePerServing": "TWD 29.33（以880元、每日1包計）",
+                "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "補上每包菌數、D-甘露糖毫克與玻尿酸毫克，否則和台塑每份甘露糖1000毫克、葡萄王每日1000毫克對不起來。",
+              "每日約53元高於台塑約29元、低於葡萄王每日92元，可做30天與15天加強兩種吃法的價格說明。",
+              "黑醋栗風味若要當賣點，應寫在商品頁，不要只出現在上市稿。",
+              "文案停在營養補充，不要寫改變菌叢或私密治療。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從 @cosme 商品頁看到上市日期2026.05.13與1580元，再用早安健康同日稿核對它是首波四款之一，最後用官網核對吃法與售價。毫克、菌數與完整成分表都沒有，維持待確認。同日的超控力與超覺醒已在較早日報，這次只收私密粉。",
+            "scoutDate": "2026-12-15"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "商品頁寫全素，沒有另列過敏原表。服用藥物或抗生素要間隔2到3小時。建議有初經之後再吃，兒童先問醫師。",
+            "fullIngredientList": "官網、@cosme 與2026-05-13上市稿都沒有完整輔料順序，也沒有各原料毫克或菌數。已點名的原料是：Astarte 丹麥女性複合益生菌（上市稿寫健康女性私密環境四大代表菌株）、Hyapex 小分子玻尿酸鈉、activeCera 蔬果萃取（含神經醯胺）、Silkorin 日本蠶絲蛋白、D-甘露糖、洛神花萃取。上市稿寫黑醋栗酸甜果感。各項毫克與菌數待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。上市稿寫四大菌株，沒有菌數。",
+                "brandedIngredient": "Astarte",
+                "name": "女性複合益生菌"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Hyapex",
+                "name": "玻尿酸鈉"
+              },
+              {
+                "amountPerServing": "待確認。上市稿寫蔬果萃取含神經醯胺。",
+                "brandedIngredient": "activeCera",
+                "name": "神經醯胺"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "Silkorin",
+                "name": "蠶絲蛋白"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "D-甘露糖"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "洛神花萃取"
+              }
+            ],
+            "suggestedUsage": "空腹。每日1包，加強時2包。可直接吃或配冷溫開水。官網建議連續食用3個月。與藥物或抗生素間隔2到3小時。"
+          },
+          "id": "foreceed-intimate-probiotic",
+          "images": [
+            {
+              "caption": "官網商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_0313_商品圖_①_x1(商標版)(4).jpg"
+            },
+            {
+              "caption": "@cosme 商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128177/1/128177_20260716072927OhsHahJZRm.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-13",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/products/128177",
+              "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包。這一讀劃線1580、售價1538",
+                "platform": "超前專科官網",
+                "price": 1580,
+                "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPROB30X01/"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30入",
+                "platform": "@cosme",
+                "price": 1580,
+                "url": "https://www.cosme.net.tw/products/128177"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這包和超速沉同一天上市，配方不同，一個是夜間錠、一個是私密粉，不是換口味。12月 @cosme 人氣61、買過0，討論還沒有變成評價。台灣同類粉包，台塑醫之方蔓越莓益生菌屈臣氏880元、30包、每日約29元，葡萄王莓好關係原價1380元、30條、每日2條是92元，這包1580元、每日1包約53元，落在中間。差異是把玻尿酸、神經醯胺和蠶絲蛋白放進益生菌粉，可是甘露糖毫克和菌數沒有寫。機會是水潤複方還少見，風險是私密防護與改變菌叢的句子容易被看成療效，而且和已經在賣的甘露糖蔓越莓粉要靠含量才分得開。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "早安健康上市稿把這包寫成黑醋栗風味的私密水潤配方。",
+                "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "35歲以後的私密保養，一包黑醋栗粉。",
+            "promotions": [
+              "早安健康稿寫2026-05-13至05-31全館新品7折起。",
+              "2026-12-15商品頁售價1538元、劃線1580元；活動頁與 @cosme 仍標1580元。"
+            ]
+          },
+          "names": {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "powder",
+            "productEn": "Ultra-Hydration Barrier Formula with Probiotics",
+            "productZh": "超速導私密水膜益生菌",
+            "variant": "30包"
+          },
+          "packaging": {
+            "flavours": [
+              "黑醋栗。出處是2026-05-13上市稿，官網商品頁這次沒有重寫風味。"
+            ],
+            "formFactor": "powder",
+            "packSize": "30包",
+            "packagingNotes": "粉包，可直接吃或配水。官網寫全素、不可國外配送。每包公克數待確認。",
+            "servings": "30份（每日1包）；加強則15份",
+            "userExperience": "待確認。@cosme 買過0。上市稿只描述黑醋栗酸甜，沒有使用者口感。",
+            "variants": [
+              "30包"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/128177",
+              "summary": "@cosme 人氣61、升火1、買過0。沒有看到銷售件數。"
+            },
+            "observedDate": "2026-12-15",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "@cosme",
+              "url": "https://www.cosme.net.tw/products/128177"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "丹麥女性菌株 Astarte",
+              "玻尿酸鈉、神經醯胺與蠶絲蛋白",
+              "D-甘露糖加洛神花",
+              "黑醋栗風味粉包"
+            ],
+            "marketingAngle": "把私密保養寫成一包黑醋栗粉，而不是只補一種菌。",
+            "targetAudience": "35歲以上、在意私密水潤與日常保養的女性。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包",
+            "price": 1580,
+            "priceNote": "代表標價用 @cosme 與官網活動頁的1580元。商品頁這一讀售價1538元、劃線1580元。每日1包、30包，1580/30=52.666…，記入52.67。加強時一天2包，一盒是15天。若用1538元，每份51.27元。",
+            "pricePerServing": 52.67,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。@cosme 買過0，沒有心得可整理。"
+            ],
+            "observedDate": "2026-12-15",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "待確認",
+                "ratingCount": "人氣61、升火1、買過0。沒有星等。",
+                "url": "https://www.cosme.net.tw/products/128177"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme 超速導商品頁",
+              "url": "https://www.cosme.net.tw/products/128177",
+              "whatItContributes": "上市日期2026.05.13、1580元、人氣61、英文品名與原料名"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "launch_news",
+              "publisher": "早安健康",
+              "title": "愛康推出超前專科，首波含超速導",
+              "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+              "whatItContributes": "交叉核對2026-05-13，以及黑醋栗風味、activeCera 與四大菌株"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "brand_site",
+              "publisher": "超前專科",
+              "title": "超速導官網商品頁",
+              "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPROB30X01/",
+              "whatItContributes": "每日1到2包、全素、1538與1580元、愛康公司資料"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-15",
+                "platform": "other",
+                "signal": "@cosme 上市日期2026.05.13，30入，價格1580元，人氣61，升火1，買過0。",
+                "url": "https://www.cosme.net.tw/products/128177"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "google",
+                "signal": "早安健康同日稿寫黑醋栗風味，並點名 Astarte、Hyapex、activeCera、Silkorin、D-甘露糖與洛神花。",
+                "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+              }
+            ],
+            "whyTrending": "這包是超前專科2026年5月13日首波的私密配方，12月 @cosme 人氣61、標價仍是1580元。"
+          },
+          "vendor": {
+            "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+            "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。",
+            "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "佳格2026-10-28稿寫 A.A. Taste Awards 二星"
+            ],
+            "claimRiskNote": "深層滋養、烏黑由內而外不是食品許可的功效句。這是穀物飲，不要寫成變黑、養髮或治療。",
+            "claimedBenefits": [
+              "品牌說五種黑色食材提供深層滋養，讓烏黑細膩由內而外散發。",
+              "品牌說無加糖，甜味來自穀物水解。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "桂格",
+                "formFactor": "飲料",
+                "isThisProduct": true,
+                "keyIngredients": "水、燕麥、黑芝麻粉、黑豆粉、黑藜麥粉、黑糯米粉、黑麥粉、結蘭膠。280毫升熱量121.5大卡、糖8.1公克。各粉公克待確認。",
+                "name": "5黑芝麻多穀飲",
+                "price": "TWD 35／280毫升",
+                "pricePerServing": "TWD 35",
+                "url": "https://www.sfworldwide.com/quakercereal/555-224-product229"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "飲料",
+                "isThisProduct": false,
+                "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。各萃取毫克待確認。每瓶約5.6大卡。",
+                "name": "漢方水荷葉薏仁",
+                "price": "TWD 789／450毫升×24入",
+                "pricePerServing": "789/24約TWD 32.88",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              },
+              {
+                "brand": "丹特 DAMTUH",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。",
+                "name": "核桃杏仁薏仁飲",
+                "price": "TWD 180／15包",
+                "pricePerServing": "TWD 12",
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把五種黑色穀粉的每瓶公克寫出來，現在只有名稱和整瓶熱量。",
+              "一瓶35元、糖8.1公克，若要打無加糖，可同時標每100毫升糖，避免和更低糖的漢方水比輸。",
+              "280與920毫升的成分順序在標示收錄頁不完全一樣，量產品應固定一種順序。",
+              "不要用烏黑由內而外當主標，改講無加糖與顆粒口感。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從佳格2026-05-08新聞稿看到雙新品，再用自由時報2026-05-07的即日起交叉核對，沒有跨月。成分順序與營養數字來自河馬眼睛的標示收錄，官網沒有重貼完整成分表。原價用8月全家報導的35元，5月的29元標成嚐鮮價。5白是另一個配方，另立一筆。",
+            "scoutDate": "2026-12-15"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "成分有燕麥與黑麥，穀物過敏待確認。商品頁寫無加糖、無添加香料。沒有看到完整警語，待確認。",
+            "fullIngredientList": "河馬眼睛標示收錄頁列出的280毫升成分順序：水、燕麥、黑芝麻粉、黑豆粉、黑藜麥粉、黑糯米粉、黑麥粉、結蘭膠。同站920毫升頁的順序是水、燕麥、黑芝麻粉、黑麥粉、黑豆粉、黑糯米粉、黑藜麥粉、結蘭膠，原料相同、次要穀粉順序不同。佳格商品頁沒有重貼這個順序，只寫黑芝麻、黑糯米、黑藜麥、黑麥、黑豆，以及燕麥顆粒、無加糖、無添加香料。280毫升標示數字：熱量121.5大卡、蛋白質3.6公克、脂肪4.5公克、飽和脂肪0.8公克、反式脂肪0公克、碳水化合物17.9公克、糖8.1公克、鈉14毫克。標示頁沒有寫這組數字的分母；920毫升頁寫每份306毫升、熱量132.9大卡，按280/306換算約為121.5大卡，所以這組數字和一瓶280毫升對得上。各穀粉公克數待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。標示有名稱，沒有公克。",
+                "brandedIngredient": "",
+                "name": "黑芝麻粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "黑豆粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "黑藜麥粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "黑糯米粉"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "黑麥粉"
+              },
+              {
+                "amountPerServing": "待確認。一瓶280毫升標示熱量121.5大卡、糖8.1公克、鈉14毫克。",
+                "brandedIngredient": "",
+                "name": "燕麥"
+              }
+            ],
+            "suggestedUsage": "開瓶即飲。佳格沒有寫每日瓶數。這次以一瓶280毫升當一份。"
+          },
+          "id": "quaker-five-black-sesame",
+          "images": [
+            {
+              "caption": "桂格商品頁的5黑芝麻多穀飲",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.sfworldwide.com/quakercereal/storage/architecture/product~223/PC/pro-2.png"
+            },
+            {
+              "caption": "2026-05-08佳格新聞稿封面，黑白兩款並排",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260511/COVER.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-07",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://playing.ltn.com.tw/article/32512",
+              "https://www.sfworldwide.com/news-products-page434"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "280毫升。2026-08-31報導寫原價35元",
+                "platform": "全家便利商店",
+                "price": 35,
+                "url": "https://www.nownews.com/news/6870690"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "上市嚐鮮單件29元，2026-05-08至05-12；兩件50元",
+                "platform": "7-ELEVEN",
+                "price": 29,
+                "url": "https://www.sfworldwide.com/news-products-page434"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "佳格在2026年5月7日的新聞與隔日品牌稿都寫即日起上架，10月再以風味獎把這瓶和既有燕麥飲分開，所以不是舊燕麥飲換口味。超商一瓶原價約35元、上市嚐鮮29元，和天地合補漢方水單瓶約30元同帶，比丹特15包180元的沖泡粉更接近隨手喝。差異是五種黑色穀粉加結蘭膠，甜味來自穀物本身，糖仍有8.1公克。機會是無加糖穀飲在超商還能做小瓶，風險是滋養、由內而外這類句子沒有核准功效，而且各穀粉沒有公克，沒辦法跟競品比營養密度。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "佳格2026-05-08新聞稿封面，黑白兩瓶並排。",
+                "url": "https://www.sfworldwide.com/news-products-page434"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "黑滋養，無加糖，喝得到燕麥顆粒。",
+            "promotions": [
+              "7-ELEVEN 2026-05-08至05-12單件29元、任選兩件50元。",
+              "全家、萊爾富至05-26任選兩件50元。",
+              "全聯、大全聯05-08至05-21，920毫升嚐鮮59元。家樂福05-20至06-02同樣59元。",
+              "全家2026-08-31至09-04買一送一，報導寫原價35元、特價18元。"
+            ]
+          },
+          "names": {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "productEn": "無英文品名。佳格中文稿與商品頁都用中文品名。",
+            "productZh": "5黑芝麻多穀飲",
+            "variant": "280毫升"
+          },
+          "packaging": {
+            "flavours": [
+              "黑芝麻穀香"
+            ],
+            "formFactor": "drink",
+            "packSize": "280毫升，另有920毫升",
+            "packagingNotes": "超商賣280毫升，量販與全聯有920毫升。佳格寫有燕麥顆粒。瓶材質待確認。",
+            "servings": "280毫升以1瓶為1份",
+            "userExperience": "待確認。沒有讀到消費者評語。品牌自己寫醇厚芝麻香、有咀嚼感。",
+            "variants": [
+              "280毫升",
+              "920毫升"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "自由時報、佳格、NOWnews",
+              "summary": "5月有自由、PChome、佳格三則上市稿，10月有風味獎稿，8月全家仍掛原價35元。沒有銷量或留言則數。"
+            },
+            "observedDate": "2026-12-15",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全家便利商店",
+              "url": "https://www.nownews.com/news/6870690"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "黑芝麻、黑糯米、黑藜麥、黑麥、黑豆",
+              "無加糖、無添加香料",
+              "燕麥顆粒有嚼感"
+            ],
+            "marketingAngle": "把黑色穀物做成便利商店隨手一瓶的日常飲。",
+            "targetAudience": "想喝得到穀物顆粒、又不要額外加糖的上班族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "280毫升",
+            "price": 35,
+            "priceNote": "代表標價用 NOWnews 2026-08-31寫的全家原價35元，一瓶當一份，35/1=35。佳格2026-05-08稿寫7-ELEVEN即日起至5月12日單件嚐鮮29元、任選兩件50元；全聯、家樂福、愛買的920毫升嚐鮮59元。280毫升的常態價在5月稿沒有另外寫。LINE購物曾索引萬家福280毫升促銷28元，不拿來當原價。",
+            "pricePerServing": 35,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到超商或電商的星等與留言。"
+            ],
+            "observedDate": "待確認",
+            "platforms": [
+              {
+                "platform": "待確認",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "待確認"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "launch_news",
+              "publisher": "自由時報",
+              "title": "自由時報：桂格5黑5白雙新品",
+              "url": "https://playing.ltn.com.tw/article/32512",
+              "whatItContributes": "2026-05-07即日起上架，以及兩件50元、920毫升59元"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "brand_pr",
+              "publisher": "佳格食品",
+              "title": "佳格新聞稿：5黑5白穀飲",
+              "url": "https://www.sfworldwide.com/news-products-page434",
+              "whatItContributes": "2026-05-08稿交叉核對即日起，7-ELEVEN單件29元，五種黑色食材與無加糖"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "brand_site",
+              "publisher": "佳格食品",
+              "title": "桂格5黑商品頁",
+              "url": "https://www.sfworldwide.com/quakercereal/555-224-product229",
+              "whatItContributes": "280與920毫升、通路名單、無加糖與燕麥顆粒"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "buyer_review",
+              "publisher": "河馬眼睛",
+              "title": "河馬眼睛標示收錄",
+              "url": "https://app.littlehippobread.com.tw/green-list/af2de802-e0c8-46d4-b5f4-4bf5ed82b369",
+              "whatItContributes": "280毫升成分順序與營養數字。頁面直接打開是空白殼，文字來自該頁索引。"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "launch_news",
+              "publisher": "NOWnews",
+              "title": "NOWnews 全家原價",
+              "url": "https://www.nownews.com/news/6870690",
+              "whatItContributes": "2026-08-31五黑原價35元"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-15",
+                "platform": "google",
+                "signal": "自由時報2026-05-07 14:44寫雙新品即日起上架，超商兩件50元，920毫升量販嚐鮮59元。",
+                "url": "https://playing.ltn.com.tw/article/32512"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "google",
+                "signal": "佳格2026-10-28稿寫5黑、5白獲 A.A. Taste Awards 二星，並稱它們是2026年新品，和既有喝的燕麥飲分開。",
+                "url": "https://www.sfworldwide.com/news-products-page460"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "google",
+                "signal": "NOWnews 2026-08-31寫全家8月31日至9月4日五黑買一送一，原價35元、特價18元。",
+                "url": "https://www.nownews.com/news/6870690"
+              }
+            ],
+            "whyTrending": "桂格2026年5月把黑白兩款穀飲一起上架，10月又拿下風味評鑑二星，全家8月仍把五黑原價寫成35元。"
+          },
+          "vendor": {
+            "brandOwner": "佳格食品股份有限公司（新聞稿頁尾）",
+            "manufacturer": "未知。2026-05-08佳格稿與商品頁沒有寫這款的製造廠。",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產穀飲，沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "佳格2026-10-28稿寫 A.A. Taste Awards 二星"
+            ],
+            "claimRiskNote": "柔潤滋養、植物膠質不是食品許可的美容或療效句。不要寫成美白、保濕或治療。",
+            "claimedBenefits": [
+              "品牌說白色食材提供天然植物膠質與多醣體，是日常柔潤滋養的選擇。",
+              "品牌說無加糖，甜味來自穀物水解。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "桂格",
+                "formFactor": "飲料",
+                "isThisProduct": true,
+                "keyIngredients": "銀耳、白薏仁、白芝麻、山藥、蓮子、燕麥、結蘭膠。280毫升熱量95.7大卡、糖5.3公克。各原料公克待確認。",
+                "name": "5白銀耳薏仁穀飲",
+                "price": "TWD 88／920毫升",
+                "pricePerServing": "TWD 29.33（每份306毫升、約3份）",
+                "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "飲料",
+                "isThisProduct": false,
+                "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。每瓶約5.6大卡。各萃取毫克待確認。",
+                "name": "漢方水荷葉薏仁",
+                "price": "TWD 789／450毫升×24入",
+                "pricePerServing": "789/24約TWD 32.88",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              },
+              {
+                "brand": "丹特 DAMTUH",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。",
+                "name": "核桃杏仁薏仁飲",
+                "price": "TWD 180／15包",
+                "pricePerServing": "TWD 12",
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把銀耳、薏仁、芝麻的每份公克從綜合粉裡拆開，現在只有整瓶熱量。",
+              "920毫升原價88元、每份約29元，可對照280毫升常態價；五白的280毫升原價這次沒有看到。",
+              "冷藏12天與常溫超商瓶若是不同規格，包裝要寫清楚，避免和家庭號混成同一保存條件。",
+              "主標放無加糖與銀耳顆粒，不要寫柔潤或美容。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從 PChome 2026-05-07的雙新品稿看到5白，再用佳格隔日稿核對同一波即日起，沒有跨月。價格用萬家福920毫升原價88元，因為280毫升只看到嚐鮮29元。成分來自河馬眼睛標示收錄。和5黑原料不同，另立一筆。",
+            "scoutDate": "2026-12-15"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "成分有小麥、燕麥、芝麻與堅果（松子、核桃、南瓜子、白果）。完整警語待確認。商品頁寫無加糖、無添加香料。",
+            "fullIngredientList": "河馬眼睛280毫升標示收錄：水、燕麥、銀耳、烤焙小麥粉、白芝麻醬、結蘭膠、白薏仁粉、白芝麻粉、綜合核果粉（蓮子、大薏仁、紫米、山藥、百合、松子、核桃、南瓜子、白果）。同站920毫升頁原料相同，順序改成白薏仁粉較前、銀耳較後。佳格商品頁沒有重貼順序，只寫白薏仁、白芝麻、銀耳、山藥、蓮子，以及燕麥顆粒、銀耳顆粒、無加糖、無添加香料。280毫升標示數字：熱量95.7大卡、蛋白質3.1公克、脂肪3.1公克、飽和脂肪0.6公克、反式脂肪0公克、碳水化合物15.1公克、糖5.3公克、鈉14毫克。920毫升頁寫每份306毫升、熱量104.6大卡，按280/306換算約為95.7大卡。各原料公克數待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "銀耳"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "白薏仁粉"
+              },
+              {
+                "amountPerServing": "待確認。標示分成白芝麻醬與白芝麻粉。",
+                "brandedIngredient": "",
+                "name": "白芝麻"
+              },
+              {
+                "amountPerServing": "待確認。寫在綜合核果粉裡。",
+                "brandedIngredient": "",
+                "name": "山藥"
+              },
+              {
+                "amountPerServing": "待確認。寫在綜合核果粉裡。",
+                "brandedIngredient": "",
+                "name": "蓮子"
+              },
+              {
+                "amountPerServing": "待確認。280毫升標示熱量95.7大卡、糖5.3公克、鈉14毫克。",
+                "brandedIngredient": "",
+                "name": "燕麥"
+              }
+            ],
+            "suggestedUsage": "開瓶即飲。佳格沒有寫每日瓶數。920毫升依標示收錄頁每份306毫升，約3份。"
+          },
+          "id": "quaker-five-white-tremella",
+          "images": [
+            {
+              "caption": "桂格商品頁的5白銀耳薏仁穀飲",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.sfworldwide.com/quakercereal/storage/architecture/product~223/PC/pro-1.png"
+            },
+            {
+              "caption": "2026-05-08佳格新聞稿封面",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260511/COVER.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-07",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html",
+              "https://www.sfworldwide.com/news-products-page434"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "920毫升。促銷59元、原價88元",
+                "platform": "萬家福",
+                "price": 88,
+                "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "280毫升上市嚐鮮單件29元。常態價待確認",
+                "platform": "7-ELEVEN",
+                "price": 29,
+                "url": "https://www.sfworldwide.com/news-products-page434"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "5白和5黑在2026年5月7日同一波上市，原料從黑芝麻五穀換成銀耳薏仁與堅果粉，不是同一瓶換口味。920毫升萬家福原價88元、約3份、每份29元，和5黑280毫升35元一瓶接近，也和天地合補漢方水單瓶約33元同帶。差異是看得到銀耳，並把蓮子、山藥放進綜合粉，糖約5.3公克，低於5黑的8.1公克。機會是白色潤養在超商還能做家庭號，風險是植物膠質、柔潤這類句子沒有核准功效，而且綜合核果粉沒有拆開公克。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "佳格新聞稿內文圖是5白銀耳薏仁穀飲與燕麥、銀耳原料。",
+                "url": "https://www.sfworldwide.com/news-products-page434"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "白潤養，銀耳顆粒，無加糖。",
+            "promotions": [
+              "7-ELEVEN 2026-05-08至05-12，280毫升單件29元、與5黑任選兩件50元。",
+              "全聯、大全聯05-08至05-21，920毫升嚐鮮59元。",
+              "萬家福這一讀920毫升促銷59元、原價88元，活動截止日待確認。"
+            ]
+          },
+          "names": {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "productEn": "無英文品名。佳格中文稿與商品頁都用中文品名。",
+            "productZh": "5白銀耳薏仁穀飲",
+            "variant": "920毫升"
+          },
+          "packaging": {
+            "flavours": [
+              "銀耳薏仁"
+            ],
+            "formFactor": "drink",
+            "packSize": "920毫升，另有280毫升",
+            "packagingNotes": "佳格寫有燕麥顆粒與銀耳顆粒。萬家福頁寫冷藏、保存約12天，和常溫超商瓶是否同一溫層待確認。瓶材質待確認。",
+            "servings": "約3份（標示收錄頁每份306毫升）",
+            "userExperience": "待確認。沒有讀到消費者評語。品牌自己寫清爽滑順、有銀耳咀嚼感。",
+            "variants": [
+              "280毫升",
+              "920毫升"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "PChome 新頭條、佳格",
+              "summary": "5月上市稿與10月風味獎稿都把5白和5黑寫在一起。沒有單獨的銷量或留言則數。"
+            },
+            "observedDate": "2026-12-15",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "萬家福",
+              "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "白薏仁、白芝麻、銀耳、山藥、蓮子",
+              "燕麥顆粒加銀耳顆粒",
+              "無加糖、無添加香料"
+            ],
+            "marketingAngle": "用白色穀物與銀耳顆粒，做一瓶滑順的無加糖穀飲。",
+            "targetAudience": "想喝銀耳薏仁、又要無加糖的日常補充者。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "920毫升",
+            "price": 88,
+            "priceNote": "代表標價用萬家福920毫升原價88元、促銷59元。河馬眼睛920毫升頁寫每份306毫升。920/306約3.01，以3份計，88/3=29.333…，記入29.33。280毫升在5月稿只有嚐鮮單件29元、兩件50元，全家8月報導只寫了五黑原價35元，五白280毫升常態價待確認。",
+            "pricePerServing": 29.33,
+            "servings": 3
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到星等與留言。"
+            ],
+            "observedDate": "待確認",
+            "platforms": [
+              {
+                "platform": "待確認",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "待確認"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "launch_news",
+              "publisher": "新頭條",
+              "title": "PChome 新頭條：五黑五白全新上市",
+              "url": "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html",
+              "whatItContributes": "2026-05-07即日起上架，以及白薏仁、白芝麻、銀耳、山藥、蓮子"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "brand_pr",
+              "publisher": "佳格食品",
+              "title": "佳格新聞稿：5黑5白穀飲",
+              "url": "https://www.sfworldwide.com/news-products-page434",
+              "whatItContributes": "隔日品牌稿交叉核對即日起，銀耳顆粒、無加糖、920毫升嚐鮮59元"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "brand_site",
+              "publisher": "佳格食品",
+              "title": "桂格5白商品頁",
+              "url": "https://www.sfworldwide.com/quakercereal/555-224-product230",
+              "whatItContributes": "280與920毫升、通路、無加糖"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "ecommerce",
+              "publisher": "萬家福",
+              "title": "萬家福920毫升價格",
+              "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html",
+              "whatItContributes": "原價88元、促銷59元"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "buyer_review",
+              "publisher": "河馬眼睛",
+              "title": "河馬眼睛920毫升標示",
+              "url": "https://app.littlehippobread.com.tw/green-list/7c7b7b0f-3f90-4c26-965f-297cea10b874",
+              "whatItContributes": "每份306毫升與營養數字。直接打開是空白殼，文字來自該頁索引。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-15",
+                "platform": "pchome",
+                "signal": "PChome 新頭條2026-05-07 15:15寫雙新品即日起上架，並點名白薏仁、白芝麻、銀耳、山藥、蓮子。",
+                "url": "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "google",
+                "signal": "佳格2026-10-28稿把5白和5黑一起寫成2026年新品，同獲 A.A. Taste Awards 二星。",
+                "url": "https://www.sfworldwide.com/news-products-page460"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "other",
+                "signal": "萬家福商品頁標920毫升促銷59元、原價88元。",
+                "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+              }
+            ],
+            "whyTrending": "這瓶和5黑同一天上市，配方是銀耳薏仁而不是黑芝麻，10月同樣拿到風味評鑑二星，萬家福仍標920毫升原價88元。"
+          },
+          "vendor": {
+            "brandOwner": "佳格食品股份有限公司（新聞稿頁尾）",
+            "manufacturer": "未知。2026-05-08佳格稿與商品頁沒有寫這款的製造廠。",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產穀飲，沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "互傳媒與婦女雜誌寫通過 SGS 808項。官網寫 FloraGLO、Zeaone、MaquiBright、AstaPure 與 FSC 包材。這一讀沒有看到證書編號。"
+            ],
+            "claimRiskNote": "全天候防禦、吃的墨鏡、維持暗處視覺都超過一般食品能講的範圍。頁面寫非藥品，沒有看到健康食品標章。暗處視覺與晶亮應避免寫成療效。",
+            "claimedBenefits": [
+              "品牌說10：2游離型葉黃素與玉米黃素用於日常晶亮。",
+              "品牌說蝦紅素與智利酒果是加乘。",
+              "品牌說維生素A與鋅有助維持暗處視覺。",
+              "官網見證有人把它說成吃的墨鏡。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "Happy Habit 每日衡好",
+                "formFactor": "膠囊",
+                "isThisProduct": true,
+                "keyIngredients": "每2顆：FloraGLO葉黃素10毫克、Zeaone玉米黃素2毫克。另有 AstaPure 蝦紅素、MaquiBright 智利酒果、藻油DHA、鋅與維生素A、C、D3、E，毫克待確認。",
+                "name": "每日衡好葉黃素",
+                "price": "TWD 990／30顆",
+                "pricePerServing": "TWD 66（每日2顆）",
+                "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果。每份毫克在商品頁仍待確認。",
+                "name": "初抗抗葉黃素視葉瞬",
+                "price": "TWD 780／60粒",
+                "pricePerServing": "TWD 26（每日2粒）",
+                "url": "https://www.enkibio.com/products/lutein"
+              },
+              {
+                "brand": "悠活原力",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "頁面寫 FloraGLO 葉黃素30毫克、Zanthin 蝦紅素2毫克，每日1粒。",
+                "name": "金盞花萃取葉黃素加蝦紅素",
+                "price": "TWD 1180／30粒",
+                "pricePerServing": "TWD 39.33",
+                "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "補上蝦紅素、DHA、鋅與維生素的每2顆毫克，現在只有葉黃素10毫克和玉米黃素2毫克有第二來源。",
+              "30顆只有15天、每日66元，可做60顆把使用天數拉成一個月，才好和恩基每日26元、悠活每日約39元比較。",
+              "玻璃瓶小顆是見證裡的優點，可維持，但要寫每顆0.6公克與每日2顆，避免被人把33元算成一天。",
+              "拿掉吃的墨鏡和全天候防禦，改講每日10毫克與完整成分表。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從經濟日報2026-06-08的今（8）日正式發表追到互傳媒同日的上市時間與990元，再到官網抄成分表。婦女雜誌同日文補上單顆5毫克。蝦紅素與DHA毫克官網成分表沒有數字，維持待確認。這是每日衡好的第二支產品，不是益生菌換名。",
+            "scoutDate": "2026-12-15"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含牛奶及其製品。官網寫無人工甜味劑、色素、香料。非藥品。玻璃瓶，開封後盡速吃完。孕期頁尾提醒先問醫師或營養師。特殊體質或用藥中先問專業人員。",
+            "fullIngredientList": "官網規格：藻粉（含葡萄糖漿、DHA藻油、牛奶蛋白、抗壞血酸鈉、檸檬酸鈉、脂肪酸甘油酯）、紅藻粉（含蝦紅素）［含紅藻粉、麥芽糊精、二氧化矽、卵磷脂、L-抗壞血酸棕櫚酸酯、混合濃縮生育醇、迷迭香萃取物］、葉黃素（含辛烯基丁二酸鈉澱粉、乾燥葡萄糖漿、蔗糖、葉黃素、L-抗壞血酸鈉、水）、維生素C、碳酸鈣、微結晶狀α-纖維素、甘胺酸鋅、金盞花萃取物（含玉米黃素）（含蔗糖、辛烯基丁二酸鈉澱粉、金盞花萃取物）、智利酒果萃取物、二氧化矽、硬脂酸鎂、維生素E（含維生素E、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）、素食維生素D3［含麥芽糊精、阿拉伯膠、中鏈三酸甘油酯、抗壞血酸、膽鈣化醇、濃縮d-α-生育醇］、維生素A［含乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E］。膠囊：羥丙基甲基纖維素、純水、鹿角菜膠、氯化鉀。每顆0.6公克。婦女雜誌評比寫單顆游離型葉黃素5毫克、玉米黃素1毫克，每日2顆即10毫克與2毫克；營養師引言寫每份10毫克葉黃素。蝦紅素、DHA、維生素與鋅的毫克待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每2顆10毫克。婦女雜誌寫單顆5毫克。",
+                "brandedIngredient": "FloraGLO",
+                "name": "游離型葉黃素"
+              },
+              {
+                "amountPerServing": "每2顆2毫克。婦女雜誌寫單顆1毫克。比例10：2。",
+                "brandedIngredient": "Zeaone",
+                "name": "游離型玉米黃素"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "AstaPure",
+                "name": "蝦紅素"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "MaquiBright",
+                "name": "智利酒果萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "藻油DHA"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "甘胺酸鋅"
+              }
+            ],
+            "suggestedUsage": "7歲以上含成人，每日1次、每次2顆，飯後配開水。一日請勿超過2顆。"
+          },
+          "id": "happyhabit-daily-lutein",
+          "images": [
+            {
+              "caption": "國泰健康管理商城商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMzNzc3L3Byb2R1Y3RzLzY4OTkxMzA1LzE3OTEzNjE1MjlfYjQxZTRmMWYzZTc0M2Y1ZDFiOTIucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=f126ae91d24ae269"
+            },
+            {
+              "caption": "互傳媒2026-06-08上市稿配圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://img.hoomedia.com.tw/2026/06/4d4e44f0ba89b104c41db6be56b736fe.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-06-08",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://money.udn.com/money/story/11800/9552757",
+              "https://hoomedia.com.tw/2026/06/08/147042/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30顆",
+                "platform": "國泰健康管理商城",
+                "price": 990,
+                "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "經濟日報與互傳媒都把2026年6月8日寫成正式發表日，婦女雜誌同日有編輯文，官網12月仍賣990元。台灣葉黃素裡，恩基60粒780元、每日2粒是26元，悠活原力30粒1180元、每日1粒約39元，這款30粒990元、每日2顆是66元，每日成本更高，但單顆葉黃素只有5毫克。差異是把劑量壓在研究常講的每日10毫克，並加上蝦紅素與藻油，而不是把單顆做到30毫克。機會是中劑量、有醫院品牌的瓶子，風險是30顆只夠15天，每份66元不好跟30天瓶比，而且防禦、吃的墨鏡這類句子會碰到廣告界線。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "互傳媒2026-06-08配圖是每日衡好葉黃素上市稿。",
+                "url": "https://hoomedia.com.tw/2026/06/08/147042/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "婦女雜誌編輯試吃",
+                "platform": "婦女雜誌",
+                "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71501132/happy-habit0608/"
+              }
+            ],
+            "keyMessaging": "剛剛好，就衡好。每日10毫克，不追高劑量。",
+            "promotions": [
+              "官網這一讀是990元，沒有看到劃線價或組合折扣。"
+            ]
+          },
+          "names": {
+            "brand": "Happy Habit 每日衡好",
+            "formFactor": "capsule",
+            "productEn": "無正式英文品名。品牌英文是 Happy Habit，商品頁用中文品名。",
+            "productZh": "每日衡好葉黃素",
+            "variant": "30顆"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "capsule",
+            "packSize": "30顆，每顆0.6公克",
+            "packagingNotes": "玻璃瓶。膠囊是羥丙基甲基纖維素。官網寫 FSC 包材與蔬菜油油墨。保存期限2年。黑貓宅配台灣本島。",
+            "servings": "15份，每日2顆",
+            "userExperience": "婦女雜誌編輯與官網見證都說小顆、飯後配水好吞。沒有獨立平台的星等。負評待確認。",
+            "variants": [
+              "30顆玻璃瓶"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "經濟日報、互傳媒、婦女雜誌",
+              "summary": "6月8日有經濟日報、互傳媒、241與婦女雜誌。沒有銷量、留言則數或排行名次。"
+            },
+            "observedDate": "2026-12-15",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "國泰健康管理商城",
+              "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "FloraGLO 與 Zeaone，每日10毫克比2毫克",
+              "另有蝦紅素、智利酒果、藻油DHA與鋅",
+              "國泰醫研團隊規劃",
+              "30顆玻璃瓶、每日2顆"
+            ],
+            "marketingAngle": "不追高劑量，用10：2加一套複方應付一整天的光線。",
+            "targetAudience": "白天在戶外光、室內燈與螢幕之間切換、不想追高劑量葉黃素的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "price": 990,
+            "priceNote": "官網與互傳媒產品資訊都寫建議售價990元。每日2顆、30顆是15份，990/15=66。婦女雜誌評比寫990元／盒、約33元／顆，那是單顆而不是每日2顆。這一讀沒有看到劃線價。互傳媒寫購買通路是國泰健康管理商城。",
+            "pricePerServing": 66,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "這次沒有看到集中負評。公開星等與則數待確認。"
+            ],
+            "commonPraise": [
+              "見證與評比都提到小顆好吞。",
+              "配方被提到有蝦紅素和智利酒果。",
+              "有一則寫會回購。這是品牌頁見證，不是獨立平台統計。"
+            ],
+            "observedDate": "2026-12-15",
+            "platforms": [
+              {
+                "platform": "國泰健康管理商城",
+                "rating": "待確認",
+                "ratingCount": "官網首頁有數則見證，沒有星等與總則數。",
+                "url": "https://mall.cathay-hcm.com.tw/zh-TW/"
+              },
+              {
+                "platform": "婦女雜誌",
+                "rating": "待確認",
+                "ratingCount": "編輯試吃，不是計分平台。",
+                "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/g64877614/2025lutein/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-15",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "經濟日報：每日衡好葉黃素正式發表",
+              "url": "https://money.udn.com/money/story/11800/9552757",
+              "whatItContributes": "2026-06-08當日正式發表，10合1與10：2"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "launch_news",
+              "publisher": "互傳媒",
+              "title": "互傳媒：6月8日上市與990元",
+              "url": "https://hoomedia.com.tw/2026/06/08/147042/",
+              "whatItContributes": "交叉核對上市時間2026年6月8日、建議售價990元、SGS 808項"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "brand_site",
+              "publisher": "國泰健康管理",
+              "title": "每日衡好葉黃素商品頁",
+              "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+              "whatItContributes": "完整成分順序、每日2顆、990元、牛奶過敏原、負責廠商"
+            },
+            {
+              "accessed": "2026-12-15",
+              "channel": "influencer",
+              "publisher": "婦女雜誌",
+              "title": "婦女雜誌葉黃素評比",
+              "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/g64877614/2025lutein/",
+              "whatItContributes": "單顆葉黃素5毫克、玉米黃素1毫克，以及990元與小顆好吞"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-15",
+                "platform": "google",
+                "signal": "經濟日報2026-06-08 16:01寫今（8）日正式發表每日衡好葉黃素，10合1，葉黃素與玉米黃素10：2。",
+                "url": "https://money.udn.com/money/story/11800/9552757"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "influencer",
+                "signal": "婦女雜誌2026-06-08刊出葉黃素挑選文，網址含 happy-habit0608，內文寫10：2與蝦紅素、智利酒果、藻油DHA。",
+                "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71501132/happy-habit0608/"
+              },
+              {
+                "observedDate": "2026-12-15",
+                "platform": "other",
+                "signal": "官網標價990元、30顆、每日2顆，並有數則見證，沒有星等與則數。",
+                "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+              }
+            ],
+            "whyTrending": "國泰健康管理2026年6月8日把葉黃素寫成每日衡好的第二支產品，婦女雜誌同日做了編輯試吃，官網仍標990元。"
+          },
+          "vendor": {
+            "brandOwner": "國泰健康管理顧問股份有限公司（商品頁負責廠商。地址臺北市大安區敦化南路二段333號7樓）",
+            "manufacturer": "未知。商品頁寫產地台灣，沒有寫製造廠名稱。",
+            "taiwanImporterOrDistributor": "國泰健康管理顧問股份有限公司。國產膠囊，沒有另寫進口商。販售在國泰健康管理商城。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-15 保健新品"
+    },
+    {
+      "channelsCovered": [
         "brand_pr",
         "news",
         "ecommerce",
@@ -11948,6 +13428,568 @@
     },
     {
       "claims": {
+        "certifications": [],
+        "claimRiskNote": "改變菌叢、私密防護、潔淨防線都像生理功能或醫療暗示。頁面沒有健康食品字號。廣告應停在營養補充，不要寫成治療私密不適。",
+        "claimedBenefits": [
+          "品牌說 Astarte 用來改變菌叢生態。",
+          "品牌說玻尿酸鈉與神經醯胺延續水潤。",
+          "品牌說 D-甘露糖與洛神花形成潔淨防線。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "粉包",
+            "isThisProduct": true,
+            "keyIngredients": "Astarte、Hyapex、activeCera、Silkorin、D-甘露糖、洛神花。毫克與菌數待確認。",
+            "name": "超速導私密水膜益生菌",
+            "price": "TWD 1580／30包",
+            "pricePerServing": "TWD 52.67（每日1包）",
+            "url": "https://www.cosme.net.tw/products/128177"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "粉條",
+            "isThisProduct": false,
+            "keyIngredients": "每日2包：D-甘露糖1000毫克、A型原花青素65毫克、260億舒密菌。另有洛神花萼、西印度櫻桃、柿子萃取。",
+            "name": "莓好關係蔓越莓甘露糖益生菌",
+            "price": "官網原價TWD 1380、嚐鮮1180／30條",
+            "pricePerServing": "原價1380/15=TWD 92（每日2條）",
+            "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics"
+          },
+          {
+            "brand": "台塑生醫",
+            "formFactor": "粉包",
+            "isThisProduct": false,
+            "keyIngredients": "每份3公克：蔓越莓萃取粉（含原花青素）60毫克、甘露糖1000毫克、維生素C 50毫克。另有洛神花，菌數待確認。",
+            "name": "醫之方蔓越莓益生菌",
+            "price": "屈臣氏TWD 880，標價990／30包",
+            "pricePerServing": "TWD 29.33（以880元、每日1包計）",
+            "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "補上每包菌數、D-甘露糖毫克與玻尿酸毫克，否則和台塑每份甘露糖1000毫克、葡萄王每日1000毫克對不起來。",
+          "每日約53元高於台塑約29元、低於葡萄王每日92元，可做30天與15天加強兩種吃法的價格說明。",
+          "黑醋栗風味若要當賣點，應寫在商品頁，不要只出現在上市稿。",
+          "文案停在營養補充，不要寫改變菌叢或私密治療。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從 @cosme 商品頁看到上市日期2026.05.13與1580元，再用早安健康同日稿核對它是首波四款之一，最後用官網核對吃法與售價。毫克、菌數與完整成分表都沒有，維持待確認。同日的超控力與超覺醒已在較早日報，這次只收私密粉。",
+        "scoutDate": "2026-12-15"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "商品頁寫全素，沒有另列過敏原表。服用藥物或抗生素要間隔2到3小時。建議有初經之後再吃，兒童先問醫師。",
+        "fullIngredientList": "官網、@cosme 與2026-05-13上市稿都沒有完整輔料順序，也沒有各原料毫克或菌數。已點名的原料是：Astarte 丹麥女性複合益生菌（上市稿寫健康女性私密環境四大代表菌株）、Hyapex 小分子玻尿酸鈉、activeCera 蔬果萃取（含神經醯胺）、Silkorin 日本蠶絲蛋白、D-甘露糖、洛神花萃取。上市稿寫黑醋栗酸甜果感。各項毫克與菌數待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。上市稿寫四大菌株，沒有菌數。",
+            "brandedIngredient": "Astarte",
+            "name": "女性複合益生菌"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Hyapex",
+            "name": "玻尿酸鈉"
+          },
+          {
+            "amountPerServing": "待確認。上市稿寫蔬果萃取含神經醯胺。",
+            "brandedIngredient": "activeCera",
+            "name": "神經醯胺"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Silkorin",
+            "name": "蠶絲蛋白"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "D-甘露糖"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "洛神花萃取"
+          }
+        ],
+        "suggestedUsage": "空腹。每日1包，加強時2包。可直接吃或配冷溫開水。官網建議連續食用3個月。與藥物或抗生素間隔2到3小時。"
+      },
+      "id": "foreceed-intimate-probiotic",
+      "images": [
+        {
+          "caption": "官網商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_0313_商品圖_①_x1(商標版)(4).jpg"
+        },
+        {
+          "caption": "@cosme 商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128177/1/128177_20260716072927OhsHahJZRm.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-13",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/products/128177",
+          "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包。這一讀劃線1580、售價1538",
+            "platform": "超前專科官網",
+            "price": 1580,
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPROB30X01/"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30入",
+            "platform": "@cosme",
+            "price": 1580,
+            "url": "https://www.cosme.net.tw/products/128177"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這包和超速沉同一天上市，配方不同，一個是夜間錠、一個是私密粉，不是換口味。12月 @cosme 人氣61、買過0，討論還沒有變成評價。台灣同類粉包，台塑醫之方蔓越莓益生菌屈臣氏880元、30包、每日約29元，葡萄王莓好關係原價1380元、30條、每日2條是92元，這包1580元、每日1包約53元，落在中間。差異是把玻尿酸、神經醯胺和蠶絲蛋白放進益生菌粉，可是甘露糖毫克和菌數沒有寫。機會是水潤複方還少見，風險是私密防護與改變菌叢的句子容易被看成療效，而且和已經在賣的甘露糖蔓越莓粉要靠含量才分得開。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "早安健康上市稿把這包寫成黑醋栗風味的私密水潤配方。",
+            "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "35歲以後的私密保養，一包黑醋栗粉。",
+        "promotions": [
+          "早安健康稿寫2026-05-13至05-31全館新品7折起。",
+          "2026-12-15商品頁售價1538元、劃線1580元；活動頁與 @cosme 仍標1580元。"
+        ]
+      },
+      "names": {
+        "brand": "超前專科 Foreceed",
+        "formFactor": "powder",
+        "productEn": "Ultra-Hydration Barrier Formula with Probiotics",
+        "productZh": "超速導私密水膜益生菌",
+        "variant": "30包"
+      },
+      "packaging": {
+        "flavours": [
+          "黑醋栗。出處是2026-05-13上市稿，官網商品頁這次沒有重寫風味。"
+        ],
+        "formFactor": "powder",
+        "packSize": "30包",
+        "packagingNotes": "粉包，可直接吃或配水。官網寫全素、不可國外配送。每包公克數待確認。",
+        "servings": "30份（每日1包）；加強則15份",
+        "userExperience": "待確認。@cosme 買過0。上市稿只描述黑醋栗酸甜，沒有使用者口感。",
+        "variants": [
+          "30包"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/128177",
+          "summary": "@cosme 人氣61、升火1、買過0。沒有看到銷售件數。"
+        },
+        "observedDate": "2026-12-15",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "@cosme",
+          "url": "https://www.cosme.net.tw/products/128177"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "丹麥女性菌株 Astarte",
+          "玻尿酸鈉、神經醯胺與蠶絲蛋白",
+          "D-甘露糖加洛神花",
+          "黑醋栗風味粉包"
+        ],
+        "marketingAngle": "把私密保養寫成一包黑醋栗粉，而不是只補一種菌。",
+        "targetAudience": "35歲以上、在意私密水潤與日常保養的女性。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包",
+        "price": 1580,
+        "priceNote": "代表標價用 @cosme 與官網活動頁的1580元。商品頁這一讀售價1538元、劃線1580元。每日1包、30包，1580/30=52.666…，記入52.67。加強時一天2包，一盒是15天。若用1538元，每份51.27元。",
+        "pricePerServing": 52.67,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。@cosme 買過0，沒有心得可整理。"
+        ],
+        "observedDate": "2026-12-15",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "待確認",
+            "ratingCount": "人氣61、升火1、買過0。沒有星等。",
+            "url": "https://www.cosme.net.tw/products/128177"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme 超速導商品頁",
+          "url": "https://www.cosme.net.tw/products/128177",
+          "whatItContributes": "上市日期2026.05.13、1580元、人氣61、英文品名與原料名"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "launch_news",
+          "publisher": "早安健康",
+          "title": "愛康推出超前專科，首波含超速導",
+          "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+          "whatItContributes": "交叉核對2026-05-13，以及黑醋栗風味、activeCera 與四大菌株"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "brand_site",
+          "publisher": "超前專科",
+          "title": "超速導官網商品頁",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPROB30X01/",
+          "whatItContributes": "每日1到2包、全素、1538與1580元、愛康公司資料"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-15",
+            "platform": "other",
+            "signal": "@cosme 上市日期2026.05.13，30入，價格1580元，人氣61，升火1，買過0。",
+            "url": "https://www.cosme.net.tw/products/128177"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "google",
+            "signal": "早安健康同日稿寫黑醋栗風味，並點名 Astarte、Hyapex、activeCera、Silkorin、D-甘露糖與洛神花。",
+            "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+          }
+        ],
+        "whyTrending": "這包是超前專科2026年5月13日首波的私密配方，12月 @cosme 人氣61、標價仍是1580元。"
+      },
+      "vendor": {
+        "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+        "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。",
+        "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "上市稿與商品頁有幫助入睡、關機、沒有依賴性等句子。這些不是藥品適應症，若沒有健康食品標章，生理功能廣告有風險。頁面沒有寫健康食品字號。",
+        "claimedBenefits": [
+          "品牌說高純度 PharmaGABA 讓人進入安穩狀態。",
+          "品牌說 ETAS 蘆筍萃取用來穩住較長的沉靜。",
+          "品牌說雙層錠先快速釋放、睡眠期間再持續釋放。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "超前專科 Foreceed",
+            "formFactor": "雙層錠",
+            "isThisProduct": true,
+            "keyIngredients": "PharmaGABA、ETAS蘆筍、Saffranat番紅花、甘胺酸鎂、蛋殼鈣。毫克待確認。",
+            "name": "超速沉夜間釋壓高濃度GABA",
+            "price": "TWD 1380／30錠",
+            "pricePerServing": "TWD 92（每日2錠）",
+            "url": "https://www.cosme.net.tw/products/128179"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "甘胺酸鎂、GABA發酵物、芝麻素、Aquamin F。每份毫克在既有商品頁仍待確認。",
+            "name": "初抗抗GABA鎂益夜",
+            "price": "TWD 1080／60粒",
+            "pricePerServing": "TWD 36（每日2粒）",
+            "url": "https://www.enkibio.com/products/magensium"
+          },
+          {
+            "brand": "威德",
+            "formFactor": "膜衣錠",
+            "isThisProduct": false,
+            "keyIngredients": "商品頁寫每日2粒：ProGA28 450毫克（含GABA 90毫克）、Sensoril 250毫克、色胺酸70毫克、芝麻萃取物10毫克。",
+            "name": "益生菌好眠專用",
+            "price": "官網優惠TWD 1480／60粒，劃線1990",
+            "pricePerServing": "1480/30約TWD 49.33（每日2粒）",
+            "url": "https://www.weider.tw/zh-TW/products/bedtimeprobiotics-sleep-support"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每2錠的 PharmaGABA、蘆筍、番紅花與鎂毫克寫上，現在只有原料名。",
+          "每日92元高於威德約49元與恩基36元，若含量沒有更高，價格要有對照表才站得住。",
+          "30錠只有15天，可做60錠把單日價格拉近一個月份。",
+          "文案改成營養補充，不要寫幫助入睡或沒有依賴性。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從早安健康2026-05-13的品牌上市稿看到超速沉，再到 @cosme 商品頁對上同一個上市日與1380元，最後用官網核對吃法、過敏原與當日售價。毫克與完整成分表三個頁面都沒有，維持待確認。同日首波的超控力、超覺醒已在較早日報，這次只補還沒收的夜間錠。",
+        "scoutDate": "2026-12-15"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含芝麻、蛋及其製品。蛋素可食。避免同時飲酒，或與降血壓、鎮靜、癲癇藥物一起用。孕婦、授乳者、嬰幼兒須先問醫師。官網另寫不要和安眠藥一起用，除非醫師評估過。",
+        "fullIngredientList": "官網商品頁、@cosme 與2026-05-13早安健康稿都沒有完整輔料順序，也沒有各原料毫克。已點名的原料是：95%高純度日本 PharmaGABA、北海道 ETAS 蘆筍萃取、Saffranat 番紅花萃取、美國專利複合甘胺酸鎂、西班牙專利蛋殼鈣、專利芝麻萃取物、香蜂草。劑型是速崩加緩釋雙層錠。各項毫克待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。上市稿只寫95%高純度，沒有毫克。",
+            "brandedIngredient": "PharmaGABA",
+            "name": "γ-胺基丁酸"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "ETAS",
+            "name": "蘆筍萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "Saffranat",
+            "name": "番紅花萃取"
+          },
+          {
+            "amountPerServing": "待確認。上市稿寫美國專利複合甘胺酸鎂。",
+            "brandedIngredient": "",
+            "name": "甘胺酸鎂"
+          },
+          {
+            "amountPerServing": "待確認。上市稿寫西班牙專利蛋殼鈣。",
+            "brandedIngredient": "",
+            "name": "蛋殼鈣"
+          }
+        ],
+        "suggestedUsage": "睡前半小時，每日2錠，搭配冷溫開水。一日請勿超過2錠。官網建議連續食用1個月。"
+      },
+      "id": "foreceed-rapid-gaba",
+      "images": [
+        {
+          "caption": "官網商品輪播的超速沉包裝",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_261029_商品輪播圖_GABA_00.jpg"
+        },
+        {
+          "caption": "@cosme 商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128179/1/128179_20260716072905nJTSRFrmsD.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-13",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+          "https://www.cosme.net.tw/products/128179"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30錠。這一讀劃線1380、售價1339",
+            "platform": "超前專科官網",
+            "price": 1380,
+            "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPGABA30X01/"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30入",
+            "platform": "@cosme",
+            "price": 1380,
+            "url": "https://www.cosme.net.tw/products/128179"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這錠跟超前專科2026年5月13日的首波一起出來，12月 @cosme 人氣77，但買過仍是0，熱度停在瀏覽而不是評價。台灣助眠錠的每日成本，恩基60粒1080元、每日2粒是36元，威德好眠60粒優惠1480元、每日2粒約49元，這款30粒1380元、每日2粒是92元，落在更高的一檔。差異是雙層錠，並把 GABA、蘆筍與番紅花寫在同一顆，可是毫克沒有公開。機會是35歲以上女性的夜間劑型還能把含量寫清楚來拉開距離，風險是幫助入睡的句子若沒有健康食品標章很容易越線，而且完整成分表仍待確認。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "早安健康2026-05-13的品牌上市稿，把超速沉放在首波四款裡。",
+            "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "35歲以後，睡前兩錠把夜晚關掉。",
+        "promotions": [
+          "早安健康稿寫2026-05-13至05-31全館新品7折起，並有北海道機票抽獎。",
+          "2026-12-15商品頁售價1339元、劃線1380元；活動頁與 @cosme 仍標1380元。"
+        ]
+      },
+      "names": {
+        "brand": "超前專科 Foreceed",
+        "formFactor": "tablet",
+        "productEn": "Rapid-Sleep Stress Relief Formula with GABA",
+        "productZh": "超速沉夜間釋壓高濃度GABA",
+        "variant": "30錠"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "tablet",
+        "packSize": "30錠",
+        "packagingNotes": "速崩加緩釋雙層錠。官網寫不可國外配送。盒型尺寸與瓶或鋁箔這次沒有寫。",
+        "servings": "15份，每日2錠",
+        "userExperience": "待確認。@cosme 買過0，沒有口味或好不好吞的心得。",
+        "variants": [
+          "30錠"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/128179",
+          "summary": "@cosme 人氣77、升火1、買過0。沒有看到銷售件數或社群則數。"
+        },
+        "observedDate": "2026-12-15",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "@cosme",
+          "url": "https://www.cosme.net.tw/products/128179"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "速崩加緩釋雙層錠",
+          "點名 PharmaGABA、ETAS 蘆筍與番紅花",
+          "睡前半小時2錠"
+        ],
+        "marketingAngle": "把睡前兩錠做成35歲以後的關機儀式。",
+        "targetAudience": "35歲以上、夜間難關機的女性。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30錠",
+        "price": 1380,
+        "priceNote": "代表標價用 @cosme 與官網活動頁的1380元。商品頁這一讀售價1339元、劃線1380元。每日2錠、30錠是15份，1380/15=92。若用1339元，每份89.27元。FindPrice 在2026年11月的索引曾出現 iOPEN Mall 1000元，和官網標價不同，不拿來當代表價。",
+        "pricePerServing": 92,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。@cosme 買過0，沒有心得可整理。"
+        ],
+        "observedDate": "2026-12-15",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "待確認",
+            "ratingCount": "人氣77、升火1、買過0。沒有星等。",
+            "url": "https://www.cosme.net.tw/products/128179"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "launch_news",
+          "publisher": "早安健康",
+          "title": "愛康推出超前專科，首波含超速沉",
+          "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+          "whatItContributes": "2026-05-13當日推出，以及原料名稱與雙層錠"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme 超速沉商品頁",
+          "url": "https://www.cosme.net.tw/products/128179",
+          "whatItContributes": "上市日期2026.05.13、1380元、人氣77、英文品名"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "brand_site",
+          "publisher": "超前專科",
+          "title": "超速沉官網商品頁",
+          "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPGABA30X01/",
+          "whatItContributes": "每日2錠、過敏原、1339與1380元、愛康公司資料"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "brand_pr",
+          "publisher": "@cosme",
+          "title": "@cosme 上市稿",
+          "url": "https://www.cosme.net.tw/beautynews/30503",
+          "whatItContributes": "交叉核對5月13日首波，原料名單與早安健康一致"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-15",
+            "platform": "google",
+            "signal": "早安健康2026-05-13寫品牌當日推出，超速沉用95% PharmaGABA、ETAS蘆筍、番紅花、甘胺酸鎂、蛋殼鈣、芝麻萃取與香蜂草，並寫速崩加緩釋雙層錠。",
+            "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "other",
+            "signal": "@cosme 上市日期2026.05.13，30入，價格1380元，人氣77，升火1，買過0。",
+            "url": "https://www.cosme.net.tw/products/128179"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "google",
+            "signal": "@cosme 2026-05-17的上市稿把13日首波四款寫在一起，超速沉的原料名單與早安健康同日稿一致。",
+            "url": "https://www.cosme.net.tw/beautynews/30503"
+          }
+        ],
+        "whyTrending": "超前專科2026年5月13日首波就把這錠寫成夜間配方，12月 @cosme 人氣77、標價仍是1380元。"
+      },
+      "vendor": {
+        "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+        "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。",
+        "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [
           "官網問答寫全系列通過 SGS 第三方西藥成分檢測、不含雌激素。報告這次沒有打開。"
         ],
@@ -13089,6 +15131,305 @@
         "brandOwner": "翰方御品股份有限公司（官網頁尾。統一編號 83712764）",
         "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。文案寫韓國果凍型態，沒有寫韓國工廠。",
         "taiwanImporterOrDistributor": "翰方御品股份有限公司。頁尾地址台北市大安區忠孝東路四段212號8樓。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "互傳媒與婦女雜誌寫通過 SGS 808項。官網寫 FloraGLO、Zeaone、MaquiBright、AstaPure 與 FSC 包材。這一讀沒有看到證書編號。"
+        ],
+        "claimRiskNote": "全天候防禦、吃的墨鏡、維持暗處視覺都超過一般食品能講的範圍。頁面寫非藥品，沒有看到健康食品標章。暗處視覺與晶亮應避免寫成療效。",
+        "claimedBenefits": [
+          "品牌說10：2游離型葉黃素與玉米黃素用於日常晶亮。",
+          "品牌說蝦紅素與智利酒果是加乘。",
+          "品牌說維生素A與鋅有助維持暗處視覺。",
+          "官網見證有人把它說成吃的墨鏡。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "Happy Habit 每日衡好",
+            "formFactor": "膠囊",
+            "isThisProduct": true,
+            "keyIngredients": "每2顆：FloraGLO葉黃素10毫克、Zeaone玉米黃素2毫克。另有 AstaPure 蝦紅素、MaquiBright 智利酒果、藻油DHA、鋅與維生素A、C、D3、E，毫克待確認。",
+            "name": "每日衡好葉黃素",
+            "price": "TWD 990／30顆",
+            "pricePerServing": "TWD 66（每日2顆）",
+            "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果。每份毫克在商品頁仍待確認。",
+            "name": "初抗抗葉黃素視葉瞬",
+            "price": "TWD 780／60粒",
+            "pricePerServing": "TWD 26（每日2粒）",
+            "url": "https://www.enkibio.com/products/lutein"
+          },
+          {
+            "brand": "悠活原力",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "頁面寫 FloraGLO 葉黃素30毫克、Zanthin 蝦紅素2毫克，每日1粒。",
+            "name": "金盞花萃取葉黃素加蝦紅素",
+            "price": "TWD 1180／30粒",
+            "pricePerServing": "TWD 39.33",
+            "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "補上蝦紅素、DHA、鋅與維生素的每2顆毫克，現在只有葉黃素10毫克和玉米黃素2毫克有第二來源。",
+          "30顆只有15天、每日66元，可做60顆把使用天數拉成一個月，才好和恩基每日26元、悠活每日約39元比較。",
+          "玻璃瓶小顆是見證裡的優點，可維持，但要寫每顆0.6公克與每日2顆，避免被人把33元算成一天。",
+          "拿掉吃的墨鏡和全天候防禦，改講每日10毫克與完整成分表。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從經濟日報2026-06-08的今（8）日正式發表追到互傳媒同日的上市時間與990元，再到官網抄成分表。婦女雜誌同日文補上單顆5毫克。蝦紅素與DHA毫克官網成分表沒有數字，維持待確認。這是每日衡好的第二支產品，不是益生菌換名。",
+        "scoutDate": "2026-12-15"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含牛奶及其製品。官網寫無人工甜味劑、色素、香料。非藥品。玻璃瓶，開封後盡速吃完。孕期頁尾提醒先問醫師或營養師。特殊體質或用藥中先問專業人員。",
+        "fullIngredientList": "官網規格：藻粉（含葡萄糖漿、DHA藻油、牛奶蛋白、抗壞血酸鈉、檸檬酸鈉、脂肪酸甘油酯）、紅藻粉（含蝦紅素）［含紅藻粉、麥芽糊精、二氧化矽、卵磷脂、L-抗壞血酸棕櫚酸酯、混合濃縮生育醇、迷迭香萃取物］、葉黃素（含辛烯基丁二酸鈉澱粉、乾燥葡萄糖漿、蔗糖、葉黃素、L-抗壞血酸鈉、水）、維生素C、碳酸鈣、微結晶狀α-纖維素、甘胺酸鋅、金盞花萃取物（含玉米黃素）（含蔗糖、辛烯基丁二酸鈉澱粉、金盞花萃取物）、智利酒果萃取物、二氧化矽、硬脂酸鎂、維生素E（含維生素E、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）、素食維生素D3［含麥芽糊精、阿拉伯膠、中鏈三酸甘油酯、抗壞血酸、膽鈣化醇、濃縮d-α-生育醇］、維生素A［含乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E］。膠囊：羥丙基甲基纖維素、純水、鹿角菜膠、氯化鉀。每顆0.6公克。婦女雜誌評比寫單顆游離型葉黃素5毫克、玉米黃素1毫克，每日2顆即10毫克與2毫克；營養師引言寫每份10毫克葉黃素。蝦紅素、DHA、維生素與鋅的毫克待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每2顆10毫克。婦女雜誌寫單顆5毫克。",
+            "brandedIngredient": "FloraGLO",
+            "name": "游離型葉黃素"
+          },
+          {
+            "amountPerServing": "每2顆2毫克。婦女雜誌寫單顆1毫克。比例10：2。",
+            "brandedIngredient": "Zeaone",
+            "name": "游離型玉米黃素"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "AstaPure",
+            "name": "蝦紅素"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "MaquiBright",
+            "name": "智利酒果萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "藻油DHA"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "甘胺酸鋅"
+          }
+        ],
+        "suggestedUsage": "7歲以上含成人，每日1次、每次2顆，飯後配開水。一日請勿超過2顆。"
+      },
+      "id": "happyhabit-daily-lutein",
+      "images": [
+        {
+          "caption": "國泰健康管理商城商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMzNzc3L3Byb2R1Y3RzLzY4OTkxMzA1LzE3OTEzNjE1MjlfYjQxZTRmMWYzZTc0M2Y1ZDFiOTIucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=f126ae91d24ae269"
+        },
+        {
+          "caption": "互傳媒2026-06-08上市稿配圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://img.hoomedia.com.tw/2026/06/4d4e44f0ba89b104c41db6be56b736fe.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-06-08",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://money.udn.com/money/story/11800/9552757",
+          "https://hoomedia.com.tw/2026/06/08/147042/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "platform": "國泰健康管理商城",
+            "price": 990,
+            "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "經濟日報與互傳媒都把2026年6月8日寫成正式發表日，婦女雜誌同日有編輯文，官網12月仍賣990元。台灣葉黃素裡，恩基60粒780元、每日2粒是26元，悠活原力30粒1180元、每日1粒約39元，這款30粒990元、每日2顆是66元，每日成本更高，但單顆葉黃素只有5毫克。差異是把劑量壓在研究常講的每日10毫克，並加上蝦紅素與藻油，而不是把單顆做到30毫克。機會是中劑量、有醫院品牌的瓶子，風險是30顆只夠15天，每份66元不好跟30天瓶比，而且防禦、吃的墨鏡這類句子會碰到廣告界線。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "互傳媒2026-06-08配圖是每日衡好葉黃素上市稿。",
+            "url": "https://hoomedia.com.tw/2026/06/08/147042/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "婦女雜誌編輯試吃",
+            "platform": "婦女雜誌",
+            "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71501132/happy-habit0608/"
+          }
+        ],
+        "keyMessaging": "剛剛好，就衡好。每日10毫克，不追高劑量。",
+        "promotions": [
+          "官網這一讀是990元，沒有看到劃線價或組合折扣。"
+        ]
+      },
+      "names": {
+        "brand": "Happy Habit 每日衡好",
+        "formFactor": "capsule",
+        "productEn": "無正式英文品名。品牌英文是 Happy Habit，商品頁用中文品名。",
+        "productZh": "每日衡好葉黃素",
+        "variant": "30顆"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "capsule",
+        "packSize": "30顆，每顆0.6公克",
+        "packagingNotes": "玻璃瓶。膠囊是羥丙基甲基纖維素。官網寫 FSC 包材與蔬菜油油墨。保存期限2年。黑貓宅配台灣本島。",
+        "servings": "15份，每日2顆",
+        "userExperience": "婦女雜誌編輯與官網見證都說小顆、飯後配水好吞。沒有獨立平台的星等。負評待確認。",
+        "variants": [
+          "30顆玻璃瓶"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "經濟日報、互傳媒、婦女雜誌",
+          "summary": "6月8日有經濟日報、互傳媒、241與婦女雜誌。沒有銷量、留言則數或排行名次。"
+        },
+        "observedDate": "2026-12-15",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "國泰健康管理商城",
+          "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "FloraGLO 與 Zeaone，每日10毫克比2毫克",
+          "另有蝦紅素、智利酒果、藻油DHA與鋅",
+          "國泰醫研團隊規劃",
+          "30顆玻璃瓶、每日2顆"
+        ],
+        "marketingAngle": "不追高劑量，用10：2加一套複方應付一整天的光線。",
+        "targetAudience": "白天在戶外光、室內燈與螢幕之間切換、不想追高劑量葉黃素的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30顆",
+        "price": 990,
+        "priceNote": "官網與互傳媒產品資訊都寫建議售價990元。每日2顆、30顆是15份，990/15=66。婦女雜誌評比寫990元／盒、約33元／顆，那是單顆而不是每日2顆。這一讀沒有看到劃線價。互傳媒寫購買通路是國泰健康管理商城。",
+        "pricePerServing": 66,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "這次沒有看到集中負評。公開星等與則數待確認。"
+        ],
+        "commonPraise": [
+          "見證與評比都提到小顆好吞。",
+          "配方被提到有蝦紅素和智利酒果。",
+          "有一則寫會回購。這是品牌頁見證，不是獨立平台統計。"
+        ],
+        "observedDate": "2026-12-15",
+        "platforms": [
+          {
+            "platform": "國泰健康管理商城",
+            "rating": "待確認",
+            "ratingCount": "官網首頁有數則見證，沒有星等與總則數。",
+            "url": "https://mall.cathay-hcm.com.tw/zh-TW/"
+          },
+          {
+            "platform": "婦女雜誌",
+            "rating": "待確認",
+            "ratingCount": "編輯試吃，不是計分平台。",
+            "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/g64877614/2025lutein/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "經濟日報：每日衡好葉黃素正式發表",
+          "url": "https://money.udn.com/money/story/11800/9552757",
+          "whatItContributes": "2026-06-08當日正式發表，10合1與10：2"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "launch_news",
+          "publisher": "互傳媒",
+          "title": "互傳媒：6月8日上市與990元",
+          "url": "https://hoomedia.com.tw/2026/06/08/147042/",
+          "whatItContributes": "交叉核對上市時間2026年6月8日、建議售價990元、SGS 808項"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "brand_site",
+          "publisher": "國泰健康管理",
+          "title": "每日衡好葉黃素商品頁",
+          "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+          "whatItContributes": "完整成分順序、每日2顆、990元、牛奶過敏原、負責廠商"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "influencer",
+          "publisher": "婦女雜誌",
+          "title": "婦女雜誌葉黃素評比",
+          "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/g64877614/2025lutein/",
+          "whatItContributes": "單顆葉黃素5毫克、玉米黃素1毫克，以及990元與小顆好吞"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-15",
+            "platform": "google",
+            "signal": "經濟日報2026-06-08 16:01寫今（8）日正式發表每日衡好葉黃素，10合1，葉黃素與玉米黃素10：2。",
+            "url": "https://money.udn.com/money/story/11800/9552757"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "influencer",
+            "signal": "婦女雜誌2026-06-08刊出葉黃素挑選文，網址含 happy-habit0608，內文寫10：2與蝦紅素、智利酒果、藻油DHA。",
+            "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71501132/happy-habit0608/"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "other",
+            "signal": "官網標價990元、30顆、每日2顆，並有數則見證，沒有星等與則數。",
+            "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+          }
+        ],
+        "whyTrending": "國泰健康管理2026年6月8日把葉黃素寫成每日衡好的第二支產品，婦女雜誌同日做了編輯試吃，官網仍標990元。"
+      },
+      "vendor": {
+        "brandOwner": "國泰健康管理顧問股份有限公司（商品頁負責廠商。地址臺北市大安區敦化南路二段333號7樓）",
+        "manufacturer": "未知。商品頁寫產地台灣，沒有寫製造廠名稱。",
+        "taiwanImporterOrDistributor": "國泰健康管理顧問股份有限公司。國產膠囊，沒有另寫進口商。販售在國泰健康管理商城。"
       }
     },
     {
@@ -14867,6 +17208,611 @@
         "brandOwner": "佳格食品股份有限公司",
         "manufacturer": "未知",
         "taiwanImporterOrDistributor": "佳格食品股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "佳格2026-10-28稿寫 A.A. Taste Awards 二星"
+        ],
+        "claimRiskNote": "深層滋養、烏黑由內而外不是食品許可的功效句。這是穀物飲，不要寫成變黑、養髮或治療。",
+        "claimedBenefits": [
+          "品牌說五種黑色食材提供深層滋養，讓烏黑細膩由內而外散發。",
+          "品牌說無加糖，甜味來自穀物水解。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "桂格",
+            "formFactor": "飲料",
+            "isThisProduct": true,
+            "keyIngredients": "水、燕麥、黑芝麻粉、黑豆粉、黑藜麥粉、黑糯米粉、黑麥粉、結蘭膠。280毫升熱量121.5大卡、糖8.1公克。各粉公克待確認。",
+            "name": "5黑芝麻多穀飲",
+            "price": "TWD 35／280毫升",
+            "pricePerServing": "TWD 35",
+            "url": "https://www.sfworldwide.com/quakercereal/555-224-product229"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "飲料",
+            "isThisProduct": false,
+            "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。各萃取毫克待確認。每瓶約5.6大卡。",
+            "name": "漢方水荷葉薏仁",
+            "price": "TWD 789／450毫升×24入",
+            "pricePerServing": "789/24約TWD 32.88",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          },
+          {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。",
+            "name": "核桃杏仁薏仁飲",
+            "price": "TWD 180／15包",
+            "pricePerServing": "TWD 12",
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把五種黑色穀粉的每瓶公克寫出來，現在只有名稱和整瓶熱量。",
+          "一瓶35元、糖8.1公克，若要打無加糖，可同時標每100毫升糖，避免和更低糖的漢方水比輸。",
+          "280與920毫升的成分順序在標示收錄頁不完全一樣，量產品應固定一種順序。",
+          "不要用烏黑由內而外當主標，改講無加糖與顆粒口感。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從佳格2026-05-08新聞稿看到雙新品，再用自由時報2026-05-07的即日起交叉核對，沒有跨月。成分順序與營養數字來自河馬眼睛的標示收錄，官網沒有重貼完整成分表。原價用8月全家報導的35元，5月的29元標成嚐鮮價。5白是另一個配方，另立一筆。",
+        "scoutDate": "2026-12-15"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "成分有燕麥與黑麥，穀物過敏待確認。商品頁寫無加糖、無添加香料。沒有看到完整警語，待確認。",
+        "fullIngredientList": "河馬眼睛標示收錄頁列出的280毫升成分順序：水、燕麥、黑芝麻粉、黑豆粉、黑藜麥粉、黑糯米粉、黑麥粉、結蘭膠。同站920毫升頁的順序是水、燕麥、黑芝麻粉、黑麥粉、黑豆粉、黑糯米粉、黑藜麥粉、結蘭膠，原料相同、次要穀粉順序不同。佳格商品頁沒有重貼這個順序，只寫黑芝麻、黑糯米、黑藜麥、黑麥、黑豆，以及燕麥顆粒、無加糖、無添加香料。280毫升標示數字：熱量121.5大卡、蛋白質3.6公克、脂肪4.5公克、飽和脂肪0.8公克、反式脂肪0公克、碳水化合物17.9公克、糖8.1公克、鈉14毫克。標示頁沒有寫這組數字的分母；920毫升頁寫每份306毫升、熱量132.9大卡，按280/306換算約為121.5大卡，所以這組數字和一瓶280毫升對得上。各穀粉公克數待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。標示有名稱，沒有公克。",
+            "brandedIngredient": "",
+            "name": "黑芝麻粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "黑豆粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "黑藜麥粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "黑糯米粉"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "黑麥粉"
+          },
+          {
+            "amountPerServing": "待確認。一瓶280毫升標示熱量121.5大卡、糖8.1公克、鈉14毫克。",
+            "brandedIngredient": "",
+            "name": "燕麥"
+          }
+        ],
+        "suggestedUsage": "開瓶即飲。佳格沒有寫每日瓶數。這次以一瓶280毫升當一份。"
+      },
+      "id": "quaker-five-black-sesame",
+      "images": [
+        {
+          "caption": "桂格商品頁的5黑芝麻多穀飲",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.sfworldwide.com/quakercereal/storage/architecture/product~223/PC/pro-2.png"
+        },
+        {
+          "caption": "2026-05-08佳格新聞稿封面，黑白兩款並排",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260511/COVER.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-07",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://playing.ltn.com.tw/article/32512",
+          "https://www.sfworldwide.com/news-products-page434"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "280毫升。2026-08-31報導寫原價35元",
+            "platform": "全家便利商店",
+            "price": 35,
+            "url": "https://www.nownews.com/news/6870690"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "上市嚐鮮單件29元，2026-05-08至05-12；兩件50元",
+            "platform": "7-ELEVEN",
+            "price": 29,
+            "url": "https://www.sfworldwide.com/news-products-page434"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "佳格在2026年5月7日的新聞與隔日品牌稿都寫即日起上架，10月再以風味獎把這瓶和既有燕麥飲分開，所以不是舊燕麥飲換口味。超商一瓶原價約35元、上市嚐鮮29元，和天地合補漢方水單瓶約30元同帶，比丹特15包180元的沖泡粉更接近隨手喝。差異是五種黑色穀粉加結蘭膠，甜味來自穀物本身，糖仍有8.1公克。機會是無加糖穀飲在超商還能做小瓶，風險是滋養、由內而外這類句子沒有核准功效，而且各穀粉沒有公克，沒辦法跟競品比營養密度。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "佳格2026-05-08新聞稿封面，黑白兩瓶並排。",
+            "url": "https://www.sfworldwide.com/news-products-page434"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "黑滋養，無加糖，喝得到燕麥顆粒。",
+        "promotions": [
+          "7-ELEVEN 2026-05-08至05-12單件29元、任選兩件50元。",
+          "全家、萊爾富至05-26任選兩件50元。",
+          "全聯、大全聯05-08至05-21，920毫升嚐鮮59元。家樂福05-20至06-02同樣59元。",
+          "全家2026-08-31至09-04買一送一，報導寫原價35元、特價18元。"
+        ]
+      },
+      "names": {
+        "brand": "桂格",
+        "formFactor": "drink",
+        "productEn": "無英文品名。佳格中文稿與商品頁都用中文品名。",
+        "productZh": "5黑芝麻多穀飲",
+        "variant": "280毫升"
+      },
+      "packaging": {
+        "flavours": [
+          "黑芝麻穀香"
+        ],
+        "formFactor": "drink",
+        "packSize": "280毫升，另有920毫升",
+        "packagingNotes": "超商賣280毫升，量販與全聯有920毫升。佳格寫有燕麥顆粒。瓶材質待確認。",
+        "servings": "280毫升以1瓶為1份",
+        "userExperience": "待確認。沒有讀到消費者評語。品牌自己寫醇厚芝麻香、有咀嚼感。",
+        "variants": [
+          "280毫升",
+          "920毫升"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "自由時報、佳格、NOWnews",
+          "summary": "5月有自由、PChome、佳格三則上市稿，10月有風味獎稿，8月全家仍掛原價35元。沒有銷量或留言則數。"
+        },
+        "observedDate": "2026-12-15",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全家便利商店",
+          "url": "https://www.nownews.com/news/6870690"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "黑芝麻、黑糯米、黑藜麥、黑麥、黑豆",
+          "無加糖、無添加香料",
+          "燕麥顆粒有嚼感"
+        ],
+        "marketingAngle": "把黑色穀物做成便利商店隨手一瓶的日常飲。",
+        "targetAudience": "想喝得到穀物顆粒、又不要額外加糖的上班族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "280毫升",
+        "price": 35,
+        "priceNote": "代表標價用 NOWnews 2026-08-31寫的全家原價35元，一瓶當一份，35/1=35。佳格2026-05-08稿寫7-ELEVEN即日起至5月12日單件嚐鮮29元、任選兩件50元；全聯、家樂福、愛買的920毫升嚐鮮59元。280毫升的常態價在5月稿沒有另外寫。LINE購物曾索引萬家福280毫升促銷28元，不拿來當原價。",
+        "pricePerServing": 35,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到超商或電商的星等與留言。"
+        ],
+        "observedDate": "待確認",
+        "platforms": [
+          {
+            "platform": "待確認",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "待確認"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "launch_news",
+          "publisher": "自由時報",
+          "title": "自由時報：桂格5黑5白雙新品",
+          "url": "https://playing.ltn.com.tw/article/32512",
+          "whatItContributes": "2026-05-07即日起上架，以及兩件50元、920毫升59元"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "brand_pr",
+          "publisher": "佳格食品",
+          "title": "佳格新聞稿：5黑5白穀飲",
+          "url": "https://www.sfworldwide.com/news-products-page434",
+          "whatItContributes": "2026-05-08稿交叉核對即日起，7-ELEVEN單件29元，五種黑色食材與無加糖"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "brand_site",
+          "publisher": "佳格食品",
+          "title": "桂格5黑商品頁",
+          "url": "https://www.sfworldwide.com/quakercereal/555-224-product229",
+          "whatItContributes": "280與920毫升、通路名單、無加糖與燕麥顆粒"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "buyer_review",
+          "publisher": "河馬眼睛",
+          "title": "河馬眼睛標示收錄",
+          "url": "https://app.littlehippobread.com.tw/green-list/af2de802-e0c8-46d4-b5f4-4bf5ed82b369",
+          "whatItContributes": "280毫升成分順序與營養數字。頁面直接打開是空白殼，文字來自該頁索引。"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "launch_news",
+          "publisher": "NOWnews",
+          "title": "NOWnews 全家原價",
+          "url": "https://www.nownews.com/news/6870690",
+          "whatItContributes": "2026-08-31五黑原價35元"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-15",
+            "platform": "google",
+            "signal": "自由時報2026-05-07 14:44寫雙新品即日起上架，超商兩件50元，920毫升量販嚐鮮59元。",
+            "url": "https://playing.ltn.com.tw/article/32512"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "google",
+            "signal": "佳格2026-10-28稿寫5黑、5白獲 A.A. Taste Awards 二星，並稱它們是2026年新品，和既有喝的燕麥飲分開。",
+            "url": "https://www.sfworldwide.com/news-products-page460"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "google",
+            "signal": "NOWnews 2026-08-31寫全家8月31日至9月4日五黑買一送一，原價35元、特價18元。",
+            "url": "https://www.nownews.com/news/6870690"
+          }
+        ],
+        "whyTrending": "桂格2026年5月把黑白兩款穀飲一起上架，10月又拿下風味評鑑二星，全家8月仍把五黑原價寫成35元。"
+      },
+      "vendor": {
+        "brandOwner": "佳格食品股份有限公司（新聞稿頁尾）",
+        "manufacturer": "未知。2026-05-08佳格稿與商品頁沒有寫這款的製造廠。",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產穀飲，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "佳格2026-10-28稿寫 A.A. Taste Awards 二星"
+        ],
+        "claimRiskNote": "柔潤滋養、植物膠質不是食品許可的美容或療效句。不要寫成美白、保濕或治療。",
+        "claimedBenefits": [
+          "品牌說白色食材提供天然植物膠質與多醣體，是日常柔潤滋養的選擇。",
+          "品牌說無加糖，甜味來自穀物水解。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "桂格",
+            "formFactor": "飲料",
+            "isThisProduct": true,
+            "keyIngredients": "銀耳、白薏仁、白芝麻、山藥、蓮子、燕麥、結蘭膠。280毫升熱量95.7大卡、糖5.3公克。各原料公克待確認。",
+            "name": "5白銀耳薏仁穀飲",
+            "price": "TWD 88／920毫升",
+            "pricePerServing": "TWD 29.33（每份306毫升、約3份）",
+            "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "飲料",
+            "isThisProduct": false,
+            "keyIngredients": "荷葉、薏苡仁、甘草、山楂、麥芽、羅漢果。每瓶約5.6大卡。各萃取毫克待確認。",
+            "name": "漢方水荷葉薏仁",
+            "price": "TWD 789／450毫升×24入",
+            "pricePerServing": "789/24約TWD 32.88",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          },
+          {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。",
+            "name": "核桃杏仁薏仁飲",
+            "price": "TWD 180／15包",
+            "pricePerServing": "TWD 12",
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把銀耳、薏仁、芝麻的每份公克從綜合粉裡拆開，現在只有整瓶熱量。",
+          "920毫升原價88元、每份約29元，可對照280毫升常態價；五白的280毫升原價這次沒有看到。",
+          "冷藏12天與常溫超商瓶若是不同規格，包裝要寫清楚，避免和家庭號混成同一保存條件。",
+          "主標放無加糖與銀耳顆粒，不要寫柔潤或美容。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從 PChome 2026-05-07的雙新品稿看到5白，再用佳格隔日稿核對同一波即日起，沒有跨月。價格用萬家福920毫升原價88元，因為280毫升只看到嚐鮮29元。成分來自河馬眼睛標示收錄。和5黑原料不同，另立一筆。",
+        "scoutDate": "2026-12-15"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "成分有小麥、燕麥、芝麻與堅果（松子、核桃、南瓜子、白果）。完整警語待確認。商品頁寫無加糖、無添加香料。",
+        "fullIngredientList": "河馬眼睛280毫升標示收錄：水、燕麥、銀耳、烤焙小麥粉、白芝麻醬、結蘭膠、白薏仁粉、白芝麻粉、綜合核果粉（蓮子、大薏仁、紫米、山藥、百合、松子、核桃、南瓜子、白果）。同站920毫升頁原料相同，順序改成白薏仁粉較前、銀耳較後。佳格商品頁沒有重貼順序，只寫白薏仁、白芝麻、銀耳、山藥、蓮子，以及燕麥顆粒、銀耳顆粒、無加糖、無添加香料。280毫升標示數字：熱量95.7大卡、蛋白質3.1公克、脂肪3.1公克、飽和脂肪0.6公克、反式脂肪0公克、碳水化合物15.1公克、糖5.3公克、鈉14毫克。920毫升頁寫每份306毫升、熱量104.6大卡，按280/306換算約為95.7大卡。各原料公克數待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "銀耳"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "白薏仁粉"
+          },
+          {
+            "amountPerServing": "待確認。標示分成白芝麻醬與白芝麻粉。",
+            "brandedIngredient": "",
+            "name": "白芝麻"
+          },
+          {
+            "amountPerServing": "待確認。寫在綜合核果粉裡。",
+            "brandedIngredient": "",
+            "name": "山藥"
+          },
+          {
+            "amountPerServing": "待確認。寫在綜合核果粉裡。",
+            "brandedIngredient": "",
+            "name": "蓮子"
+          },
+          {
+            "amountPerServing": "待確認。280毫升標示熱量95.7大卡、糖5.3公克、鈉14毫克。",
+            "brandedIngredient": "",
+            "name": "燕麥"
+          }
+        ],
+        "suggestedUsage": "開瓶即飲。佳格沒有寫每日瓶數。920毫升依標示收錄頁每份306毫升，約3份。"
+      },
+      "id": "quaker-five-white-tremella",
+      "images": [
+        {
+          "caption": "桂格商品頁的5白銀耳薏仁穀飲",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.sfworldwide.com/quakercereal/storage/architecture/product~223/PC/pro-1.png"
+        },
+        {
+          "caption": "2026-05-08佳格新聞稿封面",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260511/COVER.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-07",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html",
+          "https://www.sfworldwide.com/news-products-page434"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "920毫升。促銷59元、原價88元",
+            "platform": "萬家福",
+            "price": 88,
+            "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "280毫升上市嚐鮮單件29元。常態價待確認",
+            "platform": "7-ELEVEN",
+            "price": 29,
+            "url": "https://www.sfworldwide.com/news-products-page434"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "5白和5黑在2026年5月7日同一波上市，原料從黑芝麻五穀換成銀耳薏仁與堅果粉，不是同一瓶換口味。920毫升萬家福原價88元、約3份、每份29元，和5黑280毫升35元一瓶接近，也和天地合補漢方水單瓶約33元同帶。差異是看得到銀耳，並把蓮子、山藥放進綜合粉，糖約5.3公克，低於5黑的8.1公克。機會是白色潤養在超商還能做家庭號，風險是植物膠質、柔潤這類句子沒有核准功效，而且綜合核果粉沒有拆開公克。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "佳格新聞稿內文圖是5白銀耳薏仁穀飲與燕麥、銀耳原料。",
+            "url": "https://www.sfworldwide.com/news-products-page434"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "白潤養，銀耳顆粒，無加糖。",
+        "promotions": [
+          "7-ELEVEN 2026-05-08至05-12，280毫升單件29元、與5黑任選兩件50元。",
+          "全聯、大全聯05-08至05-21，920毫升嚐鮮59元。",
+          "萬家福這一讀920毫升促銷59元、原價88元，活動截止日待確認。"
+        ]
+      },
+      "names": {
+        "brand": "桂格",
+        "formFactor": "drink",
+        "productEn": "無英文品名。佳格中文稿與商品頁都用中文品名。",
+        "productZh": "5白銀耳薏仁穀飲",
+        "variant": "920毫升"
+      },
+      "packaging": {
+        "flavours": [
+          "銀耳薏仁"
+        ],
+        "formFactor": "drink",
+        "packSize": "920毫升，另有280毫升",
+        "packagingNotes": "佳格寫有燕麥顆粒與銀耳顆粒。萬家福頁寫冷藏、保存約12天，和常溫超商瓶是否同一溫層待確認。瓶材質待確認。",
+        "servings": "約3份（標示收錄頁每份306毫升）",
+        "userExperience": "待確認。沒有讀到消費者評語。品牌自己寫清爽滑順、有銀耳咀嚼感。",
+        "variants": [
+          "280毫升",
+          "920毫升"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "PChome 新頭條、佳格",
+          "summary": "5月上市稿與10月風味獎稿都把5白和5黑寫在一起。沒有單獨的銷量或留言則數。"
+        },
+        "observedDate": "2026-12-15",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "萬家福",
+          "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "白薏仁、白芝麻、銀耳、山藥、蓮子",
+          "燕麥顆粒加銀耳顆粒",
+          "無加糖、無添加香料"
+        ],
+        "marketingAngle": "用白色穀物與銀耳顆粒，做一瓶滑順的無加糖穀飲。",
+        "targetAudience": "想喝銀耳薏仁、又要無加糖的日常補充者。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "920毫升",
+        "price": 88,
+        "priceNote": "代表標價用萬家福920毫升原價88元、促銷59元。河馬眼睛920毫升頁寫每份306毫升。920/306約3.01，以3份計，88/3=29.333…，記入29.33。280毫升在5月稿只有嚐鮮單件29元、兩件50元，全家8月報導只寫了五黑原價35元，五白280毫升常態價待確認。",
+        "pricePerServing": 29.33,
+        "servings": 3
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到星等與留言。"
+        ],
+        "observedDate": "待確認",
+        "platforms": [
+          {
+            "platform": "待確認",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "待確認"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-15",
+          "channel": "launch_news",
+          "publisher": "新頭條",
+          "title": "PChome 新頭條：五黑五白全新上市",
+          "url": "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html",
+          "whatItContributes": "2026-05-07即日起上架，以及白薏仁、白芝麻、銀耳、山藥、蓮子"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "brand_pr",
+          "publisher": "佳格食品",
+          "title": "佳格新聞稿：5黑5白穀飲",
+          "url": "https://www.sfworldwide.com/news-products-page434",
+          "whatItContributes": "隔日品牌稿交叉核對即日起，銀耳顆粒、無加糖、920毫升嚐鮮59元"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "brand_site",
+          "publisher": "佳格食品",
+          "title": "桂格5白商品頁",
+          "url": "https://www.sfworldwide.com/quakercereal/555-224-product230",
+          "whatItContributes": "280與920毫升、通路、無加糖"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "ecommerce",
+          "publisher": "萬家福",
+          "title": "萬家福920毫升價格",
+          "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html",
+          "whatItContributes": "原價88元、促銷59元"
+        },
+        {
+          "accessed": "2026-12-15",
+          "channel": "buyer_review",
+          "publisher": "河馬眼睛",
+          "title": "河馬眼睛920毫升標示",
+          "url": "https://app.littlehippobread.com.tw/green-list/7c7b7b0f-3f90-4c26-965f-297cea10b874",
+          "whatItContributes": "每份306毫升與營養數字。直接打開是空白殼，文字來自該頁索引。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-15",
+            "platform": "pchome",
+            "signal": "PChome 新頭條2026-05-07 15:15寫雙新品即日起上架，並點名白薏仁、白芝麻、銀耳、山藥、蓮子。",
+            "url": "https://news.pchome.com.tw/living/thehubnews/20260507/index-77813811135396306009.html"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "google",
+            "signal": "佳格2026-10-28稿把5白和5黑一起寫成2026年新品，同獲 A.A. Taste Awards 二星。",
+            "url": "https://www.sfworldwide.com/news-products-page460"
+          },
+          {
+            "observedDate": "2026-12-15",
+            "platform": "other",
+            "signal": "萬家福商品頁標920毫升促銷59元、原價88元。",
+            "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+          }
+        ],
+        "whyTrending": "這瓶和5黑同一天上市，配方是銀耳薏仁而不是黑芝麻，10月同樣拿到風味評鑑二星，萬家福仍標920毫升原價88元。"
+      },
+      "vendor": {
+        "brandOwner": "佳格食品股份有限公司（新聞稿頁尾）",
+        "manufacturer": "未知。2026-05-08佳格稿與商品頁沒有寫這款的製造廠。",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產穀飲，沒有另寫進口商。"
       }
     },
     {

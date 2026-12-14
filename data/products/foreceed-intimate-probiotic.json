@@ -1,0 +1,278 @@
+{
+  "id": "foreceed-intimate-probiotic",
+  "example": false,
+  "names": {
+    "productZh": "超速導私密水膜益生菌",
+    "productEn": "Ultra-Hydration Barrier Formula with Probiotics",
+    "brand": "超前專科 Foreceed",
+    "formFactor": "powder",
+    "variant": "30包"
+  },
+  "vendor": {
+    "brandOwner": "愛康生物科技有限公司（官網頁尾。統一編號 28558273）",
+    "manufacturer": "未知。商品頁沒有寫製造廠或代工廠名稱。",
+    "taiwanImporterOrDistributor": "愛康生物科技有限公司。頁尾食品業者登錄字號 J-128558273-00000-7。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-05-13",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/products/128177",
+      "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "這包是超前專科2026年5月13日首波的私密配方，12月 @cosme 人氣61、標價仍是1580元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/128177",
+        "signal": "@cosme 上市日期2026.05.13，30入，價格1580元，人氣61，升火1，買過0。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "google",
+        "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+        "signal": "早安健康同日稿寫黑醋栗風味，並點名 Astarte、Hyapex、activeCera、Silkorin、D-甘露糖與洛神花。",
+        "observedDate": "2026-12-15"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "超前專科官網",
+        "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPROB30X01/",
+        "price": 1580,
+        "currency": "TWD",
+        "packSize": "30包。這一讀劃線1580、售價1538"
+      },
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/128177",
+        "price": 1580,
+        "currency": "TWD",
+        "packSize": "30入"
+      }
+    ]
+  },
+  "price": {
+    "price": 1580,
+    "currency": "TWD",
+    "packSize": "30包",
+    "servings": 30,
+    "pricePerServing": 52.67,
+    "priceNote": "代表標價用 @cosme 與官網活動頁的1580元。商品頁這一讀售價1538元、劃線1580元。每日1包、30包，1580/30=52.666…，記入52.67。加強時一天2包，一盒是15天。若用1538元，每份51.27元。"
+  },
+  "formula": {
+    "fullIngredientList": "官網、@cosme 與2026-05-13上市稿都沒有完整輔料順序，也沒有各原料毫克或菌數。已點名的原料是：Astarte 丹麥女性複合益生菌（上市稿寫健康女性私密環境四大代表菌株）、Hyapex 小分子玻尿酸鈉、activeCera 蔬果萃取（含神經醯胺）、Silkorin 日本蠶絲蛋白、D-甘露糖、洛神花萃取。上市稿寫黑醋栗酸甜果感。各項毫克與菌數待確認。",
+    "keyIngredients": [
+      {
+        "name": "女性複合益生菌",
+        "brandedIngredient": "Astarte",
+        "amountPerServing": "待確認。上市稿寫四大菌株，沒有菌數。"
+      },
+      {
+        "name": "玻尿酸鈉",
+        "brandedIngredient": "Hyapex",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "神經醯胺",
+        "brandedIngredient": "activeCera",
+        "amountPerServing": "待確認。上市稿寫蔬果萃取含神經醯胺。"
+      },
+      {
+        "name": "蠶絲蛋白",
+        "brandedIngredient": "Silkorin",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "D-甘露糖",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "洛神花萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "空腹。每日1包，加強時2包。可直接吃或配冷溫開水。官網建議連續食用3個月。與藥物或抗生素間隔2到3小時。",
+    "allergensOrWarnings": "商品頁寫全素，沒有另列過敏原表。服用藥物或抗生素要間隔2到3小時。建議有初經之後再吃，兒童先問醫師。"
+  },
+  "positioning": {
+    "targetAudience": "35歲以上、在意私密水潤與日常保養的女性。",
+    "mainSellingPoints": [
+      "丹麥女性菌株 Astarte",
+      "玻尿酸鈉、神經醯胺與蠶絲蛋白",
+      "D-甘露糖加洛神花",
+      "黑醋栗風味粉包"
+    ],
+    "marketingAngle": "把私密保養寫成一包黑醋栗粉，而不是只補一種菌。"
+  },
+  "marketInsight": {
+    "analysis": "這包和超速沉同一天上市，配方不同，一個是夜間錠、一個是私密粉，不是換口味。12月 @cosme 人氣61、買過0，討論還沒有變成評價。台灣同類粉包，台塑醫之方蔓越莓益生菌屈臣氏880元、30包、每日約29元，葡萄王莓好關係原價1380元、30條、每日2條是92元，這包1580元、每日1包約53元，落在中間。差異是把玻尿酸、神經醯胺和蠶絲蛋白放進益生菌粉，可是甘露糖毫克和菌數沒有寫。機會是水潤複方還少見，風險是私密防護與改變菌叢的句子容易被看成療效，而且和已經在賣的甘露糖蔓越莓粉要靠含量才分得開。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說 Astarte 用來改變菌叢生態。",
+      "品牌說玻尿酸鈉與神經醯胺延續水潤。",
+      "品牌說 D-甘露糖與洛神花形成潔淨防線。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "改變菌叢、私密防護、潔淨防線都像生理功能或醫療暗示。頁面沒有健康食品字號。廣告應停在營養補充，不要寫成治療私密不適。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/128177",
+        "rating": "待確認",
+        "ratingCount": "人氣61、升火1、買過0。沒有星等。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。@cosme 買過0，沒有心得可整理。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-15"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "@cosme",
+      "url": "https://www.cosme.net.tw/products/128177"
+    },
+    "discussionVolume": {
+      "summary": "@cosme 人氣61、升火1、買過0。沒有看到銷售件數。",
+      "source": "https://www.cosme.net.tw/products/128177"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-15"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "早安健康稿寫2026-05-13至05-31全館新品7折起。",
+      "2026-12-15商品頁售價1538元、劃線1580元；活動頁與 @cosme 仍標1580元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "早安健康上市稿把這包寫成黑醋栗風味的私密水潤配方。",
+        "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e"
+      }
+    ],
+    "keyMessaging": "35歲以後的私密保養，一包黑醋栗粉。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "超速導私密水膜益生菌",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "Astarte、Hyapex、activeCera、Silkorin、D-甘露糖、洛神花。毫克與菌數待確認。",
+        "formFactor": "粉包",
+        "price": "TWD 1580／30包",
+        "pricePerServing": "TWD 52.67（每日1包）",
+        "url": "https://www.cosme.net.tw/products/128177",
+        "isThisProduct": true
+      },
+      {
+        "name": "莓好關係蔓越莓甘露糖益生菌",
+        "brand": "葡萄王",
+        "keyIngredients": "每日2包：D-甘露糖1000毫克、A型原花青素65毫克、260億舒密菌。另有洛神花萼、西印度櫻桃、柿子萃取。",
+        "formFactor": "粉條",
+        "price": "官網原價TWD 1380、嚐鮮1180／30條",
+        "pricePerServing": "原價1380/15=TWD 92（每日2條）",
+        "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics",
+        "isThisProduct": false
+      },
+      {
+        "name": "醫之方蔓越莓益生菌",
+        "brand": "台塑生醫",
+        "keyIngredients": "每份3公克：蔓越莓萃取粉（含原花青素）60毫克、甘露糖1000毫克、維生素C 50毫克。另有洛神花，菌數待確認。",
+        "formFactor": "粉包",
+        "price": "屈臣氏TWD 880，標價990／30包",
+        "pricePerServing": "TWD 29.33（以880元、每日1包計）",
+        "url": "https://www.watsons.com.tw/md-formula-%E5%8F%B0%E5%A1%91%E7%94%9F%E9%86%AB-%E9%86%AB%E4%B9%8B%E6%96%B9-%E8%94%93%E8%B6%8A%E8%8E%93%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85/p/BP_296031",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "30包",
+    "servings": "30份（每日1包）；加強則15份",
+    "flavours": [
+      "黑醋栗。出處是2026-05-13上市稿，官網商品頁這次沒有重寫風味。"
+    ],
+    "variants": [
+      "30包"
+    ],
+    "packagingNotes": "粉包，可直接吃或配水。官網寫全素、不可國外配送。每包公克數待確認。",
+    "userExperience": "待確認。@cosme 買過0。上市稿只描述黑醋栗酸甜，沒有使用者口感。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "補上每包菌數、D-甘露糖毫克與玻尿酸毫克，否則和台塑每份甘露糖1000毫克、葡萄王每日1000毫克對不起來。",
+      "每日約53元高於台塑約29元、低於葡萄王每日92元，可做30天與15天加強兩種吃法的價格說明。",
+      "黑醋栗風味若要當賣點，應寫在商品頁，不要只出現在上市稿。",
+      "文案停在營養補充，不要寫改變菌叢或私密治療。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.icon99.com.tw/upload_files/fonlego-rwd/prodpic/D_0313_商品圖_①_x1(商標版)(4).jpg",
+      "localPath": "",
+      "caption": "官網商品圖",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/128177/1/128177_20260716072927OhsHahJZRm.jpg",
+      "localPath": "",
+      "caption": "@cosme 商品圖",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "@cosme 超速導商品頁",
+      "url": "https://www.cosme.net.tw/products/128177",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-15",
+      "whatItContributes": "上市日期2026.05.13、1580元、人氣61、英文品名與原料名"
+    },
+    {
+      "title": "愛康推出超前專科，首波含超速導",
+      "url": "https://news.everydayhealth.com.tw/2026/05/13/47265-%e6%84%9b%e5%ba%b7%e5%85%a8%e6%96%b0%e4%bf%9d%e5%81%a5%e5%93%81%e7%89%8c-%e3%80%8c%e8%b6%85%e5%89%8d%e5%b0%88%e7%a7%91%e3%80%8d%e8%b7%a8%e7%95%8c%e4%b8%8a%e5%b8%82-%e6%94%9c%e6%89%8b%e6%b8%af%e9%bb%9e",
+      "publisher": "早安健康",
+      "channel": "launch_news",
+      "accessed": "2026-12-15",
+      "whatItContributes": "交叉核對2026-05-13，以及黑醋栗風味、activeCera 與四大菌株"
+    },
+    {
+      "title": "超速導官網商品頁",
+      "url": "https://www.foreceed.com.tw/zt/foreceed/product-detail/FWPPROB30X01/",
+      "publisher": "超前專科",
+      "channel": "brand_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "每日1到2包、全素、1538與1580元、愛康公司資料"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-15",
+    "notes": "從 @cosme 商品頁看到上市日期2026.05.13與1580元，再用早安健康同日稿核對它是首波四款之一，最後用官網核對吃法與售價。毫克、菌數與完整成分表都沒有，維持待確認。同日的超控力與超覺醒已在較早日報，這次只收私密粉。"
+  }
+}

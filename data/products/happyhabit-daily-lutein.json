@@ -1,0 +1,299 @@
+{
+  "id": "happyhabit-daily-lutein",
+  "example": false,
+  "names": {
+    "productZh": "每日衡好葉黃素",
+    "productEn": "無正式英文品名。品牌英文是 Happy Habit，商品頁用中文品名。",
+    "brand": "Happy Habit 每日衡好",
+    "formFactor": "capsule",
+    "variant": "30顆"
+  },
+  "vendor": {
+    "brandOwner": "國泰健康管理顧問股份有限公司（商品頁負責廠商。地址臺北市大安區敦化南路二段333號7樓）",
+    "manufacturer": "未知。商品頁寫產地台灣，沒有寫製造廠名稱。",
+    "taiwanImporterOrDistributor": "國泰健康管理顧問股份有限公司。國產膠囊，沒有另寫進口商。販售在國泰健康管理商城。"
+  },
+  "launch": {
+    "launchDate": "2026-06-08",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://money.udn.com/money/story/11800/9552757",
+      "https://hoomedia.com.tw/2026/06/08/147042/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "國泰健康管理2026年6月8日把葉黃素寫成每日衡好的第二支產品，婦女雜誌同日做了編輯試吃，官網仍標990元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/11800/9552757",
+        "signal": "經濟日報2026-06-08 16:01寫今（8）日正式發表每日衡好葉黃素，10合1，葉黃素與玉米黃素10：2。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71501132/happy-habit0608/",
+        "signal": "婦女雜誌2026-06-08刊出葉黃素挑選文，網址含 happy-habit0608，內文寫10：2與蝦紅素、智利酒果、藻油DHA。",
+        "observedDate": "2026-12-15"
+      },
+      {
+        "platform": "other",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+        "signal": "官網標價990元、30顆、每日2顆，並有數則見證，沒有星等與則數。",
+        "observedDate": "2026-12-15"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "國泰健康管理商城",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+        "price": 990,
+        "currency": "TWD",
+        "packSize": "30顆"
+      }
+    ]
+  },
+  "price": {
+    "price": 990,
+    "currency": "TWD",
+    "packSize": "30顆",
+    "servings": 15,
+    "pricePerServing": 66,
+    "priceNote": "官網與互傳媒產品資訊都寫建議售價990元。每日2顆、30顆是15份，990/15=66。婦女雜誌評比寫990元／盒、約33元／顆，那是單顆而不是每日2顆。這一讀沒有看到劃線價。互傳媒寫購買通路是國泰健康管理商城。"
+  },
+  "formula": {
+    "fullIngredientList": "官網規格：藻粉（含葡萄糖漿、DHA藻油、牛奶蛋白、抗壞血酸鈉、檸檬酸鈉、脂肪酸甘油酯）、紅藻粉（含蝦紅素）［含紅藻粉、麥芽糊精、二氧化矽、卵磷脂、L-抗壞血酸棕櫚酸酯、混合濃縮生育醇、迷迭香萃取物］、葉黃素（含辛烯基丁二酸鈉澱粉、乾燥葡萄糖漿、蔗糖、葉黃素、L-抗壞血酸鈉、水）、維生素C、碳酸鈣、微結晶狀α-纖維素、甘胺酸鋅、金盞花萃取物（含玉米黃素）（含蔗糖、辛烯基丁二酸鈉澱粉、金盞花萃取物）、智利酒果萃取物、二氧化矽、硬脂酸鎂、維生素E（含維生素E、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）、素食維生素D3［含麥芽糊精、阿拉伯膠、中鏈三酸甘油酯、抗壞血酸、膽鈣化醇、濃縮d-α-生育醇］、維生素A［含乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E］。膠囊：羥丙基甲基纖維素、純水、鹿角菜膠、氯化鉀。每顆0.6公克。婦女雜誌評比寫單顆游離型葉黃素5毫克、玉米黃素1毫克，每日2顆即10毫克與2毫克；營養師引言寫每份10毫克葉黃素。蝦紅素、DHA、維生素與鋅的毫克待確認。",
+    "keyIngredients": [
+      {
+        "name": "游離型葉黃素",
+        "brandedIngredient": "FloraGLO",
+        "amountPerServing": "每2顆10毫克。婦女雜誌寫單顆5毫克。"
+      },
+      {
+        "name": "游離型玉米黃素",
+        "brandedIngredient": "Zeaone",
+        "amountPerServing": "每2顆2毫克。婦女雜誌寫單顆1毫克。比例10：2。"
+      },
+      {
+        "name": "蝦紅素",
+        "brandedIngredient": "AstaPure",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "智利酒果萃取",
+        "brandedIngredient": "MaquiBright",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "藻油DHA",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "甘胺酸鋅",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "7歲以上含成人，每日1次、每次2顆，飯後配開水。一日請勿超過2顆。",
+    "allergensOrWarnings": "含牛奶及其製品。官網寫無人工甜味劑、色素、香料。非藥品。玻璃瓶，開封後盡速吃完。孕期頁尾提醒先問醫師或營養師。特殊體質或用藥中先問專業人員。"
+  },
+  "positioning": {
+    "targetAudience": "白天在戶外光、室內燈與螢幕之間切換、不想追高劑量葉黃素的人。",
+    "mainSellingPoints": [
+      "FloraGLO 與 Zeaone，每日10毫克比2毫克",
+      "另有蝦紅素、智利酒果、藻油DHA與鋅",
+      "國泰醫研團隊規劃",
+      "30顆玻璃瓶、每日2顆"
+    ],
+    "marketingAngle": "不追高劑量，用10：2加一套複方應付一整天的光線。"
+  },
+  "marketInsight": {
+    "analysis": "經濟日報與互傳媒都把2026年6月8日寫成正式發表日，婦女雜誌同日有編輯文，官網12月仍賣990元。台灣葉黃素裡，恩基60粒780元、每日2粒是26元，悠活原力30粒1180元、每日1粒約39元，這款30粒990元、每日2顆是66元，每日成本更高，但單顆葉黃素只有5毫克。差異是把劑量壓在研究常講的每日10毫克，並加上蝦紅素與藻油，而不是把單顆做到30毫克。機會是中劑量、有醫院品牌的瓶子，風險是30顆只夠15天，每份66元不好跟30天瓶比，而且防禦、吃的墨鏡這類句子會碰到廣告界線。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說10：2游離型葉黃素與玉米黃素用於日常晶亮。",
+      "品牌說蝦紅素與智利酒果是加乘。",
+      "品牌說維生素A與鋅有助維持暗處視覺。",
+      "官網見證有人把它說成吃的墨鏡。"
+    ],
+    "certifications": [
+      "互傳媒與婦女雜誌寫通過 SGS 808項。官網寫 FloraGLO、Zeaone、MaquiBright、AstaPure 與 FSC 包材。這一讀沒有看到證書編號。"
+    ],
+    "claimRiskNote": "全天候防禦、吃的墨鏡、維持暗處視覺都超過一般食品能講的範圍。頁面寫非藥品，沒有看到健康食品標章。暗處視覺與晶亮應避免寫成療效。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "國泰健康管理商城",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/",
+        "rating": "待確認",
+        "ratingCount": "官網首頁有數則見證，沒有星等與總則數。"
+      },
+      {
+        "platform": "婦女雜誌",
+        "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/g64877614/2025lutein/",
+        "rating": "待確認",
+        "ratingCount": "編輯試吃，不是計分平台。"
+      }
+    ],
+    "commonPraise": [
+      "見證與評比都提到小顆好吞。",
+      "配方被提到有蝦紅素和智利酒果。",
+      "有一則寫會回購。這是品牌頁見證，不是獨立平台統計。"
+    ],
+    "commonComplaints": [
+      "這次沒有看到集中負評。公開星等與則數待確認。"
+    ],
+    "observedDate": "2026-12-15"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "國泰健康管理商城",
+      "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+    },
+    "discussionVolume": {
+      "summary": "6月8日有經濟日報、互傳媒、241與婦女雜誌。沒有銷量、留言則數或排行名次。",
+      "source": "經濟日報、互傳媒、婦女雜誌"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-15"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "婦女雜誌編輯試吃",
+        "platform": "婦女雜誌",
+        "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71501132/happy-habit0608/"
+      }
+    ],
+    "promotions": [
+      "官網這一讀是990元，沒有看到劃線價或組合折扣。"
+    ],
+    "adCreatives": [
+      {
+        "description": "互傳媒2026-06-08配圖是每日衡好葉黃素上市稿。",
+        "url": "https://hoomedia.com.tw/2026/06/08/147042/"
+      }
+    ],
+    "keyMessaging": "剛剛好，就衡好。每日10毫克，不追高劑量。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "每日衡好葉黃素",
+        "brand": "Happy Habit 每日衡好",
+        "keyIngredients": "每2顆：FloraGLO葉黃素10毫克、Zeaone玉米黃素2毫克。另有 AstaPure 蝦紅素、MaquiBright 智利酒果、藻油DHA、鋅與維生素A、C、D3、E，毫克待確認。",
+        "formFactor": "膠囊",
+        "price": "TWD 990／30顆",
+        "pricePerServing": "TWD 66（每日2顆）",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+        "isThisProduct": true
+      },
+      {
+        "name": "初抗抗葉黃素視葉瞬",
+        "brand": "恩基生醫",
+        "keyIngredients": "葉黃素、玉米黃素、蝦紅素、山桑子、智利酒果。每份毫克在商品頁仍待確認。",
+        "formFactor": "膠囊",
+        "price": "TWD 780／60粒",
+        "pricePerServing": "TWD 26（每日2粒）",
+        "url": "https://www.enkibio.com/products/lutein",
+        "isThisProduct": false
+      },
+      {
+        "name": "金盞花萃取葉黃素加蝦紅素",
+        "brand": "悠活原力",
+        "keyIngredients": "頁面寫 FloraGLO 葉黃素30毫克、Zanthin 蝦紅素2毫克，每日1粒。",
+        "formFactor": "軟膠囊",
+        "price": "TWD 1180／30粒",
+        "pricePerServing": "TWD 39.33",
+        "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "30顆，每顆0.6公克",
+    "servings": "15份，每日2顆",
+    "flavours": [],
+    "variants": [
+      "30顆玻璃瓶"
+    ],
+    "packagingNotes": "玻璃瓶。膠囊是羥丙基甲基纖維素。官網寫 FSC 包材與蔬菜油油墨。保存期限2年。黑貓宅配台灣本島。",
+    "userExperience": "婦女雜誌編輯與官網見證都說小顆、飯後配水好吞。沒有獨立平台的星等。負評待確認。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "補上蝦紅素、DHA、鋅與維生素的每2顆毫克，現在只有葉黃素10毫克和玉米黃素2毫克有第二來源。",
+      "30顆只有15天、每日66元，可做60顆把使用天數拉成一個月，才好和恩基每日26元、悠活每日約39元比較。",
+      "玻璃瓶小顆是見證裡的優點，可維持，但要寫每顆0.6公克與每日2顆，避免被人把33元算成一天。",
+      "拿掉吃的墨鏡和全天候防禦，改講每日10毫克與完整成分表。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMzNzc3L3Byb2R1Y3RzLzY4OTkxMzA1LzE3OTEzNjE1MjlfYjQxZTRmMWYzZTc0M2Y1ZDFiOTIucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=f126ae91d24ae269",
+      "localPath": "",
+      "caption": "國泰健康管理商城商品圖",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://img.hoomedia.com.tw/2026/06/4d4e44f0ba89b104c41db6be56b736fe.jpg",
+      "localPath": "",
+      "caption": "互傳媒2026-06-08上市稿配圖",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "經濟日報：每日衡好葉黃素正式發表",
+      "url": "https://money.udn.com/money/story/11800/9552757",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-15",
+      "whatItContributes": "2026-06-08當日正式發表，10合1與10：2"
+    },
+    {
+      "title": "互傳媒：6月8日上市與990元",
+      "url": "https://hoomedia.com.tw/2026/06/08/147042/",
+      "publisher": "互傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-15",
+      "whatItContributes": "交叉核對上市時間2026年6月8日、建議售價990元、SGS 808項"
+    },
+    {
+      "title": "每日衡好葉黃素商品頁",
+      "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+      "publisher": "國泰健康管理",
+      "channel": "brand_site",
+      "accessed": "2026-12-15",
+      "whatItContributes": "完整成分順序、每日2顆、990元、牛奶過敏原、負責廠商"
+    },
+    {
+      "title": "婦女雜誌葉黃素評比",
+      "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/g64877614/2025lutein/",
+      "publisher": "婦女雜誌",
+      "channel": "influencer",
+      "accessed": "2026-12-15",
+      "whatItContributes": "單顆葉黃素5毫克、玉米黃素1毫克，以及990元與小顆好吞"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-15",
+    "notes": "從經濟日報2026-06-08的今（8）日正式發表追到互傳媒同日的上市時間與990元，再到官網抄成分表。婦女雜誌同日文補上單顆5毫克。蝦紅素與DHA毫克官網成分表沒有數字，維持待確認。這是每日衡好的第二支產品，不是益生菌換名。"
+  }
+}
