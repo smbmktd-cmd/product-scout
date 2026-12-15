@@ -1,0 +1,264 @@
+{
+  "id": "quaker-collagen-berry",
+  "example": false,
+  "names": {
+    "productZh": "美顏膠原莓果飲",
+    "productEn": "無英文品名。全聯與上市稿都用中文品名。",
+    "brand": "桂格",
+    "formFactor": "drink",
+    "variant": "450毫升"
+  },
+  "vendor": {
+    "brandOwner": "佳格食品股份有限公司",
+    "manufacturer": "全聯頁把國內負責廠商寫成佳格食品股份有限公司，地址台北市內湖區瑞光路610號10樓。家樂福頁另寫宏全國際股份有限公司，地址台中市梧棲區經三路11號。兩頁沒有對成同一座工廠。",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司。全聯頁這樣寫。沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-06-25",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ettoday.net/news/20260625/3180261.htm",
+      "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "2024-03-08"
+  },
+  "trend": {
+    "whyTrending": "桂格2026年6月25日把美顏膠原莓果飲改成無蔗糖、加入蠶絲蛋白的輕保養改版，12月全聯4入特價98元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+        "signal": "ETtoday 2026-06-25寫輕保養果味飲全新改版即日起上市，美顏款結合胜肽級膠原蛋白、蠶絲蛋白與玻尿酸鈉。單入建議售價39元、4入156元。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html",
+        "signal": "民生頭條同日19:12也寫全新改版即日起上市、單入39元。量販4入特價98元。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/77322",
+        "signal": "全聯全電商4入標價124元、特價98元。成分有蠶絲蛋白、蔗糖素與綠茶萃取，沒有玫瑰果與蔗糖。",
+        "observedDate": "2026-12-16"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/77322",
+        "price": 98,
+        "currency": "TWD",
+        "packSize": "450毫升×4入，標價124元、特價98元"
+      },
+      {
+        "platform": "家樂福線上購物",
+        "url": "https://online.carrefour.com.tw/zh/%E6%A1%82%E6%A0%BC/1003402400104.html",
+        "price": 98,
+        "currency": "TWD",
+        "packSize": "450毫升×4瓶，促銷價98元、另一欄128元"
+      }
+    ]
+  },
+  "price": {
+    "price": 39,
+    "currency": "TWD",
+    "packSize": "450毫升",
+    "servings": 1,
+    "pricePerServing": 39,
+    "priceNote": "代表標價用2026-06-25兩則稿的單入建議售價39元。4入建議售價156元，也是一瓶39元。2026-12-16全聯4入標價124元、特價98元，特價一瓶24.5元。家樂福4瓶促銷價98元。一份用一瓶。膠原蛋白的毫克這次沒有讀到。"
+  },
+  "formula": {
+    "fullIngredientList": "全聯全電商：水、蘋果濃縮汁、葡萄濃縮汁、檸檬酸、大豆纖維、香料、膠原蛋白、綜合莓濃縮汁(藍莓、蔓越莓、紅葡萄、白葡萄、楊梅、桑椹)、維生素C(抗氧化劑)、蘋果酸、蔗糖素(甜味劑)、綠茶萃取物(含兒茶素EGCG)、蠶絲蛋白(蠶絲蛋白、樹薯糊精)、流行鏈球菌發酵物(含透明質酸鈉)。全聯另寫本產品含有膠原蛋白(魚來源)，咖啡因含量20毫克/100毫升以下。食品添加物：香料、檸檬酸、維生素C、蘋果酸、蔗糖素。膠原蛋白、蠶絲蛋白、透明質酸鈉與兒茶素的毫克沒有標。2024年3月的舊文案寫珍貴玫瑰果，家樂福2026年12月的商品說明仍留著玫瑰果句子，但家樂福頁沒有附上成分全文；全聯這次讀到的成分表沒有玫瑰果，也沒有蔗糖。",
+    "keyIngredients": [
+      {
+        "name": "膠原蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。上市稿寫胜肽級膠原蛋白，全聯成分有魚來源膠原蛋白，毫克沒有標。"
+      },
+      {
+        "name": "蠶絲蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分寫蠶絲蛋白（蠶絲蛋白、樹薯糊精）。"
+      },
+      {
+        "name": "透明質酸鈉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。來自流行鏈球菌發酵物。"
+      },
+      {
+        "name": "綠茶萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分寫含兒茶素EGCG。"
+      }
+    ],
+    "suggestedUsage": "全聯頁寫冰涼後飲用風味更佳，開瓶後請立即飲用，有沉澱要搖勻。每日幾瓶沒有寫。咖啡因20毫克/100毫升以下。",
+    "allergensOrWarnings": "含魚來源膠原蛋白。成分有大豆纖維。含咖啡因。蔗糖素為甜味劑。孕婦與魚過敏的正式警語這次沒有另讀到。"
+  },
+  "positioning": {
+    "targetAudience": "想用一杯莓果飲代替含糖手搖、又在意氣色的上班族。",
+    "mainSellingPoints": [
+      "2026改版拿掉蔗糖，改蔗糖素",
+      "膠原蛋白、蠶絲蛋白、透明質酸鈉",
+      "綜合莓果與綠茶兒茶素",
+      "單瓶建議售價39元"
+    ],
+    "marketingAngle": "把美顏成分放進無蔗糖的莓果飲料，用便利店的價格每天喝一杯。"
+  },
+  "marketInsight": {
+    "analysis": "中天2024年3月8日已把美顏膠原莓果飲和養蔘款一起推出，當時文案是玫瑰果。ETtoday與民生頭條都把2026年6月25日寫成輕保養系列全新改版即日起上市，全聯成分表改成蠶絲蛋白、蔗糖素與綠茶兒茶素。單瓶建議售價39元，全聯4入特價98元、一瓶24.5元。娘家美日膠原青春飲10包優惠850元、每包85元，這一瓶是飲料價。機會是便利店的日常一杯，風險是膠原與蠶絲的毫克沒有公開，家樂福文案還留著舊的玫瑰果句子。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "上市稿說胜肽級膠原蛋白、蠶絲蛋白與玻尿酸鈉，用來維持水潤氣色。",
+      "全聯頁說莓果酸甜風味，美顏三要素幫助光采亮妍。",
+      "上市稿說無添加蔗糖、低卡、少負擔。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "光采亮妍、美顏、肌膚水潤都容易寫成保養療效。這次沒有看到健康食品標章。熱量數字全聯頁沒有附。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/77322",
+        "rating": "待確認",
+        "ratingCount": "這次沒有讀到星等與則數。"
+      },
+      {
+        "platform": "家樂福線上購物",
+        "url": "https://online.carrefour.com.tw/zh/%E6%A1%82%E6%A0%BC/1003402400104.html",
+        "rating": "待確認",
+        "ratingCount": "這次沒有讀到星等與則數。"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到2026改版後的買家原文。"],
+    "commonComplaints": ["待確認。2024年波波黛莉試喝寫酸甜像莓果飲，那是舊配方，不拿來當這次改版的評價。"],
+    "observedDate": "2026-12-16"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯全電商",
+      "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+    },
+    "discussionVolume": {
+      "summary": "待確認。6月25日有ETtoday與民生頭條兩則改版稿，沒有看到貼文則數。",
+      "source": "https://www.ettoday.net/news/20260625/3180261.htm"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-16"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "上市稿寫全聯單入特價29元、兩件49元，量販4入特價98元。",
+      "2026-12-16全聯4入標價124元、特價98元。家樂福4瓶促銷價98元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "ETtoday企劃稿把美顏款放在提神、美顏、輕盈三支裡面，主視覺檔名含20260511。",
+        "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+      }
+    ],
+    "keyMessaging": "無蔗糖的莓果機能飲，膠原、蠶絲與玻尿酸放在同一瓶。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "美顏膠原莓果飲",
+        "brand": "桂格",
+        "keyIngredients": "魚來源膠原蛋白、蠶絲蛋白、透明質酸鈉、綠茶兒茶素。毫克待確認。450毫升。",
+        "formFactor": "飲料",
+        "price": "建議售價 TWD 39／瓶",
+        "pricePerServing": "TWD 39",
+        "url": "https://pxbox.es.pxmart.com.tw/product/77322",
+        "isThisProduct": true
+      },
+      {
+        "name": "油切百香檸檬飲",
+        "brand": "桂格",
+        "keyIngredients": "Fibersol-2 每瓶5400毫克。綠茶EGCG與苦瓜萃取毫克待確認。",
+        "formFactor": "飲料",
+        "price": "建議售價 TWD 39／瓶",
+        "pricePerServing": "TWD 39",
+        "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+        "isThisProduct": false
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "每包魚膠原6000毫克。紅藜、燕窩酸、松樹皮與維生素C毫克待確認。",
+        "formFactor": "飲品",
+        "price": "TWD 850／10包（劃線價1190）",
+        "pricePerServing": "TWD 85",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "寶特瓶飲料",
+    "packSize": "450毫升",
+    "servings": "1瓶。4入組是4瓶。",
+    "flavours": ["莓果。同系列另有油切百香檸檬與養蔘蜂蜜，配方不同。"],
+    "variants": ["單瓶", "4入", "家樂福與全聯都看得到4入"],
+    "packagingNotes": "常溫。保存期限全聯這次沒有讀到天數。家樂福頁寫270天，負責廠商寫宏全。開瓶後要喝完。",
+    "userExperience": "待確認。上市稿說酸甜像莓果飲。這次沒有讀到改版後的買家描述。家樂福說明仍寫玫瑰果，和全聯成分表不一致。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "全聯成分已改成蠶絲蛋白與蔗糖素，家樂福文案仍寫玫瑰果。改版應把舊句子從通路頁拿掉，避免兩套配方同時在賣。",
+      "膠原、蠶絲、透明質酸都沒有毫克。39元的飲料若要跟娘家每包6000毫克比，應把每瓶毫克印在標籤。",
+      "單瓶39元、特價可以到24.5元，價格帶已經是手搖飲。差異可以放在無蔗糖與咖啡因上限，而不是再講光采亮妍。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "桂格輕保養果味飲新登場",
+      "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+      "publisher": "ETtoday",
+      "channel": "launch_news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-06-25寫全新改版即日起上市，美顏款有膠原、蠶絲與玻尿酸，單入39元。"
+    },
+    {
+      "title": "桂格輕保養果味飲民生頭條",
+      "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html",
+      "publisher": "民生頭條",
+      "channel": "launch_news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "同日19:12交叉寫即日起上市、單入39元、4入量販特價98元。"
+    },
+    {
+      "title": "全聯美顏膠原莓果飲4入",
+      "url": "https://pxbox.es.pxmart.com.tw/product/77322",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-16",
+      "whatItContributes": "改版後成分全文、魚來源膠原、咖啡因上限、標價124元與特價98元、佳格為負責廠商。"
+    },
+    {
+      "title": "桂格2024年首推美顏膠原莓果飲",
+      "url": "https://www.ctitv.com.tw/video-advertising/2024/03/14033",
+      "publisher": "中天電視",
+      "channel": "launch_news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2024-03-08的原上市，當時文案是胜肽級膠原與玫瑰果，單瓶39元。用來標改版前的日期。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-16",
+    "notes": "從2026-06-25的ETtoday與民生頭條看到輕保養系列改版，美顏款寫進蠶絲蛋白。再用全聯成分表對到蔗糖素、蠶絲蛋白與綠茶萃取，沒有玫瑰果與蔗糖。中天2024-03-08的稿證明這一瓶原本就有，所以標成改版，原上市日2024-03-08。同系列油切百香檸檬飲已在2026-12-14日報，養蔘款是舊品增量，這次不收。家樂福說明仍寫玫瑰果，成分全文沒有附，不把家樂福文案當成新配方。"
+  }
+}

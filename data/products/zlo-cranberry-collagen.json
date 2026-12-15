@@ -1,0 +1,289 @@
+{
+  "id": "zlo-cranberry-collagen",
+  "example": false,
+  "names": {
+    "productZh": "蔓越莓膠原蛋白飲",
+    "productEn": "無正式英文品名。品牌英文是 ZLO，商品頁用中文品名。",
+    "brand": "ZLO",
+    "formFactor": "drink",
+    "variant": "65毫升×8入"
+  },
+  "vendor": {
+    "brandOwner": "老協珍股份有限公司（ZLO 是老協珍2026年7月推出的品牌。官網客服與商品頁都掛在老協珍）",
+    "manufacturer": "未知。商品頁寫原產地台灣，沒有寫製造廠名稱。",
+    "taiwanImporterOrDistributor": "老協珍股份有限公司。國產飲品，沒有另寫進口商。魚膠原標成日韓專利原料。"
+  },
+  "launch": {
+    "launchDate": "2026-07-06",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://woman.tvbs.com.tw/lifestyle/65673",
+      "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "老協珍2026年7月6日用新品牌ZLO推出這包7200毫克膠原飲，柯夢波丹7月14日做了編輯試喝，官網8入仍是1280元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://woman.tvbs.com.tw/lifestyle/65673",
+        "signal": "女人我最大2026-07-06 16:50寫ZLO首波包含蔓越莓膠原蛋白飲，每包7200毫克膠原、5200毫克蔓越莓、1000毫克D-甘露糖，並寫唐綺陽直播亮相。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/",
+        "signal": "柯夢波丹2026-07-14編輯文重述7200毫克、300Da、5200毫克蔓越莓與1000毫克D-甘露糖，並說Threads有人在推。沒有讀到貼文則數。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "other",
+        "url": "https://lxz.com.tw/product/OBC001",
+        "signal": "官網8入優惠價1280元、劃線1380元。這次沒有讀到星等、評價則數或已售數。",
+        "observedDate": "2026-12-16"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "老協珍官網",
+        "url": "https://lxz.com.tw/product/OBC001",
+        "price": 1280,
+        "currency": "TWD",
+        "packSize": "8入"
+      },
+      {
+        "platform": "老協珍官網10盒組",
+        "url": "https://lxz.com.tw/product/CCB2564",
+        "price": 6399,
+        "currency": "TWD",
+        "packSize": "8入×10盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1280,
+    "currency": "TWD",
+    "packSize": "65毫升×8入",
+    "servings": 8,
+    "pricePerServing": 160,
+    "priceNote": "官網單盒優惠價1280元、劃線1380元。10盒組頁寫每包65毫升、本包裝8份，建議每日一包。1280/8=160。4盒組2999元是組合價，不拿來當單盒標價。momo連結在上市稿是短網址，這次沒有打開成交價。"
+  },
+  "formula": {
+    "fullIngredientList": "官網10盒組頁：水、甜菜根、膠原蛋白粉、無花果、蔓越莓汁、果寡糖、D-甘露糖、維生素C、玄米萃取物(含10%神經醯胺)(玉米糊精.米抽出物)、花果抽出物[花果抽出物(洛神花.接骨木莓.玫瑰果.檸檬皮).香料.麥芽糊精]。每份65毫升、本包裝8份：熱量69大卡、蛋白質8.2公克、脂肪0公克、飽和脂肪0公克、反式脂肪0公克、碳水化合物9.4公克、糖5.4公克、膳食纖維(果寡糖)0.7公克、鈉23.9毫克。其他成分每份：膠原蛋白7200毫克、蔓越莓汁5200毫克、D-甘露糖1000毫克、玄米萃取物(含10%神經醯胺)12毫克。膠原蛋白標成魚類萃取。容量頁寫每包65毫升、共8包。原產地台灣。",
+    "keyIngredients": [
+      {
+        "name": "魚膠原蛋白胜肽",
+        "brandedIngredient": "PO·OG",
+        "amountPerServing": "7200毫克。頁面寫300Da、日韓專利。專利號待確認。"
+      },
+      {
+        "name": "蔓越莓汁",
+        "brandedIngredient": "",
+        "amountPerServing": "5200毫克。柯夢波丹寫天然蔓越莓萃取（含原花青素），原花青素毫克待確認。"
+      },
+      {
+        "name": "D-甘露糖",
+        "brandedIngredient": "",
+        "amountPerServing": "1000毫克"
+      },
+      {
+        "name": "玄米萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "12毫克，標示含10%神經醯胺。"
+      },
+      {
+        "name": "果寡糖",
+        "brandedIngredient": "",
+        "amountPerServing": "問答寫700毫克。營養標示的膳食纖維(果寡糖)是0.7公克。"
+      }
+    ],
+    "suggestedUsage": "10盒組頁寫每日一包（65毫升）。問答另寫早起空腹或睡前，並寫一天一包即可，加強時仍是每日連續服用、沒有寫第二包。",
+    "allergensOrWarnings": "膠原蛋白為魚類萃取，魚過敏要留意。問答寫素食者不建議。孕期與哺乳建議先問醫師。頁面寫通過SGS，雌激素、人工色素、防腐劑未檢出；這一讀沒有看到報告編號。"
+  },
+  "positioning": {
+    "targetAudience": "想用一包同時補膠原與蔓越莓、又在意私密保養的女性。",
+    "mainSellingPoints": [
+      "7200毫克魚膠原、300Da",
+      "5200毫克蔓越莓汁與1000毫克D-甘露糖",
+      "12毫克玄米萃取，含神經醯胺",
+      "旋蓋即飲，8入1280元"
+    ],
+    "marketingAngle": "把高毫克膠原和蔓越莓、甘露糖放進同一包，當成每天一包的美顏飲。"
+  },
+  "marketInsight": {
+    "analysis": "女人我最大2026年7月6日把這款寫進ZLO首波，柯夢波丹7月14日用同一組毫克做編輯試喝，官網12月仍是8入1280元。每包160元。娘家美日膠原青春飲10包優惠850元、每包85元、膠原6000毫克，葡萄王水潤極光以每日2包計是276元。這一包單價更高，膠原毫克也寫得更高，並加上5200毫克蔓越莓汁與1000毫克D-甘露糖。機會是美顏與私密綁在同一包的高單價，風險是急救面膜、修復、私密防護都超過食品能講的範圍。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網問答把這一包說成用喝的急救面膜，並寫吸收、修復。",
+      "上市稿說7200毫克膠原與300Da，用來提升吸收。",
+      "上市稿說5200毫克蔓越莓與1000毫克D-甘露糖，用來照顧女性私密。"
+    ],
+    "certifications": [
+      "官網寫通過SGS多項檢驗，雌激素、人工色素、防腐劑未檢出。這次沒有看到報告編號。"
+    ],
+    "claimRiskNote": "急救面膜、修復、私密防護、私密呵護都像療效或保養療程。頁面寫魚膠原與一般食品定位，這次沒有看到健康食品標章。孕期可以喝的句子也應改成先問醫師。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "老協珍官網",
+        "url": "https://lxz.com.tw/product/OBC001",
+        "rating": "待確認",
+        "ratingCount": "商品頁這次沒有讀到星等與則數。"
+      },
+      {
+        "platform": "柯夢波丹",
+        "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/",
+        "rating": "待確認",
+        "ratingCount": "編輯試喝，不是計分平台。"
+      }
+    ],
+    "commonPraise": [
+      "問答與編輯文都說喝起來像酸甜蔓越莓汁，魚膠原味不明顯。",
+      "旋蓋即飲、方便攜帶。"
+    ],
+    "commonComplaints": ["待確認。這次沒有讀到買家抱怨原文。"],
+    "observedDate": "2026-12-16"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "老協珍官網",
+      "url": "https://lxz.com.tw/product/OBC001"
+    },
+    "discussionVolume": {
+      "summary": "柯夢波丹寫Threads有人在推，沒有讀到則數。7月6日與7月14日各有一則編輯稿。",
+      "source": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-16"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "唐綺陽",
+        "platform": "直播，見女人我最大",
+        "url": "https://woman.tvbs.com.tw/lifestyle/65673"
+      }
+    ],
+    "promotions": [
+      "單盒1280元，劃線1380元。",
+      "4盒組2999元。10盒組6399元，頁面另寫滿5888現折600。"
+    ],
+    "adCreatives": [
+      {
+        "description": "柯夢波丹編輯文用喝的急救面膜當標題，並重述7200毫克與300Da。",
+        "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+      }
+    ],
+    "keyMessaging": "7200毫克膠原加蔓越莓與甘露糖，一旋即飲。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "蔓越莓膠原蛋白飲",
+        "brand": "ZLO",
+        "keyIngredients": "每包魚膠原7200毫克、蔓越莓汁5200毫克、D-甘露糖1000毫克、玄米萃取物12毫克。",
+        "formFactor": "飲品",
+        "price": "TWD 1280／8包",
+        "pricePerServing": "TWD 160",
+        "url": "https://lxz.com.tw/product/OBC001",
+        "isThisProduct": true
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "每包魚膠原6000毫克。紅藜、燕窩酸、松樹皮與維生素C毫克待確認。",
+        "formFactor": "飲品",
+        "price": "TWD 850／10包（劃線價1190）",
+        "pricePerServing": "TWD 85",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": false
+      },
+      {
+        "name": "水潤極光EX12000膠原飲",
+        "brand": "葡萄王",
+        "keyIngredients": "購健康頁寫每日膠原12000毫克、神經醯胺6毫克、燕窩萃取70毫克、白皮杉醇10毫克。每日2包。",
+        "formFactor": "飲品",
+        "price": "TWD 1380／10袋",
+        "pricePerServing": "TWD 276（每日2包）",
+        "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "口栓旋蓋飲",
+    "packSize": "65毫升×8入",
+    "servings": "8份。頁面寫每日一包。",
+    "flavours": ["蔓越莓。同品牌另有超能茶凍飲，配方不同，不是這一盒的口味。"],
+    "variants": ["8入單盒", "4盒組", "10盒組"],
+    "packagingNotes": "常溫。保存期限18個月。魚膠原。糖5.4公克來自頁面所寫的天然蔬果與果寡糖。",
+    "userExperience": "問答說像酸甜適中的蔓越莓果汁，魚膠原的特殊氣味被壓住。這是品牌問答，不是計分評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "每包160元高於娘家的85元。若要留下這個價，應把300Da與7200毫克的檢驗方法放在同頁，而不是只寫專利。",
+      "D-甘露糖1000毫克與蔓越莓5200毫克已經是這包的差異。主標可以改講這兩個數字，少用私密防護。",
+      "糖每包5.4公克。無糖或標出添加糖與果汁糖的拆分，會比較好跟無糖膠原粉比。",
+      "Ozone代言的是同波茶凍飲。這一款若要分開推，應有自己的代言素材，避免兩支配方在同一波新聞裡被看成同一瓶。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://d3san4pg9xqi43.cloudfront.net/images/cf048dac-cf69-487a-a0f7-ba7c35c61d20.jpg",
+      "localPath": "",
+      "caption": "老協珍官網商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "ZLO品牌首波",
+      "url": "https://woman.tvbs.com.tw/lifestyle/65673",
+      "publisher": "女人我最大",
+      "channel": "launch_news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-07-06寫新品牌首波包含這款，7200、5200、1000毫克，以及唐綺陽直播。"
+    },
+    {
+      "title": "柯夢波丹編輯試喝",
+      "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/",
+      "publisher": "柯夢波丹",
+      "channel": "influencer",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-07-14重述同一組毫克與300Da，確認7月已在賣。沒有另寫一個不同的上市日。"
+    },
+    {
+      "title": "ZLO蔓越莓膠原蛋白飲8入",
+      "url": "https://lxz.com.tw/product/OBC001",
+      "publisher": "老協珍",
+      "channel": "brand_site",
+      "accessed": "2026-12-16",
+      "whatItContributes": "單盒1280元、魚膠原、每日情境與過敏原問答。"
+    },
+    {
+      "title": "ZLO蔓越莓膠原蛋白飲10盒組成分",
+      "url": "https://lxz.com.tw/product/CCB2564",
+      "publisher": "老協珍",
+      "channel": "brand_site",
+      "accessed": "2026-12-16",
+      "whatItContributes": "完整成分、營養標示、7200／5200／1000／12毫克、65毫升、每日一包。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-16",
+    "notes": "從女人我最大2026-07-06的唐綺陽直播稿看到ZLO首波，再用柯夢波丹7月14日的編輯文對到同一組毫克，沒有另一個上市日。茶凍飲的開賣日寫7月13日中午，這一款在7月6日的稿已經附上官網，沒有寫成7月13日才開賣。成分全文在10盒組頁，價格用8入單盒1280元。Ozone代言的是茶凍飲，不記在這一款。同波茶凍飲商品頁沒有讀到完整成分順序，這次不另立一筆。"
+  }
+}

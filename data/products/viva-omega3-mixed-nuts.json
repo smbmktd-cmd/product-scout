@@ -1,0 +1,274 @@
+{
+  "id": "viva-omega3-mixed-nuts",
+  "example": false,
+  "names": {
+    "productZh": "綜合堅果（Omega-3）",
+    "productEn": "無正式英文品名。品牌頁用中文品名，括號裡寫 Omega-3。",
+    "brand": "萬歲牌",
+    "formFactor": "other",
+    "variant": "15公克×12包"
+  },
+  "vendor": {
+    "brandOwner": "聯華食品工業股份有限公司（品牌頁版權與Yahoo商品頁的品牌都是萬歲牌，研發寫聯華食品）",
+    "manufacturer": "未知。品牌頁寫聯華食品研發團隊，沒有寫工廠地址。",
+    "taiwanImporterOrDistributor": "聯華食品工業股份有限公司。國產堅果，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-05-12",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://viva.lianhwa.com.tw/cc-29",
+      "https://www.winnews.com.tw/267493/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "萬歲牌2026年5月12日把核桃杏仁腰果南瓜子配成植物性Omega-3隨手包，家樂福建議售價每袋199元，Yahoo 12月仍是199元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://viva.lianhwa.com.tw/cc-29",
+        "signal": "品牌頁日期2026-05-12，寫綜合堅果（Omega-3）即日起於家樂福門市及線上通路，建議售價每袋199元。成分是核桃、杏仁、腰果、南瓜子。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://news.pchome.com.tw/expense/leho/20260513/index-77867735433460356013.html",
+        "signal": "樂聯網2026-05-13 21:02仍寫這三款是新品，Omega-3款選用核桃、杏仁、腰果與南瓜子，提供植物性ALA。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "other",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+        "signal": "Yahoo購物中心標價199元、15公克×12包，商品特色寫富含植物性Omega-3。星等5.0、8則評價。",
+        "observedDate": "2026-12-16"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "Yahoo購物中心",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+        "price": 199,
+        "currency": "TWD",
+        "packSize": "15公克×12包"
+      },
+      {
+        "platform": "家樂福",
+        "url": "https://viva.lianhwa.com.tw/cc-29",
+        "price": 199,
+        "currency": "TWD",
+        "packSize": "品牌頁寫每袋199元，袋內幾包以Yahoo的15公克×12包對照"
+      }
+    ]
+  },
+  "price": {
+    "price": 199,
+    "currency": "TWD",
+    "packSize": "15公克×12包",
+    "servings": 12,
+    "pricePerServing": 16.58,
+    "priceNote": "品牌頁與威傳媒2026-05-12都寫建議售價每袋199元，沒有寫公克數。Yahoo購物中心同一價位的「機能堅果綜合堅果」是15公克×12包，商品特色寫植物性Omega-3，沒有寫毛豆或黑豆，所以對到這一款；高蛋白款的商品頁這次沒有並排打開。12包、一包一份，199/12=16.583，記16.58。Yahoo另有12/14到12/23滿599享9折，那是平台活動，不是這一袋的單價。"
+  },
+  "formula": {
+    "fullIngredientList": "品牌頁與威傳媒、樂聯網都寫綜合堅果（Omega-3）選用核桃、杏仁、腰果、南瓜子，以原型食物製成，無額外營養添加劑，無人工色素與防腐劑。各堅果的公克數、ALA毫克、完整成分順序與營養標示這次沒有在品牌頁或Yahoo頁讀到，待確認。Yahoo頁只寫到15公克×12包與植物性Omega-3。",
+    "keyIngredients": [
+      {
+        "name": "核桃",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。品牌稿列在配方裡，每包15公克是四種堅果合計。"
+      },
+      {
+        "name": "杏仁",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "腰果",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "南瓜子",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "植物性Omega-3（ALA）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。品牌說來自核桃等原型食物，沒有寫毫克。"
+      }
+    ],
+    "suggestedUsage": "品牌頁寫隨手包，工作空檔或通勤可以吃。每日幾包沒有寫。Yahoo評價有人寫一包剛好。",
+    "allergensOrWarnings": "成分含核桃、杏仁、腰果、南瓜子。正式過敏原標示這次沒有讀到全文。堅果過敏應看包裝。"
+  },
+  "positioning": {
+    "targetAudience": "30到45歲、想補植物性Omega-3又不想吞魚油膠囊的人。品牌頁這樣鎖定。",
+    "mainSellingPoints": [
+      "核桃、杏仁、腰果、南瓜子",
+      "植物性ALA，無額外營養添加劑",
+      "15公克隨手包",
+      "每袋199元"
+    ],
+    "marketingAngle": "用一把原型堅果補植物性Omega-3，不用另開一罐膠囊。"
+  },
+  "marketInsight": {
+    "analysis": "品牌頁2026年5月12日與威傳媒同日都寫綜合堅果（Omega-3）即日起在家樂福，每袋199元，樂聯網隔日仍寫新品。Yahoo 12月的15公克×12包是199元、星等5.0、8則。台灣魚油膠囊多在數百元到上千元，這一袋把每日成本壓在約16.58元，前提是一包當一份。差異是用核桃等原型食物提供ALA，沒有寫EPA或DHA毫克。機會是零食價就能進日常補給，風險是ALA含量與各堅果比例都還沒有公開，沒辦法跟魚油的劑量並排。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說這一款提供植物性Omega-3（ALA），補充必需脂肪酸。",
+      "品牌說有助調節生理機能。",
+      "品牌說富含蛋白質、鎂、維生素E，有助補充體力。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調節生理機能、補充必需脂肪酸若寫成降血脂或取代魚油療效，會超出目前看得到的食品說法。這次沒有看到健康食品標章，也沒有讀到ALA的毫克。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "Yahoo購物中心",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+        "rating": "5.0",
+        "ratingCount": "8"
+      }
+    ],
+    "commonPraise": [
+      "小包裝、方便、一包剛好。",
+      "好吃、營養。"
+    ],
+    "commonComplaints": ["這次讀到的8則短評沒有寫到缺點。不能因此說沒有抱怨。"],
+    "observedDate": "2026-12-16"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "Yahoo購物中心",
+      "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+    },
+    "discussionVolume": {
+      "summary": "Yahoo購物中心8則評價。品牌稿與樂聯網、威傳媒各一則上市文，沒有看到hashtag則數。",
+      "source": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-16"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "上市稿只寫建議售價199元，沒有寫折扣。",
+      "Yahoo購物中心2026-12-14到12-23有滿599享9折，是平台活動。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌頁用營養師孫語霙說明植物性ALA與維生素E，並放兩款新包裝。",
+        "url": "https://viva.lianhwa.com.tw/cc-29"
+      }
+    ],
+    "keyMessaging": "用原型堅果補植物性Omega-3，健康不必再靠意志力。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "綜合堅果（Omega-3）",
+        "brand": "萬歲牌",
+        "keyIngredients": "核桃、杏仁、腰果、南瓜子。每包15公克。ALA與各堅果克數待確認。",
+        "formFactor": "堅果隨手包",
+        "price": "TWD 199／12包",
+        "pricePerServing": "TWD 16.58",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+        "isThisProduct": true
+      },
+      {
+        "name": "核桃杏仁薏仁飲",
+        "brand": "丹特 DAMTUH",
+        "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。核桃與杏仁克數待確認。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 180／15包",
+        "pricePerServing": "TWD 12",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "isThisProduct": false
+      },
+      {
+        "name": "初抗抗挪威頂級魚油",
+        "brand": "恩基生醫",
+        "keyIngredients": "2026-12-16官網成分是魚油與混合濃縮生育醇。標題寫93% Omega-3、EPA+DHA 800毫克，沒有寫是每粒或每日。",
+        "formFactor": "軟膠囊",
+        "price": "2026-12-16官網 TWD 1080／60粒，劃線1100，標售完",
+        "pricePerServing": "待確認。每日2次、每次1到2粒。",
+        "url": "https://www.enkibio.com/products/omega3",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "烘焙堅果，獨立隨手包",
+    "packSize": "15公克×12包",
+    "servings": "12包。Yahoo頁這樣標。一包是否等於營養標示的一份，待確認。",
+    "flavours": ["無調味綜合堅果。同系列另有高蛋白質款與6月5日全聯的無調味高蛋白款，不是這一袋。"],
+    "variants": ["家樂福每袋199元", "Yahoo 15公克×12包199元"],
+    "packagingNotes": "品牌頁寫低溫烘焙、隨手包。全聯那款無調味高蛋白是6月5日另上市、每盒235元，不要跟這一袋混。",
+    "userExperience": "Yahoo短評寫小包裝方便、一包剛好、好吃。沒有讀到油耗味或太鹹的抱怨。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "上市稿沒有ALA毫克。若要跟魚油並排，應把每包ALA、以及核桃占多少公克印在袋面。",
+      "199元12包、每包約16.58元，已經低於多數魚油的每日成本。差異可以放在素食ALA，並標出沒有EPA、DHA。",
+      "四種堅果的比例沒有公開。同價帶若做成比例固定、可重現的配方表，才有辦法當保健規格而不是零食配比。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.yec.tw/zp/MerchandiseImages/A5CF755FD6-SP-22684864.jpg",
+      "localPath": "",
+      "caption": "Yahoo購物中心商品圖。標題是機能堅果綜合堅果，頁面特色寫植物性Omega-3。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "萬歲牌機能堅果",
+      "url": "https://viva.lianhwa.com.tw/cc-29",
+      "publisher": "萬歲牌",
+      "channel": "brand_pr",
+      "accessed": "2026-12-16",
+      "whatItContributes": "頁面日期2026-05-12，寫即日起家樂福、每袋199元，Omega-3款是核桃、杏仁、腰果、南瓜子。"
+    },
+    {
+      "title": "萬歲牌推出全新機能綜合堅果",
+      "url": "https://www.winnews.com.tw/267493/",
+      "publisher": "威傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-05-12 19:40交叉寫即日起、每袋199元，並重述核桃杏仁腰果南瓜子。"
+    },
+    {
+      "title": "萬歲牌推機能綜合堅果",
+      "url": "https://news.pchome.com.tw/expense/leho/20260513/index-77867735433460356013.html",
+      "publisher": "樂聯網",
+      "channel": "launch_news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-05-13仍把這款寫成新品，並寫植物性ALA。"
+    },
+    {
+      "title": "機能堅果綜合堅果15公克×12包",
+      "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+      "publisher": "Yahoo購物中心",
+      "channel": "ecommerce",
+      "accessed": "2026-12-16",
+      "whatItContributes": "199元、15公克×12包、植物性Omega-3、星等5.0與8則短評。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-16",
+    "notes": "從萬歲牌品牌頁2026-05-12的上市說明開始，再用威傳媒同日與樂聯網隔日對到家樂福、199元與四種堅果，沒有跨月。規格與評價改讀Yahoo。Yahoo標題沒有把括號裡的Omega-3重打一次，商品特色寫植物性Omega-3，且沒有毛豆、黑豆，所以沒有把它算成高蛋白款。全聯6月5日的無調味高蛋白是另一款、235元，這次不收。IG、蝦皮內頁這次沒有打開。"
+  }
+}
