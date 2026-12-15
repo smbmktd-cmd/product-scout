@@ -3,6 +3,1429 @@
     {
       "channelsCovered": [
         "news",
+        "brand_pr",
+        "influencer",
+        "social"
+      ],
+      "date": "2026-12-16",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-16往回3年內，也都在近12個月。管道是新聞、品牌新聞稿、網紅、社群。丹特綜合什穀山藥飲是2026-07-21日享傳媒與核桃款同一波，壹蘋8月14日仍寫180元，全聯成分是另一份什穀配方，所以沒有跟12月12日那筆核桃飲重複。萬歲牌綜合堅果（Omega-3）是品牌頁2026-05-12與威傳媒同日的即日起，樂聯網在隔日，沒有跨月；每袋199元，Yahoo的15公克×12包寫植物性Omega-3，標題沒有重打括號，也沒有毛豆黑豆。桂格美顏膠原莓果飲是2026-06-25兩則稿的改版，全聯成分改成蠶絲蛋白與蔗糖素；中天2024-03-08是原上市，所以標成改版。同系列油切已收過，養蔘是舊品增量，不收。ZLO蔓越莓膠原蛋白飲是2026-07-06女人我最大的首波，柯夢波丹7月14日重述7200、5200、1000毫克，沒有另一個上市日；茶凍飲寫7月13日開賣，商品頁沒有完整成分順序，不另立。老協珍熬紅棗是今購百科4月20日的好市多社團新上市活動，女人我最大4月29日寫即日起，同一個月份。未列入：安永保力佳是既有鱸魚精改成果凍與烏梅，稿寫營養與原包相同。新鎂多12月11日登台稿和藥局在售對不上。天麗速活氧仍是預購。幼康純好益生菌仍只有一則工商時報。港香蘭變大人3月頁已在介紹。森燿紳EX只有9月1日近期推出，沒有單日與完整成分。善存葉黃素精華凍只有電商標新品，沒有上市日。澳佳寶4效特攻是2025-03-05，每日衡好益生菌是2025-09-26，太陽星全效乳鐵蛋白是2025-06-25，都超出這次優先的12個月。日濢極酵PRO沒有上市日。小泌素賦肌胜肽精萃只有12月14日一則，沒有價格與完整成分。正官庄Kakao是換包裝。老協珍袋裝人蔘精蜂蜜與無糖是新口味。超能茶凍飲兩種口味同一支，成分全文沒讀到。前幾日已收的35筆沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "飽足感若寫成減重或控制食慾，會超出這個穀物粉目前看得到的說法。這次沒有看到健康食品標章。",
+            "claimedBenefits": [
+              "日享傳媒寫這款含膳食纖維、喝起來更有飽足感。",
+              "壹蘋寫可依喜好用熱水、冷水或牛奶沖泡。",
+              "全聯頁寫口感綿密，適合當餐食或點心。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "丹特 DAMTUH",
+                "formFactor": "沖泡粉",
+                "isThisProduct": true,
+                "keyIngredients": "每份20公克：糖3.8公克、蛋白質1.9公克、膳食纖維1.0公克。山藥公克數待確認。",
+                "name": "綜合什穀山藥飲",
+                "price": "TWD 180／12包",
+                "pricePerServing": "TWD 15",
+                "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+              },
+              {
+                "brand": "丹特 DAMTUH",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。杏仁、核桃、薏仁各自克數待確認。",
+                "name": "核桃杏仁薏仁飲",
+                "price": "TWD 180／15包",
+                "pricePerServing": "TWD 12",
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              },
+              {
+                "brand": "萬歲牌",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "燕麥片、糖、麥芽糊精、豆漿粉、杏仁果、珍珠大麥、蓮子等。32公克×10包。每包營養數字這次沒有重讀。",
+                "name": "燕麥堅果飲-杏仁蓮子燕麥",
+                "price": "TWD 109／10包",
+                "pricePerServing": "TWD 10.9",
+                "url": "https://pxbox.es.pxmart.com.tw/product/12253"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "糖每份3.8公克，奶精粉排在成分第一位。若要放進保健價帶，應另做無奶精或減糖版，並把糖克數放在主標。",
+              "山藥沒有單獨公克數。同價帶若標出山藥克數與膳食纖維來源，才有辦法跟核桃款的1.7公克纖維比較。",
+              "180元12包已經是便利價格。差異可以放在少一點過敏原，這一款同時有乳、大豆和小麥。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從日享傳媒2026-07-21的金車引進稿看到兩款一起登台，再用壹蘋8月14日的安芝儇稿對到同一個月份之後仍在賣、售價仍是180元。8月14日寫陸續上架，沒有另給一個更早或更晚的首日。成分與180元改讀全聯全電商。韓國品牌本身已賣多年，這次收的是2026年7月21日的台灣代理上市。同品牌核桃杏仁薏仁飲已在2026-12-12日報，這一款配方不同。",
+            "scoutDate": "2026-12-16"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全聯頁標非素食。成分有乾酪素鈉、大豆粉、小麥與全麥。正式的過敏原框這次沒有另讀到，乳、大豆、麩質過敏應看包裝。",
+            "fullIngredientList": "全聯全電商頁：奶精粉(玉米糖漿、葵花油、乾酪素鈉、磷酸氫二鉀、多磷酸鉀、脂肪酸甘油酯、二氧化矽、乳酸硬脂酸鈉)、綜合穀粉(米、黑芝麻、糯米、全麥、黑米、發芽糙米、燕麥、薏仁)、大豆粉、糖、糊精、綜合穀物粉[糙米、大麥、全麥、地瓜玉米粉(地瓜、玉米)、黑豆、紅豆、小米、高粱、薏仁、燕麥、大豆、馬鈴薯、小麥、黍]、糙米粉、葡萄糖、山藥糙米粉(糙米、山藥)、高粱粉、鹽、二氧化矽。營養標示每一份量20公克、本包裝12份：熱量84.3大卡、蛋白質1.9公克、脂肪1.7公克、飽和脂肪0.3公克、反式脂肪0公克、碳水化合物15.3公克、糖3.8公克、膳食纖維1.0公克、鈉90.1毫克。山藥、各穀物各自的公克數沒有分開寫。頁面標每100毫升的營養數字，沖泡水量沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。成分列有山藥糙米粉（糙米、山藥），公克數沒有分開。",
+                "brandedIngredient": "",
+                "name": "山藥糙米粉"
+              },
+              {
+                "amountPerServing": "待確認。每份膳食纖維1.0公克。",
+                "brandedIngredient": "",
+                "name": "綜合穀粉與綜合穀物粉"
+              },
+              {
+                "amountPerServing": "每份糖3.8公克。成分裡另有葡萄糖，兩者沒有再拆開。",
+                "brandedIngredient": "",
+                "name": "糖"
+              }
+            ],
+            "suggestedUsage": "全聯頁寫沖泡後飲用。冷熱與牛奶的沖法出現在壹蘋，水量沒有寫。營養標示一份是20公克、一包。"
+          },
+          "id": "damtuh-mixed-grain-yam",
+          "images": [
+            {
+              "caption": "全聯全電商商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/T00483712/96172995a6e24384986e319405221da7.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07-21",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://sunrisesharing.tw/buy-discount/article/3101",
+              "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "20公克×12入",
+                "platform": "全聯全電商",
+                "price": 180,
+                "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "與核桃杏仁薏仁飲同頁可選，綜合什穀山藥飲20公克×12入",
+                "platform": "PChome 24h",
+                "price": 180,
+                "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "日享傳媒2026年7月21日把這款和核桃杏仁薏仁飲寫成同一波登台，壹蘋8月14日仍寫兩款都在量販，12月全聯還是180元。同品牌核桃款15包180元、每份12元，這一款12包180元、每份15元，都在銅板價。差異是山藥與什穀，每包20公克、膳食纖維1.0公克。機會是進口穀物飲的低價帶，風險是奶精與糖排在成分前面，而且核桃款已經先占了同一個代言。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "壹蘋配圖是安芝儇與兩款丹特，文案寫業者提供。",
+                "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "安芝儇",
+                "platform": "代言，見壹蘋",
+                "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+              }
+            ],
+            "keyMessaging": "韓國什穀山藥飲由金車代理，不用再找代購。",
+            "promotions": [
+              "壹蘋寫上市期間有新品優惠，金額以各通路公告為準。",
+              "2026-12-16全聯全電商與PChome看到的標價都是180元。"
+            ]
+          },
+          "names": {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "powder",
+            "productEn": "無英文品名。全聯頁標題是 DAMTUH 綜合什穀山藥飲，沒有另列完整英文品名。",
+            "productZh": "綜合什穀山藥飲",
+            "variant": "20公克×12入"
+          },
+          "packaging": {
+            "flavours": [
+              "綜合什穀山藥。同品牌另有核桃杏仁薏仁飲，不是這一盒。"
+            ],
+            "formFactor": "沖泡粉，獨立包",
+            "packSize": "20公克×12入",
+            "packagingNotes": "盒裝獨立包。壹蘋寫冷熱與牛奶都能沖，全聯頁只寫沖泡後飲用，水量沒有寫。產地韓國。保存期限24個月。",
+            "servings": "12份，全聯營養標示寫本包裝12份",
+            "userExperience": "待確認。新聞稿寫溫潤滑順、有飽足感，那是品牌說法。這次沒有讀到買家描述。",
+            "variants": [
+              "單盒12入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://sunrisesharing.tw/buy-discount/article/3101",
+              "summary": "待確認。7月到8月有日享傳媒、壹蘋與同波金車稿，沒有看到貼文則數或hashtag數。"
+            },
+            "observedDate": "2026-12-16",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全聯全電商",
+              "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "韓國原裝，金車代理",
+              "山藥搭配多種穀物，每包含膳食纖維1.0公克",
+              "冷熱與牛奶都能沖",
+              "12入180元"
+            ],
+            "marketingAngle": "把韓國日常的什穀山藥粉，做成不用代購的一杯。",
+            "targetAudience": "想用一杯韓國穀物飲當早餐或下午茶、又想喝到山藥口感的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "20公克×12入",
+            "price": 180,
+            "priceNote": "2026-12-16全聯全電商標價與特價都是180元。日享傳媒與壹蘋都寫建議售價180元。全聯營養標示寫每一份量20公克、本包裝12份，180/12=15。壹蘋另寫上市期間有新品優惠，金額以通路公告為準；這次全聯看到的就是180元。",
+            "pricePerServing": 15,
+            "servings": 12
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-16",
+            "platforms": [
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "這次沒有讀到星等與則數。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "launch_news",
+              "publisher": "日享傳媒",
+              "title": "韓國丹特穀物沖泡飲登台",
+              "url": "https://sunrisesharing.tw/buy-discount/article/3101",
+              "whatItContributes": "2026-07-21寫綜合什穀山藥飲12入、建議售價180元，與核桃款同一波由金車引進。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "influencer",
+              "publisher": "壹蘋新聞網",
+              "title": "安芝儇代言丹特兩款",
+              "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9",
+              "whatItContributes": "2026-08-14交叉寫同一波登台，山藥款含膳食纖維，建議售價180元，並記下代言人。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "DAMTUH綜合什穀山藥飲",
+              "url": "https://pxbox.es.pxmart.com.tw/product/826400",
+              "whatItContributes": "完整成分、營養標示、180元、國內負責廠商金車股份有限公司、非素食、產地韓國。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "ecommerce",
+              "publisher": "PChome 24h",
+              "title": "金車丹特兩款同頁",
+              "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV",
+              "whatItContributes": "山藥款與核桃款同頁，標價180元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-16",
+                "platform": "google",
+                "signal": "日享傳媒2026-07-21寫綜合什穀山藥飲每盒12入、建議售價180元，與核桃杏仁薏仁飲同一波登台。",
+                "url": "https://sunrisesharing.tw/buy-discount/article/3101"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "influencer",
+                "signal": "壹蘋2026-08-14寫安芝儇代言兩款，綜合什穀山藥飲以山藥搭配多種穀物，建議售價180元，全聯、大全聯、萬家福、愛買與金車線上購陸續上架。",
+                "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "other",
+                "signal": "全聯全電商標價180元、特價180元，20公克×12入。這次沒有讀到星等、評價則數或已售數。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+              }
+            ],
+            "whyTrending": "金車2026年7月把韓國丹特第二款穀物飲一起送進量販，安芝儇同時代言；12月全聯這款仍標180元。"
+          },
+          "vendor": {
+            "brandOwner": "丹特 DAMTUH（韓國品牌。日享傳媒與壹蘋都沒有寫韓國公司的法律名稱）",
+            "manufacturer": "未知。全聯頁只寫國內負責廠商，沒有寫韓國製造廠名稱。",
+            "taiwanImporterOrDistributor": "金車股份有限公司。全聯商品頁的國內負責廠商欄這樣寫，地址台北市中正區羅斯福路3段230號。日享傳媒2026-07-21寫由金車公司引進。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "調節生理機能、補充必需脂肪酸若寫成降血脂或取代魚油療效，會超出目前看得到的食品說法。這次沒有看到健康食品標章，也沒有讀到ALA的毫克。",
+            "claimedBenefits": [
+              "品牌說這一款提供植物性Omega-3（ALA），補充必需脂肪酸。",
+              "品牌說有助調節生理機能。",
+              "品牌說富含蛋白質、鎂、維生素E，有助補充體力。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "萬歲牌",
+                "formFactor": "堅果隨手包",
+                "isThisProduct": true,
+                "keyIngredients": "核桃、杏仁、腰果、南瓜子。每包15公克。ALA與各堅果克數待確認。",
+                "name": "綜合堅果（Omega-3）",
+                "price": "TWD 199／12包",
+                "pricePerServing": "TWD 16.58",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+              },
+              {
+                "brand": "丹特 DAMTUH",
+                "formFactor": "沖泡粉",
+                "isThisProduct": false,
+                "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。核桃與杏仁克數待確認。",
+                "name": "核桃杏仁薏仁飲",
+                "price": "TWD 180／15包",
+                "pricePerServing": "TWD 12",
+                "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "軟膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "2026-12-16官網成分是魚油與混合濃縮生育醇。標題寫93% Omega-3、EPA+DHA 800毫克，沒有寫是每粒或每日。",
+                "name": "初抗抗挪威頂級魚油",
+                "price": "2026-12-16官網 TWD 1080／60粒，劃線1100，標售完",
+                "pricePerServing": "待確認。每日2次、每次1到2粒。",
+                "url": "https://www.enkibio.com/products/omega3"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "上市稿沒有ALA毫克。若要跟魚油並排，應把每包ALA、以及核桃占多少公克印在袋面。",
+              "199元12包、每包約16.58元，已經低於多數魚油的每日成本。差異可以放在素食ALA，並標出沒有EPA、DHA。",
+              "四種堅果的比例沒有公開。同價帶若做成比例固定、可重現的配方表，才有辦法當保健規格而不是零食配比。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從萬歲牌品牌頁2026-05-12的上市說明開始，再用威傳媒同日與樂聯網隔日對到家樂福、199元與四種堅果，沒有跨月。規格與評價改讀Yahoo。Yahoo標題沒有把括號裡的Omega-3重打一次，商品特色寫植物性Omega-3，且沒有毛豆、黑豆，所以沒有把它算成高蛋白款。全聯6月5日的無調味高蛋白是另一款、235元，這次不收。IG、蝦皮內頁這次沒有打開。",
+            "scoutDate": "2026-12-16"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "成分含核桃、杏仁、腰果、南瓜子。正式過敏原標示這次沒有讀到全文。堅果過敏應看包裝。",
+            "fullIngredientList": "品牌頁與威傳媒、樂聯網都寫綜合堅果（Omega-3）選用核桃、杏仁、腰果、南瓜子，以原型食物製成，無額外營養添加劑，無人工色素與防腐劑。各堅果的公克數、ALA毫克、完整成分順序與營養標示這次沒有在品牌頁或Yahoo頁讀到，待確認。Yahoo頁只寫到15公克×12包與植物性Omega-3。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。品牌稿列在配方裡，每包15公克是四種堅果合計。",
+                "brandedIngredient": "",
+                "name": "核桃"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "杏仁"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "腰果"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "南瓜子"
+              },
+              {
+                "amountPerServing": "待確認。品牌說來自核桃等原型食物，沒有寫毫克。",
+                "brandedIngredient": "",
+                "name": "植物性Omega-3（ALA）"
+              }
+            ],
+            "suggestedUsage": "品牌頁寫隨手包，工作空檔或通勤可以吃。每日幾包沒有寫。Yahoo評價有人寫一包剛好。"
+          },
+          "id": "viva-omega3-mixed-nuts",
+          "images": [
+            {
+              "caption": "Yahoo購物中心商品圖。標題是機能堅果綜合堅果，頁面特色寫植物性Omega-3。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.yec.tw/zp/MerchandiseImages/A5CF755FD6-SP-22684864.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-12",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://viva.lianhwa.com.tw/cc-29",
+              "https://www.winnews.com.tw/267493/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "15公克×12包",
+                "platform": "Yahoo購物中心",
+                "price": 199,
+                "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "品牌頁寫每袋199元，袋內幾包以Yahoo的15公克×12包對照",
+                "platform": "家樂福",
+                "price": 199,
+                "url": "https://viva.lianhwa.com.tw/cc-29"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "品牌頁2026年5月12日與威傳媒同日都寫綜合堅果（Omega-3）即日起在家樂福，每袋199元，樂聯網隔日仍寫新品。Yahoo 12月的15公克×12包是199元、星等5.0、8則。台灣魚油膠囊多在數百元到上千元，這一袋把每日成本壓在約16.58元，前提是一包當一份。差異是用核桃等原型食物提供ALA，沒有寫EPA或DHA毫克。機會是零食價就能進日常補給，風險是ALA含量與各堅果比例都還沒有公開，沒辦法跟魚油的劑量並排。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌頁用營養師孫語霙說明植物性ALA與維生素E，並放兩款新包裝。",
+                "url": "https://viva.lianhwa.com.tw/cc-29"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "用原型堅果補植物性Omega-3，健康不必再靠意志力。",
+            "promotions": [
+              "上市稿只寫建議售價199元，沒有寫折扣。",
+              "Yahoo購物中心2026-12-14到12-23有滿599享9折，是平台活動。"
+            ]
+          },
+          "names": {
+            "brand": "萬歲牌",
+            "formFactor": "other",
+            "productEn": "無正式英文品名。品牌頁用中文品名，括號裡寫 Omega-3。",
+            "productZh": "綜合堅果（Omega-3）",
+            "variant": "15公克×12包"
+          },
+          "packaging": {
+            "flavours": [
+              "無調味綜合堅果。同系列另有高蛋白質款與6月5日全聯的無調味高蛋白款，不是這一袋。"
+            ],
+            "formFactor": "烘焙堅果，獨立隨手包",
+            "packSize": "15公克×12包",
+            "packagingNotes": "品牌頁寫低溫烘焙、隨手包。全聯那款無調味高蛋白是6月5日另上市、每盒235元，不要跟這一袋混。",
+            "servings": "12包。Yahoo頁這樣標。一包是否等於營養標示的一份，待確認。",
+            "userExperience": "Yahoo短評寫小包裝方便、一包剛好、好吃。沒有讀到油耗味或太鹹的抱怨。",
+            "variants": [
+              "家樂福每袋199元",
+              "Yahoo 15公克×12包199元"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+              "summary": "Yahoo購物中心8則評價。品牌稿與樂聯網、威傳媒各一則上市文，沒有看到hashtag則數。"
+            },
+            "observedDate": "2026-12-16",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "Yahoo購物中心",
+              "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "核桃、杏仁、腰果、南瓜子",
+              "植物性ALA，無額外營養添加劑",
+              "15公克隨手包",
+              "每袋199元"
+            ],
+            "marketingAngle": "用一把原型堅果補植物性Omega-3，不用另開一罐膠囊。",
+            "targetAudience": "30到45歲、想補植物性Omega-3又不想吞魚油膠囊的人。品牌頁這樣鎖定。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "15公克×12包",
+            "price": 199,
+            "priceNote": "品牌頁與威傳媒2026-05-12都寫建議售價每袋199元，沒有寫公克數。Yahoo購物中心同一價位的「機能堅果綜合堅果」是15公克×12包，商品特色寫植物性Omega-3，沒有寫毛豆或黑豆，所以對到這一款；高蛋白款的商品頁這次沒有並排打開。12包、一包一份，199/12=16.583，記16.58。Yahoo另有12/14到12/23滿599享9折，那是平台活動，不是這一袋的單價。",
+            "pricePerServing": 16.58,
+            "servings": 12
+          },
+          "reviews": {
+            "commonComplaints": [
+              "這次讀到的8則短評沒有寫到缺點。不能因此說沒有抱怨。"
+            ],
+            "commonPraise": [
+              "小包裝、方便、一包剛好。",
+              "好吃、營養。"
+            ],
+            "observedDate": "2026-12-16",
+            "platforms": [
+              {
+                "platform": "Yahoo購物中心",
+                "rating": "5.0",
+                "ratingCount": "8",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "brand_pr",
+              "publisher": "萬歲牌",
+              "title": "萬歲牌機能堅果",
+              "url": "https://viva.lianhwa.com.tw/cc-29",
+              "whatItContributes": "頁面日期2026-05-12，寫即日起家樂福、每袋199元，Omega-3款是核桃、杏仁、腰果、南瓜子。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "launch_news",
+              "publisher": "威傳媒",
+              "title": "萬歲牌推出全新機能綜合堅果",
+              "url": "https://www.winnews.com.tw/267493/",
+              "whatItContributes": "2026-05-12 19:40交叉寫即日起、每袋199元，並重述核桃杏仁腰果南瓜子。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "launch_news",
+              "publisher": "樂聯網",
+              "title": "萬歲牌推機能綜合堅果",
+              "url": "https://news.pchome.com.tw/expense/leho/20260513/index-77867735433460356013.html",
+              "whatItContributes": "2026-05-13仍把這款寫成新品，並寫植物性ALA。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "ecommerce",
+              "publisher": "Yahoo購物中心",
+              "title": "機能堅果綜合堅果15公克×12包",
+              "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+              "whatItContributes": "199元、15公克×12包、植物性Omega-3、星等5.0與8則短評。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-16",
+                "platform": "google",
+                "signal": "品牌頁日期2026-05-12，寫綜合堅果（Omega-3）即日起於家樂福門市及線上通路，建議售價每袋199元。成分是核桃、杏仁、腰果、南瓜子。",
+                "url": "https://viva.lianhwa.com.tw/cc-29"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "pchome",
+                "signal": "樂聯網2026-05-13 21:02仍寫這三款是新品，Omega-3款選用核桃、杏仁、腰果與南瓜子，提供植物性ALA。",
+                "url": "https://news.pchome.com.tw/expense/leho/20260513/index-77867735433460356013.html"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "other",
+                "signal": "Yahoo購物中心標價199元、15公克×12包，商品特色寫富含植物性Omega-3。星等5.0、8則評價。",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+              }
+            ],
+            "whyTrending": "萬歲牌2026年5月12日把核桃杏仁腰果南瓜子配成植物性Omega-3隨手包，家樂福建議售價每袋199元，Yahoo 12月仍是199元。"
+          },
+          "vendor": {
+            "brandOwner": "聯華食品工業股份有限公司（品牌頁版權與Yahoo商品頁的品牌都是萬歲牌，研發寫聯華食品）",
+            "manufacturer": "未知。品牌頁寫聯華食品研發團隊，沒有寫工廠地址。",
+            "taiwanImporterOrDistributor": "聯華食品工業股份有限公司。國產堅果，沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "光采亮妍、美顏、肌膚水潤都容易寫成保養療效。這次沒有看到健康食品標章。熱量數字全聯頁沒有附。",
+            "claimedBenefits": [
+              "上市稿說胜肽級膠原蛋白、蠶絲蛋白與玻尿酸鈉，用來維持水潤氣色。",
+              "全聯頁說莓果酸甜風味，美顏三要素幫助光采亮妍。",
+              "上市稿說無添加蔗糖、低卡、少負擔。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "桂格",
+                "formFactor": "飲料",
+                "isThisProduct": true,
+                "keyIngredients": "魚來源膠原蛋白、蠶絲蛋白、透明質酸鈉、綠茶兒茶素。毫克待確認。450毫升。",
+                "name": "美顏膠原莓果飲",
+                "price": "建議售價 TWD 39／瓶",
+                "pricePerServing": "TWD 39",
+                "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "飲料",
+                "isThisProduct": false,
+                "keyIngredients": "Fibersol-2 每瓶5400毫克。綠茶EGCG與苦瓜萃取毫克待確認。",
+                "name": "油切百香檸檬飲",
+                "price": "建議售價 TWD 39／瓶",
+                "pricePerServing": "TWD 39",
+                "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "每包魚膠原6000毫克。紅藜、燕窩酸、松樹皮與維生素C毫克待確認。",
+                "name": "娘家美日膠原青春飲",
+                "price": "TWD 850／10包（劃線價1190）",
+                "pricePerServing": "TWD 85",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "全聯成分已改成蠶絲蛋白與蔗糖素，家樂福文案仍寫玫瑰果。改版應把舊句子從通路頁拿掉，避免兩套配方同時在賣。",
+              "膠原、蠶絲、透明質酸都沒有毫克。39元的飲料若要跟娘家每包6000毫克比，應把每瓶毫克印在標籤。",
+              "單瓶39元、特價可以到24.5元，價格帶已經是手搖飲。差異可以放在無蔗糖與咖啡因上限，而不是再講光采亮妍。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從2026-06-25的ETtoday與民生頭條看到輕保養系列改版，美顏款寫進蠶絲蛋白。再用全聯成分表對到蔗糖素、蠶絲蛋白與綠茶萃取，沒有玫瑰果與蔗糖。中天2024-03-08的稿證明這一瓶原本就有，所以標成改版，原上市日2024-03-08。同系列油切百香檸檬飲已在2026-12-14日報，養蔘款是舊品增量，這次不收。家樂福說明仍寫玫瑰果，成分全文沒有附，不把家樂福文案當成新配方。",
+            "scoutDate": "2026-12-16"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含魚來源膠原蛋白。成分有大豆纖維。含咖啡因。蔗糖素為甜味劑。孕婦與魚過敏的正式警語這次沒有另讀到。",
+            "fullIngredientList": "全聯全電商：水、蘋果濃縮汁、葡萄濃縮汁、檸檬酸、大豆纖維、香料、膠原蛋白、綜合莓濃縮汁(藍莓、蔓越莓、紅葡萄、白葡萄、楊梅、桑椹)、維生素C(抗氧化劑)、蘋果酸、蔗糖素(甜味劑)、綠茶萃取物(含兒茶素EGCG)、蠶絲蛋白(蠶絲蛋白、樹薯糊精)、流行鏈球菌發酵物(含透明質酸鈉)。全聯另寫本產品含有膠原蛋白(魚來源)，咖啡因含量20毫克/100毫升以下。食品添加物：香料、檸檬酸、維生素C、蘋果酸、蔗糖素。膠原蛋白、蠶絲蛋白、透明質酸鈉與兒茶素的毫克沒有標。2024年3月的舊文案寫珍貴玫瑰果，家樂福2026年12月的商品說明仍留著玫瑰果句子，但家樂福頁沒有附上成分全文；全聯這次讀到的成分表沒有玫瑰果，也沒有蔗糖。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。上市稿寫胜肽級膠原蛋白，全聯成分有魚來源膠原蛋白，毫克沒有標。",
+                "brandedIngredient": "",
+                "name": "膠原蛋白"
+              },
+              {
+                "amountPerServing": "待確認。成分寫蠶絲蛋白（蠶絲蛋白、樹薯糊精）。",
+                "brandedIngredient": "",
+                "name": "蠶絲蛋白"
+              },
+              {
+                "amountPerServing": "待確認。來自流行鏈球菌發酵物。",
+                "brandedIngredient": "",
+                "name": "透明質酸鈉"
+              },
+              {
+                "amountPerServing": "待確認。成分寫含兒茶素EGCG。",
+                "brandedIngredient": "",
+                "name": "綠茶萃取物"
+              }
+            ],
+            "suggestedUsage": "全聯頁寫冰涼後飲用風味更佳，開瓶後請立即飲用，有沉澱要搖勻。每日幾瓶沒有寫。咖啡因20毫克/100毫升以下。"
+          },
+          "id": "quaker-collagen-berry",
+          "images": [],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-06-25",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ettoday.net/news/20260625/3180261.htm",
+              "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+            ],
+            "originalLaunch": "2024-03-08",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "450毫升×4入，標價124元、特價98元",
+                "platform": "全聯全電商",
+                "price": 98,
+                "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "450毫升×4瓶，促銷價98元、另一欄128元",
+                "platform": "家樂福線上購物",
+                "price": 98,
+                "url": "https://online.carrefour.com.tw/zh/%E6%A1%82%E6%A0%BC/1003402400104.html"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "中天2024年3月8日已把美顏膠原莓果飲和養蔘款一起推出，當時文案是玫瑰果。ETtoday與民生頭條都把2026年6月25日寫成輕保養系列全新改版即日起上市，全聯成分表改成蠶絲蛋白、蔗糖素與綠茶兒茶素。單瓶建議售價39元，全聯4入特價98元、一瓶24.5元。娘家美日膠原青春飲10包優惠850元、每包85元，這一瓶是飲料價。機會是便利店的日常一杯，風險是膠原與蠶絲的毫克沒有公開，家樂福文案還留著舊的玫瑰果句子。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "ETtoday企劃稿把美顏款放在提神、美顏、輕盈三支裡面，主視覺檔名含20260511。",
+                "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "無蔗糖的莓果機能飲，膠原、蠶絲與玻尿酸放在同一瓶。",
+            "promotions": [
+              "上市稿寫全聯單入特價29元、兩件49元，量販4入特價98元。",
+              "2026-12-16全聯4入標價124元、特價98元。家樂福4瓶促銷價98元。"
+            ]
+          },
+          "names": {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "productEn": "無英文品名。全聯與上市稿都用中文品名。",
+            "productZh": "美顏膠原莓果飲",
+            "variant": "450毫升"
+          },
+          "packaging": {
+            "flavours": [
+              "莓果。同系列另有油切百香檸檬與養蔘蜂蜜，配方不同。"
+            ],
+            "formFactor": "寶特瓶飲料",
+            "packSize": "450毫升",
+            "packagingNotes": "常溫。保存期限全聯這次沒有讀到天數。家樂福頁寫270天，負責廠商寫宏全。開瓶後要喝完。",
+            "servings": "1瓶。4入組是4瓶。",
+            "userExperience": "待確認。上市稿說酸甜像莓果飲。這次沒有讀到改版後的買家描述。家樂福說明仍寫玫瑰果，和全聯成分表不一致。",
+            "variants": [
+              "單瓶",
+              "4入",
+              "家樂福與全聯都看得到4入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.ettoday.net/news/20260625/3180261.htm",
+              "summary": "待確認。6月25日有ETtoday與民生頭條兩則改版稿，沒有看到貼文則數。"
+            },
+            "observedDate": "2026-12-16",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全聯全電商",
+              "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "2026改版拿掉蔗糖，改蔗糖素",
+              "膠原蛋白、蠶絲蛋白、透明質酸鈉",
+              "綜合莓果與綠茶兒茶素",
+              "單瓶建議售價39元"
+            ],
+            "marketingAngle": "把美顏成分放進無蔗糖的莓果飲料，用便利店的價格每天喝一杯。",
+            "targetAudience": "想用一杯莓果飲代替含糖手搖、又在意氣色的上班族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "450毫升",
+            "price": 39,
+            "priceNote": "代表標價用2026-06-25兩則稿的單入建議售價39元。4入建議售價156元，也是一瓶39元。2026-12-16全聯4入標價124元、特價98元，特價一瓶24.5元。家樂福4瓶促銷價98元。一份用一瓶。膠原蛋白的毫克這次沒有讀到。",
+            "pricePerServing": 39,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。2024年波波黛莉試喝寫酸甜像莓果飲，那是舊配方，不拿來當這次改版的評價。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到2026改版後的買家原文。"
+            ],
+            "observedDate": "2026-12-16",
+            "platforms": [
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "這次沒有讀到星等與則數。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+              },
+              {
+                "platform": "家樂福線上購物",
+                "rating": "待確認",
+                "ratingCount": "這次沒有讀到星等與則數。",
+                "url": "https://online.carrefour.com.tw/zh/%E6%A1%82%E6%A0%BC/1003402400104.html"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "launch_news",
+              "publisher": "ETtoday",
+              "title": "桂格輕保養果味飲新登場",
+              "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+              "whatItContributes": "2026-06-25寫全新改版即日起上市，美顏款有膠原、蠶絲與玻尿酸，單入39元。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "launch_news",
+              "publisher": "民生頭條",
+              "title": "桂格輕保養果味飲民生頭條",
+              "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html",
+              "whatItContributes": "同日19:12交叉寫即日起上市、單入39元、4入量販特價98元。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯美顏膠原莓果飲4入",
+              "url": "https://pxbox.es.pxmart.com.tw/product/77322",
+              "whatItContributes": "改版後成分全文、魚來源膠原、咖啡因上限、標價124元與特價98元、佳格為負責廠商。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "launch_news",
+              "publisher": "中天電視",
+              "title": "桂格2024年首推美顏膠原莓果飲",
+              "url": "https://www.ctitv.com.tw/video-advertising/2024/03/14033",
+              "whatItContributes": "2024-03-08的原上市，當時文案是胜肽級膠原與玫瑰果，單瓶39元。用來標改版前的日期。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-16",
+                "platform": "google",
+                "signal": "ETtoday 2026-06-25寫輕保養果味飲全新改版即日起上市，美顏款結合胜肽級膠原蛋白、蠶絲蛋白與玻尿酸鈉。單入建議售價39元、4入156元。",
+                "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "pchome",
+                "signal": "民生頭條同日19:12也寫全新改版即日起上市、單入39元。量販4入特價98元。",
+                "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "other",
+                "signal": "全聯全電商4入標價124元、特價98元。成分有蠶絲蛋白、蔗糖素與綠茶萃取，沒有玫瑰果與蔗糖。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+              }
+            ],
+            "whyTrending": "桂格2026年6月25日把美顏膠原莓果飲改成無蔗糖、加入蠶絲蛋白的輕保養改版，12月全聯4入特價98元。"
+          },
+          "vendor": {
+            "brandOwner": "佳格食品股份有限公司",
+            "manufacturer": "全聯頁把國內負責廠商寫成佳格食品股份有限公司，地址台北市內湖區瑞光路610號10樓。家樂福頁另寫宏全國際股份有限公司，地址台中市梧棲區經三路11號。兩頁沒有對成同一座工廠。",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司。全聯頁這樣寫。沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "官網寫通過SGS多項檢驗，雌激素、人工色素、防腐劑未檢出。這次沒有看到報告編號。"
+            ],
+            "claimRiskNote": "急救面膜、修復、私密防護、私密呵護都像療效或保養療程。頁面寫魚膠原與一般食品定位，這次沒有看到健康食品標章。孕期可以喝的句子也應改成先問醫師。",
+            "claimedBenefits": [
+              "官網問答把這一包說成用喝的急救面膜，並寫吸收、修復。",
+              "上市稿說7200毫克膠原與300Da，用來提升吸收。",
+              "上市稿說5200毫克蔓越莓與1000毫克D-甘露糖，用來照顧女性私密。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "ZLO",
+                "formFactor": "飲品",
+                "isThisProduct": true,
+                "keyIngredients": "每包魚膠原7200毫克、蔓越莓汁5200毫克、D-甘露糖1000毫克、玄米萃取物12毫克。",
+                "name": "蔓越莓膠原蛋白飲",
+                "price": "TWD 1280／8包",
+                "pricePerServing": "TWD 160",
+                "url": "https://lxz.com.tw/product/OBC001"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "每包魚膠原6000毫克。紅藜、燕窩酸、松樹皮與維生素C毫克待確認。",
+                "name": "娘家美日膠原青春飲",
+                "price": "TWD 850／10包（劃線價1190）",
+                "pricePerServing": "TWD 85",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "購健康頁寫每日膠原12000毫克、神經醯胺6毫克、燕窩萃取70毫克、白皮杉醇10毫克。每日2包。",
+                "name": "水潤極光EX12000膠原飲",
+                "price": "TWD 1380／10袋",
+                "pricePerServing": "TWD 276（每日2包）",
+                "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "每包160元高於娘家的85元。若要留下這個價，應把300Da與7200毫克的檢驗方法放在同頁，而不是只寫專利。",
+              "D-甘露糖1000毫克與蔓越莓5200毫克已經是這包的差異。主標可以改講這兩個數字，少用私密防護。",
+              "糖每包5.4公克。無糖或標出添加糖與果汁糖的拆分，會比較好跟無糖膠原粉比。",
+              "Ozone代言的是同波茶凍飲。這一款若要分開推，應有自己的代言素材，避免兩支配方在同一波新聞裡被看成同一瓶。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從女人我最大2026-07-06的唐綺陽直播稿看到ZLO首波，再用柯夢波丹7月14日的編輯文對到同一組毫克，沒有另一個上市日。茶凍飲的開賣日寫7月13日中午，這一款在7月6日的稿已經附上官網，沒有寫成7月13日才開賣。成分全文在10盒組頁，價格用8入單盒1280元。Ozone代言的是茶凍飲，不記在這一款。同波茶凍飲商品頁沒有讀到完整成分順序，這次不另立一筆。",
+            "scoutDate": "2026-12-16"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "膠原蛋白為魚類萃取，魚過敏要留意。問答寫素食者不建議。孕期與哺乳建議先問醫師。頁面寫通過SGS，雌激素、人工色素、防腐劑未檢出；這一讀沒有看到報告編號。",
+            "fullIngredientList": "官網10盒組頁：水、甜菜根、膠原蛋白粉、無花果、蔓越莓汁、果寡糖、D-甘露糖、維生素C、玄米萃取物(含10%神經醯胺)(玉米糊精.米抽出物)、花果抽出物[花果抽出物(洛神花.接骨木莓.玫瑰果.檸檬皮).香料.麥芽糊精]。每份65毫升、本包裝8份：熱量69大卡、蛋白質8.2公克、脂肪0公克、飽和脂肪0公克、反式脂肪0公克、碳水化合物9.4公克、糖5.4公克、膳食纖維(果寡糖)0.7公克、鈉23.9毫克。其他成分每份：膠原蛋白7200毫克、蔓越莓汁5200毫克、D-甘露糖1000毫克、玄米萃取物(含10%神經醯胺)12毫克。膠原蛋白標成魚類萃取。容量頁寫每包65毫升、共8包。原產地台灣。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "7200毫克。頁面寫300Da、日韓專利。專利號待確認。",
+                "brandedIngredient": "PO·OG",
+                "name": "魚膠原蛋白胜肽"
+              },
+              {
+                "amountPerServing": "5200毫克。柯夢波丹寫天然蔓越莓萃取（含原花青素），原花青素毫克待確認。",
+                "brandedIngredient": "",
+                "name": "蔓越莓汁"
+              },
+              {
+                "amountPerServing": "1000毫克",
+                "brandedIngredient": "",
+                "name": "D-甘露糖"
+              },
+              {
+                "amountPerServing": "12毫克，標示含10%神經醯胺。",
+                "brandedIngredient": "",
+                "name": "玄米萃取物"
+              },
+              {
+                "amountPerServing": "問答寫700毫克。營養標示的膳食纖維(果寡糖)是0.7公克。",
+                "brandedIngredient": "",
+                "name": "果寡糖"
+              }
+            ],
+            "suggestedUsage": "10盒組頁寫每日一包（65毫升）。問答另寫早起空腹或睡前，並寫一天一包即可，加強時仍是每日連續服用、沒有寫第二包。"
+          },
+          "id": "zlo-cranberry-collagen",
+          "images": [
+            {
+              "caption": "老協珍官網商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://d3san4pg9xqi43.cloudfront.net/images/cf048dac-cf69-487a-a0f7-ba7c35c61d20.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07-06",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://woman.tvbs.com.tw/lifestyle/65673",
+              "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "8入",
+                "platform": "老協珍官網",
+                "price": 1280,
+                "url": "https://lxz.com.tw/product/OBC001"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "8入×10盒",
+                "platform": "老協珍官網10盒組",
+                "price": 6399,
+                "url": "https://lxz.com.tw/product/CCB2564"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "女人我最大2026年7月6日把這款寫進ZLO首波，柯夢波丹7月14日用同一組毫克做編輯試喝，官網12月仍是8入1280元。每包160元。娘家美日膠原青春飲10包優惠850元、每包85元、膠原6000毫克，葡萄王水潤極光以每日2包計是276元。這一包單價更高，膠原毫克也寫得更高，並加上5200毫克蔓越莓汁與1000毫克D-甘露糖。機會是美顏與私密綁在同一包的高單價，風險是急救面膜、修復、私密防護都超過食品能講的範圍。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "柯夢波丹編輯文用喝的急救面膜當標題，並重述7200毫克與300Da。",
+                "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "唐綺陽",
+                "platform": "直播，見女人我最大",
+                "url": "https://woman.tvbs.com.tw/lifestyle/65673"
+              }
+            ],
+            "keyMessaging": "7200毫克膠原加蔓越莓與甘露糖，一旋即飲。",
+            "promotions": [
+              "單盒1280元，劃線1380元。",
+              "4盒組2999元。10盒組6399元，頁面另寫滿5888現折600。"
+            ]
+          },
+          "names": {
+            "brand": "ZLO",
+            "formFactor": "drink",
+            "productEn": "無正式英文品名。品牌英文是 ZLO，商品頁用中文品名。",
+            "productZh": "蔓越莓膠原蛋白飲",
+            "variant": "65毫升×8入"
+          },
+          "packaging": {
+            "flavours": [
+              "蔓越莓。同品牌另有超能茶凍飲，配方不同，不是這一盒的口味。"
+            ],
+            "formFactor": "口栓旋蓋飲",
+            "packSize": "65毫升×8入",
+            "packagingNotes": "常溫。保存期限18個月。魚膠原。糖5.4公克來自頁面所寫的天然蔬果與果寡糖。",
+            "servings": "8份。頁面寫每日一包。",
+            "userExperience": "問答說像酸甜適中的蔓越莓果汁，魚膠原的特殊氣味被壓住。這是品牌問答，不是計分評價。",
+            "variants": [
+              "8入單盒",
+              "4盒組",
+              "10盒組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/",
+              "summary": "柯夢波丹寫Threads有人在推，沒有讀到則數。7月6日與7月14日各有一則編輯稿。"
+            },
+            "observedDate": "2026-12-16",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "老協珍官網",
+              "url": "https://lxz.com.tw/product/OBC001"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "7200毫克魚膠原、300Da",
+              "5200毫克蔓越莓汁與1000毫克D-甘露糖",
+              "12毫克玄米萃取，含神經醯胺",
+              "旋蓋即飲，8入1280元"
+            ],
+            "marketingAngle": "把高毫克膠原和蔓越莓、甘露糖放進同一包，當成每天一包的美顏飲。",
+            "targetAudience": "想用一包同時補膠原與蔓越莓、又在意私密保養的女性。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "65毫升×8入",
+            "price": 1280,
+            "priceNote": "官網單盒優惠價1280元、劃線1380元。10盒組頁寫每包65毫升、本包裝8份，建議每日一包。1280/8=160。4盒組2999元是組合價，不拿來當單盒標價。momo連結在上市稿是短網址，這次沒有打開成交價。",
+            "pricePerServing": 160,
+            "servings": 8
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家抱怨原文。"
+            ],
+            "commonPraise": [
+              "問答與編輯文都說喝起來像酸甜蔓越莓汁，魚膠原味不明顯。",
+              "旋蓋即飲、方便攜帶。"
+            ],
+            "observedDate": "2026-12-16",
+            "platforms": [
+              {
+                "platform": "老協珍官網",
+                "rating": "待確認",
+                "ratingCount": "商品頁這次沒有讀到星等與則數。",
+                "url": "https://lxz.com.tw/product/OBC001"
+              },
+              {
+                "platform": "柯夢波丹",
+                "rating": "待確認",
+                "ratingCount": "編輯試喝，不是計分平台。",
+                "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "launch_news",
+              "publisher": "女人我最大",
+              "title": "ZLO品牌首波",
+              "url": "https://woman.tvbs.com.tw/lifestyle/65673",
+              "whatItContributes": "2026-07-06寫新品牌首波包含這款，7200、5200、1000毫克，以及唐綺陽直播。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "influencer",
+              "publisher": "柯夢波丹",
+              "title": "柯夢波丹編輯試喝",
+              "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/",
+              "whatItContributes": "2026-07-14重述同一組毫克與300Da，確認7月已在賣。沒有另寫一個不同的上市日。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "brand_site",
+              "publisher": "老協珍",
+              "title": "ZLO蔓越莓膠原蛋白飲8入",
+              "url": "https://lxz.com.tw/product/OBC001",
+              "whatItContributes": "單盒1280元、魚膠原、每日情境與過敏原問答。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "brand_site",
+              "publisher": "老協珍",
+              "title": "ZLO蔓越莓膠原蛋白飲10盒組成分",
+              "url": "https://lxz.com.tw/product/CCB2564",
+              "whatItContributes": "完整成分、營養標示、7200／5200／1000／12毫克、65毫升、每日一包。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-16",
+                "platform": "google",
+                "signal": "女人我最大2026-07-06 16:50寫ZLO首波包含蔓越莓膠原蛋白飲，每包7200毫克膠原、5200毫克蔓越莓、1000毫克D-甘露糖，並寫唐綺陽直播亮相。",
+                "url": "https://woman.tvbs.com.tw/lifestyle/65673"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "influencer",
+                "signal": "柯夢波丹2026-07-14編輯文重述7200毫克、300Da、5200毫克蔓越莓與1000毫克D-甘露糖，並說Threads有人在推。沒有讀到貼文則數。",
+                "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "other",
+                "signal": "官網8入優惠價1280元、劃線1380元。這次沒有讀到星等、評價則數或已售數。",
+                "url": "https://lxz.com.tw/product/OBC001"
+              }
+            ],
+            "whyTrending": "老協珍2026年7月6日用新品牌ZLO推出這包7200毫克膠原飲，柯夢波丹7月14日做了編輯試喝，官網8入仍是1280元。"
+          },
+          "vendor": {
+            "brandOwner": "老協珍股份有限公司（ZLO 是老協珍2026年7月推出的品牌。官網客服與商品頁都掛在老協珍）",
+            "manufacturer": "未知。商品頁寫原產地台灣，沒有寫製造廠名稱。",
+            "taiwanImporterOrDistributor": "老協珍股份有限公司。國產飲品，沒有另寫進口商。魚膠原標成日韓專利原料。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "新聞與官網寫通過A.A.無添加驗證，並寫SGS檢驗合格。這次沒有看到證書編號。"
+            ],
+            "claimRiskNote": "暖宮、暖循環、促進微循環、調整體質、養顏都超過一般食品能講的範圍。這次沒有看到健康食品標章。",
+            "claimedBenefits": [
+              "官網問答說熬紅棗幫助告別身體冰冷、啟動暖循環、養出好氣色。",
+              "官網問答說生理期可以喝，並幫助促進微循環。",
+              "新聞說通過A.A.無添加驗證，無糖、無香料、無防腐劑。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "老協珍",
+                "formFactor": "冷凍濃縮飲",
+                "isThisProduct": true,
+                "keyIngredients": "水、紅棗、枸杞。每包說濃縮21顆去籽紅棗，公克數待確認。60毫升。",
+                "name": "熬紅棗",
+                "price": "官網 TWD 1180／18入",
+                "pricePerServing": "TWD 65.56",
+                "url": "https://lxz.com.tw/product/ORD001"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "水、荷葉薏仁萃取液（荷葉、甘草、山楂、薏苡仁、麥芽）、維生素C、小蘇打、羅漢果萃取物。每瓶約5.6大卡。萃取毫克待確認。",
+                "name": "漢方水荷葉薏仁",
+                "price": "2026-12-16好市多 TWD 789／24瓶，缺貨",
+                "pricePerServing": "TWD 32.88",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "飲料",
+                "isThisProduct": false,
+                "keyIngredients": "2026年6月稿寫養蔘精華較舊品增加，蜂蜜與蘋果汁。人蔘毫克待確認。450毫升。",
+                "name": "元氣養蔘蜂蜜飲",
+                "price": "建議售價 TWD 39／瓶",
+                "pricePerServing": "TWD 39",
+                "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "21顆沒有公克數。若要跟紅棗水比，應把每包紅棗固形量與多酚分析值印在袋上。",
+              "官網1180元、好市多979元、新聞899元起，三個價格同時存在。代表價應固定一種規格，避免禮盒報價對不上。",
+              "成分只有三項，這是差異。文案若拿掉暖宮與微循環，剩無糖與加熱時間，比較不會碰到廣告界線。",
+              "冷凍與5到7分鐘加熱是使用門檻。常溫小包會比較接近每日一包的便利，但要先確認濃縮液在常溫的安定性。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從今購百科轉載的好市多社團活動看到4月20日已經在徵熬紅棗目擊照，再用女人我最大4月29日的即日起稿對到同一個月份，沒有更晚的另一個首日。4月29日的899元起低於12月官網1180元與好市多979元，代表價用官網。成分用好市多頁的水、紅棗、枸杞。袋裝人蔘精的蜂蜜與無糖是新口味，這次不收。鮮鱸精與葡萄糖胺在同一則母親節稿裡被當成既有品項來送禮，沒有單獨的上市日，不收。",
+            "scoutDate": "2026-12-16"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "好市多寫本產品無過敏原，但與多種過敏原產品同一工廠生產。無添加糖、香料、防腐劑是新聞與好市多的說法。孕期問答說可喝，特殊體質仍寫要問醫師。",
+            "fullIngredientList": "好市多頁成分：水、紅棗、枸杞。內容量60毫升×18入。使用方式是不拆袋隔水加熱約5到7分鐘。保存冷凍-18℃以下。產地台灣。過敏原資訊寫本產品無過敏原，與含大豆、麩質穀物、螺貝類、堅果、牛奶、魚類、芹菜、軟體動物、芝麻、蛋、甲殼類、花生的產品於同一工廠生產。21顆去籽紅棗是新聞與官網的濃縮說法，沒有寫成每包紅棗公克或多酚毫克。婦女雜誌7月2日寫總多酚約等於3顆蘋果，那是編輯文，不是包裝上的分析值。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "官網與新聞寫每包濃縮21顆去籽紅棗。公克數與多酚毫克待確認。",
+                "brandedIngredient": "",
+                "name": "紅棗"
+              },
+              {
+                "amountPerServing": "待確認。成分有列出，沒有公克數。",
+                "brandedIngredient": "",
+                "name": "枸杞"
+              }
+            ],
+            "suggestedUsage": "好市多頁寫隔水加熱5到7分鐘後飲用。官網問答寫可以每日一包。糖尿病、腎臟病或特殊體質建議先問醫師。"
+          },
+          "id": "laoxiezhen-red-date-essence",
+          "images": [
+            {
+              "caption": "老協珍官網商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://d3san4pg9xqi43.cloudfront.net/images/b0ed8748-d859-4aea-a139-318346020957.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-04-20",
+            "launchDateBasis": "social_post",
+            "launchDateSources": [
+              "https://www.daybuy.tw/costco/247046/",
+              "https://woman.tvbs.com.tw/lifestyle/64313"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "冷凍18入，劃線1680元",
+                "platform": "老協珍官網",
+                "price": 1180,
+                "url": "https://lxz.com.tw/product/ORD001"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60毫升×18入",
+                "platform": "Costco好市多",
+                "price": 979,
+                "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "今購百科4月20日的好市多社團活動已把熬紅棗寫成新上市，女人我最大4月29日寫即日起在好市多與官網，兩則都在4月。官網12月是18入1180元、每包65.56元，好市多979元，4月稿寫899元起。成分只有水、紅棗、枸杞。台灣滴雞精與人蔘飲常常一盒上千元，這一包的每日成本落在中間。機會是成分短、冷凍便利的女性溫補，風險是暖宮、微循環、調整體質會碰到廣告界線，而且21顆沒有換成公克。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "婦女雜誌7月2日編輯文用喝的隱形暖暖包當說法，並重述21顆與水、紅棗、枸杞。",
+                "url": "https://www.womenshealthmag.com/tw/food-nutrition/diet/a71723139/lao-xie-zhen-traditional-essence-of-red-date/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "韓勾ㄟ金針菇",
+                "platform": "分享，見女人我最大",
+                "url": "https://woman.tvbs.com.tw/lifestyle/64313"
+              }
+            ],
+            "keyMessaging": "21顆去籽紅棗濃縮成一包，無糖，隔水加熱就能喝。",
+            "promotions": [
+              "4月29日稿寫冷凍18入899元起。",
+              "2026-12-16官網1180元、劃線1680元。好市多979元。",
+              "官網另有熬雞精加熬紅棗2999元，以及熬紅棗買4送1、4699元。"
+            ]
+          },
+          "names": {
+            "brand": "老協珍",
+            "formFactor": "drink",
+            "productEn": "無正式英文品名。好市多英文頁寫 Traditional Essence of Red Date，官網用中文品名。",
+            "productZh": "熬紅棗",
+            "variant": "60毫升×18入，冷凍"
+          },
+          "packaging": {
+            "flavours": [
+              "紅棗枸杞。沒有看到第二種口味。"
+            ],
+            "formFactor": "冷凍袋裝濃縮飲",
+            "packSize": "60毫升×18入",
+            "packagingNotes": "冷凍-18℃。不拆袋隔水加熱。新聞寫常溫飲用前要先加熱。有效日期好市多寫至少距效期90日以上。",
+            "servings": "18份。問答寫每日一包。",
+            "userExperience": "待確認。新聞說自然甘甜。這次沒有讀到買家對甜度或加熱時間的描述。",
+            "variants": [
+              "官網冷凍18入",
+              "好市多冷凍18入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.daybuy.tw/costco/247046/",
+              "summary": "4月20日社團活動徵目擊照，沒有讀到回文則數。4月29日與5月2日各有一則上市稿，7月2日婦女雜誌有編輯文。"
+            },
+            "observedDate": "2026-12-16",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "Costco好市多",
+              "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "成分只有水、紅棗、枸杞",
+              "每包說濃縮21顆去籽紅棗",
+              "無糖、無香料、無防腐劑",
+              "冷凍18入，隔水加熱即可"
+            ],
+            "marketingAngle": "用一包只有紅棗和枸杞的濃縮液，取代自己煮紅棗水。",
+            "targetAudience": "想每日喝一包溫補、又在意無糖的女性與送長輩的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60毫升×18入",
+            "price": 1180,
+            "priceNote": "代表標價用2026-12-16官網18入1180元、劃線1680元。1180/18=65.555，記65.56。好市多頁979元，頁面另寫每包54.39元並註含運。女人我最大4月29日寫899元起，蕃新聞5月2日也寫899元起。三個數字都留下，代表價用官網現價。",
+            "pricePerServing": 65.56,
+            "servings": 18
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。新聞與編輯文說自然甘甜。"
+            ],
+            "observedDate": "2026-12-16",
+            "platforms": [
+              {
+                "platform": "Costco好市多",
+                "rating": "待確認",
+                "ratingCount": "這次沒有讀到星等與則數。",
+                "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+              },
+              {
+                "platform": "老協珍官網",
+                "rating": "待確認",
+                "ratingCount": "問答不是計分評價。",
+                "url": "https://lxz.com.tw/product/ORD001"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-16",
+              "channel": "social",
+              "publisher": "今購百科",
+              "title": "好市多社團熬紅棗新上市活動",
+              "url": "https://www.daybuy.tw/costco/247046/",
+              "whatItContributes": "活動自2026-04-20起徵好市多目擊照，標題寫熬紅棗新上市，並寫21顆、無糖。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "launch_news",
+              "publisher": "女人我最大",
+              "title": "熬紅棗即日起販售",
+              "url": "https://woman.tvbs.com.tw/lifestyle/64313",
+              "whatItContributes": "2026-04-29寫即日起於好市多、官網與門市，18入899元起，並點名韓勾ㄟ金針菇。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "ecommerce",
+              "publisher": "Costco",
+              "title": "好市多冷凍熬紅棗",
+              "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097",
+              "whatItContributes": "成分水、紅棗、枸杞，60毫升×18入，979元，加熱方式，製造/進口商老協珍。"
+            },
+            {
+              "accessed": "2026-12-16",
+              "channel": "brand_site",
+              "publisher": "老協珍",
+              "title": "熬紅棗18入",
+              "url": "https://lxz.com.tw/product/ORD001",
+              "whatItContributes": "官網現價1180元、劃線1680元，以及每日一包與警語問答。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-16",
+                "platform": "other",
+                "signal": "今購百科轉好市多社團文，活動4月20日到5月3日，要人拍分店目擊照並寫有看到熬紅棗。標題寫新上市。",
+                "url": "https://www.daybuy.tw/costco/247046/"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "google",
+                "signal": "女人我最大2026-04-29寫即日起於好市多、官網與門市，冷凍18入899元起，並點名韓勾ㄟ金針菇。",
+                "url": "https://woman.tvbs.com.tw/lifestyle/64313"
+              },
+              {
+                "observedDate": "2026-12-16",
+                "platform": "other",
+                "signal": "好市多頁標價979元、60毫升×18入。成分是水、紅棗、枸杞。這次沒有讀到星等與則數。",
+                "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+              }
+            ],
+            "whyTrending": "老協珍2026年4月把熬紅棗送進好市多，社團4月20日已在徵目擊照，4月29日新聞寫即日起開賣，官網12月18入1180元。"
+          },
+          "vendor": {
+            "brandOwner": "老協珍股份有限公司",
+            "manufacturer": "未知。好市多頁把製造/進口商寫成老協珍股份有限公司，沒有另寫工廠名稱。",
+            "taiwanImporterOrDistributor": "老協珍股份有限公司。好市多食品業登錄字號 A-129035400-00000-1。國產，沒有另寫進口商。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-16 保健新品"
+    },
+    {
+      "channelsCovered": [
+        "news",
         "ecommerce",
         "brand_pr"
       ],
@@ -10362,6 +11785,281 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "飽足感若寫成減重或控制食慾，會超出這個穀物粉目前看得到的說法。這次沒有看到健康食品標章。",
+        "claimedBenefits": [
+          "日享傳媒寫這款含膳食纖維、喝起來更有飽足感。",
+          "壹蘋寫可依喜好用熱水、冷水或牛奶沖泡。",
+          "全聯頁寫口感綿密，適合當餐食或點心。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "沖泡粉",
+            "isThisProduct": true,
+            "keyIngredients": "每份20公克：糖3.8公克、蛋白質1.9公克、膳食纖維1.0公克。山藥公克數待確認。",
+            "name": "綜合什穀山藥飲",
+            "price": "TWD 180／12包",
+            "pricePerServing": "TWD 15",
+            "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+          },
+          {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。杏仁、核桃、薏仁各自克數待確認。",
+            "name": "核桃杏仁薏仁飲",
+            "price": "TWD 180／15包",
+            "pricePerServing": "TWD 12",
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          },
+          {
+            "brand": "萬歲牌",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "燕麥片、糖、麥芽糊精、豆漿粉、杏仁果、珍珠大麥、蓮子等。32公克×10包。每包營養數字這次沒有重讀。",
+            "name": "燕麥堅果飲-杏仁蓮子燕麥",
+            "price": "TWD 109／10包",
+            "pricePerServing": "TWD 10.9",
+            "url": "https://pxbox.es.pxmart.com.tw/product/12253"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "糖每份3.8公克，奶精粉排在成分第一位。若要放進保健價帶，應另做無奶精或減糖版，並把糖克數放在主標。",
+          "山藥沒有單獨公克數。同價帶若標出山藥克數與膳食纖維來源，才有辦法跟核桃款的1.7公克纖維比較。",
+          "180元12包已經是便利價格。差異可以放在少一點過敏原，這一款同時有乳、大豆和小麥。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從日享傳媒2026-07-21的金車引進稿看到兩款一起登台，再用壹蘋8月14日的安芝儇稿對到同一個月份之後仍在賣、售價仍是180元。8月14日寫陸續上架，沒有另給一個更早或更晚的首日。成分與180元改讀全聯全電商。韓國品牌本身已賣多年，這次收的是2026年7月21日的台灣代理上市。同品牌核桃杏仁薏仁飲已在2026-12-12日報，這一款配方不同。",
+        "scoutDate": "2026-12-16"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全聯頁標非素食。成分有乾酪素鈉、大豆粉、小麥與全麥。正式的過敏原框這次沒有另讀到，乳、大豆、麩質過敏應看包裝。",
+        "fullIngredientList": "全聯全電商頁：奶精粉(玉米糖漿、葵花油、乾酪素鈉、磷酸氫二鉀、多磷酸鉀、脂肪酸甘油酯、二氧化矽、乳酸硬脂酸鈉)、綜合穀粉(米、黑芝麻、糯米、全麥、黑米、發芽糙米、燕麥、薏仁)、大豆粉、糖、糊精、綜合穀物粉[糙米、大麥、全麥、地瓜玉米粉(地瓜、玉米)、黑豆、紅豆、小米、高粱、薏仁、燕麥、大豆、馬鈴薯、小麥、黍]、糙米粉、葡萄糖、山藥糙米粉(糙米、山藥)、高粱粉、鹽、二氧化矽。營養標示每一份量20公克、本包裝12份：熱量84.3大卡、蛋白質1.9公克、脂肪1.7公克、飽和脂肪0.3公克、反式脂肪0公克、碳水化合物15.3公克、糖3.8公克、膳食纖維1.0公克、鈉90.1毫克。山藥、各穀物各自的公克數沒有分開寫。頁面標每100毫升的營養數字，沖泡水量沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。成分列有山藥糙米粉（糙米、山藥），公克數沒有分開。",
+            "brandedIngredient": "",
+            "name": "山藥糙米粉"
+          },
+          {
+            "amountPerServing": "待確認。每份膳食纖維1.0公克。",
+            "brandedIngredient": "",
+            "name": "綜合穀粉與綜合穀物粉"
+          },
+          {
+            "amountPerServing": "每份糖3.8公克。成分裡另有葡萄糖，兩者沒有再拆開。",
+            "brandedIngredient": "",
+            "name": "糖"
+          }
+        ],
+        "suggestedUsage": "全聯頁寫沖泡後飲用。冷熱與牛奶的沖法出現在壹蘋，水量沒有寫。營養標示一份是20公克、一包。"
+      },
+      "id": "damtuh-mixed-grain-yam",
+      "images": [
+        {
+          "caption": "全聯全電商商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/T00483712/96172995a6e24384986e319405221da7.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07-21",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://sunrisesharing.tw/buy-discount/article/3101",
+          "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "20公克×12入",
+            "platform": "全聯全電商",
+            "price": 180,
+            "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "與核桃杏仁薏仁飲同頁可選，綜合什穀山藥飲20公克×12入",
+            "platform": "PChome 24h",
+            "price": 180,
+            "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "日享傳媒2026年7月21日把這款和核桃杏仁薏仁飲寫成同一波登台，壹蘋8月14日仍寫兩款都在量販，12月全聯還是180元。同品牌核桃款15包180元、每份12元，這一款12包180元、每份15元，都在銅板價。差異是山藥與什穀，每包20公克、膳食纖維1.0公克。機會是進口穀物飲的低價帶，風險是奶精與糖排在成分前面，而且核桃款已經先占了同一個代言。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "壹蘋配圖是安芝儇與兩款丹特，文案寫業者提供。",
+            "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "安芝儇",
+            "platform": "代言，見壹蘋",
+            "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+          }
+        ],
+        "keyMessaging": "韓國什穀山藥飲由金車代理，不用再找代購。",
+        "promotions": [
+          "壹蘋寫上市期間有新品優惠，金額以各通路公告為準。",
+          "2026-12-16全聯全電商與PChome看到的標價都是180元。"
+        ]
+      },
+      "names": {
+        "brand": "丹特 DAMTUH",
+        "formFactor": "powder",
+        "productEn": "無英文品名。全聯頁標題是 DAMTUH 綜合什穀山藥飲，沒有另列完整英文品名。",
+        "productZh": "綜合什穀山藥飲",
+        "variant": "20公克×12入"
+      },
+      "packaging": {
+        "flavours": [
+          "綜合什穀山藥。同品牌另有核桃杏仁薏仁飲，不是這一盒。"
+        ],
+        "formFactor": "沖泡粉，獨立包",
+        "packSize": "20公克×12入",
+        "packagingNotes": "盒裝獨立包。壹蘋寫冷熱與牛奶都能沖，全聯頁只寫沖泡後飲用，水量沒有寫。產地韓國。保存期限24個月。",
+        "servings": "12份，全聯營養標示寫本包裝12份",
+        "userExperience": "待確認。新聞稿寫溫潤滑順、有飽足感，那是品牌說法。這次沒有讀到買家描述。",
+        "variants": [
+          "單盒12入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://sunrisesharing.tw/buy-discount/article/3101",
+          "summary": "待確認。7月到8月有日享傳媒、壹蘋與同波金車稿，沒有看到貼文則數或hashtag數。"
+        },
+        "observedDate": "2026-12-16",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全聯全電商",
+          "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "韓國原裝，金車代理",
+          "山藥搭配多種穀物，每包含膳食纖維1.0公克",
+          "冷熱與牛奶都能沖",
+          "12入180元"
+        ],
+        "marketingAngle": "把韓國日常的什穀山藥粉，做成不用代購的一杯。",
+        "targetAudience": "想用一杯韓國穀物飲當早餐或下午茶、又想喝到山藥口感的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "20公克×12入",
+        "price": 180,
+        "priceNote": "2026-12-16全聯全電商標價與特價都是180元。日享傳媒與壹蘋都寫建議售價180元。全聯營養標示寫每一份量20公克、本包裝12份，180/12=15。壹蘋另寫上市期間有新品優惠，金額以通路公告為準；這次全聯看到的就是180元。",
+        "pricePerServing": 15,
+        "servings": 12
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-16",
+        "platforms": [
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "這次沒有讀到星等與則數。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "launch_news",
+          "publisher": "日享傳媒",
+          "title": "韓國丹特穀物沖泡飲登台",
+          "url": "https://sunrisesharing.tw/buy-discount/article/3101",
+          "whatItContributes": "2026-07-21寫綜合什穀山藥飲12入、建議售價180元，與核桃款同一波由金車引進。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "influencer",
+          "publisher": "壹蘋新聞網",
+          "title": "安芝儇代言丹特兩款",
+          "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9",
+          "whatItContributes": "2026-08-14交叉寫同一波登台，山藥款含膳食纖維，建議售價180元，並記下代言人。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "DAMTUH綜合什穀山藥飲",
+          "url": "https://pxbox.es.pxmart.com.tw/product/826400",
+          "whatItContributes": "完整成分、營養標示、180元、國內負責廠商金車股份有限公司、非素食、產地韓國。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "ecommerce",
+          "publisher": "PChome 24h",
+          "title": "金車丹特兩款同頁",
+          "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV",
+          "whatItContributes": "山藥款與核桃款同頁，標價180元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-16",
+            "platform": "google",
+            "signal": "日享傳媒2026-07-21寫綜合什穀山藥飲每盒12入、建議售價180元，與核桃杏仁薏仁飲同一波登台。",
+            "url": "https://sunrisesharing.tw/buy-discount/article/3101"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "influencer",
+            "signal": "壹蘋2026-08-14寫安芝儇代言兩款，綜合什穀山藥飲以山藥搭配多種穀物，建議售價180元，全聯、大全聯、萬家福、愛買與金車線上購陸續上架。",
+            "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "other",
+            "signal": "全聯全電商標價180元、特價180元，20公克×12入。這次沒有讀到星等、評價則數或已售數。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+          }
+        ],
+        "whyTrending": "金車2026年7月把韓國丹特第二款穀物飲一起送進量販，安芝儇同時代言；12月全聯這款仍標180元。"
+      },
+      "vendor": {
+        "brandOwner": "丹特 DAMTUH（韓國品牌。日享傳媒與壹蘋都沒有寫韓國公司的法律名稱）",
+        "manufacturer": "未知。全聯頁只寫國內負責廠商，沒有寫韓國製造廠名稱。",
+        "taiwanImporterOrDistributor": "金車股份有限公司。全聯商品頁的國內負責廠商欄這樣寫，地址台北市中正區羅斯福路3段230號。日享傳媒2026-07-21寫由金車公司引進。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "這次看到的句子是風味與方便，沒有寫治療或預防疾病。若把它說成補充元氣、保健，會超出全聯頁的食品標示。糖是成分第一位，也不適合寫成低糖。",
         "claimedBenefits": [
           "經濟日報引金車的說法：濃郁堅果香、滑順口感，可當早餐、午後或工作空檔。",
@@ -16039,6 +17737,287 @@
     },
     {
       "claims": {
+        "certifications": [
+          "新聞與官網寫通過A.A.無添加驗證，並寫SGS檢驗合格。這次沒有看到證書編號。"
+        ],
+        "claimRiskNote": "暖宮、暖循環、促進微循環、調整體質、養顏都超過一般食品能講的範圍。這次沒有看到健康食品標章。",
+        "claimedBenefits": [
+          "官網問答說熬紅棗幫助告別身體冰冷、啟動暖循環、養出好氣色。",
+          "官網問答說生理期可以喝，並幫助促進微循環。",
+          "新聞說通過A.A.無添加驗證，無糖、無香料、無防腐劑。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "老協珍",
+            "formFactor": "冷凍濃縮飲",
+            "isThisProduct": true,
+            "keyIngredients": "水、紅棗、枸杞。每包說濃縮21顆去籽紅棗，公克數待確認。60毫升。",
+            "name": "熬紅棗",
+            "price": "官網 TWD 1180／18入",
+            "pricePerServing": "TWD 65.56",
+            "url": "https://lxz.com.tw/product/ORD001"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "水、荷葉薏仁萃取液（荷葉、甘草、山楂、薏苡仁、麥芽）、維生素C、小蘇打、羅漢果萃取物。每瓶約5.6大卡。萃取毫克待確認。",
+            "name": "漢方水荷葉薏仁",
+            "price": "2026-12-16好市多 TWD 789／24瓶，缺貨",
+            "pricePerServing": "TWD 32.88",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "飲料",
+            "isThisProduct": false,
+            "keyIngredients": "2026年6月稿寫養蔘精華較舊品增加，蜂蜜與蘋果汁。人蔘毫克待確認。450毫升。",
+            "name": "元氣養蔘蜂蜜飲",
+            "price": "建議售價 TWD 39／瓶",
+            "pricePerServing": "TWD 39",
+            "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "21顆沒有公克數。若要跟紅棗水比，應把每包紅棗固形量與多酚分析值印在袋上。",
+          "官網1180元、好市多979元、新聞899元起，三個價格同時存在。代表價應固定一種規格，避免禮盒報價對不上。",
+          "成分只有三項，這是差異。文案若拿掉暖宮與微循環，剩無糖與加熱時間，比較不會碰到廣告界線。",
+          "冷凍與5到7分鐘加熱是使用門檻。常溫小包會比較接近每日一包的便利，但要先確認濃縮液在常溫的安定性。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從今購百科轉載的好市多社團活動看到4月20日已經在徵熬紅棗目擊照，再用女人我最大4月29日的即日起稿對到同一個月份，沒有更晚的另一個首日。4月29日的899元起低於12月官網1180元與好市多979元，代表價用官網。成分用好市多頁的水、紅棗、枸杞。袋裝人蔘精的蜂蜜與無糖是新口味，這次不收。鮮鱸精與葡萄糖胺在同一則母親節稿裡被當成既有品項來送禮，沒有單獨的上市日，不收。",
+        "scoutDate": "2026-12-16"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "好市多寫本產品無過敏原，但與多種過敏原產品同一工廠生產。無添加糖、香料、防腐劑是新聞與好市多的說法。孕期問答說可喝，特殊體質仍寫要問醫師。",
+        "fullIngredientList": "好市多頁成分：水、紅棗、枸杞。內容量60毫升×18入。使用方式是不拆袋隔水加熱約5到7分鐘。保存冷凍-18℃以下。產地台灣。過敏原資訊寫本產品無過敏原，與含大豆、麩質穀物、螺貝類、堅果、牛奶、魚類、芹菜、軟體動物、芝麻、蛋、甲殼類、花生的產品於同一工廠生產。21顆去籽紅棗是新聞與官網的濃縮說法，沒有寫成每包紅棗公克或多酚毫克。婦女雜誌7月2日寫總多酚約等於3顆蘋果，那是編輯文，不是包裝上的分析值。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "官網與新聞寫每包濃縮21顆去籽紅棗。公克數與多酚毫克待確認。",
+            "brandedIngredient": "",
+            "name": "紅棗"
+          },
+          {
+            "amountPerServing": "待確認。成分有列出，沒有公克數。",
+            "brandedIngredient": "",
+            "name": "枸杞"
+          }
+        ],
+        "suggestedUsage": "好市多頁寫隔水加熱5到7分鐘後飲用。官網問答寫可以每日一包。糖尿病、腎臟病或特殊體質建議先問醫師。"
+      },
+      "id": "laoxiezhen-red-date-essence",
+      "images": [
+        {
+          "caption": "老協珍官網商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://d3san4pg9xqi43.cloudfront.net/images/b0ed8748-d859-4aea-a139-318346020957.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-04-20",
+        "launchDateBasis": "social_post",
+        "launchDateSources": [
+          "https://www.daybuy.tw/costco/247046/",
+          "https://woman.tvbs.com.tw/lifestyle/64313"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "冷凍18入，劃線1680元",
+            "platform": "老協珍官網",
+            "price": 1180,
+            "url": "https://lxz.com.tw/product/ORD001"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60毫升×18入",
+            "platform": "Costco好市多",
+            "price": 979,
+            "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "今購百科4月20日的好市多社團活動已把熬紅棗寫成新上市，女人我最大4月29日寫即日起在好市多與官網，兩則都在4月。官網12月是18入1180元、每包65.56元，好市多979元，4月稿寫899元起。成分只有水、紅棗、枸杞。台灣滴雞精與人蔘飲常常一盒上千元，這一包的每日成本落在中間。機會是成分短、冷凍便利的女性溫補，風險是暖宮、微循環、調整體質會碰到廣告界線，而且21顆沒有換成公克。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "婦女雜誌7月2日編輯文用喝的隱形暖暖包當說法，並重述21顆與水、紅棗、枸杞。",
+            "url": "https://www.womenshealthmag.com/tw/food-nutrition/diet/a71723139/lao-xie-zhen-traditional-essence-of-red-date/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "韓勾ㄟ金針菇",
+            "platform": "分享，見女人我最大",
+            "url": "https://woman.tvbs.com.tw/lifestyle/64313"
+          }
+        ],
+        "keyMessaging": "21顆去籽紅棗濃縮成一包，無糖，隔水加熱就能喝。",
+        "promotions": [
+          "4月29日稿寫冷凍18入899元起。",
+          "2026-12-16官網1180元、劃線1680元。好市多979元。",
+          "官網另有熬雞精加熬紅棗2999元，以及熬紅棗買4送1、4699元。"
+        ]
+      },
+      "names": {
+        "brand": "老協珍",
+        "formFactor": "drink",
+        "productEn": "無正式英文品名。好市多英文頁寫 Traditional Essence of Red Date，官網用中文品名。",
+        "productZh": "熬紅棗",
+        "variant": "60毫升×18入，冷凍"
+      },
+      "packaging": {
+        "flavours": [
+          "紅棗枸杞。沒有看到第二種口味。"
+        ],
+        "formFactor": "冷凍袋裝濃縮飲",
+        "packSize": "60毫升×18入",
+        "packagingNotes": "冷凍-18℃。不拆袋隔水加熱。新聞寫常溫飲用前要先加熱。有效日期好市多寫至少距效期90日以上。",
+        "servings": "18份。問答寫每日一包。",
+        "userExperience": "待確認。新聞說自然甘甜。這次沒有讀到買家對甜度或加熱時間的描述。",
+        "variants": [
+          "官網冷凍18入",
+          "好市多冷凍18入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.daybuy.tw/costco/247046/",
+          "summary": "4月20日社團活動徵目擊照，沒有讀到回文則數。4月29日與5月2日各有一則上市稿，7月2日婦女雜誌有編輯文。"
+        },
+        "observedDate": "2026-12-16",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "Costco好市多",
+          "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "成分只有水、紅棗、枸杞",
+          "每包說濃縮21顆去籽紅棗",
+          "無糖、無香料、無防腐劑",
+          "冷凍18入，隔水加熱即可"
+        ],
+        "marketingAngle": "用一包只有紅棗和枸杞的濃縮液，取代自己煮紅棗水。",
+        "targetAudience": "想每日喝一包溫補、又在意無糖的女性與送長輩的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60毫升×18入",
+        "price": 1180,
+        "priceNote": "代表標價用2026-12-16官網18入1180元、劃線1680元。1180/18=65.555，記65.56。好市多頁979元，頁面另寫每包54.39元並註含運。女人我最大4月29日寫899元起，蕃新聞5月2日也寫899元起。三個數字都留下，代表價用官網現價。",
+        "pricePerServing": 65.56,
+        "servings": 18
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。新聞與編輯文說自然甘甜。"
+        ],
+        "observedDate": "2026-12-16",
+        "platforms": [
+          {
+            "platform": "Costco好市多",
+            "rating": "待確認",
+            "ratingCount": "這次沒有讀到星等與則數。",
+            "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+          },
+          {
+            "platform": "老協珍官網",
+            "rating": "待確認",
+            "ratingCount": "問答不是計分評價。",
+            "url": "https://lxz.com.tw/product/ORD001"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "social",
+          "publisher": "今購百科",
+          "title": "好市多社團熬紅棗新上市活動",
+          "url": "https://www.daybuy.tw/costco/247046/",
+          "whatItContributes": "活動自2026-04-20起徵好市多目擊照，標題寫熬紅棗新上市，並寫21顆、無糖。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "launch_news",
+          "publisher": "女人我最大",
+          "title": "熬紅棗即日起販售",
+          "url": "https://woman.tvbs.com.tw/lifestyle/64313",
+          "whatItContributes": "2026-04-29寫即日起於好市多、官網與門市，18入899元起，並點名韓勾ㄟ金針菇。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "ecommerce",
+          "publisher": "Costco",
+          "title": "好市多冷凍熬紅棗",
+          "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097",
+          "whatItContributes": "成分水、紅棗、枸杞，60毫升×18入，979元，加熱方式，製造/進口商老協珍。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "brand_site",
+          "publisher": "老協珍",
+          "title": "熬紅棗18入",
+          "url": "https://lxz.com.tw/product/ORD001",
+          "whatItContributes": "官網現價1180元、劃線1680元，以及每日一包與警語問答。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-16",
+            "platform": "other",
+            "signal": "今購百科轉好市多社團文，活動4月20日到5月3日，要人拍分店目擊照並寫有看到熬紅棗。標題寫新上市。",
+            "url": "https://www.daybuy.tw/costco/247046/"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "google",
+            "signal": "女人我最大2026-04-29寫即日起於好市多、官網與門市，冷凍18入899元起，並點名韓勾ㄟ金針菇。",
+            "url": "https://woman.tvbs.com.tw/lifestyle/64313"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "other",
+            "signal": "好市多頁標價979元、60毫升×18入。成分是水、紅棗、枸杞。這次沒有讀到星等與則數。",
+            "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+          }
+        ],
+        "whyTrending": "老協珍2026年4月把熬紅棗送進好市多，社團4月20日已在徵目擊照，4月29日新聞寫即日起開賣，官網12月18入1180元。"
+      },
+      "vendor": {
+        "brandOwner": "老協珍股份有限公司",
+        "manufacturer": "未知。好市多頁把製造/進口商寫成老協珍股份有限公司，沒有另寫工廠名稱。",
+        "taiwanImporterOrDistributor": "老協珍股份有限公司。好市多食品業登錄字號 A-129035400-00000-1。國產，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [],
         "claimRiskNote": "氣色、水光、不用濾鏡都出現在試用文。若廣告把個人心得寫成保證變美或治療暗沉，有美容功效宣稱風險。NutraIngredients是素材獎，不是這罐成品的認證。",
         "claimedBenefits": [
@@ -17208,6 +19187,280 @@
         "brandOwner": "佳格食品股份有限公司",
         "manufacturer": "未知",
         "taiwanImporterOrDistributor": "佳格食品股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "光采亮妍、美顏、肌膚水潤都容易寫成保養療效。這次沒有看到健康食品標章。熱量數字全聯頁沒有附。",
+        "claimedBenefits": [
+          "上市稿說胜肽級膠原蛋白、蠶絲蛋白與玻尿酸鈉，用來維持水潤氣色。",
+          "全聯頁說莓果酸甜風味，美顏三要素幫助光采亮妍。",
+          "上市稿說無添加蔗糖、低卡、少負擔。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "桂格",
+            "formFactor": "飲料",
+            "isThisProduct": true,
+            "keyIngredients": "魚來源膠原蛋白、蠶絲蛋白、透明質酸鈉、綠茶兒茶素。毫克待確認。450毫升。",
+            "name": "美顏膠原莓果飲",
+            "price": "建議售價 TWD 39／瓶",
+            "pricePerServing": "TWD 39",
+            "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "飲料",
+            "isThisProduct": false,
+            "keyIngredients": "Fibersol-2 每瓶5400毫克。綠茶EGCG與苦瓜萃取毫克待確認。",
+            "name": "油切百香檸檬飲",
+            "price": "建議售價 TWD 39／瓶",
+            "pricePerServing": "TWD 39",
+            "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "每包魚膠原6000毫克。紅藜、燕窩酸、松樹皮與維生素C毫克待確認。",
+            "name": "娘家美日膠原青春飲",
+            "price": "TWD 850／10包（劃線價1190）",
+            "pricePerServing": "TWD 85",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "全聯成分已改成蠶絲蛋白與蔗糖素，家樂福文案仍寫玫瑰果。改版應把舊句子從通路頁拿掉，避免兩套配方同時在賣。",
+          "膠原、蠶絲、透明質酸都沒有毫克。39元的飲料若要跟娘家每包6000毫克比，應把每瓶毫克印在標籤。",
+          "單瓶39元、特價可以到24.5元，價格帶已經是手搖飲。差異可以放在無蔗糖與咖啡因上限，而不是再講光采亮妍。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從2026-06-25的ETtoday與民生頭條看到輕保養系列改版，美顏款寫進蠶絲蛋白。再用全聯成分表對到蔗糖素、蠶絲蛋白與綠茶萃取，沒有玫瑰果與蔗糖。中天2024-03-08的稿證明這一瓶原本就有，所以標成改版，原上市日2024-03-08。同系列油切百香檸檬飲已在2026-12-14日報，養蔘款是舊品增量，這次不收。家樂福說明仍寫玫瑰果，成分全文沒有附，不把家樂福文案當成新配方。",
+        "scoutDate": "2026-12-16"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含魚來源膠原蛋白。成分有大豆纖維。含咖啡因。蔗糖素為甜味劑。孕婦與魚過敏的正式警語這次沒有另讀到。",
+        "fullIngredientList": "全聯全電商：水、蘋果濃縮汁、葡萄濃縮汁、檸檬酸、大豆纖維、香料、膠原蛋白、綜合莓濃縮汁(藍莓、蔓越莓、紅葡萄、白葡萄、楊梅、桑椹)、維生素C(抗氧化劑)、蘋果酸、蔗糖素(甜味劑)、綠茶萃取物(含兒茶素EGCG)、蠶絲蛋白(蠶絲蛋白、樹薯糊精)、流行鏈球菌發酵物(含透明質酸鈉)。全聯另寫本產品含有膠原蛋白(魚來源)，咖啡因含量20毫克/100毫升以下。食品添加物：香料、檸檬酸、維生素C、蘋果酸、蔗糖素。膠原蛋白、蠶絲蛋白、透明質酸鈉與兒茶素的毫克沒有標。2024年3月的舊文案寫珍貴玫瑰果，家樂福2026年12月的商品說明仍留著玫瑰果句子，但家樂福頁沒有附上成分全文；全聯這次讀到的成分表沒有玫瑰果，也沒有蔗糖。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。上市稿寫胜肽級膠原蛋白，全聯成分有魚來源膠原蛋白，毫克沒有標。",
+            "brandedIngredient": "",
+            "name": "膠原蛋白"
+          },
+          {
+            "amountPerServing": "待確認。成分寫蠶絲蛋白（蠶絲蛋白、樹薯糊精）。",
+            "brandedIngredient": "",
+            "name": "蠶絲蛋白"
+          },
+          {
+            "amountPerServing": "待確認。來自流行鏈球菌發酵物。",
+            "brandedIngredient": "",
+            "name": "透明質酸鈉"
+          },
+          {
+            "amountPerServing": "待確認。成分寫含兒茶素EGCG。",
+            "brandedIngredient": "",
+            "name": "綠茶萃取物"
+          }
+        ],
+        "suggestedUsage": "全聯頁寫冰涼後飲用風味更佳，開瓶後請立即飲用，有沉澱要搖勻。每日幾瓶沒有寫。咖啡因20毫克/100毫升以下。"
+      },
+      "id": "quaker-collagen-berry",
+      "images": [],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-06-25",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ettoday.net/news/20260625/3180261.htm",
+          "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+        ],
+        "originalLaunch": "2024-03-08",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "450毫升×4入，標價124元、特價98元",
+            "platform": "全聯全電商",
+            "price": 98,
+            "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "450毫升×4瓶，促銷價98元、另一欄128元",
+            "platform": "家樂福線上購物",
+            "price": 98,
+            "url": "https://online.carrefour.com.tw/zh/%E6%A1%82%E6%A0%BC/1003402400104.html"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "中天2024年3月8日已把美顏膠原莓果飲和養蔘款一起推出，當時文案是玫瑰果。ETtoday與民生頭條都把2026年6月25日寫成輕保養系列全新改版即日起上市，全聯成分表改成蠶絲蛋白、蔗糖素與綠茶兒茶素。單瓶建議售價39元，全聯4入特價98元、一瓶24.5元。娘家美日膠原青春飲10包優惠850元、每包85元，這一瓶是飲料價。機會是便利店的日常一杯，風險是膠原與蠶絲的毫克沒有公開，家樂福文案還留著舊的玫瑰果句子。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "ETtoday企劃稿把美顏款放在提神、美顏、輕盈三支裡面，主視覺檔名含20260511。",
+            "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "無蔗糖的莓果機能飲，膠原、蠶絲與玻尿酸放在同一瓶。",
+        "promotions": [
+          "上市稿寫全聯單入特價29元、兩件49元，量販4入特價98元。",
+          "2026-12-16全聯4入標價124元、特價98元。家樂福4瓶促銷價98元。"
+        ]
+      },
+      "names": {
+        "brand": "桂格",
+        "formFactor": "drink",
+        "productEn": "無英文品名。全聯與上市稿都用中文品名。",
+        "productZh": "美顏膠原莓果飲",
+        "variant": "450毫升"
+      },
+      "packaging": {
+        "flavours": [
+          "莓果。同系列另有油切百香檸檬與養蔘蜂蜜，配方不同。"
+        ],
+        "formFactor": "寶特瓶飲料",
+        "packSize": "450毫升",
+        "packagingNotes": "常溫。保存期限全聯這次沒有讀到天數。家樂福頁寫270天，負責廠商寫宏全。開瓶後要喝完。",
+        "servings": "1瓶。4入組是4瓶。",
+        "userExperience": "待確認。上市稿說酸甜像莓果飲。這次沒有讀到改版後的買家描述。家樂福說明仍寫玫瑰果，和全聯成分表不一致。",
+        "variants": [
+          "單瓶",
+          "4入",
+          "家樂福與全聯都看得到4入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.ettoday.net/news/20260625/3180261.htm",
+          "summary": "待確認。6月25日有ETtoday與民生頭條兩則改版稿，沒有看到貼文則數。"
+        },
+        "observedDate": "2026-12-16",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全聯全電商",
+          "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "2026改版拿掉蔗糖，改蔗糖素",
+          "膠原蛋白、蠶絲蛋白、透明質酸鈉",
+          "綜合莓果與綠茶兒茶素",
+          "單瓶建議售價39元"
+        ],
+        "marketingAngle": "把美顏成分放進無蔗糖的莓果飲料，用便利店的價格每天喝一杯。",
+        "targetAudience": "想用一杯莓果飲代替含糖手搖、又在意氣色的上班族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "450毫升",
+        "price": 39,
+        "priceNote": "代表標價用2026-06-25兩則稿的單入建議售價39元。4入建議售價156元，也是一瓶39元。2026-12-16全聯4入標價124元、特價98元，特價一瓶24.5元。家樂福4瓶促銷價98元。一份用一瓶。膠原蛋白的毫克這次沒有讀到。",
+        "pricePerServing": 39,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。2024年波波黛莉試喝寫酸甜像莓果飲，那是舊配方，不拿來當這次改版的評價。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到2026改版後的買家原文。"
+        ],
+        "observedDate": "2026-12-16",
+        "platforms": [
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "這次沒有讀到星等與則數。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+          },
+          {
+            "platform": "家樂福線上購物",
+            "rating": "待確認",
+            "ratingCount": "這次沒有讀到星等與則數。",
+            "url": "https://online.carrefour.com.tw/zh/%E6%A1%82%E6%A0%BC/1003402400104.html"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "launch_news",
+          "publisher": "ETtoday",
+          "title": "桂格輕保養果味飲新登場",
+          "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+          "whatItContributes": "2026-06-25寫全新改版即日起上市，美顏款有膠原、蠶絲與玻尿酸，單入39元。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "launch_news",
+          "publisher": "民生頭條",
+          "title": "桂格輕保養果味飲民生頭條",
+          "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html",
+          "whatItContributes": "同日19:12交叉寫即日起上市、單入39元、4入量販特價98元。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯美顏膠原莓果飲4入",
+          "url": "https://pxbox.es.pxmart.com.tw/product/77322",
+          "whatItContributes": "改版後成分全文、魚來源膠原、咖啡因上限、標價124元與特價98元、佳格為負責廠商。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "launch_news",
+          "publisher": "中天電視",
+          "title": "桂格2024年首推美顏膠原莓果飲",
+          "url": "https://www.ctitv.com.tw/video-advertising/2024/03/14033",
+          "whatItContributes": "2024-03-08的原上市，當時文案是胜肽級膠原與玫瑰果，單瓶39元。用來標改版前的日期。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-16",
+            "platform": "google",
+            "signal": "ETtoday 2026-06-25寫輕保養果味飲全新改版即日起上市，美顏款結合胜肽級膠原蛋白、蠶絲蛋白與玻尿酸鈉。單入建議售價39元、4入156元。",
+            "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "pchome",
+            "signal": "民生頭條同日19:12也寫全新改版即日起上市、單入39元。量販4入特價98元。",
+            "url": "https://news.pchome.com.tw/living/lifetoutiao/20260625/index-78238593165244315009.html"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "other",
+            "signal": "全聯全電商4入標價124元、特價98元。成分有蠶絲蛋白、蔗糖素與綠茶萃取，沒有玫瑰果與蔗糖。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/77322"
+          }
+        ],
+        "whyTrending": "桂格2026年6月25日把美顏膠原莓果飲改成無蔗糖、加入蠶絲蛋白的輕保養改版，12月全聯4入特價98元。"
+      },
+      "vendor": {
+        "brandOwner": "佳格食品股份有限公司",
+        "manufacturer": "全聯頁把國內負責廠商寫成佳格食品股份有限公司，地址台北市內湖區瑞光路610號10樓。家樂福頁另寫宏全國際股份有限公司，地址台中市梧棲區經三路11號。兩頁沒有對成同一座工廠。",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司。全聯頁這樣寫。沒有另寫進口商。"
       }
     },
     {
@@ -19764,6 +22017,287 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "調節生理機能、補充必需脂肪酸若寫成降血脂或取代魚油療效，會超出目前看得到的食品說法。這次沒有看到健康食品標章，也沒有讀到ALA的毫克。",
+        "claimedBenefits": [
+          "品牌說這一款提供植物性Omega-3（ALA），補充必需脂肪酸。",
+          "品牌說有助調節生理機能。",
+          "品牌說富含蛋白質、鎂、維生素E，有助補充體力。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "萬歲牌",
+            "formFactor": "堅果隨手包",
+            "isThisProduct": true,
+            "keyIngredients": "核桃、杏仁、腰果、南瓜子。每包15公克。ALA與各堅果克數待確認。",
+            "name": "綜合堅果（Omega-3）",
+            "price": "TWD 199／12包",
+            "pricePerServing": "TWD 16.58",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+          },
+          {
+            "brand": "丹特 DAMTUH",
+            "formFactor": "沖泡粉",
+            "isThisProduct": false,
+            "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。核桃與杏仁克數待確認。",
+            "name": "核桃杏仁薏仁飲",
+            "price": "TWD 180／15包",
+            "pricePerServing": "TWD 12",
+            "url": "https://pxbox.es.pxmart.com.tw/product/830180"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "軟膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "2026-12-16官網成分是魚油與混合濃縮生育醇。標題寫93% Omega-3、EPA+DHA 800毫克，沒有寫是每粒或每日。",
+            "name": "初抗抗挪威頂級魚油",
+            "price": "2026-12-16官網 TWD 1080／60粒，劃線1100，標售完",
+            "pricePerServing": "待確認。每日2次、每次1到2粒。",
+            "url": "https://www.enkibio.com/products/omega3"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "上市稿沒有ALA毫克。若要跟魚油並排，應把每包ALA、以及核桃占多少公克印在袋面。",
+          "199元12包、每包約16.58元，已經低於多數魚油的每日成本。差異可以放在素食ALA，並標出沒有EPA、DHA。",
+          "四種堅果的比例沒有公開。同價帶若做成比例固定、可重現的配方表，才有辦法當保健規格而不是零食配比。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從萬歲牌品牌頁2026-05-12的上市說明開始，再用威傳媒同日與樂聯網隔日對到家樂福、199元與四種堅果，沒有跨月。規格與評價改讀Yahoo。Yahoo標題沒有把括號裡的Omega-3重打一次，商品特色寫植物性Omega-3，且沒有毛豆、黑豆，所以沒有把它算成高蛋白款。全聯6月5日的無調味高蛋白是另一款、235元，這次不收。IG、蝦皮內頁這次沒有打開。",
+        "scoutDate": "2026-12-16"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "成分含核桃、杏仁、腰果、南瓜子。正式過敏原標示這次沒有讀到全文。堅果過敏應看包裝。",
+        "fullIngredientList": "品牌頁與威傳媒、樂聯網都寫綜合堅果（Omega-3）選用核桃、杏仁、腰果、南瓜子，以原型食物製成，無額外營養添加劑，無人工色素與防腐劑。各堅果的公克數、ALA毫克、完整成分順序與營養標示這次沒有在品牌頁或Yahoo頁讀到，待確認。Yahoo頁只寫到15公克×12包與植物性Omega-3。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。品牌稿列在配方裡，每包15公克是四種堅果合計。",
+            "brandedIngredient": "",
+            "name": "核桃"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "杏仁"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "腰果"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "南瓜子"
+          },
+          {
+            "amountPerServing": "待確認。品牌說來自核桃等原型食物，沒有寫毫克。",
+            "brandedIngredient": "",
+            "name": "植物性Omega-3（ALA）"
+          }
+        ],
+        "suggestedUsage": "品牌頁寫隨手包，工作空檔或通勤可以吃。每日幾包沒有寫。Yahoo評價有人寫一包剛好。"
+      },
+      "id": "viva-omega3-mixed-nuts",
+      "images": [
+        {
+          "caption": "Yahoo購物中心商品圖。標題是機能堅果綜合堅果，頁面特色寫植物性Omega-3。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.yec.tw/zp/MerchandiseImages/A5CF755FD6-SP-22684864.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-12",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://viva.lianhwa.com.tw/cc-29",
+          "https://www.winnews.com.tw/267493/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "15公克×12包",
+            "platform": "Yahoo購物中心",
+            "price": 199,
+            "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "品牌頁寫每袋199元，袋內幾包以Yahoo的15公克×12包對照",
+            "platform": "家樂福",
+            "price": 199,
+            "url": "https://viva.lianhwa.com.tw/cc-29"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "品牌頁2026年5月12日與威傳媒同日都寫綜合堅果（Omega-3）即日起在家樂福，每袋199元，樂聯網隔日仍寫新品。Yahoo 12月的15公克×12包是199元、星等5.0、8則。台灣魚油膠囊多在數百元到上千元，這一袋把每日成本壓在約16.58元，前提是一包當一份。差異是用核桃等原型食物提供ALA，沒有寫EPA或DHA毫克。機會是零食價就能進日常補給，風險是ALA含量與各堅果比例都還沒有公開，沒辦法跟魚油的劑量並排。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌頁用營養師孫語霙說明植物性ALA與維生素E，並放兩款新包裝。",
+            "url": "https://viva.lianhwa.com.tw/cc-29"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "用原型堅果補植物性Omega-3，健康不必再靠意志力。",
+        "promotions": [
+          "上市稿只寫建議售價199元，沒有寫折扣。",
+          "Yahoo購物中心2026-12-14到12-23有滿599享9折，是平台活動。"
+        ]
+      },
+      "names": {
+        "brand": "萬歲牌",
+        "formFactor": "other",
+        "productEn": "無正式英文品名。品牌頁用中文品名，括號裡寫 Omega-3。",
+        "productZh": "綜合堅果（Omega-3）",
+        "variant": "15公克×12包"
+      },
+      "packaging": {
+        "flavours": [
+          "無調味綜合堅果。同系列另有高蛋白質款與6月5日全聯的無調味高蛋白款，不是這一袋。"
+        ],
+        "formFactor": "烘焙堅果，獨立隨手包",
+        "packSize": "15公克×12包",
+        "packagingNotes": "品牌頁寫低溫烘焙、隨手包。全聯那款無調味高蛋白是6月5日另上市、每盒235元，不要跟這一袋混。",
+        "servings": "12包。Yahoo頁這樣標。一包是否等於營養標示的一份，待確認。",
+        "userExperience": "Yahoo短評寫小包裝方便、一包剛好、好吃。沒有讀到油耗味或太鹹的抱怨。",
+        "variants": [
+          "家樂福每袋199元",
+          "Yahoo 15公克×12包199元"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+          "summary": "Yahoo購物中心8則評價。品牌稿與樂聯網、威傳媒各一則上市文，沒有看到hashtag則數。"
+        },
+        "observedDate": "2026-12-16",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "核桃、杏仁、腰果、南瓜子",
+          "植物性ALA，無額外營養添加劑",
+          "15公克隨手包",
+          "每袋199元"
+        ],
+        "marketingAngle": "用一把原型堅果補植物性Omega-3，不用另開一罐膠囊。",
+        "targetAudience": "30到45歲、想補植物性Omega-3又不想吞魚油膠囊的人。品牌頁這樣鎖定。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "15公克×12包",
+        "price": 199,
+        "priceNote": "品牌頁與威傳媒2026-05-12都寫建議售價每袋199元，沒有寫公克數。Yahoo購物中心同一價位的「機能堅果綜合堅果」是15公克×12包，商品特色寫植物性Omega-3，沒有寫毛豆或黑豆，所以對到這一款；高蛋白款的商品頁這次沒有並排打開。12包、一包一份，199/12=16.583，記16.58。Yahoo另有12/14到12/23滿599享9折，那是平台活動，不是這一袋的單價。",
+        "pricePerServing": 16.58,
+        "servings": 12
+      },
+      "reviews": {
+        "commonComplaints": [
+          "這次讀到的8則短評沒有寫到缺點。不能因此說沒有抱怨。"
+        ],
+        "commonPraise": [
+          "小包裝、方便、一包剛好。",
+          "好吃、營養。"
+        ],
+        "observedDate": "2026-12-16",
+        "platforms": [
+          {
+            "platform": "Yahoo購物中心",
+            "rating": "5.0",
+            "ratingCount": "8",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "brand_pr",
+          "publisher": "萬歲牌",
+          "title": "萬歲牌機能堅果",
+          "url": "https://viva.lianhwa.com.tw/cc-29",
+          "whatItContributes": "頁面日期2026-05-12，寫即日起家樂福、每袋199元，Omega-3款是核桃、杏仁、腰果、南瓜子。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "launch_news",
+          "publisher": "威傳媒",
+          "title": "萬歲牌推出全新機能綜合堅果",
+          "url": "https://www.winnews.com.tw/267493/",
+          "whatItContributes": "2026-05-12 19:40交叉寫即日起、每袋199元，並重述核桃杏仁腰果南瓜子。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "launch_news",
+          "publisher": "樂聯網",
+          "title": "萬歲牌推機能綜合堅果",
+          "url": "https://news.pchome.com.tw/expense/leho/20260513/index-77867735433460356013.html",
+          "whatItContributes": "2026-05-13仍把這款寫成新品，並寫植物性ALA。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "ecommerce",
+          "publisher": "Yahoo購物中心",
+          "title": "機能堅果綜合堅果15公克×12包",
+          "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html",
+          "whatItContributes": "199元、15公克×12包、植物性Omega-3、星等5.0與8則短評。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-16",
+            "platform": "google",
+            "signal": "品牌頁日期2026-05-12，寫綜合堅果（Omega-3）即日起於家樂福門市及線上通路，建議售價每袋199元。成分是核桃、杏仁、腰果、南瓜子。",
+            "url": "https://viva.lianhwa.com.tw/cc-29"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "pchome",
+            "signal": "樂聯網2026-05-13 21:02仍寫這三款是新品，Omega-3款選用核桃、杏仁、腰果與南瓜子，提供植物性ALA。",
+            "url": "https://news.pchome.com.tw/expense/leho/20260513/index-77867735433460356013.html"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "other",
+            "signal": "Yahoo購物中心標價199元、15公克×12包，商品特色寫富含植物性Omega-3。星等5.0、8則評價。",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E8%90%AC%E6%AD%B2%E7%89%8C-%E6%A9%9F%E8%83%BD%E5%A0%85%E6%9E%9C%E7%B6%9C%E5%90%88%E5%A0%85%E6%9E%9C-15gx12%E5%8C%85-12102797.html"
+          }
+        ],
+        "whyTrending": "萬歲牌2026年5月12日把核桃杏仁腰果南瓜子配成植物性Omega-3隨手包，家樂福建議售價每袋199元，Yahoo 12月仍是199元。"
+      },
+      "vendor": {
+        "brandOwner": "聯華食品工業股份有限公司（品牌頁版權與Yahoo商品頁的品牌都是萬歲牌，研發寫聯華食品）",
+        "manufacturer": "未知。品牌頁寫聯華食品研發團隊，沒有寫工廠地址。",
+        "taiwanImporterOrDistributor": "聯華食品工業股份有限公司。國產堅果，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "「維持身體關鍵行動靈活」若被說成治療關節炎、修復軟骨或取代藥物，就超出食品可以說的範圍。葡萄糖胺只有每份10毫克，也不適合寫成高劑量葡萄糖胺。",
         "claimedBenefits": [
           "PChome 頁寫日本製造原裝進口、BCAA綜效配方、迷你錠狀。",
@@ -20085,6 +22619,303 @@
         "brandOwner": "Zeria Pharmaceutical Co., Ltd.（三友頁寫的日本廠商名稱）",
         "manufacturer": "Zeria Pharmaceutical Co., Ltd.。三友頁的製造廠商地址寫東京中央區日本橋小舟町。PChome 四盒頁另寫原產地日本埼玉縣，兩處這次沒有對成同一座工廠。",
         "taiwanImporterOrDistributor": "科懋生物科技股份有限公司（三友頁寫進口廠商，大樹頁寫國內負責廠商，地址都是台北市南港區忠孝東路七段508號5樓）。食品業者登錄字號 A-123024594-00000-7 印在商品頁上。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "官網寫通過SGS多項檢驗，雌激素、人工色素、防腐劑未檢出。這次沒有看到報告編號。"
+        ],
+        "claimRiskNote": "急救面膜、修復、私密防護、私密呵護都像療效或保養療程。頁面寫魚膠原與一般食品定位，這次沒有看到健康食品標章。孕期可以喝的句子也應改成先問醫師。",
+        "claimedBenefits": [
+          "官網問答把這一包說成用喝的急救面膜，並寫吸收、修復。",
+          "上市稿說7200毫克膠原與300Da，用來提升吸收。",
+          "上市稿說5200毫克蔓越莓與1000毫克D-甘露糖，用來照顧女性私密。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "ZLO",
+            "formFactor": "飲品",
+            "isThisProduct": true,
+            "keyIngredients": "每包魚膠原7200毫克、蔓越莓汁5200毫克、D-甘露糖1000毫克、玄米萃取物12毫克。",
+            "name": "蔓越莓膠原蛋白飲",
+            "price": "TWD 1280／8包",
+            "pricePerServing": "TWD 160",
+            "url": "https://lxz.com.tw/product/OBC001"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "每包魚膠原6000毫克。紅藜、燕窩酸、松樹皮與維生素C毫克待確認。",
+            "name": "娘家美日膠原青春飲",
+            "price": "TWD 850／10包（劃線價1190）",
+            "pricePerServing": "TWD 85",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "購健康頁寫每日膠原12000毫克、神經醯胺6毫克、燕窩萃取70毫克、白皮杉醇10毫克。每日2包。",
+            "name": "水潤極光EX12000膠原飲",
+            "price": "TWD 1380／10袋",
+            "pricePerServing": "TWD 276（每日2包）",
+            "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "每包160元高於娘家的85元。若要留下這個價，應把300Da與7200毫克的檢驗方法放在同頁，而不是只寫專利。",
+          "D-甘露糖1000毫克與蔓越莓5200毫克已經是這包的差異。主標可以改講這兩個數字，少用私密防護。",
+          "糖每包5.4公克。無糖或標出添加糖與果汁糖的拆分，會比較好跟無糖膠原粉比。",
+          "Ozone代言的是同波茶凍飲。這一款若要分開推，應有自己的代言素材，避免兩支配方在同一波新聞裡被看成同一瓶。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從女人我最大2026-07-06的唐綺陽直播稿看到ZLO首波，再用柯夢波丹7月14日的編輯文對到同一組毫克，沒有另一個上市日。茶凍飲的開賣日寫7月13日中午，這一款在7月6日的稿已經附上官網，沒有寫成7月13日才開賣。成分全文在10盒組頁，價格用8入單盒1280元。Ozone代言的是茶凍飲，不記在這一款。同波茶凍飲商品頁沒有讀到完整成分順序，這次不另立一筆。",
+        "scoutDate": "2026-12-16"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "膠原蛋白為魚類萃取，魚過敏要留意。問答寫素食者不建議。孕期與哺乳建議先問醫師。頁面寫通過SGS，雌激素、人工色素、防腐劑未檢出；這一讀沒有看到報告編號。",
+        "fullIngredientList": "官網10盒組頁：水、甜菜根、膠原蛋白粉、無花果、蔓越莓汁、果寡糖、D-甘露糖、維生素C、玄米萃取物(含10%神經醯胺)(玉米糊精.米抽出物)、花果抽出物[花果抽出物(洛神花.接骨木莓.玫瑰果.檸檬皮).香料.麥芽糊精]。每份65毫升、本包裝8份：熱量69大卡、蛋白質8.2公克、脂肪0公克、飽和脂肪0公克、反式脂肪0公克、碳水化合物9.4公克、糖5.4公克、膳食纖維(果寡糖)0.7公克、鈉23.9毫克。其他成分每份：膠原蛋白7200毫克、蔓越莓汁5200毫克、D-甘露糖1000毫克、玄米萃取物(含10%神經醯胺)12毫克。膠原蛋白標成魚類萃取。容量頁寫每包65毫升、共8包。原產地台灣。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "7200毫克。頁面寫300Da、日韓專利。專利號待確認。",
+            "brandedIngredient": "PO·OG",
+            "name": "魚膠原蛋白胜肽"
+          },
+          {
+            "amountPerServing": "5200毫克。柯夢波丹寫天然蔓越莓萃取（含原花青素），原花青素毫克待確認。",
+            "brandedIngredient": "",
+            "name": "蔓越莓汁"
+          },
+          {
+            "amountPerServing": "1000毫克",
+            "brandedIngredient": "",
+            "name": "D-甘露糖"
+          },
+          {
+            "amountPerServing": "12毫克，標示含10%神經醯胺。",
+            "brandedIngredient": "",
+            "name": "玄米萃取物"
+          },
+          {
+            "amountPerServing": "問答寫700毫克。營養標示的膳食纖維(果寡糖)是0.7公克。",
+            "brandedIngredient": "",
+            "name": "果寡糖"
+          }
+        ],
+        "suggestedUsage": "10盒組頁寫每日一包（65毫升）。問答另寫早起空腹或睡前，並寫一天一包即可，加強時仍是每日連續服用、沒有寫第二包。"
+      },
+      "id": "zlo-cranberry-collagen",
+      "images": [
+        {
+          "caption": "老協珍官網商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://d3san4pg9xqi43.cloudfront.net/images/cf048dac-cf69-487a-a0f7-ba7c35c61d20.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07-06",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://woman.tvbs.com.tw/lifestyle/65673",
+          "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "8入",
+            "platform": "老協珍官網",
+            "price": 1280,
+            "url": "https://lxz.com.tw/product/OBC001"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "8入×10盒",
+            "platform": "老協珍官網10盒組",
+            "price": 6399,
+            "url": "https://lxz.com.tw/product/CCB2564"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "女人我最大2026年7月6日把這款寫進ZLO首波，柯夢波丹7月14日用同一組毫克做編輯試喝，官網12月仍是8入1280元。每包160元。娘家美日膠原青春飲10包優惠850元、每包85元、膠原6000毫克，葡萄王水潤極光以每日2包計是276元。這一包單價更高，膠原毫克也寫得更高，並加上5200毫克蔓越莓汁與1000毫克D-甘露糖。機會是美顏與私密綁在同一包的高單價，風險是急救面膜、修復、私密防護都超過食品能講的範圍。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "柯夢波丹編輯文用喝的急救面膜當標題，並重述7200毫克與300Da。",
+            "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "唐綺陽",
+            "platform": "直播，見女人我最大",
+            "url": "https://woman.tvbs.com.tw/lifestyle/65673"
+          }
+        ],
+        "keyMessaging": "7200毫克膠原加蔓越莓與甘露糖，一旋即飲。",
+        "promotions": [
+          "單盒1280元，劃線1380元。",
+          "4盒組2999元。10盒組6399元，頁面另寫滿5888現折600。"
+        ]
+      },
+      "names": {
+        "brand": "ZLO",
+        "formFactor": "drink",
+        "productEn": "無正式英文品名。品牌英文是 ZLO，商品頁用中文品名。",
+        "productZh": "蔓越莓膠原蛋白飲",
+        "variant": "65毫升×8入"
+      },
+      "packaging": {
+        "flavours": [
+          "蔓越莓。同品牌另有超能茶凍飲，配方不同，不是這一盒的口味。"
+        ],
+        "formFactor": "口栓旋蓋飲",
+        "packSize": "65毫升×8入",
+        "packagingNotes": "常溫。保存期限18個月。魚膠原。糖5.4公克來自頁面所寫的天然蔬果與果寡糖。",
+        "servings": "8份。頁面寫每日一包。",
+        "userExperience": "問答說像酸甜適中的蔓越莓果汁，魚膠原的特殊氣味被壓住。這是品牌問答，不是計分評價。",
+        "variants": [
+          "8入單盒",
+          "4盒組",
+          "10盒組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/",
+          "summary": "柯夢波丹寫Threads有人在推，沒有讀到則數。7月6日與7月14日各有一則編輯稿。"
+        },
+        "observedDate": "2026-12-16",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "老協珍官網",
+          "url": "https://lxz.com.tw/product/OBC001"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "7200毫克魚膠原、300Da",
+          "5200毫克蔓越莓汁與1000毫克D-甘露糖",
+          "12毫克玄米萃取，含神經醯胺",
+          "旋蓋即飲，8入1280元"
+        ],
+        "marketingAngle": "把高毫克膠原和蔓越莓、甘露糖放進同一包，當成每天一包的美顏飲。",
+        "targetAudience": "想用一包同時補膠原與蔓越莓、又在意私密保養的女性。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "65毫升×8入",
+        "price": 1280,
+        "priceNote": "官網單盒優惠價1280元、劃線1380元。10盒組頁寫每包65毫升、本包裝8份，建議每日一包。1280/8=160。4盒組2999元是組合價，不拿來當單盒標價。momo連結在上市稿是短網址，這次沒有打開成交價。",
+        "pricePerServing": 160,
+        "servings": 8
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家抱怨原文。"
+        ],
+        "commonPraise": [
+          "問答與編輯文都說喝起來像酸甜蔓越莓汁，魚膠原味不明顯。",
+          "旋蓋即飲、方便攜帶。"
+        ],
+        "observedDate": "2026-12-16",
+        "platforms": [
+          {
+            "platform": "老協珍官網",
+            "rating": "待確認",
+            "ratingCount": "商品頁這次沒有讀到星等與則數。",
+            "url": "https://lxz.com.tw/product/OBC001"
+          },
+          {
+            "platform": "柯夢波丹",
+            "rating": "待確認",
+            "ratingCount": "編輯試喝，不是計分平台。",
+            "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-16",
+          "channel": "launch_news",
+          "publisher": "女人我最大",
+          "title": "ZLO品牌首波",
+          "url": "https://woman.tvbs.com.tw/lifestyle/65673",
+          "whatItContributes": "2026-07-06寫新品牌首波包含這款，7200、5200、1000毫克，以及唐綺陽直播。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "influencer",
+          "publisher": "柯夢波丹",
+          "title": "柯夢波丹編輯試喝",
+          "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/",
+          "whatItContributes": "2026-07-14重述同一組毫克與300Da，確認7月已在賣。沒有另寫一個不同的上市日。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "brand_site",
+          "publisher": "老協珍",
+          "title": "ZLO蔓越莓膠原蛋白飲8入",
+          "url": "https://lxz.com.tw/product/OBC001",
+          "whatItContributes": "單盒1280元、魚膠原、每日情境與過敏原問答。"
+        },
+        {
+          "accessed": "2026-12-16",
+          "channel": "brand_site",
+          "publisher": "老協珍",
+          "title": "ZLO蔓越莓膠原蛋白飲10盒組成分",
+          "url": "https://lxz.com.tw/product/CCB2564",
+          "whatItContributes": "完整成分、營養標示、7200／5200／1000／12毫克、65毫升、每日一包。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-16",
+            "platform": "google",
+            "signal": "女人我最大2026-07-06 16:50寫ZLO首波包含蔓越莓膠原蛋白飲，每包7200毫克膠原、5200毫克蔓越莓、1000毫克D-甘露糖，並寫唐綺陽直播亮相。",
+            "url": "https://woman.tvbs.com.tw/lifestyle/65673"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "influencer",
+            "signal": "柯夢波丹2026-07-14編輯文重述7200毫克、300Da、5200毫克蔓越莓與1000毫克D-甘露糖，並說Threads有人在推。沒有讀到貼文則數。",
+            "url": "https://www.cosmopolitan.com/tw/beauty/skin/a71813992/lxz-2026-07/"
+          },
+          {
+            "observedDate": "2026-12-16",
+            "platform": "other",
+            "signal": "官網8入優惠價1280元、劃線1380元。這次沒有讀到星等、評價則數或已售數。",
+            "url": "https://lxz.com.tw/product/OBC001"
+          }
+        ],
+        "whyTrending": "老協珍2026年7月6日用新品牌ZLO推出這包7200毫克膠原飲，柯夢波丹7月14日做了編輯試喝，官網8入仍是1280元。"
+      },
+      "vendor": {
+        "brandOwner": "老協珍股份有限公司（ZLO 是老協珍2026年7月推出的品牌。官網客服與商品頁都掛在老協珍）",
+        "manufacturer": "未知。商品頁寫原產地台灣，沒有寫製造廠名稱。",
+        "taiwanImporterOrDistributor": "老協珍股份有限公司。國產飲品，沒有另寫進口商。魚膠原標成日韓專利原料。"
       }
     }
   ],

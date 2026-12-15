@@ -1,0 +1,267 @@
+{
+  "id": "damtuh-mixed-grain-yam",
+  "example": false,
+  "names": {
+    "productZh": "綜合什穀山藥飲",
+    "productEn": "無英文品名。全聯頁標題是 DAMTUH 綜合什穀山藥飲，沒有另列完整英文品名。",
+    "brand": "丹特 DAMTUH",
+    "formFactor": "powder",
+    "variant": "20公克×12入"
+  },
+  "vendor": {
+    "brandOwner": "丹特 DAMTUH（韓國品牌。日享傳媒與壹蘋都沒有寫韓國公司的法律名稱）",
+    "manufacturer": "未知。全聯頁只寫國內負責廠商，沒有寫韓國製造廠名稱。",
+    "taiwanImporterOrDistributor": "金車股份有限公司。全聯商品頁的國內負責廠商欄這樣寫，地址台北市中正區羅斯福路3段230號。日享傳媒2026-07-21寫由金車公司引進。"
+  },
+  "launch": {
+    "launchDate": "2026-07-21",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://sunrisesharing.tw/buy-discount/article/3101",
+      "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "金車2026年7月把韓國丹特第二款穀物飲一起送進量販，安芝儇同時代言；12月全聯這款仍標180元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://sunrisesharing.tw/buy-discount/article/3101",
+        "signal": "日享傳媒2026-07-21寫綜合什穀山藥飲每盒12入、建議售價180元，與核桃杏仁薏仁飲同一波登台。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9",
+        "signal": "壹蘋2026-08-14寫安芝儇代言兩款，綜合什穀山藥飲以山藥搭配多種穀物，建議售價180元，全聯、大全聯、萬家福、愛買與金車線上購陸續上架。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/826400",
+        "signal": "全聯全電商標價180元、特價180元，20公克×12入。這次沒有讀到星等、評價則數或已售數。",
+        "observedDate": "2026-12-16"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/826400",
+        "price": 180,
+        "currency": "TWD",
+        "packSize": "20公克×12入"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV",
+        "price": 180,
+        "currency": "TWD",
+        "packSize": "與核桃杏仁薏仁飲同頁可選，綜合什穀山藥飲20公克×12入"
+      }
+    ]
+  },
+  "price": {
+    "price": 180,
+    "currency": "TWD",
+    "packSize": "20公克×12入",
+    "servings": 12,
+    "pricePerServing": 15,
+    "priceNote": "2026-12-16全聯全電商標價與特價都是180元。日享傳媒與壹蘋都寫建議售價180元。全聯營養標示寫每一份量20公克、本包裝12份，180/12=15。壹蘋另寫上市期間有新品優惠，金額以通路公告為準；這次全聯看到的就是180元。"
+  },
+  "formula": {
+    "fullIngredientList": "全聯全電商頁：奶精粉(玉米糖漿、葵花油、乾酪素鈉、磷酸氫二鉀、多磷酸鉀、脂肪酸甘油酯、二氧化矽、乳酸硬脂酸鈉)、綜合穀粉(米、黑芝麻、糯米、全麥、黑米、發芽糙米、燕麥、薏仁)、大豆粉、糖、糊精、綜合穀物粉[糙米、大麥、全麥、地瓜玉米粉(地瓜、玉米)、黑豆、紅豆、小米、高粱、薏仁、燕麥、大豆、馬鈴薯、小麥、黍]、糙米粉、葡萄糖、山藥糙米粉(糙米、山藥)、高粱粉、鹽、二氧化矽。營養標示每一份量20公克、本包裝12份：熱量84.3大卡、蛋白質1.9公克、脂肪1.7公克、飽和脂肪0.3公克、反式脂肪0公克、碳水化合物15.3公克、糖3.8公克、膳食纖維1.0公克、鈉90.1毫克。山藥、各穀物各自的公克數沒有分開寫。頁面標每100毫升的營養數字，沖泡水量沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "山藥糙米粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分列有山藥糙米粉（糙米、山藥），公克數沒有分開。"
+      },
+      {
+        "name": "綜合穀粉與綜合穀物粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。每份膳食纖維1.0公克。"
+      },
+      {
+        "name": "糖",
+        "brandedIngredient": "",
+        "amountPerServing": "每份糖3.8公克。成分裡另有葡萄糖，兩者沒有再拆開。"
+      }
+    ],
+    "suggestedUsage": "全聯頁寫沖泡後飲用。冷熱與牛奶的沖法出現在壹蘋，水量沒有寫。營養標示一份是20公克、一包。",
+    "allergensOrWarnings": "全聯頁標非素食。成分有乾酪素鈉、大豆粉、小麥與全麥。正式的過敏原框這次沒有另讀到，乳、大豆、麩質過敏應看包裝。"
+  },
+  "positioning": {
+    "targetAudience": "想用一杯韓國穀物飲當早餐或下午茶、又想喝到山藥口感的人。",
+    "mainSellingPoints": [
+      "韓國原裝，金車代理",
+      "山藥搭配多種穀物，每包含膳食纖維1.0公克",
+      "冷熱與牛奶都能沖",
+      "12入180元"
+    ],
+    "marketingAngle": "把韓國日常的什穀山藥粉，做成不用代購的一杯。"
+  },
+  "marketInsight": {
+    "analysis": "日享傳媒2026年7月21日把這款和核桃杏仁薏仁飲寫成同一波登台，壹蘋8月14日仍寫兩款都在量販，12月全聯還是180元。同品牌核桃款15包180元、每份12元，這一款12包180元、每份15元，都在銅板價。差異是山藥與什穀，每包20公克、膳食纖維1.0公克。機會是進口穀物飲的低價帶，風險是奶精與糖排在成分前面，而且核桃款已經先占了同一個代言。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "日享傳媒寫這款含膳食纖維、喝起來更有飽足感。",
+      "壹蘋寫可依喜好用熱水、冷水或牛奶沖泡。",
+      "全聯頁寫口感綿密，適合當餐食或點心。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "飽足感若寫成減重或控制食慾，會超出這個穀物粉目前看得到的說法。這次沒有看到健康食品標章。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/826400",
+        "rating": "待確認",
+        "ratingCount": "這次沒有讀到星等與則數。"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到買家原文。"],
+    "commonComplaints": ["待確認。這次沒有讀到買家原文。"],
+    "observedDate": "2026-12-16"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯全電商",
+      "url": "https://pxbox.es.pxmart.com.tw/product/826400"
+    },
+    "discussionVolume": {
+      "summary": "待確認。7月到8月有日享傳媒、壹蘋與同波金車稿，沒有看到貼文則數或hashtag數。",
+      "source": "https://sunrisesharing.tw/buy-discount/article/3101"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-16"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "安芝儇",
+        "platform": "代言，見壹蘋",
+        "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+      }
+    ],
+    "promotions": [
+      "壹蘋寫上市期間有新品優惠，金額以各通路公告為準。",
+      "2026-12-16全聯全電商與PChome看到的標價都是180元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "壹蘋配圖是安芝儇與兩款丹特，文案寫業者提供。",
+        "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9"
+      }
+    ],
+    "keyMessaging": "韓國什穀山藥飲由金車代理，不用再找代購。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "綜合什穀山藥飲",
+        "brand": "丹特 DAMTUH",
+        "keyIngredients": "每份20公克：糖3.8公克、蛋白質1.9公克、膳食纖維1.0公克。山藥公克數待確認。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 180／12包",
+        "pricePerServing": "TWD 15",
+        "url": "https://pxbox.es.pxmart.com.tw/product/826400",
+        "isThisProduct": true
+      },
+      {
+        "name": "核桃杏仁薏仁飲",
+        "brand": "丹特 DAMTUH",
+        "keyIngredients": "每份18公克：糖5.5公克、蛋白質2.9公克、膳食纖維1.7公克。杏仁、核桃、薏仁各自克數待確認。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 180／15包",
+        "pricePerServing": "TWD 12",
+        "url": "https://pxbox.es.pxmart.com.tw/product/830180",
+        "isThisProduct": false
+      },
+      {
+        "name": "燕麥堅果飲-杏仁蓮子燕麥",
+        "brand": "萬歲牌",
+        "keyIngredients": "燕麥片、糖、麥芽糊精、豆漿粉、杏仁果、珍珠大麥、蓮子等。32公克×10包。每包營養數字這次沒有重讀。",
+        "formFactor": "沖泡粉",
+        "price": "TWD 109／10包",
+        "pricePerServing": "TWD 10.9",
+        "url": "https://pxbox.es.pxmart.com.tw/product/12253",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "沖泡粉，獨立包",
+    "packSize": "20公克×12入",
+    "servings": "12份，全聯營養標示寫本包裝12份",
+    "flavours": ["綜合什穀山藥。同品牌另有核桃杏仁薏仁飲，不是這一盒。"],
+    "variants": ["單盒12入"],
+    "packagingNotes": "盒裝獨立包。壹蘋寫冷熱與牛奶都能沖，全聯頁只寫沖泡後飲用，水量沒有寫。產地韓國。保存期限24個月。",
+    "userExperience": "待確認。新聞稿寫溫潤滑順、有飽足感，那是品牌說法。這次沒有讀到買家描述。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "糖每份3.8公克，奶精粉排在成分第一位。若要放進保健價帶，應另做無奶精或減糖版，並把糖克數放在主標。",
+      "山藥沒有單獨公克數。同價帶若標出山藥克數與膳食纖維來源，才有辦法跟核桃款的1.7公克纖維比較。",
+      "180元12包已經是便利價格。差異可以放在少一點過敏原，這一款同時有乳、大豆和小麥。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/T00483712/96172995a6e24384986e319405221da7.jpg",
+      "localPath": "",
+      "caption": "全聯全電商商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "韓國丹特穀物沖泡飲登台",
+      "url": "https://sunrisesharing.tw/buy-discount/article/3101",
+      "publisher": "日享傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-07-21寫綜合什穀山藥飲12入、建議售價180元，與核桃款同一波由金車引進。"
+    },
+    {
+      "title": "安芝儇代言丹特兩款",
+      "url": "https://news.nextapple.com/lifestyle/20260814/95D3E01D00A497C8EFD7DF61B2F6EDA9",
+      "publisher": "壹蘋新聞網",
+      "channel": "influencer",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-08-14交叉寫同一波登台，山藥款含膳食纖維，建議售價180元，並記下代言人。"
+    },
+    {
+      "title": "DAMTUH綜合什穀山藥飲",
+      "url": "https://pxbox.es.pxmart.com.tw/product/826400",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-16",
+      "whatItContributes": "完整成分、營養標示、180元、國內負責廠商金車股份有限公司、非素食、產地韓國。"
+    },
+    {
+      "title": "金車丹特兩款同頁",
+      "url": "https://24h.pchome.com.tw/prod/DBAHEA-A900K82XV",
+      "publisher": "PChome 24h",
+      "channel": "ecommerce",
+      "accessed": "2026-12-16",
+      "whatItContributes": "山藥款與核桃款同頁，標價180元。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-16",
+    "notes": "從日享傳媒2026-07-21的金車引進稿看到兩款一起登台，再用壹蘋8月14日的安芝儇稿對到同一個月份之後仍在賣、售價仍是180元。8月14日寫陸續上架，沒有另給一個更早或更晚的首日。成分與180元改讀全聯全電商。韓國品牌本身已賣多年，這次收的是2026年7月21日的台灣代理上市。同品牌核桃杏仁薏仁飲已在2026-12-12日報，這一款配方不同。"
+  }
+}

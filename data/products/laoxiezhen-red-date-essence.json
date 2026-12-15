@@ -1,0 +1,272 @@
+{
+  "id": "laoxiezhen-red-date-essence",
+  "example": false,
+  "names": {
+    "productZh": "熬紅棗",
+    "productEn": "無正式英文品名。好市多英文頁寫 Traditional Essence of Red Date，官網用中文品名。",
+    "brand": "老協珍",
+    "formFactor": "drink",
+    "variant": "60毫升×18入，冷凍"
+  },
+  "vendor": {
+    "brandOwner": "老協珍股份有限公司",
+    "manufacturer": "未知。好市多頁把製造/進口商寫成老協珍股份有限公司，沒有另寫工廠名稱。",
+    "taiwanImporterOrDistributor": "老協珍股份有限公司。好市多食品業登錄字號 A-129035400-00000-1。國產，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-04-20",
+    "launchDateBasis": "social_post",
+    "launchDateSources": [
+      "https://www.daybuy.tw/costco/247046/",
+      "https://woman.tvbs.com.tw/lifestyle/64313"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "老協珍2026年4月把熬紅棗送進好市多，社團4月20日已在徵目擊照，4月29日新聞寫即日起開賣，官網12月18入1180元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.daybuy.tw/costco/247046/",
+        "signal": "今購百科轉好市多社團文，活動4月20日到5月3日，要人拍分店目擊照並寫有看到熬紅棗。標題寫新上市。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "google",
+        "url": "https://woman.tvbs.com.tw/lifestyle/64313",
+        "signal": "女人我最大2026-04-29寫即日起於好市多、官網與門市，冷凍18入899元起，並點名韓勾ㄟ金針菇。",
+        "observedDate": "2026-12-16"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097",
+        "signal": "好市多頁標價979元、60毫升×18入。成分是水、紅棗、枸杞。這次沒有讀到星等與則數。",
+        "observedDate": "2026-12-16"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "老協珍官網",
+        "url": "https://lxz.com.tw/product/ORD001",
+        "price": 1180,
+        "currency": "TWD",
+        "packSize": "冷凍18入，劃線1680元"
+      },
+      {
+        "platform": "Costco好市多",
+        "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097",
+        "price": 979,
+        "currency": "TWD",
+        "packSize": "60毫升×18入"
+      }
+    ]
+  },
+  "price": {
+    "price": 1180,
+    "currency": "TWD",
+    "packSize": "60毫升×18入",
+    "servings": 18,
+    "pricePerServing": 65.56,
+    "priceNote": "代表標價用2026-12-16官網18入1180元、劃線1680元。1180/18=65.555，記65.56。好市多頁979元，頁面另寫每包54.39元並註含運。女人我最大4月29日寫899元起，蕃新聞5月2日也寫899元起。三個數字都留下，代表價用官網現價。"
+  },
+  "formula": {
+    "fullIngredientList": "好市多頁成分：水、紅棗、枸杞。內容量60毫升×18入。使用方式是不拆袋隔水加熱約5到7分鐘。保存冷凍-18℃以下。產地台灣。過敏原資訊寫本產品無過敏原，與含大豆、麩質穀物、螺貝類、堅果、牛奶、魚類、芹菜、軟體動物、芝麻、蛋、甲殼類、花生的產品於同一工廠生產。21顆去籽紅棗是新聞與官網的濃縮說法，沒有寫成每包紅棗公克或多酚毫克。婦女雜誌7月2日寫總多酚約等於3顆蘋果，那是編輯文，不是包裝上的分析值。",
+    "keyIngredients": [
+      {
+        "name": "紅棗",
+        "brandedIngredient": "",
+        "amountPerServing": "官網與新聞寫每包濃縮21顆去籽紅棗。公克數與多酚毫克待確認。"
+      },
+      {
+        "name": "枸杞",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列出，沒有公克數。"
+      }
+    ],
+    "suggestedUsage": "好市多頁寫隔水加熱5到7分鐘後飲用。官網問答寫可以每日一包。糖尿病、腎臟病或特殊體質建議先問醫師。",
+    "allergensOrWarnings": "好市多寫本產品無過敏原，但與多種過敏原產品同一工廠生產。無添加糖、香料、防腐劑是新聞與好市多的說法。孕期問答說可喝，特殊體質仍寫要問醫師。"
+  },
+  "positioning": {
+    "targetAudience": "想每日喝一包溫補、又在意無糖的女性與送長輩的人。",
+    "mainSellingPoints": [
+      "成分只有水、紅棗、枸杞",
+      "每包說濃縮21顆去籽紅棗",
+      "無糖、無香料、無防腐劑",
+      "冷凍18入，隔水加熱即可"
+    ],
+    "marketingAngle": "用一包只有紅棗和枸杞的濃縮液，取代自己煮紅棗水。"
+  },
+  "marketInsight": {
+    "analysis": "今購百科4月20日的好市多社團活動已把熬紅棗寫成新上市，女人我最大4月29日寫即日起在好市多與官網，兩則都在4月。官網12月是18入1180元、每包65.56元，好市多979元，4月稿寫899元起。成分只有水、紅棗、枸杞。台灣滴雞精與人蔘飲常常一盒上千元，這一包的每日成本落在中間。機會是成分短、冷凍便利的女性溫補，風險是暖宮、微循環、調整體質會碰到廣告界線，而且21顆沒有換成公克。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網問答說熬紅棗幫助告別身體冰冷、啟動暖循環、養出好氣色。",
+      "官網問答說生理期可以喝，並幫助促進微循環。",
+      "新聞說通過A.A.無添加驗證，無糖、無香料、無防腐劑。"
+    ],
+    "certifications": [
+      "新聞與官網寫通過A.A.無添加驗證，並寫SGS檢驗合格。這次沒有看到證書編號。"
+    ],
+    "claimRiskNote": "暖宮、暖循環、促進微循環、調整體質、養顏都超過一般食品能講的範圍。這次沒有看到健康食品標章。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "Costco好市多",
+        "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097",
+        "rating": "待確認",
+        "ratingCount": "這次沒有讀到星等與則數。"
+      },
+      {
+        "platform": "老協珍官網",
+        "url": "https://lxz.com.tw/product/ORD001",
+        "rating": "待確認",
+        "ratingCount": "問答不是計分評價。"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到買家原文。新聞與編輯文說自然甘甜。"],
+    "commonComplaints": ["待確認。這次沒有讀到買家原文。"],
+    "observedDate": "2026-12-16"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "Costco好市多",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097"
+    },
+    "discussionVolume": {
+      "summary": "4月20日社團活動徵目擊照，沒有讀到回文則數。4月29日與5月2日各有一則上市稿，7月2日婦女雜誌有編輯文。",
+      "source": "https://www.daybuy.tw/costco/247046/"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-16"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "韓勾ㄟ金針菇",
+        "platform": "分享，見女人我最大",
+        "url": "https://woman.tvbs.com.tw/lifestyle/64313"
+      }
+    ],
+    "promotions": [
+      "4月29日稿寫冷凍18入899元起。",
+      "2026-12-16官網1180元、劃線1680元。好市多979元。",
+      "官網另有熬雞精加熬紅棗2999元，以及熬紅棗買4送1、4699元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "婦女雜誌7月2日編輯文用喝的隱形暖暖包當說法，並重述21顆與水、紅棗、枸杞。",
+        "url": "https://www.womenshealthmag.com/tw/food-nutrition/diet/a71723139/lao-xie-zhen-traditional-essence-of-red-date/"
+      }
+    ],
+    "keyMessaging": "21顆去籽紅棗濃縮成一包，無糖，隔水加熱就能喝。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "熬紅棗",
+        "brand": "老協珍",
+        "keyIngredients": "水、紅棗、枸杞。每包說濃縮21顆去籽紅棗，公克數待確認。60毫升。",
+        "formFactor": "冷凍濃縮飲",
+        "price": "官網 TWD 1180／18入",
+        "pricePerServing": "TWD 65.56",
+        "url": "https://lxz.com.tw/product/ORD001",
+        "isThisProduct": true
+      },
+      {
+        "name": "漢方水荷葉薏仁",
+        "brand": "天地合補",
+        "keyIngredients": "水、荷葉薏仁萃取液（荷葉、甘草、山楂、薏苡仁、麥芽）、維生素C、小蘇打、羅漢果萃取物。每瓶約5.6大卡。萃取毫克待確認。",
+        "formFactor": "飲品",
+        "price": "2026-12-16好市多 TWD 789／24瓶，缺貨",
+        "pricePerServing": "TWD 32.88",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "isThisProduct": false
+      },
+      {
+        "name": "元氣養蔘蜂蜜飲",
+        "brand": "桂格",
+        "keyIngredients": "2026年6月稿寫養蔘精華較舊品增加，蜂蜜與蘋果汁。人蔘毫克待確認。450毫升。",
+        "formFactor": "飲料",
+        "price": "建議售價 TWD 39／瓶",
+        "pricePerServing": "TWD 39",
+        "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "冷凍袋裝濃縮飲",
+    "packSize": "60毫升×18入",
+    "servings": "18份。問答寫每日一包。",
+    "flavours": ["紅棗枸杞。沒有看到第二種口味。"],
+    "variants": ["官網冷凍18入", "好市多冷凍18入"],
+    "packagingNotes": "冷凍-18℃。不拆袋隔水加熱。新聞寫常溫飲用前要先加熱。有效日期好市多寫至少距效期90日以上。",
+    "userExperience": "待確認。新聞說自然甘甜。這次沒有讀到買家對甜度或加熱時間的描述。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "21顆沒有公克數。若要跟紅棗水比，應把每包紅棗固形量與多酚分析值印在袋上。",
+      "官網1180元、好市多979元、新聞899元起，三個價格同時存在。代表價應固定一種規格，避免禮盒報價對不上。",
+      "成分只有三項，這是差異。文案若拿掉暖宮與微循環，剩無糖與加熱時間，比較不會碰到廣告界線。",
+      "冷凍與5到7分鐘加熱是使用門檻。常溫小包會比較接近每日一包的便利，但要先確認濃縮液在常溫的安定性。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://d3san4pg9xqi43.cloudfront.net/images/b0ed8748-d859-4aea-a139-318346020957.jpg",
+      "localPath": "",
+      "caption": "老協珍官網商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好市多社團熬紅棗新上市活動",
+      "url": "https://www.daybuy.tw/costco/247046/",
+      "publisher": "今購百科",
+      "channel": "social",
+      "accessed": "2026-12-16",
+      "whatItContributes": "活動自2026-04-20起徵好市多目擊照，標題寫熬紅棗新上市，並寫21顆、無糖。"
+    },
+    {
+      "title": "熬紅棗即日起販售",
+      "url": "https://woman.tvbs.com.tw/lifestyle/64313",
+      "publisher": "女人我最大",
+      "channel": "launch_news",
+      "accessed": "2026-12-16",
+      "whatItContributes": "2026-04-29寫即日起於好市多、官網與門市，18入899元起，並點名韓勾ㄟ金針菇。"
+    },
+    {
+      "title": "好市多冷凍熬紅棗",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Traditional-Essence-of-Red-Date-60-ml-X-18-Pack/p/160097",
+      "publisher": "Costco",
+      "channel": "ecommerce",
+      "accessed": "2026-12-16",
+      "whatItContributes": "成分水、紅棗、枸杞，60毫升×18入，979元，加熱方式，製造/進口商老協珍。"
+    },
+    {
+      "title": "熬紅棗18入",
+      "url": "https://lxz.com.tw/product/ORD001",
+      "publisher": "老協珍",
+      "channel": "brand_site",
+      "accessed": "2026-12-16",
+      "whatItContributes": "官網現價1180元、劃線1680元，以及每日一包與警語問答。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2026-12-16",
+    "notes": "從今購百科轉載的好市多社團活動看到4月20日已經在徵熬紅棗目擊照，再用女人我最大4月29日的即日起稿對到同一個月份，沒有更晚的另一個首日。4月29日的899元起低於12月官網1180元與好市多979元，代表價用官網。成分用好市多頁的水、紅棗、枸杞。袋裝人蔘精的蜂蜜與無糖是新口味，這次不收。鮮鱸精與葡萄糖胺在同一則母親節稿裡被當成既有品項來送禮，沒有單獨的上市日，不收。"
+  }
+}
