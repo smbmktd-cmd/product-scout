@@ -1,0 +1,271 @@
+{
+  "id": "elaceite-blackcurrant-lutein",
+  "example": false,
+  "names": {
+    "productZh": "黑醋栗葉黃素晶潤膠囊",
+    "productEn": "Clear & Bright Blackcurrant",
+    "brand": "elaceite 有好研製",
+    "formFactor": "capsule",
+    "variant": "60顆／瓶"
+  },
+  "vendor": {
+    "brandOwner": "有好研製股份有限公司（頁尾寫授權）",
+    "manufacturer": "未知。頁面寫符合ISO 22000與HACCP，沒有寫工廠名稱。",
+    "taiwanImporterOrDistributor": "與禾有限公司（統編85061793）。頁尾寫由該公司經營，食品業登錄字號N-185061793-00000-0。品牌是有好研製授權。"
+  },
+  "launch": {
+    "launchDate": "2026-08-03",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.niusnews.com/=P2euei608",
+      "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年8月有好研製把膽鹼放進新的葉黃素膠囊，11月商品頁已有4則五星評價。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.niusnews.com/=P2euei608",
+        "signal": "妞新聞2026-08-03品牌新聞，標題寫全新發表黑醋栗葉黃素晶潤膠囊，點名黑醋栗、葉黃素、重酒石酸膽鹼與維生素K2。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant",
+        "signal": "Tatler 2026-09-08圖說仍寫全新推出這顆膠囊，沒有改成另一個上市日。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "other",
+        "url": "https://elaceitelab.com/products/blacklutein",
+        "signal": "商品頁5.0分、4則評價。其中2026-11-13與2026-11-25的留言寫使用約1到3個月。",
+        "observedDate": "2026-12-17"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "elaceite商品頁",
+        "url": "https://elaceitelab.com/products/blacklutein",
+        "price": 1980,
+        "currency": "TWD",
+        "packSize": "60顆／瓶"
+      }
+    ]
+  },
+  "price": {
+    "price": 1980,
+    "currency": "TWD",
+    "packSize": "60顆／瓶，每顆500毫克",
+    "servings": 30,
+    "pricePerServing": 66,
+    "priceNote": "商品頁標價1980元、60顆。每日2顆，60/2=30份，1980/30=66。搜尋摘要裡另一個官網網址寫過每日1到2顆，該頁這次打開是404，每份含量改以這頁的每日2顆為準。"
+  },
+  "formula": {
+    "fullIngredientList": "黑醋栗萃取、金盞花萃取含葉黃素、重酒石酸膽鹼、維生素C、維生素K2。膠囊成分：羥丙基甲基纖維素、純水、鹿角菜膠、氯化鉀。每份以每日2顆計：黑醋栗萃取470毫克、金盞花萃取100毫克（頁面寫足量10%葉黃素，即10毫克）、重酒石酸膽鹼164.4毫克、維生素C 13.86毫克、維生素K2 16微克。",
+    "keyIngredients": [
+      {
+        "name": "黑醋栗萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "470毫克"
+      },
+      {
+        "name": "金盞花萃取（含葉黃素）",
+        "brandedIngredient": "FloraGLO",
+        "amountPerServing": "100毫克，頁面寫其中葉黃素10%"
+      },
+      {
+        "name": "重酒石酸膽鹼",
+        "brandedIngredient": "VitaCholine",
+        "amountPerServing": "164.4毫克"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "13.86毫克"
+      },
+      {
+        "name": "維生素K2",
+        "brandedIngredient": "",
+        "amountPerServing": "16微克"
+      }
+    ],
+    "suggestedUsage": "每日2顆，隨餐食用。",
+    "allergensOrWarnings": "頁面寫含大豆及其製品。慢性病、長期服用Coumadin或Warfarin、懷孕及四歲以下，食用前請諮詢。同一頁的安心聲明又寫孕期、產後、哺乳可安心食用，兩句並存。"
+  },
+  "positioning": {
+    "targetAudience": "長時間用3C、戴隱形眼鏡、想把眼神保養放進每日膠囊的人。",
+    "mainSellingPoints": [
+      "每份黑醋栗萃取470毫克，加上FloraGLO葉黃素",
+      "重酒石酸膽鹼164.4毫克，品牌說是這次眼神配方的核心",
+      "透明膠囊，頁面寫不添加化學色素與賦形劑"
+    ],
+    "marketingAngle": "葉黃素之外，把膽鹼放進3C族的每日眼神膠囊。"
+  },
+  "marketInsight": {
+    "analysis": "妞新聞2026年8月3日寫全新發表，Tatler 9月8日仍稱全新推出，11月的4則評價寫使用約1到3個月，和8月開賣對得上。60顆1980元、每日2顆是66元，和每日衡好葉黃素990元30顆、每份66元同一份價，但這瓶多了膽鹼164.4毫克與黑醋栗470毫克。舊款黑醋栗晶亮賦活膠囊2021年就有、官網仍另列，品名不同，這次不把它算成同一盒換包裝。機會是3C複方裡少見把膽鹼毫克寫清楚。風險是頁面同時出現凝血、用眼疲勞與孕期可安心，和警語互相打架。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說法：黑醋栗、葉黃素、膽鹼與維生素K2支撐清晰、水潤的眼神。",
+      "品牌說法：維生素K2引導鈣鎂進入骨骼，並有助維持正常凝血功能。",
+      "品牌說法：維生素C有助促進膠原蛋白合成。"
+    ],
+    "certifications": [
+      "頁面寫符合ISO 22000與HACCP",
+      "頁面寫經SGS塑化劑、重金屬測試"
+    ],
+    "claimRiskNote": "凝血、用眼疲勞、引導鈣進入骨骼，都超出一般食品可寫的範圍。孕期可安心與「懷孕請先諮詢」同時出現。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "elaceite商品頁",
+        "url": "https://elaceitelab.com/products/blacklutein",
+        "rating": 5,
+        "ratingCount": 4
+      }
+    ],
+    "commonPraise": [
+      "整天看螢幕的人寫吃了比較有神、比較不累。",
+      "有人寫戴隱眼一整天仍舒服，並說會回購。"
+    ],
+    "commonComplaints": ["這4則都是5分，沒有看到抱怨。"],
+    "observedDate": "2026-12-17"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "elaceite商品頁",
+      "url": "https://elaceitelab.com/products/blacklutein"
+    },
+    "discussionVolume": {
+      "summary": "商品頁4則評價、4張照片。妞新聞與Tatler各1則。總討論量沒有統計。",
+      "source": "https://elaceitelab.com/products/blacklutein"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-17"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": ["待確認。商品頁標價1980元，沒有看到折扣。"],
+    "adCreatives": [
+      {
+        "description": "妞新聞品牌稿，用結構美容解釋為什麼葉黃素要配膽鹼。",
+        "url": "https://www.niusnews.com/=P2euei608"
+      },
+      {
+        "description": "Tatler專訪周則中，圖說是這顆膠囊全新推出。",
+        "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant"
+      }
+    ],
+    "keyMessaging": "首次把重酒石酸膽鹼放進眼神保養。每日2顆。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "黑醋栗葉黃素晶潤膠囊",
+        "brand": "elaceite 有好研製",
+        "keyIngredients": "每2顆：黑醋栗470毫克、金盞花萃取100毫克、膽鹼164.4毫克、維生素C 13.86毫克、維生素K2 16微克。",
+        "formFactor": "capsule",
+        "price": "TWD 1980／60顆",
+        "pricePerServing": "TWD 66（每日2顆）",
+        "url": "https://elaceitelab.com/products/blacklutein",
+        "isThisProduct": true
+      },
+      {
+        "name": "每日衡好葉黃素",
+        "brand": "Happy Habit 每日衡好",
+        "keyIngredients": "先前日報：單顆葉黃素5毫克。蝦紅素與DHA毫克當時標待確認。",
+        "formFactor": "capsule",
+        "price": "TWD 990／30顆",
+        "pricePerServing": "TWD 66（每日2顆）",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+        "isThisProduct": false
+      },
+      {
+        "name": "初抗抗葉黃素視葉瞬",
+        "brand": "恩基生醫",
+        "keyIngredients": "先前日報：葉黃素、玉米黃素、蝦紅素、花青素與智利酒果。毫克這次沒有重載。",
+        "formFactor": "capsule",
+        "price": "TWD 780／60粒",
+        "pricePerServing": "TWD 26（每日2粒）",
+        "url": "https://www.enkibio.com/products/lutein",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "60顆／瓶，每顆500毫克",
+    "servings": "30（每日2顆）",
+    "flavours": [],
+    "variants": ["60顆／瓶"],
+    "packagingNotes": "透明膠囊。未開封保存期限2年。開封後旋緊瓶蓋。",
+    "userExperience": "2026-11-13與11-25的評價寫盯螢幕後比較不累、戴隱眼仍有神。沒有人寫味道，膠囊通常不討論口味。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "膽鹼164.4毫克與黑醋栗470毫克已經寫明，葉黃素若確定是10毫克，應在成分表直接寫10毫克，不要只寫10%。",
+      "每日1到2顆和每日2顆要合成一句，否則每份66元會被另一種吃法改掉。",
+      "孕期可安心和懷孕請諮詢不要放在同一頁。凝血與用眼疲勞的句子建議拿掉。",
+      "舊款晶亮賦活仍在賣。新品頁要寫和那一瓶差在哪，避免被看成換名。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://elaceitelab.com/storage/products/01M287CMTCH96J8X4YVAAM3NCC/lg.jpg",
+      "localPath": "",
+      "caption": "商品頁主圖。不是成分標示。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "elaceite全新發表黑醋栗葉黃素晶潤膠囊",
+      "url": "https://www.niusnews.com/=P2euei608",
+      "publisher": "妞新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-08-03全新發表。點名黑醋栗、葉黃素、重酒石酸膽鹼、維生素K2。"
+    },
+    {
+      "title": "眼神保養其實不只一件事",
+      "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant",
+      "publisher": "Tatler",
+      "channel": "launch_news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-09-08仍寫全新推出，沒有另一個上市日。"
+    },
+    {
+      "title": "黑醋栗葉黃素晶潤膠囊商品頁",
+      "url": "https://elaceitelab.com/products/blacklutein",
+      "publisher": "elaceite",
+      "channel": "brand_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "1980元、60顆、完整成分與每份毫克、4則評價、與禾有限公司。"
+    },
+    {
+      "title": "文青感MIT營養保健食品elaceite有好研製登場",
+      "url": "https://www.marieclaire.com.tw/beauty/health-fitness/57476",
+      "publisher": "Marie Claire",
+      "channel": "launch_news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "用來確認舊款黑醋栗晶亮賦活膠囊在2021-05-27已存在，成分當時沒有葉黃素與膽鹼。這次不把舊款算進本品。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-17",
+    "notes": "從妞新聞2026-08-03的全新發表開始，再用Tatler 9月8日確認沒有另一個上市日。成分與1980元以elaceitelab商品頁為準。Marie Claire 2021-05-27證明黑醋栗晶亮賦活是另一款舊品，官網仍另列，所以這顆不標成改版。11月評價寫使用約3個月，和8月開賣沒有衝突。www.elaceite.com.tw 的同名網址這次是404。"
+  }
+}

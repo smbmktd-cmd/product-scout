@@ -3,6 +3,1440 @@ window.PRODUCT_CATALOG = {
   "days": [
     {
       "channelsCovered": [
+        "influencer",
+        "news",
+        "brand_pr"
+      ],
+      "date": "2026-12-17",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-17往回3年內，也都在近12個月。管道是網紅、新聞、品牌新聞稿。璦研司膠原蛋白胜肽是望新聞2026-07-02的今（2）日代言活動，品傳媒7月3日與Women's Health 7月9日仍是同一波，沒有跨月；官網2380元、每包4000毫克，每日包數沒有，每份價格留空。elaceite黑醋栗葉黃素晶潤膠囊是妞新聞2026-08-03的全新發表，Tatler 9月8日沒有另一個日期；60顆1980元、每日2顆是66元。2021年的黑醋栗晶亮賦活是另一個品名且仍在賣，這次不標成改版。KIRIN iMUSE乳酸菌檸檬水是控股公司2026-06-24的45元，台灣站寫6月23日，差一天、沒有跨月；成分用台灣商品頁，乳酸菌寫經熱處理。Nu Skin MyND360效率膠囊是風傳媒2026-03-04的今日宣布，蕃新聞寫3月2日，都在3月；單瓶1450元，粒數與成分表沒有讀到。Veggie Care植物乳桿菌膠囊是2026-06-16品牌稿的新版，新聞列表同一天，外部媒體沒有重寫這個日期，已在產品註記；2018-08與2021-06是舊版，所以標成改版。未列入：天麗速活氧仍是預購。安永保力佳是既有鱸魚精改果凍與烏梅。小泌素仍只有工商時報一則，沒有價格與可抄的完整成分。新鎂多登台稿和藥局在售對不上。港香蘭變大人、威納力香瓜、幼康純好沿用前幾日。船井3C葉黃素凍EX大事記在2025，屈臣氏寫熱銷10年升級。臺鹽金盞花葉黃素EX+網址含2021。薩保寧2025年12月已有客服問答。淨萃樂2021年12月已有得獎消息。十全小金魚只有品牌2026-07-21一則。美膚娜娜膠原只有8月12日一篇，官網只寫2026年。BHK藻油與酵母NMN沒有單日，NMN寫升級。大研葉黃素山桑子精華飲8月4日已有推薦文，沒有上市日。m2美樂蒂是換包裝。善存葉黃素精華凍仍只有電商標新品。妮萃美三合一在2025年11月已有膠原益生菌文，12月頁面仍寫預購。KCWINWIN迪士尼是換包裝。毛孩時代是寵物粉。LightFIT呵睏EXCBD 2.0是升級，原上市日與完整成分沒有對完。豐傑進屈臣氏的712D是舊系列。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "「臨床研究有效含量」「吸收提高數倍」與美顏加乘，都是食品容易被看成療效或吸收率的說法。頁面沒有附研究出處。",
+            "claimedBenefits": [
+              "品牌與營養師說法：每包4000毫克小分子膠原，臨床研究一天2500毫克就是有效含量。",
+              "品牌說法：彈力蛋白100毫克符合膠原與彈力蛋白40比1，蛋白聚醣依一丸配比可加乘。",
+              "品牌說法：不含糖、果汁粉、香料、色素，也不含雌激素。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "璦研司 EVOLSENSE",
+                "formFactor": "powder",
+                "isThisProduct": true,
+                "keyIngredients": "每包魚膠原4000毫克。彈力蛋白新聞寫100毫克。蛋白聚醣、玻尿酸、維生素C毫克待確認。",
+                "name": "膠原蛋白胜肽",
+                "price": "TWD 2380／30入",
+                "pricePerServing": "待確認。每日包數沒有寫。",
+                "url": "https://www.evolsense.com/products/collagenpeptide"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報讀到的購健康頁：韓國小分子膠原與穀胱甘肽等，這次沒有重載毫克。",
+                "name": "每日煥采C膠原粉",
+                "price": "TWD 1380／30包",
+                "pricePerServing": "先前日報以每日2包計 TWD 92",
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "每包極美雙胜膠原6000毫克。其餘毫克先前日報標待確認。",
+                "name": "娘家美日膠原青春飲",
+                "price": "TWD 850／10包（劃線1190）",
+                "pricePerServing": "TWD 85",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "brand": "ZLO",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：膠原7200毫克等，這次沒有重載。",
+                "name": "蔓越莓膠原蛋白飲",
+                "price": "TWD 1280／8入",
+                "pricePerServing": "TWD 160",
+                "url": "https://lxz.com.tw/product/OBC001"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把完整成分順序和彈力蛋白、蛋白聚醣、玻尿酸、維生素C的每包毫克印在商品頁，現在只有膠原4000毫克是穩定的。",
+              "寫明每日幾包。沒有這個數字，2380元的每份成本算不出來，比價會落在單盒而不是每日。",
+              "若要做差異，可把40比1的彈力蛋白與蛋白聚醣毫克做成可核對的表，而不是只寫一丸配比。",
+              "代言熱度集中在7月。後面的銷售頁要有評價，不然9月以後只剩揪團文。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從謝欣穎代言稿追到望新聞2026-07-02的「今（2）日」，再用品傳媒7月3日與Women's Health 7月9日對到同一波，三星傳媒7月10日沒有改成另一個月。光之飲是同活動的升級款，這次不收。毫克除了膠原4000與新聞裡的彈力蛋白100，其餘沒有。沒有寫個人聯絡方式。",
+            "scoutDate": "2026-12-17"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "頁面寫不含糖、果汁粉、香料、色素，也不含雌激素。魚類與其他過敏原沒有另列，待確認。",
+            "fullIngredientList": "官網、輕食代與2026年7月的新聞都沒有完整成分順序。已寫出的是：每包純魚膠原蛋白4000毫克、平均分子量小於1000 Da、膠原三胜肽、法國鱈魚彈力蛋白、一丸專利蛋白聚醣（鮭魚鼻軟骨萃取）、專利流行鏈球菌玻尿酸、微脂體維生素C。新聞另寫彈力蛋白100毫克，官網沒有重寫這個毫克。蛋白聚醣、玻尿酸、維生素C的毫克都沒有。頁面寫不含糖、果汁粉、香料、色素，也不含雌激素。輔料順序待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每包4000毫克。每日幾包待確認，所以這不是已核定的每日份量。",
+                "brandedIngredient": "日本一丸膠原三胜肽",
+                "name": "魚膠原蛋白胜肽"
+              },
+              {
+                "amountPerServing": "新聞寫100毫克。官網沒有重寫毫克。",
+                "brandedIngredient": "法國鱈魚彈力蛋白",
+                "name": "彈力蛋白"
+              },
+              {
+                "amountPerServing": "待確認。新聞只寫符合一丸實驗室配比，沒有毫克。",
+                "brandedIngredient": "一丸專利蛋白聚醣",
+                "name": "蛋白聚醣"
+              },
+              {
+                "amountPerServing": "待確認。官網寫法定最高量，沒有數字。",
+                "brandedIngredient": "流行鏈球菌玻尿酸",
+                "name": "玻尿酸"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "微脂體維生素C",
+                "name": "維生素C"
+              }
+            ],
+            "suggestedUsage": "商品頁沒有寫每日幾包。三星傳媒引營養師說臨床研究一天2500毫克即為有效含量，本品每包4000毫克。每日包數待確認。"
+          },
+          "id": "evolsense-collagen-peptide",
+          "images": [
+            {
+              "caption": "官網商品圖。不是成分標示。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/6a8f9cd0b5ce5a59277404f2/original.jpg?1787796688=&owner_id=5f3b9d4e70e52e000e41995e"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07-02",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "http://www.wannnews.com/2026/07/2026_0561026651.html",
+              "https://pinnews.com.tw/archives/65612"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日本",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30入／盒",
+                "platform": "璦研司官網",
+                "price": 2380,
+                "url": "https://www.evolsense.com/products/collagenpeptide"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30入／盒",
+                "platform": "LaLaLife輕食代",
+                "price": 2380,
+                "url": "https://www.lalalife.cc/zh-TW/products/%E7%92%A6%E7%A0%94%E5%8F%B8%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年7月2日的代言活動把這包和光之飲一起送出，品傳媒7月3日、Women's Health 7月9日與三星傳媒7月10日都還在同一波，快閃寫到7月13日。官網30入2380元，每包膠原4000毫克寫在商品頁，彈力蛋白100毫克只出現在新聞。對照葡萄王每日煥采C 1380元30包、娘家美日膠原青春飲優惠850元10包、ZLO蔓越莓膠原飲1280元8入，這包落在高單價進口粉。差異是岐阜製造與一丸原料，而且頁面強調沒有糖、香料與色素。機會是代言熱度還在近半年，風險是完整成分順序與每日包數都沒公開，美顏和吸收的說法也容易踩到食品宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "謝欣穎白色禮服出席，稿件把膠原和光之飲放成雙品項。",
+                "url": "https://pinnews.com.tw/archives/65612"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "謝欣穎",
+                "platform": "代言活動",
+                "url": "http://www.wannnews.com/2026/07/2026_0561026651.html"
+              }
+            ],
+            "keyMessaging": "留住光，留住此刻。每包4000毫克，日本一丸。",
+            "promotions": [
+              "望新聞與品傳媒都寫2026-07-03至2026-07-13快閃。",
+              "官網標價2380元。Dcard有人寫11盒團一入1628元，不是官網價。"
+            ]
+          },
+          "names": {
+            "brand": "璦研司 EVOLSENSE",
+            "formFactor": "powder",
+            "productEn": "Collagen Peptide。官網網址用這個英文，包裝上的英文品名沒有另寫。",
+            "productZh": "膠原蛋白胜肽",
+            "variant": "30入／盒"
+          },
+          "packaging": {
+            "flavours": [
+              "頁面寫易溶解、無腥味。口味名稱沒有。"
+            ],
+            "formFactor": "powder",
+            "packSize": "30入／盒",
+            "packagingNotes": "粉包。產地標日本岐阜縣，效期寫2028/08/31。獨立包材的材質沒有寫。",
+            "servings": "待確認。每日包數沒有寫。",
+            "userExperience": "待確認。沒有讀到喝過的評價。",
+            "variants": [
+              "30入／盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.dcard.tw/f/girl/p/262209077",
+              "summary": "2026-09-25 Dcard女孩板有1則揪團。總討論量沒有統計。"
+            },
+            "observedDate": "2026-12-17",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "璦研司官網",
+              "url": "https://www.evolsense.com/products/collagenpeptide"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包魚膠原蛋白4000毫克，平均分子量小於1000 Da",
+              "日本一丸共同開發，產地標日本岐阜縣",
+              "加上彈力蛋白與蛋白聚醣，頁面寫不含糖、香料、色素與雌激素"
+            ],
+            "marketingAngle": "謝欣穎把日本一丸的單純膠原粉，說成忙的時候也能每天留住的那一包。",
+            "targetAudience": "想把膠原補進每日保養、在意來源與添加物的女性。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30入／盒",
+            "price": 2380,
+            "priceNote": "代表標價用官網與輕食代同一天讀到的2380元、30包，效期都寫2028/08/31。商品頁寫每包4000毫克，沒有寫每日幾包，所以份數與每份價格留空。若硬以每日1包估算是2380/30=79.33，這次不採用。Dcard 2026-09-25的1628元是11盒團購，不是官網標價。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。沒有讀到使用後評價。"
+            ],
+            "observedDate": "2026-12-17",
+            "platforms": [
+              {
+                "platform": "璦研司官網",
+                "rating": "待確認",
+                "ratingCount": "待確認。頁面有評價元件，這次沒有讀到分數與則數。",
+                "url": "https://www.evolsense.com/products/collagenpeptide"
+              },
+              {
+                "platform": "Dcard",
+                "rating": "待確認",
+                "ratingCount": "1則揪團文，不是商品評價。",
+                "url": "https://www.dcard.tw/f/girl/p/262209077"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "launch_news",
+              "publisher": "望新聞",
+              "title": "留住光 留住此刻 謝欣穎出席璦研司新品膠原蛋白代言活動",
+              "url": "http://www.wannnews.com/2026/07/2026_0561026651.html",
+              "whatItContributes": "2026-07-02當天出席，並宣布一丸膠原。快閃7月3日至13日。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "launch_news",
+              "publisher": "品傳媒",
+              "title": "留住光 璦研司攜手謝欣穎四年同行 日本一丸膠原蛋白重磅登場",
+              "url": "https://pinnews.com.tw/archives/65612",
+              "whatItContributes": "2026-07-03稿。每包4000毫克、彈力蛋白100毫克，並寫出詠霖生物科技有限公司。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "launch_news",
+              "publisher": "Women's Health",
+              "title": "顏值經濟持續升溫！全新日本膠原蛋白正式登場",
+              "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71844946/evolsense-collagen-2607/",
+              "whatItContributes": "2026-07-09仍是同一波新品，快閃到7月13日，沒有另一個上市月。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_site",
+              "publisher": "璦研司",
+              "title": "【強勢新品】璦研司膠原蛋白胜肽",
+              "url": "https://www.evolsense.com/products/collagenpeptide",
+              "whatItContributes": "2380元、30入、每包4000毫克、岐阜縣、效期2028/08/31。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-17",
+                "platform": "influencer",
+                "signal": "望新聞2026-07-02寫謝欣穎當天出席代言活動，並引進與日本一丸合作的全新膠原蛋白。快閃寫7月3日至7月13日。",
+                "url": "http://www.wannnews.com/2026/07/2026_0561026651.html"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "google",
+                "signal": "Women's Health 2026-07-09仍寫全新膠原蛋白正式登場，每包4000毫克，快閃只到7月13日。",
+                "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71844946/evolsense-collagen-2607/"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "other",
+                "signal": "Dcard女孩板2026-09-25有人揪團，寫謝欣穎代言的膠原、11盒一團一入1628元。這是團購文，不是官網價。",
+                "url": "https://www.dcard.tw/f/girl/p/262209077"
+              }
+            ],
+            "whyTrending": "謝欣穎2026年7月升格代言這包日本一丸膠原，官網12月仍把30入標在2380元。"
+          },
+          "vendor": {
+            "brandOwner": "詠霖生物科技有限公司",
+            "manufacturer": "未知。商品頁與新聞寫日本岐阜縣生產、原裝進口，並與日本一丸共同開發，沒有寫出工廠名稱。",
+            "taiwanImporterOrDistributor": "詠霖生物科技有限公司。官網頁尾地址苗栗縣頭份市中華路951號6樓之1。品傳媒2026-07-03把品牌創辦人與這家公司寫在一起。沒有另寫代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "頁面寫符合ISO 22000與HACCP",
+              "頁面寫經SGS塑化劑、重金屬測試"
+            ],
+            "claimRiskNote": "凝血、用眼疲勞、引導鈣進入骨骼，都超出一般食品可寫的範圍。孕期可安心與「懷孕請先諮詢」同時出現。",
+            "claimedBenefits": [
+              "品牌說法：黑醋栗、葉黃素、膽鹼與維生素K2支撐清晰、水潤的眼神。",
+              "品牌說法：維生素K2引導鈣鎂進入骨骼，並有助維持正常凝血功能。",
+              "品牌說法：維生素C有助促進膠原蛋白合成。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "elaceite 有好研製",
+                "formFactor": "capsule",
+                "isThisProduct": true,
+                "keyIngredients": "每2顆：黑醋栗470毫克、金盞花萃取100毫克、膽鹼164.4毫克、維生素C 13.86毫克、維生素K2 16微克。",
+                "name": "黑醋栗葉黃素晶潤膠囊",
+                "price": "TWD 1980／60顆",
+                "pricePerServing": "TWD 66（每日2顆）",
+                "url": "https://elaceitelab.com/products/blacklutein"
+              },
+              {
+                "brand": "Happy Habit 每日衡好",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：單顆葉黃素5毫克。蝦紅素與DHA毫克當時標待確認。",
+                "name": "每日衡好葉黃素",
+                "price": "TWD 990／30顆",
+                "pricePerServing": "TWD 66（每日2顆）",
+                "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：葉黃素、玉米黃素、蝦紅素、花青素與智利酒果。毫克這次沒有重載。",
+                "name": "初抗抗葉黃素視葉瞬",
+                "price": "TWD 780／60粒",
+                "pricePerServing": "TWD 26（每日2粒）",
+                "url": "https://www.enkibio.com/products/lutein"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "膽鹼164.4毫克與黑醋栗470毫克已經寫明，葉黃素若確定是10毫克，應在成分表直接寫10毫克，不要只寫10%。",
+              "每日1到2顆和每日2顆要合成一句，否則每份66元會被另一種吃法改掉。",
+              "孕期可安心和懷孕請諮詢不要放在同一頁。凝血與用眼疲勞的句子建議拿掉。",
+              "舊款晶亮賦活仍在賣。新品頁要寫和那一瓶差在哪，避免被看成換名。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從妞新聞2026-08-03的全新發表開始，再用Tatler 9月8日確認沒有另一個上市日。成分與1980元以elaceitelab商品頁為準。Marie Claire 2021-05-27證明黑醋栗晶亮賦活是另一款舊品，官網仍另列，所以這顆不標成改版。11月評價寫使用約3個月，和8月開賣沒有衝突。www.elaceite.com.tw 的同名網址這次是404。",
+            "scoutDate": "2026-12-17"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "頁面寫含大豆及其製品。慢性病、長期服用Coumadin或Warfarin、懷孕及四歲以下，食用前請諮詢。同一頁的安心聲明又寫孕期、產後、哺乳可安心食用，兩句並存。",
+            "fullIngredientList": "黑醋栗萃取、金盞花萃取含葉黃素、重酒石酸膽鹼、維生素C、維生素K2。膠囊成分：羥丙基甲基纖維素、純水、鹿角菜膠、氯化鉀。每份以每日2顆計：黑醋栗萃取470毫克、金盞花萃取100毫克（頁面寫足量10%葉黃素，即10毫克）、重酒石酸膽鹼164.4毫克、維生素C 13.86毫克、維生素K2 16微克。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "470毫克",
+                "brandedIngredient": "",
+                "name": "黑醋栗萃取"
+              },
+              {
+                "amountPerServing": "100毫克，頁面寫其中葉黃素10%",
+                "brandedIngredient": "FloraGLO",
+                "name": "金盞花萃取（含葉黃素）"
+              },
+              {
+                "amountPerServing": "164.4毫克",
+                "brandedIngredient": "VitaCholine",
+                "name": "重酒石酸膽鹼"
+              },
+              {
+                "amountPerServing": "13.86毫克",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "16微克",
+                "brandedIngredient": "",
+                "name": "維生素K2"
+              }
+            ],
+            "suggestedUsage": "每日2顆，隨餐食用。"
+          },
+          "id": "elaceite-blackcurrant-lutein",
+          "images": [
+            {
+              "caption": "商品頁主圖。不是成分標示。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://elaceitelab.com/storage/products/01M287CMTCH96J8X4YVAAM3NCC/lg.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-08-03",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.niusnews.com/=P2euei608",
+              "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60顆／瓶",
+                "platform": "elaceite商品頁",
+                "price": 1980,
+                "url": "https://elaceitelab.com/products/blacklutein"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "妞新聞2026年8月3日寫全新發表，Tatler 9月8日仍稱全新推出，11月的4則評價寫使用約1到3個月，和8月開賣對得上。60顆1980元、每日2顆是66元，和每日衡好葉黃素990元30顆、每份66元同一份價，但這瓶多了膽鹼164.4毫克與黑醋栗470毫克。舊款黑醋栗晶亮賦活膠囊2021年就有、官網仍另列，品名不同，這次不把它算成同一盒換包裝。機會是3C複方裡少見把膽鹼毫克寫清楚。風險是頁面同時出現凝血、用眼疲勞與孕期可安心，和警語互相打架。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "妞新聞品牌稿，用結構美容解釋為什麼葉黃素要配膽鹼。",
+                "url": "https://www.niusnews.com/=P2euei608"
+              },
+              {
+                "description": "Tatler專訪周則中，圖說是這顆膠囊全新推出。",
+                "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "首次把重酒石酸膽鹼放進眼神保養。每日2顆。",
+            "promotions": [
+              "待確認。商品頁標價1980元，沒有看到折扣。"
+            ]
+          },
+          "names": {
+            "brand": "elaceite 有好研製",
+            "formFactor": "capsule",
+            "productEn": "Clear & Bright Blackcurrant",
+            "productZh": "黑醋栗葉黃素晶潤膠囊",
+            "variant": "60顆／瓶"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "capsule",
+            "packSize": "60顆／瓶，每顆500毫克",
+            "packagingNotes": "透明膠囊。未開封保存期限2年。開封後旋緊瓶蓋。",
+            "servings": "30（每日2顆）",
+            "userExperience": "2026-11-13與11-25的評價寫盯螢幕後比較不累、戴隱眼仍有神。沒有人寫味道，膠囊通常不討論口味。",
+            "variants": [
+              "60顆／瓶"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://elaceitelab.com/products/blacklutein",
+              "summary": "商品頁4則評價、4張照片。妞新聞與Tatler各1則。總討論量沒有統計。"
+            },
+            "observedDate": "2026-12-17",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "elaceite商品頁",
+              "url": "https://elaceitelab.com/products/blacklutein"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每份黑醋栗萃取470毫克，加上FloraGLO葉黃素",
+              "重酒石酸膽鹼164.4毫克，品牌說是這次眼神配方的核心",
+              "透明膠囊，頁面寫不添加化學色素與賦形劑"
+            ],
+            "marketingAngle": "葉黃素之外，把膽鹼放進3C族的每日眼神膠囊。",
+            "targetAudience": "長時間用3C、戴隱形眼鏡、想把眼神保養放進每日膠囊的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60顆／瓶，每顆500毫克",
+            "price": 1980,
+            "priceNote": "商品頁標價1980元、60顆。每日2顆，60/2=30份，1980/30=66。搜尋摘要裡另一個官網網址寫過每日1到2顆，該頁這次打開是404，每份含量改以這頁的每日2顆為準。",
+            "pricePerServing": 66,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "這4則都是5分，沒有看到抱怨。"
+            ],
+            "commonPraise": [
+              "整天看螢幕的人寫吃了比較有神、比較不累。",
+              "有人寫戴隱眼一整天仍舒服，並說會回購。"
+            ],
+            "observedDate": "2026-12-17",
+            "platforms": [
+              {
+                "platform": "elaceite商品頁",
+                "rating": 5,
+                "ratingCount": 4,
+                "url": "https://elaceitelab.com/products/blacklutein"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "launch_news",
+              "publisher": "妞新聞",
+              "title": "elaceite全新發表黑醋栗葉黃素晶潤膠囊",
+              "url": "https://www.niusnews.com/=P2euei608",
+              "whatItContributes": "2026-08-03全新發表。點名黑醋栗、葉黃素、重酒石酸膽鹼、維生素K2。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "launch_news",
+              "publisher": "Tatler",
+              "title": "眼神保養其實不只一件事",
+              "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant",
+              "whatItContributes": "2026-09-08仍寫全新推出，沒有另一個上市日。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_site",
+              "publisher": "elaceite",
+              "title": "黑醋栗葉黃素晶潤膠囊商品頁",
+              "url": "https://elaceitelab.com/products/blacklutein",
+              "whatItContributes": "1980元、60顆、完整成分與每份毫克、4則評價、與禾有限公司。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "launch_news",
+              "publisher": "Marie Claire",
+              "title": "文青感MIT營養保健食品elaceite有好研製登場",
+              "url": "https://www.marieclaire.com.tw/beauty/health-fitness/57476",
+              "whatItContributes": "用來確認舊款黑醋栗晶亮賦活膠囊在2021-05-27已存在，成分當時沒有葉黃素與膽鹼。這次不把舊款算進本品。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-17",
+                "platform": "google",
+                "signal": "妞新聞2026-08-03品牌新聞，標題寫全新發表黑醋栗葉黃素晶潤膠囊，點名黑醋栗、葉黃素、重酒石酸膽鹼與維生素K2。",
+                "url": "https://www.niusnews.com/=P2euei608"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "google",
+                "signal": "Tatler 2026-09-08圖說仍寫全新推出這顆膠囊，沒有改成另一個上市日。",
+                "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "other",
+                "signal": "商品頁5.0分、4則評價。其中2026-11-13與2026-11-25的留言寫使用約1到3個月。",
+                "url": "https://elaceitelab.com/products/blacklutein"
+              }
+            ],
+            "whyTrending": "2026年8月有好研製把膽鹼放進新的葉黃素膠囊，11月商品頁已有4則五星評價。"
+          },
+          "vendor": {
+            "brandOwner": "有好研製股份有限公司（頁尾寫授權）",
+            "manufacturer": "未知。頁面寫符合ISO 22000與HACCP，沒有寫工廠名稱。",
+            "taiwanImporterOrDistributor": "與禾有限公司（統編85061793）。頁尾寫由該公司經營，食品業登錄字號N-185061793-00000-0。品牌是有好研製授權。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "調節生理機能、調整體質若沒有台灣健康食品許可，不能沿用日本機能性標示食品的寫法。樂飲誌的14天句子風險更高。",
+            "claimedBenefits": [
+              "台灣商品頁與新聞：每瓶1000億個Plasma乳酸菌，具調節生理機能。",
+              "品牌樂飲誌：一次喝500毫升、連續14天有助調整體質。這是品牌轉述，不是這次讀到的論文。",
+              "品牌說法：清爽檸檬、低熱量。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "KIRIN 麒麟",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "每瓶LC-Plasma 1000億個，頁面寫熱處理非活性菌。原料含水、果糖葡萄糖液糖、檸檬果汁、蔗糖素、醋磺內酯鉀。",
+                "name": "iMUSE乳酸菌檸檬水",
+                "price": "TWD 45／500毫升",
+                "pricePerServing": "TWD 45",
+                "url": "https://www.kirin.com.tw/products-detail.php?id=388"
+              },
+              {
+                "brand": "健康好時光",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：8益菌、益生元與後生元。這是粉包，不是飲料。",
+                "name": "純淨暢快益生菌",
+                "price": "上市稿原價 TWD 598／30包。Yahoo 2026-12-10售價299元。",
+                "pricePerServing": "先前日報 TWD 9.97（Yahoo 299元、30包）",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：Next IgY與12株益生菌。毫克這次沒有重載。",
+                "name": "初抗抗益生菌",
+                "price": "TWD 1180／30包",
+                "pricePerServing": "先前日報若每日1包為 TWD 39.33。這次沒有重算頁面。",
+                "url": "https://www.enkibio.com/products/probiotics"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "45元的便利商店價和保健粉的數百元不是同一貨架。若要做差異，應比熱量、糖和菌是不是活的，而不是比每盒單價。",
+              "台灣頁已寫非活性菌。文案若仍說好菌，要和熱處理這句放在一起。",
+              "6月23日和6月24日差一天。包裝或通路頁建議只留一個上市日。",
+              "調節生理機能與14天調整體質不要直接搬日本標示。沒有台灣許可就改成原料說明。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從台灣麒麟2026-07-16消息追到控股公司2026-06-24稿。兩邊差一天，都在6月，沒有更早的台灣販售日。成分改讀台灣商品頁，不用日本國內頁的原料。Dcard補7-11價格與口感，momo箱價用來對45元。好市多是8月的通路擴大。日本原廠頁的223日圓不是台灣售價。",
+            "scoutDate": "2026-12-17"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "台灣商品頁沒有另列過敏原。勿撞擊、冷凍或放在高溫與陽光下。沉澱與色澤變化頁面寫是自然現象。",
+            "fullIngredientList": "台灣商品頁原料：水、果糖葡萄糖液糖、檸檬果汁、檸檬酸、檸檬酸鈉、香料、乳酸菌粉末、檸檬萃取物、甜味劑（蔗糖素）、甜味劑（醋磺內酯鉀）。每100毫升：熱量18大卡、蛋白質0.1公克、脂肪0公克、飽和脂肪0公克、反式脂肪0公克、碳水化合物4.4公克、糖3.8公克、鈉24.6毫克。每瓶500毫升約為熱量90大卡、蛋白質0.5公克、碳水化合物22公克、糖19公克、鈉123毫克。頁面備註：乳酸菌粉末經熱處理，非活性菌，僅作為原料。每瓶1000億個是商品說明與新聞稿的數字，沒有寫在營養表格子裡。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每瓶1000億個。頁面寫經熱處理、非活性菌。",
+                "brandedIngredient": "L. lactis strain Plasma",
+                "name": "LC-Plasma乳酸菌"
+              }
+            ],
+            "suggestedUsage": "開瓶即飲。台灣麒麟2026-08-14活動稿寫推薦每天一瓶。搖勻後喝。開封後冷藏並儘早喝完。"
+          },
+          "id": "kirin-imuse-lemon-water",
+          "images": [
+            {
+              "caption": "台灣商品頁瓶身圖。不是成分標示。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.kirin.com.tw/uploads/90f22b5906be2a351e470371e263b9e1.png"
+            },
+            {
+              "caption": "2026-06-24上市稿的產品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.kirinholdings.com/en/newsroom/release/2026/images/0624_02_ogp.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-06-24",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html",
+              "https://www.kirin.com.tw/news-detail.php?id=760"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日本",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "500毫升",
+                "platform": "台灣麒麟商品頁",
+                "price": 45,
+                "url": "https://www.kirin.com.tw/products-detail.php?id=388"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "500毫升×24入。折後699元，劃線1080元。",
+                "platform": "momo",
+                "price": 1080,
+                "url": "https://www.momoshop.com.tw/product/15445740"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "Dcard 2026-07-10寫活動單件39元、兩件69元。不是常態標價。",
+                "platform": "7-11",
+                "price": 39,
+                "url": "https://www.dcard.tw/f/cvs/p/261800562"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "麒麟飲料2026年6月24日的稿寫當天在台灣開賣、建議售價45元，台灣站消息寫6月23日，差一天、沒有跨月。Dcard 7月10日已有7-11開箱，單瓶活動39元、兩瓶69元，8月14日又寫好市多上架。45元落在便利商店飲料，不是保健櫃上數百元的膠囊。差異是每瓶1000億個經熱處理的LC-Plasma，成分表寫非活性菌，和活菌優酪乳不是同一件事。機會是銅板價和通路廣。風險是調節生理機能、14天調整體質的說法，日本機能性標示不能直接當成台灣健康食品許可。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "控股公司稿的瓶身圖，強調1000億與麒麟標誌。",
+                "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "1000億LC-Plasma乳酸菌，調節生理機能。建議售價45元。",
+            "promotions": [
+              "Dcard 2026-07-10：7-11單件39元、兩件69元。",
+              "momo 24入折後699元、劃線1080元。",
+              "2026-08-14台灣麒麟寫好市多新品上架，活動日期依各店。"
+            ]
+          },
+          "names": {
+            "brand": "KIRIN 麒麟",
+            "formFactor": "drink",
+            "productEn": "KIRIN iMUSE Lactococcus Lemon Water",
+            "productZh": "iMUSE乳酸菌檸檬水",
+            "variant": "500毫升"
+          },
+          "packaging": {
+            "flavours": [
+              "檸檬"
+            ],
+            "formFactor": "drink",
+            "packSize": "500毫升寶特瓶",
+            "packagingNotes": "條碼單瓶4909411089986、一箱4909411089993。保存期限9個月。寶雅、家樂福、美廉社、唐吉訶德也列在商品頁通路。",
+            "servings": "1瓶",
+            "userExperience": "Dcard 2026-07-10寫入口清爽、淡檸檬香、甜度低，比較像有風味的水，適合運動後。只有這一則。",
+            "variants": [
+              "單瓶500毫升",
+              "24入箱"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.dcard.tw/f/cvs/p/261800562",
+              "summary": "Dcard超商板2026-07-10有1則7-11開箱。總討論量沒有統計。"
+            },
+            "observedDate": "2026-12-17",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15445740"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每瓶1000億個LC-Plasma，頁面寫是熱處理後的非活性菌",
+              "500毫升檸檬水，建議售價45元",
+              "7-11、全家、量販與momo都列在通路"
+            ],
+            "marketingAngle": "把日本機能性標示的乳酸菌，做成便利商店買得到的清爽檸檬水。",
+            "targetAudience": "想在便利商店用一瓶飲料補乳酸菌、又不想喝濃優酪的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "500毫升",
+            "price": 45,
+            "priceNote": "代表價用麒麟控股稿的建議售價45元一瓶。一瓶一份，45/1=45。momo 24入劃線1080元，單瓶仍是45元，折後699元是箱購價。Dcard寫7-11活動39元、兩件69元。台灣站消息把上市日寫成6月23日，和6月24日差一天。",
+            "pricePerServing": 45,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "這則開箱沒有寫負評。其他平台待確認。"
+            ],
+            "commonPraise": [
+              "Dcard寫清爽、有淡檸檬香、甜度低，像有風味的水。"
+            ],
+            "observedDate": "2026-12-17",
+            "platforms": [
+              {
+                "platform": "Dcard",
+                "rating": "待確認",
+                "ratingCount": "1則開箱，沒有星等。",
+                "url": "https://www.dcard.tw/f/cvs/p/261800562"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認。這次沒有讀到星等與則數。",
+                "url": "https://www.momoshop.com.tw/product/15445740"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_pr",
+              "publisher": "Kirin Holdings",
+              "title": "KIRIN iMUSE Lactococcus Lemon Water to Launch in Taiwan from June 24",
+              "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html",
+              "whatItContributes": "上市日2026-06-24、建議售價45元、500毫升、麒麟飲料製造出口。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_pr",
+              "publisher": "台灣麒麟",
+              "title": "KIRIN推出全新iMUSE乳酸菌檸檬水",
+              "url": "https://www.kirin.com.tw/news-detail.php?id=760",
+              "whatItContributes": "台灣站2026-07-16消息，上市日寫2026-06-23，通路含7-11、全家、momo。差一天、沒有跨月。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_site",
+              "publisher": "台灣麒麟",
+              "title": "KIRIN iMUSE乳酸菌檸檬水商品頁",
+              "url": "https://www.kirin.com.tw/products-detail.php?id=388",
+              "whatItContributes": "台灣原料全文、每100毫升營養、非活性菌、條碼與通路。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "social",
+              "publisher": "Dcard",
+              "title": "新品控開箱iMUSE乳酸菌飲",
+              "url": "https://www.dcard.tw/f/cvs/p/261800562",
+              "whatItContributes": "2026-07-10已在7-11。活動價與口感。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_pr",
+              "publisher": "台灣麒麟",
+              "title": "iMUSE乳酸菌檸檬水新上市，好市多販售中",
+              "url": "https://www.kirin.com.tw/news-detail.php?id=799",
+              "whatItContributes": "2026-08-14好市多通路上架，不是另一個首日。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-17",
+                "platform": "google",
+                "signal": "麒麟控股2026-06-24稿：當天在台灣開賣，建議售價45元，500毫升，每瓶1000億個LC-Plasma。",
+                "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "other",
+                "signal": "Dcard超商板2026-07-10有人寫7-11看得到，活動單件39元、兩件69元，並描述清爽、甜度低。",
+                "url": "https://www.dcard.tw/f/cvs/p/261800562"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "momo",
+                "signal": "momo 24入箱，頁面顯示折後699元、劃線1080元。1080/24=45，和建議售價一致。",
+                "url": "https://www.momoshop.com.tw/product/15445740"
+              }
+            ],
+            "whyTrending": "2026年6月麒麟把日本iMUSE檸檬水賣進7-11，單瓶建議售價45元，7月已有人開箱。"
+          },
+          "vendor": {
+            "brandOwner": "麒麟飲料株式會社 Kirin Beverage Company, Limited",
+            "manufacturer": "麒麟飲料株式會社。2026-06-24控股公司稿寫由麒麟飲料製造並出口台灣。工廠地址沒有寫。",
+            "taiwanImporterOrDistributor": "台灣麒麟（kirin.com.tw，著作權標 Kirin Taiwan Company）。中文登記全名商品頁沒有寫出，不另猜公司全名。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "調節生理機能、提高工作效率，都不適合寫成食品功效。Prysm的量測句子若被讀成診斷，風險更高。新聞已寫它不是醫療設備，這瓶仍不該沿用。",
+            "claimedBenefits": [
+              "新聞轉述品牌：調節生理機能，幫助提振精神，使思緒靈活、邏輯流暢。",
+              "新聞轉述品牌：提高學習與工作效率。",
+              "新聞轉述：可搭配Prysm iO把體感變成光譜指數。掃描器不是這瓶膠囊的成分。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "Nu Skin 如新",
+                "formFactor": "capsule",
+                "isThisProduct": true,
+                "keyIngredients": "新聞點名植萃、維生素B6、B12、膽鹼。毫克待確認。",
+                "name": "MyND360效率膠囊",
+                "price": "TWD 1450／單瓶，粒數待確認",
+                "pricePerServing": "待確認",
+                "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：GABA、芝麻素、甘胺酸鎂、海藻鈣、維生素B6與B12。毫克這次沒有重載。",
+                "name": "初抗抗GABA鎂益夜",
+                "price": "TWD 1080／60粒",
+                "pricePerServing": "TWD 36（每日2粒）",
+                "url": "https://www.enkibio.com/products/magensium"
+              },
+              {
+                "brand": "克寧 KLIM",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：芝麻素13.6毫克等，一口飲。這次沒有重載全文。",
+                "name": "克寧晚安芝麻素EX精萃配方",
+                "price": "TWD 458／15包",
+                "pricePerServing": "先前日報 TWD 30.53（每日1杯）",
+                "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "先把粒數、每日粒數和B6、B12、膽鹼的毫克補上。沒有這些，1450元無法和1080元的60粒比較。",
+              "植萃沒有寫植物名。若要做差異，應點名原料，而不是只寫天然植萃。",
+              "效率與憶力是兩套配方。銷售頁不要合成同一瓶，否則含量會被混在一起。",
+              "工作效率與調節生理機能的句子要拿掉。Prysm可以當儀器，不要寫進膠囊功效。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從風傳媒2026-03-04的「今日宣布」追到蕃新聞的3月2日。差兩天、都在3月，沒有更早的同名頁，所以上市日採3月4日的見報日，另一天寫在註記。憶力軟膠囊是同稿的另一款，成分不同，這次不另立。官網詳情沒有成分與粒數，含量維持待確認。製造地沒有寫，不標成進口。",
+            "scoutDate": "2026-12-17"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "待確認。商品詳情沒有警語。",
+            "fullIngredientList": "官網商品詳情這次只顯示價格，沒有成分表。風傳媒與蕃新聞寫：天然植萃萃取物、維生素B6、維生素B12、膽鹼。沒有完整順序，也沒有毫克。同稿的憶力軟膠囊是另一款，成分寫紅藻萃取物、葡萄萃取物、維生素E，不併進這瓶。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "維生素B6"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "維生素B12"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "膽鹼"
+              },
+              {
+                "amountPerServing": "待確認。新聞沒有寫是哪一種植物。",
+                "brandedIngredient": "",
+                "name": "天然植萃萃取物"
+              }
+            ],
+            "suggestedUsage": "待確認。商品詳情沒有寫每日幾粒。"
+          },
+          "id": "nuskin-mynd360-sharp-focus",
+          "images": [
+            {
+              "caption": "官網效率膠囊商品圖。不是成分標示。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://image.nuskin.com.tw/supplychain-dev/test/item-adminUpload-prod/item-prod/Focus.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-03-04",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.storm.mg/article/11107789",
+              "https://n.yam.com/Article/20260318176400"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "待確認",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "單瓶。粒數未載。",
+                "platform": "如新台灣官網",
+                "price": 1450,
+                "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "效率膠囊三入組",
+                "platform": "如新台灣官網",
+                "price": 4265,
+                "url": "https://www.nuskin.com.tw/shop/productlist/1406874915348563997"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "風傳媒2026年3月4日寫當天宣布效率膠囊與憶力軟膠囊正式上市，蕃新聞把日期寫成3月2日，兩天都在3月，沒有更早的月份。官網單瓶1450元，粒數和完整成分表沒有從商品詳情讀到，新聞只點名植萃、維生素B6、B12與膽鹼。對照恩基GABA鎂1080元60粒、每份36元，這瓶連每份成本都算不出來，價格先看單瓶。差異是文案把它接上Prysm掃描，不是只賣一罐膠囊。機會是上班族思緒這個切角還沒被膠原飲佔滿。風險是調節生理機能、提高工作效率的句子，以及含量沒有公開。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "風傳媒稿用腦霧、開會語塞當開頭，再帶出兩顆新膠囊。",
+                "url": "https://www.storm.mg/article/11107789"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "效率膠囊：植萃、維生素B6、B12與膽鹼。當天一起上市的還有憶力軟膠囊。",
+            "promotions": [
+              "待確認。單瓶1450元，三入組4265元。沒有看到折扣文案。"
+            ]
+          },
+          "names": {
+            "brand": "Nu Skin 如新",
+            "formFactor": "capsule",
+            "productEn": "MyND360 Sharp Focus",
+            "productZh": "MyND360效率膠囊",
+            "variant": "單瓶。粒數商品詳情沒有載出。"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "capsule",
+            "packSize": "單瓶。粒數待確認。",
+            "packagingNotes": "官網商品圖檔名是Focus.png。瓶身材質與粒數沒有寫在打開的詳情。",
+            "servings": "待確認",
+            "userExperience": "待確認。沒有讀到評價。",
+            "variants": [
+              "單瓶1450元",
+              "三入組4265元"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.storm.mg/article/11107789",
+              "summary": "風傳媒與蕃新聞各1則上市稿。留言數沒有統計。"
+            },
+            "observedDate": "2026-12-17",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "如新台灣官網",
+              "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "MyND360清意睡系列的日間膠囊，和憶力軟膠囊同一天發表",
+              "新聞點名維生素B6、B12與膽鹼",
+              "文案把它接上Prysm iO的量測敘事"
+            ],
+            "marketingAngle": "用一瓶日間膠囊，對上稿裡說的腦霧和開會語塞。",
+            "targetAudience": "覺得開會語塞、盯螢幕想不出東西的上班族，以及稿裡提到的備考與熟齡。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "單瓶。粒數未載。",
+            "price": 1450,
+            "priceNote": "代表價用官網單瓶1450元。三入組4265元，4265/3=1421.67，低於單瓶，但是組合價。粒數與每日幾粒沒有讀到，每份價格留空。製造地沒有寫，isImported不標成進口。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-17",
+            "platforms": [
+              {
+                "platform": "如新台灣官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "launch_news",
+              "publisher": "風傳媒",
+              "title": "Nu Skin推MyND360效率膠囊與憶力軟膠囊",
+              "url": "https://www.storm.mg/article/11107789",
+              "whatItContributes": "2026-03-04當天宣布正式上市。效率膠囊的成分類別。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "launch_news",
+              "publisher": "蕃新聞",
+              "title": "Nu Skin推MyND360清意睡系列",
+              "url": "https://n.yam.com/Article/20260318176400",
+              "whatItContributes": "寫3月2日正式上市。和3月4日差兩天，沒有跨月。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_site",
+              "publisher": "如新台灣",
+              "title": "效率膠囊商品頁",
+              "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698",
+              "whatItContributes": "單瓶1450元。成分表沒有載出。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "ecommerce",
+              "publisher": "如新台灣",
+              "title": "MyND360清意睡系列",
+              "url": "https://www.nuskin.com.tw/shop/productlist/1406874915348563997",
+              "whatItContributes": "三入組4265元，確認效率和憶力是兩條SKU。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-17",
+                "platform": "google",
+                "signal": "風傳媒2026-03-04寫當天宣布效率膠囊與憶力軟膠囊正式上市，並點名植萃、維生素B6、B12與膽鹼。",
+                "url": "https://www.storm.mg/article/11107789"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "google",
+                "signal": "蕃新聞2026-03-18稿，頁面註記5月9日更新，把上市日寫成3月2日。和3月4日差兩天，都在3月。",
+                "url": "https://n.yam.com/Article/20260318176400"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "other",
+                "signal": "台灣官網單瓶仍標1450元。三入組系列頁標4265元。",
+                "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+              }
+            ],
+            "whyTrending": "如新2026年3月把MyND360效率膠囊和憶力軟膠囊一起送上台灣官網，單瓶仍標1450元。"
+          },
+          "vendor": {
+            "brandOwner": "Nu Skin。台灣販售頁是如新台灣官網。",
+            "manufacturer": "未知。商品詳情這次沒有寫工廠或代工廠。",
+            "taiwanImporterOrDistributor": "如新台灣（nuskin.com.tw）。登記全名與地址沒有出現在打開的商品詳情，不另猜。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "頁面寫投保國泰產險1516字第114PD02902號"
+            ],
+            "claimRiskNote": "調整體質、排便順暢、改變細菌叢，都要避免寫成治療。雙專利只有品牌自己的句子，沒有號碼。",
+            "claimedBenefits": [
+              "品牌說法：調整體質，幫助消化，使排便更順暢。",
+              "品牌說法：每粒150億活菌，DigeZyme協助分解脂肪、乳糖、澱粉、蛋白質與纖維。",
+              "品牌說法：菊苣纖維幫助改變細菌叢生態、維持消化道機能。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "Veggie Care",
+                "formFactor": "capsule",
+                "isThisProduct": true,
+                "keyIngredients": "LP28、LRH113、LRH09、BAL06、BL986、BC1031。頁面寫每粒150億。DigeZyme與菊苣纖維毫克待確認。",
+                "name": "植物乳桿菌膠囊",
+                "price": "TWD 980／30粒",
+                "pricePerServing": "TWD 32.67（每日1粒）",
+                "url": "https://ilha.tw/product/329/"
+              },
+              {
+                "brand": "恩基生醫",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：Next IgY與12株益生菌。菌數這次沒有重載。",
+                "name": "初抗抗益生菌",
+                "price": "TWD 1180／30包",
+                "pricePerServing": "先前日報 TWD 39.33（每日1包）",
+                "url": "https://www.enkibio.com/products/probiotics"
+              },
+              {
+                "brand": "馬修嚴選",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報讀過標示。這次不重抄毫克。",
+                "name": "益妍優格益生菌",
+                "price": "TWD 1650／30包",
+                "pricePerServing": "先前日報 TWD 55（每日1包）",
+                "url": "https://www.matthewschoice.com/products/info/i2026033101"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "150億是整粒合計。若要做差異，把6株各自的菌數分開寫，現在只有LP28和LRH113有原料名。",
+              "DigeZyme和菊苣纖維沒有毫克。純素膠囊若把這兩個數字補上，才比得過粉包的每日成本。",
+              "乳糖酶和無過敏原要說明來源。素食者會先看這一句。",
+              "代工廠沒有具名。頁面已寫20年益生菌大廠，補上廠名會比雙專利的口號有用。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從2026-06-16的品牌新聞開始，新聞列表同一天有這則，商品頁的6株菌和稿子一致。沒有找到外部媒體重寫這個日期，所以新鮮度靠品牌兩頁對到同一天，並在這裡註明。2018年8月與2021年6月的舊稿證明它是改版，原上市寫在originalLaunch。2021年的試吃滿意度不拿來當新版口碑。豌豆波叮艿昔與植感美姬粉是同站其他新品，這次不收。",
+            "scoutDate": "2026-12-17"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "品牌寫100%純素、無過敏原。成分有乳糖酶，沒有說明是不是乳來源。有在服藥或治療中，食用前先問醫師。膠囊殼材質待確認。",
+            "fullIngredientList": "麥芽糊精、SynForU-ImmuUp功能性益生菌（植物乳桿菌LP28、鼠李糖乳桿菌LRH113）、微結晶狀α-纖維素、DigeZyme綜合酵素（麥芽糊精、α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶）、菊苣纖維、乳雙歧桿菌BAL06、鼠李糖乳桿菌LRH09、長雙歧桿菌BL986、凝乳芽孢桿菌BC1031、硬脂酸鎂。每粒0.5公克。頁面寫1粒150億活菌。膠囊殼材質沒有另列。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "頁面寫1粒150億活菌。各株的毫克與個別菌數待確認。",
+                "brandedIngredient": "SynForU-ImmuUp（LP28、LRH113）以及BAL06、LRH09、BL986、BC1031",
+                "name": "綜合益生菌"
+              },
+              {
+                "amountPerServing": "待確認。成分列出α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶，沒有毫克。",
+                "brandedIngredient": "DigeZyme",
+                "name": "綜合酵素"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "菊苣纖維"
+              }
+            ],
+            "suggestedUsage": "每日1粒，配水。吞膠囊困難可打開，用溫水沖。"
+          },
+          "id": "veggiecare-plantarum-capsule",
+          "images": [
+            {
+              "caption": "品牌頁分享圖。沒有讀到獨立的商品瓶身或成分標示照片。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://veggiecare.ilha.tw/dist/images/og_img.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-06-16",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://veggiecare.ilha.tw/news/newpro2",
+              "https://veggiecare.ilha.tw/news"
+            ],
+            "originalLaunch": "2018-08第一版；2021-06純素植物乳桿菌2.0",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30粒／包",
+                "platform": "Veggie Care商城",
+                "price": 980,
+                "url": "https://ilha.tw/product/329/"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "定期購單包。5包標3900元。",
+                "platform": "Veggie Care商城",
+                "price": 780,
+                "url": "https://ilha.tw/ec/product/category/16"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "品牌2026年6月16日的商品情報寫新版正式上市，新聞列表同一天也有這則，商品頁的6株菌和那則稿一致。這條產品線2018年8月就有第一版、2021年6月有2.0，所以這次是加4株菌、酵素與菊苣纖維的改版，不是全新品牌。單包980元、每日1粒是32.67元，低於恩基初抗抗益生菌1180元30包，也低於馬修益妍1650元30包。差異是純素膠囊和頁面寫的每粒150億。機會是素食價格帶比較好進。風險是代工廠沒有具名，調整體質和排便順暢的句子要收斂。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌新聞用飯後悶脹當開頭，再列出新加的4株菌。",
+                "url": "https://veggiecare.ilha.tw/news/newpro2"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "6種益生菌加1種酵素加1種益生元。每天1粒，每粒150億。",
+            "promotions": [
+              "單包980元。",
+              "定期購780元。",
+              "5包3900元。",
+              "品牌稿寫成分升級不加價。"
+            ]
+          },
+          "names": {
+            "brand": "Veggie Care",
+            "formFactor": "capsule",
+            "productEn": "無英文品名。商品頁只用中文品名。",
+            "productZh": "植物乳桿菌膠囊",
+            "variant": "30粒／包"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "capsule",
+            "packSize": "30粒／包，每粒0.5公克",
+            "packagingNotes": "常溫。保存期限2年。避免潮濕與陽光。膠囊殼材質沒有寫。",
+            "servings": "30",
+            "userExperience": "待確認。沒有讀到2026年新版的評價。2021年2.0的試吃分數不套用。",
+            "variants": [
+              "單包980元",
+              "定期購780元",
+              "5包3900元"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://veggiecare.ilha.tw/news",
+              "summary": "品牌新聞列表有2026-06-16一則。外部討論量沒有統計。"
+            },
+            "observedDate": "2026-12-17",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "Veggie Care商城",
+              "url": "https://ilha.tw/product/329/"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "6株菌，頁面寫每粒150億",
+              "加上DigeZyme與菊苣纖維",
+              "純素，單包980元、30天"
+            ],
+            "marketingAngle": "素食膠囊把益生菌、酵素和菊苣纖維收成每天一粒。",
+            "targetAudience": "吃素、想用一粒膠囊補益生菌與酵素的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30粒／包，每粒0.5公克",
+            "price": 980,
+            "priceNote": "代表價用商城單包980元。每日1粒，30粒是30份，980/30=32.666…，取32.67。定期購780元、5包3900元是另一個方案。品牌稿寫成分升級不加價，沒有寫舊價。",
+            "pricePerServing": 32.67,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。2021年舊稿的試吃滿意度是2.0，不套用在2026年新版。"
+            ],
+            "observedDate": "2026-12-17",
+            "platforms": [
+              {
+                "platform": "Veggie Care商城",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://ilha.tw/product/329/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_pr",
+              "publisher": "Veggie Care",
+              "title": "植物乳桿菌膠囊新版正式上市",
+              "url": "https://veggiecare.ilha.tw/news/newpro2",
+              "whatItContributes": "2026-06-16新版上市，列出新增的4株菌。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_site",
+              "publisher": "Veggie Care",
+              "title": "Veggie Care最新消息",
+              "url": "https://veggiecare.ilha.tw/news",
+              "whatItContributes": "新聞列表同樣把這則標在2026.06.16，沒有另一個日期。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_site",
+              "publisher": "Veggie Care",
+              "title": "植物乳桿菌膠囊商品規格",
+              "url": "https://veggiecare.ilha.tw/product/veggieprobio",
+              "whatItContributes": "完整成分、每日1粒、每粒0.5公克、150億、一樂鶴地址。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "ecommerce",
+              "publisher": "一樂鶴",
+              "title": "植物乳桿菌膠囊商城",
+              "url": "https://ilha.tw/product/329/",
+              "whatItContributes": "單包980元，並重述6株菌升級。"
+            },
+            {
+              "accessed": "2026-12-17",
+              "channel": "brand_pr",
+              "publisher": "Veggie Care",
+              "title": "純素植物乳桿菌2.0成功上市",
+              "url": "https://veggiecare.ilha.tw/news/veganprobiotic",
+              "whatItContributes": "2018年8月第一版、2021年6月2.0。用來填原上市時間。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-17",
+                "platform": "google",
+                "signal": "品牌2026-06-16商品情報寫新版正式上市，在LP28、LRH113之外加LRH09、BAL06、BL986、BC1031。",
+                "url": "https://veggiecare.ilha.tw/news/newpro2"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "other",
+                "signal": "商城單包980元，定期購780元，5包3900元。頁面仍寫6株菌的升級。",
+                "url": "https://ilha.tw/product/329/"
+              },
+              {
+                "observedDate": "2026-12-17",
+                "platform": "google",
+                "signal": "2021-05-29的舊稿寫2018年8月第一版、2021年6月2.0。用來確認這次是改版，不是第一代。",
+                "url": "https://veggiecare.ilha.tw/news/veganprobiotic"
+              }
+            ],
+            "whyTrending": "Veggie Care 2026年6月把植物乳桿菌膠囊加成6株菌，官網單包仍是980元、30粒。"
+          },
+          "vendor": {
+            "brandOwner": "一樂鶴股份有限公司",
+            "manufacturer": "未知。頁面寫協同做了20年益生菌的大廠，沒有寫出廠名。負責廠商是一樂鶴。",
+            "taiwanImporterOrDistributor": "一樂鶴股份有限公司。地址新北市三重區捷運路39號2樓。食品業登錄字號A-152718686-00000-1。沒有另寫進口商。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-17 保健新品"
+    },
+    {
+      "channelsCovered": [
         "news",
         "brand_pr",
         "influencer",
@@ -12346,6 +13780,283 @@ window.PRODUCT_CATALOG = {
     },
     {
       "claims": {
+        "certifications": [
+          "頁面寫符合ISO 22000與HACCP",
+          "頁面寫經SGS塑化劑、重金屬測試"
+        ],
+        "claimRiskNote": "凝血、用眼疲勞、引導鈣進入骨骼，都超出一般食品可寫的範圍。孕期可安心與「懷孕請先諮詢」同時出現。",
+        "claimedBenefits": [
+          "品牌說法：黑醋栗、葉黃素、膽鹼與維生素K2支撐清晰、水潤的眼神。",
+          "品牌說法：維生素K2引導鈣鎂進入骨骼，並有助維持正常凝血功能。",
+          "品牌說法：維生素C有助促進膠原蛋白合成。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "elaceite 有好研製",
+            "formFactor": "capsule",
+            "isThisProduct": true,
+            "keyIngredients": "每2顆：黑醋栗470毫克、金盞花萃取100毫克、膽鹼164.4毫克、維生素C 13.86毫克、維生素K2 16微克。",
+            "name": "黑醋栗葉黃素晶潤膠囊",
+            "price": "TWD 1980／60顆",
+            "pricePerServing": "TWD 66（每日2顆）",
+            "url": "https://elaceitelab.com/products/blacklutein"
+          },
+          {
+            "brand": "Happy Habit 每日衡好",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：單顆葉黃素5毫克。蝦紅素與DHA毫克當時標待確認。",
+            "name": "每日衡好葉黃素",
+            "price": "TWD 990／30顆",
+            "pricePerServing": "TWD 66（每日2顆）",
+            "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：葉黃素、玉米黃素、蝦紅素、花青素與智利酒果。毫克這次沒有重載。",
+            "name": "初抗抗葉黃素視葉瞬",
+            "price": "TWD 780／60粒",
+            "pricePerServing": "TWD 26（每日2粒）",
+            "url": "https://www.enkibio.com/products/lutein"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "膽鹼164.4毫克與黑醋栗470毫克已經寫明，葉黃素若確定是10毫克，應在成分表直接寫10毫克，不要只寫10%。",
+          "每日1到2顆和每日2顆要合成一句，否則每份66元會被另一種吃法改掉。",
+          "孕期可安心和懷孕請諮詢不要放在同一頁。凝血與用眼疲勞的句子建議拿掉。",
+          "舊款晶亮賦活仍在賣。新品頁要寫和那一瓶差在哪，避免被看成換名。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從妞新聞2026-08-03的全新發表開始，再用Tatler 9月8日確認沒有另一個上市日。成分與1980元以elaceitelab商品頁為準。Marie Claire 2021-05-27證明黑醋栗晶亮賦活是另一款舊品，官網仍另列，所以這顆不標成改版。11月評價寫使用約3個月，和8月開賣沒有衝突。www.elaceite.com.tw 的同名網址這次是404。",
+        "scoutDate": "2026-12-17"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "頁面寫含大豆及其製品。慢性病、長期服用Coumadin或Warfarin、懷孕及四歲以下，食用前請諮詢。同一頁的安心聲明又寫孕期、產後、哺乳可安心食用，兩句並存。",
+        "fullIngredientList": "黑醋栗萃取、金盞花萃取含葉黃素、重酒石酸膽鹼、維生素C、維生素K2。膠囊成分：羥丙基甲基纖維素、純水、鹿角菜膠、氯化鉀。每份以每日2顆計：黑醋栗萃取470毫克、金盞花萃取100毫克（頁面寫足量10%葉黃素，即10毫克）、重酒石酸膽鹼164.4毫克、維生素C 13.86毫克、維生素K2 16微克。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "470毫克",
+            "brandedIngredient": "",
+            "name": "黑醋栗萃取"
+          },
+          {
+            "amountPerServing": "100毫克，頁面寫其中葉黃素10%",
+            "brandedIngredient": "FloraGLO",
+            "name": "金盞花萃取（含葉黃素）"
+          },
+          {
+            "amountPerServing": "164.4毫克",
+            "brandedIngredient": "VitaCholine",
+            "name": "重酒石酸膽鹼"
+          },
+          {
+            "amountPerServing": "13.86毫克",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "16微克",
+            "brandedIngredient": "",
+            "name": "維生素K2"
+          }
+        ],
+        "suggestedUsage": "每日2顆，隨餐食用。"
+      },
+      "id": "elaceite-blackcurrant-lutein",
+      "images": [
+        {
+          "caption": "商品頁主圖。不是成分標示。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://elaceitelab.com/storage/products/01M287CMTCH96J8X4YVAAM3NCC/lg.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-08-03",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.niusnews.com/=P2euei608",
+          "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60顆／瓶",
+            "platform": "elaceite商品頁",
+            "price": 1980,
+            "url": "https://elaceitelab.com/products/blacklutein"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "妞新聞2026年8月3日寫全新發表，Tatler 9月8日仍稱全新推出，11月的4則評價寫使用約1到3個月，和8月開賣對得上。60顆1980元、每日2顆是66元，和每日衡好葉黃素990元30顆、每份66元同一份價，但這瓶多了膽鹼164.4毫克與黑醋栗470毫克。舊款黑醋栗晶亮賦活膠囊2021年就有、官網仍另列，品名不同，這次不把它算成同一盒換包裝。機會是3C複方裡少見把膽鹼毫克寫清楚。風險是頁面同時出現凝血、用眼疲勞與孕期可安心，和警語互相打架。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "妞新聞品牌稿，用結構美容解釋為什麼葉黃素要配膽鹼。",
+            "url": "https://www.niusnews.com/=P2euei608"
+          },
+          {
+            "description": "Tatler專訪周則中，圖說是這顆膠囊全新推出。",
+            "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "首次把重酒石酸膽鹼放進眼神保養。每日2顆。",
+        "promotions": [
+          "待確認。商品頁標價1980元，沒有看到折扣。"
+        ]
+      },
+      "names": {
+        "brand": "elaceite 有好研製",
+        "formFactor": "capsule",
+        "productEn": "Clear & Bright Blackcurrant",
+        "productZh": "黑醋栗葉黃素晶潤膠囊",
+        "variant": "60顆／瓶"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "capsule",
+        "packSize": "60顆／瓶，每顆500毫克",
+        "packagingNotes": "透明膠囊。未開封保存期限2年。開封後旋緊瓶蓋。",
+        "servings": "30（每日2顆）",
+        "userExperience": "2026-11-13與11-25的評價寫盯螢幕後比較不累、戴隱眼仍有神。沒有人寫味道，膠囊通常不討論口味。",
+        "variants": [
+          "60顆／瓶"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://elaceitelab.com/products/blacklutein",
+          "summary": "商品頁4則評價、4張照片。妞新聞與Tatler各1則。總討論量沒有統計。"
+        },
+        "observedDate": "2026-12-17",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "elaceite商品頁",
+          "url": "https://elaceitelab.com/products/blacklutein"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每份黑醋栗萃取470毫克，加上FloraGLO葉黃素",
+          "重酒石酸膽鹼164.4毫克，品牌說是這次眼神配方的核心",
+          "透明膠囊，頁面寫不添加化學色素與賦形劑"
+        ],
+        "marketingAngle": "葉黃素之外，把膽鹼放進3C族的每日眼神膠囊。",
+        "targetAudience": "長時間用3C、戴隱形眼鏡、想把眼神保養放進每日膠囊的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60顆／瓶，每顆500毫克",
+        "price": 1980,
+        "priceNote": "商品頁標價1980元、60顆。每日2顆，60/2=30份，1980/30=66。搜尋摘要裡另一個官網網址寫過每日1到2顆，該頁這次打開是404，每份含量改以這頁的每日2顆為準。",
+        "pricePerServing": 66,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "這4則都是5分，沒有看到抱怨。"
+        ],
+        "commonPraise": [
+          "整天看螢幕的人寫吃了比較有神、比較不累。",
+          "有人寫戴隱眼一整天仍舒服，並說會回購。"
+        ],
+        "observedDate": "2026-12-17",
+        "platforms": [
+          {
+            "platform": "elaceite商品頁",
+            "rating": 5,
+            "ratingCount": 4,
+            "url": "https://elaceitelab.com/products/blacklutein"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "launch_news",
+          "publisher": "妞新聞",
+          "title": "elaceite全新發表黑醋栗葉黃素晶潤膠囊",
+          "url": "https://www.niusnews.com/=P2euei608",
+          "whatItContributes": "2026-08-03全新發表。點名黑醋栗、葉黃素、重酒石酸膽鹼、維生素K2。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "launch_news",
+          "publisher": "Tatler",
+          "title": "眼神保養其實不只一件事",
+          "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant",
+          "whatItContributes": "2026-09-08仍寫全新推出，沒有另一個上市日。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_site",
+          "publisher": "elaceite",
+          "title": "黑醋栗葉黃素晶潤膠囊商品頁",
+          "url": "https://elaceitelab.com/products/blacklutein",
+          "whatItContributes": "1980元、60顆、完整成分與每份毫克、4則評價、與禾有限公司。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "launch_news",
+          "publisher": "Marie Claire",
+          "title": "文青感MIT營養保健食品elaceite有好研製登場",
+          "url": "https://www.marieclaire.com.tw/beauty/health-fitness/57476",
+          "whatItContributes": "用來確認舊款黑醋栗晶亮賦活膠囊在2021-05-27已存在，成分當時沒有葉黃素與膽鹼。這次不把舊款算進本品。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-17",
+            "platform": "google",
+            "signal": "妞新聞2026-08-03品牌新聞，標題寫全新發表黑醋栗葉黃素晶潤膠囊，點名黑醋栗、葉黃素、重酒石酸膽鹼與維生素K2。",
+            "url": "https://www.niusnews.com/=P2euei608"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "google",
+            "signal": "Tatler 2026-09-08圖說仍寫全新推出這顆膠囊，沒有改成另一個上市日。",
+            "url": "https://www.tatlerasia.com/style/beauty/eye-care-lutein-elaceite-structural-beauty-zh-hant"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "other",
+            "signal": "商品頁5.0分、4則評價。其中2026-11-13與2026-11-25的留言寫使用約1到3個月。",
+            "url": "https://elaceitelab.com/products/blacklutein"
+          }
+        ],
+        "whyTrending": "2026年8月有好研製把膽鹼放進新的葉黃素膠囊，11月商品頁已有4則五星評價。"
+      },
+      "vendor": {
+        "brandOwner": "有好研製股份有限公司（頁尾寫授權）",
+        "manufacturer": "未知。頁面寫符合ISO 22000與HACCP，沒有寫工廠名稱。",
+        "taiwanImporterOrDistributor": "與禾有限公司（統編85061793）。頁尾寫由該公司經營，食品業登錄字號N-185061793-00000-0。品牌是有好研製授權。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [],
         "claimRiskNote": "免疫、調整體質、排便順暢與臨床試驗字樣同時出現。一般食品若寫成治療或保證吸收，有宣稱風險。菌數未標，也不能用高菌數去對標。",
         "claimedBenefits": [
@@ -13759,6 +15470,307 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "恩基生醫股份有限公司",
         "manufacturer": "未知。頁面把製造廠商或國內負責廠商寫成恩基生醫股份有限公司，地址是桃園市桃園區復興路186號20樓，沒有另寫充填廠。",
         "taiwanImporterOrDistributor": "恩基生醫股份有限公司。食品業者登錄字號 H-193783366-00000-0。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "「臨床研究有效含量」「吸收提高數倍」與美顏加乘，都是食品容易被看成療效或吸收率的說法。頁面沒有附研究出處。",
+        "claimedBenefits": [
+          "品牌與營養師說法：每包4000毫克小分子膠原，臨床研究一天2500毫克就是有效含量。",
+          "品牌說法：彈力蛋白100毫克符合膠原與彈力蛋白40比1，蛋白聚醣依一丸配比可加乘。",
+          "品牌說法：不含糖、果汁粉、香料、色素，也不含雌激素。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "璦研司 EVOLSENSE",
+            "formFactor": "powder",
+            "isThisProduct": true,
+            "keyIngredients": "每包魚膠原4000毫克。彈力蛋白新聞寫100毫克。蛋白聚醣、玻尿酸、維生素C毫克待確認。",
+            "name": "膠原蛋白胜肽",
+            "price": "TWD 2380／30入",
+            "pricePerServing": "待確認。每日包數沒有寫。",
+            "url": "https://www.evolsense.com/products/collagenpeptide"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報讀到的購健康頁：韓國小分子膠原與穀胱甘肽等，這次沒有重載毫克。",
+            "name": "每日煥采C膠原粉",
+            "price": "TWD 1380／30包",
+            "pricePerServing": "先前日報以每日2包計 TWD 92",
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "每包極美雙胜膠原6000毫克。其餘毫克先前日報標待確認。",
+            "name": "娘家美日膠原青春飲",
+            "price": "TWD 850／10包（劃線1190）",
+            "pricePerServing": "TWD 85",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "brand": "ZLO",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：膠原7200毫克等，這次沒有重載。",
+            "name": "蔓越莓膠原蛋白飲",
+            "price": "TWD 1280／8入",
+            "pricePerServing": "TWD 160",
+            "url": "https://lxz.com.tw/product/OBC001"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把完整成分順序和彈力蛋白、蛋白聚醣、玻尿酸、維生素C的每包毫克印在商品頁，現在只有膠原4000毫克是穩定的。",
+          "寫明每日幾包。沒有這個數字，2380元的每份成本算不出來，比價會落在單盒而不是每日。",
+          "若要做差異，可把40比1的彈力蛋白與蛋白聚醣毫克做成可核對的表，而不是只寫一丸配比。",
+          "代言熱度集中在7月。後面的銷售頁要有評價，不然9月以後只剩揪團文。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從謝欣穎代言稿追到望新聞2026-07-02的「今（2）日」，再用品傳媒7月3日與Women's Health 7月9日對到同一波，三星傳媒7月10日沒有改成另一個月。光之飲是同活動的升級款，這次不收。毫克除了膠原4000與新聞裡的彈力蛋白100，其餘沒有。沒有寫個人聯絡方式。",
+        "scoutDate": "2026-12-17"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "頁面寫不含糖、果汁粉、香料、色素，也不含雌激素。魚類與其他過敏原沒有另列，待確認。",
+        "fullIngredientList": "官網、輕食代與2026年7月的新聞都沒有完整成分順序。已寫出的是：每包純魚膠原蛋白4000毫克、平均分子量小於1000 Da、膠原三胜肽、法國鱈魚彈力蛋白、一丸專利蛋白聚醣（鮭魚鼻軟骨萃取）、專利流行鏈球菌玻尿酸、微脂體維生素C。新聞另寫彈力蛋白100毫克，官網沒有重寫這個毫克。蛋白聚醣、玻尿酸、維生素C的毫克都沒有。頁面寫不含糖、果汁粉、香料、色素，也不含雌激素。輔料順序待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每包4000毫克。每日幾包待確認，所以這不是已核定的每日份量。",
+            "brandedIngredient": "日本一丸膠原三胜肽",
+            "name": "魚膠原蛋白胜肽"
+          },
+          {
+            "amountPerServing": "新聞寫100毫克。官網沒有重寫毫克。",
+            "brandedIngredient": "法國鱈魚彈力蛋白",
+            "name": "彈力蛋白"
+          },
+          {
+            "amountPerServing": "待確認。新聞只寫符合一丸實驗室配比，沒有毫克。",
+            "brandedIngredient": "一丸專利蛋白聚醣",
+            "name": "蛋白聚醣"
+          },
+          {
+            "amountPerServing": "待確認。官網寫法定最高量，沒有數字。",
+            "brandedIngredient": "流行鏈球菌玻尿酸",
+            "name": "玻尿酸"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "微脂體維生素C",
+            "name": "維生素C"
+          }
+        ],
+        "suggestedUsage": "商品頁沒有寫每日幾包。三星傳媒引營養師說臨床研究一天2500毫克即為有效含量，本品每包4000毫克。每日包數待確認。"
+      },
+      "id": "evolsense-collagen-peptide",
+      "images": [
+        {
+          "caption": "官網商品圖。不是成分標示。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/6a8f9cd0b5ce5a59277404f2/original.jpg?1787796688=&owner_id=5f3b9d4e70e52e000e41995e"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07-02",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "http://www.wannnews.com/2026/07/2026_0561026651.html",
+          "https://pinnews.com.tw/archives/65612"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日本",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30入／盒",
+            "platform": "璦研司官網",
+            "price": 2380,
+            "url": "https://www.evolsense.com/products/collagenpeptide"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30入／盒",
+            "platform": "LaLaLife輕食代",
+            "price": 2380,
+            "url": "https://www.lalalife.cc/zh-TW/products/%E7%92%A6%E7%A0%94%E5%8F%B8%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年7月2日的代言活動把這包和光之飲一起送出，品傳媒7月3日、Women's Health 7月9日與三星傳媒7月10日都還在同一波，快閃寫到7月13日。官網30入2380元，每包膠原4000毫克寫在商品頁，彈力蛋白100毫克只出現在新聞。對照葡萄王每日煥采C 1380元30包、娘家美日膠原青春飲優惠850元10包、ZLO蔓越莓膠原飲1280元8入，這包落在高單價進口粉。差異是岐阜製造與一丸原料，而且頁面強調沒有糖、香料與色素。機會是代言熱度還在近半年，風險是完整成分順序與每日包數都沒公開，美顏和吸收的說法也容易踩到食品宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "謝欣穎白色禮服出席，稿件把膠原和光之飲放成雙品項。",
+            "url": "https://pinnews.com.tw/archives/65612"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "謝欣穎",
+            "platform": "代言活動",
+            "url": "http://www.wannnews.com/2026/07/2026_0561026651.html"
+          }
+        ],
+        "keyMessaging": "留住光，留住此刻。每包4000毫克，日本一丸。",
+        "promotions": [
+          "望新聞與品傳媒都寫2026-07-03至2026-07-13快閃。",
+          "官網標價2380元。Dcard有人寫11盒團一入1628元，不是官網價。"
+        ]
+      },
+      "names": {
+        "brand": "璦研司 EVOLSENSE",
+        "formFactor": "powder",
+        "productEn": "Collagen Peptide。官網網址用這個英文，包裝上的英文品名沒有另寫。",
+        "productZh": "膠原蛋白胜肽",
+        "variant": "30入／盒"
+      },
+      "packaging": {
+        "flavours": [
+          "頁面寫易溶解、無腥味。口味名稱沒有。"
+        ],
+        "formFactor": "powder",
+        "packSize": "30入／盒",
+        "packagingNotes": "粉包。產地標日本岐阜縣，效期寫2028/08/31。獨立包材的材質沒有寫。",
+        "servings": "待確認。每日包數沒有寫。",
+        "userExperience": "待確認。沒有讀到喝過的評價。",
+        "variants": [
+          "30入／盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.dcard.tw/f/girl/p/262209077",
+          "summary": "2026-09-25 Dcard女孩板有1則揪團。總討論量沒有統計。"
+        },
+        "observedDate": "2026-12-17",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "璦研司官網",
+          "url": "https://www.evolsense.com/products/collagenpeptide"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包魚膠原蛋白4000毫克，平均分子量小於1000 Da",
+          "日本一丸共同開發，產地標日本岐阜縣",
+          "加上彈力蛋白與蛋白聚醣，頁面寫不含糖、香料、色素與雌激素"
+        ],
+        "marketingAngle": "謝欣穎把日本一丸的單純膠原粉，說成忙的時候也能每天留住的那一包。",
+        "targetAudience": "想把膠原補進每日保養、在意來源與添加物的女性。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30入／盒",
+        "price": 2380,
+        "priceNote": "代表標價用官網與輕食代同一天讀到的2380元、30包，效期都寫2028/08/31。商品頁寫每包4000毫克，沒有寫每日幾包，所以份數與每份價格留空。若硬以每日1包估算是2380/30=79.33，這次不採用。Dcard 2026-09-25的1628元是11盒團購，不是官網標價。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。沒有讀到使用後評價。"
+        ],
+        "observedDate": "2026-12-17",
+        "platforms": [
+          {
+            "platform": "璦研司官網",
+            "rating": "待確認",
+            "ratingCount": "待確認。頁面有評價元件，這次沒有讀到分數與則數。",
+            "url": "https://www.evolsense.com/products/collagenpeptide"
+          },
+          {
+            "platform": "Dcard",
+            "rating": "待確認",
+            "ratingCount": "1則揪團文，不是商品評價。",
+            "url": "https://www.dcard.tw/f/girl/p/262209077"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "launch_news",
+          "publisher": "望新聞",
+          "title": "留住光 留住此刻 謝欣穎出席璦研司新品膠原蛋白代言活動",
+          "url": "http://www.wannnews.com/2026/07/2026_0561026651.html",
+          "whatItContributes": "2026-07-02當天出席，並宣布一丸膠原。快閃7月3日至13日。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "launch_news",
+          "publisher": "品傳媒",
+          "title": "留住光 璦研司攜手謝欣穎四年同行 日本一丸膠原蛋白重磅登場",
+          "url": "https://pinnews.com.tw/archives/65612",
+          "whatItContributes": "2026-07-03稿。每包4000毫克、彈力蛋白100毫克，並寫出詠霖生物科技有限公司。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "launch_news",
+          "publisher": "Women's Health",
+          "title": "顏值經濟持續升溫！全新日本膠原蛋白正式登場",
+          "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71844946/evolsense-collagen-2607/",
+          "whatItContributes": "2026-07-09仍是同一波新品，快閃到7月13日，沒有另一個上市月。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_site",
+          "publisher": "璦研司",
+          "title": "【強勢新品】璦研司膠原蛋白胜肽",
+          "url": "https://www.evolsense.com/products/collagenpeptide",
+          "whatItContributes": "2380元、30入、每包4000毫克、岐阜縣、效期2028/08/31。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-17",
+            "platform": "influencer",
+            "signal": "望新聞2026-07-02寫謝欣穎當天出席代言活動，並引進與日本一丸合作的全新膠原蛋白。快閃寫7月3日至7月13日。",
+            "url": "http://www.wannnews.com/2026/07/2026_0561026651.html"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "google",
+            "signal": "Women's Health 2026-07-09仍寫全新膠原蛋白正式登場，每包4000毫克，快閃只到7月13日。",
+            "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71844946/evolsense-collagen-2607/"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "other",
+            "signal": "Dcard女孩板2026-09-25有人揪團，寫謝欣穎代言的膠原、11盒一團一入1628元。這是團購文，不是官網價。",
+            "url": "https://www.dcard.tw/f/girl/p/262209077"
+          }
+        ],
+        "whyTrending": "謝欣穎2026年7月升格代言這包日本一丸膠原，官網12月仍把30入標在2380元。"
+      },
+      "vendor": {
+        "brandOwner": "詠霖生物科技有限公司",
+        "manufacturer": "未知。商品頁與新聞寫日本岐阜縣生產、原裝進口，並與日本一丸共同開發，沒有寫出工廠名稱。",
+        "taiwanImporterOrDistributor": "詠霖生物科技有限公司。官網頁尾地址苗栗縣頭份市中華路951號6樓之1。品傳媒2026-07-03把品牌創辦人與這家公司寫在一起。沒有另寫代理商。"
       }
     },
     {
@@ -17435,6 +19447,295 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "調節生理機能、調整體質若沒有台灣健康食品許可，不能沿用日本機能性標示食品的寫法。樂飲誌的14天句子風險更高。",
+        "claimedBenefits": [
+          "台灣商品頁與新聞：每瓶1000億個Plasma乳酸菌，具調節生理機能。",
+          "品牌樂飲誌：一次喝500毫升、連續14天有助調整體質。這是品牌轉述，不是這次讀到的論文。",
+          "品牌說法：清爽檸檬、低熱量。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "KIRIN 麒麟",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "每瓶LC-Plasma 1000億個，頁面寫熱處理非活性菌。原料含水、果糖葡萄糖液糖、檸檬果汁、蔗糖素、醋磺內酯鉀。",
+            "name": "iMUSE乳酸菌檸檬水",
+            "price": "TWD 45／500毫升",
+            "pricePerServing": "TWD 45",
+            "url": "https://www.kirin.com.tw/products-detail.php?id=388"
+          },
+          {
+            "brand": "健康好時光",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：8益菌、益生元與後生元。這是粉包，不是飲料。",
+            "name": "純淨暢快益生菌",
+            "price": "上市稿原價 TWD 598／30包。Yahoo 2026-12-10售價299元。",
+            "pricePerServing": "先前日報 TWD 9.97（Yahoo 299元、30包）",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：Next IgY與12株益生菌。毫克這次沒有重載。",
+            "name": "初抗抗益生菌",
+            "price": "TWD 1180／30包",
+            "pricePerServing": "先前日報若每日1包為 TWD 39.33。這次沒有重算頁面。",
+            "url": "https://www.enkibio.com/products/probiotics"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "45元的便利商店價和保健粉的數百元不是同一貨架。若要做差異，應比熱量、糖和菌是不是活的，而不是比每盒單價。",
+          "台灣頁已寫非活性菌。文案若仍說好菌，要和熱處理這句放在一起。",
+          "6月23日和6月24日差一天。包裝或通路頁建議只留一個上市日。",
+          "調節生理機能與14天調整體質不要直接搬日本標示。沒有台灣許可就改成原料說明。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從台灣麒麟2026-07-16消息追到控股公司2026-06-24稿。兩邊差一天，都在6月，沒有更早的台灣販售日。成分改讀台灣商品頁，不用日本國內頁的原料。Dcard補7-11價格與口感，momo箱價用來對45元。好市多是8月的通路擴大。日本原廠頁的223日圓不是台灣售價。",
+        "scoutDate": "2026-12-17"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "台灣商品頁沒有另列過敏原。勿撞擊、冷凍或放在高溫與陽光下。沉澱與色澤變化頁面寫是自然現象。",
+        "fullIngredientList": "台灣商品頁原料：水、果糖葡萄糖液糖、檸檬果汁、檸檬酸、檸檬酸鈉、香料、乳酸菌粉末、檸檬萃取物、甜味劑（蔗糖素）、甜味劑（醋磺內酯鉀）。每100毫升：熱量18大卡、蛋白質0.1公克、脂肪0公克、飽和脂肪0公克、反式脂肪0公克、碳水化合物4.4公克、糖3.8公克、鈉24.6毫克。每瓶500毫升約為熱量90大卡、蛋白質0.5公克、碳水化合物22公克、糖19公克、鈉123毫克。頁面備註：乳酸菌粉末經熱處理，非活性菌，僅作為原料。每瓶1000億個是商品說明與新聞稿的數字，沒有寫在營養表格子裡。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每瓶1000億個。頁面寫經熱處理、非活性菌。",
+            "brandedIngredient": "L. lactis strain Plasma",
+            "name": "LC-Plasma乳酸菌"
+          }
+        ],
+        "suggestedUsage": "開瓶即飲。台灣麒麟2026-08-14活動稿寫推薦每天一瓶。搖勻後喝。開封後冷藏並儘早喝完。"
+      },
+      "id": "kirin-imuse-lemon-water",
+      "images": [
+        {
+          "caption": "台灣商品頁瓶身圖。不是成分標示。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.kirin.com.tw/uploads/90f22b5906be2a351e470371e263b9e1.png"
+        },
+        {
+          "caption": "2026-06-24上市稿的產品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.kirinholdings.com/en/newsroom/release/2026/images/0624_02_ogp.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-06-24",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html",
+          "https://www.kirin.com.tw/news-detail.php?id=760"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日本",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "500毫升",
+            "platform": "台灣麒麟商品頁",
+            "price": 45,
+            "url": "https://www.kirin.com.tw/products-detail.php?id=388"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "500毫升×24入。折後699元，劃線1080元。",
+            "platform": "momo",
+            "price": 1080,
+            "url": "https://www.momoshop.com.tw/product/15445740"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "Dcard 2026-07-10寫活動單件39元、兩件69元。不是常態標價。",
+            "platform": "7-11",
+            "price": 39,
+            "url": "https://www.dcard.tw/f/cvs/p/261800562"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "麒麟飲料2026年6月24日的稿寫當天在台灣開賣、建議售價45元，台灣站消息寫6月23日，差一天、沒有跨月。Dcard 7月10日已有7-11開箱，單瓶活動39元、兩瓶69元，8月14日又寫好市多上架。45元落在便利商店飲料，不是保健櫃上數百元的膠囊。差異是每瓶1000億個經熱處理的LC-Plasma，成分表寫非活性菌，和活菌優酪乳不是同一件事。機會是銅板價和通路廣。風險是調節生理機能、14天調整體質的說法，日本機能性標示不能直接當成台灣健康食品許可。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "控股公司稿的瓶身圖，強調1000億與麒麟標誌。",
+            "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "1000億LC-Plasma乳酸菌，調節生理機能。建議售價45元。",
+        "promotions": [
+          "Dcard 2026-07-10：7-11單件39元、兩件69元。",
+          "momo 24入折後699元、劃線1080元。",
+          "2026-08-14台灣麒麟寫好市多新品上架，活動日期依各店。"
+        ]
+      },
+      "names": {
+        "brand": "KIRIN 麒麟",
+        "formFactor": "drink",
+        "productEn": "KIRIN iMUSE Lactococcus Lemon Water",
+        "productZh": "iMUSE乳酸菌檸檬水",
+        "variant": "500毫升"
+      },
+      "packaging": {
+        "flavours": [
+          "檸檬"
+        ],
+        "formFactor": "drink",
+        "packSize": "500毫升寶特瓶",
+        "packagingNotes": "條碼單瓶4909411089986、一箱4909411089993。保存期限9個月。寶雅、家樂福、美廉社、唐吉訶德也列在商品頁通路。",
+        "servings": "1瓶",
+        "userExperience": "Dcard 2026-07-10寫入口清爽、淡檸檬香、甜度低，比較像有風味的水，適合運動後。只有這一則。",
+        "variants": [
+          "單瓶500毫升",
+          "24入箱"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.dcard.tw/f/cvs/p/261800562",
+          "summary": "Dcard超商板2026-07-10有1則7-11開箱。總討論量沒有統計。"
+        },
+        "observedDate": "2026-12-17",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15445740"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每瓶1000億個LC-Plasma，頁面寫是熱處理後的非活性菌",
+          "500毫升檸檬水，建議售價45元",
+          "7-11、全家、量販與momo都列在通路"
+        ],
+        "marketingAngle": "把日本機能性標示的乳酸菌，做成便利商店買得到的清爽檸檬水。",
+        "targetAudience": "想在便利商店用一瓶飲料補乳酸菌、又不想喝濃優酪的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "500毫升",
+        "price": 45,
+        "priceNote": "代表價用麒麟控股稿的建議售價45元一瓶。一瓶一份，45/1=45。momo 24入劃線1080元，單瓶仍是45元，折後699元是箱購價。Dcard寫7-11活動39元、兩件69元。台灣站消息把上市日寫成6月23日，和6月24日差一天。",
+        "pricePerServing": 45,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "這則開箱沒有寫負評。其他平台待確認。"
+        ],
+        "commonPraise": [
+          "Dcard寫清爽、有淡檸檬香、甜度低，像有風味的水。"
+        ],
+        "observedDate": "2026-12-17",
+        "platforms": [
+          {
+            "platform": "Dcard",
+            "rating": "待確認",
+            "ratingCount": "1則開箱，沒有星等。",
+            "url": "https://www.dcard.tw/f/cvs/p/261800562"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認。這次沒有讀到星等與則數。",
+            "url": "https://www.momoshop.com.tw/product/15445740"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_pr",
+          "publisher": "Kirin Holdings",
+          "title": "KIRIN iMUSE Lactococcus Lemon Water to Launch in Taiwan from June 24",
+          "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html",
+          "whatItContributes": "上市日2026-06-24、建議售價45元、500毫升、麒麟飲料製造出口。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_pr",
+          "publisher": "台灣麒麟",
+          "title": "KIRIN推出全新iMUSE乳酸菌檸檬水",
+          "url": "https://www.kirin.com.tw/news-detail.php?id=760",
+          "whatItContributes": "台灣站2026-07-16消息，上市日寫2026-06-23，通路含7-11、全家、momo。差一天、沒有跨月。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_site",
+          "publisher": "台灣麒麟",
+          "title": "KIRIN iMUSE乳酸菌檸檬水商品頁",
+          "url": "https://www.kirin.com.tw/products-detail.php?id=388",
+          "whatItContributes": "台灣原料全文、每100毫升營養、非活性菌、條碼與通路。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "social",
+          "publisher": "Dcard",
+          "title": "新品控開箱iMUSE乳酸菌飲",
+          "url": "https://www.dcard.tw/f/cvs/p/261800562",
+          "whatItContributes": "2026-07-10已在7-11。活動價與口感。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_pr",
+          "publisher": "台灣麒麟",
+          "title": "iMUSE乳酸菌檸檬水新上市，好市多販售中",
+          "url": "https://www.kirin.com.tw/news-detail.php?id=799",
+          "whatItContributes": "2026-08-14好市多通路上架，不是另一個首日。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-17",
+            "platform": "google",
+            "signal": "麒麟控股2026-06-24稿：當天在台灣開賣，建議售價45元，500毫升，每瓶1000億個LC-Plasma。",
+            "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "other",
+            "signal": "Dcard超商板2026-07-10有人寫7-11看得到，活動單件39元、兩件69元，並描述清爽、甜度低。",
+            "url": "https://www.dcard.tw/f/cvs/p/261800562"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "momo",
+            "signal": "momo 24入箱，頁面顯示折後699元、劃線1080元。1080/24=45，和建議售價一致。",
+            "url": "https://www.momoshop.com.tw/product/15445740"
+          }
+        ],
+        "whyTrending": "2026年6月麒麟把日本iMUSE檸檬水賣進7-11，單瓶建議售價45元，7月已有人開箱。"
+      },
+      "vendor": {
+        "brandOwner": "麒麟飲料株式會社 Kirin Beverage Company, Limited",
+        "manufacturer": "麒麟飲料株式會社。2026-06-24控股公司稿寫由麒麟飲料製造並出口台灣。工廠地址沒有寫。",
+        "taiwanImporterOrDistributor": "台灣麒麟（kirin.com.tw，著作權標 Kirin Taiwan Company）。中文登記全名商品頁沒有寫出，不另猜公司全名。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "全聯頁的健康食品許可證欄寫「無需」，同頁仍寫幫助入睡、調節晝夜節律。這類睡眠功效句子若沒有核准保健功效，有宣稱風險。本研究沒有另查許可證資料庫。",
         "claimedBenefits": [
           "品牌說芝麻素幫助入睡，一口飲含13.6毫克。",
@@ -18623,6 +20924,278 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "民間全民電視股份有限公司（娘家生技）",
         "manufacturer": "大江生醫股份有限公司",
         "taiwanImporterOrDistributor": "民間全民電視股份有限公司（娘家生技）"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "調節生理機能、提高工作效率，都不適合寫成食品功效。Prysm的量測句子若被讀成診斷，風險更高。新聞已寫它不是醫療設備，這瓶仍不該沿用。",
+        "claimedBenefits": [
+          "新聞轉述品牌：調節生理機能，幫助提振精神，使思緒靈活、邏輯流暢。",
+          "新聞轉述品牌：提高學習與工作效率。",
+          "新聞轉述：可搭配Prysm iO把體感變成光譜指數。掃描器不是這瓶膠囊的成分。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "Nu Skin 如新",
+            "formFactor": "capsule",
+            "isThisProduct": true,
+            "keyIngredients": "新聞點名植萃、維生素B6、B12、膽鹼。毫克待確認。",
+            "name": "MyND360效率膠囊",
+            "price": "TWD 1450／單瓶，粒數待確認",
+            "pricePerServing": "待確認",
+            "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：GABA、芝麻素、甘胺酸鎂、海藻鈣、維生素B6與B12。毫克這次沒有重載。",
+            "name": "初抗抗GABA鎂益夜",
+            "price": "TWD 1080／60粒",
+            "pricePerServing": "TWD 36（每日2粒）",
+            "url": "https://www.enkibio.com/products/magensium"
+          },
+          {
+            "brand": "克寧 KLIM",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：芝麻素13.6毫克等，一口飲。這次沒有重載全文。",
+            "name": "克寧晚安芝麻素EX精萃配方",
+            "price": "TWD 458／15包",
+            "pricePerServing": "先前日報 TWD 30.53（每日1杯）",
+            "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "先把粒數、每日粒數和B6、B12、膽鹼的毫克補上。沒有這些，1450元無法和1080元的60粒比較。",
+          "植萃沒有寫植物名。若要做差異，應點名原料，而不是只寫天然植萃。",
+          "效率與憶力是兩套配方。銷售頁不要合成同一瓶，否則含量會被混在一起。",
+          "工作效率與調節生理機能的句子要拿掉。Prysm可以當儀器，不要寫進膠囊功效。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從風傳媒2026-03-04的「今日宣布」追到蕃新聞的3月2日。差兩天、都在3月，沒有更早的同名頁，所以上市日採3月4日的見報日，另一天寫在註記。憶力軟膠囊是同稿的另一款，成分不同，這次不另立。官網詳情沒有成分與粒數，含量維持待確認。製造地沒有寫，不標成進口。",
+        "scoutDate": "2026-12-17"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "待確認。商品詳情沒有警語。",
+        "fullIngredientList": "官網商品詳情這次只顯示價格，沒有成分表。風傳媒與蕃新聞寫：天然植萃萃取物、維生素B6、維生素B12、膽鹼。沒有完整順序，也沒有毫克。同稿的憶力軟膠囊是另一款，成分寫紅藻萃取物、葡萄萃取物、維生素E，不併進這瓶。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "維生素B6"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "維生素B12"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "膽鹼"
+          },
+          {
+            "amountPerServing": "待確認。新聞沒有寫是哪一種植物。",
+            "brandedIngredient": "",
+            "name": "天然植萃萃取物"
+          }
+        ],
+        "suggestedUsage": "待確認。商品詳情沒有寫每日幾粒。"
+      },
+      "id": "nuskin-mynd360-sharp-focus",
+      "images": [
+        {
+          "caption": "官網效率膠囊商品圖。不是成分標示。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://image.nuskin.com.tw/supplychain-dev/test/item-adminUpload-prod/item-prod/Focus.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-03-04",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.storm.mg/article/11107789",
+          "https://n.yam.com/Article/20260318176400"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "待確認",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "單瓶。粒數未載。",
+            "platform": "如新台灣官網",
+            "price": 1450,
+            "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "效率膠囊三入組",
+            "platform": "如新台灣官網",
+            "price": 4265,
+            "url": "https://www.nuskin.com.tw/shop/productlist/1406874915348563997"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "風傳媒2026年3月4日寫當天宣布效率膠囊與憶力軟膠囊正式上市，蕃新聞把日期寫成3月2日，兩天都在3月，沒有更早的月份。官網單瓶1450元，粒數和完整成分表沒有從商品詳情讀到，新聞只點名植萃、維生素B6、B12與膽鹼。對照恩基GABA鎂1080元60粒、每份36元，這瓶連每份成本都算不出來，價格先看單瓶。差異是文案把它接上Prysm掃描，不是只賣一罐膠囊。機會是上班族思緒這個切角還沒被膠原飲佔滿。風險是調節生理機能、提高工作效率的句子，以及含量沒有公開。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "風傳媒稿用腦霧、開會語塞當開頭，再帶出兩顆新膠囊。",
+            "url": "https://www.storm.mg/article/11107789"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "效率膠囊：植萃、維生素B6、B12與膽鹼。當天一起上市的還有憶力軟膠囊。",
+        "promotions": [
+          "待確認。單瓶1450元，三入組4265元。沒有看到折扣文案。"
+        ]
+      },
+      "names": {
+        "brand": "Nu Skin 如新",
+        "formFactor": "capsule",
+        "productEn": "MyND360 Sharp Focus",
+        "productZh": "MyND360效率膠囊",
+        "variant": "單瓶。粒數商品詳情沒有載出。"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "capsule",
+        "packSize": "單瓶。粒數待確認。",
+        "packagingNotes": "官網商品圖檔名是Focus.png。瓶身材質與粒數沒有寫在打開的詳情。",
+        "servings": "待確認",
+        "userExperience": "待確認。沒有讀到評價。",
+        "variants": [
+          "單瓶1450元",
+          "三入組4265元"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.storm.mg/article/11107789",
+          "summary": "風傳媒與蕃新聞各1則上市稿。留言數沒有統計。"
+        },
+        "observedDate": "2026-12-17",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "如新台灣官網",
+          "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "MyND360清意睡系列的日間膠囊，和憶力軟膠囊同一天發表",
+          "新聞點名維生素B6、B12與膽鹼",
+          "文案把它接上Prysm iO的量測敘事"
+        ],
+        "marketingAngle": "用一瓶日間膠囊，對上稿裡說的腦霧和開會語塞。",
+        "targetAudience": "覺得開會語塞、盯螢幕想不出東西的上班族，以及稿裡提到的備考與熟齡。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "單瓶。粒數未載。",
+        "price": 1450,
+        "priceNote": "代表價用官網單瓶1450元。三入組4265元，4265/3=1421.67，低於單瓶，但是組合價。粒數與每日幾粒沒有讀到，每份價格留空。製造地沒有寫，isImported不標成進口。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-17",
+        "platforms": [
+          {
+            "platform": "如新台灣官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "launch_news",
+          "publisher": "風傳媒",
+          "title": "Nu Skin推MyND360效率膠囊與憶力軟膠囊",
+          "url": "https://www.storm.mg/article/11107789",
+          "whatItContributes": "2026-03-04當天宣布正式上市。效率膠囊的成分類別。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "launch_news",
+          "publisher": "蕃新聞",
+          "title": "Nu Skin推MyND360清意睡系列",
+          "url": "https://n.yam.com/Article/20260318176400",
+          "whatItContributes": "寫3月2日正式上市。和3月4日差兩天，沒有跨月。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_site",
+          "publisher": "如新台灣",
+          "title": "效率膠囊商品頁",
+          "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698",
+          "whatItContributes": "單瓶1450元。成分表沒有載出。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "ecommerce",
+          "publisher": "如新台灣",
+          "title": "MyND360清意睡系列",
+          "url": "https://www.nuskin.com.tw/shop/productlist/1406874915348563997",
+          "whatItContributes": "三入組4265元，確認效率和憶力是兩條SKU。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-17",
+            "platform": "google",
+            "signal": "風傳媒2026-03-04寫當天宣布效率膠囊與憶力軟膠囊正式上市，並點名植萃、維生素B6、B12與膽鹼。",
+            "url": "https://www.storm.mg/article/11107789"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "google",
+            "signal": "蕃新聞2026-03-18稿，頁面註記5月9日更新，把上市日寫成3月2日。和3月4日差兩天，都在3月。",
+            "url": "https://n.yam.com/Article/20260318176400"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "other",
+            "signal": "台灣官網單瓶仍標1450元。三入組系列頁標4265元。",
+            "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+          }
+        ],
+        "whyTrending": "如新2026年3月把MyND360效率膠囊和憶力軟膠囊一起送上台灣官網，單瓶仍標1450元。"
+      },
+      "vendor": {
+        "brandOwner": "Nu Skin。台灣販售頁是如新台灣官網。",
+        "manufacturer": "未知。商品詳情這次沒有寫工廠或代工廠。",
+        "taiwanImporterOrDistributor": "如新台灣（nuskin.com.tw）。登記全名與地址沒有出現在打開的商品詳情，不另猜。"
       }
     },
     {
@@ -22013,6 +24586,287 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "統一企業股份有限公司",
         "manufacturer": "統一企業股份有限公司",
         "taiwanImporterOrDistributor": "統一企業股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "頁面寫投保國泰產險1516字第114PD02902號"
+        ],
+        "claimRiskNote": "調整體質、排便順暢、改變細菌叢，都要避免寫成治療。雙專利只有品牌自己的句子，沒有號碼。",
+        "claimedBenefits": [
+          "品牌說法：調整體質，幫助消化，使排便更順暢。",
+          "品牌說法：每粒150億活菌，DigeZyme協助分解脂肪、乳糖、澱粉、蛋白質與纖維。",
+          "品牌說法：菊苣纖維幫助改變細菌叢生態、維持消化道機能。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "Veggie Care",
+            "formFactor": "capsule",
+            "isThisProduct": true,
+            "keyIngredients": "LP28、LRH113、LRH09、BAL06、BL986、BC1031。頁面寫每粒150億。DigeZyme與菊苣纖維毫克待確認。",
+            "name": "植物乳桿菌膠囊",
+            "price": "TWD 980／30粒",
+            "pricePerServing": "TWD 32.67（每日1粒）",
+            "url": "https://ilha.tw/product/329/"
+          },
+          {
+            "brand": "恩基生醫",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：Next IgY與12株益生菌。菌數這次沒有重載。",
+            "name": "初抗抗益生菌",
+            "price": "TWD 1180／30包",
+            "pricePerServing": "先前日報 TWD 39.33（每日1包）",
+            "url": "https://www.enkibio.com/products/probiotics"
+          },
+          {
+            "brand": "馬修嚴選",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報讀過標示。這次不重抄毫克。",
+            "name": "益妍優格益生菌",
+            "price": "TWD 1650／30包",
+            "pricePerServing": "先前日報 TWD 55（每日1包）",
+            "url": "https://www.matthewschoice.com/products/info/i2026033101"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "150億是整粒合計。若要做差異，把6株各自的菌數分開寫，現在只有LP28和LRH113有原料名。",
+          "DigeZyme和菊苣纖維沒有毫克。純素膠囊若把這兩個數字補上，才比得過粉包的每日成本。",
+          "乳糖酶和無過敏原要說明來源。素食者會先看這一句。",
+          "代工廠沒有具名。頁面已寫20年益生菌大廠，補上廠名會比雙專利的口號有用。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從2026-06-16的品牌新聞開始，新聞列表同一天有這則，商品頁的6株菌和稿子一致。沒有找到外部媒體重寫這個日期，所以新鮮度靠品牌兩頁對到同一天，並在這裡註明。2018年8月與2021年6月的舊稿證明它是改版，原上市寫在originalLaunch。2021年的試吃滿意度不拿來當新版口碑。豌豆波叮艿昔與植感美姬粉是同站其他新品，這次不收。",
+        "scoutDate": "2026-12-17"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "品牌寫100%純素、無過敏原。成分有乳糖酶，沒有說明是不是乳來源。有在服藥或治療中，食用前先問醫師。膠囊殼材質待確認。",
+        "fullIngredientList": "麥芽糊精、SynForU-ImmuUp功能性益生菌（植物乳桿菌LP28、鼠李糖乳桿菌LRH113）、微結晶狀α-纖維素、DigeZyme綜合酵素（麥芽糊精、α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶）、菊苣纖維、乳雙歧桿菌BAL06、鼠李糖乳桿菌LRH09、長雙歧桿菌BL986、凝乳芽孢桿菌BC1031、硬脂酸鎂。每粒0.5公克。頁面寫1粒150億活菌。膠囊殼材質沒有另列。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "頁面寫1粒150億活菌。各株的毫克與個別菌數待確認。",
+            "brandedIngredient": "SynForU-ImmuUp（LP28、LRH113）以及BAL06、LRH09、BL986、BC1031",
+            "name": "綜合益生菌"
+          },
+          {
+            "amountPerServing": "待確認。成分列出α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶，沒有毫克。",
+            "brandedIngredient": "DigeZyme",
+            "name": "綜合酵素"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "菊苣纖維"
+          }
+        ],
+        "suggestedUsage": "每日1粒，配水。吞膠囊困難可打開，用溫水沖。"
+      },
+      "id": "veggiecare-plantarum-capsule",
+      "images": [
+        {
+          "caption": "品牌頁分享圖。沒有讀到獨立的商品瓶身或成分標示照片。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://veggiecare.ilha.tw/dist/images/og_img.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-06-16",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://veggiecare.ilha.tw/news/newpro2",
+          "https://veggiecare.ilha.tw/news"
+        ],
+        "originalLaunch": "2018-08第一版；2021-06純素植物乳桿菌2.0",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30粒／包",
+            "platform": "Veggie Care商城",
+            "price": 980,
+            "url": "https://ilha.tw/product/329/"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "定期購單包。5包標3900元。",
+            "platform": "Veggie Care商城",
+            "price": 780,
+            "url": "https://ilha.tw/ec/product/category/16"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "品牌2026年6月16日的商品情報寫新版正式上市，新聞列表同一天也有這則，商品頁的6株菌和那則稿一致。這條產品線2018年8月就有第一版、2021年6月有2.0，所以這次是加4株菌、酵素與菊苣纖維的改版，不是全新品牌。單包980元、每日1粒是32.67元，低於恩基初抗抗益生菌1180元30包，也低於馬修益妍1650元30包。差異是純素膠囊和頁面寫的每粒150億。機會是素食價格帶比較好進。風險是代工廠沒有具名，調整體質和排便順暢的句子要收斂。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌新聞用飯後悶脹當開頭，再列出新加的4株菌。",
+            "url": "https://veggiecare.ilha.tw/news/newpro2"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "6種益生菌加1種酵素加1種益生元。每天1粒，每粒150億。",
+        "promotions": [
+          "單包980元。",
+          "定期購780元。",
+          "5包3900元。",
+          "品牌稿寫成分升級不加價。"
+        ]
+      },
+      "names": {
+        "brand": "Veggie Care",
+        "formFactor": "capsule",
+        "productEn": "無英文品名。商品頁只用中文品名。",
+        "productZh": "植物乳桿菌膠囊",
+        "variant": "30粒／包"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "capsule",
+        "packSize": "30粒／包，每粒0.5公克",
+        "packagingNotes": "常溫。保存期限2年。避免潮濕與陽光。膠囊殼材質沒有寫。",
+        "servings": "30",
+        "userExperience": "待確認。沒有讀到2026年新版的評價。2021年2.0的試吃分數不套用。",
+        "variants": [
+          "單包980元",
+          "定期購780元",
+          "5包3900元"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://veggiecare.ilha.tw/news",
+          "summary": "品牌新聞列表有2026-06-16一則。外部討論量沒有統計。"
+        },
+        "observedDate": "2026-12-17",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "Veggie Care商城",
+          "url": "https://ilha.tw/product/329/"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "6株菌，頁面寫每粒150億",
+          "加上DigeZyme與菊苣纖維",
+          "純素，單包980元、30天"
+        ],
+        "marketingAngle": "素食膠囊把益生菌、酵素和菊苣纖維收成每天一粒。",
+        "targetAudience": "吃素、想用一粒膠囊補益生菌與酵素的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30粒／包，每粒0.5公克",
+        "price": 980,
+        "priceNote": "代表價用商城單包980元。每日1粒，30粒是30份，980/30=32.666…，取32.67。定期購780元、5包3900元是另一個方案。品牌稿寫成分升級不加價，沒有寫舊價。",
+        "pricePerServing": 32.67,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。2021年舊稿的試吃滿意度是2.0，不套用在2026年新版。"
+        ],
+        "observedDate": "2026-12-17",
+        "platforms": [
+          {
+            "platform": "Veggie Care商城",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://ilha.tw/product/329/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_pr",
+          "publisher": "Veggie Care",
+          "title": "植物乳桿菌膠囊新版正式上市",
+          "url": "https://veggiecare.ilha.tw/news/newpro2",
+          "whatItContributes": "2026-06-16新版上市，列出新增的4株菌。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_site",
+          "publisher": "Veggie Care",
+          "title": "Veggie Care最新消息",
+          "url": "https://veggiecare.ilha.tw/news",
+          "whatItContributes": "新聞列表同樣把這則標在2026.06.16，沒有另一個日期。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_site",
+          "publisher": "Veggie Care",
+          "title": "植物乳桿菌膠囊商品規格",
+          "url": "https://veggiecare.ilha.tw/product/veggieprobio",
+          "whatItContributes": "完整成分、每日1粒、每粒0.5公克、150億、一樂鶴地址。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "ecommerce",
+          "publisher": "一樂鶴",
+          "title": "植物乳桿菌膠囊商城",
+          "url": "https://ilha.tw/product/329/",
+          "whatItContributes": "單包980元，並重述6株菌升級。"
+        },
+        {
+          "accessed": "2026-12-17",
+          "channel": "brand_pr",
+          "publisher": "Veggie Care",
+          "title": "純素植物乳桿菌2.0成功上市",
+          "url": "https://veggiecare.ilha.tw/news/veganprobiotic",
+          "whatItContributes": "2018年8月第一版、2021年6月2.0。用來填原上市時間。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-17",
+            "platform": "google",
+            "signal": "品牌2026-06-16商品情報寫新版正式上市，在LP28、LRH113之外加LRH09、BAL06、BL986、BC1031。",
+            "url": "https://veggiecare.ilha.tw/news/newpro2"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "other",
+            "signal": "商城單包980元，定期購780元，5包3900元。頁面仍寫6株菌的升級。",
+            "url": "https://ilha.tw/product/329/"
+          },
+          {
+            "observedDate": "2026-12-17",
+            "platform": "google",
+            "signal": "2021-05-29的舊稿寫2018年8月第一版、2021年6月2.0。用來確認這次是改版，不是第一代。",
+            "url": "https://veggiecare.ilha.tw/news/veganprobiotic"
+          }
+        ],
+        "whyTrending": "Veggie Care 2026年6月把植物乳桿菌膠囊加成6株菌，官網單包仍是980元、30粒。"
+      },
+      "vendor": {
+        "brandOwner": "一樂鶴股份有限公司",
+        "manufacturer": "未知。頁面寫協同做了20年益生菌的大廠，沒有寫出廠名。負責廠商是一樂鶴。",
+        "taiwanImporterOrDistributor": "一樂鶴股份有限公司。地址新北市三重區捷運路39號2樓。食品業登錄字號A-152718686-00000-1。沒有另寫進口商。"
       }
     },
     {

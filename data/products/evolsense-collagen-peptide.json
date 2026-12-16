@@ -1,0 +1,293 @@
+{
+  "id": "evolsense-collagen-peptide",
+  "example": false,
+  "names": {
+    "productZh": "膠原蛋白胜肽",
+    "productEn": "Collagen Peptide。官網網址用這個英文，包裝上的英文品名沒有另寫。",
+    "brand": "璦研司 EVOLSENSE",
+    "formFactor": "powder",
+    "variant": "30入／盒"
+  },
+  "vendor": {
+    "brandOwner": "詠霖生物科技有限公司",
+    "manufacturer": "未知。商品頁與新聞寫日本岐阜縣生產、原裝進口，並與日本一丸共同開發，沒有寫出工廠名稱。",
+    "taiwanImporterOrDistributor": "詠霖生物科技有限公司。官網頁尾地址苗栗縣頭份市中華路951號6樓之1。品傳媒2026-07-03把品牌創辦人與這家公司寫在一起。沒有另寫代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-07-02",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "http://www.wannnews.com/2026/07/2026_0561026651.html",
+      "https://pinnews.com.tw/archives/65612"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "謝欣穎2026年7月升格代言這包日本一丸膠原，官網12月仍把30入標在2380元。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "http://www.wannnews.com/2026/07/2026_0561026651.html",
+        "signal": "望新聞2026-07-02寫謝欣穎當天出席代言活動，並引進與日本一丸合作的全新膠原蛋白。快閃寫7月3日至7月13日。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71844946/evolsense-collagen-2607/",
+        "signal": "Women's Health 2026-07-09仍寫全新膠原蛋白正式登場，每包4000毫克，快閃只到7月13日。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.dcard.tw/f/girl/p/262209077",
+        "signal": "Dcard女孩板2026-09-25有人揪團，寫謝欣穎代言的膠原、11盒一團一入1628元。這是團購文，不是官網價。",
+        "observedDate": "2026-12-17"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日本",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "璦研司官網",
+        "url": "https://www.evolsense.com/products/collagenpeptide",
+        "price": 2380,
+        "currency": "TWD",
+        "packSize": "30入／盒"
+      },
+      {
+        "platform": "LaLaLife輕食代",
+        "url": "https://www.lalalife.cc/zh-TW/products/%E7%92%A6%E7%A0%94%E5%8F%B8%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD",
+        "price": 2380,
+        "currency": "TWD",
+        "packSize": "30入／盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 2380,
+    "currency": "TWD",
+    "packSize": "30入／盒",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表標價用官網與輕食代同一天讀到的2380元、30包，效期都寫2028/08/31。商品頁寫每包4000毫克，沒有寫每日幾包，所以份數與每份價格留空。若硬以每日1包估算是2380/30=79.33，這次不採用。Dcard 2026-09-25的1628元是11盒團購，不是官網標價。"
+  },
+  "formula": {
+    "fullIngredientList": "官網、輕食代與2026年7月的新聞都沒有完整成分順序。已寫出的是：每包純魚膠原蛋白4000毫克、平均分子量小於1000 Da、膠原三胜肽、法國鱈魚彈力蛋白、一丸專利蛋白聚醣（鮭魚鼻軟骨萃取）、專利流行鏈球菌玻尿酸、微脂體維生素C。新聞另寫彈力蛋白100毫克，官網沒有重寫這個毫克。蛋白聚醣、玻尿酸、維生素C的毫克都沒有。頁面寫不含糖、果汁粉、香料、色素，也不含雌激素。輔料順序待確認。",
+    "keyIngredients": [
+      {
+        "name": "魚膠原蛋白胜肽",
+        "brandedIngredient": "日本一丸膠原三胜肽",
+        "amountPerServing": "每包4000毫克。每日幾包待確認，所以這不是已核定的每日份量。"
+      },
+      {
+        "name": "彈力蛋白",
+        "brandedIngredient": "法國鱈魚彈力蛋白",
+        "amountPerServing": "新聞寫100毫克。官網沒有重寫毫克。"
+      },
+      {
+        "name": "蛋白聚醣",
+        "brandedIngredient": "一丸專利蛋白聚醣",
+        "amountPerServing": "待確認。新聞只寫符合一丸實驗室配比，沒有毫克。"
+      },
+      {
+        "name": "玻尿酸",
+        "brandedIngredient": "流行鏈球菌玻尿酸",
+        "amountPerServing": "待確認。官網寫法定最高量，沒有數字。"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "微脂體維生素C",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "商品頁沒有寫每日幾包。三星傳媒引營養師說臨床研究一天2500毫克即為有效含量，本品每包4000毫克。每日包數待確認。",
+    "allergensOrWarnings": "頁面寫不含糖、果汁粉、香料、色素，也不含雌激素。魚類與其他過敏原沒有另列，待確認。"
+  },
+  "positioning": {
+    "targetAudience": "想把膠原補進每日保養、在意來源與添加物的女性。",
+    "mainSellingPoints": [
+      "每包魚膠原蛋白4000毫克，平均分子量小於1000 Da",
+      "日本一丸共同開發，產地標日本岐阜縣",
+      "加上彈力蛋白與蛋白聚醣，頁面寫不含糖、香料、色素與雌激素"
+    ],
+    "marketingAngle": "謝欣穎把日本一丸的單純膠原粉，說成忙的時候也能每天留住的那一包。"
+  },
+  "marketInsight": {
+    "analysis": "2026年7月2日的代言活動把這包和光之飲一起送出，品傳媒7月3日、Women's Health 7月9日與三星傳媒7月10日都還在同一波，快閃寫到7月13日。官網30入2380元，每包膠原4000毫克寫在商品頁，彈力蛋白100毫克只出現在新聞。對照葡萄王每日煥采C 1380元30包、娘家美日膠原青春飲優惠850元10包、ZLO蔓越莓膠原飲1280元8入，這包落在高單價進口粉。差異是岐阜製造與一丸原料，而且頁面強調沒有糖、香料與色素。機會是代言熱度還在近半年，風險是完整成分順序與每日包數都沒公開，美顏和吸收的說法也容易踩到食品宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌與營養師說法：每包4000毫克小分子膠原，臨床研究一天2500毫克就是有效含量。",
+      "品牌說法：彈力蛋白100毫克符合膠原與彈力蛋白40比1，蛋白聚醣依一丸配比可加乘。",
+      "品牌說法：不含糖、果汁粉、香料、色素，也不含雌激素。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "「臨床研究有效含量」「吸收提高數倍」與美顏加乘，都是食品容易被看成療效或吸收率的說法。頁面沒有附研究出處。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "璦研司官網",
+        "url": "https://www.evolsense.com/products/collagenpeptide",
+        "rating": "待確認",
+        "ratingCount": "待確認。頁面有評價元件，這次沒有讀到分數與則數。"
+      },
+      {
+        "platform": "Dcard",
+        "url": "https://www.dcard.tw/f/girl/p/262209077",
+        "rating": "待確認",
+        "ratingCount": "1則揪團文，不是商品評價。"
+      }
+    ],
+    "commonPraise": ["待確認。沒有讀到使用後評價。"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-17"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "璦研司官網",
+      "url": "https://www.evolsense.com/products/collagenpeptide"
+    },
+    "discussionVolume": {
+      "summary": "2026-09-25 Dcard女孩板有1則揪團。總討論量沒有統計。",
+      "source": "https://www.dcard.tw/f/girl/p/262209077"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-17"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "謝欣穎",
+        "platform": "代言活動",
+        "url": "http://www.wannnews.com/2026/07/2026_0561026651.html"
+      }
+    ],
+    "promotions": [
+      "望新聞與品傳媒都寫2026-07-03至2026-07-13快閃。",
+      "官網標價2380元。Dcard有人寫11盒團一入1628元，不是官網價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "謝欣穎白色禮服出席，稿件把膠原和光之飲放成雙品項。",
+        "url": "https://pinnews.com.tw/archives/65612"
+      }
+    ],
+    "keyMessaging": "留住光，留住此刻。每包4000毫克，日本一丸。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "膠原蛋白胜肽",
+        "brand": "璦研司 EVOLSENSE",
+        "keyIngredients": "每包魚膠原4000毫克。彈力蛋白新聞寫100毫克。蛋白聚醣、玻尿酸、維生素C毫克待確認。",
+        "formFactor": "powder",
+        "price": "TWD 2380／30入",
+        "pricePerServing": "待確認。每日包數沒有寫。",
+        "url": "https://www.evolsense.com/products/collagenpeptide",
+        "isThisProduct": true
+      },
+      {
+        "name": "每日煥采C膠原粉",
+        "brand": "葡萄王",
+        "keyIngredients": "先前日報讀到的購健康頁：韓國小分子膠原與穀胱甘肽等，這次沒有重載毫克。",
+        "formFactor": "powder",
+        "price": "TWD 1380／30包",
+        "pricePerServing": "先前日報以每日2包計 TWD 92",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "isThisProduct": false
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "每包極美雙胜膠原6000毫克。其餘毫克先前日報標待確認。",
+        "formFactor": "drink",
+        "price": "TWD 850／10包（劃線1190）",
+        "pricePerServing": "TWD 85",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": false
+      },
+      {
+        "name": "蔓越莓膠原蛋白飲",
+        "brand": "ZLO",
+        "keyIngredients": "先前日報：膠原7200毫克等，這次沒有重載。",
+        "formFactor": "drink",
+        "price": "TWD 1280／8入",
+        "pricePerServing": "TWD 160",
+        "url": "https://lxz.com.tw/product/OBC001",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "30入／盒",
+    "servings": "待確認。每日包數沒有寫。",
+    "flavours": ["頁面寫易溶解、無腥味。口味名稱沒有。"],
+    "variants": ["30入／盒"],
+    "packagingNotes": "粉包。產地標日本岐阜縣，效期寫2028/08/31。獨立包材的材質沒有寫。",
+    "userExperience": "待確認。沒有讀到喝過的評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把完整成分順序和彈力蛋白、蛋白聚醣、玻尿酸、維生素C的每包毫克印在商品頁，現在只有膠原4000毫克是穩定的。",
+      "寫明每日幾包。沒有這個數字，2380元的每份成本算不出來，比價會落在單盒而不是每日。",
+      "若要做差異，可把40比1的彈力蛋白與蛋白聚醣毫克做成可核對的表，而不是只寫一丸配比。",
+      "代言熱度集中在7月。後面的銷售頁要有評價，不然9月以後只剩揪團文。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.shoplineapp.com/media/image_clips/6a8f9cd0b5ce5a59277404f2/original.jpg?1787796688=&owner_id=5f3b9d4e70e52e000e41995e",
+      "localPath": "",
+      "caption": "官網商品圖。不是成分標示。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "留住光 留住此刻 謝欣穎出席璦研司新品膠原蛋白代言活動",
+      "url": "http://www.wannnews.com/2026/07/2026_0561026651.html",
+      "publisher": "望新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-07-02當天出席，並宣布一丸膠原。快閃7月3日至13日。"
+    },
+    {
+      "title": "留住光 璦研司攜手謝欣穎四年同行 日本一丸膠原蛋白重磅登場",
+      "url": "https://pinnews.com.tw/archives/65612",
+      "publisher": "品傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-07-03稿。每包4000毫克、彈力蛋白100毫克，並寫出詠霖生物科技有限公司。"
+    },
+    {
+      "title": "顏值經濟持續升溫！全新日本膠原蛋白正式登場",
+      "url": "https://www.womenshealthmag.com/tw/healthhealth/nutritionalsupplements/a71844946/evolsense-collagen-2607/",
+      "publisher": "Women's Health",
+      "channel": "launch_news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-07-09仍是同一波新品，快閃到7月13日，沒有另一個上市月。"
+    },
+    {
+      "title": "【強勢新品】璦研司膠原蛋白胜肽",
+      "url": "https://www.evolsense.com/products/collagenpeptide",
+      "publisher": "璦研司",
+      "channel": "brand_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2380元、30入、每包4000毫克、岐阜縣、效期2028/08/31。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-17",
+    "notes": "從謝欣穎代言稿追到望新聞2026-07-02的「今（2）日」，再用品傳媒7月3日與Women's Health 7月9日對到同一波，三星傳媒7月10日沒有改成另一個月。光之飲是同活動的升級款，這次不收。毫克除了膠原4000與新聞裡的彈力蛋白100，其餘沒有。沒有寫個人聯絡方式。"
+  }
+}
