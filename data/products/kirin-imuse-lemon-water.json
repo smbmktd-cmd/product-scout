@@ -1,0 +1,282 @@
+{
+  "id": "kirin-imuse-lemon-water",
+  "example": false,
+  "names": {
+    "productZh": "iMUSE乳酸菌檸檬水",
+    "productEn": "KIRIN iMUSE Lactococcus Lemon Water",
+    "brand": "KIRIN 麒麟",
+    "formFactor": "drink",
+    "variant": "500毫升"
+  },
+  "vendor": {
+    "brandOwner": "麒麟飲料株式會社 Kirin Beverage Company, Limited",
+    "manufacturer": "麒麟飲料株式會社。2026-06-24控股公司稿寫由麒麟飲料製造並出口台灣。工廠地址沒有寫。",
+    "taiwanImporterOrDistributor": "台灣麒麟（kirin.com.tw，著作權標 Kirin Taiwan Company）。中文登記全名商品頁沒有寫出，不另猜公司全名。"
+  },
+  "launch": {
+    "launchDate": "2026-06-24",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html",
+      "https://www.kirin.com.tw/news-detail.php?id=760"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年6月麒麟把日本iMUSE檸檬水賣進7-11，單瓶建議售價45元，7月已有人開箱。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html",
+        "signal": "麒麟控股2026-06-24稿：當天在台灣開賣，建議售價45元，500毫升，每瓶1000億個LC-Plasma。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.dcard.tw/f/cvs/p/261800562",
+        "signal": "Dcard超商板2026-07-10有人寫7-11看得到，活動單件39元、兩件69元，並描述清爽、甜度低。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15445740",
+        "signal": "momo 24入箱，頁面顯示折後699元、劃線1080元。1080/24=45，和建議售價一致。",
+        "observedDate": "2026-12-17"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日本",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "台灣麒麟商品頁",
+        "url": "https://www.kirin.com.tw/products-detail.php?id=388",
+        "price": 45,
+        "currency": "TWD",
+        "packSize": "500毫升"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15445740",
+        "price": 1080,
+        "currency": "TWD",
+        "packSize": "500毫升×24入。折後699元，劃線1080元。"
+      },
+      {
+        "platform": "7-11",
+        "url": "https://www.dcard.tw/f/cvs/p/261800562",
+        "price": 39,
+        "currency": "TWD",
+        "packSize": "Dcard 2026-07-10寫活動單件39元、兩件69元。不是常態標價。"
+      }
+    ]
+  },
+  "price": {
+    "price": 45,
+    "currency": "TWD",
+    "packSize": "500毫升",
+    "servings": 1,
+    "pricePerServing": 45,
+    "priceNote": "代表價用麒麟控股稿的建議售價45元一瓶。一瓶一份，45/1=45。momo 24入劃線1080元，單瓶仍是45元，折後699元是箱購價。Dcard寫7-11活動39元、兩件69元。台灣站消息把上市日寫成6月23日，和6月24日差一天。"
+  },
+  "formula": {
+    "fullIngredientList": "台灣商品頁原料：水、果糖葡萄糖液糖、檸檬果汁、檸檬酸、檸檬酸鈉、香料、乳酸菌粉末、檸檬萃取物、甜味劑（蔗糖素）、甜味劑（醋磺內酯鉀）。每100毫升：熱量18大卡、蛋白質0.1公克、脂肪0公克、飽和脂肪0公克、反式脂肪0公克、碳水化合物4.4公克、糖3.8公克、鈉24.6毫克。每瓶500毫升約為熱量90大卡、蛋白質0.5公克、碳水化合物22公克、糖19公克、鈉123毫克。頁面備註：乳酸菌粉末經熱處理，非活性菌，僅作為原料。每瓶1000億個是商品說明與新聞稿的數字，沒有寫在營養表格子裡。",
+    "keyIngredients": [
+      {
+        "name": "LC-Plasma乳酸菌",
+        "brandedIngredient": "L. lactis strain Plasma",
+        "amountPerServing": "每瓶1000億個。頁面寫經熱處理、非活性菌。"
+      }
+    ],
+    "suggestedUsage": "開瓶即飲。台灣麒麟2026-08-14活動稿寫推薦每天一瓶。搖勻後喝。開封後冷藏並儘早喝完。",
+    "allergensOrWarnings": "台灣商品頁沒有另列過敏原。勿撞擊、冷凍或放在高溫與陽光下。沉澱與色澤變化頁面寫是自然現象。"
+  },
+  "positioning": {
+    "targetAudience": "想在便利商店用一瓶飲料補乳酸菌、又不想喝濃優酪的人。",
+    "mainSellingPoints": [
+      "每瓶1000億個LC-Plasma，頁面寫是熱處理後的非活性菌",
+      "500毫升檸檬水，建議售價45元",
+      "7-11、全家、量販與momo都列在通路"
+    ],
+    "marketingAngle": "把日本機能性標示的乳酸菌，做成便利商店買得到的清爽檸檬水。"
+  },
+  "marketInsight": {
+    "analysis": "麒麟飲料2026年6月24日的稿寫當天在台灣開賣、建議售價45元，台灣站消息寫6月23日，差一天、沒有跨月。Dcard 7月10日已有7-11開箱，單瓶活動39元、兩瓶69元，8月14日又寫好市多上架。45元落在便利商店飲料，不是保健櫃上數百元的膠囊。差異是每瓶1000億個經熱處理的LC-Plasma，成分表寫非活性菌，和活菌優酪乳不是同一件事。機會是銅板價和通路廣。風險是調節生理機能、14天調整體質的說法，日本機能性標示不能直接當成台灣健康食品許可。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "台灣商品頁與新聞：每瓶1000億個Plasma乳酸菌，具調節生理機能。",
+      "品牌樂飲誌：一次喝500毫升、連續14天有助調整體質。這是品牌轉述，不是這次讀到的論文。",
+      "品牌說法：清爽檸檬、低熱量。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調節生理機能、調整體質若沒有台灣健康食品許可，不能沿用日本機能性標示食品的寫法。樂飲誌的14天句子風險更高。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "Dcard",
+        "url": "https://www.dcard.tw/f/cvs/p/261800562",
+        "rating": "待確認",
+        "ratingCount": "1則開箱，沒有星等。"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15445740",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有讀到星等與則數。"
+      }
+    ],
+    "commonPraise": [
+      "Dcard寫清爽、有淡檸檬香、甜度低，像有風味的水。"
+    ],
+    "commonComplaints": ["這則開箱沒有寫負評。其他平台待確認。"],
+    "observedDate": "2026-12-17"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15445740"
+    },
+    "discussionVolume": {
+      "summary": "Dcard超商板2026-07-10有1則7-11開箱。總討論量沒有統計。",
+      "source": "https://www.dcard.tw/f/cvs/p/261800562"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-17"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "Dcard 2026-07-10：7-11單件39元、兩件69元。",
+      "momo 24入折後699元、劃線1080元。",
+      "2026-08-14台灣麒麟寫好市多新品上架，活動日期依各店。"
+    ],
+    "adCreatives": [
+      {
+        "description": "控股公司稿的瓶身圖，強調1000億與麒麟標誌。",
+        "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html"
+      }
+    ],
+    "keyMessaging": "1000億LC-Plasma乳酸菌，調節生理機能。建議售價45元。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "iMUSE乳酸菌檸檬水",
+        "brand": "KIRIN 麒麟",
+        "keyIngredients": "每瓶LC-Plasma 1000億個，頁面寫熱處理非活性菌。原料含水、果糖葡萄糖液糖、檸檬果汁、蔗糖素、醋磺內酯鉀。",
+        "formFactor": "drink",
+        "price": "TWD 45／500毫升",
+        "pricePerServing": "TWD 45",
+        "url": "https://www.kirin.com.tw/products-detail.php?id=388",
+        "isThisProduct": true
+      },
+      {
+        "name": "純淨暢快益生菌",
+        "brand": "健康好時光",
+        "keyIngredients": "先前日報：8益菌、益生元與後生元。這是粉包，不是飲料。",
+        "formFactor": "powder",
+        "price": "上市稿原價 TWD 598／30包。Yahoo 2026-12-10售價299元。",
+        "pricePerServing": "先前日報 TWD 9.97（Yahoo 299元、30包）",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+        "isThisProduct": false
+      },
+      {
+        "name": "初抗抗益生菌",
+        "brand": "恩基生醫",
+        "keyIngredients": "先前日報：Next IgY與12株益生菌。毫克這次沒有重載。",
+        "formFactor": "powder",
+        "price": "TWD 1180／30包",
+        "pricePerServing": "先前日報若每日1包為 TWD 39.33。這次沒有重算頁面。",
+        "url": "https://www.enkibio.com/products/probiotics",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "500毫升寶特瓶",
+    "servings": "1瓶",
+    "flavours": ["檸檬"],
+    "variants": ["單瓶500毫升", "24入箱"],
+    "packagingNotes": "條碼單瓶4909411089986、一箱4909411089993。保存期限9個月。寶雅、家樂福、美廉社、唐吉訶德也列在商品頁通路。",
+    "userExperience": "Dcard 2026-07-10寫入口清爽、淡檸檬香、甜度低，比較像有風味的水，適合運動後。只有這一則。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "45元的便利商店價和保健粉的數百元不是同一貨架。若要做差異，應比熱量、糖和菌是不是活的，而不是比每盒單價。",
+      "台灣頁已寫非活性菌。文案若仍說好菌，要和熱處理這句放在一起。",
+      "6月23日和6月24日差一天。包裝或通路頁建議只留一個上市日。",
+      "調節生理機能與14天調整體質不要直接搬日本標示。沒有台灣許可就改成原料說明。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.kirin.com.tw/uploads/90f22b5906be2a351e470371e263b9e1.png",
+      "localPath": "",
+      "caption": "台灣商品頁瓶身圖。不是成分標示。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://www.kirinholdings.com/en/newsroom/release/2026/images/0624_02_ogp.jpg",
+      "localPath": "",
+      "caption": "2026-06-24上市稿的產品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "KIRIN iMUSE Lactococcus Lemon Water to Launch in Taiwan from June 24",
+      "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html",
+      "publisher": "Kirin Holdings",
+      "channel": "brand_pr",
+      "accessed": "2026-12-17",
+      "whatItContributes": "上市日2026-06-24、建議售價45元、500毫升、麒麟飲料製造出口。"
+    },
+    {
+      "title": "KIRIN推出全新iMUSE乳酸菌檸檬水",
+      "url": "https://www.kirin.com.tw/news-detail.php?id=760",
+      "publisher": "台灣麒麟",
+      "channel": "brand_pr",
+      "accessed": "2026-12-17",
+      "whatItContributes": "台灣站2026-07-16消息，上市日寫2026-06-23，通路含7-11、全家、momo。差一天、沒有跨月。"
+    },
+    {
+      "title": "KIRIN iMUSE乳酸菌檸檬水商品頁",
+      "url": "https://www.kirin.com.tw/products-detail.php?id=388",
+      "publisher": "台灣麒麟",
+      "channel": "brand_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "台灣原料全文、每100毫升營養、非活性菌、條碼與通路。"
+    },
+    {
+      "title": "新品控開箱iMUSE乳酸菌飲",
+      "url": "https://www.dcard.tw/f/cvs/p/261800562",
+      "publisher": "Dcard",
+      "channel": "social",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-07-10已在7-11。活動價與口感。"
+    },
+    {
+      "title": "iMUSE乳酸菌檸檬水新上市，好市多販售中",
+      "url": "https://www.kirin.com.tw/news-detail.php?id=799",
+      "publisher": "台灣麒麟",
+      "channel": "brand_pr",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-08-14好市多通路上架，不是另一個首日。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-17",
+    "notes": "從台灣麒麟2026-07-16消息追到控股公司2026-06-24稿。兩邊差一天，都在6月，沒有更早的台灣販售日。成分改讀台灣商品頁，不用日本國內頁的原料。Dcard補7-11價格與口感，momo箱價用來對45元。好市多是8月的通路擴大。日本原廠頁的223日圓不是台灣售價。"
+  }
+}

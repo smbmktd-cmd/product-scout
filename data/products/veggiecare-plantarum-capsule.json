@@ -1,0 +1,273 @@
+{
+  "id": "veggiecare-plantarum-capsule",
+  "example": false,
+  "names": {
+    "productZh": "植物乳桿菌膠囊",
+    "productEn": "無英文品名。商品頁只用中文品名。",
+    "brand": "Veggie Care",
+    "formFactor": "capsule",
+    "variant": "30粒／包"
+  },
+  "vendor": {
+    "brandOwner": "一樂鶴股份有限公司",
+    "manufacturer": "未知。頁面寫協同做了20年益生菌的大廠，沒有寫出廠名。負責廠商是一樂鶴。",
+    "taiwanImporterOrDistributor": "一樂鶴股份有限公司。地址新北市三重區捷運路39號2樓。食品業登錄字號A-152718686-00000-1。沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-06-16",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://veggiecare.ilha.tw/news/newpro2",
+      "https://veggiecare.ilha.tw/news"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "2018-08第一版；2021-06純素植物乳桿菌2.0"
+  },
+  "trend": {
+    "whyTrending": "Veggie Care 2026年6月把植物乳桿菌膠囊加成6株菌，官網單包仍是980元、30粒。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://veggiecare.ilha.tw/news/newpro2",
+        "signal": "品牌2026-06-16商品情報寫新版正式上市，在LP28、LRH113之外加LRH09、BAL06、BL986、BC1031。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "other",
+        "url": "https://ilha.tw/product/329/",
+        "signal": "商城單包980元，定期購780元，5包3900元。頁面仍寫6株菌的升級。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "google",
+        "url": "https://veggiecare.ilha.tw/news/veganprobiotic",
+        "signal": "2021-05-29的舊稿寫2018年8月第一版、2021年6月2.0。用來確認這次是改版，不是第一代。",
+        "observedDate": "2026-12-17"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "Veggie Care商城",
+        "url": "https://ilha.tw/product/329/",
+        "price": 980,
+        "currency": "TWD",
+        "packSize": "30粒／包"
+      },
+      {
+        "platform": "Veggie Care商城",
+        "url": "https://ilha.tw/ec/product/category/16",
+        "price": 780,
+        "currency": "TWD",
+        "packSize": "定期購單包。5包標3900元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 980,
+    "currency": "TWD",
+    "packSize": "30粒／包，每粒0.5公克",
+    "servings": 30,
+    "pricePerServing": 32.67,
+    "priceNote": "代表價用商城單包980元。每日1粒，30粒是30份，980/30=32.666…，取32.67。定期購780元、5包3900元是另一個方案。品牌稿寫成分升級不加價，沒有寫舊價。"
+  },
+  "formula": {
+    "fullIngredientList": "麥芽糊精、SynForU-ImmuUp功能性益生菌（植物乳桿菌LP28、鼠李糖乳桿菌LRH113）、微結晶狀α-纖維素、DigeZyme綜合酵素（麥芽糊精、α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶）、菊苣纖維、乳雙歧桿菌BAL06、鼠李糖乳桿菌LRH09、長雙歧桿菌BL986、凝乳芽孢桿菌BC1031、硬脂酸鎂。每粒0.5公克。頁面寫1粒150億活菌。膠囊殼材質沒有另列。",
+    "keyIngredients": [
+      {
+        "name": "綜合益生菌",
+        "brandedIngredient": "SynForU-ImmuUp（LP28、LRH113）以及BAL06、LRH09、BL986、BC1031",
+        "amountPerServing": "頁面寫1粒150億活菌。各株的毫克與個別菌數待確認。"
+      },
+      {
+        "name": "綜合酵素",
+        "brandedIngredient": "DigeZyme",
+        "amountPerServing": "待確認。成分列出α-澱粉酶、乳糖酶、纖維酶、中性蛋白酶、脂肪酶，沒有毫克。"
+      },
+      {
+        "name": "菊苣纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "每日1粒，配水。吞膠囊困難可打開，用溫水沖。",
+    "allergensOrWarnings": "品牌寫100%純素、無過敏原。成分有乳糖酶，沒有說明是不是乳來源。有在服藥或治療中，食用前先問醫師。膠囊殼材質待確認。"
+  },
+  "positioning": {
+    "targetAudience": "吃素、想用一粒膠囊補益生菌與酵素的人。",
+    "mainSellingPoints": [
+      "6株菌，頁面寫每粒150億",
+      "加上DigeZyme與菊苣纖維",
+      "純素，單包980元、30天"
+    ],
+    "marketingAngle": "素食膠囊把益生菌、酵素和菊苣纖維收成每天一粒。"
+  },
+  "marketInsight": {
+    "analysis": "品牌2026年6月16日的商品情報寫新版正式上市，新聞列表同一天也有這則，商品頁的6株菌和那則稿一致。這條產品線2018年8月就有第一版、2021年6月有2.0，所以這次是加4株菌、酵素與菊苣纖維的改版，不是全新品牌。單包980元、每日1粒是32.67元，低於恩基初抗抗益生菌1180元30包，也低於馬修益妍1650元30包。差異是純素膠囊和頁面寫的每粒150億。機會是素食價格帶比較好進。風險是代工廠沒有具名，調整體質和排便順暢的句子要收斂。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌說法：調整體質，幫助消化，使排便更順暢。",
+      "品牌說法：每粒150億活菌，DigeZyme協助分解脂肪、乳糖、澱粉、蛋白質與纖維。",
+      "品牌說法：菊苣纖維幫助改變細菌叢生態、維持消化道機能。"
+    ],
+    "certifications": [
+      "頁面寫投保國泰產險1516字第114PD02902號"
+    ],
+    "claimRiskNote": "調整體質、排便順暢、改變細菌叢，都要避免寫成治療。雙專利只有品牌自己的句子，沒有號碼。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "Veggie Care商城",
+        "url": "https://ilha.tw/product/329/",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認。2021年舊稿的試吃滿意度是2.0，不套用在2026年新版。"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-17"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "Veggie Care商城",
+      "url": "https://ilha.tw/product/329/"
+    },
+    "discussionVolume": {
+      "summary": "品牌新聞列表有2026-06-16一則。外部討論量沒有統計。",
+      "source": "https://veggiecare.ilha.tw/news"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-17"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "單包980元。",
+      "定期購780元。",
+      "5包3900元。",
+      "品牌稿寫成分升級不加價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌新聞用飯後悶脹當開頭，再列出新加的4株菌。",
+        "url": "https://veggiecare.ilha.tw/news/newpro2"
+      }
+    ],
+    "keyMessaging": "6種益生菌加1種酵素加1種益生元。每天1粒，每粒150億。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "植物乳桿菌膠囊",
+        "brand": "Veggie Care",
+        "keyIngredients": "LP28、LRH113、LRH09、BAL06、BL986、BC1031。頁面寫每粒150億。DigeZyme與菊苣纖維毫克待確認。",
+        "formFactor": "capsule",
+        "price": "TWD 980／30粒",
+        "pricePerServing": "TWD 32.67（每日1粒）",
+        "url": "https://ilha.tw/product/329/",
+        "isThisProduct": true
+      },
+      {
+        "name": "初抗抗益生菌",
+        "brand": "恩基生醫",
+        "keyIngredients": "先前日報：Next IgY與12株益生菌。菌數這次沒有重載。",
+        "formFactor": "powder",
+        "price": "TWD 1180／30包",
+        "pricePerServing": "先前日報 TWD 39.33（每日1包）",
+        "url": "https://www.enkibio.com/products/probiotics",
+        "isThisProduct": false
+      },
+      {
+        "name": "益妍優格益生菌",
+        "brand": "馬修嚴選",
+        "keyIngredients": "先前日報讀過標示。這次不重抄毫克。",
+        "formFactor": "powder",
+        "price": "TWD 1650／30包",
+        "pricePerServing": "先前日報 TWD 55（每日1包）",
+        "url": "https://www.matthewschoice.com/products/info/i2026033101",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "30粒／包，每粒0.5公克",
+    "servings": "30",
+    "flavours": [],
+    "variants": ["單包980元", "定期購780元", "5包3900元"],
+    "packagingNotes": "常溫。保存期限2年。避免潮濕與陽光。膠囊殼材質沒有寫。",
+    "userExperience": "待確認。沒有讀到2026年新版的評價。2021年2.0的試吃分數不套用。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "150億是整粒合計。若要做差異，把6株各自的菌數分開寫，現在只有LP28和LRH113有原料名。",
+      "DigeZyme和菊苣纖維沒有毫克。純素膠囊若把這兩個數字補上，才比得過粉包的每日成本。",
+      "乳糖酶和無過敏原要說明來源。素食者會先看這一句。",
+      "代工廠沒有具名。頁面已寫20年益生菌大廠，補上廠名會比雙專利的口號有用。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://veggiecare.ilha.tw/dist/images/og_img.jpg",
+      "localPath": "",
+      "caption": "品牌頁分享圖。沒有讀到獨立的商品瓶身或成分標示照片。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "植物乳桿菌膠囊新版正式上市",
+      "url": "https://veggiecare.ilha.tw/news/newpro2",
+      "publisher": "Veggie Care",
+      "channel": "brand_pr",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-06-16新版上市，列出新增的4株菌。"
+    },
+    {
+      "title": "Veggie Care最新消息",
+      "url": "https://veggiecare.ilha.tw/news",
+      "publisher": "Veggie Care",
+      "channel": "brand_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "新聞列表同樣把這則標在2026.06.16，沒有另一個日期。"
+    },
+    {
+      "title": "植物乳桿菌膠囊商品規格",
+      "url": "https://veggiecare.ilha.tw/product/veggieprobio",
+      "publisher": "Veggie Care",
+      "channel": "brand_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "完整成分、每日1粒、每粒0.5公克、150億、一樂鶴地址。"
+    },
+    {
+      "title": "植物乳桿菌膠囊商城",
+      "url": "https://ilha.tw/product/329/",
+      "publisher": "一樂鶴",
+      "channel": "ecommerce",
+      "accessed": "2026-12-17",
+      "whatItContributes": "單包980元，並重述6株菌升級。"
+    },
+    {
+      "title": "純素植物乳桿菌2.0成功上市",
+      "url": "https://veggiecare.ilha.tw/news/veganprobiotic",
+      "publisher": "Veggie Care",
+      "channel": "brand_pr",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2018年8月第一版、2021年6月2.0。用來填原上市時間。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-17",
+    "notes": "從2026-06-16的品牌新聞開始，新聞列表同一天有這則，商品頁的6株菌和稿子一致。沒有找到外部媒體重寫這個日期，所以新鮮度靠品牌兩頁對到同一天，並在這裡註明。2018年8月與2021年6月的舊稿證明它是改版，原上市寫在originalLaunch。2021年的試吃滿意度不拿來當新版口碑。豌豆波叮艿昔與植感美姬粉是同站其他新品，這次不收。"
+  }
+}

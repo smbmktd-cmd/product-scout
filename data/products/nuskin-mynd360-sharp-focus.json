@@ -1,0 +1,263 @@
+{
+  "id": "nuskin-mynd360-sharp-focus",
+  "example": false,
+  "names": {
+    "productZh": "MyND360效率膠囊",
+    "productEn": "MyND360 Sharp Focus",
+    "brand": "Nu Skin 如新",
+    "formFactor": "capsule",
+    "variant": "單瓶。粒數商品詳情沒有載出。"
+  },
+  "vendor": {
+    "brandOwner": "Nu Skin。台灣販售頁是如新台灣官網。",
+    "manufacturer": "未知。商品詳情這次沒有寫工廠或代工廠。",
+    "taiwanImporterOrDistributor": "如新台灣（nuskin.com.tw）。登記全名與地址沒有出現在打開的商品詳情，不另猜。"
+  },
+  "launch": {
+    "launchDate": "2026-03-04",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.storm.mg/article/11107789",
+      "https://n.yam.com/Article/20260318176400"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "如新2026年3月把MyND360效率膠囊和憶力軟膠囊一起送上台灣官網，單瓶仍標1450元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.storm.mg/article/11107789",
+        "signal": "風傳媒2026-03-04寫當天宣布效率膠囊與憶力軟膠囊正式上市，並點名植萃、維生素B6、B12與膽鹼。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "google",
+        "url": "https://n.yam.com/Article/20260318176400",
+        "signal": "蕃新聞2026-03-18稿，頁面註記5月9日更新，把上市日寫成3月2日。和3月4日差兩天，都在3月。",
+        "observedDate": "2026-12-17"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698",
+        "signal": "台灣官網單瓶仍標1450元。三入組系列頁標4265元。",
+        "observedDate": "2026-12-17"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "待確認",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "如新台灣官網",
+        "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698",
+        "price": 1450,
+        "currency": "TWD",
+        "packSize": "單瓶。粒數未載。"
+      },
+      {
+        "platform": "如新台灣官網",
+        "url": "https://www.nuskin.com.tw/shop/productlist/1406874915348563997",
+        "price": 4265,
+        "currency": "TWD",
+        "packSize": "效率膠囊三入組"
+      }
+    ]
+  },
+  "price": {
+    "price": 1450,
+    "currency": "TWD",
+    "packSize": "單瓶。粒數未載。",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表價用官網單瓶1450元。三入組4265元，4265/3=1421.67，低於單瓶，但是組合價。粒數與每日幾粒沒有讀到，每份價格留空。製造地沒有寫，isImported不標成進口。"
+  },
+  "formula": {
+    "fullIngredientList": "官網商品詳情這次只顯示價格，沒有成分表。風傳媒與蕃新聞寫：天然植萃萃取物、維生素B6、維生素B12、膽鹼。沒有完整順序，也沒有毫克。同稿的憶力軟膠囊是另一款，成分寫紅藻萃取物、葡萄萃取物、維生素E，不併進這瓶。",
+    "keyIngredients": [
+      {
+        "name": "維生素B6",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "維生素B12",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "膽鹼",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "天然植萃萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞沒有寫是哪一種植物。"
+      }
+    ],
+    "suggestedUsage": "待確認。商品詳情沒有寫每日幾粒。",
+    "allergensOrWarnings": "待確認。商品詳情沒有警語。"
+  },
+  "positioning": {
+    "targetAudience": "覺得開會語塞、盯螢幕想不出東西的上班族，以及稿裡提到的備考與熟齡。",
+    "mainSellingPoints": [
+      "MyND360清意睡系列的日間膠囊，和憶力軟膠囊同一天發表",
+      "新聞點名維生素B6、B12與膽鹼",
+      "文案把它接上Prysm iO的量測敘事"
+    ],
+    "marketingAngle": "用一瓶日間膠囊，對上稿裡說的腦霧和開會語塞。"
+  },
+  "marketInsight": {
+    "analysis": "風傳媒2026年3月4日寫當天宣布效率膠囊與憶力軟膠囊正式上市，蕃新聞把日期寫成3月2日，兩天都在3月，沒有更早的月份。官網單瓶1450元，粒數和完整成分表沒有從商品詳情讀到，新聞只點名植萃、維生素B6、B12與膽鹼。對照恩基GABA鎂1080元60粒、每份36元，這瓶連每份成本都算不出來，價格先看單瓶。差異是文案把它接上Prysm掃描，不是只賣一罐膠囊。機會是上班族思緒這個切角還沒被膠原飲佔滿。風險是調節生理機能、提高工作效率的句子，以及含量沒有公開。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "新聞轉述品牌：調節生理機能，幫助提振精神，使思緒靈活、邏輯流暢。",
+      "新聞轉述品牌：提高學習與工作效率。",
+      "新聞轉述：可搭配Prysm iO把體感變成光譜指數。掃描器不是這瓶膠囊的成分。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調節生理機能、提高工作效率，都不適合寫成食品功效。Prysm的量測句子若被讀成診斷，風險更高。新聞已寫它不是醫療設備，這瓶仍不該沿用。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "如新台灣官網",
+        "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-17"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "如新台灣官網",
+      "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698"
+    },
+    "discussionVolume": {
+      "summary": "風傳媒與蕃新聞各1則上市稿。留言數沒有統計。",
+      "source": "https://www.storm.mg/article/11107789"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-17"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": ["待確認。單瓶1450元，三入組4265元。沒有看到折扣文案。"],
+    "adCreatives": [
+      {
+        "description": "風傳媒稿用腦霧、開會語塞當開頭，再帶出兩顆新膠囊。",
+        "url": "https://www.storm.mg/article/11107789"
+      }
+    ],
+    "keyMessaging": "效率膠囊：植萃、維生素B6、B12與膽鹼。當天一起上市的還有憶力軟膠囊。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "MyND360效率膠囊",
+        "brand": "Nu Skin 如新",
+        "keyIngredients": "新聞點名植萃、維生素B6、B12、膽鹼。毫克待確認。",
+        "formFactor": "capsule",
+        "price": "TWD 1450／單瓶，粒數待確認",
+        "pricePerServing": "待確認",
+        "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698",
+        "isThisProduct": true
+      },
+      {
+        "name": "初抗抗GABA鎂益夜",
+        "brand": "恩基生醫",
+        "keyIngredients": "先前日報：GABA、芝麻素、甘胺酸鎂、海藻鈣、維生素B6與B12。毫克這次沒有重載。",
+        "formFactor": "capsule",
+        "price": "TWD 1080／60粒",
+        "pricePerServing": "TWD 36（每日2粒）",
+        "url": "https://www.enkibio.com/products/magensium",
+        "isThisProduct": false
+      },
+      {
+        "name": "克寧晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "先前日報：芝麻素13.6毫克等，一口飲。這次沒有重載全文。",
+        "formFactor": "drink",
+        "price": "TWD 458／15包",
+        "pricePerServing": "先前日報 TWD 30.53（每日1杯）",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "單瓶。粒數待確認。",
+    "servings": "待確認",
+    "flavours": [],
+    "variants": ["單瓶1450元", "三入組4265元"],
+    "packagingNotes": "官網商品圖檔名是Focus.png。瓶身材質與粒數沒有寫在打開的詳情。",
+    "userExperience": "待確認。沒有讀到評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "先把粒數、每日粒數和B6、B12、膽鹼的毫克補上。沒有這些，1450元無法和1080元的60粒比較。",
+      "植萃沒有寫植物名。若要做差異，應點名原料，而不是只寫天然植萃。",
+      "效率與憶力是兩套配方。銷售頁不要合成同一瓶，否則含量會被混在一起。",
+      "工作效率與調節生理機能的句子要拿掉。Prysm可以當儀器，不要寫進膠囊功效。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://image.nuskin.com.tw/supplychain-dev/test/item-adminUpload-prod/item-prod/Focus.png",
+      "localPath": "",
+      "caption": "官網效率膠囊商品圖。不是成分標示。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nu Skin推MyND360效率膠囊與憶力軟膠囊",
+      "url": "https://www.storm.mg/article/11107789",
+      "publisher": "風傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "2026-03-04當天宣布正式上市。效率膠囊的成分類別。"
+    },
+    {
+      "title": "Nu Skin推MyND360清意睡系列",
+      "url": "https://n.yam.com/Article/20260318176400",
+      "publisher": "蕃新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-17",
+      "whatItContributes": "寫3月2日正式上市。和3月4日差兩天，沒有跨月。"
+    },
+    {
+      "title": "效率膠囊商品頁",
+      "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698",
+      "publisher": "如新台灣",
+      "channel": "brand_site",
+      "accessed": "2026-12-17",
+      "whatItContributes": "單瓶1450元。成分表沒有載出。"
+    },
+    {
+      "title": "MyND360清意睡系列",
+      "url": "https://www.nuskin.com.tw/shop/productlist/1406874915348563997",
+      "publisher": "如新台灣",
+      "channel": "ecommerce",
+      "accessed": "2026-12-17",
+      "whatItContributes": "三入組4265元，確認效率和憶力是兩條SKU。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-17",
+    "notes": "從風傳媒2026-03-04的「今日宣布」追到蕃新聞的3月2日。差兩天、都在3月，沒有更早的同名頁，所以上市日採3月4日的見報日，另一天寫在註記。憶力軟膠囊是同稿的另一款，成分不同，這次不另立。官網詳情沒有成分與粒數，含量維持待確認。製造地沒有寫，不標成進口。"
+  }
+}
