@@ -250,9 +250,17 @@
       "title": "黑醋栗葉黃素晶潤膠囊商品頁",
       "url": "https://elaceitelab.com/products/blacklutein",
       "publisher": "elaceite",
-      "channel": "brand_site",
+      "channel": "ecommerce",
       "accessed": "2026-12-17",
-      "whatItContributes": "1980元、60顆、完整成分與每份毫克、4則評價、與禾有限公司。"
+      "whatItContributes": "官網購物頁。1980元、60顆、完整成分與每份毫克、與禾有限公司。"
+    },
+    {
+      "title": "黑醋栗葉黃素晶潤膠囊買家評價",
+      "url": "https://elaceitelab.com/products/blacklutein",
+      "publisher": "elaceite",
+      "channel": "buyer_review",
+      "accessed": "2026-12-17",
+      "whatItContributes": "同一購物頁的4則評價與4張照片。使用約1到3個月，日期在2026-11。"
     },
     {
       "title": "文青感MIT營養保健食品elaceite有好研製登場",
@@ -264,8 +272,8 @@
     }
   ],
   "discovery": {
-    "channel": "news",
+    "channel": "ecommerce",
     "scoutDate": "2026-12-17",
-    "notes": "從妞新聞2026-08-03的全新發表開始，再用Tatler 9月8日確認沒有另一個上市日。成分與1980元以elaceitelab商品頁為準。Marie Claire 2021-05-27證明黑醋栗晶亮賦活是另一款舊品，官網仍另列，所以這顆不標成改版。11月評價寫使用約3個月，和8月開賣沒有衝突。www.elaceite.com.tw 的同名網址這次是404。"
+    "notes": "主要來源改為 elaceitelab 購物頁：1980元、完整成分、4則買家評價與照片都在這一頁。上市日仍用妞新聞2026-08-03，Tatler 9月8日沒有另一個日期。POPO筆記2026-07-30已寫新品與1980元，和8月3日差幾天且跨月，不拿來改上市日。蝦皮、momo、露天沒有對到同名商品內頁。IG 帳號 elaceite.lab 出現在舊文與 POPO 圖說，這次沒有打開一則標了日期的產品貼文。Marie Claire 2021-05-27證明黑醋栗晶亮賦活是另一款舊品。"
   }
 }

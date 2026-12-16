@@ -74,33 +74,38 @@
     "packSize": "單瓶。粒數未載。",
     "servings": null,
     "pricePerServing": null,
-    "priceNote": "代表價用官網單瓶1450元。三入組4265元，4265/3=1421.67，低於單瓶，但是組合價。粒數與每日幾粒沒有讀到，每份價格留空。製造地沒有寫，isImported不標成進口。"
+    "priceNote": "代表價用如新台灣官網單瓶1450元。三入組4265元。台灣頁沒有粒數。查過 momo（沒有這瓶商品頁）、BigGo 蝦皮（看到的是舒眠、憶力、潔膚，沒有效率膠囊成分）、露天（沒有同名頁）。美國 Amazon 同名 Sharp Focus 寫60粒、每日2粒；若硬套到1450元會是1450/30=48.33，台灣包裝沒有寫60粒，這個數字不採用，每份價格留空。"
   },
   "formula": {
-    "fullIngredientList": "官網商品詳情這次只顯示價格，沒有成分表。風傳媒與蕃新聞寫：天然植萃萃取物、維生素B6、維生素B12、膽鹼。沒有完整順序，也沒有毫克。同稿的憶力軟膠囊是另一款，成分寫紅藻萃取物、葡萄萃取物、維生素E，不併進這瓶。",
+    "fullIngredientList": "如新台灣商品詳情沒有成分表。momo 沒有對到這瓶的商品頁。BigGo 上的蝦皮多是舒眠、憶力或潔膚，沒有打開寫著效率膠囊成分的內頁。美國 Amazon 同名 Sharp Focus（型號 MYND360-SF-60，ASIN B0DJTZM3DG）標示：每份2粒含維生素B6（鹽酸吡哆辛）1.7毫克、維生素B12（氰鈷胺）2.4微克、膽鹼110毫克、假馬齒莧萃取300毫克、微囊化咖啡因100毫克。其他成分：羥丙基甲基纖維素、微結晶狀α-纖維素、米纖維。60粒，每日早晨2粒。台灣新聞只寫植萃、B6、B12、膽鹼，沒有寫咖啡因與假馬齒莧，所以不把美國標示當成台灣包裝已核對的成分，毫克維持待確認。",
     "keyIngredients": [
       {
         "name": "維生素B6",
         "brandedIngredient": "",
-        "amountPerServing": "待確認"
+        "amountPerServing": "待確認。美國 Amazon 同名品寫每2粒1.7毫克，台灣標示沒有這個數字。"
       },
       {
         "name": "維生素B12",
         "brandedIngredient": "",
-        "amountPerServing": "待確認"
+        "amountPerServing": "待確認。美國 Amazon 同名品寫每2粒2.4微克。"
       },
       {
         "name": "膽鹼",
         "brandedIngredient": "",
-        "amountPerServing": "待確認"
+        "amountPerServing": "待確認。美國 Amazon 同名品寫每2粒110毫克。"
       },
       {
-        "name": "天然植萃萃取物",
+        "name": "假馬齒莧萃取",
+        "brandedIngredient": "Bacopa monnieri",
+        "amountPerServing": "待確認。只出現在美國 Amazon，台灣新聞沒有寫。"
+      },
+      {
+        "name": "咖啡因",
         "brandedIngredient": "",
-        "amountPerServing": "待確認。新聞沒有寫是哪一種植物。"
+        "amountPerServing": "待確認。美國 Amazon 寫每2粒微囊化咖啡因100毫克。台灣頁沒有。"
       }
     ],
-    "suggestedUsage": "待確認。商品詳情沒有寫每日幾粒。",
+    "suggestedUsage": "台灣商品詳情沒有寫每日幾粒，維持待確認。美國 Amazon 同名品寫每日早晨2粒，不套用在台灣這瓶。",
     "allergensOrWarnings": "待確認。商品詳情沒有警語。"
   },
   "positioning": {
@@ -252,12 +257,20 @@
       "publisher": "如新台灣",
       "channel": "ecommerce",
       "accessed": "2026-12-17",
-      "whatItContributes": "三入組4265元，確認效率和憶力是兩條SKU。"
+      "whatItContributes": "台灣官網購物頁。三入組4265元。詳情沒有成分與粒數。"
+    },
+    {
+      "title": "美國 Amazon 同名 Sharp Focus",
+      "url": "https://www.amazon.com/Nu-Skin-Capsules-Supplement-Concentration/dp/B0DJTZM3DG",
+      "publisher": "Amazon",
+      "channel": "ecommerce",
+      "accessed": "2026-12-17",
+      "whatItContributes": "同名品60粒、每日2粒，以及B6、B12、膽鹼、假馬齒莧、咖啡因毫克。不是台灣標示，不拿來算台幣每份價。"
     }
   ],
   "discovery": {
     "channel": "news",
     "scoutDate": "2026-12-17",
-    "notes": "從風傳媒2026-03-04的「今日宣布」追到蕃新聞的3月2日。差兩天、都在3月，沒有更早的同名頁，所以上市日採3月4日的見報日，另一天寫在註記。憶力軟膠囊是同稿的另一款，成分不同，這次不另立。官網詳情沒有成分與粒數，含量維持待確認。製造地沒有寫，不標成進口。"
+    "notes": "上市日仍是風傳媒2026-03-04，蕃新聞寫3月2日，都在3月。成分與粒數：如新台灣詳情是空白，momo 沒有這瓶，蝦皮經 BigGo 沒有對到效率膠囊的成分內頁。美國 Amazon 有60粒與每2粒的毫克，但台灣新聞沒有咖啡因與假馬齒莧，不拿來除出台幣每份價。憶力軟膠囊不另立。"
   }
 }
