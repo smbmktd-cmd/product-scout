@@ -263,7 +263,15 @@
       "publisher": "Dcard",
       "channel": "social",
       "accessed": "2026-12-17",
-      "whatItContributes": "2026-07-10已在7-11。活動價與口感。"
+      "whatItContributes": "社群主要來源。2026-07-10已在7-11。活動價與口感。"
+    },
+    {
+      "title": "momo iMUSE乳酸菌檸檬水500毫升24入",
+      "url": "https://www.momoshop.com.tw/product/15445740",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-17",
+      "whatItContributes": "電商上架。24入劃線1080元、折後699元，單瓶對回45元。"
     },
     {
       "title": "iMUSE乳酸菌檸檬水新上市，好市多販售中",
@@ -275,8 +283,8 @@
     }
   ],
   "discovery": {
-    "channel": "brand_pr",
+    "channel": "social",
     "scoutDate": "2026-12-17",
-    "notes": "從台灣麒麟2026-07-16消息追到控股公司2026-06-24稿。兩邊差一天，都在6月，沒有更早的台灣販售日。成分改讀台灣商品頁，不用日本國內頁的原料。Dcard補7-11價格與口感，momo箱價用來對45元。好市多是8月的通路擴大。日本原廠頁的223日圓不是台灣售價。"
+    "notes": "主要來源改看 Dcard 超商板 2026-07-10 的 7-11 開箱，再用 momo 24 入箱對價格。上市日仍用控股公司 2026-06-24 與台灣站 6 月 23 日，差一天、沒有跨月。成分讀台灣商品頁。蝦皮、露天、IG、FB、Threads 這次沒有對到同名商品頁。好市多是 8 月通路擴大。日本原廠頁的 223 日圓不是台灣售價。"
   }
 }
