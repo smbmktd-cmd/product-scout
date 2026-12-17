@@ -2,6 +2,1439 @@
   "days": [
     {
       "channelsCovered": [
+        "news",
+        "brand_pr"
+      ],
+      "date": "2026-12-18",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源並交叉核對，且落在2026-12-18往回3年內。四筆在近12個月。三得利元沛SAB芝麻明E是2025-12-09，比偏好的12個月早9天，仍在3年內；@cosme寫上市日，墨新聞12月12日仍寫已開賣，沒有跨月。它是新SKU，官網芝麻明EX仍在賣且沒有蝦紅素與B1，所以不標改版。黃金甲ULTRA金盞花葉黃素飲是經濟日報2026-04-29的正式發售，品牌9月11日媒體頁重述同一天。金車滿福黃金蜆精是民視與1111產經2026-12-17的同一波，6入510元、肝醣767毫克；8月19日看雜誌只有燉雞精與黃金蜆燉雞精，完整成分順序沒讀到。優尼康藻安康機能飲2代是5月29日與5月31日，官網五種成分與1680元對得上，標題沒印2代，Pinkoi舊標效期到2025-08-13且成分不同，所以標改版，原上市日待確認，毫克沒有。桂格純植蛋白奶是4月15日產品稿的4月10日，5月7日集團稿重述到5月26日的同一檔優惠，沒有另一個首賣日；39元是8月9日巴哈寫的全家單罐，成分順序用河馬眼睛轉錄。主管道是新聞四筆、品牌新聞稿一筆。未列入：比菲多益生菌顆粒粉包成分與374元已在官網、全聯、寶雅對到，上市日只有品牌2026-03-27一則。馬修能量優優格飲只有官網2026-05-06寫全新上市與55元，4月29日週年稿沒有開賣日，6月11日全聯討論沒有重述5月6日，完整成分表沒有。福樂PRO+雙效蛋白飲5月7日稿寫即日起、好市多865元，NOWnews 4月15日已寫好市多在賣，跨月；BCAA有300毫克與3000毫克兩種寫法。養樂多Joie是4月24日登台稿，8入160元，台灣包裝的完整成分表沒讀到，不用香港2021年資料。井藤脂質體葉黃素的台灣網址是日本4月6日藥妝稿譯文，沒有台灣售價。芝麻明EX是長年舊品，只當競品。杏仁果純植是同一波口味，不另立。分離乳清已收過。前幾日已收的產品，以及天麗、新鎂多、港香蘭、幼康、威納力香瓜、船井3C葉黃素、m2、Gloré、百醫蛋餅，這次沒有新的單日與完整標示可補，仍不收。IG、FB、X、Threads、抖音、露天沒有找到可核對的上市貼文。趨勢訊號用新聞、@cosme、PChome、LINE禮物、官網、巴哈與編輯部落格。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [
+              "官網寫在台灣通過SGS檢驗。報告編號沒有寫。"
+            ],
+            "claimRiskNote": "減輕倦怠、揮別睡後憊感、幫助入睡，若沒有對應的台灣健康食品許可，不能當成功效廣告。4週句子風險更高。",
+            "claimedBenefits": [
+              "官網：蝦紅素搭配維生素E，芝麻明幫助入睡，維生素B1幫助能量代謝，訴求從根本充滿電力。",
+              "官網：實驗顯示4週減輕倦怠感。這是品牌頁的句子，不是這次讀到的報告全文。",
+              "@cosme與新聞：台灣限定版用SAB，分別指芝麻素、蝦紅素與維生素B1。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "三得利 SUNTORY",
+                "formFactor": "capsule",
+                "isThisProduct": true,
+                "keyIngredients": "每4顆芝麻素10毫克、紅藻萃取物（含蝦紅素）120毫克、維生素E 55毫克α-TE、維生素B1 0.42毫克。",
+                "name": "元沛SAB芝麻明E",
+                "price": "TWD 1190／60顆",
+                "pricePerServing": "TWD 79.33",
+                "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401"
+              },
+              {
+                "brand": "三得利 SUNTORY",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "官網：每3顆芝麻素類8到12毫克、維生素E 55毫克α-TE。原料是米糠油、明膠、維生素E、甘油、芝麻素。沒有蝦紅素與B1。",
+                "name": "芝麻明EX",
+                "price": "官網 TWD 1600／90顆（30日份）。15日份45顆990元。",
+                "pricePerServing": "1600/30=53.33元",
+                "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=24"
+              },
+              {
+                "brand": "克寧 KLIM",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：全聯頁每份芝麻素13.6毫克、色胺酸350毫克。這是沖泡粉，不是膠囊。",
+                "name": "克寧晚安芝麻素EX精萃配方",
+                "price": "2026-12-09全聯全電商 TWD 458／15包。這次沒有重載。",
+                "pricePerServing": "458/15=30.53元",
+                "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若做台灣版白天續航膠囊，把蝦紅素單獨毫克從紅藻萃取物120毫克裡拆出來，避免只看到萃取物重量。",
+              "一天4顆、約79元高於芝麻明EX的一天53元。可評估改成一天2顆、把B1與蝦紅素濃度提高，讓每日成本靠近50到60元。",
+              "睡眠與倦怠句子要先改成營養補充語氣。三得利用4週倦怠當主標，跟進時不要直接複製。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從2025年12月的新品稿追到@cosme上市日、墨新聞通路清單，再到健康網路商店抄原料與含量。芝麻明EX官網仍在賣、配方沒有蝦紅素與B1，所以這支不標成改版。上市日2025-12-09比2026-12-18往回12個月早9天，仍在3年內。這次沒有抓到可直接引用的產品圖網址，圖片留空。PChome的1131元與4分2則來自搜尋摘要。",
+            "scoutDate": "2026-12-18"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含芝麻。懷孕、哺乳與兒童避免。食用後不適請停止。治療中或服藥者先問醫師。非藥品。保存期限2年，收受日起至少距有效日期5.5個月以上。",
+            "fullIngredientList": "健康網路商店原料：明膠、米糠油、甘油(甘油、水)、維生素E((高阿爾發類)混合濃縮生育醇、菜籽油)、紅藻萃取物(紅藻萃取物、混合濃縮生育醇(抗氧化劑))、脂肪酸甘油酯、蜂蠟、芝麻素、硝酸硫胺明(維生素B1)。每一份量4顆。15日份包裝含15份，30日份包裝含30份。每份維生素B1 0.42毫克（每日參考值30%）、維生素E 55毫克α-TE（82IU）（423%）。其他成分每份芝麻素10毫克、紅藻萃取物(含蝦紅素)120毫克。軟膠囊直徑14.9毫米、厚度7.3毫米。原產地日本靜岡縣。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每4顆10毫克",
+                "brandedIngredient": "芝麻明",
+                "name": "芝麻素"
+              },
+              {
+                "amountPerServing": "每4顆120毫克。蝦紅素單獨毫克沒有再拆出。",
+                "brandedIngredient": "",
+                "name": "紅藻萃取物（含蝦紅素）"
+              },
+              {
+                "amountPerServing": "每4顆55毫克α-TE（82IU）",
+                "brandedIngredient": "",
+                "name": "維生素E"
+              },
+              {
+                "amountPerServing": "每4顆0.42毫克",
+                "brandedIngredient": "",
+                "name": "維生素B1"
+              }
+            ],
+            "suggestedUsage": "建議每日4顆，一日請勿超過4顆。可在任何時間配開水吃，官方寫不分時段。"
+          },
+          "id": "suntory-sab-sesamin-e",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2025-12-09",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/products/126366",
+              "https://more-news.tw/477731/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日本",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60顆（15日份）。另有120顆30日份，新聞稿定價2100元。頁面這次沒有讀到120顆的單次購入價。",
+                "platform": "三得利健康網路商店",
+                "price": 1190,
+                "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60顆。搜尋摘要價格，沒有整頁重載。",
+                "platform": "PChome 24h",
+                "price": 1131,
+                "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60顆×3入。頁面寫活動折後3035元、劃線3570元。不是單袋價。",
+                "platform": "Yahoo購物中心",
+                "price": 3035,
+                "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0142265323169"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "@cosme把上市日寫成2025年12月9日，墨新聞12月12日仍寫各大通路已開賣，沒有跨月。60粒1190元、一天約79元，高於官網芝麻明EX 90粒1600元的一天約53元，也高於克寧晚安芝麻素EX全聯458元、15包、一天約31元。差異是新SKU仍與芝麻明EX並列，多了紅藻萃取物120毫克和維生素B1，不是只換盒子。機會是進口睡眠櫃可以多一階白天續航。風險是4週減輕倦怠、揮別睡後憊感的句子，以及這天比這次偏好的近12個月早9天，仍在3年內。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用重整、休養、補能三段，對照蝦紅素、芝麻明與維生素B1。",
+                "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "蘇摸摸（編輯部落格，頁面沒有寫業配）",
+                "platform": "部落格",
+                "url": "https://sumomo.com.tw/sab/"
+              }
+            ],
+            "keyMessaging": "從根本充滿電力，延續全天活力。一天4顆。",
+            "promotions": [
+              "@cosme新聞寫定期購最低單瓶1512元起。這次沒有重核官網定期購價。",
+              "Yahoo 60顆×3入活動折後3035元、劃線3570元。"
+            ]
+          },
+          "names": {
+            "brand": "三得利 SUNTORY",
+            "formFactor": "capsule",
+            "productEn": "SAB Sesamin E",
+            "productZh": "元沛SAB芝麻明E",
+            "variant": "60顆（15日份）"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "capsule",
+            "packSize": "60顆或120顆",
+            "packagingNotes": "軟膠囊，直徑14.9毫米、厚度7.3毫米。墨新聞寫有康是美、屈臣氏與電商。隨身包這次沒有讀到官方規格。",
+            "servings": "60顆為15日份，每日4顆",
+            "userExperience": "膠囊大小只有官方尺寸。@cosme沒有心得。蘇摸摸寫分早晚吃或一次4顆都可以，那是個人吃法，不是官方規定。",
+            "variants": [
+              "60顆15日份",
+              "120顆30日份"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/126366/reviews",
+              "summary": "@cosme買過1、心得0。PChome摘要2則。總討論量沒有統計。"
+            },
+            "observedDate": "2026-12-18",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "PChome",
+              "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "台灣版本在芝麻素與維生素E之外加入紅藻萃取物與維生素B1",
+              "每日4顆，芝麻素10毫克、維生素E 55毫克α-TE",
+              "日本靜岡縣製造，康是美、屈臣氏與電商都有賣"
+            ],
+            "marketingAngle": "把既有的芝麻明睡眠線，加成白天還有電的SAB配方。",
+            "targetAudience": "40到50歲、覺得睡過仍有倦怠、想在白天維持精神的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60顆（15日份）",
+            "price": 1190,
+            "priceNote": "代表價用官網與墨新聞的60粒定價1190元。每日4顆、60顆是15份，1190/15=79.333，記79.33。120粒定價2100元則是一天70元，這次沒有把120粒單次購入價從官網格子讀完，不改代表價。PChome摘要約1131元。Yahoo是3入組。",
+            "pricePerServing": 79.33,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "這次沒有讀到抱怨膠囊偏大、價格或沒感覺的留言。@cosme心得是0則。"
+            ],
+            "commonPraise": [
+              "官網四則短文寫晚上仍有精神、起床較不昏。這些是品牌頁文案，不是通路留言。",
+              "蘇摸摸2026-01-27寫自己約4週後覺得白天較能撐完工作。這是編輯個人感受。"
+            ],
+            "observedDate": "2026-12-18",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "待確認。頁面有人氣、升火、買過，沒有星等。",
+                "ratingCount": "買過1。心得頁寫沒有心得。",
+                "url": "https://www.cosme.net.tw/products/126366/reviews"
+              },
+              {
+                "platform": "PChome",
+                "rating": "搜尋摘要4分",
+                "ratingCount": "搜尋摘要2則。留言沒有逐則讀。",
+                "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme 元沛SAB芝麻明E膠囊",
+              "url": "https://www.cosme.net.tw/products/126366",
+              "whatItContributes": "上市日期2025.12.09、1190／2100元、買過1"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "墨新聞",
+              "title": "墨新聞 SUNTORY三得利新品「元沛SAB芝麻明E」",
+              "url": "https://more-news.tw/477731/",
+              "whatItContributes": "2025-12-12已上市、定價、康是美屈臣氏與電商通路"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "brand_site",
+              "publisher": "三得利健康網路商店",
+              "title": "三得利健康網路商店 元沛SAB芝麻明E",
+              "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401",
+              "whatItContributes": "完整原料、每份含量、食用方式、警語、1190元、日本靜岡縣"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "influencer",
+              "publisher": "蘇摸摸",
+              "title": "元沛SAB評價：芝麻明E跟芝麻明EX差在哪",
+              "url": "https://sumomo.com.tw/sab/",
+              "whatItContributes": "2026-01-27編輯比較與個人4週感受。含量以官網為準。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "@cosme商品頁寫上市日期2025.12.09，價格1190／2100元，買過1、使用心得頁寫沒有心得。",
+                "url": "https://www.cosme.net.tw/products/126366"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "墨新聞2025-12-12寫已在康是美、屈臣氏、三得利健康網路商店、momo、蝦皮、PChome、Yahoo開賣，60粒1190元、120粒2100元。",
+                "url": "https://more-news.tw/477731/"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "pchome",
+                "signal": "PChome 60顆頁的搜尋摘要寫約1131元、4分、2則評價。留言沒有逐則打開。",
+                "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "influencer",
+                "signal": "編輯部落格2026-01-27比較芝麻明E與芝麻明EX，寫自己約4週的使用感受，並引官網每份芝麻素10毫克、紅藻萃取物120毫克、維生素B1 0.42毫克、維生素E 55毫克。",
+                "url": "https://sumomo.com.tw/sab/"
+              }
+            ],
+            "whyTrending": "2025年12月台灣限定配方上市，在芝麻明EX之外加蝦紅素與維生素B1，PChome仍有2則評價。"
+          },
+          "vendor": {
+            "brandOwner": "三得利 Suntory。健康網路商店寫日本三得利製作，並通過SGS檢驗。",
+            "manufacturer": "三得利。原產地欄寫日本靜岡縣。工廠地址沒有寫。",
+            "taiwanImporterOrDistributor": "台灣三得利健康網路商店（wellness.suntory.com.tw 頁標題）。公司登記全名這次沒有另看到。客服 0800-321-555。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "鏡新聞寫品牌品項有Monde Selection金獎、iTQi，並寫核心成分得2026年東京國際發明展SCIS特別獎。證書這次沒有打開，不確定是不是這包飲品本身。"
+            ],
+            "claimRiskNote": "防護罩、吸收率150%、釋放15倍、花青素7.7倍，都不能直接當食品功效。眼科聯名容易被讀成醫療建議。",
+            "claimedBenefits": [
+              "經濟日報：專利Nu-Fusion Bright把粒徑縮小逾10倍，吸收率提升150%、釋放率提高15倍。這是報導裡的品牌說法。",
+              "官網：每包30毫克葉黃素，給調整期、重度3C、戶外與不喜歡吞膠囊的人。",
+              "鏡新聞：游離型葉黃素足量30毫克，Wel-ROS6花青素為一般洛神的7.7倍。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "GA黃金甲",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "每包葉黃素30毫克。成分另有玉米黃素、Wel-ROS6、蝦紅素、微藻DHA、透明質酸鈉，毫克待確認。",
+                "name": "ULTRA金盞花葉黃素飲",
+                "price": "TWD 1280／15包",
+                "pricePerServing": "TWD 85.33",
+                "url": "https://www.galife.com.tw/products/ga14"
+              },
+              {
+                "brand": "Happy Habit 每日衡好",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：每2顆游離型葉黃素10毫克、玉米黃素2毫克。膠囊，不是飲。",
+                "name": "每日衡好葉黃素",
+                "price": "官網 TWD 990／30顆",
+                "pricePerServing": "990/15=66元（每日2顆）",
+                "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+              },
+              {
+                "brand": "elaceite",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：60顆1980元、每日2顆。葉黃素毫克這次沒有重載。",
+                "name": "黑醋栗葉黃素晶潤膠囊",
+                "price": "官網 TWD 1980／60顆",
+                "pricePerServing": "1980/30=66元（每日2顆）",
+                "url": "https://elaceitelab.com/products/blacklutein"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "30毫克液劑一天85元，高於膠囊一天66元。若做跟進，可把玉米黃素、DHA、蝦紅素的毫克補上，用成分表而不是吸收倍數當差異。",
+              "院區陳列是這款的通路，不是電商評價。自有品牌若沒有診所，不要先複製醫師聯名。",
+              "吸收率150%與防護罩不能沿用。文案停在每日1包、標示葉黃素毫克即可。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從經濟日報4月29日發售稿追到品牌9月11日媒體頁，日期相同。成分順序用LINE禮物，不是新聞摘要。官網商品頁有1280元但這次顯示售完，沒有再寫一次4月29日。鏡新聞沒有重述上市日，只確認7月仍在院區賣。Pinkoi寫過敏原無，和大豆卵磷脂衝突，已註明。",
+            "scoutDate": "2026-12-18"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "成分含大豆（非基因改造）卵磷脂、蔗糖、蔗糖素、香料。Pinkoi食品資訊寫過敏原「無」，和成分出現大豆不一致。孕哺與疾病警語這次沒有讀到。",
+            "fullIngredientList": "LINE禮物成分：Nu-Fusion Bright (複合植物萃取) (水、赤藻糖醇、複合金盞花紅藻萃取 (紅藻萃取 (紅藻萃取 (含蝦紅素))、維生素E、中鏈三酸甘油酯、糊精、辛烯基丁二酸鈉澱粉、阿拉伯膠、二氧化矽、脂肪酸聚合甘油酯、羧甲基纖維素鈉、L-抗壞血酸棕櫚酸酯))、木鱉(鱉)果萃取 (木鱉(鱉)果萃取 (糊精、麥芽糊精)、金盞花萃取 (麥芽糊精、金盞花萃取 (含玉米黃素)))、金盞花萃取 (糊精、金盞花萃取 (含葉黃素))、大豆 (非基因改造) 卵磷脂、玉米糖膠、流行鏈球菌發酵物 (含透明質酸鈉)、維生素A乙酸酯 (乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E (抗氧化劑)))、水、蔗糖、Wel-ROS6 黑晶洛神萃取、紅葡萄濃縮汁、牛磺酸、香料、金盞花萃取 (糊精、金盞花萃取 (含葉黃素))、玉米糖膠、檸檬酸、香料 (香料、醋酸、生育醇 (維生素E) (抗氧化劑))、DL-蘋果酸、巴西莓萃取 (巴西莓萃取、麥芽糊精)、微藻精華 (乾燥葡萄糖漿、微藻精華 (含DHA)、辛烯基丁二酸鈉澱粉、D-甘露醇、葵花油、抗壞血酸鈉、脂肪酸甘油酯、多磷酸鈉、磷酸鈣、香料、混合濃縮生育醇 (抗氧化劑)、卵磷脂、L-抗壞血酸棕櫚酸酯 (抗氧化劑))、硫酸軟骨素、紅藻萃取 (紅藻萃取 (含蝦紅素)、維生素E、中鏈三酸甘油酯、糊精、辛烯基丁二酸鈉澱粉、阿拉伯膠、二氧化矽、脂肪酸聚合甘油酯、羧甲基纖維素鈉、L-抗壞血酸棕櫚酸酯))、黑豆皮萃取 (黑豆皮萃取、糊精)、蔗糖素 (甜味劑)、維生素B6、維生素B1。經濟日報與官網特色寫每包葉黃素30毫克。玉米黃素、蝦紅素、DHA、透明質酸鈉的毫克沒有寫在這段成分順序裡。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每包30毫克。經濟日報、官網特色與鏡新聞都這樣寫。成分順序裡的金盞花萃取沒有再標毫克。",
+                "brandedIngredient": "Nu-Fusion Bright",
+                "name": "葉黃素"
+              },
+              {
+                "amountPerServing": "待確認。成分有木鱉果與金盞花萃取（含玉米黃素），沒有毫克。",
+                "brandedIngredient": "",
+                "name": "玉米黃素"
+              },
+              {
+                "amountPerServing": "待確認。新聞寫花青素為一般洛神的7.7倍，沒有每包毫克。",
+                "brandedIngredient": "Wel-ROS6",
+                "name": "黑晶洛神萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "微藻精華（含DHA）"
+              },
+              {
+                "amountPerServing": "待確認。成分寫流行鏈球菌發酵物（含透明質酸鈉）。",
+                "brandedIngredient": "",
+                "name": "透明質酸鈉"
+              }
+            ],
+            "suggestedUsage": "LINE：每日1次，每次1包，餐後食用佳。容量25毫升。保存期限24個月。"
+          },
+          "id": "ga-ultra-lutein-drink",
+          "images": [
+            {
+              "caption": "官網商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/6b226d8b042d87262b12f3b9/original.jpg?1797418379=&owner_id=649c19e82bde2800672d8e11"
+            },
+            {
+              "caption": "LINE禮物商品圖。成分是頁面上的文字，不是這張圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://shopping.line-scdn.net/0hUjOZCXRiCkVyIxYkjiZ1Eix-FjQaVVNSDRsQZwVmSicEEkxAEiZFdgsqVAoDc0l4OxxGWAhfXCUAY05oESVNSCVIVBQ6ZA5BOx8OSDErESYUbBR4BTUZczIiEg"
+            },
+            {
+              "caption": "鏡新聞2026-07-14配圖，圖片來源標GA黃金甲。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://statics.mnews.tw/images/1305a4a6-30be-4311-ab2e-197e0f6fd7fb-w1600.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-04-29",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://money.udn.com/money/story/11800/9469860",
+              "https://www.galife.com.tw/pages/media-article-vision-eye-center"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "15包。頁面這次顯示售完。另有6盒組7680元。",
+                "platform": "GA黃金甲官網",
+                "price": 1280,
+                "url": "https://www.galife.com.tw/products/ga14"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "25毫升×15包。頁面寫降100元後1280元。",
+                "platform": "LINE禮物",
+                "price": 1280,
+                "url": "https://buy.line.me/product/233/10003715_322511658"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "經濟日報寫101、竹北、新竹可買。院區售價沒有寫。",
+                "platform": "遠見眼科院區",
+                "price": null,
+                "url": "https://money.udn.com/money/story/11800/9469860"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "經濟日報2026年4月29日寫當天正式發售，品牌9月11日的媒體頁重述同一個日期，7月14日鏡新聞仍寫三院區買得到。15包1280元、一天約85元，高於每日衡好葉黃素一天66元，也高於elaceite黑醋栗葉黃素一天66元。差異是25毫升飲、標30毫克，並把眼科院長放進聯名，不是再做一瓶膠囊。機會是不想吞膠囊的3C族，院區可以當陳列。風險是防護罩、吸收率提升150%、釋放15倍都超過一般食品能講的範圍，而且官網這次顯示售完。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "鏡新聞生活特輯用院長把關與三院區可買當主視覺。",
+                "url": "https://www.mnews.tw/story/20260714mkt00004"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "張聰麒（遠見眼科總院長，新聞寫參與研發與把關）",
+                "platform": "新聞",
+                "url": "https://money.udn.com/money/story/11800/9469860"
+              }
+            ],
+            "keyMessaging": "醫師的醫師親研。每包30毫克葉黃素。一天一包。",
+            "promotions": [
+              "官網寫到2026-12-20，指定商品線上台北馬博覽會任選3盒88折。",
+              "6盒組標價7680元，沒有另打折。"
+            ]
+          },
+          "names": {
+            "brand": "GA黃金甲",
+            "formFactor": "drink",
+            "productEn": "ULTRA Marigold Lutein Drink",
+            "productZh": "ULTRA金盞花葉黃素飲",
+            "variant": "25毫升×15包"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "drink",
+            "packSize": "25毫升×15包",
+            "packagingNotes": "常溫液劑小包。官網可黑貓宅配或自取。LINE寫保存24個月，放乾燥陰涼處。",
+            "servings": "15包，每日1包",
+            "userExperience": "待確認。沒有讀到好喝或太甜的買家原文。商品頁沒有寫口味名稱。",
+            "variants": [
+              "15包",
+              "6盒組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.mnews.tw/story/20260714mkt00004",
+              "summary": "這次讀到經濟日報、品牌媒體頁與鏡新聞各1則。沒有統計社群則數。"
+            },
+            "observedDate": "2026-12-18",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認。官網顯示售完，沒有已售數字。",
+              "platform": "GA黃金甲官網",
+              "url": "https://www.galife.com.tw/products/ga14"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "遠見眼科總院長張聰麒參與，三個院區可買",
+              "每包葉黃素30毫克，25毫升液劑",
+              "成分順序含Wel-ROS6黑晶洛神、蝦紅素、微藻DHA與透明質酸鈉"
+            ],
+            "marketingAngle": "把葉黃素從膠囊換成醫師聯名的一小包飲。",
+            "targetAudience": "長時間看螢幕、不想吞膠囊、或在眼科院區被推薦保養的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "25毫升×15包",
+            "price": 1280,
+            "priceNote": "官網與LINE都是1280元一盒。每日1包、15包是15份，1280/15=85.333，記85.33。6盒組7680元，平均仍是1280元。LINE寫降100元，降前價這次沒有另記。官網顯示售完。",
+            "pricePerServing": 85.33,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。官網顯示售完，沒有讀到缺貨抱怨的原文。"
+            ],
+            "commonPraise": [
+              "待確認。新聞與商品頁沒有買家留言。"
+            ],
+            "observedDate": "2026-12-18",
+            "platforms": [
+              {
+                "platform": "GA黃金甲官網",
+                "rating": "待確認。評價模板沒有載入分數。",
+                "ratingCount": "待確認",
+                "url": "https://www.galife.com.tw/products/ga14"
+              },
+              {
+                "platform": "LINE禮物",
+                "rating": "待確認",
+                "ratingCount": "待確認。這次沒有讀到星等。",
+                "url": "https://buy.line.me/product/233/10003715_322511658"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "黃金甲與遠見眼科聯手推出葉黃素飲",
+              "url": "https://money.udn.com/money/story/11800/9469860",
+              "whatItContributes": "2026-04-29正式發售、30毫克、三院區、吸收說法"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "brand_site",
+              "publisher": "GA黃金甲",
+              "title": "GA黃金甲媒體頁重述4月29日發售",
+              "url": "https://www.galife.com.tw/pages/media-article-vision-eye-center",
+              "whatItContributes": "2026-09-11頁面仍寫4月29日正式發售，和經濟日報同一天"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "ecommerce",
+              "publisher": "LINE禮物／瑞氏生技",
+              "title": "LINE禮物 ULTRA金盞花葉黃素飲",
+              "url": "https://buy.line.me/product/233/10003715_322511658",
+              "whatItContributes": "完整成分順序、25毫升×15包、1280元、每日1包、公司地址"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "鏡新聞",
+              "title": "鏡新聞 張聰麒院長親自把關",
+              "url": "https://www.mnews.tw/story/20260714mkt00004",
+              "whatItContributes": "2026-07-14仍在售的交叉觀察、30毫克游離型葉黃素、產品圖"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "經濟日報2026-04-29寫4月29日正式發售，葉黃素30毫克，遠見眼科101、竹北、新竹可買。",
+                "url": "https://money.udn.com/money/story/11800/9469860"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "other",
+                "signal": "鏡新聞2026-07-14生活特輯仍寫三院區可買，並寫游離型葉黃素30毫克、粒徑縮小10倍、釋放率15倍。",
+                "url": "https://www.mnews.tw/story/20260714mkt00004"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "other",
+                "signal": "LINE禮物標1280元、容量25毫升×15包、每日1包，並有完整成分順序。",
+                "url": "https://buy.line.me/product/233/10003715_322511658"
+              }
+            ],
+            "whyTrending": "2026年4月29日遠見眼科聯名開賣，7月鏡新聞仍在寫三個院區，官網這次顯示售完。"
+          },
+          "vendor": {
+            "brandOwner": "瑞氏生技股份有限公司（LINE禮物商家資訊。品牌名GA黃金甲）",
+            "manufacturer": "未知。LINE與Pinkoi寫原產地台灣、廠商瑞氏生技，沒有另寫代工廠名稱。",
+            "taiwanImporterOrDistributor": "瑞氏生技股份有限公司。地址桃園市中壢區領航南路三段311號7樓。客服0800-699-818。國產，沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "增強體力、滋補強身若寫成廣告主標，會接近療效。肝醣767毫克可以當含量，不能自行加成護肝。",
+            "claimedBenefits": [
+              "民視：每包肝醣767毫克，幫助忙碌上班族與長輩快速增強體力。",
+              "民視：0脂肪、0膽固醇、低熱量。低熱量的大卡數沒有寫。",
+              "民視：滋補強身。這是新聞裡的品牌說法。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "金車滿福",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "新聞：每包肝醣767毫克、0脂肪、0膽固醇。完整成分順序待確認。",
+                "name": "黃金蜆精",
+                "price": "建議售價 TWD 510／6入",
+                "pricePerServing": "TWD 85",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+              },
+              {
+                "brand": "金車滿福",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "全聯頁：雞精、蜆萃取液（水、生蜆）、水、蒜。每包80毫升肝醣205毫克、蛋白質5.2公克、支鏈胺基酸395毫克。",
+                "name": "黃金蜆燉雞精",
+                "price": "全聯全電商特價 TWD 799／10入",
+                "pricePerServing": "799/10=79.9元",
+                "url": "https://pxbox.es.pxmart.com.tw/product/819087"
+              },
+              {
+                "brand": "老協珍",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：好市多頁成分是水、紅棗、枸杞。60毫升，不是蜆精。",
+                "name": "熬紅棗",
+                "price": "官網 TWD 1180／18入",
+                "pricePerServing": "1180/18=65.56元",
+                "url": "https://lxz.com.tw/product/ORD001"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若做無雞的蜆精，先把成分順序和肝醣的檢驗方式寫上。這款767毫克目前只出現在新聞，沒有營養標示頁。",
+              "6入85元一包，和蜆燉雞精特價約80元重疊。差異要放在沒有雞、肝醣數字，而不是再加大毫升。",
+              "年節禮盒可以做6入與18入。增強體力、滋補強身不要寫進包裝主標。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從民視2026-12-17新品稿追到1111產經同一天的重述，價格與767毫克一致。8月19日看雜誌只有雞精兩支，所以這支不標成改版。完整成分表與產品圖網址沒有讀到。PChome 8包頁的價格摘要沒有整頁重載，不寫進標價。全聯這次搜到的是黃金蜆燉雞精，不是純蜆精。",
+            "scoutDate": "2026-12-18"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "待確認。新聞沒有過敏原。同系列黃金蜆燉雞精全聯頁寫含螺貝類及其製品，純蜆精是否同樣標示這次沒讀到。",
+            "fullIngredientList": "待確認。民視與1111都沒有逐項成分順序。兩則都寫花蓮湧泉活水養殖黃金蜆、加蒜頭熬煮、每包80毫升、肝醣767毫克、0脂肪、0膽固醇。不把同系列黃金蜆燉雞精的「雞精、蜆萃取液（水、生蜆）、水、蒜」套過來，那是另一個品名。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每包767毫克。來源是2026-12-17新聞，不是這次讀到的營養標示表。",
+                "brandedIngredient": "",
+                "name": "肝醣"
+              },
+              {
+                "amountPerServing": "待確認。新聞寫濃縮萃取，沒有蜆肉或萃取物公克。",
+                "brandedIngredient": "",
+                "name": "黃金蜆"
+              },
+              {
+                "amountPerServing": "待確認。新聞寫加蒜頭熬煮去腥。",
+                "brandedIngredient": "",
+                "name": "蒜"
+              }
+            ],
+            "suggestedUsage": "新聞寫早晨空腹或日常可喝，常溫包裝。加熱方式與每日幾包沒有寫。同系列燉雞精頁寫可常溫或隔水加熱，不套用。"
+          },
+          "id": "kingcar-manfu-clam-essence",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-17",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+              "https://www.1111.com.tw/news/jobns/168627"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "80毫升×6入。新聞的建議售價，不是某一個商品頁的成交價。",
+                "platform": "全聯、大全聯、金車線上購",
+                "price": 510,
+                "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "搜尋標題是80毫升×8包禮盒。價格沒有整頁重載。",
+                "platform": "PChome 24h",
+                "price": null,
+                "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "民視與1111產經都在2026年12月17日寫已經在全聯、大全聯和金車線上購開賣，6入510元。一包85元，和同品牌黃金蜆燉雞精全聯10入特價799元、一包約80元接近，但新聞寫的肝醣是767毫克，燉雞精頁的肝醣是205毫克。看雜誌2026年8月19日只發表燉雞精與黃金蜆燉雞精，沒有這支純蜆精，所以不是把8月那支換名字。機會是年節禮盒要一支沒有雞的常溫精華。風險是完整成分順序還沒讀到，而且增強體力、滋補強身不能寫成療效。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "新聞描述禮盒用藍天、山巒與金色大地，主打80毫升與767毫克肝醣。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "80毫升大份量黃金蜆精。每包肝醣767毫克。6入510元。",
+            "promotions": [
+              "新聞寫上市期間有新品嚐鮮價，金額以各通路為準，這次沒有讀到數字。",
+              "萬家福、愛買寫2026-12-21開賣。"
+            ]
+          },
+          "names": {
+            "brand": "金車滿福",
+            "formFactor": "drink",
+            "productEn": "無英文品名。民視與1111產經都用中文品名。",
+            "productZh": "黃金蜆精",
+            "variant": "80毫升×6入"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "drink",
+            "packSize": "80毫升×6入",
+            "packagingNotes": "常溫。新聞寫精裝禮盒。12月21日前萬家福與愛買還沒開賣。",
+            "servings": "6包，新聞沒有寫一天幾包，先以一包一份計算",
+            "userExperience": "待確認。新聞寫順口清甜、無腥味，那是品牌描述，還沒有買家原文。",
+            "variants": [
+              "6入",
+              "PChome標題另有8包禮盒，規格沒有整頁核對"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.1111.com.tw/news/jobns/168627",
+              "summary": "2026-12-17有民視與1111產經兩則。社群則數沒有統計。"
+            },
+            "observedDate": "2026-12-18",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全聯、金車線上購",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "滿福線裡沒有雞的黃金蜆精，每包80毫升",
+              "新聞寫每包肝醣767毫克、0脂肪、0膽固醇",
+              "6入建議售價510元"
+            ],
+            "marketingAngle": "用大份量蜆精接春節送禮，和已經在賣的蜆燉雞精分開。",
+            "targetAudience": "想買年節禮盒、又不要雞精的上班族與長輩。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "80毫升×6入",
+            "price": 510,
+            "priceNote": "民視與1111都寫6入建議售價510元。一包一份，510/6=85。新聞另寫上市期間有嚐鮮價，金額沒有寫，不另估。PChome 8包禮盒的標價這次沒有打開。萬家福與愛買寫12月21日才開賣。",
+            "pricePerServing": 85,
+            "servings": 6
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。"
+            ],
+            "commonPraise": [
+              "待確認。兩則新聞沒有買家留言。"
+            ],
+            "observedDate": "2026-12-18",
+            "platforms": [
+              {
+                "platform": "PChome",
+                "rating": "待確認",
+                "ratingCount": "待確認。頁面沒有整頁打開。",
+                "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "民視新聞",
+              "title": "金車滿福再推新品黃金蜆精",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+              "whatItContributes": "2026-12-17開賣、6入510元、80毫升、肝醣767毫克、通路"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "1111產經",
+              "title": "金車滿福推80ml新品黃金蜆精",
+              "url": "https://www.1111.com.tw/news/jobns/168627",
+              "whatItContributes": "同一天重述規格與價格，圖片來源寫金車集團"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "看雜誌",
+              "title": "看雜誌 金車滿福燉雞精首發",
+              "url": "https://www.watchinese.com/article/2026/28731",
+              "whatItContributes": "2026-08-19只有燉雞精與黃金蜆燉雞精，用來確認純蜆精不是8月那兩支"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯 滿福黃金蜆燉雞精",
+              "url": "https://pxbox.es.pxmart.com.tw/product/819087",
+              "whatItContributes": "競品成分、肝醣205毫克、特價799元、製造商金車。不是本品標示。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "民視2026-12-17 17:32寫已在全聯、大全聯、金車線上購開賣，6入建議售價510元，每包肝醣767毫克，12月21日萬家福與愛買開賣。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "1111產經2026-12-17 17:56重述同一規格、510元與767毫克，圖片來源寫金車集團。",
+                "url": "https://www.1111.com.tw/news/jobns/168627"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "pchome",
+                "signal": "PChome有8包禮盒頁。搜尋摘要曾出現760元，這次沒有打開規格表，不採用那個價格。",
+                "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC"
+              }
+            ],
+            "whyTrending": "2026年12月17日滿福線推出沒有雞的黃金蜆精，6入510元，趕在春節禮盒檔。"
+          },
+          "vendor": {
+            "brandOwner": "金車股份有限公司（金車滿福。新聞由金車提供圖片）",
+            "manufacturer": "未知。純黃金蜆精的包裝這次沒讀到。同系列黃金蜆燉雞精的全聯頁製造商是金車股份有限公司，地址桃園市平鎮區中興路527號，不逕行套到這款。",
+            "taiwanImporterOrDistributor": "金車股份有限公司。國產。新聞寫全聯、大全聯、金車線上購已開賣。同系列燉雞精頁的國內負責廠商是聯運股份有限公司，純蜆精是否同一家待確認。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "官網寫通過SGS，項目包含無重金屬、無生菌數、無大腸桿菌、無輻射。報告編號沒有寫。"
+            ],
+            "claimRiskNote": "病後補養、回自身防禦力不能當食品功效。去碘與純度85%若沒有附檢驗，也不要寫成比較廣告。",
+            "claimedBenefits": [
+              "工商時報：五種成分作為日常營養補給，褐藻醣膠是核心。",
+              "官網：純度85%高於業界、分子量8000到20000Da、去碘專利、通過SGS。這些是頁面說法，報告沒有打開。",
+              "官網吃法寫病後之補養可一天3包。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "優尼康 UnitCare",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "D-甘露糖、褐藻醣膠、水蘇糖、靈芝多醣體、酵母硒。毫克待確認。頁面寫純度85%。",
+                "name": "藻安康褐藻醣膠機能飲2代",
+                "price": "官網 TWD 1680／15包（劃線3000）",
+                "pricePerServing": "TWD 112",
+                "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+              },
+              {
+                "brand": "KIRIN 麒麟",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：每瓶LC-Plasma 1000億個，熱處理。500毫升飲料，不是褐藻醣膠。",
+                "name": "iMUSE乳酸菌檸檬水",
+                "price": "建議售價 TWD 45／500毫升",
+                "pricePerServing": "TWD 45",
+                "url": "https://www.kirin.com.tw/products-detail.php?id=388"
+              },
+              {
+                "brand": "健康好時光",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：8益菌、益生元與後生元。粉包，不是褐藻液。",
+                "name": "純淨暢快益生菌",
+                "price": "上市稿原價 TWD 598／30包",
+                "pricePerServing": "若每日1包、598/30約19.93元。這次沒有重載成交價。",
+                "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "五種成分都沒有毫克。若做跟進，至少標出褐藻醣膠與硒的每包含量，不然1680元無法和純度85%對價。",
+              "一天112元高於便利商店機能飲。可評估30包把一天成本拉到70元以下，或維持15包但拿掉病後補養的吃法。",
+              "2代要印在商品標題。現在官網標題仍是藻安康褐藻醣膠機能飲，和舊品容易看混。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從工商時報5月31日與經濟日報5月29日的2代稿追到官網。官網標題沒有2代，但五種成分和新聞相同，價格1680元。Pinkoi舊標成分不同且效期到2025年8月，所以標成改版，原上市日寫待確認。毫克沒有，不估。",
+            "scoutDate": "2026-12-18"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "未見過敏原清單。頁面寫全素可食，並寫這些成分沒有和其他食品或藥品的配合禁忌。病後補養是頁面上的吃法，不是過敏原。",
+            "fullIngredientList": "官網商品成分：D-甘露糖、褐藻醣膠、水蘇糖、靈芝多醣體、酵母硒。主成份寫褐藻醣膠。規格25毫升／包、每盒15包。頁面另寫褐藻醣膠純度85%、分子量8000到20000Da、每日1包。各成分的毫克沒有寫。Pinkoi另一則效期到2025-08-13的舊標是水、紅棗萃取液、桂圓萃取液、赤藻糖醇、麩醯胺酸、褐藻萃取物、水蘇糖、香料、蒟蒻粉、檸檬酸、靈芝菌絲體萃取物、酵母硒，10包裝，不把它當成2代的成分表。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。頁面寫純度85%、每日1包，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "褐藻醣膠"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "D-甘露糖"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "水蘇糖"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "靈芝多醣體"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "酵母硒"
+              }
+            ],
+            "suggestedUsage": "官網：建議空腹。一般保養每天1包。加強保養早上、晚上各1包。病後之補養早上、中午、晚上各1包。全素。保存2年，避免陽光直射。"
+          },
+          "id": "unitcare-fucoidan-drink-2",
+          "images": [
+            {
+              "caption": "官網商品縮圖。標題沒有印2代。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjI0MDIzL3Byb2R1Y3RzLzM5MTg2MDM3LzE3ODgyMjk2MTFfMzIwMGNkM2ZkNTNhOWMwNjRkMzAucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=be477094eb04f5c0"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-05-31",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ctee.com.tw/news/20260531700515-431205",
+              "https://money.udn.com/money/story/11799/9532914"
+            ],
+            "originalLaunch": "待確認。Pinkoi一則藻安康機能飲標效期到2025-08-13，成分含紅棗、桂圓、麩醯胺酸，和現在官網五種成分不同。第一代開賣日沒有查到。",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "25毫升×15包。同頁劃線3000元。",
+                "platform": "優尼康官網",
+                "price": 1680,
+                "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "工商時報2026年5月31日與經濟日報5月29日都寫2代推出，差兩天、沒有跨月。官網現在的五種成分和新聞一致，15包1680元、一天112元，劃線價3000元。這價落在每日機能飲的高段，不是便利商店幾十元的飲料。和Pinkoi那則2025年8月到期的舊標比，少了紅棗、桂圓、麩醯胺酸，多了頁面上的D-甘露糖寫法，所以標成改版，不是新口味。機會是全素液劑、一天一包。風險是吃法寫到病後補養，商品標題沒有印2代，而且五種成分都沒有毫克。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用純度85%、分子量與去碘六點當商品說明。",
+                "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "褐藻醣膠純度85%。每日1包。海陸成分一起補。",
+            "promotions": [
+              "官網1680元、劃線3000元。沒有讀到買一送一。",
+              "Pinkoi另有即期出清頁，效期到2025-08-13，那是舊標，不是這次的15包價。"
+            ]
+          },
+          "names": {
+            "brand": "優尼康 UnitCare",
+            "formFactor": "drink",
+            "productEn": "無英文品名。官網與新聞用中文品名。",
+            "productZh": "藻安康褐藻醣膠機能飲2代",
+            "variant": "25毫升×15包"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "drink",
+            "packSize": "25毫升×15包",
+            "packagingNotes": "常溫液劑。官網可黑貓或7-11、全家取貨。全素。保存2年。",
+            "servings": "一般保養15日份",
+            "userExperience": "待確認。沒有讀到口味或順口的買家原文。",
+            "variants": [
+              "15包"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.ctee.com.tw/news/20260531700515-431205",
+              "summary": "5月底有工商時報與經濟日報兩則。社群則數沒有統計。"
+            },
+            "observedDate": "2026-12-18",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認。官網寫尚有庫存，沒有已售數。",
+              "platform": "優尼康官網",
+              "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "五種成分：褐藻醣膠、靈芝多醣體、甘露糖、水蘇糖、酵母硒",
+              "頁面寫褐藻醣膠純度85%，每日1包",
+              "25毫升液劑，全素"
+            ],
+            "marketingAngle": "把褐藻醣膠做成一天一包的全素小液劑，並標成2代。",
+            "targetAudience": "想每天喝一包、又要全素液劑的成人。新聞另舉了一位60歲音樂老師。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "25毫升×15包",
+            "price": 1680,
+            "priceNote": "官網顯示1680元，劃線3000元。一般保養每日1包、15包是15份，1680/15=112。加強保養頁面寫一天2包，病後寫一天3包，代表價仍按一般保養1包。沒有讀到momo或蝦皮成交價。",
+            "pricePerServing": 112,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。"
+            ],
+            "commonPraise": [
+              "待確認。新聞裡的60歲老師是品牌舉例，不是通路評價。"
+            ],
+            "observedDate": "2026-12-18",
+            "platforms": [
+              {
+                "platform": "優尼康官網",
+                "rating": "待確認",
+                "ratingCount": "待確認。這次沒有讀到星等。",
+                "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "工商時報",
+              "title": "優尼康發表藻安康機能飲2代",
+              "url": "https://www.ctee.com.tw/news/20260531700515-431205",
+              "whatItContributes": "2026-05-31正式推出、五種成分、每日一包"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "優尼康發表藻安康機能飲2代",
+              "url": "https://money.udn.com/money/story/11799/9532914",
+              "whatItContributes": "2026-05-29宣布推出，成分與工商時報一致"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "brand_site",
+              "publisher": "優尼康",
+              "title": "優尼康官網 藻安康褐藻醣膠機能飲",
+              "url": "https://www.unitcare.com.tw/products/fucoismdrink",
+              "whatItContributes": "成分、1680元、15包、吃法、負責廠商、商品圖"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "ecommerce",
+              "publisher": "Pinkoi",
+              "title": "Pinkoi 藻安康褐藻醣膠機能飲即期",
+              "url": "https://www.pinkoi.com/product/nJdsC5iq",
+              "whatItContributes": "效期到2025-08-13的舊成分順序，用來對照2代，不當作現售配方"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "工商時報2026-05-31寫正式推出藻安康褐藻醣膠機能飲2代，五種成分，每日一包。",
+                "url": "https://www.ctee.com.tw/news/20260531700515-431205"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "經濟日報2026-05-29寫宣布推出2代，成分同為褐藻醣膠、靈芝多醣體、甘露糖、水蘇糖、酵母硒。",
+                "url": "https://money.udn.com/money/story/11799/9532914"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "other",
+                "signal": "官網商品仍在庫，售價1680元、劃線3000元，25毫升×15包，成分與5月新聞的五種相同。標題沒有印2代。",
+                "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+              }
+            ],
+            "whyTrending": "2026年5月底新聞推出2代五種成分液劑，官網15包現在賣1680元。"
+          },
+          "vendor": {
+            "brandOwner": "優尼康 UnitCare。商品頁國內負責廠商是常理生化科研有限公司。",
+            "manufacturer": "未知。頁面寫研發監製新糖城科研企業股份有限公司，沒有寫製造廠。",
+            "taiwanImporterOrDistributor": "常理生化科研有限公司。地址花蓮縣花蓮市富裕二街9號1樓。食品業者登錄字號U-189173406-00000-6。國產。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "市場最高、吸收效率、一餐二分之一蛋白質，都要有比較基準與營養標示，不能只留口號。這不是疾病功效，但仍是比較廣告。",
+            "claimedBenefits": [
+              "佳格稿：原味375毫升15公克蛋白質，可補一餐二分之一的蛋白質參考。稿自己註明一餐約20公克、這瓶15公克。",
+              "佳格稿：Amino-L40小分子設計提升蛋白質吸收效率。",
+              "佳格稿：無添加糖，用水解讓穀物本身有甜味。打造市場最高植物性蛋白是稿裡的比較句。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "桂格",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "原味375毫升蛋白質15公克。大豆、燕麥、豌豆與Amino-L40。各原料公克待確認。",
+                "name": "純植蛋白奶",
+                "price": "全家觀察價 TWD 39／375毫升",
+                "pricePerServing": "TWD 39",
+                "url": "https://www.sfworldwide.com/news-products-page436"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：每份蛋白質15公克、熱量不到120大卡、0乳糖。是粉末，不是植物奶。",
+                "name": "桂格飲料系分離乳清蛋白",
+                "price": "2026-12-09 PChome 售價249元、劃線479元。這次沒有重載盒裝包數。",
+                "pricePerServing": "待確認。先前日報的每日成本這次不重算。",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+              },
+              {
+                "brand": "福樂",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "Cplus頁：水、乳粉、牛奶蛋白、蔗糖、濃縮乳清蛋白、果汁與胺基酸。每瓶蛋白質21公克、250毫升。牛乳基底，不是植物奶。",
+                "name": "福樂PRO雙效蛋白飲",
+                "price": "佳格7月9日Costco檔期 TWD 799／24瓶。5月7日稿寫865元。",
+                "pricePerServing": "799/24=33.29元",
+                "url": "https://www.sfworldwide.com/news-products-page442"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "超商植物蛋白飲可以把一天成本守在40元上下，但要印出三種蛋白各自的公克，不要只寫合計15公克。",
+              "Amino-L40若是賣點，標出9種胺基酸的毫克。現在清單只有名稱。",
+              "杏仁果不要當成第二個新品。若要做差異，用原味無糖對上牛乳蛋白飲的含糖量，而不是再加一個口味。",
+              "比較句「市場最高」不要上包。用每100毫升蛋白質和糖的數字即可。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從佳格4月15日產品稿的4月10日上市，對到5月7日集團稿仍用同一檔到5月26日的全家優惠，沒有第二個首賣日。壹蘋5月19日仍稱新上市。39元來自8月9日巴哈，不是定價。成分全文品牌稿沒有，用河馬眼睛的包裝轉錄，並註明和Open Food Facts不完全相同。杏仁果是同時推出的口味，不另立。分離乳清已在前一日報，這次只收純植蛋白奶。",
+            "scoutDate": "2026-12-18"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含大豆、燕麥、大麥（麩質）。河馬眼睛轉錄寫本工廠亦生產堅果、牛奶、芒果、芝麻。無添加糖是品牌說法。杏仁果風味另含堅果，這份以原味為準。",
+            "fullIngredientList": "佳格2026-04-15稿沒有逐項成分順序，只寫大豆、燕麥、豌豆、Amino-L40的9種必需胺基酸、無添加糖，原味375毫升蛋白質15公克。河馬眼睛綠燈清單轉錄的包裝順序是：水、豆漿[水、黃豆(非基因改造)]、燕麥粉(含燕麥蛋白)、分離大豆蛋白、豌豆蛋白、大麥粉、綜合胺基酸(L-白胺酸、鹽酸L-二胺基己酸、L-a胺基異戊酸、L-異白胺酸、L-羥丁胺酸、L-苯丙胺酸、L-蛋胺酸、鹽酸L-組織胺酸、L-色胺酸)。並註明含麩質之穀物，工廠亦生產堅果、牛奶、芒果、芝麻。Open Food Facts 條碼4710043056990的轉錄多了一個重複的水，並把鹽酸L-二胺基己酸寫成二胺基乙酸，胺基酸用名以河馬眼睛這份為準。這不是品牌HTML成分表。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "原味375毫升15公克。稿寫每100大卡6.4公克蛋白質。巴哈寫每100毫升約4公克，15/3.75=4，和375毫升15公克相符。",
+                "brandedIngredient": "Amino-L40",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "三種各自的公克待確認。稿只給合計蛋白質。",
+                "brandedIngredient": "",
+                "name": "分離大豆蛋白、燕麥蛋白、豌豆蛋白"
+              },
+              {
+                "amountPerServing": "待確認。清單有9種胺基酸名稱，沒有毫克。",
+                "brandedIngredient": "Amino-L40",
+                "name": "綜合胺基酸"
+              }
+            ],
+            "suggestedUsage": "佳格稿寫可當早餐、日常或運動後喝。沒有寫一天幾瓶。這次以375毫升一瓶為一份。"
+          },
+          "id": "quaker-plant-protein-milk",
+          "images": [
+            {
+              "caption": "佳格2026-04-15產品稿封面，原味瓶裝。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260415/COVER.jpg"
+            },
+            {
+              "caption": "壹蘋2026-05-19配圖。稿裡同時有分離乳清、福樂蛋白飲與純植蛋白奶，不全是單品特寫。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://static-cdn.nextapple.tw/prod/2026-05/303737E74D4E1889E33BEF25C23030C4/5e170e54b41746c0d37b9b51cae2d1e5_1280.jpeg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-04-10",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.sfworldwide.com/news-products-page436",
+              "https://www.sfworldwide.com/news-corporate-page433"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "375毫升。2026-08-09巴哈觀察的單罐價，不是佳格公佈的定價。連結是貼文不是貨架頁。",
+                "platform": "全家",
+                "price": 39,
+                "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "稿寫375毫升與936毫升同步上市。936毫升優惠價70元，常態價沒有寫。",
+                "platform": "全聯與量販",
+                "price": null,
+                "url": "https://www.sfworldwide.com/news-products-page436"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "佳格2026年4月15日的產品稿寫4月10日起上市、4月15日進全家，5月7日集團稿把同一檔兩件55元沿用到5月26日再講一次，沒有另給一個首賣日。375毫升這次採用的價格是8月9日巴哈寫的全家39元，一天一份39元，低於同集團分離乳清粉的禮盒價，也低於好市多箱購蛋白飲一瓶三、四十元的算法。差異是無糖植物基底加上Amino-L40，不是再做一罐牛乳蛋白。機會是超商即飲、給乳糖不耐與不想喝乳清的人。風險是市場最高植物性蛋白與吸收效率屬於比較和吸收宣稱，杏仁果是同一波的另一個口味，這次不另立。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "佳格稿封面是原味瓶裝，旁註15公克蛋白質與3重植物蛋白。",
+                "url": "https://www.sfworldwide.com/news-products-page436"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "3重植物蛋白加9種必需胺基酸。無添加糖。375毫升15公克蛋白質。",
+            "promotions": [
+              "375毫升全家2026-04-15至05-26兩件55元。",
+              "936毫升上市稿寫優惠價70元。常態價待確認。"
+            ]
+          },
+          "names": {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "productEn": "無英文品名。佳格2026-04-15產品稿只用中文品名。",
+            "productZh": "純植蛋白奶",
+            "variant": "原味（燕麥風味）375毫升"
+          },
+          "packaging": {
+            "flavours": [
+              "原味（燕麥風味）",
+              "杏仁果風味"
+            ],
+            "formFactor": "drink",
+            "packSize": "375毫升，另有936毫升",
+            "packagingNotes": "即飲植物奶。杏仁果是同時推出的口味，配方多了堅果，這份以原味為主，不另立一筆。",
+            "servings": "375毫升這次算1份",
+            "userExperience": "巴哈2026-08-09沒有寫好喝或難喝，只討論它像燕麥豆漿、蛋白質來自黃豆和後加胺基酸。",
+            "variants": [
+              "375毫升",
+              "936毫升"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.sfworldwide.com/news-products-page436",
+              "summary": "這次讀到佳格兩則稿、壹蘋1則、巴哈1則。沒有統計全家或社群則數。"
+            },
+            "observedDate": "2026-12-18",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全家",
+              "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "大豆、燕麥、豌豆三種植物蛋白，原味375毫升15公克蛋白質",
+              "無添加糖，做成即飲而不是粉",
+              "加入味之素Amino-L40的9種必需胺基酸"
+            ],
+            "marketingAngle": "把植物蛋白從粉包改成全家拿得到的無糖蛋白奶。",
+            "targetAudience": "不想喝乳清、又要在超商補蛋白質的上班族與運動後要即飲的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "375毫升",
+            "price": 39,
+            "priceNote": "佳格稿沒有寫常態定價。上市檔期375毫升全家兩件55元，到2026-05-26。代表價用巴哈2026-08-09寫的全家單罐39元，一瓶一份，39/1=39。936毫升優惠70元是另一個規格，不拿來除。BigGo比價頁出現過26元與65元，沒有打開各賣場，不採用。",
+            "pricePerServing": 39,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "同一則寫蛋白質有一部分來自後加的胺基酸，碳水來自燕麥。這是作者的讀標示，不是品管抱怨。"
+            ],
+            "commonPraise": [
+              "巴哈2026-08-09把原味理解成加了燕麥的豆漿，並算出每100毫升約4公克蛋白質，高於他記憶中的牛乳。"
+            ],
+            "observedDate": "2026-12-18",
+            "platforms": [
+              {
+                "platform": "巴哈姆特",
+                "rating": "待確認。沒有星等。",
+                "ratingCount": "1則創作。人氣數字頁面有，不當成評價則數。",
+                "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-18",
+              "channel": "brand_pr",
+              "publisher": "佳格食品",
+              "title": "桂格純植蛋白奶產品稿",
+              "url": "https://www.sfworldwide.com/news-products-page436",
+              "whatItContributes": "4月10日上市、4月15日全家、15公克蛋白質、兩種口味、嚐鮮價、封面圖"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "brand_pr",
+              "publisher": "佳格食品",
+              "title": "佳格三款機能蛋白集團稿",
+              "url": "https://www.sfworldwide.com/news-corporate-page433",
+              "whatItContributes": "5月7日重述同一檔全家優惠至5月26日，沒有另一個首賣日"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "launch_news",
+              "publisher": "壹蘋新聞網",
+              "title": "壹蘋 三大機能蛋白新品",
+              "url": "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4",
+              "whatItContributes": "5月19日仍稱為新上市，確認不是更早的舊品回鍋"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "buyer_review",
+              "publisher": "巴哈姆特",
+              "title": "巴哈 桂格純植蛋白奶",
+              "url": "https://home.gamer.com.tw/artwork.php?sn=6378493",
+              "whatItContributes": "2026-08-09全家39元，以及對成分的讀法。完整成分順序另見河馬眼睛轉錄。"
+            },
+            {
+              "accessed": "2026-12-18",
+              "channel": "buyer_review",
+              "publisher": "河馬眼睛",
+              "title": "河馬眼睛 桂格純植蛋白奶原味936毫升",
+              "url": "https://app.littlehippobread.com.tw/green-list/b3749896-7c10-4b78-8cce-95ca65f47a2a",
+              "whatItContributes": "包裝成分順序轉錄。規格是936毫升，成分拿來對原味，不拿它的售價。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "佳格2026-04-15稿寫4月10日起上市，375毫升4月15日進全家，至5月26日兩件55元，936毫升優惠70元。原味每瓶蛋白質15公克。",
+                "url": "https://www.sfworldwide.com/news-products-page436"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "google",
+                "signal": "壹蘋2026-05-19仍把純植蛋白奶和分離乳清、福樂PRO+一起寫成新上市，並重述大豆、燕麥、豌豆與9種必需胺基酸。",
+                "url": "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4"
+              },
+              {
+                "observedDate": "2026-12-18",
+                "platform": "other",
+                "signal": "巴哈姆特2026-08-09寫全家單罐39元，並討論成分像加了燕麥的豆漿、每100毫升蛋白質4公克。",
+                "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+              }
+            ],
+            "whyTrending": "2026年4月桂格把植物蛋白做成無糖即飲，全家有人在8月寫單罐39元。"
+          },
+          "vendor": {
+            "brandOwner": "佳格食品股份有限公司",
+            "manufacturer": "未知。2026-04-15產品稿沒有寫這款的工廠。",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產。新聞寫全聯、超市、量販與全家。客服0800-006-600。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-18 保健新品"
+    },
+    {
+      "channelsCovered": [
         "influencer",
         "ecommerce",
         "social",
@@ -18035,6 +19468,318 @@
     },
     {
       "claims": {
+        "certifications": [
+          "鏡新聞寫品牌品項有Monde Selection金獎、iTQi，並寫核心成分得2026年東京國際發明展SCIS特別獎。證書這次沒有打開，不確定是不是這包飲品本身。"
+        ],
+        "claimRiskNote": "防護罩、吸收率150%、釋放15倍、花青素7.7倍，都不能直接當食品功效。眼科聯名容易被讀成醫療建議。",
+        "claimedBenefits": [
+          "經濟日報：專利Nu-Fusion Bright把粒徑縮小逾10倍，吸收率提升150%、釋放率提高15倍。這是報導裡的品牌說法。",
+          "官網：每包30毫克葉黃素，給調整期、重度3C、戶外與不喜歡吞膠囊的人。",
+          "鏡新聞：游離型葉黃素足量30毫克，Wel-ROS6花青素為一般洛神的7.7倍。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "GA黃金甲",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "每包葉黃素30毫克。成分另有玉米黃素、Wel-ROS6、蝦紅素、微藻DHA、透明質酸鈉，毫克待確認。",
+            "name": "ULTRA金盞花葉黃素飲",
+            "price": "TWD 1280／15包",
+            "pricePerServing": "TWD 85.33",
+            "url": "https://www.galife.com.tw/products/ga14"
+          },
+          {
+            "brand": "Happy Habit 每日衡好",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：每2顆游離型葉黃素10毫克、玉米黃素2毫克。膠囊，不是飲。",
+            "name": "每日衡好葉黃素",
+            "price": "官網 TWD 990／30顆",
+            "pricePerServing": "990/15=66元（每日2顆）",
+            "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+          },
+          {
+            "brand": "elaceite",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：60顆1980元、每日2顆。葉黃素毫克這次沒有重載。",
+            "name": "黑醋栗葉黃素晶潤膠囊",
+            "price": "官網 TWD 1980／60顆",
+            "pricePerServing": "1980/30=66元（每日2顆）",
+            "url": "https://elaceitelab.com/products/blacklutein"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "30毫克液劑一天85元，高於膠囊一天66元。若做跟進，可把玉米黃素、DHA、蝦紅素的毫克補上，用成分表而不是吸收倍數當差異。",
+          "院區陳列是這款的通路，不是電商評價。自有品牌若沒有診所，不要先複製醫師聯名。",
+          "吸收率150%與防護罩不能沿用。文案停在每日1包、標示葉黃素毫克即可。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從經濟日報4月29日發售稿追到品牌9月11日媒體頁，日期相同。成分順序用LINE禮物，不是新聞摘要。官網商品頁有1280元但這次顯示售完，沒有再寫一次4月29日。鏡新聞沒有重述上市日，只確認7月仍在院區賣。Pinkoi寫過敏原無，和大豆卵磷脂衝突，已註明。",
+        "scoutDate": "2026-12-18"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "成分含大豆（非基因改造）卵磷脂、蔗糖、蔗糖素、香料。Pinkoi食品資訊寫過敏原「無」，和成分出現大豆不一致。孕哺與疾病警語這次沒有讀到。",
+        "fullIngredientList": "LINE禮物成分：Nu-Fusion Bright (複合植物萃取) (水、赤藻糖醇、複合金盞花紅藻萃取 (紅藻萃取 (紅藻萃取 (含蝦紅素))、維生素E、中鏈三酸甘油酯、糊精、辛烯基丁二酸鈉澱粉、阿拉伯膠、二氧化矽、脂肪酸聚合甘油酯、羧甲基纖維素鈉、L-抗壞血酸棕櫚酸酯))、木鱉(鱉)果萃取 (木鱉(鱉)果萃取 (糊精、麥芽糊精)、金盞花萃取 (麥芽糊精、金盞花萃取 (含玉米黃素)))、金盞花萃取 (糊精、金盞花萃取 (含葉黃素))、大豆 (非基因改造) 卵磷脂、玉米糖膠、流行鏈球菌發酵物 (含透明質酸鈉)、維生素A乙酸酯 (乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E (抗氧化劑)))、水、蔗糖、Wel-ROS6 黑晶洛神萃取、紅葡萄濃縮汁、牛磺酸、香料、金盞花萃取 (糊精、金盞花萃取 (含葉黃素))、玉米糖膠、檸檬酸、香料 (香料、醋酸、生育醇 (維生素E) (抗氧化劑))、DL-蘋果酸、巴西莓萃取 (巴西莓萃取、麥芽糊精)、微藻精華 (乾燥葡萄糖漿、微藻精華 (含DHA)、辛烯基丁二酸鈉澱粉、D-甘露醇、葵花油、抗壞血酸鈉、脂肪酸甘油酯、多磷酸鈉、磷酸鈣、香料、混合濃縮生育醇 (抗氧化劑)、卵磷脂、L-抗壞血酸棕櫚酸酯 (抗氧化劑))、硫酸軟骨素、紅藻萃取 (紅藻萃取 (含蝦紅素)、維生素E、中鏈三酸甘油酯、糊精、辛烯基丁二酸鈉澱粉、阿拉伯膠、二氧化矽、脂肪酸聚合甘油酯、羧甲基纖維素鈉、L-抗壞血酸棕櫚酸酯))、黑豆皮萃取 (黑豆皮萃取、糊精)、蔗糖素 (甜味劑)、維生素B6、維生素B1。經濟日報與官網特色寫每包葉黃素30毫克。玉米黃素、蝦紅素、DHA、透明質酸鈉的毫克沒有寫在這段成分順序裡。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每包30毫克。經濟日報、官網特色與鏡新聞都這樣寫。成分順序裡的金盞花萃取沒有再標毫克。",
+            "brandedIngredient": "Nu-Fusion Bright",
+            "name": "葉黃素"
+          },
+          {
+            "amountPerServing": "待確認。成分有木鱉果與金盞花萃取（含玉米黃素），沒有毫克。",
+            "brandedIngredient": "",
+            "name": "玉米黃素"
+          },
+          {
+            "amountPerServing": "待確認。新聞寫花青素為一般洛神的7.7倍，沒有每包毫克。",
+            "brandedIngredient": "Wel-ROS6",
+            "name": "黑晶洛神萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "微藻精華（含DHA）"
+          },
+          {
+            "amountPerServing": "待確認。成分寫流行鏈球菌發酵物（含透明質酸鈉）。",
+            "brandedIngredient": "",
+            "name": "透明質酸鈉"
+          }
+        ],
+        "suggestedUsage": "LINE：每日1次，每次1包，餐後食用佳。容量25毫升。保存期限24個月。"
+      },
+      "id": "ga-ultra-lutein-drink",
+      "images": [
+        {
+          "caption": "官網商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/6b226d8b042d87262b12f3b9/original.jpg?1797418379=&owner_id=649c19e82bde2800672d8e11"
+        },
+        {
+          "caption": "LINE禮物商品圖。成分是頁面上的文字，不是這張圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://shopping.line-scdn.net/0hUjOZCXRiCkVyIxYkjiZ1Eix-FjQaVVNSDRsQZwVmSicEEkxAEiZFdgsqVAoDc0l4OxxGWAhfXCUAY05oESVNSCVIVBQ6ZA5BOx8OSDErESYUbBR4BTUZczIiEg"
+        },
+        {
+          "caption": "鏡新聞2026-07-14配圖，圖片來源標GA黃金甲。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://statics.mnews.tw/images/1305a4a6-30be-4311-ab2e-197e0f6fd7fb-w1600.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-04-29",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://money.udn.com/money/story/11800/9469860",
+          "https://www.galife.com.tw/pages/media-article-vision-eye-center"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "15包。頁面這次顯示售完。另有6盒組7680元。",
+            "platform": "GA黃金甲官網",
+            "price": 1280,
+            "url": "https://www.galife.com.tw/products/ga14"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "25毫升×15包。頁面寫降100元後1280元。",
+            "platform": "LINE禮物",
+            "price": 1280,
+            "url": "https://buy.line.me/product/233/10003715_322511658"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "經濟日報寫101、竹北、新竹可買。院區售價沒有寫。",
+            "platform": "遠見眼科院區",
+            "price": null,
+            "url": "https://money.udn.com/money/story/11800/9469860"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "經濟日報2026年4月29日寫當天正式發售，品牌9月11日的媒體頁重述同一個日期，7月14日鏡新聞仍寫三院區買得到。15包1280元、一天約85元，高於每日衡好葉黃素一天66元，也高於elaceite黑醋栗葉黃素一天66元。差異是25毫升飲、標30毫克，並把眼科院長放進聯名，不是再做一瓶膠囊。機會是不想吞膠囊的3C族，院區可以當陳列。風險是防護罩、吸收率提升150%、釋放15倍都超過一般食品能講的範圍，而且官網這次顯示售完。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "鏡新聞生活特輯用院長把關與三院區可買當主視覺。",
+            "url": "https://www.mnews.tw/story/20260714mkt00004"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "張聰麒（遠見眼科總院長，新聞寫參與研發與把關）",
+            "platform": "新聞",
+            "url": "https://money.udn.com/money/story/11800/9469860"
+          }
+        ],
+        "keyMessaging": "醫師的醫師親研。每包30毫克葉黃素。一天一包。",
+        "promotions": [
+          "官網寫到2026-12-20，指定商品線上台北馬博覽會任選3盒88折。",
+          "6盒組標價7680元，沒有另打折。"
+        ]
+      },
+      "names": {
+        "brand": "GA黃金甲",
+        "formFactor": "drink",
+        "productEn": "ULTRA Marigold Lutein Drink",
+        "productZh": "ULTRA金盞花葉黃素飲",
+        "variant": "25毫升×15包"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "drink",
+        "packSize": "25毫升×15包",
+        "packagingNotes": "常溫液劑小包。官網可黑貓宅配或自取。LINE寫保存24個月，放乾燥陰涼處。",
+        "servings": "15包，每日1包",
+        "userExperience": "待確認。沒有讀到好喝或太甜的買家原文。商品頁沒有寫口味名稱。",
+        "variants": [
+          "15包",
+          "6盒組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.mnews.tw/story/20260714mkt00004",
+          "summary": "這次讀到經濟日報、品牌媒體頁與鏡新聞各1則。沒有統計社群則數。"
+        },
+        "observedDate": "2026-12-18",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認。官網顯示售完，沒有已售數字。",
+          "platform": "GA黃金甲官網",
+          "url": "https://www.galife.com.tw/products/ga14"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "遠見眼科總院長張聰麒參與，三個院區可買",
+          "每包葉黃素30毫克，25毫升液劑",
+          "成分順序含Wel-ROS6黑晶洛神、蝦紅素、微藻DHA與透明質酸鈉"
+        ],
+        "marketingAngle": "把葉黃素從膠囊換成醫師聯名的一小包飲。",
+        "targetAudience": "長時間看螢幕、不想吞膠囊、或在眼科院區被推薦保養的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "25毫升×15包",
+        "price": 1280,
+        "priceNote": "官網與LINE都是1280元一盒。每日1包、15包是15份，1280/15=85.333，記85.33。6盒組7680元，平均仍是1280元。LINE寫降100元，降前價這次沒有另記。官網顯示售完。",
+        "pricePerServing": 85.33,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。官網顯示售完，沒有讀到缺貨抱怨的原文。"
+        ],
+        "commonPraise": [
+          "待確認。新聞與商品頁沒有買家留言。"
+        ],
+        "observedDate": "2026-12-18",
+        "platforms": [
+          {
+            "platform": "GA黃金甲官網",
+            "rating": "待確認。評價模板沒有載入分數。",
+            "ratingCount": "待確認",
+            "url": "https://www.galife.com.tw/products/ga14"
+          },
+          {
+            "platform": "LINE禮物",
+            "rating": "待確認",
+            "ratingCount": "待確認。這次沒有讀到星等。",
+            "url": "https://buy.line.me/product/233/10003715_322511658"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "黃金甲與遠見眼科聯手推出葉黃素飲",
+          "url": "https://money.udn.com/money/story/11800/9469860",
+          "whatItContributes": "2026-04-29正式發售、30毫克、三院區、吸收說法"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "brand_site",
+          "publisher": "GA黃金甲",
+          "title": "GA黃金甲媒體頁重述4月29日發售",
+          "url": "https://www.galife.com.tw/pages/media-article-vision-eye-center",
+          "whatItContributes": "2026-09-11頁面仍寫4月29日正式發售，和經濟日報同一天"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "ecommerce",
+          "publisher": "LINE禮物／瑞氏生技",
+          "title": "LINE禮物 ULTRA金盞花葉黃素飲",
+          "url": "https://buy.line.me/product/233/10003715_322511658",
+          "whatItContributes": "完整成分順序、25毫升×15包、1280元、每日1包、公司地址"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "鏡新聞",
+          "title": "鏡新聞 張聰麒院長親自把關",
+          "url": "https://www.mnews.tw/story/20260714mkt00004",
+          "whatItContributes": "2026-07-14仍在售的交叉觀察、30毫克游離型葉黃素、產品圖"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "經濟日報2026-04-29寫4月29日正式發售，葉黃素30毫克，遠見眼科101、竹北、新竹可買。",
+            "url": "https://money.udn.com/money/story/11800/9469860"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "other",
+            "signal": "鏡新聞2026-07-14生活特輯仍寫三院區可買，並寫游離型葉黃素30毫克、粒徑縮小10倍、釋放率15倍。",
+            "url": "https://www.mnews.tw/story/20260714mkt00004"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "other",
+            "signal": "LINE禮物標1280元、容量25毫升×15包、每日1包，並有完整成分順序。",
+            "url": "https://buy.line.me/product/233/10003715_322511658"
+          }
+        ],
+        "whyTrending": "2026年4月29日遠見眼科聯名開賣，7月鏡新聞仍在寫三個院區，官網這次顯示售完。"
+      },
+      "vendor": {
+        "brandOwner": "瑞氏生技股份有限公司（LINE禮物商家資訊。品牌名GA黃金甲）",
+        "manufacturer": "未知。LINE與Pinkoi寫原產地台灣、廠商瑞氏生技，沒有另寫代工廠名稱。",
+        "taiwanImporterOrDistributor": "瑞氏生技股份有限公司。地址桃園市中壢區領航南路三段311號7樓。客服0800-699-818。國產，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [],
         "claimRiskNote": "4週有感、8週蛻變、彈性提升7%都像美容效果。食品廣告若把這些句子寫成保證改變膚況，有療效或誇大宣稱風險。百分比的試驗報告本次沒有核對。",
         "claimedBenefits": [
@@ -19487,6 +21232,265 @@
         "brandOwner": "黑松股份有限公司",
         "manufacturer": "黑松股份有限公司（樂天愛買頁的廠商欄，地址在桃園市中壢區中園路178號；沒有另列代工廠名稱）",
         "taiwanImporterOrDistributor": "黑松股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "增強體力、滋補強身若寫成廣告主標，會接近療效。肝醣767毫克可以當含量，不能自行加成護肝。",
+        "claimedBenefits": [
+          "民視：每包肝醣767毫克，幫助忙碌上班族與長輩快速增強體力。",
+          "民視：0脂肪、0膽固醇、低熱量。低熱量的大卡數沒有寫。",
+          "民視：滋補強身。這是新聞裡的品牌說法。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "金車滿福",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "新聞：每包肝醣767毫克、0脂肪、0膽固醇。完整成分順序待確認。",
+            "name": "黃金蜆精",
+            "price": "建議售價 TWD 510／6入",
+            "pricePerServing": "TWD 85",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+          },
+          {
+            "brand": "金車滿福",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "全聯頁：雞精、蜆萃取液（水、生蜆）、水、蒜。每包80毫升肝醣205毫克、蛋白質5.2公克、支鏈胺基酸395毫克。",
+            "name": "黃金蜆燉雞精",
+            "price": "全聯全電商特價 TWD 799／10入",
+            "pricePerServing": "799/10=79.9元",
+            "url": "https://pxbox.es.pxmart.com.tw/product/819087"
+          },
+          {
+            "brand": "老協珍",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：好市多頁成分是水、紅棗、枸杞。60毫升，不是蜆精。",
+            "name": "熬紅棗",
+            "price": "官網 TWD 1180／18入",
+            "pricePerServing": "1180/18=65.56元",
+            "url": "https://lxz.com.tw/product/ORD001"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若做無雞的蜆精，先把成分順序和肝醣的檢驗方式寫上。這款767毫克目前只出現在新聞，沒有營養標示頁。",
+          "6入85元一包，和蜆燉雞精特價約80元重疊。差異要放在沒有雞、肝醣數字，而不是再加大毫升。",
+          "年節禮盒可以做6入與18入。增強體力、滋補強身不要寫進包裝主標。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從民視2026-12-17新品稿追到1111產經同一天的重述，價格與767毫克一致。8月19日看雜誌只有雞精兩支，所以這支不標成改版。完整成分表與產品圖網址沒有讀到。PChome 8包頁的價格摘要沒有整頁重載，不寫進標價。全聯這次搜到的是黃金蜆燉雞精，不是純蜆精。",
+        "scoutDate": "2026-12-18"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "待確認。新聞沒有過敏原。同系列黃金蜆燉雞精全聯頁寫含螺貝類及其製品，純蜆精是否同樣標示這次沒讀到。",
+        "fullIngredientList": "待確認。民視與1111都沒有逐項成分順序。兩則都寫花蓮湧泉活水養殖黃金蜆、加蒜頭熬煮、每包80毫升、肝醣767毫克、0脂肪、0膽固醇。不把同系列黃金蜆燉雞精的「雞精、蜆萃取液（水、生蜆）、水、蒜」套過來，那是另一個品名。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每包767毫克。來源是2026-12-17新聞，不是這次讀到的營養標示表。",
+            "brandedIngredient": "",
+            "name": "肝醣"
+          },
+          {
+            "amountPerServing": "待確認。新聞寫濃縮萃取，沒有蜆肉或萃取物公克。",
+            "brandedIngredient": "",
+            "name": "黃金蜆"
+          },
+          {
+            "amountPerServing": "待確認。新聞寫加蒜頭熬煮去腥。",
+            "brandedIngredient": "",
+            "name": "蒜"
+          }
+        ],
+        "suggestedUsage": "新聞寫早晨空腹或日常可喝，常溫包裝。加熱方式與每日幾包沒有寫。同系列燉雞精頁寫可常溫或隔水加熱，不套用。"
+      },
+      "id": "kingcar-manfu-clam-essence",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-17",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+          "https://www.1111.com.tw/news/jobns/168627"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "80毫升×6入。新聞的建議售價，不是某一個商品頁的成交價。",
+            "platform": "全聯、大全聯、金車線上購",
+            "price": 510,
+            "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "搜尋標題是80毫升×8包禮盒。價格沒有整頁重載。",
+            "platform": "PChome 24h",
+            "price": null,
+            "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "民視與1111產經都在2026年12月17日寫已經在全聯、大全聯和金車線上購開賣，6入510元。一包85元，和同品牌黃金蜆燉雞精全聯10入特價799元、一包約80元接近，但新聞寫的肝醣是767毫克，燉雞精頁的肝醣是205毫克。看雜誌2026年8月19日只發表燉雞精與黃金蜆燉雞精，沒有這支純蜆精，所以不是把8月那支換名字。機會是年節禮盒要一支沒有雞的常溫精華。風險是完整成分順序還沒讀到，而且增強體力、滋補強身不能寫成療效。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "新聞描述禮盒用藍天、山巒與金色大地，主打80毫升與767毫克肝醣。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "80毫升大份量黃金蜆精。每包肝醣767毫克。6入510元。",
+        "promotions": [
+          "新聞寫上市期間有新品嚐鮮價，金額以各通路為準，這次沒有讀到數字。",
+          "萬家福、愛買寫2026-12-21開賣。"
+        ]
+      },
+      "names": {
+        "brand": "金車滿福",
+        "formFactor": "drink",
+        "productEn": "無英文品名。民視與1111產經都用中文品名。",
+        "productZh": "黃金蜆精",
+        "variant": "80毫升×6入"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "drink",
+        "packSize": "80毫升×6入",
+        "packagingNotes": "常溫。新聞寫精裝禮盒。12月21日前萬家福與愛買還沒開賣。",
+        "servings": "6包，新聞沒有寫一天幾包，先以一包一份計算",
+        "userExperience": "待確認。新聞寫順口清甜、無腥味，那是品牌描述，還沒有買家原文。",
+        "variants": [
+          "6入",
+          "PChome標題另有8包禮盒，規格沒有整頁核對"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.1111.com.tw/news/jobns/168627",
+          "summary": "2026-12-17有民視與1111產經兩則。社群則數沒有統計。"
+        },
+        "observedDate": "2026-12-18",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全聯、金車線上購",
+          "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "滿福線裡沒有雞的黃金蜆精，每包80毫升",
+          "新聞寫每包肝醣767毫克、0脂肪、0膽固醇",
+          "6入建議售價510元"
+        ],
+        "marketingAngle": "用大份量蜆精接春節送禮，和已經在賣的蜆燉雞精分開。",
+        "targetAudience": "想買年節禮盒、又不要雞精的上班族與長輩。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "80毫升×6入",
+        "price": 510,
+        "priceNote": "民視與1111都寫6入建議售價510元。一包一份，510/6=85。新聞另寫上市期間有嚐鮮價，金額沒有寫，不另估。PChome 8包禮盒的標價這次沒有打開。萬家福與愛買寫12月21日才開賣。",
+        "pricePerServing": 85,
+        "servings": 6
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。"
+        ],
+        "commonPraise": [
+          "待確認。兩則新聞沒有買家留言。"
+        ],
+        "observedDate": "2026-12-18",
+        "platforms": [
+          {
+            "platform": "PChome",
+            "rating": "待確認",
+            "ratingCount": "待確認。頁面沒有整頁打開。",
+            "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "民視新聞",
+          "title": "金車滿福再推新品黃金蜆精",
+          "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+          "whatItContributes": "2026-12-17開賣、6入510元、80毫升、肝醣767毫克、通路"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "1111產經",
+          "title": "金車滿福推80ml新品黃金蜆精",
+          "url": "https://www.1111.com.tw/news/jobns/168627",
+          "whatItContributes": "同一天重述規格與價格，圖片來源寫金車集團"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "看雜誌",
+          "title": "看雜誌 金車滿福燉雞精首發",
+          "url": "https://www.watchinese.com/article/2026/28731",
+          "whatItContributes": "2026-08-19只有燉雞精與黃金蜆燉雞精，用來確認純蜆精不是8月那兩支"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯 滿福黃金蜆燉雞精",
+          "url": "https://pxbox.es.pxmart.com.tw/product/819087",
+          "whatItContributes": "競品成分、肝醣205毫克、特價799元、製造商金車。不是本品標示。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "民視2026-12-17 17:32寫已在全聯、大全聯、金車線上購開賣，6入建議售價510元，每包肝醣767毫克，12月21日萬家福與愛買開賣。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "1111產經2026-12-17 17:56重述同一規格、510元與767毫克，圖片來源寫金車集團。",
+            "url": "https://www.1111.com.tw/news/jobns/168627"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "pchome",
+            "signal": "PChome有8包禮盒頁。搜尋摘要曾出現760元，這次沒有打開規格表，不採用那個價格。",
+            "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC"
+          }
+        ],
+        "whyTrending": "2026年12月17日滿福線推出沒有雞的黃金蜆精，6入510元，趕在春節禮盒檔。"
+      },
+      "vendor": {
+        "brandOwner": "金車股份有限公司（金車滿福。新聞由金車提供圖片）",
+        "manufacturer": "未知。純黃金蜆精的包裝這次沒讀到。同系列黃金蜆燉雞精的全聯頁製造商是金車股份有限公司，地址桃園市平鎮區中興路527號，不逕行套到這款。",
+        "taiwanImporterOrDistributor": "金車股份有限公司。國產。新聞寫全聯、大全聯、金車線上購已開賣。同系列燉雞精頁的國內負責廠商是聯運股份有限公司，純蜆精是否同一家待確認。"
       }
     },
     {
@@ -22992,6 +24996,292 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "市場最高、吸收效率、一餐二分之一蛋白質，都要有比較基準與營養標示，不能只留口號。這不是疾病功效，但仍是比較廣告。",
+        "claimedBenefits": [
+          "佳格稿：原味375毫升15公克蛋白質，可補一餐二分之一的蛋白質參考。稿自己註明一餐約20公克、這瓶15公克。",
+          "佳格稿：Amino-L40小分子設計提升蛋白質吸收效率。",
+          "佳格稿：無添加糖，用水解讓穀物本身有甜味。打造市場最高植物性蛋白是稿裡的比較句。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "原味375毫升蛋白質15公克。大豆、燕麥、豌豆與Amino-L40。各原料公克待確認。",
+            "name": "純植蛋白奶",
+            "price": "全家觀察價 TWD 39／375毫升",
+            "pricePerServing": "TWD 39",
+            "url": "https://www.sfworldwide.com/news-products-page436"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：每份蛋白質15公克、熱量不到120大卡、0乳糖。是粉末，不是植物奶。",
+            "name": "桂格飲料系分離乳清蛋白",
+            "price": "2026-12-09 PChome 售價249元、劃線479元。這次沒有重載盒裝包數。",
+            "pricePerServing": "待確認。先前日報的每日成本這次不重算。",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+          },
+          {
+            "brand": "福樂",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "Cplus頁：水、乳粉、牛奶蛋白、蔗糖、濃縮乳清蛋白、果汁與胺基酸。每瓶蛋白質21公克、250毫升。牛乳基底，不是植物奶。",
+            "name": "福樂PRO雙效蛋白飲",
+            "price": "佳格7月9日Costco檔期 TWD 799／24瓶。5月7日稿寫865元。",
+            "pricePerServing": "799/24=33.29元",
+            "url": "https://www.sfworldwide.com/news-products-page442"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "超商植物蛋白飲可以把一天成本守在40元上下，但要印出三種蛋白各自的公克，不要只寫合計15公克。",
+          "Amino-L40若是賣點，標出9種胺基酸的毫克。現在清單只有名稱。",
+          "杏仁果不要當成第二個新品。若要做差異，用原味無糖對上牛乳蛋白飲的含糖量，而不是再加一個口味。",
+          "比較句「市場最高」不要上包。用每100毫升蛋白質和糖的數字即可。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從佳格4月15日產品稿的4月10日上市，對到5月7日集團稿仍用同一檔到5月26日的全家優惠，沒有第二個首賣日。壹蘋5月19日仍稱新上市。39元來自8月9日巴哈，不是定價。成分全文品牌稿沒有，用河馬眼睛的包裝轉錄，並註明和Open Food Facts不完全相同。杏仁果是同時推出的口味，不另立。分離乳清已在前一日報，這次只收純植蛋白奶。",
+        "scoutDate": "2026-12-18"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含大豆、燕麥、大麥（麩質）。河馬眼睛轉錄寫本工廠亦生產堅果、牛奶、芒果、芝麻。無添加糖是品牌說法。杏仁果風味另含堅果，這份以原味為準。",
+        "fullIngredientList": "佳格2026-04-15稿沒有逐項成分順序，只寫大豆、燕麥、豌豆、Amino-L40的9種必需胺基酸、無添加糖，原味375毫升蛋白質15公克。河馬眼睛綠燈清單轉錄的包裝順序是：水、豆漿[水、黃豆(非基因改造)]、燕麥粉(含燕麥蛋白)、分離大豆蛋白、豌豆蛋白、大麥粉、綜合胺基酸(L-白胺酸、鹽酸L-二胺基己酸、L-a胺基異戊酸、L-異白胺酸、L-羥丁胺酸、L-苯丙胺酸、L-蛋胺酸、鹽酸L-組織胺酸、L-色胺酸)。並註明含麩質之穀物，工廠亦生產堅果、牛奶、芒果、芝麻。Open Food Facts 條碼4710043056990的轉錄多了一個重複的水，並把鹽酸L-二胺基己酸寫成二胺基乙酸，胺基酸用名以河馬眼睛這份為準。這不是品牌HTML成分表。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "原味375毫升15公克。稿寫每100大卡6.4公克蛋白質。巴哈寫每100毫升約4公克，15/3.75=4，和375毫升15公克相符。",
+            "brandedIngredient": "Amino-L40",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "三種各自的公克待確認。稿只給合計蛋白質。",
+            "brandedIngredient": "",
+            "name": "分離大豆蛋白、燕麥蛋白、豌豆蛋白"
+          },
+          {
+            "amountPerServing": "待確認。清單有9種胺基酸名稱，沒有毫克。",
+            "brandedIngredient": "Amino-L40",
+            "name": "綜合胺基酸"
+          }
+        ],
+        "suggestedUsage": "佳格稿寫可當早餐、日常或運動後喝。沒有寫一天幾瓶。這次以375毫升一瓶為一份。"
+      },
+      "id": "quaker-plant-protein-milk",
+      "images": [
+        {
+          "caption": "佳格2026-04-15產品稿封面，原味瓶裝。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260415/COVER.jpg"
+        },
+        {
+          "caption": "壹蘋2026-05-19配圖。稿裡同時有分離乳清、福樂蛋白飲與純植蛋白奶，不全是單品特寫。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://static-cdn.nextapple.tw/prod/2026-05/303737E74D4E1889E33BEF25C23030C4/5e170e54b41746c0d37b9b51cae2d1e5_1280.jpeg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-04-10",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.sfworldwide.com/news-products-page436",
+          "https://www.sfworldwide.com/news-corporate-page433"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "375毫升。2026-08-09巴哈觀察的單罐價，不是佳格公佈的定價。連結是貼文不是貨架頁。",
+            "platform": "全家",
+            "price": 39,
+            "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "稿寫375毫升與936毫升同步上市。936毫升優惠價70元，常態價沒有寫。",
+            "platform": "全聯與量販",
+            "price": null,
+            "url": "https://www.sfworldwide.com/news-products-page436"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "佳格2026年4月15日的產品稿寫4月10日起上市、4月15日進全家，5月7日集團稿把同一檔兩件55元沿用到5月26日再講一次，沒有另給一個首賣日。375毫升這次採用的價格是8月9日巴哈寫的全家39元，一天一份39元，低於同集團分離乳清粉的禮盒價，也低於好市多箱購蛋白飲一瓶三、四十元的算法。差異是無糖植物基底加上Amino-L40，不是再做一罐牛乳蛋白。機會是超商即飲、給乳糖不耐與不想喝乳清的人。風險是市場最高植物性蛋白與吸收效率屬於比較和吸收宣稱，杏仁果是同一波的另一個口味，這次不另立。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "佳格稿封面是原味瓶裝，旁註15公克蛋白質與3重植物蛋白。",
+            "url": "https://www.sfworldwide.com/news-products-page436"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "3重植物蛋白加9種必需胺基酸。無添加糖。375毫升15公克蛋白質。",
+        "promotions": [
+          "375毫升全家2026-04-15至05-26兩件55元。",
+          "936毫升上市稿寫優惠價70元。常態價待確認。"
+        ]
+      },
+      "names": {
+        "brand": "桂格",
+        "formFactor": "drink",
+        "productEn": "無英文品名。佳格2026-04-15產品稿只用中文品名。",
+        "productZh": "純植蛋白奶",
+        "variant": "原味（燕麥風味）375毫升"
+      },
+      "packaging": {
+        "flavours": [
+          "原味（燕麥風味）",
+          "杏仁果風味"
+        ],
+        "formFactor": "drink",
+        "packSize": "375毫升，另有936毫升",
+        "packagingNotes": "即飲植物奶。杏仁果是同時推出的口味，配方多了堅果，這份以原味為主，不另立一筆。",
+        "servings": "375毫升這次算1份",
+        "userExperience": "巴哈2026-08-09沒有寫好喝或難喝，只討論它像燕麥豆漿、蛋白質來自黃豆和後加胺基酸。",
+        "variants": [
+          "375毫升",
+          "936毫升"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.sfworldwide.com/news-products-page436",
+          "summary": "這次讀到佳格兩則稿、壹蘋1則、巴哈1則。沒有統計全家或社群則數。"
+        },
+        "observedDate": "2026-12-18",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全家",
+          "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "大豆、燕麥、豌豆三種植物蛋白，原味375毫升15公克蛋白質",
+          "無添加糖，做成即飲而不是粉",
+          "加入味之素Amino-L40的9種必需胺基酸"
+        ],
+        "marketingAngle": "把植物蛋白從粉包改成全家拿得到的無糖蛋白奶。",
+        "targetAudience": "不想喝乳清、又要在超商補蛋白質的上班族與運動後要即飲的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "375毫升",
+        "price": 39,
+        "priceNote": "佳格稿沒有寫常態定價。上市檔期375毫升全家兩件55元，到2026-05-26。代表價用巴哈2026-08-09寫的全家單罐39元，一瓶一份，39/1=39。936毫升優惠70元是另一個規格，不拿來除。BigGo比價頁出現過26元與65元，沒有打開各賣場，不採用。",
+        "pricePerServing": 39,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "同一則寫蛋白質有一部分來自後加的胺基酸，碳水來自燕麥。這是作者的讀標示，不是品管抱怨。"
+        ],
+        "commonPraise": [
+          "巴哈2026-08-09把原味理解成加了燕麥的豆漿，並算出每100毫升約4公克蛋白質，高於他記憶中的牛乳。"
+        ],
+        "observedDate": "2026-12-18",
+        "platforms": [
+          {
+            "platform": "巴哈姆特",
+            "rating": "待確認。沒有星等。",
+            "ratingCount": "1則創作。人氣數字頁面有，不當成評價則數。",
+            "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "brand_pr",
+          "publisher": "佳格食品",
+          "title": "桂格純植蛋白奶產品稿",
+          "url": "https://www.sfworldwide.com/news-products-page436",
+          "whatItContributes": "4月10日上市、4月15日全家、15公克蛋白質、兩種口味、嚐鮮價、封面圖"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "brand_pr",
+          "publisher": "佳格食品",
+          "title": "佳格三款機能蛋白集團稿",
+          "url": "https://www.sfworldwide.com/news-corporate-page433",
+          "whatItContributes": "5月7日重述同一檔全家優惠至5月26日，沒有另一個首賣日"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "壹蘋新聞網",
+          "title": "壹蘋 三大機能蛋白新品",
+          "url": "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4",
+          "whatItContributes": "5月19日仍稱為新上市，確認不是更早的舊品回鍋"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "buyer_review",
+          "publisher": "巴哈姆特",
+          "title": "巴哈 桂格純植蛋白奶",
+          "url": "https://home.gamer.com.tw/artwork.php?sn=6378493",
+          "whatItContributes": "2026-08-09全家39元，以及對成分的讀法。完整成分順序另見河馬眼睛轉錄。"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "buyer_review",
+          "publisher": "河馬眼睛",
+          "title": "河馬眼睛 桂格純植蛋白奶原味936毫升",
+          "url": "https://app.littlehippobread.com.tw/green-list/b3749896-7c10-4b78-8cce-95ca65f47a2a",
+          "whatItContributes": "包裝成分順序轉錄。規格是936毫升，成分拿來對原味，不拿它的售價。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "佳格2026-04-15稿寫4月10日起上市，375毫升4月15日進全家，至5月26日兩件55元，936毫升優惠70元。原味每瓶蛋白質15公克。",
+            "url": "https://www.sfworldwide.com/news-products-page436"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "壹蘋2026-05-19仍把純植蛋白奶和分離乳清、福樂PRO+一起寫成新上市，並重述大豆、燕麥、豌豆與9種必需胺基酸。",
+            "url": "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "other",
+            "signal": "巴哈姆特2026-08-09寫全家單罐39元，並討論成分像加了燕麥的豆漿、每100毫升蛋白質4公克。",
+            "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+          }
+        ],
+        "whyTrending": "2026年4月桂格把植物蛋白做成無糖即飲，全家有人在8月寫單罐39元。"
+      },
+      "vendor": {
+        "brandOwner": "佳格食品股份有限公司",
+        "manufacturer": "未知。2026-04-15產品稿沒有寫這款的工廠。",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產。新聞寫全聯、超市、量販與全家。客服0800-006-600。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "新聞已寫明不是藥品、沒有預防或治療效能。若後續廣告把明亮、晶亮寫成改善視力或治療眼疾，有療效宣稱風險。五項專利的號碼本次沒有核對。",
         "claimedBenefits": [
           "新聞說產品以鮑魚萃取結合漢方與五項專利原料，提供和葉黃素產品不同的營養補充。",
@@ -23567,6 +25857,298 @@
         "brandOwner": "史坦賽薾生醫股份有限公司",
         "manufacturer": "史坦賽薾生醫股份有限公司（上市文寫台灣研發製造、負責廠商為該公司。沒有另列代工廠名稱）",
         "taiwanImporterOrDistributor": "史坦賽薾生醫股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "官網寫在台灣通過SGS檢驗。報告編號沒有寫。"
+        ],
+        "claimRiskNote": "減輕倦怠、揮別睡後憊感、幫助入睡，若沒有對應的台灣健康食品許可，不能當成功效廣告。4週句子風險更高。",
+        "claimedBenefits": [
+          "官網：蝦紅素搭配維生素E，芝麻明幫助入睡，維生素B1幫助能量代謝，訴求從根本充滿電力。",
+          "官網：實驗顯示4週減輕倦怠感。這是品牌頁的句子，不是這次讀到的報告全文。",
+          "@cosme與新聞：台灣限定版用SAB，分別指芝麻素、蝦紅素與維生素B1。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "三得利 SUNTORY",
+            "formFactor": "capsule",
+            "isThisProduct": true,
+            "keyIngredients": "每4顆芝麻素10毫克、紅藻萃取物（含蝦紅素）120毫克、維生素E 55毫克α-TE、維生素B1 0.42毫克。",
+            "name": "元沛SAB芝麻明E",
+            "price": "TWD 1190／60顆",
+            "pricePerServing": "TWD 79.33",
+            "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401"
+          },
+          {
+            "brand": "三得利 SUNTORY",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "官網：每3顆芝麻素類8到12毫克、維生素E 55毫克α-TE。原料是米糠油、明膠、維生素E、甘油、芝麻素。沒有蝦紅素與B1。",
+            "name": "芝麻明EX",
+            "price": "官網 TWD 1600／90顆（30日份）。15日份45顆990元。",
+            "pricePerServing": "1600/30=53.33元",
+            "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=24"
+          },
+          {
+            "brand": "克寧 KLIM",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：全聯頁每份芝麻素13.6毫克、色胺酸350毫克。這是沖泡粉，不是膠囊。",
+            "name": "克寧晚安芝麻素EX精萃配方",
+            "price": "2026-12-09全聯全電商 TWD 458／15包。這次沒有重載。",
+            "pricePerServing": "458/15=30.53元",
+            "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若做台灣版白天續航膠囊，把蝦紅素單獨毫克從紅藻萃取物120毫克裡拆出來，避免只看到萃取物重量。",
+          "一天4顆、約79元高於芝麻明EX的一天53元。可評估改成一天2顆、把B1與蝦紅素濃度提高，讓每日成本靠近50到60元。",
+          "睡眠與倦怠句子要先改成營養補充語氣。三得利用4週倦怠當主標，跟進時不要直接複製。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從2025年12月的新品稿追到@cosme上市日、墨新聞通路清單，再到健康網路商店抄原料與含量。芝麻明EX官網仍在賣、配方沒有蝦紅素與B1，所以這支不標成改版。上市日2025-12-09比2026-12-18往回12個月早9天，仍在3年內。這次沒有抓到可直接引用的產品圖網址，圖片留空。PChome的1131元與4分2則來自搜尋摘要。",
+        "scoutDate": "2026-12-18"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含芝麻。懷孕、哺乳與兒童避免。食用後不適請停止。治療中或服藥者先問醫師。非藥品。保存期限2年，收受日起至少距有效日期5.5個月以上。",
+        "fullIngredientList": "健康網路商店原料：明膠、米糠油、甘油(甘油、水)、維生素E((高阿爾發類)混合濃縮生育醇、菜籽油)、紅藻萃取物(紅藻萃取物、混合濃縮生育醇(抗氧化劑))、脂肪酸甘油酯、蜂蠟、芝麻素、硝酸硫胺明(維生素B1)。每一份量4顆。15日份包裝含15份，30日份包裝含30份。每份維生素B1 0.42毫克（每日參考值30%）、維生素E 55毫克α-TE（82IU）（423%）。其他成分每份芝麻素10毫克、紅藻萃取物(含蝦紅素)120毫克。軟膠囊直徑14.9毫米、厚度7.3毫米。原產地日本靜岡縣。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每4顆10毫克",
+            "brandedIngredient": "芝麻明",
+            "name": "芝麻素"
+          },
+          {
+            "amountPerServing": "每4顆120毫克。蝦紅素單獨毫克沒有再拆出。",
+            "brandedIngredient": "",
+            "name": "紅藻萃取物（含蝦紅素）"
+          },
+          {
+            "amountPerServing": "每4顆55毫克α-TE（82IU）",
+            "brandedIngredient": "",
+            "name": "維生素E"
+          },
+          {
+            "amountPerServing": "每4顆0.42毫克",
+            "brandedIngredient": "",
+            "name": "維生素B1"
+          }
+        ],
+        "suggestedUsage": "建議每日4顆，一日請勿超過4顆。可在任何時間配開水吃，官方寫不分時段。"
+      },
+      "id": "suntory-sab-sesamin-e",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2025-12-09",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/products/126366",
+          "https://more-news.tw/477731/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日本",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60顆（15日份）。另有120顆30日份，新聞稿定價2100元。頁面這次沒有讀到120顆的單次購入價。",
+            "platform": "三得利健康網路商店",
+            "price": 1190,
+            "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60顆。搜尋摘要價格，沒有整頁重載。",
+            "platform": "PChome 24h",
+            "price": 1131,
+            "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60顆×3入。頁面寫活動折後3035元、劃線3570元。不是單袋價。",
+            "platform": "Yahoo購物中心",
+            "price": 3035,
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0142265323169"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "@cosme把上市日寫成2025年12月9日，墨新聞12月12日仍寫各大通路已開賣，沒有跨月。60粒1190元、一天約79元，高於官網芝麻明EX 90粒1600元的一天約53元，也高於克寧晚安芝麻素EX全聯458元、15包、一天約31元。差異是新SKU仍與芝麻明EX並列，多了紅藻萃取物120毫克和維生素B1，不是只換盒子。機會是進口睡眠櫃可以多一階白天續航。風險是4週減輕倦怠、揮別睡後憊感的句子，以及這天比這次偏好的近12個月早9天，仍在3年內。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用重整、休養、補能三段，對照蝦紅素、芝麻明與維生素B1。",
+            "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "蘇摸摸（編輯部落格，頁面沒有寫業配）",
+            "platform": "部落格",
+            "url": "https://sumomo.com.tw/sab/"
+          }
+        ],
+        "keyMessaging": "從根本充滿電力，延續全天活力。一天4顆。",
+        "promotions": [
+          "@cosme新聞寫定期購最低單瓶1512元起。這次沒有重核官網定期購價。",
+          "Yahoo 60顆×3入活動折後3035元、劃線3570元。"
+        ]
+      },
+      "names": {
+        "brand": "三得利 SUNTORY",
+        "formFactor": "capsule",
+        "productEn": "SAB Sesamin E",
+        "productZh": "元沛SAB芝麻明E",
+        "variant": "60顆（15日份）"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "capsule",
+        "packSize": "60顆或120顆",
+        "packagingNotes": "軟膠囊，直徑14.9毫米、厚度7.3毫米。墨新聞寫有康是美、屈臣氏與電商。隨身包這次沒有讀到官方規格。",
+        "servings": "60顆為15日份，每日4顆",
+        "userExperience": "膠囊大小只有官方尺寸。@cosme沒有心得。蘇摸摸寫分早晚吃或一次4顆都可以，那是個人吃法，不是官方規定。",
+        "variants": [
+          "60顆15日份",
+          "120顆30日份"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/126366/reviews",
+          "summary": "@cosme買過1、心得0。PChome摘要2則。總討論量沒有統計。"
+        },
+        "observedDate": "2026-12-18",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "台灣版本在芝麻素與維生素E之外加入紅藻萃取物與維生素B1",
+          "每日4顆，芝麻素10毫克、維生素E 55毫克α-TE",
+          "日本靜岡縣製造，康是美、屈臣氏與電商都有賣"
+        ],
+        "marketingAngle": "把既有的芝麻明睡眠線，加成白天還有電的SAB配方。",
+        "targetAudience": "40到50歲、覺得睡過仍有倦怠、想在白天維持精神的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60顆（15日份）",
+        "price": 1190,
+        "priceNote": "代表價用官網與墨新聞的60粒定價1190元。每日4顆、60顆是15份，1190/15=79.333，記79.33。120粒定價2100元則是一天70元，這次沒有把120粒單次購入價從官網格子讀完，不改代表價。PChome摘要約1131元。Yahoo是3入組。",
+        "pricePerServing": 79.33,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "這次沒有讀到抱怨膠囊偏大、價格或沒感覺的留言。@cosme心得是0則。"
+        ],
+        "commonPraise": [
+          "官網四則短文寫晚上仍有精神、起床較不昏。這些是品牌頁文案，不是通路留言。",
+          "蘇摸摸2026-01-27寫自己約4週後覺得白天較能撐完工作。這是編輯個人感受。"
+        ],
+        "observedDate": "2026-12-18",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "待確認。頁面有人氣、升火、買過，沒有星等。",
+            "ratingCount": "買過1。心得頁寫沒有心得。",
+            "url": "https://www.cosme.net.tw/products/126366/reviews"
+          },
+          {
+            "platform": "PChome",
+            "rating": "搜尋摘要4分",
+            "ratingCount": "搜尋摘要2則。留言沒有逐則讀。",
+            "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme 元沛SAB芝麻明E膠囊",
+          "url": "https://www.cosme.net.tw/products/126366",
+          "whatItContributes": "上市日期2025.12.09、1190／2100元、買過1"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "墨新聞",
+          "title": "墨新聞 SUNTORY三得利新品「元沛SAB芝麻明E」",
+          "url": "https://more-news.tw/477731/",
+          "whatItContributes": "2025-12-12已上市、定價、康是美屈臣氏與電商通路"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "brand_site",
+          "publisher": "三得利健康網路商店",
+          "title": "三得利健康網路商店 元沛SAB芝麻明E",
+          "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401",
+          "whatItContributes": "完整原料、每份含量、食用方式、警語、1190元、日本靜岡縣"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "influencer",
+          "publisher": "蘇摸摸",
+          "title": "元沛SAB評價：芝麻明E跟芝麻明EX差在哪",
+          "url": "https://sumomo.com.tw/sab/",
+          "whatItContributes": "2026-01-27編輯比較與個人4週感受。含量以官網為準。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "@cosme商品頁寫上市日期2025.12.09，價格1190／2100元，買過1、使用心得頁寫沒有心得。",
+            "url": "https://www.cosme.net.tw/products/126366"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "墨新聞2025-12-12寫已在康是美、屈臣氏、三得利健康網路商店、momo、蝦皮、PChome、Yahoo開賣，60粒1190元、120粒2100元。",
+            "url": "https://more-news.tw/477731/"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "pchome",
+            "signal": "PChome 60顆頁的搜尋摘要寫約1131元、4分、2則評價。留言沒有逐則打開。",
+            "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "influencer",
+            "signal": "編輯部落格2026-01-27比較芝麻明E與芝麻明EX，寫自己約4週的使用感受，並引官網每份芝麻素10毫克、紅藻萃取物120毫克、維生素B1 0.42毫克、維生素E 55毫克。",
+            "url": "https://sumomo.com.tw/sab/"
+          }
+        ],
+        "whyTrending": "2025年12月台灣限定配方上市，在芝麻明EX之外加蝦紅素與維生素B1，PChome仍有2則評價。"
+      },
+      "vendor": {
+        "brandOwner": "三得利 Suntory。健康網路商店寫日本三得利製作，並通過SGS檢驗。",
+        "manufacturer": "三得利。原產地欄寫日本靜岡縣。工廠地址沒有寫。",
+        "taiwanImporterOrDistributor": "台灣三得利健康網路商店（wellness.suntory.com.tw 頁標題）。公司登記全名這次沒有另看到。客服 0800-321-555。"
       }
     },
     {
@@ -24652,6 +27234,277 @@
         "brandOwner": "統一企業股份有限公司",
         "manufacturer": "統一企業股份有限公司",
         "taiwanImporterOrDistributor": "統一企業股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "官網寫通過SGS，項目包含無重金屬、無生菌數、無大腸桿菌、無輻射。報告編號沒有寫。"
+        ],
+        "claimRiskNote": "病後補養、回自身防禦力不能當食品功效。去碘與純度85%若沒有附檢驗，也不要寫成比較廣告。",
+        "claimedBenefits": [
+          "工商時報：五種成分作為日常營養補給，褐藻醣膠是核心。",
+          "官網：純度85%高於業界、分子量8000到20000Da、去碘專利、通過SGS。這些是頁面說法，報告沒有打開。",
+          "官網吃法寫病後之補養可一天3包。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "優尼康 UnitCare",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "D-甘露糖、褐藻醣膠、水蘇糖、靈芝多醣體、酵母硒。毫克待確認。頁面寫純度85%。",
+            "name": "藻安康褐藻醣膠機能飲2代",
+            "price": "官網 TWD 1680／15包（劃線3000）",
+            "pricePerServing": "TWD 112",
+            "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+          },
+          {
+            "brand": "KIRIN 麒麟",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：每瓶LC-Plasma 1000億個，熱處理。500毫升飲料，不是褐藻醣膠。",
+            "name": "iMUSE乳酸菌檸檬水",
+            "price": "建議售價 TWD 45／500毫升",
+            "pricePerServing": "TWD 45",
+            "url": "https://www.kirin.com.tw/products-detail.php?id=388"
+          },
+          {
+            "brand": "健康好時光",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：8益菌、益生元與後生元。粉包，不是褐藻液。",
+            "name": "純淨暢快益生菌",
+            "price": "上市稿原價 TWD 598／30包",
+            "pricePerServing": "若每日1包、598/30約19.93元。這次沒有重載成交價。",
+            "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "五種成分都沒有毫克。若做跟進，至少標出褐藻醣膠與硒的每包含量，不然1680元無法和純度85%對價。",
+          "一天112元高於便利商店機能飲。可評估30包把一天成本拉到70元以下，或維持15包但拿掉病後補養的吃法。",
+          "2代要印在商品標題。現在官網標題仍是藻安康褐藻醣膠機能飲，和舊品容易看混。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從工商時報5月31日與經濟日報5月29日的2代稿追到官網。官網標題沒有2代，但五種成分和新聞相同，價格1680元。Pinkoi舊標成分不同且效期到2025年8月，所以標成改版，原上市日寫待確認。毫克沒有，不估。",
+        "scoutDate": "2026-12-18"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "未見過敏原清單。頁面寫全素可食，並寫這些成分沒有和其他食品或藥品的配合禁忌。病後補養是頁面上的吃法，不是過敏原。",
+        "fullIngredientList": "官網商品成分：D-甘露糖、褐藻醣膠、水蘇糖、靈芝多醣體、酵母硒。主成份寫褐藻醣膠。規格25毫升／包、每盒15包。頁面另寫褐藻醣膠純度85%、分子量8000到20000Da、每日1包。各成分的毫克沒有寫。Pinkoi另一則效期到2025-08-13的舊標是水、紅棗萃取液、桂圓萃取液、赤藻糖醇、麩醯胺酸、褐藻萃取物、水蘇糖、香料、蒟蒻粉、檸檬酸、靈芝菌絲體萃取物、酵母硒，10包裝，不把它當成2代的成分表。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。頁面寫純度85%、每日1包，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "褐藻醣膠"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "D-甘露糖"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "水蘇糖"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "靈芝多醣體"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "酵母硒"
+          }
+        ],
+        "suggestedUsage": "官網：建議空腹。一般保養每天1包。加強保養早上、晚上各1包。病後之補養早上、中午、晚上各1包。全素。保存2年，避免陽光直射。"
+      },
+      "id": "unitcare-fucoidan-drink-2",
+      "images": [
+        {
+          "caption": "官網商品縮圖。標題沒有印2代。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjI0MDIzL3Byb2R1Y3RzLzM5MTg2MDM3LzE3ODgyMjk2MTFfMzIwMGNkM2ZkNTNhOWMwNjRkMzAucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=be477094eb04f5c0"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-05-31",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ctee.com.tw/news/20260531700515-431205",
+          "https://money.udn.com/money/story/11799/9532914"
+        ],
+        "originalLaunch": "待確認。Pinkoi一則藻安康機能飲標效期到2025-08-13，成分含紅棗、桂圓、麩醯胺酸，和現在官網五種成分不同。第一代開賣日沒有查到。",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "25毫升×15包。同頁劃線3000元。",
+            "platform": "優尼康官網",
+            "price": 1680,
+            "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "工商時報2026年5月31日與經濟日報5月29日都寫2代推出，差兩天、沒有跨月。官網現在的五種成分和新聞一致，15包1680元、一天112元，劃線價3000元。這價落在每日機能飲的高段，不是便利商店幾十元的飲料。和Pinkoi那則2025年8月到期的舊標比，少了紅棗、桂圓、麩醯胺酸，多了頁面上的D-甘露糖寫法，所以標成改版，不是新口味。機會是全素液劑、一天一包。風險是吃法寫到病後補養，商品標題沒有印2代，而且五種成分都沒有毫克。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用純度85%、分子量與去碘六點當商品說明。",
+            "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "褐藻醣膠純度85%。每日1包。海陸成分一起補。",
+        "promotions": [
+          "官網1680元、劃線3000元。沒有讀到買一送一。",
+          "Pinkoi另有即期出清頁，效期到2025-08-13，那是舊標，不是這次的15包價。"
+        ]
+      },
+      "names": {
+        "brand": "優尼康 UnitCare",
+        "formFactor": "drink",
+        "productEn": "無英文品名。官網與新聞用中文品名。",
+        "productZh": "藻安康褐藻醣膠機能飲2代",
+        "variant": "25毫升×15包"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "drink",
+        "packSize": "25毫升×15包",
+        "packagingNotes": "常溫液劑。官網可黑貓或7-11、全家取貨。全素。保存2年。",
+        "servings": "一般保養15日份",
+        "userExperience": "待確認。沒有讀到口味或順口的買家原文。",
+        "variants": [
+          "15包"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.ctee.com.tw/news/20260531700515-431205",
+          "summary": "5月底有工商時報與經濟日報兩則。社群則數沒有統計。"
+        },
+        "observedDate": "2026-12-18",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認。官網寫尚有庫存，沒有已售數。",
+          "platform": "優尼康官網",
+          "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "五種成分：褐藻醣膠、靈芝多醣體、甘露糖、水蘇糖、酵母硒",
+          "頁面寫褐藻醣膠純度85%，每日1包",
+          "25毫升液劑，全素"
+        ],
+        "marketingAngle": "把褐藻醣膠做成一天一包的全素小液劑，並標成2代。",
+        "targetAudience": "想每天喝一包、又要全素液劑的成人。新聞另舉了一位60歲音樂老師。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "25毫升×15包",
+        "price": 1680,
+        "priceNote": "官網顯示1680元，劃線3000元。一般保養每日1包、15包是15份，1680/15=112。加強保養頁面寫一天2包，病後寫一天3包，代表價仍按一般保養1包。沒有讀到momo或蝦皮成交價。",
+        "pricePerServing": 112,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。"
+        ],
+        "commonPraise": [
+          "待確認。新聞裡的60歲老師是品牌舉例，不是通路評價。"
+        ],
+        "observedDate": "2026-12-18",
+        "platforms": [
+          {
+            "platform": "優尼康官網",
+            "rating": "待確認",
+            "ratingCount": "待確認。這次沒有讀到星等。",
+            "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "工商時報",
+          "title": "優尼康發表藻安康機能飲2代",
+          "url": "https://www.ctee.com.tw/news/20260531700515-431205",
+          "whatItContributes": "2026-05-31正式推出、五種成分、每日一包"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "優尼康發表藻安康機能飲2代",
+          "url": "https://money.udn.com/money/story/11799/9532914",
+          "whatItContributes": "2026-05-29宣布推出，成分與工商時報一致"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "brand_site",
+          "publisher": "優尼康",
+          "title": "優尼康官網 藻安康褐藻醣膠機能飲",
+          "url": "https://www.unitcare.com.tw/products/fucoismdrink",
+          "whatItContributes": "成分、1680元、15包、吃法、負責廠商、商品圖"
+        },
+        {
+          "accessed": "2026-12-18",
+          "channel": "ecommerce",
+          "publisher": "Pinkoi",
+          "title": "Pinkoi 藻安康褐藻醣膠機能飲即期",
+          "url": "https://www.pinkoi.com/product/nJdsC5iq",
+          "whatItContributes": "效期到2025-08-13的舊成分順序，用來對照2代，不當作現售配方"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "工商時報2026-05-31寫正式推出藻安康褐藻醣膠機能飲2代，五種成分，每日一包。",
+            "url": "https://www.ctee.com.tw/news/20260531700515-431205"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "google",
+            "signal": "經濟日報2026-05-29寫宣布推出2代，成分同為褐藻醣膠、靈芝多醣體、甘露糖、水蘇糖、酵母硒。",
+            "url": "https://money.udn.com/money/story/11799/9532914"
+          },
+          {
+            "observedDate": "2026-12-18",
+            "platform": "other",
+            "signal": "官網商品仍在庫，售價1680元、劃線3000元，25毫升×15包，成分與5月新聞的五種相同。標題沒有印2代。",
+            "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+          }
+        ],
+        "whyTrending": "2026年5月底新聞推出2代五種成分液劑，官網15包現在賣1680元。"
+      },
+      "vendor": {
+        "brandOwner": "優尼康 UnitCare。商品頁國內負責廠商是常理生化科研有限公司。",
+        "manufacturer": "未知。頁面寫研發監製新糖城科研企業股份有限公司，沒有寫製造廠。",
+        "taiwanImporterOrDistributor": "常理生化科研有限公司。地址花蓮縣花蓮市富裕二街9號1樓。食品業者登錄字號U-189173406-00000-6。國產。"
       }
     },
     {

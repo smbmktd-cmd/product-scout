@@ -1,0 +1,286 @@
+{
+  "id": "quaker-plant-protein-milk",
+  "example": false,
+  "names": {
+    "productZh": "純植蛋白奶",
+    "productEn": "無英文品名。佳格2026-04-15產品稿只用中文品名。",
+    "brand": "桂格",
+    "formFactor": "drink",
+    "variant": "原味（燕麥風味）375毫升"
+  },
+  "vendor": {
+    "brandOwner": "佳格食品股份有限公司",
+    "manufacturer": "未知。2026-04-15產品稿沒有寫這款的工廠。",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產。新聞寫全聯、超市、量販與全家。客服0800-006-600。"
+  },
+  "launch": {
+    "launchDate": "2026-04-10",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.sfworldwide.com/news-products-page436",
+      "https://www.sfworldwide.com/news-corporate-page433"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年4月桂格把植物蛋白做成無糖即飲，全家有人在8月寫單罐39元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.sfworldwide.com/news-products-page436",
+        "signal": "佳格2026-04-15稿寫4月10日起上市，375毫升4月15日進全家，至5月26日兩件55元，936毫升優惠70元。原味每瓶蛋白質15公克。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "google",
+        "url": "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4",
+        "signal": "壹蘋2026-05-19仍把純植蛋白奶和分離乳清、福樂PRO+一起寫成新上市，並重述大豆、燕麥、豌豆與9種必需胺基酸。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "other",
+        "url": "https://home.gamer.com.tw/artwork.php?sn=6378493",
+        "signal": "巴哈姆特2026-08-09寫全家單罐39元，並討論成分像加了燕麥的豆漿、每100毫升蛋白質4公克。",
+        "observedDate": "2026-12-18"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全家",
+        "url": "https://home.gamer.com.tw/artwork.php?sn=6378493",
+        "price": 39,
+        "currency": "TWD",
+        "packSize": "375毫升。2026-08-09巴哈觀察的單罐價，不是佳格公佈的定價。連結是貼文不是貨架頁。"
+      },
+      {
+        "platform": "全聯與量販",
+        "url": "https://www.sfworldwide.com/news-products-page436",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "稿寫375毫升與936毫升同步上市。936毫升優惠價70元，常態價沒有寫。"
+      }
+    ]
+  },
+  "price": {
+    "price": 39,
+    "currency": "TWD",
+    "packSize": "375毫升",
+    "servings": 1,
+    "pricePerServing": 39,
+    "priceNote": "佳格稿沒有寫常態定價。上市檔期375毫升全家兩件55元，到2026-05-26。代表價用巴哈2026-08-09寫的全家單罐39元，一瓶一份，39/1=39。936毫升優惠70元是另一個規格，不拿來除。BigGo比價頁出現過26元與65元，沒有打開各賣場，不採用。"
+  },
+  "formula": {
+    "fullIngredientList": "佳格2026-04-15稿沒有逐項成分順序，只寫大豆、燕麥、豌豆、Amino-L40的9種必需胺基酸、無添加糖，原味375毫升蛋白質15公克。河馬眼睛綠燈清單轉錄的包裝順序是：水、豆漿[水、黃豆(非基因改造)]、燕麥粉(含燕麥蛋白)、分離大豆蛋白、豌豆蛋白、大麥粉、綜合胺基酸(L-白胺酸、鹽酸L-二胺基己酸、L-a胺基異戊酸、L-異白胺酸、L-羥丁胺酸、L-苯丙胺酸、L-蛋胺酸、鹽酸L-組織胺酸、L-色胺酸)。並註明含麩質之穀物，工廠亦生產堅果、牛奶、芒果、芝麻。Open Food Facts 條碼4710043056990的轉錄多了一個重複的水，並把鹽酸L-二胺基己酸寫成二胺基乙酸，胺基酸用名以河馬眼睛這份為準。這不是品牌HTML成分表。",
+    "keyIngredients": [
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "Amino-L40",
+        "amountPerServing": "原味375毫升15公克。稿寫每100大卡6.4公克蛋白質。巴哈寫每100毫升約4公克，15/3.75=4，和375毫升15公克相符。"
+      },
+      {
+        "name": "分離大豆蛋白、燕麥蛋白、豌豆蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "三種各自的公克待確認。稿只給合計蛋白質。"
+      },
+      {
+        "name": "綜合胺基酸",
+        "brandedIngredient": "Amino-L40",
+        "amountPerServing": "待確認。清單有9種胺基酸名稱，沒有毫克。"
+      }
+    ],
+    "suggestedUsage": "佳格稿寫可當早餐、日常或運動後喝。沒有寫一天幾瓶。這次以375毫升一瓶為一份。",
+    "allergensOrWarnings": "含大豆、燕麥、大麥（麩質）。河馬眼睛轉錄寫本工廠亦生產堅果、牛奶、芒果、芝麻。無添加糖是品牌說法。杏仁果風味另含堅果，這份以原味為準。"
+  },
+  "positioning": {
+    "targetAudience": "不想喝乳清、又要在超商補蛋白質的上班族與運動後要即飲的人。",
+    "mainSellingPoints": [
+      "大豆、燕麥、豌豆三種植物蛋白，原味375毫升15公克蛋白質",
+      "無添加糖，做成即飲而不是粉",
+      "加入味之素Amino-L40的9種必需胺基酸"
+    ],
+    "marketingAngle": "把植物蛋白從粉包改成全家拿得到的無糖蛋白奶。"
+  },
+  "marketInsight": {
+    "analysis": "佳格2026年4月15日的產品稿寫4月10日起上市、4月15日進全家，5月7日集團稿把同一檔兩件55元沿用到5月26日再講一次，沒有另給一個首賣日。375毫升這次採用的價格是8月9日巴哈寫的全家39元，一天一份39元，低於同集團分離乳清粉的禮盒價，也低於好市多箱購蛋白飲一瓶三、四十元的算法。差異是無糖植物基底加上Amino-L40，不是再做一罐牛乳蛋白。機會是超商即飲、給乳糖不耐與不想喝乳清的人。風險是市場最高植物性蛋白與吸收效率屬於比較和吸收宣稱，杏仁果是同一波的另一個口味，這次不另立。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "佳格稿：原味375毫升15公克蛋白質，可補一餐二分之一的蛋白質參考。稿自己註明一餐約20公克、這瓶15公克。",
+      "佳格稿：Amino-L40小分子設計提升蛋白質吸收效率。",
+      "佳格稿：無添加糖，用水解讓穀物本身有甜味。打造市場最高植物性蛋白是稿裡的比較句。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "市場最高、吸收效率、一餐二分之一蛋白質，都要有比較基準與營養標示，不能只留口號。這不是疾病功效，但仍是比較廣告。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "巴哈姆特",
+        "url": "https://home.gamer.com.tw/artwork.php?sn=6378493",
+        "rating": "待確認。沒有星等。",
+        "ratingCount": "1則創作。人氣數字頁面有，不當成評價則數。"
+      }
+    ],
+    "commonPraise": [
+      "巴哈2026-08-09把原味理解成加了燕麥的豆漿，並算出每100毫升約4公克蛋白質，高於他記憶中的牛乳。"
+    ],
+    "commonComplaints": [
+      "同一則寫蛋白質有一部分來自後加的胺基酸，碳水來自燕麥。這是作者的讀標示，不是品管抱怨。"
+    ],
+    "observedDate": "2026-12-18"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全家",
+      "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+    },
+    "discussionVolume": {
+      "summary": "這次讀到佳格兩則稿、壹蘋1則、巴哈1則。沒有統計全家或社群則數。",
+      "source": "https://www.sfworldwide.com/news-products-page436"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-18"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "375毫升全家2026-04-15至05-26兩件55元。",
+      "936毫升上市稿寫優惠價70元。常態價待確認。"
+    ],
+    "adCreatives": [
+      {
+        "description": "佳格稿封面是原味瓶裝，旁註15公克蛋白質與3重植物蛋白。",
+        "url": "https://www.sfworldwide.com/news-products-page436"
+      }
+    ],
+    "keyMessaging": "3重植物蛋白加9種必需胺基酸。無添加糖。375毫升15公克蛋白質。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "純植蛋白奶",
+        "brand": "桂格",
+        "keyIngredients": "原味375毫升蛋白質15公克。大豆、燕麥、豌豆與Amino-L40。各原料公克待確認。",
+        "formFactor": "drink",
+        "price": "全家觀察價 TWD 39／375毫升",
+        "pricePerServing": "TWD 39",
+        "url": "https://www.sfworldwide.com/news-products-page436",
+        "isThisProduct": true
+      },
+      {
+        "name": "桂格飲料系分離乳清蛋白",
+        "brand": "桂格",
+        "keyIngredients": "先前日報：每份蛋白質15公克、熱量不到120大卡、0乳糖。是粉末，不是植物奶。",
+        "formFactor": "powder",
+        "price": "2026-12-09 PChome 售價249元、劃線479元。這次沒有重載盒裝包數。",
+        "pricePerServing": "待確認。先前日報的每日成本這次不重算。",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+        "isThisProduct": false
+      },
+      {
+        "name": "福樂PRO雙效蛋白飲",
+        "brand": "福樂",
+        "keyIngredients": "Cplus頁：水、乳粉、牛奶蛋白、蔗糖、濃縮乳清蛋白、果汁與胺基酸。每瓶蛋白質21公克、250毫升。牛乳基底，不是植物奶。",
+        "formFactor": "drink",
+        "price": "佳格7月9日Costco檔期 TWD 799／24瓶。5月7日稿寫865元。",
+        "pricePerServing": "799/24=33.29元",
+        "url": "https://www.sfworldwide.com/news-products-page442",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "375毫升，另有936毫升",
+    "servings": "375毫升這次算1份",
+    "flavours": [
+      "原味（燕麥風味）",
+      "杏仁果風味"
+    ],
+    "variants": [
+      "375毫升",
+      "936毫升"
+    ],
+    "packagingNotes": "即飲植物奶。杏仁果是同時推出的口味，配方多了堅果，這份以原味為主，不另立一筆。",
+    "userExperience": "巴哈2026-08-09沒有寫好喝或難喝，只討論它像燕麥豆漿、蛋白質來自黃豆和後加胺基酸。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "超商植物蛋白飲可以把一天成本守在40元上下，但要印出三種蛋白各自的公克，不要只寫合計15公克。",
+      "Amino-L40若是賣點，標出9種胺基酸的毫克。現在清單只有名稱。",
+      "杏仁果不要當成第二個新品。若要做差異，用原味無糖對上牛乳蛋白飲的含糖量，而不是再加一個口味。",
+      "比較句「市場最高」不要上包。用每100毫升蛋白質和糖的數字即可。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260415/COVER.jpg",
+      "localPath": "",
+      "caption": "佳格2026-04-15產品稿封面，原味瓶裝。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://static-cdn.nextapple.tw/prod/2026-05/303737E74D4E1889E33BEF25C23030C4/5e170e54b41746c0d37b9b51cae2d1e5_1280.jpeg",
+      "localPath": "",
+      "caption": "壹蘋2026-05-19配圖。稿裡同時有分離乳清、福樂蛋白飲與純植蛋白奶，不全是單品特寫。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "桂格純植蛋白奶產品稿",
+      "url": "https://www.sfworldwide.com/news-products-page436",
+      "publisher": "佳格食品",
+      "channel": "brand_pr",
+      "accessed": "2026-12-18",
+      "whatItContributes": "4月10日上市、4月15日全家、15公克蛋白質、兩種口味、嚐鮮價、封面圖"
+    },
+    {
+      "title": "佳格三款機能蛋白集團稿",
+      "url": "https://www.sfworldwide.com/news-corporate-page433",
+      "publisher": "佳格食品",
+      "channel": "brand_pr",
+      "accessed": "2026-12-18",
+      "whatItContributes": "5月7日重述同一檔全家優惠至5月26日，沒有另一個首賣日"
+    },
+    {
+      "title": "壹蘋 三大機能蛋白新品",
+      "url": "https://news.nextapple.com/lifestyle/20260519/303737E74D4E1889E33BEF25C23030C4",
+      "publisher": "壹蘋新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "5月19日仍稱為新上市，確認不是更早的舊品回鍋"
+    },
+    {
+      "title": "巴哈 桂格純植蛋白奶",
+      "url": "https://home.gamer.com.tw/artwork.php?sn=6378493",
+      "publisher": "巴哈姆特",
+      "channel": "buyer_review",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-08-09全家39元，以及對成分的讀法。完整成分順序另見河馬眼睛轉錄。"
+    },
+    {
+      "title": "河馬眼睛 桂格純植蛋白奶原味936毫升",
+      "url": "https://app.littlehippobread.com.tw/green-list/b3749896-7c10-4b78-8cce-95ca65f47a2a",
+      "publisher": "河馬眼睛",
+      "channel": "buyer_review",
+      "accessed": "2026-12-18",
+      "whatItContributes": "包裝成分順序轉錄。規格是936毫升，成分拿來對原味，不拿它的售價。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-18",
+    "notes": "從佳格4月15日產品稿的4月10日上市，對到5月7日集團稿仍用同一檔到5月26日的全家優惠，沒有第二個首賣日。壹蘋5月19日仍稱新上市。39元來自8月9日巴哈，不是定價。成分全文品牌稿沒有，用河馬眼睛的包裝轉錄，並註明和Open Food Facts不完全相同。杏仁果是同時推出的口味，不另立。分離乳清已在前一日報，這次只收純植蛋白奶。"
+  }
+}

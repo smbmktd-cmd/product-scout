@@ -1,0 +1,259 @@
+{
+  "id": "kingcar-manfu-clam-essence",
+  "example": false,
+  "names": {
+    "productZh": "黃金蜆精",
+    "productEn": "無英文品名。民視與1111產經都用中文品名。",
+    "brand": "金車滿福",
+    "formFactor": "drink",
+    "variant": "80毫升×6入"
+  },
+  "vendor": {
+    "brandOwner": "金車股份有限公司（金車滿福。新聞由金車提供圖片）",
+    "manufacturer": "未知。純黃金蜆精的包裝這次沒讀到。同系列黃金蜆燉雞精的全聯頁製造商是金車股份有限公司，地址桃園市平鎮區中興路527號，不逕行套到這款。",
+    "taiwanImporterOrDistributor": "金車股份有限公司。國產。新聞寫全聯、大全聯、金車線上購已開賣。同系列燉雞精頁的國內負責廠商是聯運股份有限公司，純蜆精是否同一家待確認。"
+  },
+  "launch": {
+    "launchDate": "2026-12-17",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+      "https://www.1111.com.tw/news/jobns/168627"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月17日滿福線推出沒有雞的黃金蜆精，6入510元，趕在春節禮盒檔。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+        "signal": "民視2026-12-17 17:32寫已在全聯、大全聯、金車線上購開賣，6入建議售價510元，每包肝醣767毫克，12月21日萬家福與愛買開賣。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.1111.com.tw/news/jobns/168627",
+        "signal": "1111產經2026-12-17 17:56重述同一規格、510元與767毫克，圖片來源寫金車集團。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC",
+        "signal": "PChome有8包禮盒頁。搜尋摘要曾出現760元，這次沒有打開規格表，不採用那個價格。",
+        "observedDate": "2026-12-18"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全聯、大全聯、金車線上購",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+        "price": 510,
+        "currency": "TWD",
+        "packSize": "80毫升×6入。新聞的建議售價，不是某一個商品頁的成交價。"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "搜尋標題是80毫升×8包禮盒。價格沒有整頁重載。"
+      }
+    ]
+  },
+  "price": {
+    "price": 510,
+    "currency": "TWD",
+    "packSize": "80毫升×6入",
+    "servings": 6,
+    "pricePerServing": 85,
+    "priceNote": "民視與1111都寫6入建議售價510元。一包一份，510/6=85。新聞另寫上市期間有嚐鮮價，金額沒有寫，不另估。PChome 8包禮盒的標價這次沒有打開。萬家福與愛買寫12月21日才開賣。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。民視與1111都沒有逐項成分順序。兩則都寫花蓮湧泉活水養殖黃金蜆、加蒜頭熬煮、每包80毫升、肝醣767毫克、0脂肪、0膽固醇。不把同系列黃金蜆燉雞精的「雞精、蜆萃取液（水、生蜆）、水、蒜」套過來，那是另一個品名。",
+    "keyIngredients": [
+      {
+        "name": "肝醣",
+        "brandedIngredient": "",
+        "amountPerServing": "每包767毫克。來源是2026-12-17新聞，不是這次讀到的營養標示表。"
+      },
+      {
+        "name": "黃金蜆",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞寫濃縮萃取，沒有蜆肉或萃取物公克。"
+      },
+      {
+        "name": "蒜",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞寫加蒜頭熬煮去腥。"
+      }
+    ],
+    "suggestedUsage": "新聞寫早晨空腹或日常可喝，常溫包裝。加熱方式與每日幾包沒有寫。同系列燉雞精頁寫可常溫或隔水加熱，不套用。",
+    "allergensOrWarnings": "待確認。新聞沒有過敏原。同系列黃金蜆燉雞精全聯頁寫含螺貝類及其製品，純蜆精是否同樣標示這次沒讀到。"
+  },
+  "positioning": {
+    "targetAudience": "想買年節禮盒、又不要雞精的上班族與長輩。",
+    "mainSellingPoints": [
+      "滿福線裡沒有雞的黃金蜆精，每包80毫升",
+      "新聞寫每包肝醣767毫克、0脂肪、0膽固醇",
+      "6入建議售價510元"
+    ],
+    "marketingAngle": "用大份量蜆精接春節送禮，和已經在賣的蜆燉雞精分開。"
+  },
+  "marketInsight": {
+    "analysis": "民視與1111產經都在2026年12月17日寫已經在全聯、大全聯和金車線上購開賣，6入510元。一包85元，和同品牌黃金蜆燉雞精全聯10入特價799元、一包約80元接近，但新聞寫的肝醣是767毫克，燉雞精頁的肝醣是205毫克。看雜誌2026年8月19日只發表燉雞精與黃金蜆燉雞精，沒有這支純蜆精，所以不是把8月那支換名字。機會是年節禮盒要一支沒有雞的常溫精華。風險是完整成分順序還沒讀到，而且增強體力、滋補強身不能寫成療效。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "民視：每包肝醣767毫克，幫助忙碌上班族與長輩快速增強體力。",
+      "民視：0脂肪、0膽固醇、低熱量。低熱量的大卡數沒有寫。",
+      "民視：滋補強身。這是新聞裡的品牌說法。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "增強體力、滋補強身若寫成廣告主標，會接近療效。肝醣767毫克可以當含量，不能自行加成護肝。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBCU32-A900KOGTC",
+        "rating": "待確認",
+        "ratingCount": "待確認。頁面沒有整頁打開。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。兩則新聞沒有買家留言。"
+    ],
+    "commonComplaints": [
+      "待確認。"
+    ],
+    "observedDate": "2026-12-18"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯、金車線上購",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+    },
+    "discussionVolume": {
+      "summary": "2026-12-17有民視與1111產經兩則。社群則數沒有統計。",
+      "source": "https://www.1111.com.tw/news/jobns/168627"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-18"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "新聞寫上市期間有新品嚐鮮價，金額以各通路為準，這次沒有讀到數字。",
+      "萬家福、愛買寫2026-12-21開賣。"
+    ],
+    "adCreatives": [
+      {
+        "description": "新聞描述禮盒用藍天、山巒與金色大地，主打80毫升與767毫克肝醣。",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570"
+      }
+    ],
+    "keyMessaging": "80毫升大份量黃金蜆精。每包肝醣767毫克。6入510元。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "黃金蜆精",
+        "brand": "金車滿福",
+        "keyIngredients": "新聞：每包肝醣767毫克、0脂肪、0膽固醇。完整成分順序待確認。",
+        "formFactor": "drink",
+        "price": "建議售價 TWD 510／6入",
+        "pricePerServing": "TWD 85",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+        "isThisProduct": true
+      },
+      {
+        "name": "黃金蜆燉雞精",
+        "brand": "金車滿福",
+        "keyIngredients": "全聯頁：雞精、蜆萃取液（水、生蜆）、水、蒜。每包80毫升肝醣205毫克、蛋白質5.2公克、支鏈胺基酸395毫克。",
+        "formFactor": "drink",
+        "price": "全聯全電商特價 TWD 799／10入",
+        "pricePerServing": "799/10=79.9元",
+        "url": "https://pxbox.es.pxmart.com.tw/product/819087",
+        "isThisProduct": false
+      },
+      {
+        "name": "熬紅棗",
+        "brand": "老協珍",
+        "keyIngredients": "先前日報：好市多頁成分是水、紅棗、枸杞。60毫升，不是蜆精。",
+        "formFactor": "drink",
+        "price": "官網 TWD 1180／18入",
+        "pricePerServing": "1180/18=65.56元",
+        "url": "https://lxz.com.tw/product/ORD001",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "80毫升×6入",
+    "servings": "6包，新聞沒有寫一天幾包，先以一包一份計算",
+    "flavours": [],
+    "variants": [
+      "6入",
+      "PChome標題另有8包禮盒，規格沒有整頁核對"
+    ],
+    "packagingNotes": "常溫。新聞寫精裝禮盒。12月21日前萬家福與愛買還沒開賣。",
+    "userExperience": "待確認。新聞寫順口清甜、無腥味，那是品牌描述，還沒有買家原文。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若做無雞的蜆精，先把成分順序和肝醣的檢驗方式寫上。這款767毫克目前只出現在新聞，沒有營養標示頁。",
+      "6入85元一包，和蜆燉雞精特價約80元重疊。差異要放在沒有雞、肝醣數字，而不是再加大毫升。",
+      "年節禮盒可以做6入與18入。增強體力、滋補強身不要寫進包裝主標。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "金車滿福再推新品黃金蜆精",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0570",
+      "publisher": "民視新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-12-17開賣、6入510元、80毫升、肝醣767毫克、通路"
+    },
+    {
+      "title": "金車滿福推80ml新品黃金蜆精",
+      "url": "https://www.1111.com.tw/news/jobns/168627",
+      "publisher": "1111產經",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "同一天重述規格與價格，圖片來源寫金車集團"
+    },
+    {
+      "title": "看雜誌 金車滿福燉雞精首發",
+      "url": "https://www.watchinese.com/article/2026/28731",
+      "publisher": "看雜誌",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-08-19只有燉雞精與黃金蜆燉雞精，用來確認純蜆精不是8月那兩支"
+    },
+    {
+      "title": "全聯 滿福黃金蜆燉雞精",
+      "url": "https://pxbox.es.pxmart.com.tw/product/819087",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-18",
+      "whatItContributes": "競品成分、肝醣205毫克、特價799元、製造商金車。不是本品標示。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-18",
+    "notes": "從民視2026-12-17新品稿追到1111產經同一天的重述，價格與767毫克一致。8月19日看雜誌只有雞精兩支，所以這支不標成改版。完整成分表與產品圖網址沒有讀到。PChome 8包頁的價格摘要沒有整頁重載，不寫進標價。全聯這次搜到的是黃金蜆燉雞精，不是純蜆精。"
+  }
+}
