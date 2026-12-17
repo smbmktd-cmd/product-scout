@@ -1,0 +1,271 @@
+{
+  "id": "unitcare-fucoidan-drink-2",
+  "example": false,
+  "names": {
+    "productZh": "藻安康褐藻醣膠機能飲2代",
+    "productEn": "無英文品名。官網與新聞用中文品名。",
+    "brand": "優尼康 UnitCare",
+    "formFactor": "drink",
+    "variant": "25毫升×15包"
+  },
+  "vendor": {
+    "brandOwner": "優尼康 UnitCare。商品頁國內負責廠商是常理生化科研有限公司。",
+    "manufacturer": "未知。頁面寫研發監製新糖城科研企業股份有限公司，沒有寫製造廠。",
+    "taiwanImporterOrDistributor": "常理生化科研有限公司。地址花蓮縣花蓮市富裕二街9號1樓。食品業者登錄字號U-189173406-00000-6。國產。"
+  },
+  "launch": {
+    "launchDate": "2026-05-31",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ctee.com.tw/news/20260531700515-431205",
+      "https://money.udn.com/money/story/11799/9532914"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "待確認。Pinkoi一則藻安康機能飲標效期到2025-08-13，成分含紅棗、桂圓、麩醯胺酸，和現在官網五種成分不同。第一代開賣日沒有查到。"
+  },
+  "trend": {
+    "whyTrending": "2026年5月底新聞推出2代五種成分液劑，官網15包現在賣1680元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ctee.com.tw/news/20260531700515-431205",
+        "signal": "工商時報2026-05-31寫正式推出藻安康褐藻醣膠機能飲2代，五種成分，每日一包。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/11799/9532914",
+        "signal": "經濟日報2026-05-29寫宣布推出2代，成分同為褐藻醣膠、靈芝多醣體、甘露糖、水蘇糖、酵母硒。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.unitcare.com.tw/products/fucoismdrink",
+        "signal": "官網商品仍在庫，售價1680元、劃線3000元，25毫升×15包，成分與5月新聞的五種相同。標題沒有印2代。",
+        "observedDate": "2026-12-18"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "優尼康官網",
+        "url": "https://www.unitcare.com.tw/products/fucoismdrink",
+        "price": 1680,
+        "currency": "TWD",
+        "packSize": "25毫升×15包。同頁劃線3000元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1680,
+    "currency": "TWD",
+    "packSize": "25毫升×15包",
+    "servings": 15,
+    "pricePerServing": 112,
+    "priceNote": "官網顯示1680元，劃線3000元。一般保養每日1包、15包是15份，1680/15=112。加強保養頁面寫一天2包，病後寫一天3包，代表價仍按一般保養1包。沒有讀到momo或蝦皮成交價。"
+  },
+  "formula": {
+    "fullIngredientList": "官網商品成分：D-甘露糖、褐藻醣膠、水蘇糖、靈芝多醣體、酵母硒。主成份寫褐藻醣膠。規格25毫升／包、每盒15包。頁面另寫褐藻醣膠純度85%、分子量8000到20000Da、每日1包。各成分的毫克沒有寫。Pinkoi另一則效期到2025-08-13的舊標是水、紅棗萃取液、桂圓萃取液、赤藻糖醇、麩醯胺酸、褐藻萃取物、水蘇糖、香料、蒟蒻粉、檸檬酸、靈芝菌絲體萃取物、酵母硒，10包裝，不把它當成2代的成分表。",
+    "keyIngredients": [
+      {
+        "name": "褐藻醣膠",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。頁面寫純度85%、每日1包，沒有毫克。"
+      },
+      {
+        "name": "D-甘露糖",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "水蘇糖",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "靈芝多醣體",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "酵母硒",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "官網：建議空腹。一般保養每天1包。加強保養早上、晚上各1包。病後之補養早上、中午、晚上各1包。全素。保存2年，避免陽光直射。",
+    "allergensOrWarnings": "未見過敏原清單。頁面寫全素可食，並寫這些成分沒有和其他食品或藥品的配合禁忌。病後補養是頁面上的吃法，不是過敏原。"
+  },
+  "positioning": {
+    "targetAudience": "想每天喝一包、又要全素液劑的成人。新聞另舉了一位60歲音樂老師。",
+    "mainSellingPoints": [
+      "五種成分：褐藻醣膠、靈芝多醣體、甘露糖、水蘇糖、酵母硒",
+      "頁面寫褐藻醣膠純度85%，每日1包",
+      "25毫升液劑，全素"
+    ],
+    "marketingAngle": "把褐藻醣膠做成一天一包的全素小液劑，並標成2代。"
+  },
+  "marketInsight": {
+    "analysis": "工商時報2026年5月31日與經濟日報5月29日都寫2代推出，差兩天、沒有跨月。官網現在的五種成分和新聞一致，15包1680元、一天112元，劃線價3000元。這價落在每日機能飲的高段，不是便利商店幾十元的飲料。和Pinkoi那則2025年8月到期的舊標比，少了紅棗、桂圓、麩醯胺酸，多了頁面上的D-甘露糖寫法，所以標成改版，不是新口味。機會是全素液劑、一天一包。風險是吃法寫到病後補養，商品標題沒有印2代，而且五種成分都沒有毫克。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "工商時報：五種成分作為日常營養補給，褐藻醣膠是核心。",
+      "官網：純度85%高於業界、分子量8000到20000Da、去碘專利、通過SGS。這些是頁面說法，報告沒有打開。",
+      "官網吃法寫病後之補養可一天3包。"
+    ],
+    "certifications": [
+      "官網寫通過SGS，項目包含無重金屬、無生菌數、無大腸桿菌、無輻射。報告編號沒有寫。"
+    ],
+    "claimRiskNote": "病後補養、回自身防禦力不能當食品功效。去碘與純度85%若沒有附檢驗，也不要寫成比較廣告。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "優尼康官網",
+        "url": "https://www.unitcare.com.tw/products/fucoismdrink",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有讀到星等。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。新聞裡的60歲老師是品牌舉例，不是通路評價。"
+    ],
+    "commonComplaints": [
+      "待確認。"
+    ],
+    "observedDate": "2026-12-18"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認。官網寫尚有庫存，沒有已售數。",
+      "platform": "優尼康官網",
+      "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+    },
+    "discussionVolume": {
+      "summary": "5月底有工商時報與經濟日報兩則。社群則數沒有統計。",
+      "source": "https://www.ctee.com.tw/news/20260531700515-431205"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-18"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網1680元、劃線3000元。沒有讀到買一送一。",
+      "Pinkoi另有即期出清頁，效期到2025-08-13，那是舊標，不是這次的15包價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用純度85%、分子量與去碘六點當商品說明。",
+        "url": "https://www.unitcare.com.tw/products/fucoismdrink"
+      }
+    ],
+    "keyMessaging": "褐藻醣膠純度85%。每日1包。海陸成分一起補。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "藻安康褐藻醣膠機能飲2代",
+        "brand": "優尼康 UnitCare",
+        "keyIngredients": "D-甘露糖、褐藻醣膠、水蘇糖、靈芝多醣體、酵母硒。毫克待確認。頁面寫純度85%。",
+        "formFactor": "drink",
+        "price": "官網 TWD 1680／15包（劃線3000）",
+        "pricePerServing": "TWD 112",
+        "url": "https://www.unitcare.com.tw/products/fucoismdrink",
+        "isThisProduct": true
+      },
+      {
+        "name": "iMUSE乳酸菌檸檬水",
+        "brand": "KIRIN 麒麟",
+        "keyIngredients": "先前日報：每瓶LC-Plasma 1000億個，熱處理。500毫升飲料，不是褐藻醣膠。",
+        "formFactor": "drink",
+        "price": "建議售價 TWD 45／500毫升",
+        "pricePerServing": "TWD 45",
+        "url": "https://www.kirin.com.tw/products-detail.php?id=388",
+        "isThisProduct": false
+      },
+      {
+        "name": "純淨暢快益生菌",
+        "brand": "健康好時光",
+        "keyIngredients": "先前日報：8益菌、益生元與後生元。粉包，不是褐藻液。",
+        "formFactor": "powder",
+        "price": "上市稿原價 TWD 598／30包",
+        "pricePerServing": "若每日1包、598/30約19.93元。這次沒有重載成交價。",
+        "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "25毫升×15包",
+    "servings": "一般保養15日份",
+    "flavours": [],
+    "variants": [
+      "15包"
+    ],
+    "packagingNotes": "常溫液劑。官網可黑貓或7-11、全家取貨。全素。保存2年。",
+    "userExperience": "待確認。沒有讀到口味或順口的買家原文。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "五種成分都沒有毫克。若做跟進，至少標出褐藻醣膠與硒的每包含量，不然1680元無法和純度85%對價。",
+      "一天112元高於便利商店機能飲。可評估30包把一天成本拉到70元以下，或維持15包但拿掉病後補養的吃法。",
+      "2代要印在商品標題。現在官網標題仍是藻安康褐藻醣膠機能飲，和舊品容易看混。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjI0MDIzL3Byb2R1Y3RzLzM5MTg2MDM3LzE3ODgyMjk2MTFfMzIwMGNkM2ZkNTNhOWMwNjRkMzAucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=be477094eb04f5c0",
+      "localPath": "",
+      "caption": "官網商品縮圖。標題沒有印2代。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "優尼康發表藻安康機能飲2代",
+      "url": "https://www.ctee.com.tw/news/20260531700515-431205",
+      "publisher": "工商時報",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-05-31正式推出、五種成分、每日一包"
+    },
+    {
+      "title": "優尼康發表藻安康機能飲2代",
+      "url": "https://money.udn.com/money/story/11799/9532914",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-05-29宣布推出，成分與工商時報一致"
+    },
+    {
+      "title": "優尼康官網 藻安康褐藻醣膠機能飲",
+      "url": "https://www.unitcare.com.tw/products/fucoismdrink",
+      "publisher": "優尼康",
+      "channel": "brand_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "成分、1680元、15包、吃法、負責廠商、商品圖"
+    },
+    {
+      "title": "Pinkoi 藻安康褐藻醣膠機能飲即期",
+      "url": "https://www.pinkoi.com/product/nJdsC5iq",
+      "publisher": "Pinkoi",
+      "channel": "ecommerce",
+      "accessed": "2026-12-18",
+      "whatItContributes": "效期到2025-08-13的舊成分順序，用來對照2代，不當作現售配方"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-18",
+    "notes": "從工商時報5月31日與經濟日報5月29日的2代稿追到官網。官網標題沒有2代，但五種成分和新聞相同，價格1680元。Pinkoi舊標成分不同且效期到2025年8月，所以標成改版，原上市日寫待確認。毫克沒有，不估。"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "id": "suntory-sab-sesamin-e",
+  "example": false,
+  "names": {
+    "productZh": "元沛SAB芝麻明E",
+    "productEn": "SAB Sesamin E",
+    "brand": "三得利 SUNTORY",
+    "formFactor": "capsule",
+    "variant": "60顆（15日份）"
+  },
+  "vendor": {
+    "brandOwner": "三得利 Suntory。健康網路商店寫日本三得利製作，並通過SGS檢驗。",
+    "manufacturer": "三得利。原產地欄寫日本靜岡縣。工廠地址沒有寫。",
+    "taiwanImporterOrDistributor": "台灣三得利健康網路商店（wellness.suntory.com.tw 頁標題）。公司登記全名這次沒有另看到。客服 0800-321-555。"
+  },
+  "launch": {
+    "launchDate": "2025-12-09",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/products/126366",
+      "https://more-news.tw/477731/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2025年12月台灣限定配方上市，在芝麻明EX之外加蝦紅素與維生素B1，PChome仍有2則評價。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.cosme.net.tw/products/126366",
+        "signal": "@cosme商品頁寫上市日期2025.12.09，價格1190／2100元，買過1、使用心得頁寫沒有心得。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "google",
+        "url": "https://more-news.tw/477731/",
+        "signal": "墨新聞2025-12-12寫已在康是美、屈臣氏、三得利健康網路商店、momo、蝦皮、PChome、Yahoo開賣，60粒1190元、120粒2100元。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW",
+        "signal": "PChome 60顆頁的搜尋摘要寫約1131元、4分、2則評價。留言沒有逐則打開。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://sumomo.com.tw/sab/",
+        "signal": "編輯部落格2026-01-27比較芝麻明E與芝麻明EX，寫自己約4週的使用感受，並引官網每份芝麻素10毫克、紅藻萃取物120毫克、維生素B1 0.42毫克、維生素E 55毫克。",
+        "observedDate": "2026-12-18"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日本",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "三得利健康網路商店",
+        "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401",
+        "price": 1190,
+        "currency": "TWD",
+        "packSize": "60顆（15日份）。另有120顆30日份，新聞稿定價2100元。頁面這次沒有讀到120顆的單次購入價。"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW",
+        "price": 1131,
+        "currency": "TWD",
+        "packSize": "60顆。搜尋摘要價格，沒有整頁重載。"
+      },
+      {
+        "platform": "Yahoo購物中心",
+        "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0142265323169",
+        "price": 3035,
+        "currency": "TWD",
+        "packSize": "60顆×3入。頁面寫活動折後3035元、劃線3570元。不是單袋價。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1190,
+    "currency": "TWD",
+    "packSize": "60顆（15日份）",
+    "servings": 15,
+    "pricePerServing": 79.33,
+    "priceNote": "代表價用官網與墨新聞的60粒定價1190元。每日4顆、60顆是15份，1190/15=79.333，記79.33。120粒定價2100元則是一天70元，這次沒有把120粒單次購入價從官網格子讀完，不改代表價。PChome摘要約1131元。Yahoo是3入組。"
+  },
+  "formula": {
+    "fullIngredientList": "健康網路商店原料：明膠、米糠油、甘油(甘油、水)、維生素E((高阿爾發類)混合濃縮生育醇、菜籽油)、紅藻萃取物(紅藻萃取物、混合濃縮生育醇(抗氧化劑))、脂肪酸甘油酯、蜂蠟、芝麻素、硝酸硫胺明(維生素B1)。每一份量4顆。15日份包裝含15份，30日份包裝含30份。每份維生素B1 0.42毫克（每日參考值30%）、維生素E 55毫克α-TE（82IU）（423%）。其他成分每份芝麻素10毫克、紅藻萃取物(含蝦紅素)120毫克。軟膠囊直徑14.9毫米、厚度7.3毫米。原產地日本靜岡縣。",
+    "keyIngredients": [
+      {
+        "name": "芝麻素",
+        "brandedIngredient": "芝麻明",
+        "amountPerServing": "每4顆10毫克"
+      },
+      {
+        "name": "紅藻萃取物（含蝦紅素）",
+        "brandedIngredient": "",
+        "amountPerServing": "每4顆120毫克。蝦紅素單獨毫克沒有再拆出。"
+      },
+      {
+        "name": "維生素E",
+        "brandedIngredient": "",
+        "amountPerServing": "每4顆55毫克α-TE（82IU）"
+      },
+      {
+        "name": "維生素B1",
+        "brandedIngredient": "",
+        "amountPerServing": "每4顆0.42毫克"
+      }
+    ],
+    "suggestedUsage": "建議每日4顆，一日請勿超過4顆。可在任何時間配開水吃，官方寫不分時段。",
+    "allergensOrWarnings": "含芝麻。懷孕、哺乳與兒童避免。食用後不適請停止。治療中或服藥者先問醫師。非藥品。保存期限2年，收受日起至少距有效日期5.5個月以上。"
+  },
+  "positioning": {
+    "targetAudience": "40到50歲、覺得睡過仍有倦怠、想在白天維持精神的人。",
+    "mainSellingPoints": [
+      "台灣版本在芝麻素與維生素E之外加入紅藻萃取物與維生素B1",
+      "每日4顆，芝麻素10毫克、維生素E 55毫克α-TE",
+      "日本靜岡縣製造，康是美、屈臣氏與電商都有賣"
+    ],
+    "marketingAngle": "把既有的芝麻明睡眠線，加成白天還有電的SAB配方。"
+  },
+  "marketInsight": {
+    "analysis": "@cosme把上市日寫成2025年12月9日，墨新聞12月12日仍寫各大通路已開賣，沒有跨月。60粒1190元、一天約79元，高於官網芝麻明EX 90粒1600元的一天約53元，也高於克寧晚安芝麻素EX全聯458元、15包、一天約31元。差異是新SKU仍與芝麻明EX並列，多了紅藻萃取物120毫克和維生素B1，不是只換盒子。機會是進口睡眠櫃可以多一階白天續航。風險是4週減輕倦怠、揮別睡後憊感的句子，以及這天比這次偏好的近12個月早9天，仍在3年內。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網：蝦紅素搭配維生素E，芝麻明幫助入睡，維生素B1幫助能量代謝，訴求從根本充滿電力。",
+      "官網：實驗顯示4週減輕倦怠感。這是品牌頁的句子，不是這次讀到的報告全文。",
+      "@cosme與新聞：台灣限定版用SAB，分別指芝麻素、蝦紅素與維生素B1。"
+    ],
+    "certifications": [
+      "官網寫在台灣通過SGS檢驗。報告編號沒有寫。"
+    ],
+    "claimRiskNote": "減輕倦怠、揮別睡後憊感、幫助入睡，若沒有對應的台灣健康食品許可，不能當成功效廣告。4週句子風險更高。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/126366/reviews",
+        "rating": "待確認。頁面有人氣、升火、買過，沒有星等。",
+        "ratingCount": "買過1。心得頁寫沒有心得。"
+      },
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW",
+        "rating": "搜尋摘要4分",
+        "ratingCount": "搜尋摘要2則。留言沒有逐則讀。"
+      }
+    ],
+    "commonPraise": [
+      "官網四則短文寫晚上仍有精神、起床較不昏。這些是品牌頁文案，不是通路留言。",
+      "蘇摸摸2026-01-27寫自己約4週後覺得白天較能撐完工作。這是編輯個人感受。"
+    ],
+    "commonComplaints": [
+      "這次沒有讀到抱怨膠囊偏大、價格或沒感覺的留言。@cosme心得是0則。"
+    ],
+    "observedDate": "2026-12-18"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900JJ4KW"
+    },
+    "discussionVolume": {
+      "summary": "@cosme買過1、心得0。PChome摘要2則。總討論量沒有統計。",
+      "source": "https://www.cosme.net.tw/products/126366/reviews"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-18"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "蘇摸摸（編輯部落格，頁面沒有寫業配）",
+        "platform": "部落格",
+        "url": "https://sumomo.com.tw/sab/"
+      }
+    ],
+    "promotions": [
+      "@cosme新聞寫定期購最低單瓶1512元起。這次沒有重核官網定期購價。",
+      "Yahoo 60顆×3入活動折後3035元、劃線3570元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用重整、休養、補能三段，對照蝦紅素、芝麻明與維生素B1。",
+        "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401"
+      }
+    ],
+    "keyMessaging": "從根本充滿電力，延續全天活力。一天4顆。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "元沛SAB芝麻明E",
+        "brand": "三得利 SUNTORY",
+        "keyIngredients": "每4顆芝麻素10毫克、紅藻萃取物（含蝦紅素）120毫克、維生素E 55毫克α-TE、維生素B1 0.42毫克。",
+        "formFactor": "capsule",
+        "price": "TWD 1190／60顆",
+        "pricePerServing": "TWD 79.33",
+        "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401",
+        "isThisProduct": true
+      },
+      {
+        "name": "芝麻明EX",
+        "brand": "三得利 SUNTORY",
+        "keyIngredients": "官網：每3顆芝麻素類8到12毫克、維生素E 55毫克α-TE。原料是米糠油、明膠、維生素E、甘油、芝麻素。沒有蝦紅素與B1。",
+        "formFactor": "capsule",
+        "price": "官網 TWD 1600／90顆（30日份）。15日份45顆990元。",
+        "pricePerServing": "1600/30=53.33元",
+        "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=24",
+        "isThisProduct": false
+      },
+      {
+        "name": "克寧晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "先前日報：全聯頁每份芝麻素13.6毫克、色胺酸350毫克。這是沖泡粉，不是膠囊。",
+        "formFactor": "powder",
+        "price": "2026-12-09全聯全電商 TWD 458／15包。這次沒有重載。",
+        "pricePerServing": "458/15=30.53元",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "60顆或120顆",
+    "servings": "60顆為15日份，每日4顆",
+    "flavours": [],
+    "variants": [
+      "60顆15日份",
+      "120顆30日份"
+    ],
+    "packagingNotes": "軟膠囊，直徑14.9毫米、厚度7.3毫米。墨新聞寫有康是美、屈臣氏與電商。隨身包這次沒有讀到官方規格。",
+    "userExperience": "膠囊大小只有官方尺寸。@cosme沒有心得。蘇摸摸寫分早晚吃或一次4顆都可以，那是個人吃法，不是官方規定。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若做台灣版白天續航膠囊，把蝦紅素單獨毫克從紅藻萃取物120毫克裡拆出來，避免只看到萃取物重量。",
+      "一天4顆、約79元高於芝麻明EX的一天53元。可評估改成一天2顆、把B1與蝦紅素濃度提高，讓每日成本靠近50到60元。",
+      "睡眠與倦怠句子要先改成營養補充語氣。三得利用4週倦怠當主標，跟進時不要直接複製。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "@cosme 元沛SAB芝麻明E膠囊",
+      "url": "https://www.cosme.net.tw/products/126366",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-18",
+      "whatItContributes": "上市日期2025.12.09、1190／2100元、買過1"
+    },
+    {
+      "title": "墨新聞 SUNTORY三得利新品「元沛SAB芝麻明E」",
+      "url": "https://more-news.tw/477731/",
+      "publisher": "墨新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2025-12-12已上市、定價、康是美屈臣氏與電商通路"
+    },
+    {
+      "title": "三得利健康網路商店 元沛SAB芝麻明E",
+      "url": "https://wellness.suntory.com.tw/suntory/product/goods_detail?goods_id=2401",
+      "publisher": "三得利健康網路商店",
+      "channel": "brand_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "完整原料、每份含量、食用方式、警語、1190元、日本靜岡縣"
+    },
+    {
+      "title": "元沛SAB評價：芝麻明E跟芝麻明EX差在哪",
+      "url": "https://sumomo.com.tw/sab/",
+      "publisher": "蘇摸摸",
+      "channel": "influencer",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-01-27編輯比較與個人4週感受。含量以官網為準。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-18",
+    "notes": "從2025年12月的新品稿追到@cosme上市日、墨新聞通路清單，再到健康網路商店抄原料與含量。芝麻明EX官網仍在賣、配方沒有蝦紅素與B1，所以這支不標成改版。上市日2025-12-09比2026-12-18往回12個月早9天，仍在3年內。這次沒有抓到可直接引用的產品圖網址，圖片留空。PChome的1131元與4分2則來自搜尋摘要。"
+  }
+}

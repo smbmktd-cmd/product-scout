@@ -1,0 +1,312 @@
+{
+  "id": "ga-ultra-lutein-drink",
+  "example": false,
+  "names": {
+    "productZh": "ULTRA金盞花葉黃素飲",
+    "productEn": "ULTRA Marigold Lutein Drink",
+    "brand": "GA黃金甲",
+    "formFactor": "drink",
+    "variant": "25毫升×15包"
+  },
+  "vendor": {
+    "brandOwner": "瑞氏生技股份有限公司（LINE禮物商家資訊。品牌名GA黃金甲）",
+    "manufacturer": "未知。LINE與Pinkoi寫原產地台灣、廠商瑞氏生技，沒有另寫代工廠名稱。",
+    "taiwanImporterOrDistributor": "瑞氏生技股份有限公司。地址桃園市中壢區領航南路三段311號7樓。客服0800-699-818。國產，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-04-29",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://money.udn.com/money/story/11800/9469860",
+      "https://www.galife.com.tw/pages/media-article-vision-eye-center"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年4月29日遠見眼科聯名開賣，7月鏡新聞仍在寫三個院區，官網這次顯示售完。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/11800/9469860",
+        "signal": "經濟日報2026-04-29寫4月29日正式發售，葉黃素30毫克，遠見眼科101、竹北、新竹可買。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.mnews.tw/story/20260714mkt00004",
+        "signal": "鏡新聞2026-07-14生活特輯仍寫三院區可買，並寫游離型葉黃素30毫克、粒徑縮小10倍、釋放率15倍。",
+        "observedDate": "2026-12-18"
+      },
+      {
+        "platform": "other",
+        "url": "https://buy.line.me/product/233/10003715_322511658",
+        "signal": "LINE禮物標1280元、容量25毫升×15包、每日1包，並有完整成分順序。",
+        "observedDate": "2026-12-18"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "GA黃金甲官網",
+        "url": "https://www.galife.com.tw/products/ga14",
+        "price": 1280,
+        "currency": "TWD",
+        "packSize": "15包。頁面這次顯示售完。另有6盒組7680元。"
+      },
+      {
+        "platform": "LINE禮物",
+        "url": "https://buy.line.me/product/233/10003715_322511658",
+        "price": 1280,
+        "currency": "TWD",
+        "packSize": "25毫升×15包。頁面寫降100元後1280元。"
+      },
+      {
+        "platform": "遠見眼科院區",
+        "url": "https://money.udn.com/money/story/11800/9469860",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "經濟日報寫101、竹北、新竹可買。院區售價沒有寫。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1280,
+    "currency": "TWD",
+    "packSize": "25毫升×15包",
+    "servings": 15,
+    "pricePerServing": 85.33,
+    "priceNote": "官網與LINE都是1280元一盒。每日1包、15包是15份，1280/15=85.333，記85.33。6盒組7680元，平均仍是1280元。LINE寫降100元，降前價這次沒有另記。官網顯示售完。"
+  },
+  "formula": {
+    "fullIngredientList": "LINE禮物成分：Nu-Fusion Bright (複合植物萃取) (水、赤藻糖醇、複合金盞花紅藻萃取 (紅藻萃取 (紅藻萃取 (含蝦紅素))、維生素E、中鏈三酸甘油酯、糊精、辛烯基丁二酸鈉澱粉、阿拉伯膠、二氧化矽、脂肪酸聚合甘油酯、羧甲基纖維素鈉、L-抗壞血酸棕櫚酸酯))、木鱉(鱉)果萃取 (木鱉(鱉)果萃取 (糊精、麥芽糊精)、金盞花萃取 (麥芽糊精、金盞花萃取 (含玉米黃素)))、金盞花萃取 (糊精、金盞花萃取 (含葉黃素))、大豆 (非基因改造) 卵磷脂、玉米糖膠、流行鏈球菌發酵物 (含透明質酸鈉)、維生素A乙酸酯 (乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E (抗氧化劑)))、水、蔗糖、Wel-ROS6 黑晶洛神萃取、紅葡萄濃縮汁、牛磺酸、香料、金盞花萃取 (糊精、金盞花萃取 (含葉黃素))、玉米糖膠、檸檬酸、香料 (香料、醋酸、生育醇 (維生素E) (抗氧化劑))、DL-蘋果酸、巴西莓萃取 (巴西莓萃取、麥芽糊精)、微藻精華 (乾燥葡萄糖漿、微藻精華 (含DHA)、辛烯基丁二酸鈉澱粉、D-甘露醇、葵花油、抗壞血酸鈉、脂肪酸甘油酯、多磷酸鈉、磷酸鈣、香料、混合濃縮生育醇 (抗氧化劑)、卵磷脂、L-抗壞血酸棕櫚酸酯 (抗氧化劑))、硫酸軟骨素、紅藻萃取 (紅藻萃取 (含蝦紅素)、維生素E、中鏈三酸甘油酯、糊精、辛烯基丁二酸鈉澱粉、阿拉伯膠、二氧化矽、脂肪酸聚合甘油酯、羧甲基纖維素鈉、L-抗壞血酸棕櫚酸酯))、黑豆皮萃取 (黑豆皮萃取、糊精)、蔗糖素 (甜味劑)、維生素B6、維生素B1。經濟日報與官網特色寫每包葉黃素30毫克。玉米黃素、蝦紅素、DHA、透明質酸鈉的毫克沒有寫在這段成分順序裡。",
+    "keyIngredients": [
+      {
+        "name": "葉黃素",
+        "brandedIngredient": "Nu-Fusion Bright",
+        "amountPerServing": "每包30毫克。經濟日報、官網特色與鏡新聞都這樣寫。成分順序裡的金盞花萃取沒有再標毫克。"
+      },
+      {
+        "name": "玉米黃素",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有木鱉果與金盞花萃取（含玉米黃素），沒有毫克。"
+      },
+      {
+        "name": "黑晶洛神萃取",
+        "brandedIngredient": "Wel-ROS6",
+        "amountPerServing": "待確認。新聞寫花青素為一般洛神的7.7倍，沒有每包毫克。"
+      },
+      {
+        "name": "微藻精華（含DHA）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "透明質酸鈉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分寫流行鏈球菌發酵物（含透明質酸鈉）。"
+      }
+    ],
+    "suggestedUsage": "LINE：每日1次，每次1包，餐後食用佳。容量25毫升。保存期限24個月。",
+    "allergensOrWarnings": "成分含大豆（非基因改造）卵磷脂、蔗糖、蔗糖素、香料。Pinkoi食品資訊寫過敏原「無」，和成分出現大豆不一致。孕哺與疾病警語這次沒有讀到。"
+  },
+  "positioning": {
+    "targetAudience": "長時間看螢幕、不想吞膠囊、或在眼科院區被推薦保養的人。",
+    "mainSellingPoints": [
+      "遠見眼科總院長張聰麒參與，三個院區可買",
+      "每包葉黃素30毫克，25毫升液劑",
+      "成分順序含Wel-ROS6黑晶洛神、蝦紅素、微藻DHA與透明質酸鈉"
+    ],
+    "marketingAngle": "把葉黃素從膠囊換成醫師聯名的一小包飲。"
+  },
+  "marketInsight": {
+    "analysis": "經濟日報2026年4月29日寫當天正式發售，品牌9月11日的媒體頁重述同一個日期，7月14日鏡新聞仍寫三院區買得到。15包1280元、一天約85元，高於每日衡好葉黃素一天66元，也高於elaceite黑醋栗葉黃素一天66元。差異是25毫升飲、標30毫克，並把眼科院長放進聯名，不是再做一瓶膠囊。機會是不想吞膠囊的3C族，院區可以當陳列。風險是防護罩、吸收率提升150%、釋放15倍都超過一般食品能講的範圍，而且官網這次顯示售完。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "經濟日報：專利Nu-Fusion Bright把粒徑縮小逾10倍，吸收率提升150%、釋放率提高15倍。這是報導裡的品牌說法。",
+      "官網：每包30毫克葉黃素，給調整期、重度3C、戶外與不喜歡吞膠囊的人。",
+      "鏡新聞：游離型葉黃素足量30毫克，Wel-ROS6花青素為一般洛神的7.7倍。"
+    ],
+    "certifications": [
+      "鏡新聞寫品牌品項有Monde Selection金獎、iTQi，並寫核心成分得2026年東京國際發明展SCIS特別獎。證書這次沒有打開，不確定是不是這包飲品本身。"
+    ],
+    "claimRiskNote": "防護罩、吸收率150%、釋放15倍、花青素7.7倍，都不能直接當食品功效。眼科聯名容易被讀成醫療建議。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "GA黃金甲官網",
+        "url": "https://www.galife.com.tw/products/ga14",
+        "rating": "待確認。評價模板沒有載入分數。",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "LINE禮物",
+        "url": "https://buy.line.me/product/233/10003715_322511658",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有讀到星等。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。新聞與商品頁沒有買家留言。"
+    ],
+    "commonComplaints": [
+      "待確認。官網顯示售完，沒有讀到缺貨抱怨的原文。"
+    ],
+    "observedDate": "2026-12-18"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認。官網顯示售完，沒有已售數字。",
+      "platform": "GA黃金甲官網",
+      "url": "https://www.galife.com.tw/products/ga14"
+    },
+    "discussionVolume": {
+      "summary": "這次讀到經濟日報、品牌媒體頁與鏡新聞各1則。沒有統計社群則數。",
+      "source": "https://www.mnews.tw/story/20260714mkt00004"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-18"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "張聰麒（遠見眼科總院長，新聞寫參與研發與把關）",
+        "platform": "新聞",
+        "url": "https://money.udn.com/money/story/11800/9469860"
+      }
+    ],
+    "promotions": [
+      "官網寫到2026-12-20，指定商品線上台北馬博覽會任選3盒88折。",
+      "6盒組標價7680元，沒有另打折。"
+    ],
+    "adCreatives": [
+      {
+        "description": "鏡新聞生活特輯用院長把關與三院區可買當主視覺。",
+        "url": "https://www.mnews.tw/story/20260714mkt00004"
+      }
+    ],
+    "keyMessaging": "醫師的醫師親研。每包30毫克葉黃素。一天一包。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "ULTRA金盞花葉黃素飲",
+        "brand": "GA黃金甲",
+        "keyIngredients": "每包葉黃素30毫克。成分另有玉米黃素、Wel-ROS6、蝦紅素、微藻DHA、透明質酸鈉，毫克待確認。",
+        "formFactor": "drink",
+        "price": "TWD 1280／15包",
+        "pricePerServing": "TWD 85.33",
+        "url": "https://www.galife.com.tw/products/ga14",
+        "isThisProduct": true
+      },
+      {
+        "name": "每日衡好葉黃素",
+        "brand": "Happy Habit 每日衡好",
+        "keyIngredients": "先前日報：每2顆游離型葉黃素10毫克、玉米黃素2毫克。膠囊，不是飲。",
+        "formFactor": "capsule",
+        "price": "官網 TWD 990／30顆",
+        "pricePerServing": "990/15=66元（每日2顆）",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+        "isThisProduct": false
+      },
+      {
+        "name": "黑醋栗葉黃素晶潤膠囊",
+        "brand": "elaceite",
+        "keyIngredients": "先前日報：60顆1980元、每日2顆。葉黃素毫克這次沒有重載。",
+        "formFactor": "capsule",
+        "price": "官網 TWD 1980／60顆",
+        "pricePerServing": "1980/30=66元（每日2顆）",
+        "url": "https://elaceitelab.com/products/blacklutein",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "25毫升×15包",
+    "servings": "15包，每日1包",
+    "flavours": [],
+    "variants": [
+      "15包",
+      "6盒組"
+    ],
+    "packagingNotes": "常溫液劑小包。官網可黑貓宅配或自取。LINE寫保存24個月，放乾燥陰涼處。",
+    "userExperience": "待確認。沒有讀到好喝或太甜的買家原文。商品頁沒有寫口味名稱。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "30毫克液劑一天85元，高於膠囊一天66元。若做跟進，可把玉米黃素、DHA、蝦紅素的毫克補上，用成分表而不是吸收倍數當差異。",
+      "院區陳列是這款的通路，不是電商評價。自有品牌若沒有診所，不要先複製醫師聯名。",
+      "吸收率150%與防護罩不能沿用。文案停在每日1包、標示葉黃素毫克即可。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.shoplineapp.com/media/image_clips/6b226d8b042d87262b12f3b9/original.jpg?1797418379=&owner_id=649c19e82bde2800672d8e11",
+      "localPath": "",
+      "caption": "官網商品圖",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://shopping.line-scdn.net/0hUjOZCXRiCkVyIxYkjiZ1Eix-FjQaVVNSDRsQZwVmSicEEkxAEiZFdgsqVAoDc0l4OxxGWAhfXCUAY05oESVNSCVIVBQ6ZA5BOx8OSDErESYUbBR4BTUZczIiEg",
+      "localPath": "",
+      "caption": "LINE禮物商品圖。成分是頁面上的文字，不是這張圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://statics.mnews.tw/images/1305a4a6-30be-4311-ab2e-197e0f6fd7fb-w1600.jpg",
+      "localPath": "",
+      "caption": "鏡新聞2026-07-14配圖，圖片來源標GA黃金甲。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "黃金甲與遠見眼科聯手推出葉黃素飲",
+      "url": "https://money.udn.com/money/story/11800/9469860",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-04-29正式發售、30毫克、三院區、吸收說法"
+    },
+    {
+      "title": "GA黃金甲媒體頁重述4月29日發售",
+      "url": "https://www.galife.com.tw/pages/media-article-vision-eye-center",
+      "publisher": "GA黃金甲",
+      "channel": "brand_site",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-09-11頁面仍寫4月29日正式發售，和經濟日報同一天"
+    },
+    {
+      "title": "LINE禮物 ULTRA金盞花葉黃素飲",
+      "url": "https://buy.line.me/product/233/10003715_322511658",
+      "publisher": "LINE禮物／瑞氏生技",
+      "channel": "ecommerce",
+      "accessed": "2026-12-18",
+      "whatItContributes": "完整成分順序、25毫升×15包、1280元、每日1包、公司地址"
+    },
+    {
+      "title": "鏡新聞 張聰麒院長親自把關",
+      "url": "https://www.mnews.tw/story/20260714mkt00004",
+      "publisher": "鏡新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-18",
+      "whatItContributes": "2026-07-14仍在售的交叉觀察、30毫克游離型葉黃素、產品圖"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-18",
+    "notes": "從經濟日報4月29日發售稿追到品牌9月11日媒體頁，日期相同。成分順序用LINE禮物，不是新聞摘要。官網商品頁有1280元但這次顯示售完，沒有再寫一次4月29日。鏡新聞沒有重述上市日，只確認7月仍在院區賣。Pinkoi寫過敏原無，和大豆卵磷脂衝突，已註明。"
+  }
+}
