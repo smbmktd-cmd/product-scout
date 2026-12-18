@@ -1,0 +1,287 @@
+{
+  "id": "kuaikuai-birdnest-collagen",
+  "example": false,
+  "names": {
+    "productZh": "水光燕窩酸膠原蛋白",
+    "productEn": "無英文品名。官網卡片與部落格用中文品名，沒有另列完整英文品名。",
+    "brand": "乖乖生技",
+    "formFactor": "powder",
+    "variant": "28包"
+  },
+  "vendor": {
+    "brandOwner": "乖乖生技股份有限公司。官網頁尾著作權寫 Kuaikuai Biotech Co., Ltd.。",
+    "manufacturer": "未知。這次打開的頁面沒有製造廠名稱。",
+    "taiwanImporterOrDistributor": "乖乖生技股份有限公司。原料寫來自日、台、韓，成品頁沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-11-30",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.kuaikuaibio.com.tw/blog/posts/collagen-tripeptide-sialic-acid-absorption-guide",
+      "https://www.popdaily.com.tw/beauty/1689755"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "原版乖乖水光膠原蛋白粉至遲在2025-10-30已出現在良醫健康網，首日這次沒有查到。"
+  },
+  "trend": {
+    "whyTrending": "2026年11月30日官網把熱銷水光膠原加進雙燕窩，單盒1580元、28包。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.kuaikuaibio.com.tw/blog/posts/collagen-tripeptide-sialic-acid-absorption-guide",
+        "signal": "官網部落格2026-11-30：保留原版三胜肽，加入日本燕窩萃取與台灣水解燕窩胜肽。12月2入組每件1438元。",
+        "observedDate": "2026-12-19"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://www.popdaily.com.tw/beauty/1689755",
+        "signal": "PopDaily 2026-12-02仍稱新品，寫Oryza、BNP與ButiCTP，並引醫師說腥味少。",
+        "observedDate": "2026-12-19"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "乖乖生技官網",
+        "url": "https://www.kuaikuaibio.com.tw/",
+        "price": 1580,
+        "currency": "TWD",
+        "packSize": "28包。首頁卡片標1580元。"
+      },
+      {
+        "platform": "乖乖生技精選分類",
+        "url": "https://www.kuaikuaibio.com.tw/categories/featured-products",
+        "price": 1580,
+        "currency": "TWD",
+        "packSize": "28包。同一價格。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1580,
+    "currency": "TWD",
+    "packSize": "28包",
+    "servings": 28,
+    "pricePerServing": 56.43,
+    "priceNote": "代表價用官網卡片1580元。部落格寫每天一包，1580/28=56.4286，記56.43。12月年終2入組每件1438元、4入組每件1311元、8入組每件1232元，是組合價。原版水光膠原蛋白粉仍標1380元、28包，不是這款。"
+  },
+  "formula": {
+    "fullIngredientList": "完整原料順序與各項毫克待確認。這次沒有找到獨立商品頁的成分表，首頁與精選分類只標28包、1580元。官網部落格2026-11-30寫：保留原版專利膠原三胜肽，加入日本Oryza金絲燕窩萃取與台灣酵素水解燕窩胜肽，並寫日本山竹果萃取Mangosqueen、米胚芽神經醯胺myoceram、美國專利複方維生素C。PopDaily 12月2日寫韓國ButiCTP、日本Oryza與台灣BNP，並寫零精緻糖、可乾吃。原版水光膠原頁寫每包1500毫克三胜肽，部落格沒有重寫這個毫克，不能套到燕窩酸款。",
+    "keyIngredients": [
+      {
+        "name": "魚膠原三胜肽",
+        "brandedIngredient": "ButiCTP",
+        "amountPerServing": "待確認。部落格寫平均分子量約500 Da，沒有寫這款每包毫克。原版頁的1500毫克不套用。"
+      },
+      {
+        "name": "燕窩萃取",
+        "brandedIngredient": "Oryza",
+        "amountPerServing": "待確認。沒有寫每包燕窩酸毫克。品牌另一篇2026-08-15原料文寫Oryza原料標準化唾液酸1.5%以上，那是原料規格，不是這包的含量。"
+      },
+      {
+        "name": "水解燕窩胜肽",
+        "brandedIngredient": "BNP",
+        "amountPerServing": "待確認。PopDaily有寫台灣專利原料，沒有毫克。"
+      },
+      {
+        "name": "山竹果萃取",
+        "brandedIngredient": "Mangosqueen",
+        "amountPerServing": "待確認。"
+      },
+      {
+        "name": "米胚芽神經醯胺",
+        "brandedIngredient": "myoceram",
+        "amountPerServing": "待確認。部落格寫原料葡萄糖神經醯胺定量6%以上，不是每包毫克。"
+      }
+    ],
+    "suggestedUsage": "部落格寫每天一包，倒入口中，或形容不用配水。原版頁寫空腹餐前或睡前1到2小時，燕窩酸款沒有另寫一句吃法，不把原版吃法當成這款的標示。",
+    "allergensOrWarnings": "待確認。原版頁寫膠原來自魚、不適合魚類過敏與腎臟疾病，燕窩酸款的過敏原框這次沒有讀到。PopDaily寫零精緻糖，不是完整警語。"
+  },
+  "positioning": {
+    "targetAudience": "已經在吃乖乖水光膠原、想再加燕窩酸的人。",
+    "mainSellingPoints": [
+      "在原版三胜肽之外加入日本與台灣燕窩原料",
+      "28包1580元，部落格寫每天一包",
+      "寫成可乾吃、零精緻糖"
+    ],
+    "marketingAngle": "熱銷膠原粉再加雙燕窩，做成不用配水的進階包。"
+  },
+  "marketInsight": {
+    "analysis": "官網部落格2026年11月30日把燕窩酸款寫成原版水光膠原的升級，PopDaily 12月2日仍稱新品，沒有另一個首賣日。單盒1580元、28包，部落格寫每日一包，每包56.43元。原版1380元的水光膠原粉還在賣，這款多了日本Oryza與台灣水解燕窩，所以標成改版。機會是雙燕窩和免配水，價格只比原版多200元。風險是燕窩酸與膠原的毫克、完整原料順序都沒有寫在商品頁，養顏與EGF的句子不能當成已經證實。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網部落格：膠原三胜肽、燕窩酸與燕窩胜肽放在同一包，並寫鎖水、澎潤。",
+      "部落格轉述Oryza原料：唾液酸、EGF活性高出其他市售燕窩萃取達5倍。這是原料比較，不是這包的人體結果。",
+      "PopDaily引陳昱蓁：腥味少，口感偏葡萄柚的微甘。部落格則寫檸檬清新酸甜。兩句都留著，不合併。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "養顏、鎖水、EGF、臨床人體實證若沒有台灣健康食品許可，不能寫成美容療效。日本機能性表示食品的山竹果認證不能直接套到台灣包裝。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PopDaily",
+        "url": "https://www.popdaily.com.tw/beauty/1689755",
+        "rating": "待確認",
+        "ratingCount": "編輯文，沒有星等。"
+      },
+      {
+        "platform": "乖乖生技官網",
+        "url": "https://www.kuaikuaibio.com.tw/",
+        "rating": "待確認",
+        "ratingCount": "首頁沒有這款的評價則數。"
+      }
+    ],
+    "commonPraise": [
+      "PopDaily引醫師說腥味少。部落格寫無腥、可乾吃。"
+    ],
+    "commonComplaints": ["待確認。沒有讀到買家負評。"],
+    "observedDate": "2026-12-19"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "乖乖生技官網",
+      "url": "https://www.kuaikuaibio.com.tw/"
+    },
+    "discussionVolume": {
+      "summary": "部落格把原版水光膠原寫成熱銷TOP 2。燕窩酸款本身的銷量與貼文數沒有統計。",
+      "source": "https://www.kuaikuaibio.com.tw/blog/posts/collagen-tripeptide-sialic-acid-absorption-guide"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-19"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "陳昱蓁",
+        "platform": "influencer",
+        "url": "https://www.popdaily.com.tw/beauty/1689755"
+      }
+    ],
+    "promotions": [
+      "12月2入組每件1438元、4入組每件1311元、8入組每件1232元。",
+      "單盒卡片價1580元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "PopDaily把雙燕窩與免配水寫成上班與熬夜的內服保養。",
+        "url": "https://www.popdaily.com.tw/beauty/1689755"
+      }
+    ],
+    "keyMessaging": "專利膠原三胜肽加上日本與台灣燕窩，一包進階。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "水光燕窩酸膠原蛋白",
+        "brand": "乖乖生技",
+        "keyIngredients": "ButiCTP、Oryza燕窩萃取、BNP燕窩胜肽、Mangosqueen、myoceram。每包毫克待確認。",
+        "formFactor": "powder",
+        "price": "TWD 1580／28包",
+        "pricePerServing": "TWD 56.43",
+        "url": "https://www.kuaikuaibio.com.tw/",
+        "isThisProduct": true
+      },
+      {
+        "name": "每日煥采C膠原粉",
+        "brand": "葡萄王",
+        "keyIngredients": "先前日報：Geltech膠原標5200毫克、OPITAC穀胱甘肽標50毫克，單包或每日合計待確認。",
+        "formFactor": "powder",
+        "price": "TWD 1380／30包",
+        "pricePerServing": "先前日報每日2包為 TWD 92",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "isThisProduct": false
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "先前日報：每包極美雙胜膠原6000毫克。",
+        "formFactor": "drink",
+        "price": "TWD 850／10包",
+        "pricePerServing": "TWD 85",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "28包",
+    "servings": "28。部落格寫每日1包。",
+    "flavours": ["部落格寫檸檬。PopDaily引述偏葡萄柚。"],
+    "variants": ["單盒28包", "2入、4入、8入組"],
+    "packagingNotes": "獨立包，寫成可乾吃。原版水光膠原蛋白粉28包仍以1380元另售。每包公克數這次沒有讀到。",
+    "userExperience": "官網部落格寫檸檬清新酸甜、無腥、倒入口中。PopDaily引陳昱蓁說偏葡萄柚微甘、腥味少。沒有電商星等。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "1580元只比原版1380元多200元，但燕窩酸毫克沒有寫。若要做差異，每包唾液酸與三胜肽要並列，不要只寫雙專利。",
+      "檸檬與葡萄柚是兩種描述。口味以包裝為準，不要讓部落格和業配各寫一種。",
+      "原版1500毫克不能自動繼承。改版款要重印每包含量，否則買方會拿原版頁來比。",
+      "EGF高出5倍、日本機能性表示食品是原料故事。台灣包裝不要寫成這包的許可。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "雙燕窩膠原蛋白部落格",
+      "url": "https://www.kuaikuaibio.com.tw/blog/posts/collagen-tripeptide-sialic-acid-absorption-guide",
+      "publisher": "乖乖生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2026-11-30。寫成原版升級，加入Oryza與水解燕窩胜肽，並寫12月組合價。沒有完整成分表與每包毫克。"
+    },
+    {
+      "title": "PopDaily水光燕窩酸膠原粉",
+      "url": "https://www.popdaily.com.tw/beauty/1689755",
+      "publisher": "PopDaily",
+      "channel": "influencer",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2026-12-02仍稱新品。點名ButiCTP、Oryza、BNP，以及醫師對氣味的句子。沒有另一個上市日。"
+    },
+    {
+      "title": "乖乖生技首頁",
+      "url": "https://www.kuaikuaibio.com.tw/",
+      "publisher": "乖乖生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "水光燕窩酸膠原蛋白28包1580元，原版水光膠原蛋白粉28包1380元仍在。"
+    },
+    {
+      "title": "精選商品",
+      "url": "https://www.kuaikuaibio.com.tw/categories/featured-products",
+      "publisher": "乖乖生技",
+      "channel": "ecommerce",
+      "accessed": "2026-12-19",
+      "whatItContributes": "分類頁再次標1580元、28包。"
+    },
+    {
+      "title": "原版水光膠原蛋白粉",
+      "url": "https://www.kuaikuaibio.com.tw/products/hydra-radiance-collagen-powder",
+      "publisher": "乖乖生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "對照用。原版1380元、每包1500毫克、每日1包。不把這些數字抄進燕窩酸款。"
+    },
+    {
+      "title": "良醫健康網原版介紹",
+      "url": "https://health.businessweekly.com.tw/article/ARTL001002454",
+      "publisher": "良醫健康網",
+      "channel": "launch_news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2025-10-30已在介紹原版水光膠原蛋白粉。用來寫原上市不晚於這天，不是燕窩酸款的上市日。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-19",
+    "notes": "從乖乖生技2026-11-30部落格看到燕窩酸款被寫成原版升級，再用PopDaily 12月2日確認仍稱新品，沒有另一個首賣日。1580元與28包讀首頁和精選分類。原版商品頁仍在，所以標改版，原上市只寫到2025-10-30已有介紹。每包毫克與完整原料順序沒有獨立商品頁，配方欄標待確認，也不套用原版的1500毫克。IG、FB、X、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。"
+  }
+}

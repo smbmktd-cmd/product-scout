@@ -1,0 +1,280 @@
+{
+  "id": "vitaelements-cerecom-plus",
+  "example": false,
+  "names": {
+    "productZh": "思憶康PLUS智勝配方",
+    "productEn": "Cerecom PLUS。官網網址用 cerecom-plus，包裝上有沒有把這行印成英文品名，這次沒有另讀到。",
+    "brand": "思憶康",
+    "formFactor": "capsule",
+    "variant": "500毫克×60粒"
+  },
+  "vendor": {
+    "brandOwner": "生活元素生醫股份有限公司。商品頁地址寫台北市士林區承德路四段184號2樓。",
+    "manufacturer": "未知。商品頁只寫負責廠商是生活元素生醫，沒有製造廠名稱。",
+    "taiwanImporterOrDistributor": "生活元素生醫股份有限公司。國產膠囊，沒有另寫進口商。食品業者登錄字號A196827325-00000-0。"
+  },
+  "launch": {
+    "launchDate": "2026-06-24",
+    "launchDateBasis": "trade_show_debut",
+    "launchDateSources": [
+      "https://www.shotnews.tw/news/a74d6855c1094",
+      "https://www.taiwantradeshows.com.tw/zh_TW/login/n/index.html?syid=FD2026&type=visitor"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年6月食品展首度發表上班族膠囊，官網現在單盒2580元、週年價2193元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.shotnews.tw/news/a74d6855c1094",
+        "signal": "短傳媒2026-07-08：思憶康PLUS在台北國際食品展首度發表，對象是上班族與在學青年。台北郵報同日是同一則稿。",
+        "observedDate": "2026-12-19"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.vitaelements.com.tw/products/cerecom-plus-20261106130017",
+        "signal": "官網商品頁寫上市優惠價2193元、劃線2580元，60粒。網址含20261106，沒有人把這天寫成上市日。",
+        "observedDate": "2026-12-19"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "生活元素生醫官網",
+        "url": "https://www.vitaelements.com.tw/products/cerecom-plus-20261106130017",
+        "price": 2580,
+        "currency": "TWD",
+        "packSize": "60粒。頁面劃線2580元，週年85折2193元。"
+      },
+      {
+        "platform": "久億藥局",
+        "url": "https://www.joy91.com.tw/products/%E6%80%9D%E6%86%B6%E5%BA%B7%E6%99%BA%E5%8B%9Dplus-60%E9%A1%86%E7%9B%92",
+        "price": 2380,
+        "currency": "TWD",
+        "packSize": "60粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 2580,
+    "currency": "TWD",
+    "packSize": "60粒",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表價用官網劃線價2580元。週年單件85折是2193元，2580×0.85=2193。久億藥局寫2380元。食用方式是每次1粒、每日1到2次，一份可能是1粒或2粒，每份價格留空。若每日2粒，60粒是30天、2580/30=86；這只是算法，不是頁面寫的每日固定粒數。"
+  },
+  "formula": {
+    "fullIngredientList": "官網規格：專利菇蕈萃取物【靈芝菌絲體粉（Ganoderma lucidum (Leyss. : Fr.) Karst.，液態醱酵）、玉米來源可溶性纖維】、猴頭菇菌絲體粉【Hericium erinaceus（Bull.ex Fr.）Pers.，固態醱酵】、猴頭菇子實體萃取【Hericium erinaceus（Bull.ex Fr.）Pers.，皿培）、麥芽糊精】、專利活性乳酸菌【Lactobacillus fermentum LF26、Lactobacillus paracasei LPC12、Lactobacillus rhamnosus LRH10、Bifidobacterium longum BL986、Lactobacillus acidophilus LA1063、Lactobacillus helveticus LH43、Streptococcus thermophilus ST30】、綠茶萃取物（含茶胺酸）、磷脂醯絲胺酸、硬脂酸鎂。膠囊：羥丙基甲基纖維素、純水、鹿角菜膠、黃色氧化鐵、氯化鉀。規格500毫克/粒、60粒/盒。原產地台灣。保存三年未開封。",
+    "keyIngredients": [
+      {
+        "name": "靈芝菌絲體原料",
+        "brandedIngredient": "LGD1",
+        "amountPerServing": "每粒300毫克原料，頁面寫專利純化75%，換算β-葡聚醣225毫克。每日1粒或2粒，頁面沒有另寫每日合計。"
+      },
+      {
+        "name": "猴頭菇子實體與菌絲體",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。有寫進成分順序，沒有毫克。"
+      },
+      {
+        "name": "綠茶萃取物（含茶胺酸）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。沒有毫克。"
+      },
+      {
+        "name": "磷脂醯絲胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。沒有毫克。"
+      },
+      {
+        "name": "克菲爾益生菌",
+        "brandedIngredient": "",
+        "amountPerServing": "7株菌名有列出。每粒菌數沒有寫。"
+      }
+    ],
+    "suggestedUsage": "每次1粒，每日1到2次，搭配開水。頁面建議白天飯後，可依作息調整。一日不要自行加到超過這個寫法，頁面寫多食無益。",
+    "allergensOrWarnings": "含大豆、牛奶、含麩質之穀物及其製品。嬰幼兒、孕婦、哺乳婦女、真菌過敏者及自體免疫相關疾病者，頁面寫食用前要先問醫師。奶素可食。未添加化學防腐劑與人工色素是頁面句子。"
+  },
+  "positioning": {
+    "targetAudience": "長時間用腦的上班族、學生與在學青年。",
+    "mainSellingPoints": [
+      "每粒LGD1靈芝原料300毫克，頁面換算β-葡聚醣225毫克",
+      "加上猴頭菇、茶胺酸、磷脂醯絲胺酸與7株克菲爾菌",
+      "60粒，官網劃線2580元"
+    ],
+    "marketingAngle": "把高純度靈芝β-葡聚醣做成給上班族白天吃的膠囊。"
+  },
+  "marketInsight": {
+    "analysis": "短傳媒2026年7月8日寫思憶康PLUS在台北國際食品展首度發表，食品展官網展期是6月24日至27日，所以上市日放展期第一天。官網單盒2580元、60粒，每日1或2粒，每份價格留空。它和效率膠囊、夜間GABA錠不是同一句話，主打的是75%靈芝β-葡聚醣加上猴頭菇。機會是上班族膠囊，而且成分順序在官網是完整的。風險是參展名錄5月4日只列長智配方與靈芝麵、沒有PLUS，網址又含20261106，不能把那串數字當成第二個上市日；思緒清晰、專注的句子若沒有許可，不能寫成療效。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "短傳媒：日常營養補給、思緒清晰與穩定工作節奏。這是品牌對食品展新品的說法。",
+      "官網標題：專屬上班族的高效輸出配方，含75%高濃度LGD1靈芝β-葡聚醣。",
+      "旗艦長智配方的展頁另寫守護認知機能。那是EX，不是這款PLUS的句子，不混成同一則宣稱。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "思緒清晰、專注、高效輸出若沒有台灣健康食品許可，不能寫成改善認知或預防退化。展頁上EX的專利名稱含阿茲海默、失智，不要挪到PLUS的文案。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "生活元素生醫官網",
+        "url": "https://www.vitaelements.com.tw/products/cerecom-plus-20261106130017",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有讀到星等。"
+      },
+      {
+        "platform": "久億藥局",
+        "url": "https://www.joy91.com.tw/products/%E6%80%9D%E6%86%B6%E5%BA%B7%E6%99%BA%E5%8B%9Dplus-60%E9%A1%86%E7%9B%92",
+        "rating": "待確認",
+        "ratingCount": "頁面是評價元件，沒有讀到實際則數。"
+      }
+    ],
+    "commonPraise": ["待確認。沒有讀到買家留言。"],
+    "commonComplaints": ["待確認。"],
+    "observedDate": "2026-12-19"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "官網",
+      "url": "https://www.vitaelements.com.tw/products/cerecom-plus-20261106130017"
+    },
+    "discussionVolume": {
+      "summary": "2026-07-08短傳媒與台北郵報是同一則食品展稿。其他討論量沒有統計。",
+      "source": "https://www.shotnews.tw/news/a74d6855c1094"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-19"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網週年感謝祭單件85折，2193元，劃線2580元。",
+      "買3送1組合頁寫7740元，劃線10320元。",
+      "久億藥局單盒2380元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "短傳媒用品牌提供的食品展產品圖，標題是首度發表。",
+        "url": "https://www.shotnews.tw/news/a74d6855c1094"
+      }
+    ],
+    "keyMessaging": "75%高濃度LGD1靈芝β-葡聚醣，給上班族的智勝配方。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "思憶康PLUS智勝配方",
+        "brand": "思憶康",
+        "keyIngredients": "每粒LGD1原料300毫克，頁面換算β-葡聚醣225毫克。猴頭菇、茶胺酸、磷脂醯絲胺酸、7株菌的毫克或菌數待確認。",
+        "formFactor": "capsule",
+        "price": "TWD 2580／60粒",
+        "pricePerServing": "待確認。每日1或2粒。",
+        "url": "https://www.vitaelements.com.tw/products/cerecom-plus-20261106130017",
+        "isThisProduct": true
+      },
+      {
+        "name": "MyND360效率膠囊",
+        "brand": "Nu Skin 如新",
+        "keyIngredients": "先前日報：單瓶1450元，粒數與成分表沒有讀到。",
+        "formFactor": "capsule",
+        "price": "TWD 1450／單瓶",
+        "pricePerServing": "待確認",
+        "url": "https://www.nuskin.com.tw/shop/productdetail/1394280640100209698",
+        "isThisProduct": false
+      },
+      {
+        "name": "初抗抗GABA鎂益夜",
+        "brand": "恩基生醫",
+        "keyIngredients": "先前日報是夜間GABA與鎂。毫克這次沒有重載。它是睡眠錠，不是白天用腦膠囊。",
+        "formFactor": "tablet",
+        "price": "TWD 1080／60粒",
+        "pricePerServing": "先前日報若每日2粒為 TWD 36。這次沒有重算。",
+        "url": "https://www.enkibio.com/products/magensium",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "500毫克×60粒",
+    "servings": "待確認。每日1或2粒，所以是30到60天。",
+    "flavours": [],
+    "variants": ["單盒60粒", "買3送1組合"],
+    "packagingNotes": "植物膠囊，頁面寫奶素可食。黃色氧化鐵在膠囊成分裡。投保產品責任險字號0524字第25AML0003249號。",
+    "userExperience": "待確認。沒有讀到吞服或氣味的評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "靈芝β-葡聚醣有每粒225毫克，猴頭菇、茶胺酸、磷脂醯絲胺酸與菌數沒有。若要做差異，先把這四項的每粒數字補上，不要只寫複方。",
+      "每日1或2粒會讓60粒的天數差一倍。包裝建議固定一種吃法，每份價格才算得出來。",
+      "食品展名錄沒有PLUS。若6月24日是首發，官網與參展頁要出現同一個日期，不要只留在7月8日的轉載稿。",
+      "思緒清晰與專注不要寫成認知療效。和EX的失智專利名稱分開。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://api.shotnews.tw/uploads/articles/cf352a833ae047afadc8795bf9325b6c.png",
+      "localPath": "",
+      "caption": "短傳媒2026-07-08稿的產品圖，圖說寫品牌提供。不是成分標示。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "生活元素生醫推思憶康PLUS布局健康老化",
+      "url": "https://www.shotnews.tw/news/a74d6855c1094",
+      "publisher": "短傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2026-07-08稿寫食品展首度發表。沒有寫6月24日這四個字。台北郵報同日是同一則稿，不當第二個獨立日期。"
+    },
+    {
+      "title": "台北國際食品展2026",
+      "url": "https://www.taiwantradeshows.com.tw/zh_TW/login/n/index.html?syid=FD2026&type=visitor",
+      "publisher": "台灣經貿網",
+      "channel": "trade_show",
+      "accessed": "2026-12-19",
+      "whatItContributes": "展期2026-06-24至06-27。用來把首度發表落到展期第一天。這一頁沒有點名PLUS。"
+    },
+    {
+      "title": "生活元素生醫參展資料",
+      "url": "https://www.foodtaipei.com.tw/zh-tw/exhibitor/363BED2EE1047FD5AFE28B4C2588A626/info.html",
+      "publisher": "台北國際食品展",
+      "channel": "trade_show",
+      "accessed": "2026-12-19",
+      "whatItContributes": "攤位世貿一館A0538。名錄產品是思憶康EX與靈芝麵，沒有PLUS。發布2026-03-20、更新2026-05-04，早於展期。"
+    },
+    {
+      "title": "思憶康PLUS智勝配方商品頁",
+      "url": "https://www.vitaelements.com.tw/products/cerecom-plus-20261106130017",
+      "publisher": "生活元素生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "完整成分順序、每粒300毫克與225毫克、2580元與2193元、食用方式、過敏原。"
+    },
+    {
+      "title": "思憶康智勝PLUS 60顆",
+      "url": "https://www.joy91.com.tw/products/%E6%80%9D%E6%86%B6%E5%BA%B7%E6%99%BA%E5%8B%9Dplus-60%E9%A1%86%E7%9B%92",
+      "publisher": "久億藥局",
+      "channel": "ecommerce",
+      "accessed": "2026-12-19",
+      "whatItContributes": "藥局通路2380元、60粒，負責廠商與登錄字號和官網一致。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-19",
+    "notes": "從短傳媒2026-07-08的食品展稿開始，用食品展官網把展期對成6月24日至27日，上市日放6月24日。台北郵報是同一則稿。參展名錄5月4日沒有PLUS，這點寫在註記，不把名錄當成另一個上市日。成分與2580元讀官網，2380元讀久億藥局。網址裡的20261106沒有第二則文字說是開賣日。IG、FB、X、Threads、抖音、蝦皮、露天這次沒有對到同名上市貼文。"
+  }
+}

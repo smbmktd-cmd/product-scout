@@ -1,0 +1,271 @@
+{
+  "id": "zlo-super-tea-jelly",
+  "example": false,
+  "names": {
+    "productZh": "超能茶凍飲",
+    "productEn": "無英文品名。老協珍商品頁用中文品名，品牌英文是 ZLO。",
+    "brand": "ZLO",
+    "formFactor": "drink",
+    "variant": "6入，蜂蜜檸檬或莓果"
+  },
+  "vendor": {
+    "brandOwner": "老協珍股份有限公司。ZLO是老協珍2026年7月的新品牌，商品頁掛在老協珍官網。",
+    "manufacturer": "未知。momo頁寫製造地台灣，沒有工廠名稱。",
+    "taiwanImporterOrDistributor": "老協珍股份有限公司。國產凍飲，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-07-13",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://woman.tvbs.com.tw/lifestyle/65673",
+      "https://www.cosmopolitan.com/tw/beauty/diet/a71928073/zlo-x-ozone/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年7月13日開賣，Ozone代言，一盒6入350元，每包寫15克膳食纖維。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "https://www.cosmopolitan.com/tw/beauty/diet/a71928073/zlo-x-ozone/",
+        "signal": "柯夢波丹2026-07-14：Ozone拍超能茶凍飲，即日起至8月14日買三盒送限量小卡。",
+        "observedDate": "2026-12-19"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15401299",
+        "signal": "momo 6入×3盒999元。官網三組優惠也是999元，單盒約333元。",
+        "observedDate": "2026-12-19"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "老協珍官網",
+        "url": "https://lxz.com.tw/product/osj001",
+        "price": 350,
+        "currency": "TWD",
+        "packSize": "蜂蜜口味6入。三組優惠999元。"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15401299",
+        "price": 999,
+        "currency": "TWD",
+        "packSize": "6入×3盒，蜂蜜或莓果。單盒約333元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 350,
+    "currency": "TWD",
+    "packSize": "6入",
+    "servings": 6,
+    "pricePerServing": 58.33,
+    "priceNote": "代表價用蜂蜜商品頁的單盒350元。以1包為1份，350/6=58.333，記58.33。頁面寫每天可以喝1到2包，若每天2包，6入是3天、每份仍是一包58.33元。三組優惠999元，999/3=333，是組合價。莓果單盒頁也寫350元。momo三盒999元。"
+  },
+  "formula": {
+    "fullIngredientList": "完整原料順序待確認。官網與momo摘要沒有逐項列出。看過的句子：每包15公克日本專利水溶性膳食纖維Fibersol-2；甜味用赤藻糖醇，頁面寫不用高果糖糖漿與砂糖；茶是大稻埕原葉萃取，並寫有微量咖啡因。蜂蜜檸檬頁寫紐西蘭麥蘆卡蜂蜜UMF15+與檸檬原汁，頁面說不是全素。莓果頁寫西印度櫻桃，並寫全素。熱量約45大卡是momo開箱文的句子，不是營養標示表格。兩種口味的原料順序沒有分開抄到。",
+    "keyIngredients": [
+      {
+        "name": "難消化性麥芽糊精",
+        "brandedIngredient": "Fibersol-2",
+        "amountPerServing": "每包15公克。官網Q&A與7月6日女人我最大都寫這個數字。"
+      },
+      {
+        "name": "麥蘆卡蜂蜜",
+        "brandedIngredient": "UMF15+",
+        "amountPerServing": "待確認。只出現在蜂蜜檸檬，沒有公克。"
+      },
+      {
+        "name": "西印度櫻桃",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。只出現在莓果，維生素C毫克沒有寫。"
+      }
+    ],
+    "suggestedUsage": "開袋即飲。官網寫建議每天1到2包，可在餐後或當下午茶。蜂蜜頁提醒一歲以下不要吃蜂蜜。兩款都寫有茶與微量咖啡因，學齡前由家長決定。",
+    "allergensOrWarnings": "蜂蜜檸檬含蜂蜜，頁面寫不是全素，孕婦與哺乳頁面寫可以。莓果頁寫全素。兩款都有茶。一歲以下不要吃蜂蜜款。完整過敏原框沒有讀到。"
+  },
+  "positioning": {
+    "targetAudience": "外食、想補纖維、但不想喝成藥味保健飲的人。",
+    "mainSellingPoints": [
+      "每包Fibersol-2 15公克",
+      "原葉茶凍，蜂蜜檸檬或莓果",
+      "6入350元"
+    ],
+    "marketingAngle": "用Ozone把高纖茶凍說成可以當手搖飲喝的歸零。"
+  },
+  "marketInsight": {
+    "analysis": "女人我最大2026年7月6日寫7月13日中午開賣，柯夢波丹7月14日仍是同一波代言，沒有另一個首日。一盒6入350元，以一包一份計是58.33元，頁面也寫可以每天1到2包。它和桂格油切都用Fibersol-2，但這款是15克茶凍，不是5400毫克的瓶裝飲料。機會是偶像把高纖做成吸得動的茶。風險是官網沒有完整原料順序，排便順暢的說法不能直接當健康食品許可。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "女人我最大：每包15公克Fibersol-2，寫成約成人每日所需的二分之一。",
+      "官網Q&A：不含瀉藥，並寫促進腸道蠕動、有感順暢。這是品牌答客問。",
+      "官網：麥蘆卡蜂蜜維持消化道機能。莓果頁把西印度櫻桃寫成維他命C之王，沒有毫克。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "順暢、助消化、維持消化道機能若沒有台灣健康食品許可，不能寫成治療便秘。每日二分之一是用25到30克膳食纖維建議量換算，momo開箱有註這句，不是包裝上的許可標章。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "柯夢波丹",
+        "url": "https://www.cosmopolitan.com/tw/beauty/diet/a71928073/zlo-x-ozone/",
+        "rating": "待確認",
+        "ratingCount": "代言訪問，沒有星等。"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15401299",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有讀到商品頁星等。"
+      }
+    ],
+    "commonPraise": [
+      "柯夢波丹引黃文廷：不像在養生。引林煥鈞滿意茶香。",
+      "momo開箱文寫蜂蜜款尾韻回甘、有檸檬；莓果款酸甜。這是編輯文，不是買家星等。"
+    ],
+    "commonComplaints": ["這兩則沒有寫負評。其他平台待確認。"],
+    "observedDate": "2026-12-19"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15401299"
+    },
+    "discussionVolume": {
+      "summary": "7月6日女人我最大、7月14日柯夢波丹，以及momo開箱文。貼文總數沒有統計。",
+      "source": "https://woman.tvbs.com.tw/lifestyle/65673"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-19"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "Ozone",
+        "platform": "influencer",
+        "url": "https://www.cosmopolitan.com/tw/beauty/diet/a71928073/zlo-x-ozone/"
+      }
+    ],
+    "promotions": [
+      "即日起至2026-08-14，老協珍官網、門市、momo買三盒送Ozone隨機小卡，小卡序號可再抽。",
+      "官網單盒350元，三組999元。",
+      "momo三盒999元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "柯夢波丹的Ozone拍攝花絮，把茶凍說成不像養生的健康飲料。",
+        "url": "https://www.cosmopolitan.com/tw/beauty/diet/a71928073/zlo-x-ozone/"
+      }
+    ],
+    "keyMessaging": "健康也可以很享受。每包15克膳食纖維，原葉茶凍。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "超能茶凍飲",
+        "brand": "ZLO",
+        "keyIngredients": "每包Fibersol-2 15公克。麥蘆卡蜂蜜與西印度櫻桃的公克待確認。完整原料順序待確認。",
+        "formFactor": "drink",
+        "price": "TWD 350／6入",
+        "pricePerServing": "TWD 58.33",
+        "url": "https://lxz.com.tw/product/osj001",
+        "isThisProduct": true
+      },
+      {
+        "name": "油切百香檸檬飲",
+        "brand": "桂格",
+        "keyIngredients": "先前日報：Fibersol-2每瓶5400毫克。",
+        "formFactor": "drink",
+        "price": "TWD 39／450毫升",
+        "pricePerServing": "TWD 39",
+        "url": "https://pxbox.es.pxmart.com.tw/product/227101",
+        "isThisProduct": false
+      },
+      {
+        "name": "蔓越莓膠原蛋白飲",
+        "brand": "ZLO",
+        "keyIngredients": "先前日報：膠原蛋白7200毫克、蔓越莓汁5200毫克、D-甘露糖1000毫克。不是茶凍。",
+        "formFactor": "drink",
+        "price": "TWD 1280／8入",
+        "pricePerServing": "TWD 160",
+        "url": "https://woman.tvbs.com.tw/lifestyle/65673",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "6入",
+    "servings": "6包。每天1到2包。",
+    "flavours": ["蜂蜜檸檬", "莓果"],
+    "variants": ["蜂蜜6入", "莓果6入", "三盒組"],
+    "packagingNotes": "常溫。官網蜂蜜貨號頁寫熱銷售罄時仍標350元。momo寫袋裝、製造地台灣。每包毫升數這次沒有讀到。",
+    "userExperience": "柯夢波丹引代言人說有茶香、不像養生。momo開箱文寫蜂蜜回甘、莓果酸甜，約45大卡。沒有電商星等。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "15克纖維和桂格油切的5.4克不是同一規格。若要做茶凍，把每包熱量、糖與咖啡因寫成表格，45大卡現在只出現在開箱文。",
+      "蜂蜜與莓果的原料順序要分開。現在官網Q&A把兩種口味的蜂蜜、莓果寫在同一段。",
+      "順暢與每日二分之一不要放在沒有許可的主標。Fibersol的公克可以留，療效句要拿掉。",
+      "350元6入的單包價高於39元瓶裝纖維飲。差異應放在茶與口感，不要只比纖維公克。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "ZLO首波推出超能茶凍飲與蔓越莓膠原蛋白飲",
+      "url": "https://woman.tvbs.com.tw/lifestyle/65673",
+      "publisher": "女人我最大",
+      "channel": "launch_news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2026-07-06稿。茶凍寫7月13日中午12點開賣，每包15公克Fibersol-2，Ozone代言。蔓越莓膠原是另一款，已在先前日報。"
+    },
+    {
+      "title": "ZLO x Ozone",
+      "url": "https://www.cosmopolitan.com/tw/beauty/diet/a71928073/zlo-x-ozone/",
+      "publisher": "柯夢波丹",
+      "channel": "influencer",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2026-07-14仍寫新上市。買三盒送小卡到8月14日。代言人試喝句子。"
+    },
+    {
+      "title": "ZLO超能蜂蜜茶凍飲",
+      "url": "https://lxz.com.tw/product/osj001",
+      "publisher": "老協珍",
+      "channel": "brand_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "單盒350元、三組999元、Fibersol-2 15公克、赤藻糖醇、麥蘆卡蜂蜜、每天1到2包。沒有完整原料順序。"
+    },
+    {
+      "title": "ZLO超能莓果茶凍飲",
+      "url": "https://lxz.com.tw/product/osj002",
+      "publisher": "老協珍",
+      "channel": "brand_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "莓果也是350元。頁面寫全素、西印度櫻桃。纖維公克與蜂蜜款同一套Q&A。"
+    },
+    {
+      "title": "momo ZLO超能茶凍飲6入三盒",
+      "url": "https://www.momoshop.com.tw/product/15401299",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-19",
+      "whatItContributes": "三盒999元。頁面寫製造地台灣、約45大卡。不是完整成分表。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-19",
+    "notes": "從柯夢波丹Ozone代言稿看7月14日已在賣，再用女人我最大7月6日稿把開賣時間對成7月13日中午，沒有跨月。價格讀官網350元與momo三盒999元。成分只讀到Fibersol-2 15公克、赤藻糖醇、茶、蜂蜜或西印度櫻桃，完整順序沒有，所以配方欄標待確認。蔓越莓膠原是同波另一款，已在12月16日日報，這次不重複。IG、FB、X、Threads、抖音、蝦皮、露天沒有對到可核對的上市貼文。"
+  }
+}
