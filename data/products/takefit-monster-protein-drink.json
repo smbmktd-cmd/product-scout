@@ -1,0 +1,281 @@
+{
+  "id": "takefit-monster-protein-drink",
+  "example": false,
+  "names": {
+    "productZh": "TAKE-FIT MONSTER 47g高蛋白飲",
+    "productEn": "TAKE-FIT MONSTER 47g High Protein Drink",
+    "brand": "TAKE-FIT",
+    "formFactor": "drink",
+    "variant": "350毫升，穀物、巧克力香蕉、草莓綜合24瓶"
+  },
+  "vendor": {
+    "brandOwner": "南洋乳業株式會社 Namyang Dairy Products（남양유업）。官網地址寫首爾江南區島山大路240。",
+    "manufacturer": "品牌是南洋乳業。穀物口味的韓國品目製造報告20190413079277寫製造廠為東遠系統橫城工廠。草莓與巧克力香蕉沒有同一筆報告，不把這間工廠套到另外兩口味。",
+    "taiwanImporterOrDistributor": "待確認。經濟日報圖片來源同時寫南洋乳業與金博家。好市多金博家專區賣的是金博家自己的茶乳與蛋白飲，沒有把TAKE-FIT列成它的進口商品。2026-12-19沒有查到寫明代理契約的頁面，先不寫查無。"
+  },
+  "launch": {
+    "launchDate": "2026-12-17",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://money.udn.com/money/story/7843/9946064",
+      "https://www.storm.mg/article/11191859"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月韓國蛋白飲TAKE-FIT進台灣好市多，24瓶1599元，一瓶47克蛋白。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/7843/9946064",
+        "signal": "經濟日報2026-12-17：好市多24瓶綜合箱1599元，平均每瓶不到67元，口味有穀物、巧克力香蕉與好市多草莓。",
+        "observedDate": "2026-12-19"
+      },
+      {
+        "platform": "other",
+        "url": "https://radar.8890.tw/p/164510",
+        "signal": "好市價雷達寫賣場1599元、線上1699元，並寫2026-12-14起價格沒變。和12月17日新聞同一個月。",
+        "observedDate": "2026-12-19"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "好市多賣場",
+        "url": "https://radar.8890.tw/p/164510",
+        "price": 1599,
+        "currency": "TWD",
+        "packSize": "350毫升×24瓶。雷達寫賣場標籤1599元。"
+      },
+      {
+        "platform": "好市多線上",
+        "url": "https://radar.8890.tw/p/164510",
+        "price": 1699,
+        "currency": "TWD",
+        "packSize": "350毫升×24瓶。雷達寫線上1699元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1599,
+    "currency": "TWD",
+    "packSize": "350毫升×24瓶",
+    "servings": 24,
+    "pricePerServing": 66.625,
+    "priceNote": "代表價用經濟日報與台灣中央傳媒都寫的賣場1599元。一瓶一份，1599/24=66.625。雷達線上價1699元，1699/24=70.7916，不拿來當代表價。新聞把每瓶寫成不到67元、約66.6元，和66.625一致。草莓口味新聞寫台灣7-ELEVEN尚未販售。"
+  },
+  "formula": {
+    "fullIngredientList": "台灣好市多中文成分順序這次沒有讀到。南洋官網三口味共通只寫主要原料：分離乳蛋白粉、分離大豆蛋白粉、穀類加工品（含牛奶、大豆）。穀物口味另有韓國食藥處公共資料轉載（品目製造報告20190413079277，資料基準日2026-10-06）：分離乳蛋白粉、分離大豆蛋白粉、酪蛋白酸鈉、大麥萃取濃縮液、其他加工品、L-白胺酸、L-離胺酸鹽酸鹽、甘胺酸、碳酸氫鈉、無水碳酸鉀、結蘭膠、甘油二乙醯酒石酸脂肪酸酯、鹿角菜膠、蔗糖素、醋磺內酯鉀、香料（申報裡重複列了多項香料）、混合製劑、精製水。草莓與巧克力香蕉不套用這份大麥與香料順序。熱量有兩種寫法：食藥處轉載穀物口味203大卡，ProteinLab草莓頁寫204大卡，不合併成一個數字。",
+    "keyIngredients": [
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "每瓶47克。台灣新聞與南洋官網都寫這個數字。"
+      },
+      {
+        "name": "支鏈胺基酸",
+        "brandedIngredient": "",
+        "amountPerServing": "南洋官網三口味特色寫BCAA 9000毫克。個別胺基酸毫克沒有拆開。"
+      },
+      {
+        "name": "必需胺基酸",
+        "brandedIngredient": "",
+        "amountPerServing": "南洋官網寫EAA 19000毫克。台灣新聞只寫含9種必需胺基酸，沒有重寫毫克。"
+      },
+      {
+        "name": "精胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "南洋官網寫1800毫克。"
+      }
+    ],
+    "suggestedUsage": "開瓶即飲。韓國官網寫開封後冷藏並儘快喝完，避免日光直射、不要冷凍。台灣新聞沒有另寫每日幾瓶。",
+    "allergensOrWarnings": "南洋官網原料括號寫含牛奶、大豆。穀物口味的韓國申報另有大麥萃取。台灣包裝的過敏原框這次沒有讀到。新聞提醒本品是食品、不是藥品。"
+  },
+  "positioning": {
+    "targetAudience": "想在好市多一次補高蛋白、又不想沖粉的人。",
+    "mainSellingPoints": [
+      "每瓶350毫升、47克蛋白質",
+      "穀物、巧克力香蕉、好市多草莓三種口味的24瓶箱",
+      "賣場1599元，一瓶66.625元"
+    ],
+    "marketingAngle": "把韓國即飲高蛋白放進好市多箱購，開瓶就能喝。"
+  },
+  "marketInsight": {
+    "analysis": "經濟日報與風傳媒在2026年12月17日都寫這款進台灣好市多，好市價雷達從12月14日就記到賣場1599元，同一個月、沒有更早的月份。24瓶1599元、一瓶66.625元，高於單包15克蛋白的分離乳清粉，但一瓶就有47克蛋白。差異是開瓶即飲的韓國雙源蛋白，南洋官網寫BCAA 9000毫克、EAA 19000毫克。機會是好市多把高蛋白做成不用搖杯的箱購。風險是穀物口味的韓國品目報告編號落在2019年，草莓與巧克力的台灣中文成分順序這次沒讀到，不能把韓國原料表當成三種口味都一樣。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "經濟日報：每瓶47克蛋白質，約相當於159克水煮雞胸肉或8.4顆水煮蛋。這是品牌換算，不是這次讀到的檢驗。",
+      "經濟日報：動植物雙源蛋白，並寫低糖、低脂、低膽固醇。糖與脂肪的公克沒有出現在台灣稿。",
+      "南洋官網特色句：國內首次、國內最大蛋白含量47克，以及BCAA、EAA、精胺酸的毫克。國內指的是韓國原文。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "把蛋白飲比成雞胸肉或雞蛋，是行銷換算，不是台灣健康食品許可。低糖、低脂、低膽固醇若沒有對到台灣標示的定義，不要直接照抄。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "好市價雷達",
+        "url": "https://radar.8890.tw/p/164510",
+        "rating": "待確認",
+        "ratingCount": "這頁是價格，不是評價。"
+      },
+      {
+        "platform": "經濟日報",
+        "url": "https://money.udn.com/money/story/7843/9946064",
+        "rating": "待確認",
+        "ratingCount": "新聞沒有星等。"
+      }
+    ],
+    "commonPraise": ["待確認。這次沒有讀到台灣買家留言。"],
+    "commonComplaints": ["待確認。"],
+    "observedDate": "2026-12-19"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://radar.8890.tw/p/164510"
+    },
+    "discussionVolume": {
+      "summary": "2026-12-17有經濟日報、風傳媒、台灣中央傳媒三則上市稿。台灣社群則數沒有統計。",
+      "source": "https://money.udn.com/money/story/7843/9946064"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-19"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "賣場1599元、線上1699元。沒有看到折價券。",
+      "箱裝一次含三種口味，草莓寫成台灣好市多獨家。"
+    ],
+    "adCreatives": [
+      {
+        "description": "風傳媒用南洋乳業提供的三口味瓶身圖。",
+        "url": "https://www.storm.mg/article/11191859"
+      }
+    ],
+    "keyMessaging": "每瓶47克蛋白，24瓶1599元，好市多草莓口味同步上市。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "TAKE-FIT MONSTER 47g高蛋白飲",
+        "brand": "TAKE-FIT",
+        "keyIngredients": "每瓶蛋白質47克。南洋官網寫BCAA 9000毫克、EAA 19000毫克、精胺酸1800毫克。台灣中文成分順序待確認。",
+        "formFactor": "drink",
+        "price": "TWD 1599／350毫升×24瓶",
+        "pricePerServing": "TWD 66.625",
+        "url": "https://money.udn.com/money/story/7843/9946064",
+        "isThisProduct": true
+      },
+      {
+        "name": "桂格飲料系分離乳清蛋白",
+        "brand": "桂格",
+        "keyIngredients": "先前日報：每份蛋白質15公克、BCAA 4000毫克。",
+        "formFactor": "powder",
+        "price": "TWD 249／5包",
+        "pricePerServing": "TWD 49.8",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+        "isThisProduct": false
+      },
+      {
+        "name": "金博家四季春烏龍蛋白飲",
+        "brand": "金博家",
+        "keyIngredients": "蛋白克數這次沒有讀到。好市多頁只寫30公克×30包。",
+        "formFactor": "powder",
+        "price": "TWD 959／30包",
+        "pricePerServing": "好市多頁寫每包31.97元",
+        "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/c/706",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "350毫升×24瓶綜合箱",
+    "servings": "24瓶",
+    "flavours": ["穀物", "巧克力香蕉", "草莓"],
+    "variants": ["賣場24瓶箱", "線上24瓶箱"],
+    "packagingNotes": "即飲瓶。新聞寫原產地韓國。草莓口味寫成台灣好市多獨家，7-ELEVEN尚未販售。各口味各幾瓶，新聞沒有拆。",
+    "userExperience": "待確認。這次沒有讀到台灣買家的口味描述。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "47克即飲和15克沖泡粉不是同一貨架。若要做差異，先把每瓶蛋白克數、糖與熱量放在同一行，不要只比每盒總價。",
+      "台灣標示若和韓國穀物口味的原料表不同，三種口味要分開抄，不要共用一份香料順序。",
+      "韓國品目報告落在2019年。文案若寫新品，要寫清楚是台灣通路新上架，不是新配方。",
+      "進口商這次沒有寫在新聞裡。包裝上的台灣公司名稱要另拍，不要用圖片來源猜測。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.costco.com.tw/medias/sys_master/images/h06/hfc/524872978595870.jpg",
+      "localPath": "",
+      "caption": "好市價雷達引用的好市多商品圖。不是成分標示。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://images.storm.mg/cloud/a05db97cc3eab43d187eb15f21e74dd46b7e29c1.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2274321%2FtgfM86QMKf3gBXQ2c4rZvqJP7eWY3qzjE38yiyIf.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "localPath": "",
+      "caption": "風傳媒2026-12-17新聞圖，圖說寫南洋乳業提供。不是成分標示。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "韓國熱銷蛋白飲登陸好市多",
+      "url": "https://money.udn.com/money/story/7843/9946064",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2026-12-17見報、賣場1599元、350毫升24瓶、每瓶47克、三種口味、原產地韓國。"
+    },
+    {
+      "title": "韓國蛋白飲品登陸台灣好市多",
+      "url": "https://www.storm.mg/article/11191859",
+      "publisher": "風傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "同一天的另一家媒體。沒有寫1599元，寫每瓶47克與9種必需胺基酸。圖片來源南洋乳業。"
+    },
+    {
+      "title": "TAKE-FIT 47公克高蛋白飲價格",
+      "url": "https://radar.8890.tw/p/164510",
+      "publisher": "好市價雷達",
+      "channel": "ecommerce",
+      "accessed": "2026-12-19",
+      "whatItContributes": "賣場1599元、線上1699元。寫2026-12-14起價格沒變，和12月17日新聞同一個月。"
+    },
+    {
+      "title": "테이크핏 몬스터 3종",
+      "url": "https://company.namyangi.com/ko/brand/prd/detail?prdSn=364",
+      "publisher": "南洋乳業",
+      "channel": "brand_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "韓國官網：350毫升、蛋白47克、BCAA 9000毫克、EAA 19000毫克、精胺酸1800毫克，主要原料分離乳蛋白、分離大豆蛋白、穀類加工品。"
+    },
+    {
+      "title": "테이크핏 몬스터 고소한맛 원재료",
+      "url": "https://mukscan.com/p/20190413079277/%ED%85%8C%EC%9D%B4%ED%81%AC%ED%95%8F-%EB%AA%AC%EC%8A%A4%ED%84%B0-%EA%B3%A0%EC%86%8C%ED%95%9C%EB%A7%9B",
+      "publisher": "먹스캔，轉載韓國食藥處公共資料",
+      "channel": "industry_report",
+      "accessed": "2026-12-19",
+      "whatItContributes": "只供穀物口味。品目報告20190413079277、橫城工廠、原料順序與203大卡。不是台灣標示。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-19",
+    "notes": "從經濟日報2026-12-17的好市多上市稿開始，用風傳媒同一天的稿對47克與口味，再用好市價雷達對1599與1699。雷達寫12月14日已有賣場價，沒有跨月。成分用南洋官網的三口味共通原料，穀物口味的長原料表只用韓國食藥處轉載，並註明品目報告落在2019年。台灣中文標示、蝦皮、momo、露天、IG、FB、Threads這次沒有對到同名商品頁。金博家只出現在圖片來源，不寫成進口商。"
+  }
+}

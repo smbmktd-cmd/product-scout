@@ -1,0 +1,284 @@
+{
+  "id": "tokuyo-sleep-enzyme-jelly",
+  "example": false,
+  "names": {
+    "productZh": "舒眠有酵果凍條",
+    "productEn": "無英文品名。官網商品編號是 TNS-222，沒有另列完整英文品名。",
+    "brand": "tokuyo",
+    "formFactor": "other",
+    "variant": "30包"
+  },
+  "vendor": {
+    "brandOwner": "督洋生技股份有限公司。官網頁尾著作權寫這個公司名。",
+    "manufacturer": "未知。2026-07-31新聞寫與善笙生物科技股份有限公司合作，沒有寫果凍條的製造廠地址。善笙另有GABA濃縮液，成分表不能套用。",
+    "taiwanImporterOrDistributor": "督洋生技股份有限公司。新聞與官網都是台灣公司，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-07-31",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://mknews.com.tw/2026/07/975519/",
+      "https://www.tokuyo.com.tw/SalePage/Index/11978792"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年7月31日tokuyo把第一款保健食品放進按摩椅門市，30包價值3280元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://mknews.com.tw/2026/07/975519/",
+        "signal": "天天上新聞2026-07-31：首款保健食品，GABA 100毫克，門市檔期到8月12日，30包價值3280元。",
+        "observedDate": "2026-12-19"
+      },
+      {
+        "platform": "other",
+        "url": "https://forum.babyhome.com.tw/topic/5074941",
+        "signal": "BabyHome 2026-08-25有人寫按摩椅附了小盒，後來又買大盒，提到果凍口感與隔天排便。沒有星等。",
+        "observedDate": "2026-12-19"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "tokuyo官網",
+        "url": "https://www.tokuyo.com.tw/SalePage/Index/11978792",
+        "price": 3280,
+        "currency": "TWD",
+        "packSize": "30包。新聞寫價值3280元。LINE購物頁顯示2680元、降600元。"
+      },
+      {
+        "platform": "tokuyo分類頁",
+        "url": "https://www.tokuyo-smart.com.tw/v2/official/SalePageCategory/596427",
+        "price": 2680,
+        "currency": "TWD",
+        "packSize": "30包，劃線3280元。另有2入4760元、4入8320元、6入11880元、10入18000元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 3280,
+    "currency": "TWD",
+    "packSize": "30包",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表價用新聞寫的價值3280元，和分類頁劃線價一致。分類頁與LINE購物的成交價是2680元。3包試吃組新聞寫價值330元，分類頁寫330元劃線、300元。新聞寫睡前30分鐘食用，沒有寫每次幾條，每份價格留空。若每天1條，3280/30=109.333，這只是算法。"
+  },
+  "formula": {
+    "fullIngredientList": "完整原料順序待確認。2026-07-31新聞寫：GABA 100毫克，並搭配色胺酸、鎂鈣與芝麻素，另有蔬果酵素、13種穀蔬發酵精華、菊苣纖維。各項除了GABA以外沒有毫克。官網商品頁這次打開沒有成分表。善笙生物科技展頁上的方善源GABA舒眠有酵濃縮液是200毫升液劑，原料含蔬果穀物發酵液與異麥芽寡糖，不套用到這條果凍。",
+    "keyIngredients": [
+      {
+        "name": "γ-胺基丁酸",
+        "brandedIngredient": "",
+        "amountPerServing": "新聞寫100毫克。沒有寫是每條還是每日，也沒有寫每天幾條。"
+      },
+      {
+        "name": "色胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞有提到，沒有毫克。"
+      },
+      {
+        "name": "鎂與鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞寫鎂鈣，沒有分開毫克。"
+      },
+      {
+        "name": "芝麻素",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。沒有毫克。"
+      },
+      {
+        "name": "菊苣纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。沒有公克。"
+      }
+    ],
+    "suggestedUsage": "新聞寫睡前30分鐘食用。沒有寫每次幾條、要不要配水。",
+    "allergensOrWarnings": "待確認。新聞與這次打開的商品頁沒有過敏原框。善笙濃縮液的原料含黃豆、芝麻，不能當成這條果凍的警語。"
+  },
+  "positioning": {
+    "targetAudience": "會進tokuyo門市、想在睡前吃一條果凍而不是吞膠囊的人。",
+    "mainSellingPoints": [
+      "新聞寫GABA 100毫克",
+      "果凍條，搭按摩椅門市",
+      "30包價值3280元，分類頁成交價2680元"
+    ],
+    "marketingAngle": "按摩椅品牌的第一款保健食品，把睡前補給做成果凍條。"
+  },
+  "marketInsight": {
+    "analysis": "是新聞網2026年7月31日寫首款保健食品進門市檔期，官網TNS-222的價值3280元和贈品敘述對得上，BabyHome 8月25日已有人吃過，沒有寫成另一個首日。30包3280元，每日幾條沒寫，每份價格留空。它把GABA果凍放進按摩椅門市，不是藥妝櫃的睡眠錠。機會是買椅子的人會先拿到試吃。風險是色胺酸、鎂、芝麻素沒有毫克，完整成分表沒讀到，助眠與順暢不能寫成療效；獨家報導與蕃新聞是同一則稿。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "新聞：GABA 100毫克，搭配色胺酸、鎂鈣與芝麻素，睡前30分鐘食用，讓身體轉換節奏。",
+      "新聞：13種穀蔬發酵精華與菊苣纖維，幫助維持消化道機能。",
+      "BabyHome使用者自己寫有點助眠、隔天排便較順、吃完不太想吃宵夜。這是一則討論，不是品牌檢驗。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "幫助入睡、緩解壓力、排便順暢若沒有台灣健康食品許可，不能當療效。新聞沒有寫褪黑激素，也不要自行補上。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "BabyHome",
+        "url": "https://forum.babyhome.com.tw/topic/5074941",
+        "rating": "待確認",
+        "ratingCount": "1則討論串，沒有星等。"
+      },
+      {
+        "platform": "tokuyo官網",
+        "url": "https://www.tokuyo.com.tw/SalePage/Index/11978792",
+        "rating": "待確認",
+        "ratingCount": "待確認。頁面沒有讀到星等。"
+      }
+    ],
+    "commonPraise": [
+      "BabyHome：果凍口感不錯、有飽足感，使用者寫隔天排便較順。"
+    ],
+    "commonComplaints": [
+      "同一則寫味道難形容，但說不難吃。沒有其他負評。"
+    ],
+    "observedDate": "2026-12-19"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "tokuyo官網",
+      "url": "https://www.tokuyo.com.tw/SalePage/Index/11978792"
+    },
+    "discussionVolume": {
+      "summary": "7月31日是新聞網一則，其後有獨家報導、蕃新聞轉載。BabyHome 8月25日1則。總討論量沒有統計。",
+      "source": "https://forum.babyhome.com.tw/topic/5074941"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-19"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026-07-31至08-12：新金卡以上會員贈3包TNS-220，新聞寫價值330元，限量300份。",
+      "同檔期單筆滿五萬贈30包TNS-222，價值3280元，限量300份。",
+      "分類頁30包成交價2680元，劃線3280元。多入組2到10盒另有劃線價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "新聞把果凍條和按摩椅放在父親節晚安模式。",
+        "url": "https://mknews.com.tw/2026/07/975519/"
+      }
+    ],
+    "keyMessaging": "tokuyo首款保健食品。GABA 100毫克，睡前30分鐘一條果凍。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "舒眠有酵果凍條",
+        "brand": "tokuyo",
+        "keyIngredients": "新聞寫GABA 100毫克。色胺酸、鎂、鈣、芝麻素、菊苣纖維的含量待確認。",
+        "formFactor": "other",
+        "price": "TWD 3280／30包",
+        "pricePerServing": "待確認",
+        "url": "https://www.tokuyo.com.tw/SalePage/Index/11978792",
+        "isThisProduct": true
+      },
+      {
+        "name": "超速沉夜間釋壓高濃度GABA",
+        "brand": "超前專科 Foreceed",
+        "keyIngredients": "先前日報：PharmaGABA等，毫克待確認。",
+        "formFactor": "tablet",
+        "price": "TWD 1380／30錠",
+        "pricePerServing": "先前日報每日2錠為 TWD 92",
+        "url": "https://www.cosme.net.tw/products/128179",
+        "isThisProduct": false
+      },
+      {
+        "name": "克寧晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "先前日報：每份芝麻素13.6毫克、色胺酸350毫克、鈣220毫克、鎂6.9毫克。",
+        "formFactor": "powder",
+        "price": "TWD 458／15包",
+        "pricePerServing": "TWD 30.53",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "other",
+    "packSize": "30包／盒，試吃組3包",
+    "servings": "待確認。沒有寫每日幾條。",
+    "flavours": [],
+    "variants": ["TNS-222 30包", "TNS-220 3包", "2到10盒組"],
+    "packagingNotes": "果凍條。新聞寫門市限定檔期贈品。官網商品頁這次沒有讀到口味名稱與每條公克。",
+    "userExperience": "BabyHome 2026-08-25寫果凍有飽足感、味道難形容但不難吃，並自己覺得隔天排便較順。只有這一則。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "GABA有100毫克，色胺酸、鎂、鈣、芝麻素與纖維沒有。果凍條若要和1380元的GABA錠比，要先補每條含量。",
+      "每天幾條沒寫，3280元無法換成每日成本。包裝要寫一次一條或兩條。",
+      "不要把善笙200毫升濃縮液的原料表貼到果凍。兩款都有GABA字樣，配方不是同一份。",
+      "助眠與順暢放在按摩椅贈品裡，風險比一般電商更高。沒有許可就只留原料名。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11978792/0/639311973483570000?v=1",
+      "localPath": "",
+      "caption": "tokuyo商品頁主圖。這次沒有看到成分標示。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "tokuyo首款保健食品舒眠有酵果凍條",
+      "url": "https://mknews.com.tw/2026/07/975519/",
+      "publisher": "天天上新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2026-07-31。GABA 100毫克、善笙合作、檔期到8月12日、3包價值330元、30包價值3280元。"
+    },
+    {
+      "title": "舒眠有酵果凍條 TNS-222",
+      "url": "https://www.tokuyo.com.tw/SalePage/Index/11978792",
+      "publisher": "督洋生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-19",
+      "whatItContributes": "官方商品頁與商品圖。這次打開沒有成分表與售價數字，售價用新聞與分類頁。"
+    },
+    {
+      "title": "舒眠有酵果凍新上市分類",
+      "url": "https://www.tokuyo-smart.com.tw/v2/official/SalePageCategory/596427",
+      "publisher": "tokuyo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-19",
+      "whatItContributes": "30包劃線3280元、成交2680元，以及2入到10入的組合價。"
+    },
+    {
+      "title": "BabyHome討論",
+      "url": "https://forum.babyhome.com.tw/topic/5074941",
+      "publisher": "BabyHome",
+      "channel": "buyer_review",
+      "accessed": "2026-12-19",
+      "whatItContributes": "2026-08-25已有人從按摩椅贈品吃到，並描述口感。沒有拍到成分表。"
+    },
+    {
+      "title": "蕃新聞轉載同一則",
+      "url": "https://n.yam.com/Article/20260731827189",
+      "publisher": "蕃新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-19",
+      "whatItContributes": "與7月31日是新聞網同一則，只用來確認句子沒有第二個上市日。不當獨立來源。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-19",
+    "notes": "先在tokuyo分類頁看到TNS-222標成新上市、30包劃線3280元，再用天天上新聞2026-07-31的即日起檔期把上市日對上，贈品價值和劃線價相同。蕃新聞、獨家報導是同一則稿。BabyHome 8月25日只證明當時已有人吃到，沒有另一個首日。成分只有新聞裡的GABA 100毫克，商品頁沒有原料表。善笙濃縮液是另一個品項，不併入。IG、FB、X、Threads、抖音、蝦皮、露天、momo這次沒有對到同名商品頁。"
+  }
+}
