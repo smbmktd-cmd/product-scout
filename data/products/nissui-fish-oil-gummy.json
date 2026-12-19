@@ -1,0 +1,290 @@
+{
+  "id": "nissui-fish-oil-gummy",
+  "example": false,
+  "names": {
+    "productZh": "日水魚油軟糖（含EPA&DHA）",
+    "productEn": "NISSUI Fish Oil Gummies (EPA&DHA)",
+    "brand": "NISSUI 日水",
+    "formFactor": "gummy",
+    "variant": "30粒×3袋，芒果口味"
+  },
+  "vendor": {
+    "brandOwner": "日本水産。好市多品牌欄寫 Nissui，台灣新聞寫日本NISSUI。",
+    "manufacturer": "未知。好市多頁寫產地日本，沒有製造廠名稱。",
+    "taiwanImporterOrDistributor": "康能生醫股份有限公司。好市多頁把製造/委製/進口商寫成這家，地址台南市永康區蔦松二街3號。"
+  },
+  "launch": {
+    "launchDate": "2026-10-28",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://radar.8890.tw/p/164381",
+      "https://www.daybuy.tw/costco/medicines-and-health-products/health-products/vitamins/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月底台灣好市多才出現這款日本魚油軟糖，11月16日新聞寫臉書社團分享後爆紅，部分門市缺貨。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://radar.8890.tw/p/164381",
+        "signal": "好市價雷達寫164381線上929元，2026/10/28起價格沒變過。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://news.tvbs.com.tw/travel/4051112",
+        "signal": "TVBS 2026-11-16轉述臉書社團「COSTCO好市多商品經驗老實說」的分享，並寫部分門市沒有貨。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381",
+        "signal": "好市多線上頁標929元、一日2粒，完整成分與康能生醫都寫在規格表。",
+        "observedDate": "2026-12-20"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日本",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "好市多線上",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381",
+        "price": 929,
+        "currency": "TWD",
+        "packSize": "30粒×3袋"
+      }
+    ]
+  },
+  "price": {
+    "price": 929,
+    "currency": "TWD",
+    "packSize": "30粒×3袋，共90粒",
+    "servings": 45,
+    "pricePerServing": 20.64,
+    "priceNote": "代表價用好市多線上929元。官網寫一日2粒，90粒等於45份，929/45=20.6444，記20.64。TVBS 2026-11-16轉述的賣場分享寫一盒899元，和線上929元不同，不拿899來算每份。12歲以下每日1粒是新聞轉述，官網只寫一日2粒。"
+  },
+  "formula": {
+    "fullIngredientList": "好市多規格表：砂糖、水飴、精製魚油（含EPA、DHA）、明膠（豬皮）、濃縮芒果汁、修飾澱粉（乙醯化磷酸二澱粉）、甜味劑（D-山梨醇）、維生素C、乳化劑（脂肪酸甘油酯）、水、調味劑（檸檬酸）、乳酸鈣、香料（芒果、檸檬）、澱粉加工品（馬鈴薯澱粉、玉米澱粉）、複方著色劑（普通焦糖色素、紅椒色素）、複方品質改良劑（棕櫚蠟、蜂蠟）。精製魚油的毫克沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "EPA",
+        "brandedIngredient": "",
+        "amountPerServing": "今購百科2026-10-30賣場情報寫每日2粒含EPA 240毫克。好市多官網規格表沒有重寫這個毫克，TVBS轉述同一組數字。"
+      },
+      {
+        "name": "DHA",
+        "brandedIngredient": "",
+        "amountPerServing": "今購百科寫每日2粒含DHA 104毫克。好市多官網沒有重寫。"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分表有維生素C，沒有毫克。"
+      }
+    ],
+    "suggestedUsage": "好市多官網寫一日2粒。兒童及年長者要充分咀嚼。臼齒尚未長齊的幼兒不要吃。",
+    "allergensOrWarnings": "好市多頁：含魚類、芒果及其製品。產線有處理小麥、蛋、乳製品。一次吃太多可能軟便或腹瀉。孕婦、哺乳與正在治療者先問醫師或藥師。"
+  },
+  "positioning": {
+    "targetAudience": "不想吞魚油膠囊、也想讓孩子一起吃的家庭。新聞轉述的分享是先買給孩子，大人跟著吃。",
+    "mainSellingPoints": [
+      "軟糖劑型，芒果口味，新聞轉述打嗝沒有魚腥味",
+      "賣場情報寫每日2粒 EPA 240毫克、DHA 104毫克",
+      "三葉草造型，新聞轉述偶爾有四葉幸運草"
+    ],
+    "marketingAngle": "把魚油做成好市多家庭會一起找造型的軟糖。"
+  },
+  "marketInsight": {
+    "analysis": "好市價雷達寫台灣好市多線上從2026年10月28日起就有929元，今購百科10月30日賣場情報也有這款，11月16日TVBS與三立才寫社團分享後爆紅。線上929元、每日2粒，每份20.64元；新聞轉述的賣場價是899元，兩種價格都留著。台灣兒童魚油軟糖常見是30粒一盒，愛維他QQ凍PChome網路價780元、單顆DHA 305毫克與EPA 125毫克，這款是90粒家庭箱，每日2粒的EPA反而比較高。機會是不用吞膠囊、味道被寫成沒有魚腥。風險是含糖與糖醇，日本好市多至少2023年8月就有同規格，台灣這次是通路新上架，不是新配方。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "好市多商品敘述：日本製EPA與DHA魚油軟糖，芒果風味，不必再吞大顆魚油膠囊。",
+      "今購百科賣場情報：魚油有助於調節生理機能。這是通路句子，不是這次讀到的檢驗。",
+      "TVBS轉述網友：打嗝沒有魚油味、甜度不高。這是食用感想，不是官方宣稱。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調節發炎、維持循環、神經系統是TVBS文章的一般說明，不能寫成這款軟糖的療效。兒童劑量官網沒有另寫，不要把新聞的每日1粒當成包裝標示。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "TVBS轉述臉書社團",
+        "url": "https://news.tvbs.com.tw/travel/4051112",
+        "rating": "待確認",
+        "ratingCount": "新聞沒有星等，只轉述留言。"
+      },
+      {
+        "platform": "日本好市多",
+        "url": "https://www.costco.co.jp/c/Nissui-Gummy-EPADHA-90-Counts/p/53133",
+        "rating": 4.6,
+        "ratingCount": 45
+      }
+    ],
+    "commonPraise": [
+      "TVBS與三立轉述：打嗝沒有魚腥味、芒果味、孩子會找四葉造型。",
+      "日本好市多頁的評價寫好入口、不腥、長輩也吃得下。那是日本通路，不是台灣評價。"
+    ],
+    "commonComplaints": [
+      "三立轉述有人說這款之前很紅、後來好像改版。沒有寫改了什麼。",
+      "TVBS寫部分門市沒有貨。"
+    ],
+    "observedDate": "2026-12-20"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+    },
+    "discussionVolume": {
+      "summary": "2026-11-16 TVBS與三立都寫社團貼文引發討論。貼文按讚數與留言數這次沒有讀到。",
+      "source": "https://news.tvbs.com.tw/travel/4051112"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-20"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "好市多線上929元，含運。雷達寫這件不在近期會員護照DM上。",
+      "TVBS轉述的賣場分享寫899元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "好市多商品敘述把軟糖寫成不必再吞大顆魚油膠囊的全家選擇。",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+      }
+    ],
+    "keyMessaging": "日本製芒果魚油軟糖，一日2粒，不必吞膠囊。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "日水魚油軟糖（含EPA&DHA）",
+        "brand": "NISSUI 日水",
+        "keyIngredients": "賣場情報：每日2粒 EPA 240毫克、DHA 104毫克。精製魚油毫克待確認。",
+        "formFactor": "gummy",
+        "price": "TWD 929／90粒",
+        "pricePerServing": "TWD 20.64",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381",
+        "isThisProduct": true
+      },
+      {
+        "name": "Omega-3高濃度魚油QQ凍",
+        "brand": "Lovita 愛維他",
+        "keyIngredients": "PChome：單顆DHA 305毫克、EPA 125毫克，並寫維生素D 400 IU。每日1顆。",
+        "formFactor": "gummy",
+        "price": "TWD 780／30顆，PChome網路價",
+        "pricePerServing": "TWD 780",
+        "url": "https://24h.pchome.com.tw/prod/DBADSI-A900J19AL",
+        "isThisProduct": false
+      },
+      {
+        "name": "高濃度兒童魚油軟糖",
+        "brand": "大研生醫",
+        "keyIngredients": "Yahoo頁寫足量Omega-3、DHA、EPA、維生素D3，沒有在這次打開的頁面重寫毫克。營養五分鐘2025-12-08寫DHA 181毫克、EPA 74毫克、30粒。",
+        "formFactor": "gummy",
+        "price": "Yahoo建議售價 TWD 1000／30粒，活動價790元",
+        "pricePerServing": "待確認。營養五分鐘寫每日1到3顆。",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E5%A4%A7%E7%A0%94%E7%94%9F%E9%86%AB-%E9%AB%98%E6%BF%83%E5%BA%A6%E5%85%92%E7%AB%A5%E9%AD%9A%E6%B2%B9%E8%BB%9F%E7%B3%96-30%E7%B2%92-11086649.html",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "gummy",
+    "packSize": "30粒×3袋",
+    "servings": "45。官網寫一日2粒。",
+    "flavours": ["芒果"],
+    "variants": ["30粒×3袋"],
+    "packagingNotes": "三袋鋁袋，好市多寫開封後拉鍊封好。新聞轉述三葉草造型，偶爾有四葉。",
+    "userExperience": "TVBS與三立轉述：芒果味、甜度不高、打嗝沒有魚腥味，孩子會找造型。日本好市多評價寫口感偏硬、要咀嚼。台灣好市多頁沒有星等。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "每日2粒的EPA與DHA要和精製魚油毫克分開寫。這款官網沒有魚油毫克，買方會拿兒童軟糖的單顆數字來比。",
+      "家庭箱90粒和兒童盒30粒不是同一個貨架。若要做差異，先寫清楚成人每日份與兒童每日份，不要只比整盒價。",
+      "含糖與D-山梨醇要寫在口味旁邊。無腥不等於無糖。",
+      "日本好市多至少2023年已有同規格。文案若寫新品，要寫台灣通路新上架，不要寫成新配方。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.costco.com.tw/medias/sys_master/images/h43/h4c/519858716409886.jpg",
+      "localPath": "",
+      "caption": "好市多商品圖",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好市多日水魚油軟糖商品頁",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381",
+      "publisher": "Costco好市多",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "線上929元、一日2粒、完整成分、產地日本、進口商康能生醫。規格表沒有EPA與DHA毫克。"
+    },
+    {
+      "title": "好市價雷達164381",
+      "url": "https://radar.8890.tw/p/164381",
+      "publisher": "好市價雷達",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026/10/28起線上929元沒變。當作台灣通路最早可核對的上架觀察日。"
+    },
+    {
+      "title": "今購百科好市多保健品賣場情報",
+      "url": "https://www.daybuy.tw/costco/medicines-and-health-products/health-products/vitamins/",
+      "publisher": "今購百科",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-10-30賣場情報：EPA 240毫克、DHA 104毫克、每日2粒、30粒×3袋。"
+    },
+    {
+      "title": "TVBS好市多魚油軟糖",
+      "url": "https://news.tvbs.com.tw/travel/4051112",
+      "publisher": "TVBS",
+      "channel": "launch_news",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-11-16。轉述社團分享、賣場899元、部分門市缺貨。不是上架首日。"
+    },
+    {
+      "title": "三立好市多魚油軟糖",
+      "url": "https://www.setn.com/news/1939636",
+      "publisher": "三立新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-11-16。同一波討論，並寫官網一日2粒與兒童咀嚼提醒。"
+    },
+    {
+      "title": "日本好市多NISSUIグミサプリ",
+      "url": "https://www.costco.co.jp/c/Nissui-Gummy-EPADHA-90-Counts/p/53133",
+      "publisher": "Costco Japan",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "日本通路同規格90粒、每日2粒EPA 240毫克與DHA 104毫克。評價4.6分、45則。只用來對照，不當台灣上市日。"
+    },
+    {
+      "title": "日本藥師部落格2023年好市多開箱",
+      "url": "https://mama-yakuzaishi-labo.com/1123/",
+      "publisher": "ママ薬剤師の『くらしQOL向上ラボ』",
+      "channel": "buyer_review",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2023-08-17已在日本好市多介紹同規格芒果軟糖。用來寫日本不是2026年新品。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-20",
+    "notes": "從好市多商品頁讀到完整成分、929元與康能生醫，再用好市價雷達2026-10-28與今購百科2026-10-30對上台灣上架月份，沒有跨月。EPA與DHA毫克官網沒寫，改用今購百科賣場情報，並註明官網沒有重寫。TVBS與三立11月16日是爆紅新聞，不當上市日。日本好市多2023年已有同規格，所以寫成台灣通路新上架。IG、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的台灣上市貼文。趨勢用好市多、雷達與臉書社團新聞。"
+  }
+}

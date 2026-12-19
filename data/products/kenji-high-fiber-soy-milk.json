@@ -1,0 +1,281 @@
+{
+  "id": "kenji-high-fiber-soy-milk",
+  "example": false,
+  "names": {
+    "productZh": "每日元氣高纖高蛋白豆漿",
+    "productEn": "Kenji Daily Vitality High-Fiber High-Protein Soy Milk Powder",
+    "brand": "健司",
+    "formFactor": "powder",
+    "variant": "30公克×24包"
+  },
+  "vendor": {
+    "brandOwner": "健司。好市多品牌欄寫 Kenji 健司。",
+    "manufacturer": "未知。好市多頁把製造/委製/進口商寫成台灣真弓通商股份有限公司，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "台灣真弓通商股份有限公司。好市多頁地址台北市內湖區內湖路一段91巷35弄40號1樓。食品業者登錄字號 A-179995261-00000-6。"
+  },
+  "launch": {
+    "launchDate": "2026-12-12",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://radar.8890.tw/p/164594",
+      "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85",
+      "https://goodsweekly.com/daily/2026-12-13"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月12日台灣好市多才出現這箱無加糖高蛋白豆漿粉，隔日商品異動頁仍列為新上架。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://radar.8890.tw/p/164594",
+        "signal": "好市價雷達寫164594線上429元，2026/12/12起價格沒變過。12月18日賣場標籤399元。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "other",
+        "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85",
+        "signal": "雷不雷寫官網首次出現2026/12/12，線上429元，每份8.5克蛋白質。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594",
+        "signal": "好市多線上頁標429元、成分豆漿粉與菊苣纖維、全素、每份8.5克蛋白質。",
+        "observedDate": "2026-12-20"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好市多線上",
+        "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594",
+        "price": 429,
+        "currency": "TWD",
+        "packSize": "30公克×24包"
+      },
+      {
+        "platform": "好市多賣場",
+        "url": "https://radar.8890.tw/p/164594",
+        "price": 399,
+        "currency": "TWD",
+        "packSize": "30公克×24包。雷達寫2026-12-18賣場標籤。"
+      }
+    ]
+  },
+  "price": {
+    "price": 429,
+    "currency": "TWD",
+    "packSize": "30公克×24包",
+    "servings": 24,
+    "pricePerServing": 17.88,
+    "priceNote": "代表價用好市多線上429元。官網寫每份8.5克蛋白質、一包30公克，一包當一份，429/24=17.875，記17.88，與官網每包17.88元一致。雷達寫12月18日賣場標籤399元，399/24=16.625，不拿賣場價當代表價。官網沒有寫每日幾包。"
+  },
+  "formula": {
+    "fullIngredientList": "好市多規格表：豆漿粉、菊苣纖維。商品敘述寫無額外添加糖、無添加人工香料、色素、防腐劑及賦形劑，100%純漿還原豆漿，嚴選非基因改造黃豆。菊苣纖維與蛋白質以外的營養數字這次沒有讀到。",
+    "keyIngredients": [
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "好市多商品敘述寫每份提供8.5克蛋白質。完整營養標示這次沒有讀到。"
+      },
+      {
+        "name": "菊苣纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分表有菊苣纖維，沒有每包公克。"
+      },
+      {
+        "name": "豆漿粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分表第一項，沒有另寫大豆蛋白毫克。"
+      }
+    ],
+    "suggestedUsage": "好市多寫冷沖、熱沖皆可，可飲用也可搭配料理。注意事項寫避免滾水，建議溫水沖泡並充分攪拌。每日包數沒有寫。",
+    "allergensOrWarnings": "好市多頁：含大豆及其製品。含菊苣纖維，過量可能脹氣或腸胃不適。全素。"
+  },
+  "positioning": {
+    "targetAudience": "想在家沖無加糖豆漿、又要植物蛋白與纖維的家庭與早餐族。",
+    "mainSellingPoints": [
+      "每份8.5克蛋白質，成分只有豆漿粉與菊苣纖維",
+      "無額外添加糖，全素，冷沖熱沖皆可",
+      "好市多24包箱，線上一包約17.88元"
+    ],
+    "marketingAngle": "把高蛋白豆漿做成好市多一次買齊的隨身包。"
+  },
+  "marketInsight": {
+    "analysis": "好市價雷達與雷不雷都寫台灣好市多線上從2026年12月12日起有這箱429元，好物情報站12月13日仍列為新上架，沒有跨月。線上429元、24包，一包17.88元；12月18日賣場標籤是399元，兩種價格都留著。里仁高纖豆漿粉官網380元、25公克×20包，成分是豆漿粉與菊糖，每包單價19元，這款每包蛋白質寫8.5克、纖維來源改成菊苣。機會是好市多家庭箱加上無加糖與高蛋白數字。風險是完整營養標示與菊苣纖維公克沒有公開，高纖兩個字目前只能對到成分表有菊苣纖維。",
+    "similarProductsInTaiwan": []
+  },
+  "claims": {
+    "claimedBenefits": [
+      "好市多商品敘述：每份提供8.5克蛋白質，100%純漿還原豆漿，無額外添加糖。",
+      "好市多商品敘述：口感醇厚、豆香十足，一粉多用，可飲用也可搭配料理。",
+      "好市多商品敘述：嚴選非基因改造黃豆。這是通路句子，不是這次讀到的檢驗。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "高纖高蛋白是品名，菊苣纖維公克沒有寫，不要自行補每日纖維數字。蛋白質8.5克以好市多商品敘述為準。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "好市多線上",
+        "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594",
+        "rating": "待確認",
+        "ratingCount": "這次打開的頁面沒有星等。"
+      },
+      {
+        "platform": "雷不雷",
+        "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85",
+        "rating": "待確認",
+        "ratingCount": "頁面寫還沒有人投票。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。沒有讀到買家好評。"
+    ],
+    "commonComplaints": [
+      "待確認。沒有讀到買家負評。好市多注意事項寫蛋白質含量高，滾水容易結塊。"
+    ],
+    "observedDate": "2026-12-20"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+    },
+    "discussionVolume": {
+      "summary": "12月12日上架後，雷不雷、好市價雷達與12月13日商品異動頁有紀錄。Threads有好市多新品整理提到賣場399元。沒有統計已售數。",
+      "source": "https://goodsweekly.com/daily/2026-12-13"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-20"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "好市多線上429元，含運。",
+      "好市價雷達寫2026-12-18賣場標籤399元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "好市多商品敘述把無加糖、8.5克蛋白質與冷熱沖泡寫在同一段。",
+        "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+      }
+    ],
+    "keyMessaging": "無加糖高纖高蛋白豆漿，每份8.5克蛋白質，冷沖熱沖皆可。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "每日元氣高纖高蛋白豆漿",
+        "brand": "健司",
+        "keyIngredients": "豆漿粉、菊苣纖維。每份蛋白質8.5克。菊苣纖維公克待確認。",
+        "formFactor": "powder",
+        "price": "TWD 429／30公克×24包，好市多線上",
+        "pricePerServing": "TWD 17.88",
+        "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594",
+        "isThisProduct": true
+      },
+      {
+        "name": "高纖豆漿粉",
+        "brand": "里仁",
+        "keyIngredients": "里仁官網：豆漿粉、菊糖。每包以200毫升溫水沖泡。蛋白質克數這次沒有從官網讀到。",
+        "formFactor": "powder",
+        "price": "TWD 380／25公克×20包，里仁官網",
+        "pricePerServing": "TWD 19",
+        "url": "https://www.leezen.com.tw/product/detail/369",
+        "isThisProduct": false
+      },
+      {
+        "name": "純植蛋白奶",
+        "brand": "桂格",
+        "keyIngredients": "先前日報：燕麥風味植物蛋白飲。這次沒有重讀該瓶營養標示。",
+        "formFactor": "drink",
+        "price": "TWD 39／375毫升，先前日報寫的全家單罐觀察價",
+        "pricePerServing": "TWD 39",
+        "url": "https://www.sfworldwide.com/news-products-page436",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "30公克×24包",
+    "servings": "24。一包30公克當一份。每日包數官網沒有寫。",
+    "flavours": ["原味豆漿"],
+    "variants": ["30公克×24包"],
+    "packagingNotes": "獨立小包。好市多寫開封後請儘速食用。總重720公克。",
+    "userExperience": "待確認。沒有讀到買家對沖泡口感的評價。官網只寫口感醇厚、豆香十足，並提醒避免滾水以免結塊。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "品名寫高纖，成分只有菊苣纖維、沒有公克。若要做差異，把每包纖維克數印在蛋白質8.5克旁邊。",
+      "里仁高纖豆漿粉用菊糖、單盒380元。好市多箱要寫清楚一包價格與沖泡水量，才好跟20包盒裝比。",
+      "官網沒有每日包數。早餐情境可以寫一包，但不要自行寫成每日建議量。",
+      "賣場399元與線上429元並存。通路價要分開寫，不要只拿較低的賣場價當代表價。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.costco.com.tw/medias/sys_master/images/he2/h83/526375666810910.jpg",
+      "localPath": "",
+      "caption": "好市多商品圖",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好市多健司每日元氣高纖高蛋白豆漿",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594",
+      "publisher": "Costco好市多",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "線上429元、成分豆漿粉與菊苣纖維、每份8.5克蛋白質、全素、真弓通商、產地台灣。"
+    },
+    {
+      "title": "好市價雷達164594",
+      "url": "https://radar.8890.tw/p/164594",
+      "publisher": "好市價雷達",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026/12/12起線上429元沒變。12月18日賣場標籤399元。"
+    },
+    {
+      "title": "雷不雷健司高纖高蛋白豆漿",
+      "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85",
+      "publisher": "雷不雷",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "官網首次出現2026/12/12，價格紀錄同一天429元。"
+    },
+    {
+      "title": "好物情報站2026-12-13商品異動",
+      "url": "https://goodsweekly.com/daily/2026-12-13",
+      "publisher": "好物情報站",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-12-13把健司每日元氣高纖高蛋白豆漿列為新上架，品號164594。"
+    },
+    {
+      "title": "里仁高纖豆漿粉",
+      "url": "https://www.leezen.com.tw/product/detail/369",
+      "publisher": "里仁",
+      "channel": "brand_site",
+      "accessed": "2026-12-20",
+      "whatItContributes": "競品：380元、500公克20包、成分豆漿粉與菊糖。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-20",
+    "notes": "從好市多商品頁讀到完整成分、429元與每份8.5克蛋白質，再用好市價雷達與雷不雷的2026-12-12、好物情報站2026-12-13對上台灣上架日，沒有跨月。完整營養標示與菊苣纖維公克沒有讀到。賣場399元只當通路價，代表價用線上429元。這次沒有找到這款在好市多以外的更早上市日。IG、FB、抖音、蝦皮、momo、露天沒有對到可核對的上市貼文。趨勢用好市多、雷達、雷不雷與商品異動頁。"
+  }
+}

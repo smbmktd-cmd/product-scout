@@ -1,0 +1,279 @@
+{
+  "id": "xiaomisu-muscle-peptide",
+  "example": false,
+  "names": {
+    "productZh": "小泌素賦肌胜肽精萃",
+    "productEn": "Ev-Collagen",
+    "brand": "原生泌",
+    "formFactor": "powder",
+    "variant": "6.8公克×30包，蜂蜜檸檬"
+  },
+  "vendor": {
+    "brandOwner": "一曜再生醫學科技股份有限公司。東森頁廠商名稱這樣寫。品牌欄寫原生泌。",
+    "manufacturer": "未知。這次打開的頁面沒有製造廠名稱。",
+    "taiwanImporterOrDistributor": "一曜再生醫學科技股份有限公司。東森頁地址寫新北市中和區圓通路301號。沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-12-03",
+    "launchDateBasis": "trade_show_debut",
+    "launchDateSources": [
+      "https://www.ctee.com.tw/news/20261213700486-431205",
+      "https://expo.taiwan-healthcare.org/zh/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月醫療科技展才亮相的熟齡粉包，12月14日工商時報寫推出，東森已用網路價1380元在賣。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.ctee.com.tw/news/20261213700486-431205",
+        "signal": "工商時報2026-12-14：醫療科技展初次亮相，每包6.8公克、每盒30包。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.etmall.com.tw/i/8041180",
+        "signal": "東森頁市價2280元、網路價1380元，每日1到3包。",
+        "observedDate": "2026-12-20"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "東森購物",
+        "url": "https://www.etmall.com.tw/i/8041180",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "6.8公克×30包"
+      },
+      {
+        "platform": "原生泌品牌店",
+        "url": "https://www.twgmi.com/",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "頁面寫2280元劃掉、1380元"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "6.8公克×30包",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表價用東森網路價1380元，品牌店同一價格。市價寫2280元。食用方式是每日1到3包，份數是區間，每份價格留空，不硬算。"
+  },
+  "formula": {
+    "fullIngredientList": "完整原料順序待確認。工商時報寫外盒背面有成分與營養標示，這次沒有讀到那張表。品牌頁與東森只列出五大配方：靈芝萃取物（品牌頁寫含靈芝外囊泡）、BODYBALANCE膠原蛋白胜肽、BCAA、Cultavit蕎麥維生素B群、Cultavit蕎麥維生素D3。各項毫克都沒有。",
+    "keyIngredients": [
+      {
+        "name": "靈芝萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。品牌頁寫含靈芝外囊泡，沒有毫克。"
+      },
+      {
+        "name": "膠原蛋白胜肽",
+        "brandedIngredient": "BODYBALANCE",
+        "amountPerServing": "待確認。品牌頁寫德國GELITA原料，沒有每包毫克。"
+      },
+      {
+        "name": "支鏈胺基酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。品牌頁寫白胺酸、異白胺酸與纈胺酸，沒有毫克。"
+      },
+      {
+        "name": "維生素B群",
+        "brandedIngredient": "Cultavit",
+        "amountPerServing": "待確認。品牌頁寫萌芽蕎麥粉末提供八種B群，沒有毫克。"
+      },
+      {
+        "name": "維生素D3",
+        "brandedIngredient": "Cultavit",
+        "amountPerServing": "待確認。品牌頁寫來自萌芽蕎麥，沒有微克。"
+      }
+    ],
+    "suggestedUsage": "東森與品牌頁：每日1到3包，可直接食用或搭配冷水、溫水。工商時報寫可依包裝以冷水或溫水沖泡。每日包數是區間。",
+    "allergensOrWarnings": "品牌頁：含膠原蛋白胜肽，不適合素食。東森標葷。過敏原框這次沒有讀到。"
+  },
+  "positioning": {
+    "targetAudience": "熟齡、想補胜肽又不想自己量粉的人。品牌頁也寫健走與重訓後的隨身補給。",
+    "mainSellingPoints": [
+      "靈芝萃取加上BODYBALANCE膠原胜肽、BCAA與蕎麥來源B群和D3",
+      "6.8公克獨立條包，寫成可直接入口",
+      "蜂蜜檸檬，每包24.8大卡"
+    ],
+    "marketingAngle": "把熟齡肌力補給做成不用量匙的條包。"
+  },
+  "marketInsight": {
+    "analysis": "工商時報2026年12月14日寫這款在2026醫療科技展初次亮相，展期官網是12月3日至6日，上市日放12月3日。東森網路價1380元、30包，每日1到3包，每份價格不算。台灣已有單方BODYBALANCE粉，momo嘉利達300公克促銷價1024元，這款把靈芝、BCAA與維生素放進6.8公克條包，單盒價格高過那袋原料粉。機會是熟齡條包與展會曝光。風險是每包毫克與完整成分順序都沒公開，北醫細胞與動物試驗是原料研究，品牌頁自己也寫成品人體結果還要再確認。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "工商時報：五大營養配方，提供熟齡族群日常補給。這是品牌定位，不是這次讀到的人體結果。",
+      "工商時報轉述北醫合作：小鼠口服靈芝萃取物後肌力有回升趨勢。這是動物試驗，不是這盒粉的人體結果。",
+      "品牌頁：每包6.8公克是整包重量，不是蛋白質克數。蛋白質要看外盒營養標示，這次沒有讀到。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "肌少、肌力回升、肌肉細胞分化是研究句子，不能寫成這款食品的療效。外泌體是同品牌其他品項的用語，這款粉包頁寫的是靈芝外囊泡，不要混成醫療製劑。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "東森購物",
+        "url": "https://www.etmall.com.tw/i/8041180",
+        "rating": "待確認",
+        "ratingCount": "這次打開的頁面沒有評價則數。"
+      },
+      {
+        "platform": "工商時報",
+        "url": "https://www.ctee.com.tw/news/20261213700486-431205",
+        "rating": "待確認",
+        "ratingCount": "新聞稿，沒有星等。"
+      }
+    ],
+    "commonPraise": ["待確認。沒有讀到買家好評。"],
+    "commonComplaints": ["待確認。沒有讀到買家負評。"],
+    "observedDate": "2026-12-20"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "東森購物",
+      "url": "https://www.etmall.com.tw/i/8041180"
+    },
+    "discussionVolume": {
+      "summary": "12月14日工商時報與12月11日品牌頁。貼文數與已售數沒有統計。",
+      "source": "https://www.ctee.com.tw/news/20261213700486-431205"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-20"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "東森市價2280元、網路價1380元。",
+      "品牌店首頁同一組價格。"
+    ],
+    "adCreatives": [
+      {
+        "description": "東森主圖寫健身補給、熟齡保養，五大配方並列。",
+        "url": "https://www.etmall.com.tw/i/8041180"
+      }
+    ],
+    "keyMessaging": "靈芝萃取加上肌力膠原胜肽，一包條狀補給。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "小泌素賦肌胜肽精萃",
+        "brand": "原生泌",
+        "keyIngredients": "靈芝萃取、BODYBALANCE、BCAA、蕎麥B群、蕎麥D3。每包毫克待確認。",
+        "formFactor": "powder",
+        "price": "TWD 1380／30包",
+        "pricePerServing": "待確認。每日1到3包。",
+        "url": "https://www.etmall.com.tw/i/8041180",
+        "isThisProduct": true
+      },
+      {
+        "name": "專利BODYBALANCE活性膠原蛋白胜肽",
+        "brand": "GELITA 嘉利達",
+        "keyIngredients": "單方BODYBALANCE。momo頁寫每天5公克，Yahoo頁寫每天15公克，兩種吃法都留著。",
+        "formFactor": "powder",
+        "price": "TWD 1024／300公克，momo促銷價",
+        "pricePerServing": "待確認。每日公克數兩頁不一致。",
+        "url": "https://www.momoshop.com.tw/product/12085981",
+        "isThisProduct": false
+      },
+      {
+        "name": "機能高蛋白質五豆堅果飲",
+        "brand": "萬歲牌",
+        "keyIngredients": "全聯頁：分離大豆蛋白、五種豆、濃縮乳清蛋白。品牌寫每杯12公克蛋白質。",
+        "formFactor": "powder",
+        "price": "聯華e購網標價 TWD 150／10包",
+        "pricePerServing": "TWD 15",
+        "url": "https://shop.lianhwa.com.tw/product_detail?product_sn=4360",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "6.8公克×30包",
+    "servings": "待確認。每日1到3包，30包不是固定日份。",
+    "flavours": ["蜂蜜檸檬"],
+    "variants": ["30包／盒"],
+    "packagingNotes": "鋁箔獨立條包。東森寫免沖泡、可直接食用。每包24.8大卡。",
+    "userExperience": "待確認。沒有讀到買家對口味的評價。品牌頁只寫蜂蜜檸檬。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "每日1到3包時不要只寫盒價。每包蛋白質、BCAA與膠原毫克要印出來，否則買方會拿單方BODYBALANCE粉來比。",
+      "6.8公克條包和15公克原料粉不是同一種吃法。若要做差異，把免量匙和每包營養標示放在同一行。",
+      "動物試驗不要寫成這盒的人體結果。品牌頁已經寫成品還要再確認，包裝應跟著這句。",
+      "同品牌還有外用微晶精萃。熟齡粉包不要借用外泌體保養的句子。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://media.etmall.com.tw/nximg/008041/8041180/8041180_xxl.jpg",
+      "localPath": "",
+      "caption": "東森商品圖",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "工商時報小泌素賦肌胜肽精萃",
+      "url": "https://www.ctee.com.tw/news/20261213700486-431205",
+      "publisher": "工商時報",
+      "channel": "launch_news",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-12-14。寫醫療科技展初次亮相、每包6.8公克、30包、五大配方。沒有毫克與完整成分順序。"
+    },
+    {
+      "title": "2026台灣醫療科技展",
+      "url": "https://expo.taiwan-healthcare.org/zh/",
+      "publisher": "台灣醫療科技展",
+      "channel": "trade_show",
+      "accessed": "2026-12-20",
+      "whatItContributes": "展期2026-12-03至12-06。用來把初次亮相的日期放在12月3日。"
+    },
+    {
+      "title": "東森小泌素賦肌胜肽精萃",
+      "url": "https://www.etmall.com.tw/i/8041180",
+      "publisher": "東森購物",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "網路價1380元、市價2280元、每日1到3包、廠商一曜再生、產地台灣。沒有完整成分表。"
+    },
+    {
+      "title": "品牌頁小泌素賦肌胜肽精萃",
+      "url": "https://twugrm.com/%e5%b0%8f%e6%b3%8c%e7%b4%a0%e8%b3%a6%e8%82%8c%e8%83%9c%e8%82%bd%e7%b2%be%e8%90%83/",
+      "publisher": "一曜再生",
+      "channel": "brand_site",
+      "accessed": "2026-12-20",
+      "whatItContributes": "五大原料說明、24.8大卡、可直接食用。並寫成品人體結果還要再確認。沒有毫克。"
+    },
+    {
+      "title": "原生泌品牌店首頁",
+      "url": "https://www.twgmi.com/",
+      "publisher": "原生泌",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "賦肌胜肽精萃標2280元與1380元。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-20",
+    "notes": "從工商時報2026-12-14看到展會亮相，再用醫療科技展官網把展期對成12月3日至6日，上市日放12月3日。價格與每日包數讀東森和品牌店。完整成分順序與毫克沒有讀到外盒，配方欄標待確認。每日包數是區間，每份價格留空。前一日報曾因只有一則新聞且沒有價格而不收，這次已有東森價與品牌頁。IG、FB、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。"
+  }
+}

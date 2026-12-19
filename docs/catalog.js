@@ -3,6 +3,1520 @@ window.PRODUCT_CATALOG = {
   "days": [
     {
       "channelsCovered": [
+        "ecommerce",
+        "news",
+        "brand_pr",
+        "social"
+      ],
+      "date": "2026-12-20",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-20往回3年內，也都在近12個月。主管道是電商、新聞、品牌新聞稿、社群。日水魚油軟糖是好市價雷達2026-10-28與今購百科10-30的台灣好市多上架，線上929元、每日2粒；日本好市多至少2023年已有同規格，這次寫台灣通路新上架，不是新配方。小泌素賦肌胜肽精萃是工商時報2026-12-14寫的醫療科技展初次亮相，展期12月3日至6日，上市日放12月3日；東森網路價1380元，每日1到3包，每份價格留空，完整成分順序與毫克沒有。穀萃蕎麥國寶茶是佳格2026-07-07新聞稿的即日起7-ELEVEN，民視與MoneyDJ同日、壹蘋隔日，沒有跨月；完整成分用PTT買家秀瓶身，比新聞稿多了大麥與香料，35元一瓶。健司每日元氣高纖高蛋白豆漿是好市價雷達與雷不雷2026-12-12的好市多線上首次出現，好物情報站12-13仍列新上架；線上429元、24包，賣場12-18標籤399元，代表價用429元。極耀膠原凍是品牌Threads 2026-07-20稱新品，官方商城與康是美14包1380元，完整成分有了；第二則獨立的7月20日頁沒有找到，誠品圖檔路徑是2026年8月，所以上市日寫2026-07，交叉比其他四筆弱，每包膠原毫克官方頁沒有，不採用社群貼文的2000毫克，每日1到2包所以每份價格留空。未列入：維他宇宙VitaxAll小罐菌益生菌的官網開站是2026-10-12，但醫友健賞團健賞期間是2026-05-30至06-30，5月已有產品，不能把10月開站寫成上市日，5月首發日也還沒對到。MezameLife極塑紫茶代謝膠囊品牌部落格寫2025-12-05全新上市，2026-12-16新聞又寫推出新品，獨立的2025年12月第二來源沒有找到。生展療肺草潤喉飲12月3日展場試飲，成分、價格與上市日都沒有。萬歲牌機能高蛋白質五豆堅果飲2025-12-10與2026-01-14跨月。萬歲牌芋頭香菇燕麥堅果飲12月新聞沒有寫成新上市日，momo仍與其他舊口味同一頁。新鎂多12月11日登台稿和藥局在售沒有對成同一天。天麗速活氧仍是預購。安永保力佳是既有鱸魚精改果凍與烏梅。正官庄活氣力是長年代購品，台灣好市多頁沒有價格與上市日。名廚美饌膠原蛋白薏仁露2024年與2025年已有好市多開箱，不是2026年12月新品。米森好菌搖搖私密蔓越莓茶官網與誠品早有10包盒，好市多21包是通路規格。紅牛聰勁乳清是既有系列口味。得意的一天綠豆沙燕麥牛奶露是2026年7月特展新品，這次沒有重收。恩基初抗抗益到位就是已收的初抗抗益生菌。陽明夜光孅子沒有上市日。前幾日已收的產品沒有再收。IG、FB、X、抖音、蝦皮、露天這次沒有找到可核對的上市貼文。趨勢訊號用好市多、雷達、新聞、品牌稿、Threads、PTT、東森與官方商城。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "調節發炎、維持循環、神經系統是TVBS文章的一般說明，不能寫成這款軟糖的療效。兒童劑量官網沒有另寫，不要把新聞的每日1粒當成包裝標示。",
+            "claimedBenefits": [
+              "好市多商品敘述：日本製EPA與DHA魚油軟糖，芒果風味，不必再吞大顆魚油膠囊。",
+              "今購百科賣場情報：魚油有助於調節生理機能。這是通路句子，不是這次讀到的檢驗。",
+              "TVBS轉述網友：打嗝沒有魚油味、甜度不高。這是食用感想，不是官方宣稱。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "NISSUI 日水",
+                "formFactor": "gummy",
+                "isThisProduct": true,
+                "keyIngredients": "賣場情報：每日2粒 EPA 240毫克、DHA 104毫克。精製魚油毫克待確認。",
+                "name": "日水魚油軟糖（含EPA&DHA）",
+                "price": "TWD 929／90粒",
+                "pricePerServing": "TWD 20.64",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+              },
+              {
+                "brand": "Lovita 愛維他",
+                "formFactor": "gummy",
+                "isThisProduct": false,
+                "keyIngredients": "PChome：單顆DHA 305毫克、EPA 125毫克，並寫維生素D 400 IU。每日1顆。",
+                "name": "Omega-3高濃度魚油QQ凍",
+                "price": "TWD 780／30顆，PChome網路價",
+                "pricePerServing": "TWD 780",
+                "url": "https://24h.pchome.com.tw/prod/DBADSI-A900J19AL"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "gummy",
+                "isThisProduct": false,
+                "keyIngredients": "Yahoo頁寫足量Omega-3、DHA、EPA、維生素D3，沒有在這次打開的頁面重寫毫克。營養五分鐘2025-12-08寫DHA 181毫克、EPA 74毫克、30粒。",
+                "name": "高濃度兒童魚油軟糖",
+                "price": "Yahoo建議售價 TWD 1000／30粒，活動價790元",
+                "pricePerServing": "待確認。營養五分鐘寫每日1到3顆。",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E5%A4%A7%E7%A0%94%E7%94%9F%E9%86%AB-%E9%AB%98%E6%BF%83%E5%BA%A6%E5%85%92%E7%AB%A5%E9%AD%9A%E6%B2%B9%E8%BB%9F%E7%B3%96-30%E7%B2%92-11086649.html"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "每日2粒的EPA與DHA要和精製魚油毫克分開寫。這款官網沒有魚油毫克，買方會拿兒童軟糖的單顆數字來比。",
+              "家庭箱90粒和兒童盒30粒不是同一個貨架。若要做差異，先寫清楚成人每日份與兒童每日份，不要只比整盒價。",
+              "含糖與D-山梨醇要寫在口味旁邊。無腥不等於無糖。",
+              "日本好市多至少2023年已有同規格。文案若寫新品，要寫台灣通路新上架，不要寫成新配方。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從好市多商品頁讀到完整成分、929元與康能生醫，再用好市價雷達2026-10-28與今購百科2026-10-30對上台灣上架月份，沒有跨月。EPA與DHA毫克官網沒寫，改用今購百科賣場情報，並註明官網沒有重寫。TVBS與三立11月16日是爆紅新聞，不當上市日。日本好市多2023年已有同規格，所以寫成台灣通路新上架。IG、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的台灣上市貼文。趨勢用好市多、雷達與臉書社團新聞。",
+            "scoutDate": "2026-12-20"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "好市多頁：含魚類、芒果及其製品。產線有處理小麥、蛋、乳製品。一次吃太多可能軟便或腹瀉。孕婦、哺乳與正在治療者先問醫師或藥師。",
+            "fullIngredientList": "好市多規格表：砂糖、水飴、精製魚油（含EPA、DHA）、明膠（豬皮）、濃縮芒果汁、修飾澱粉（乙醯化磷酸二澱粉）、甜味劑（D-山梨醇）、維生素C、乳化劑（脂肪酸甘油酯）、水、調味劑（檸檬酸）、乳酸鈣、香料（芒果、檸檬）、澱粉加工品（馬鈴薯澱粉、玉米澱粉）、複方著色劑（普通焦糖色素、紅椒色素）、複方品質改良劑（棕櫚蠟、蜂蠟）。精製魚油的毫克沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "今購百科2026-10-30賣場情報寫每日2粒含EPA 240毫克。好市多官網規格表沒有重寫這個毫克，TVBS轉述同一組數字。",
+                "brandedIngredient": "",
+                "name": "EPA"
+              },
+              {
+                "amountPerServing": "今購百科寫每日2粒含DHA 104毫克。好市多官網沒有重寫。",
+                "brandedIngredient": "",
+                "name": "DHA"
+              },
+              {
+                "amountPerServing": "待確認。成分表有維生素C，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              }
+            ],
+            "suggestedUsage": "好市多官網寫一日2粒。兒童及年長者要充分咀嚼。臼齒尚未長齊的幼兒不要吃。"
+          },
+          "id": "nissui-fish-oil-gummy",
+          "images": [
+            {
+              "caption": "好市多商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://www.costco.com.tw/medias/sys_master/images/h43/h4c/519858716409886.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-28",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://radar.8890.tw/p/164381",
+              "https://www.daybuy.tw/costco/medicines-and-health-products/health-products/vitamins/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日本",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30粒×3袋",
+                "platform": "好市多線上",
+                "price": 929,
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "好市價雷達寫台灣好市多線上從2026年10月28日起就有929元，今購百科10月30日賣場情報也有這款，11月16日TVBS與三立才寫社團分享後爆紅。線上929元、每日2粒，每份20.64元；新聞轉述的賣場價是899元，兩種價格都留著。台灣兒童魚油軟糖常見是30粒一盒，愛維他QQ凍PChome網路價780元、單顆DHA 305毫克與EPA 125毫克，這款是90粒家庭箱，每日2粒的EPA反而比較高。機會是不用吞膠囊、味道被寫成沒有魚腥。風險是含糖與糖醇，日本好市多至少2023年8月就有同規格，台灣這次是通路新上架，不是新配方。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "好市多商品敘述把軟糖寫成不必再吞大顆魚油膠囊的全家選擇。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "日本製芒果魚油軟糖，一日2粒，不必吞膠囊。",
+            "promotions": [
+              "好市多線上929元，含運。雷達寫這件不在近期會員護照DM上。",
+              "TVBS轉述的賣場分享寫899元。"
+            ]
+          },
+          "names": {
+            "brand": "NISSUI 日水",
+            "formFactor": "gummy",
+            "productEn": "NISSUI Fish Oil Gummies (EPA&DHA)",
+            "productZh": "日水魚油軟糖（含EPA&DHA）",
+            "variant": "30粒×3袋，芒果口味"
+          },
+          "packaging": {
+            "flavours": [
+              "芒果"
+            ],
+            "formFactor": "gummy",
+            "packSize": "30粒×3袋",
+            "packagingNotes": "三袋鋁袋，好市多寫開封後拉鍊封好。新聞轉述三葉草造型，偶爾有四葉。",
+            "servings": "45。官網寫一日2粒。",
+            "userExperience": "TVBS與三立轉述：芒果味、甜度不高、打嗝沒有魚腥味，孩子會找造型。日本好市多評價寫口感偏硬、要咀嚼。台灣好市多頁沒有星等。",
+            "variants": [
+              "30粒×3袋"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://news.tvbs.com.tw/travel/4051112",
+              "summary": "2026-11-16 TVBS與三立都寫社團貼文引發討論。貼文按讚數與留言數這次沒有讀到。"
+            },
+            "observedDate": "2026-12-20",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好市多",
+              "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "軟糖劑型，芒果口味，新聞轉述打嗝沒有魚腥味",
+              "賣場情報寫每日2粒 EPA 240毫克、DHA 104毫克",
+              "三葉草造型，新聞轉述偶爾有四葉幸運草"
+            ],
+            "marketingAngle": "把魚油做成好市多家庭會一起找造型的軟糖。",
+            "targetAudience": "不想吞魚油膠囊、也想讓孩子一起吃的家庭。新聞轉述的分享是先買給孩子，大人跟著吃。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30粒×3袋，共90粒",
+            "price": 929,
+            "priceNote": "代表價用好市多線上929元。官網寫一日2粒，90粒等於45份，929/45=20.6444，記20.64。TVBS 2026-11-16轉述的賣場分享寫一盒899元，和線上929元不同，不拿899來算每份。12歲以下每日1粒是新聞轉述，官網只寫一日2粒。",
+            "pricePerServing": 20.64,
+            "servings": 45
+          },
+          "reviews": {
+            "commonComplaints": [
+              "三立轉述有人說這款之前很紅、後來好像改版。沒有寫改了什麼。",
+              "TVBS寫部分門市沒有貨。"
+            ],
+            "commonPraise": [
+              "TVBS與三立轉述：打嗝沒有魚腥味、芒果味、孩子會找四葉造型。",
+              "日本好市多頁的評價寫好入口、不腥、長輩也吃得下。那是日本通路，不是台灣評價。"
+            ],
+            "observedDate": "2026-12-20",
+            "platforms": [
+              {
+                "platform": "TVBS轉述臉書社團",
+                "rating": "待確認",
+                "ratingCount": "新聞沒有星等，只轉述留言。",
+                "url": "https://news.tvbs.com.tw/travel/4051112"
+              },
+              {
+                "platform": "日本好市多",
+                "rating": 4.6,
+                "ratingCount": 45,
+                "url": "https://www.costco.co.jp/c/Nissui-Gummy-EPADHA-90-Counts/p/53133"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "Costco好市多",
+              "title": "好市多日水魚油軟糖商品頁",
+              "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381",
+              "whatItContributes": "線上929元、一日2粒、完整成分、產地日本、進口商康能生醫。規格表沒有EPA與DHA毫克。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "好市價雷達",
+              "title": "好市價雷達164381",
+              "url": "https://radar.8890.tw/p/164381",
+              "whatItContributes": "2026/10/28起線上929元沒變。當作台灣通路最早可核對的上架觀察日。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "今購百科",
+              "title": "今購百科好市多保健品賣場情報",
+              "url": "https://www.daybuy.tw/costco/medicines-and-health-products/health-products/vitamins/",
+              "whatItContributes": "2026-10-30賣場情報：EPA 240毫克、DHA 104毫克、每日2粒、30粒×3袋。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "launch_news",
+              "publisher": "TVBS",
+              "title": "TVBS好市多魚油軟糖",
+              "url": "https://news.tvbs.com.tw/travel/4051112",
+              "whatItContributes": "2026-11-16。轉述社團分享、賣場899元、部分門市缺貨。不是上架首日。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "launch_news",
+              "publisher": "三立新聞網",
+              "title": "三立好市多魚油軟糖",
+              "url": "https://www.setn.com/news/1939636",
+              "whatItContributes": "2026-11-16。同一波討論，並寫官網一日2粒與兒童咀嚼提醒。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "Costco Japan",
+              "title": "日本好市多NISSUIグミサプリ",
+              "url": "https://www.costco.co.jp/c/Nissui-Gummy-EPADHA-90-Counts/p/53133",
+              "whatItContributes": "日本通路同規格90粒、每日2粒EPA 240毫克與DHA 104毫克。評價4.6分、45則。只用來對照，不當台灣上市日。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "buyer_review",
+              "publisher": "ママ薬剤師の『くらしQOL向上ラボ』",
+              "title": "日本藥師部落格2023年好市多開箱",
+              "url": "https://mama-yakuzaishi-labo.com/1123/",
+              "whatItContributes": "2023-08-17已在日本好市多介紹同規格芒果軟糖。用來寫日本不是2026年新品。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "好市價雷達寫164381線上929元，2026/10/28起價格沒變過。",
+                "url": "https://radar.8890.tw/p/164381"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "facebook",
+                "signal": "TVBS 2026-11-16轉述臉書社團「COSTCO好市多商品經驗老實說」的分享，並寫部分門市沒有貨。",
+                "url": "https://news.tvbs.com.tw/travel/4051112"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "好市多線上頁標929元、一日2粒，完整成分與康能生醫都寫在規格表。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+              }
+            ],
+            "whyTrending": "2026年10月底台灣好市多才出現這款日本魚油軟糖，11月16日新聞寫臉書社團分享後爆紅，部分門市缺貨。"
+          },
+          "vendor": {
+            "brandOwner": "日本水産。好市多品牌欄寫 Nissui，台灣新聞寫日本NISSUI。",
+            "manufacturer": "未知。好市多頁寫產地日本，沒有製造廠名稱。",
+            "taiwanImporterOrDistributor": "康能生醫股份有限公司。好市多頁把製造/委製/進口商寫成這家，地址台南市永康區蔦松二街3號。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "肌少、肌力回升、肌肉細胞分化是研究句子，不能寫成這款食品的療效。外泌體是同品牌其他品項的用語，這款粉包頁寫的是靈芝外囊泡，不要混成醫療製劑。",
+            "claimedBenefits": [
+              "工商時報：五大營養配方，提供熟齡族群日常補給。這是品牌定位，不是這次讀到的人體結果。",
+              "工商時報轉述北醫合作：小鼠口服靈芝萃取物後肌力有回升趨勢。這是動物試驗，不是這盒粉的人體結果。",
+              "品牌頁：每包6.8公克是整包重量，不是蛋白質克數。蛋白質要看外盒營養標示，這次沒有讀到。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "原生泌",
+                "formFactor": "powder",
+                "isThisProduct": true,
+                "keyIngredients": "靈芝萃取、BODYBALANCE、BCAA、蕎麥B群、蕎麥D3。每包毫克待確認。",
+                "name": "小泌素賦肌胜肽精萃",
+                "price": "TWD 1380／30包",
+                "pricePerServing": "待確認。每日1到3包。",
+                "url": "https://www.etmall.com.tw/i/8041180"
+              },
+              {
+                "brand": "GELITA 嘉利達",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "單方BODYBALANCE。momo頁寫每天5公克，Yahoo頁寫每天15公克，兩種吃法都留著。",
+                "name": "專利BODYBALANCE活性膠原蛋白胜肽",
+                "price": "TWD 1024／300公克，momo促銷價",
+                "pricePerServing": "待確認。每日公克數兩頁不一致。",
+                "url": "https://www.momoshop.com.tw/product/12085981"
+              },
+              {
+                "brand": "萬歲牌",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "全聯頁：分離大豆蛋白、五種豆、濃縮乳清蛋白。品牌寫每杯12公克蛋白質。",
+                "name": "機能高蛋白質五豆堅果飲",
+                "price": "聯華e購網標價 TWD 150／10包",
+                "pricePerServing": "TWD 15",
+                "url": "https://shop.lianhwa.com.tw/product_detail?product_sn=4360"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "每日1到3包時不要只寫盒價。每包蛋白質、BCAA與膠原毫克要印出來，否則買方會拿單方BODYBALANCE粉來比。",
+              "6.8公克條包和15公克原料粉不是同一種吃法。若要做差異，把免量匙和每包營養標示放在同一行。",
+              "動物試驗不要寫成這盒的人體結果。品牌頁已經寫成品還要再確認，包裝應跟著這句。",
+              "同品牌還有外用微晶精萃。熟齡粉包不要借用外泌體保養的句子。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從工商時報2026-12-14看到展會亮相，再用醫療科技展官網把展期對成12月3日至6日，上市日放12月3日。價格與每日包數讀東森和品牌店。完整成分順序與毫克沒有讀到外盒，配方欄標待確認。每日包數是區間，每份價格留空。前一日報曾因只有一則新聞且沒有價格而不收，這次已有東森價與品牌頁。IG、FB、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。",
+            "scoutDate": "2026-12-20"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "品牌頁：含膠原蛋白胜肽，不適合素食。東森標葷。過敏原框這次沒有讀到。",
+            "fullIngredientList": "完整原料順序待確認。工商時報寫外盒背面有成分與營養標示，這次沒有讀到那張表。品牌頁與東森只列出五大配方：靈芝萃取物（品牌頁寫含靈芝外囊泡）、BODYBALANCE膠原蛋白胜肽、BCAA、Cultavit蕎麥維生素B群、Cultavit蕎麥維生素D3。各項毫克都沒有。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。品牌頁寫含靈芝外囊泡，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "靈芝萃取物"
+              },
+              {
+                "amountPerServing": "待確認。品牌頁寫德國GELITA原料，沒有每包毫克。",
+                "brandedIngredient": "BODYBALANCE",
+                "name": "膠原蛋白胜肽"
+              },
+              {
+                "amountPerServing": "待確認。品牌頁寫白胺酸、異白胺酸與纈胺酸，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "支鏈胺基酸"
+              },
+              {
+                "amountPerServing": "待確認。品牌頁寫萌芽蕎麥粉末提供八種B群，沒有毫克。",
+                "brandedIngredient": "Cultavit",
+                "name": "維生素B群"
+              },
+              {
+                "amountPerServing": "待確認。品牌頁寫來自萌芽蕎麥，沒有微克。",
+                "brandedIngredient": "Cultavit",
+                "name": "維生素D3"
+              }
+            ],
+            "suggestedUsage": "東森與品牌頁：每日1到3包，可直接食用或搭配冷水、溫水。工商時報寫可依包裝以冷水或溫水沖泡。每日包數是區間。"
+          },
+          "id": "xiaomisu-muscle-peptide",
+          "images": [
+            {
+              "caption": "東森商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://media.etmall.com.tw/nximg/008041/8041180/8041180_xxl.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-03",
+            "launchDateBasis": "trade_show_debut",
+            "launchDateSources": [
+              "https://www.ctee.com.tw/news/20261213700486-431205",
+              "https://expo.taiwan-healthcare.org/zh/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "6.8公克×30包",
+                "platform": "東森購物",
+                "price": 1380,
+                "url": "https://www.etmall.com.tw/i/8041180"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "頁面寫2280元劃掉、1380元",
+                "platform": "原生泌品牌店",
+                "price": 1380,
+                "url": "https://www.twgmi.com/"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "工商時報2026年12月14日寫這款在2026醫療科技展初次亮相，展期官網是12月3日至6日，上市日放12月3日。東森網路價1380元、30包，每日1到3包，每份價格不算。台灣已有單方BODYBALANCE粉，momo嘉利達300公克促銷價1024元，這款把靈芝、BCAA與維生素放進6.8公克條包，單盒價格高過那袋原料粉。機會是熟齡條包與展會曝光。風險是每包毫克與完整成分順序都沒公開，北醫細胞與動物試驗是原料研究，品牌頁自己也寫成品人體結果還要再確認。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "東森主圖寫健身補給、熟齡保養，五大配方並列。",
+                "url": "https://www.etmall.com.tw/i/8041180"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "靈芝萃取加上肌力膠原胜肽，一包條狀補給。",
+            "promotions": [
+              "東森市價2280元、網路價1380元。",
+              "品牌店首頁同一組價格。"
+            ]
+          },
+          "names": {
+            "brand": "原生泌",
+            "formFactor": "powder",
+            "productEn": "Ev-Collagen",
+            "productZh": "小泌素賦肌胜肽精萃",
+            "variant": "6.8公克×30包，蜂蜜檸檬"
+          },
+          "packaging": {
+            "flavours": [
+              "蜂蜜檸檬"
+            ],
+            "formFactor": "powder",
+            "packSize": "6.8公克×30包",
+            "packagingNotes": "鋁箔獨立條包。東森寫免沖泡、可直接食用。每包24.8大卡。",
+            "servings": "待確認。每日1到3包，30包不是固定日份。",
+            "userExperience": "待確認。沒有讀到買家對口味的評價。品牌頁只寫蜂蜜檸檬。",
+            "variants": [
+              "30包／盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.ctee.com.tw/news/20261213700486-431205",
+              "summary": "12月14日工商時報與12月11日品牌頁。貼文數與已售數沒有統計。"
+            },
+            "observedDate": "2026-12-20",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "東森購物",
+              "url": "https://www.etmall.com.tw/i/8041180"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "靈芝萃取加上BODYBALANCE膠原胜肽、BCAA與蕎麥來源B群和D3",
+              "6.8公克獨立條包，寫成可直接入口",
+              "蜂蜜檸檬，每包24.8大卡"
+            ],
+            "marketingAngle": "把熟齡肌力補給做成不用量匙的條包。",
+            "targetAudience": "熟齡、想補胜肽又不想自己量粉的人。品牌頁也寫健走與重訓後的隨身補給。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "6.8公克×30包",
+            "price": 1380,
+            "priceNote": "代表價用東森網路價1380元，品牌店同一價格。市價寫2280元。食用方式是每日1到3包，份數是區間，每份價格留空，不硬算。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。沒有讀到買家負評。"
+            ],
+            "commonPraise": [
+              "待確認。沒有讀到買家好評。"
+            ],
+            "observedDate": "2026-12-20",
+            "platforms": [
+              {
+                "platform": "東森購物",
+                "rating": "待確認",
+                "ratingCount": "這次打開的頁面沒有評價則數。",
+                "url": "https://www.etmall.com.tw/i/8041180"
+              },
+              {
+                "platform": "工商時報",
+                "rating": "待確認",
+                "ratingCount": "新聞稿，沒有星等。",
+                "url": "https://www.ctee.com.tw/news/20261213700486-431205"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "launch_news",
+              "publisher": "工商時報",
+              "title": "工商時報小泌素賦肌胜肽精萃",
+              "url": "https://www.ctee.com.tw/news/20261213700486-431205",
+              "whatItContributes": "2026-12-14。寫醫療科技展初次亮相、每包6.8公克、30包、五大配方。沒有毫克與完整成分順序。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "trade_show",
+              "publisher": "台灣醫療科技展",
+              "title": "2026台灣醫療科技展",
+              "url": "https://expo.taiwan-healthcare.org/zh/",
+              "whatItContributes": "展期2026-12-03至12-06。用來把初次亮相的日期放在12月3日。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "東森購物",
+              "title": "東森小泌素賦肌胜肽精萃",
+              "url": "https://www.etmall.com.tw/i/8041180",
+              "whatItContributes": "網路價1380元、市價2280元、每日1到3包、廠商一曜再生、產地台灣。沒有完整成分表。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "brand_site",
+              "publisher": "一曜再生",
+              "title": "品牌頁小泌素賦肌胜肽精萃",
+              "url": "https://twugrm.com/%e5%b0%8f%e6%b3%8c%e7%b4%a0%e8%b3%a6%e8%82%8c%e8%83%9c%e8%82%bd%e7%b2%be%e8%90%83/",
+              "whatItContributes": "五大原料說明、24.8大卡、可直接食用。並寫成品人體結果還要再確認。沒有毫克。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "原生泌",
+              "title": "原生泌品牌店首頁",
+              "url": "https://www.twgmi.com/",
+              "whatItContributes": "賦肌胜肽精萃標2280元與1380元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "工商時報2026-12-14：醫療科技展初次亮相，每包6.8公克、每盒30包。",
+                "url": "https://www.ctee.com.tw/news/20261213700486-431205"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "東森頁市價2280元、網路價1380元，每日1到3包。",
+                "url": "https://www.etmall.com.tw/i/8041180"
+              }
+            ],
+            "whyTrending": "2026年12月醫療科技展才亮相的熟齡粉包，12月14日工商時報寫推出，東森已用網路價1380元在賣。"
+          },
+          "vendor": {
+            "brandOwner": "一曜再生醫學科技股份有限公司。東森頁廠商名稱這樣寫。品牌欄寫原生泌。",
+            "manufacturer": "未知。這次打開的頁面沒有製造廠名稱。",
+            "taiwanImporterOrDistributor": "一曜再生醫學科技股份有限公司。東森頁地址寫新北市中和區圓通路301號。沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "孕婦、小孩安心飲用是品牌句子，不是健康食品許可。0咖啡因要以瓶身0 mg/100 mL為準，不要寫成治療或助眠。",
+            "claimedBenefits": [
+              "佳格新聞稿：0咖啡因、無加糖，適合控糖、減少咖啡因，以及孕婦與小孩。這是品牌定位，不是這次讀到的檢驗報告。",
+              "佳格新聞稿：台灣韃靼蕎麥經脫殼與焙煎，再搭配南非國寶茶，入口清爽不苦澀。",
+              "瓶身營養標示：每瓶600毫升4.8大卡、糖0公克、咖啡因0 mg/100 mL。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "穀萃",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "瓶身：水、綜合穀物萃取液[水、蕎麥、大麥、博士茶（國寶茶）、香料]。咖啡因0 mg/100 mL。蕎麥與國寶茶毫克待確認。",
+                "name": "穀萃蕎麥國寶茶",
+                "price": "TWD 35／600毫升",
+                "pricePerServing": "TWD 35",
+                "url": "https://www.sfworldwide.com/news-products-page440"
+              },
+              {
+                "brand": "全家",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "全家行動購：水、蕎麥、大麥、菊苣纖維、糙米、決明子、南非國寶茶、維生素C鈉、小蘇打。每份350毫升12.8大卡。",
+                "name": "FMC黃金蕎麥茶",
+                "price": "TWD 30／700毫升，雷不雷寫全家單瓶價",
+                "pricePerServing": "TWD 30",
+                "url": "https://mart.family.com.tw/SalePage/Index/11132144"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：好市多450毫升×24入。這次沒有重讀該箱成分表。",
+                "name": "漢方水荷葉薏仁",
+                "price": "TWD 789／450毫升×24入，先前日報好市多價",
+                "pricePerServing": "TWD 32.88",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "新聞稿與瓶身成分不一致。若要做差異，包裝正面就把蕎麥、大麥、國寶茶與香料一次寫完。",
+              "全家FMC黃金蕎麥茶700毫升30元已含國寶茶與菊苣纖維。600毫升35元要能說出焙煎或產地差異，不能只寫無糖。",
+              "每瓶4.8大卡、糖0公克可以當規格，不要延伸成代謝或助眠功效。",
+              "PTT寫不好買。超商限定新品要把鋪貨寫進上市溝通，否則討論停在找不到貨。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從佳格2026-07-07新聞稿看到7-ELEVEN首發，再用民視、MoneyDJ同日稿與壹蘋隔日稿交叉，沒有跨月。完整成分與營養標示來自PTT買家秀瓶身照，新聞稿沒有寫大麥與香料，所以配方以瓶身為準。IG、FB、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。趨勢用品牌稿、新聞與PTT。",
+            "scoutDate": "2026-12-20"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "瓶身：含有牛奶、芒果、大豆、堅果類、芝麻及其製品。本產品含有含麩質之穀物。新聞稿寫孕婦、小孩也能飲用，這是品牌句子。",
+            "fullIngredientList": "PTT買家秀瓶身：水、綜合穀物萃取液[水、蕎麥、大麥、博士茶（國寶茶）、香料]。佳格新聞稿只寫台灣在地韃靼蕎麥與南非國寶茶，沒有寫大麥與香料。瓶身另寫咖啡因含量0 mg/100 mL。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。新聞稿寫台灣在地韃靼蕎麥，瓶身沒有毫克。",
+                "brandedIngredient": "",
+                "name": "蕎麥"
+              },
+              {
+                "amountPerServing": "待確認。新聞稿寫南非國寶茶，瓶身沒有毫克。",
+                "brandedIngredient": "",
+                "name": "博士茶（國寶茶）"
+              },
+              {
+                "amountPerServing": "待確認。瓶身綜合穀物萃取液有大麥，新聞稿沒有寫，也沒有毫克。",
+                "brandedIngredient": "",
+                "name": "大麥"
+              },
+              {
+                "amountPerServing": "瓶身寫0 mg/100 mL。",
+                "brandedIngredient": "",
+                "name": "咖啡因"
+              }
+            ],
+            "suggestedUsage": "瓶身沒有每日瓶數。新聞稿寫工作補水、午後與晚間都可飲用。開瓶後請冷藏並儘速飲用。"
+          },
+          "id": "gucui-buckwheat-rooibos-tea",
+          "images": [
+            {
+              "caption": "佳格新聞稿產品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260708/COVER2.jpg"
+            },
+            {
+              "caption": "PTT買家秀瓶身成分與營養標示",
+              "labelImage": true,
+              "localPath": "",
+              "source": "buyer_review",
+              "url": "https://i.meee.com.tw/ZQ9Bi3Y.jpg"
+            },
+            {
+              "caption": "PTT買家秀瓶身正面",
+              "labelImage": false,
+              "localPath": "",
+              "source": "buyer_review",
+              "url": "https://i.meee.com.tw/zIKnviN.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07-07",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.sfworldwide.com/news-products-page440",
+              "https://www.ftvnews.com.tw/news/detail/2026707W0474",
+              "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=21dcaa76-453c-4756-aa45-d970e578da16"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "600毫升。新聞稿寫建議售價35元、全台7-ELEVEN限定。",
+                "platform": "7-ELEVEN",
+                "price": 35,
+                "url": "https://www.sfworldwide.com/news-products-page440"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "佳格2026年7月7日新聞稿寫穀萃蕎麥國寶茶即日起在全台7-ELEVEN上市，民視與MoneyDJ同一天重述600毫升35元，壹蘋在7月8日仍寫同一組規格。便利商店無咖啡因蕎麥茶已有全家FMC黃金蕎麥茶700毫升30元，這款容量較小、單瓶貴5元，但品牌稿把韃靼蕎麥與國寶茶寫成差異。瓶身成分還有大麥與香料，新聞稿沒有寫這兩項，買方若只看稿會以為只有蕎麥與國寶茶。機會是佳格用新品牌佔超商晚間無咖啡因茶。風險是每瓶只有4.8大卡、沒有保健功效數字，孕婦小孩安心飲用這類句子仍要對食品廣告界線。",
+            "similarProductsInTaiwan": []
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌稿主視覺寫0咖啡因、無加糖，並放600毫升瓶身。",
+                "url": "https://www.sfworldwide.com/news-products-page440"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "職人精研，萃鍊一味。無糖、0咖啡因，全天候暖心陪伴。",
+            "promotions": [
+              "新聞稿建議售價35元。",
+              "PTT 2026-09-24寫門市兩瓶55元。"
+            ]
+          },
+          "names": {
+            "brand": "穀萃",
+            "formFactor": "drink",
+            "productEn": "GRAIN ESSENCE。PTT買家秀瓶身印這個英文，佳格新聞稿只用中文品名。",
+            "productZh": "穀萃蕎麥國寶茶",
+            "variant": "600毫升"
+          },
+          "packaging": {
+            "flavours": [
+              "蕎麥國寶茶"
+            ],
+            "formFactor": "drink",
+            "packSize": "600毫升",
+            "packagingNotes": "利樂包。瓶身寫使用台灣在地韃靼蕎麥、多層次穀物清香、0咖啡因無加糖。保存期限16天，需冷藏。",
+            "servings": "1瓶。瓶身營養標示以600毫升為一份。",
+            "userExperience": "PTT開箱寫順口，但國寶茶味不明顯，比較像淡麥茶加一點冬瓜茶香，並推測可能與香料有關。品牌稿寫清爽不苦澀。",
+            "variants": [
+              "600毫升"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://pttfoodtravel.com/CVS/1gjGoopo",
+              "summary": "2026-07-07品牌稿、民視、MoneyDJ同一波。PTT 2026-09-24有一篇開箱與數則推文。沒有統計超商銷量。"
+            },
+            "observedDate": "2026-12-20",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "7-ELEVEN",
+              "url": "https://www.sfworldwide.com/news-products-page440"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "0咖啡因、無加糖，600毫升建議售價35元",
+              "台灣韃靼蕎麥搭配南非國寶茶",
+              "全台7-ELEVEN限定販售"
+            ],
+            "marketingAngle": "把穀物專業做成超商架上隨時可拿的無咖啡因瓶茶。",
+            "targetAudience": "想喝無糖、無咖啡因瓶裝茶的上班族，以及新聞稿點名的孕婦與兒童情境。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "600毫升",
+            "price": 35,
+            "priceNote": "代表價用佳格新聞稿建議售價35元，一瓶當一份，35/1=35。PTT 2026-09-24寫門市35元、兩瓶55元，兩瓶價是促銷，不拿來當單瓶代表價。",
+            "pricePerServing": 35,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "PTT開箱寫喝不太出國寶茶味，比較像淡麥茶加一點冬瓜茶香。",
+              "PTT留言寫不好買，要多跑幾家。"
+            ],
+            "commonPraise": [
+              "PTT開箱寫順口，戒糖戒咖啡因時可當選擇。",
+              "PTT推文寫無糖、有蕎麥與大麥香氣，可嘗鮮。"
+            ],
+            "observedDate": "2026-12-20",
+            "platforms": [
+              {
+                "platform": "PTT CVS",
+                "rating": 85,
+                "ratingCount": "單篇開箱自評85分，不是平台平均。",
+                "url": "https://pttfoodtravel.com/CVS/1gjGoopo"
+              },
+              {
+                "platform": "民視新聞",
+                "rating": "待確認",
+                "ratingCount": "新聞稿，沒有星等。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "brand_pr",
+              "publisher": "佳格食品集團",
+              "title": "佳格推出穀萃蕎麥國寶茶",
+              "url": "https://www.sfworldwide.com/news-products-page440",
+              "whatItContributes": "2026-07-07。即日起7-ELEVEN限定、600毫升、建議售價35元、0咖啡因無加糖。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "brand_pr",
+              "publisher": "佳格食品集團",
+              "title": "佳格穀萃品牌布局稿",
+              "url": "https://www.sfworldwide.com/news-products-page441",
+              "whatItContributes": "同日另一則品牌稿，重述首發品名、容量、售價與通路，並引用無咖啡因即飲茶市場數字。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "launch_news",
+              "publisher": "民視新聞網",
+              "title": "民視穀萃蕎麥國寶茶全新上市",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474",
+              "whatItContributes": "2026-07-07 14:59。與品牌稿同一天，規格與售價相同。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "launch_news",
+              "publisher": "MoneyDJ",
+              "title": "MoneyDJ佳格推出穀萃",
+              "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=21dcaa76-453c-4756-aa45-d970e578da16",
+              "whatItContributes": "2026-07-07 17:10。寫佳格今日指出並即日起7-ELEVEN販售。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "launch_news",
+              "publisher": "壹蘋新聞網",
+              "title": "壹蘋穀萃蕎麥國寶茶",
+              "url": "https://news.nextapple.com/press/20260708/82D8DE08F9D33BD2502D41CDAC599860",
+              "whatItContributes": "2026-07-08。隔日仍寫同一規格與35元，沒有跨月。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "buyer_review",
+              "publisher": "PTT美食旅遊區轉載",
+              "title": "PTT CVS穀萃蕎麥國寶茶開箱",
+              "url": "https://pttfoodtravel.com/CVS/1gjGoopo",
+              "whatItContributes": "2026-09-24。門市價、口味心得，以及瓶身成分與營養標示照片。完整成分以這張標示為準。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "全家行動購",
+              "title": "全家FMC黃金蕎麥茶箱購頁",
+              "url": "https://mart.family.com.tw/SalePage/Index/11132144",
+              "whatItContributes": "競品成分與700毫升規格。單瓶30元用雷不雷全家價，這頁是箱購600元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "佳格2026-07-07新聞稿寫即日起全台7-ELEVEN限定販售，600毫升建議售價35元。",
+                "url": "https://www.sfworldwide.com/news-products-page440"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "民視2026-07-07同日寫全新上市，規格與售價和品牌稿相同。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "PTT CVS 2026-09-24有開箱，寫35元、兩瓶55元，並附瓶身成分與營養標示照片。",
+                "url": "https://pttfoodtravel.com/CVS/1gjGoopo"
+              }
+            ],
+            "whyTrending": "佳格2026年7月7日用新品牌穀萃切進7-ELEVEN無糖茶，主打0咖啡因與無加糖。9月PTT仍有人買不到。"
+          },
+          "vendor": {
+            "brandOwner": "佳格食品股份有限公司。新聞稿頁尾寫佳格食品集團，瓶身製造商寫佳格食品股份有限公司。",
+            "manufacturer": "佳格食品股份有限公司。PTT買家秀瓶身製造商欄這樣寫，地址桃園市中壢區吉林路13號。",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司。瓶身原產地台灣，沒有另寫進口商。販售通路是全台7-ELEVEN。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "高纖高蛋白是品名，菊苣纖維公克沒有寫，不要自行補每日纖維數字。蛋白質8.5克以好市多商品敘述為準。",
+            "claimedBenefits": [
+              "好市多商品敘述：每份提供8.5克蛋白質，100%純漿還原豆漿，無額外添加糖。",
+              "好市多商品敘述：口感醇厚、豆香十足，一粉多用，可飲用也可搭配料理。",
+              "好市多商品敘述：嚴選非基因改造黃豆。這是通路句子，不是這次讀到的檢驗。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "健司",
+                "formFactor": "powder",
+                "isThisProduct": true,
+                "keyIngredients": "豆漿粉、菊苣纖維。每份蛋白質8.5克。菊苣纖維公克待確認。",
+                "name": "每日元氣高纖高蛋白豆漿",
+                "price": "TWD 429／30公克×24包，好市多線上",
+                "pricePerServing": "TWD 17.88",
+                "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+              },
+              {
+                "brand": "里仁",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "里仁官網：豆漿粉、菊糖。每包以200毫升溫水沖泡。蛋白質克數這次沒有從官網讀到。",
+                "name": "高纖豆漿粉",
+                "price": "TWD 380／25公克×20包，里仁官網",
+                "pricePerServing": "TWD 19",
+                "url": "https://www.leezen.com.tw/product/detail/369"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：燕麥風味植物蛋白飲。這次沒有重讀該瓶營養標示。",
+                "name": "純植蛋白奶",
+                "price": "TWD 39／375毫升，先前日報寫的全家單罐觀察價",
+                "pricePerServing": "TWD 39",
+                "url": "https://www.sfworldwide.com/news-products-page436"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "品名寫高纖，成分只有菊苣纖維、沒有公克。若要做差異，把每包纖維克數印在蛋白質8.5克旁邊。",
+              "里仁高纖豆漿粉用菊糖、單盒380元。好市多箱要寫清楚一包價格與沖泡水量，才好跟20包盒裝比。",
+              "官網沒有每日包數。早餐情境可以寫一包，但不要自行寫成每日建議量。",
+              "賣場399元與線上429元並存。通路價要分開寫，不要只拿較低的賣場價當代表價。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從好市多商品頁讀到完整成分、429元與每份8.5克蛋白質，再用好市價雷達與雷不雷的2026-12-12、好物情報站2026-12-13對上台灣上架日，沒有跨月。完整營養標示與菊苣纖維公克沒有讀到。賣場399元只當通路價，代表價用線上429元。這次沒有找到這款在好市多以外的更早上市日。IG、FB、抖音、蝦皮、momo、露天沒有對到可核對的上市貼文。趨勢用好市多、雷達、雷不雷與商品異動頁。",
+            "scoutDate": "2026-12-20"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "好市多頁：含大豆及其製品。含菊苣纖維，過量可能脹氣或腸胃不適。全素。",
+            "fullIngredientList": "好市多規格表：豆漿粉、菊苣纖維。商品敘述寫無額外添加糖、無添加人工香料、色素、防腐劑及賦形劑，100%純漿還原豆漿，嚴選非基因改造黃豆。菊苣纖維與蛋白質以外的營養數字這次沒有讀到。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "好市多商品敘述寫每份提供8.5克蛋白質。完整營養標示這次沒有讀到。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "待確認。成分表有菊苣纖維，沒有每包公克。",
+                "brandedIngredient": "",
+                "name": "菊苣纖維"
+              },
+              {
+                "amountPerServing": "待確認。成分表第一項，沒有另寫大豆蛋白毫克。",
+                "brandedIngredient": "",
+                "name": "豆漿粉"
+              }
+            ],
+            "suggestedUsage": "好市多寫冷沖、熱沖皆可，可飲用也可搭配料理。注意事項寫避免滾水，建議溫水沖泡並充分攪拌。每日包數沒有寫。"
+          },
+          "id": "kenji-high-fiber-soy-milk",
+          "images": [
+            {
+              "caption": "好市多商品圖",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://www.costco.com.tw/medias/sys_master/images/he2/h83/526375666810910.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-12",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://radar.8890.tw/p/164594",
+              "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85",
+              "https://goodsweekly.com/daily/2026-12-13"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30公克×24包",
+                "platform": "好市多線上",
+                "price": 429,
+                "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30公克×24包。雷達寫2026-12-18賣場標籤。",
+                "platform": "好市多賣場",
+                "price": 399,
+                "url": "https://radar.8890.tw/p/164594"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "好市價雷達與雷不雷都寫台灣好市多線上從2026年12月12日起有這箱429元，好物情報站12月13日仍列為新上架，沒有跨月。線上429元、24包，一包17.88元；12月18日賣場標籤是399元，兩種價格都留著。里仁高纖豆漿粉官網380元、25公克×20包，成分是豆漿粉與菊糖，每包單價19元，這款每包蛋白質寫8.5克、纖維來源改成菊苣。機會是好市多家庭箱加上無加糖與高蛋白數字。風險是完整營養標示與菊苣纖維公克沒有公開，高纖兩個字目前只能對到成分表有菊苣纖維。",
+            "similarProductsInTaiwan": []
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "好市多商品敘述把無加糖、8.5克蛋白質與冷熱沖泡寫在同一段。",
+                "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "無加糖高纖高蛋白豆漿，每份8.5克蛋白質，冷沖熱沖皆可。",
+            "promotions": [
+              "好市多線上429元，含運。",
+              "好市價雷達寫2026-12-18賣場標籤399元。"
+            ]
+          },
+          "names": {
+            "brand": "健司",
+            "formFactor": "powder",
+            "productEn": "Kenji Daily Vitality High-Fiber High-Protein Soy Milk Powder",
+            "productZh": "每日元氣高纖高蛋白豆漿",
+            "variant": "30公克×24包"
+          },
+          "packaging": {
+            "flavours": [
+              "原味豆漿"
+            ],
+            "formFactor": "powder",
+            "packSize": "30公克×24包",
+            "packagingNotes": "獨立小包。好市多寫開封後請儘速食用。總重720公克。",
+            "servings": "24。一包30公克當一份。每日包數官網沒有寫。",
+            "userExperience": "待確認。沒有讀到買家對沖泡口感的評價。官網只寫口感醇厚、豆香十足，並提醒避免滾水以免結塊。",
+            "variants": [
+              "30公克×24包"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://goodsweekly.com/daily/2026-12-13",
+              "summary": "12月12日上架後，雷不雷、好市價雷達與12月13日商品異動頁有紀錄。Threads有好市多新品整理提到賣場399元。沒有統計已售數。"
+            },
+            "observedDate": "2026-12-20",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好市多",
+              "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每份8.5克蛋白質，成分只有豆漿粉與菊苣纖維",
+              "無額外添加糖，全素，冷沖熱沖皆可",
+              "好市多24包箱，線上一包約17.88元"
+            ],
+            "marketingAngle": "把高蛋白豆漿做成好市多一次買齊的隨身包。",
+            "targetAudience": "想在家沖無加糖豆漿、又要植物蛋白與纖維的家庭與早餐族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30公克×24包",
+            "price": 429,
+            "priceNote": "代表價用好市多線上429元。官網寫每份8.5克蛋白質、一包30公克，一包當一份，429/24=17.875，記17.88，與官網每包17.88元一致。雷達寫12月18日賣場標籤399元，399/24=16.625，不拿賣場價當代表價。官網沒有寫每日幾包。",
+            "pricePerServing": 17.88,
+            "servings": 24
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。沒有讀到買家負評。好市多注意事項寫蛋白質含量高，滾水容易結塊。"
+            ],
+            "commonPraise": [
+              "待確認。沒有讀到買家好評。"
+            ],
+            "observedDate": "2026-12-20",
+            "platforms": [
+              {
+                "platform": "好市多線上",
+                "rating": "待確認",
+                "ratingCount": "這次打開的頁面沒有星等。",
+                "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+              },
+              {
+                "platform": "雷不雷",
+                "rating": "待確認",
+                "ratingCount": "頁面寫還沒有人投票。",
+                "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "Costco好市多",
+              "title": "好市多健司每日元氣高纖高蛋白豆漿",
+              "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594",
+              "whatItContributes": "線上429元、成分豆漿粉與菊苣纖維、每份8.5克蛋白質、全素、真弓通商、產地台灣。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "好市價雷達",
+              "title": "好市價雷達164594",
+              "url": "https://radar.8890.tw/p/164594",
+              "whatItContributes": "2026/12/12起線上429元沒變。12月18日賣場標籤399元。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "雷不雷",
+              "title": "雷不雷健司高纖高蛋白豆漿",
+              "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85",
+              "whatItContributes": "官網首次出現2026/12/12，價格紀錄同一天429元。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "好物情報站",
+              "title": "好物情報站2026-12-13商品異動",
+              "url": "https://goodsweekly.com/daily/2026-12-13",
+              "whatItContributes": "2026-12-13把健司每日元氣高纖高蛋白豆漿列為新上架，品號164594。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "brand_site",
+              "publisher": "里仁",
+              "title": "里仁高纖豆漿粉",
+              "url": "https://www.leezen.com.tw/product/detail/369",
+              "whatItContributes": "競品：380元、500公克20包、成分豆漿粉與菊糖。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "好市價雷達寫164594線上429元，2026/12/12起價格沒變過。12月18日賣場標籤399元。",
+                "url": "https://radar.8890.tw/p/164594"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "雷不雷寫官網首次出現2026/12/12，線上429元，每份8.5克蛋白質。",
+                "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "好市多線上頁標429元、成分豆漿粉與菊苣纖維、全素、每份8.5克蛋白質。",
+                "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+              }
+            ],
+            "whyTrending": "2026年12月12日台灣好市多才出現這箱無加糖高蛋白豆漿粉，隔日商品異動頁仍列為新上架。"
+          },
+          "vendor": {
+            "brandOwner": "健司。好市多品牌欄寫 Kenji 健司。",
+            "manufacturer": "未知。好市多頁把製造/委製/進口商寫成台灣真弓通商股份有限公司，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "台灣真弓通商股份有限公司。好市多頁地址台北市內湖區內湖路一段91巷35弄40號1樓。食品業者登錄字號 A-179995261-00000-6。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "30分鐘有感吸收、延長青春、水潤彈力是品牌句子，不能寫成這款食品的療效。每包膠原毫克官方頁沒有寫，不要把社群貼文的2000毫克當成標示。",
+            "claimedBenefits": [
+              "官方商城：500Da極小分子，30分鐘有感吸收。這是品牌句子，不是這次讀到的人體結果。",
+              "官方商城：神經醯胺、生物素、玻尿酸、維生素C，並寫不含雌激素、不含甜味劑、無腥味。",
+              "誠品頁：專利魚膠原蛋白搭配維生素C，並寫余甘子、時鐘果籽、玻尿酸與米胚芽神經醯胺。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "陽明生醫",
+                "formFactor": "other",
+                "isThisProduct": true,
+                "keyIngredients": "專利魚膠原蛋白，官方寫500Da。每包毫克待確認。另有維生素C、透明質酸鈉、神經醯胺、生物素。",
+                "name": "極耀膠原凍",
+                "price": "TWD 1380／14包",
+                "pricePerServing": "待確認。每日1至2包。",
+                "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：每包魚膠原6000毫克。",
+                "name": "娘家美日膠原青春飲",
+                "price": "TWD 850／10包，先前日報PChome價",
+                "pricePerServing": "TWD 85",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "brand": "乖乖生技",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：升級款每包毫克待確認，不套用原版1500毫克。",
+                "name": "水光燕窩酸膠原蛋白",
+                "price": "TWD 1580／28包，先前日報官網價",
+                "pricePerServing": "TWD 56.43",
+                "url": "https://www.kuaikuaibio.com.tw/"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "官方頁沒有每包膠原毫克。若要做差異，把500Da與每包毫克印在同一行，不要只寫小分子。",
+              "每日1至2包時不要只寫盒價。14包在每日2包時只有7天，要跟10包飲品的天數分開比。",
+              "成分表有砂糖。官方寫不含甜味劑，文案應同時寫含糖，避免買方以為無糖。",
+              "30分鐘有感吸收不要寫成吸收保證。社群貼文的2000毫克在官方頁核對前不要上包裝。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從品牌Threads 2026-07-20看到新品極耀膠原凍，再用官方商城、康是美與誠品對上現售價格與完整成分。第二則獨立的7月20日上市頁這次沒有找到；誠品圖檔路徑是2026年8月，10月Threads仍稱新出，所以上市日寫2026-07，並在日報註記交叉比其他四筆弱。每包膠原毫克官方頁沒有，不採用社群貼文的2000毫克。每日包數是區間，每份價格留空。IG、FB、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。",
+            "scoutDate": "2026-12-20"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官方商城：含有魚類、含麩質之穀物類。吞嚥困難者請小心食用。葷。特殊體質者先諮詢醫師或專業醫療人員。",
+            "fullIngredientList": "官方商城：水、砂糖、專利魚膠原蛋白、果凍粉(鹿角菜膠、蒟蒻粉、氯化鉀、葡萄糖、關華豆膠)、檸檬酸、香料、流行鏈球菌發酵物(含透明質酸鈉)、專利余甘子萃取物、乳化劑(水、椰子油、澱粉)、維生素C、米胚芽萃取物[β-環狀糊精、米胚芽萃取物(含神經醯胺)]、專利時鐘果籽萃取物[百香果籽萃取物(含白皮杉醇)、糊精]、蕎麥粉(含生物素)。魚膠原蛋白與各複方毫克官方頁沒有寫。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。官方頁寫平均分子量500Da，沒有每包毫克。Threads使用者貼文寫一條2000毫克，官方頁沒有重寫，不採用。",
+                "brandedIngredient": "",
+                "name": "專利魚膠原蛋白"
+              },
+              {
+                "amountPerServing": "待確認。成分表有維生素C，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "待確認。來自流行鏈球菌發酵物，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "透明質酸鈉"
+              },
+              {
+                "amountPerServing": "待確認。來自米胚芽萃取物，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "神經醯胺"
+              },
+              {
+                "amountPerServing": "待確認。來自蕎麥粉，沒有微克。",
+                "brandedIngredient": "",
+                "name": "生物素"
+              }
+            ],
+            "suggestedUsage": "官方商城：成人每日1至2包，可直接食用，多食無益。每日包數是區間。"
+          },
+          "id": "yangming-jiyao-collagen-jelly",
+          "images": [
+            {
+              "caption": "官方商城商品圖，盒面印極耀膠原凍與Aurora Collagen Jelly",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12035809/0/639322410835800000?v=1"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07",
+            "launchDateBasis": "social_post",
+            "launchDateSources": [
+              "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+              "https://www.eslite.com/product/100F2315532683209999009"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "15克×14包",
+                "platform": "陽明生醫官方商城",
+                "price": 1380,
+                "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "14入",
+                "platform": "康是美網購",
+                "price": 1380,
+                "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "14包／盒。頁面劃線價1380元。",
+                "platform": "誠品線上",
+                "price": 1242,
+                "url": "https://www.eslite.com/product/100F2315532683209999009"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "品牌Threads 2026年7月20日把極耀膠原凍寫成新品，並指向寶雅；誠品商品圖路徑落在2026年8月，10月4日仍有人在Threads稱陽明生醫新出的膠原果凍，所以上市月份記2026-07，沒有第二則把日期寫成7月20日的獨立頁。官方商城與康是美14包1380元，每日1至2包，每份價格不算；誠品線上1242元。娘家美日膠原青春飲先前日報是10包850元、每包6000毫克，這款官方頁沒有每包膠原毫克，買方目前只能比劑型與盒價。機會是果凍條加上藥妝與官方商城同步鋪貨。風險是膠原毫克沒有公開，30分鐘有感吸收這類句子有宣稱風險，而且上市日交叉仍比同日報其他四筆弱。",
+            "similarProductsInTaiwan": []
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官方商城主圖寫500Da、神經醯胺、生物素、玻尿酸與維生素C。",
+                "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "品牌公開徵求合作創作者",
+                "platform": "Threads",
+                "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP"
+              }
+            ],
+            "keyMessaging": "極致透亮澎潤。500Da小分子膠原果凍。",
+            "promotions": [
+              "官方商城14包1380元。",
+              "官方商城6日體驗組6包499元、新客2包249元。",
+              "官方商城寫派對機能保健任3件77折，期間2026-12-13至12-27。"
+            ]
+          },
+          "names": {
+            "brand": "陽明生醫",
+            "formFactor": "other",
+            "productEn": "Aurora Collagen Jelly。官方商城商品圖印這個英文。",
+            "productZh": "極耀膠原凍",
+            "variant": "15克×14包"
+          },
+          "packaging": {
+            "flavours": [
+              "待確認。官方頁沒有寫口味名。"
+            ],
+            "formFactor": "other",
+            "packSize": "15克×14包",
+            "packagingNotes": "條狀果凍。官方寫每包15克、1包22大卡、常溫2年。商品圖印Aurora Collagen Jelly。",
+            "servings": "待確認。每日1至2包，14包不是固定日份。",
+            "userExperience": "待確認。沒有讀到買家對口感的評價。官方只寫可直接食用、無腥味。",
+            "variants": [
+              "14包×1盒",
+              "2包體驗組",
+              "6包體驗組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+              "summary": "品牌Threads 2026-07-20徵創作者。2026-10-04有一則詢問成分的Threads。沒有統計hashtag則數。"
+            },
+            "observedDate": "2026-12-20",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "陽明生醫官方商城",
+              "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "500Da專利魚膠原蛋白做成條狀果凍",
+              "加上維生素C、玻尿酸、神經醯胺與生物素",
+              "官方寫不含雌激素、不含甜味劑、無腥味"
+            ],
+            "marketingAngle": "把小分子魚膠原做成藥妝通路拿了就走的果凍條。",
+            "targetAudience": "想吃膠原又不想沖粉的人。官方頁寫孕哺期安心配方，這是品牌句子。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "15克×14包",
+            "price": 1380,
+            "priceNote": "代表價用官方商城與康是美1380元。誠品線上1242元、劃線1380元。食用方式是每日1至2包，份數是區間，每份價格留空，不硬算。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。沒有讀到具體負評。Threads貼文在問果凍與粉末吸收是否不同，不是食用抱怨。"
+            ],
+            "commonPraise": [
+              "官方商城僅見1則五星，沒有寫出口味細節。"
+            ],
+            "observedDate": "2026-12-20",
+            "platforms": [
+              {
+                "platform": "陽明生醫官方商城",
+                "rating": 5,
+                "ratingCount": 1,
+                "url": "https://www.ymmall.com.tw/SalePage/Index/12035809"
+              },
+              {
+                "platform": "Threads",
+                "rating": "待確認",
+                "ratingCount": "單則詢問貼文，沒有星等。",
+                "url": "https://www.threads.com/@wei__212/post/DeF6pQvEz10"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-20",
+              "channel": "social",
+              "publisher": "陽明生醫 Threads",
+              "title": "陽明生醫Threads徵求極耀膠原凍創作者",
+              "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+              "whatItContributes": "2026-07-20。品牌把極耀膠原凍寫成新品，並寫寶雅看得到。沒有價格與成分表。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "陽明生醫",
+              "title": "陽明生醫官方商城極耀膠原凍",
+              "url": "https://www.ymmall.com.tw/SalePage/Index/12027998",
+              "whatItContributes": "14包1380元、完整成分、每日1至2包、15克、22大卡、葷。沒有每包膠原毫克。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "brand_site",
+              "publisher": "陽明生醫",
+              "title": "陽明生醫新品上市分類",
+              "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990",
+              "whatItContributes": "極耀膠原凍仍放在新品上市分類，並列體驗組價格。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "康是美網購",
+              "title": "康是美極耀膠原凍14入",
+              "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790",
+              "whatItContributes": "通路價1380元，劑型寫果凍狀。沒有上架日。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "ecommerce",
+              "publisher": "誠品線上",
+              "title": "誠品線上極耀膠原凍",
+              "url": "https://www.eslite.com/product/100F2315532683209999009",
+              "whatItContributes": "售價1242元、劃線1380元、負責廠商陽明生醫、每日1-2包。商品圖路徑含2026/08/13，只能證明至遲8月已有通路圖，不當7月20日的第二來源。"
+            },
+            {
+              "accessed": "2026-12-20",
+              "channel": "social",
+              "publisher": "Threads",
+              "title": "Threads詢問陽明生醫新出膠原果凍",
+              "url": "https://www.threads.com/@wei__212/post/DeF6pQvEz10",
+              "whatItContributes": "2026-10-04。仍稱新出，並列500Da與複方。貼文寫的2000毫克官方頁沒有重寫，不採用。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-20",
+                "platform": "threads",
+                "signal": "品牌帳號2026-07-20寫新品極耀膠原凍，並寫寶雅beauty看得到。",
+                "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "官方商城新品上市分類仍掛極耀膠原凍，14包1380元。",
+                "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990"
+              },
+              {
+                "observedDate": "2026-12-20",
+                "platform": "other",
+                "signal": "康是美網購14入標1380元。",
+                "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790"
+              }
+            ],
+            "whyTrending": "陽明生醫2026年7月在Threads把極耀膠原凍當新品找創作者，12月官方商城、康是美與誠品仍在賣14包盒。"
+          },
+          "vendor": {
+            "brandOwner": "陽明生醫股份有限公司。官方商城頁尾這樣寫。",
+            "manufacturer": "未知。誠品頁把製造廠商或國內負責廠商寫成陽明生醫股份有限公司，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "陽明生醫股份有限公司。誠品頁地址新北市中和區橋和路116號4樓。沒有另寫進口商。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-20 保健新品"
+    },
+    {
+      "channelsCovered": [
         "news",
         "influencer",
         "ecommerce",
@@ -21795,6 +23309,321 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "孕婦、小孩安心飲用是品牌句子，不是健康食品許可。0咖啡因要以瓶身0 mg/100 mL為準，不要寫成治療或助眠。",
+        "claimedBenefits": [
+          "佳格新聞稿：0咖啡因、無加糖，適合控糖、減少咖啡因，以及孕婦與小孩。這是品牌定位，不是這次讀到的檢驗報告。",
+          "佳格新聞稿：台灣韃靼蕎麥經脫殼與焙煎，再搭配南非國寶茶，入口清爽不苦澀。",
+          "瓶身營養標示：每瓶600毫升4.8大卡、糖0公克、咖啡因0 mg/100 mL。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "穀萃",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "瓶身：水、綜合穀物萃取液[水、蕎麥、大麥、博士茶（國寶茶）、香料]。咖啡因0 mg/100 mL。蕎麥與國寶茶毫克待確認。",
+            "name": "穀萃蕎麥國寶茶",
+            "price": "TWD 35／600毫升",
+            "pricePerServing": "TWD 35",
+            "url": "https://www.sfworldwide.com/news-products-page440"
+          },
+          {
+            "brand": "全家",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "全家行動購：水、蕎麥、大麥、菊苣纖維、糙米、決明子、南非國寶茶、維生素C鈉、小蘇打。每份350毫升12.8大卡。",
+            "name": "FMC黃金蕎麥茶",
+            "price": "TWD 30／700毫升，雷不雷寫全家單瓶價",
+            "pricePerServing": "TWD 30",
+            "url": "https://mart.family.com.tw/SalePage/Index/11132144"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：好市多450毫升×24入。這次沒有重讀該箱成分表。",
+            "name": "漢方水荷葉薏仁",
+            "price": "TWD 789／450毫升×24入，先前日報好市多價",
+            "pricePerServing": "TWD 32.88",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "新聞稿與瓶身成分不一致。若要做差異，包裝正面就把蕎麥、大麥、國寶茶與香料一次寫完。",
+          "全家FMC黃金蕎麥茶700毫升30元已含國寶茶與菊苣纖維。600毫升35元要能說出焙煎或產地差異，不能只寫無糖。",
+          "每瓶4.8大卡、糖0公克可以當規格，不要延伸成代謝或助眠功效。",
+          "PTT寫不好買。超商限定新品要把鋪貨寫進上市溝通，否則討論停在找不到貨。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從佳格2026-07-07新聞稿看到7-ELEVEN首發，再用民視、MoneyDJ同日稿與壹蘋隔日稿交叉，沒有跨月。完整成分與營養標示來自PTT買家秀瓶身照，新聞稿沒有寫大麥與香料，所以配方以瓶身為準。IG、FB、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。趨勢用品牌稿、新聞與PTT。",
+        "scoutDate": "2026-12-20"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "瓶身：含有牛奶、芒果、大豆、堅果類、芝麻及其製品。本產品含有含麩質之穀物。新聞稿寫孕婦、小孩也能飲用，這是品牌句子。",
+        "fullIngredientList": "PTT買家秀瓶身：水、綜合穀物萃取液[水、蕎麥、大麥、博士茶（國寶茶）、香料]。佳格新聞稿只寫台灣在地韃靼蕎麥與南非國寶茶，沒有寫大麥與香料。瓶身另寫咖啡因含量0 mg/100 mL。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。新聞稿寫台灣在地韃靼蕎麥，瓶身沒有毫克。",
+            "brandedIngredient": "",
+            "name": "蕎麥"
+          },
+          {
+            "amountPerServing": "待確認。新聞稿寫南非國寶茶，瓶身沒有毫克。",
+            "brandedIngredient": "",
+            "name": "博士茶（國寶茶）"
+          },
+          {
+            "amountPerServing": "待確認。瓶身綜合穀物萃取液有大麥，新聞稿沒有寫，也沒有毫克。",
+            "brandedIngredient": "",
+            "name": "大麥"
+          },
+          {
+            "amountPerServing": "瓶身寫0 mg/100 mL。",
+            "brandedIngredient": "",
+            "name": "咖啡因"
+          }
+        ],
+        "suggestedUsage": "瓶身沒有每日瓶數。新聞稿寫工作補水、午後與晚間都可飲用。開瓶後請冷藏並儘速飲用。"
+      },
+      "id": "gucui-buckwheat-rooibos-tea",
+      "images": [
+        {
+          "caption": "佳格新聞稿產品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260708/COVER2.jpg"
+        },
+        {
+          "caption": "PTT買家秀瓶身成分與營養標示",
+          "labelImage": true,
+          "localPath": "",
+          "source": "buyer_review",
+          "url": "https://i.meee.com.tw/ZQ9Bi3Y.jpg"
+        },
+        {
+          "caption": "PTT買家秀瓶身正面",
+          "labelImage": false,
+          "localPath": "",
+          "source": "buyer_review",
+          "url": "https://i.meee.com.tw/zIKnviN.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07-07",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.sfworldwide.com/news-products-page440",
+          "https://www.ftvnews.com.tw/news/detail/2026707W0474",
+          "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=21dcaa76-453c-4756-aa45-d970e578da16"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "600毫升。新聞稿寫建議售價35元、全台7-ELEVEN限定。",
+            "platform": "7-ELEVEN",
+            "price": 35,
+            "url": "https://www.sfworldwide.com/news-products-page440"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "佳格2026年7月7日新聞稿寫穀萃蕎麥國寶茶即日起在全台7-ELEVEN上市，民視與MoneyDJ同一天重述600毫升35元，壹蘋在7月8日仍寫同一組規格。便利商店無咖啡因蕎麥茶已有全家FMC黃金蕎麥茶700毫升30元，這款容量較小、單瓶貴5元，但品牌稿把韃靼蕎麥與國寶茶寫成差異。瓶身成分還有大麥與香料，新聞稿沒有寫這兩項，買方若只看稿會以為只有蕎麥與國寶茶。機會是佳格用新品牌佔超商晚間無咖啡因茶。風險是每瓶只有4.8大卡、沒有保健功效數字，孕婦小孩安心飲用這類句子仍要對食品廣告界線。",
+        "similarProductsInTaiwan": []
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌稿主視覺寫0咖啡因、無加糖，並放600毫升瓶身。",
+            "url": "https://www.sfworldwide.com/news-products-page440"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "職人精研，萃鍊一味。無糖、0咖啡因，全天候暖心陪伴。",
+        "promotions": [
+          "新聞稿建議售價35元。",
+          "PTT 2026-09-24寫門市兩瓶55元。"
+        ]
+      },
+      "names": {
+        "brand": "穀萃",
+        "formFactor": "drink",
+        "productEn": "GRAIN ESSENCE。PTT買家秀瓶身印這個英文，佳格新聞稿只用中文品名。",
+        "productZh": "穀萃蕎麥國寶茶",
+        "variant": "600毫升"
+      },
+      "packaging": {
+        "flavours": [
+          "蕎麥國寶茶"
+        ],
+        "formFactor": "drink",
+        "packSize": "600毫升",
+        "packagingNotes": "利樂包。瓶身寫使用台灣在地韃靼蕎麥、多層次穀物清香、0咖啡因無加糖。保存期限16天，需冷藏。",
+        "servings": "1瓶。瓶身營養標示以600毫升為一份。",
+        "userExperience": "PTT開箱寫順口，但國寶茶味不明顯，比較像淡麥茶加一點冬瓜茶香，並推測可能與香料有關。品牌稿寫清爽不苦澀。",
+        "variants": [
+          "600毫升"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://pttfoodtravel.com/CVS/1gjGoopo",
+          "summary": "2026-07-07品牌稿、民視、MoneyDJ同一波。PTT 2026-09-24有一篇開箱與數則推文。沒有統計超商銷量。"
+        },
+        "observedDate": "2026-12-20",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "7-ELEVEN",
+          "url": "https://www.sfworldwide.com/news-products-page440"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "0咖啡因、無加糖，600毫升建議售價35元",
+          "台灣韃靼蕎麥搭配南非國寶茶",
+          "全台7-ELEVEN限定販售"
+        ],
+        "marketingAngle": "把穀物專業做成超商架上隨時可拿的無咖啡因瓶茶。",
+        "targetAudience": "想喝無糖、無咖啡因瓶裝茶的上班族，以及新聞稿點名的孕婦與兒童情境。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "600毫升",
+        "price": 35,
+        "priceNote": "代表價用佳格新聞稿建議售價35元，一瓶當一份，35/1=35。PTT 2026-09-24寫門市35元、兩瓶55元，兩瓶價是促銷，不拿來當單瓶代表價。",
+        "pricePerServing": 35,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "PTT開箱寫喝不太出國寶茶味，比較像淡麥茶加一點冬瓜茶香。",
+          "PTT留言寫不好買，要多跑幾家。"
+        ],
+        "commonPraise": [
+          "PTT開箱寫順口，戒糖戒咖啡因時可當選擇。",
+          "PTT推文寫無糖、有蕎麥與大麥香氣，可嘗鮮。"
+        ],
+        "observedDate": "2026-12-20",
+        "platforms": [
+          {
+            "platform": "PTT CVS",
+            "rating": 85,
+            "ratingCount": "單篇開箱自評85分，不是平台平均。",
+            "url": "https://pttfoodtravel.com/CVS/1gjGoopo"
+          },
+          {
+            "platform": "民視新聞",
+            "rating": "待確認",
+            "ratingCount": "新聞稿，沒有星等。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "brand_pr",
+          "publisher": "佳格食品集團",
+          "title": "佳格推出穀萃蕎麥國寶茶",
+          "url": "https://www.sfworldwide.com/news-products-page440",
+          "whatItContributes": "2026-07-07。即日起7-ELEVEN限定、600毫升、建議售價35元、0咖啡因無加糖。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "brand_pr",
+          "publisher": "佳格食品集團",
+          "title": "佳格穀萃品牌布局稿",
+          "url": "https://www.sfworldwide.com/news-products-page441",
+          "whatItContributes": "同日另一則品牌稿，重述首發品名、容量、售價與通路，並引用無咖啡因即飲茶市場數字。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "launch_news",
+          "publisher": "民視新聞網",
+          "title": "民視穀萃蕎麥國寶茶全新上市",
+          "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474",
+          "whatItContributes": "2026-07-07 14:59。與品牌稿同一天，規格與售價相同。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "launch_news",
+          "publisher": "MoneyDJ",
+          "title": "MoneyDJ佳格推出穀萃",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=21dcaa76-453c-4756-aa45-d970e578da16",
+          "whatItContributes": "2026-07-07 17:10。寫佳格今日指出並即日起7-ELEVEN販售。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "launch_news",
+          "publisher": "壹蘋新聞網",
+          "title": "壹蘋穀萃蕎麥國寶茶",
+          "url": "https://news.nextapple.com/press/20260708/82D8DE08F9D33BD2502D41CDAC599860",
+          "whatItContributes": "2026-07-08。隔日仍寫同一規格與35元，沒有跨月。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "buyer_review",
+          "publisher": "PTT美食旅遊區轉載",
+          "title": "PTT CVS穀萃蕎麥國寶茶開箱",
+          "url": "https://pttfoodtravel.com/CVS/1gjGoopo",
+          "whatItContributes": "2026-09-24。門市價、口味心得，以及瓶身成分與營養標示照片。完整成分以這張標示為準。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "全家行動購",
+          "title": "全家FMC黃金蕎麥茶箱購頁",
+          "url": "https://mart.family.com.tw/SalePage/Index/11132144",
+          "whatItContributes": "競品成分與700毫升規格。單瓶30元用雷不雷全家價，這頁是箱購600元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "佳格2026-07-07新聞稿寫即日起全台7-ELEVEN限定販售，600毫升建議售價35元。",
+            "url": "https://www.sfworldwide.com/news-products-page440"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "民視2026-07-07同日寫全新上市，規格與售價和品牌稿相同。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "PTT CVS 2026-09-24有開箱，寫35元、兩瓶55元，並附瓶身成分與營養標示照片。",
+            "url": "https://pttfoodtravel.com/CVS/1gjGoopo"
+          }
+        ],
+        "whyTrending": "佳格2026年7月7日用新品牌穀萃切進7-ELEVEN無糖茶，主打0咖啡因與無加糖。9月PTT仍有人買不到。"
+      },
+      "vendor": {
+        "brandOwner": "佳格食品股份有限公司。新聞稿頁尾寫佳格食品集團，瓶身製造商寫佳格食品股份有限公司。",
+        "manufacturer": "佳格食品股份有限公司。PTT買家秀瓶身製造商欄這樣寫，地址桃園市中壢區吉林路13號。",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司。瓶身原產地台灣，沒有另寫進口商。販售通路是全台7-ELEVEN。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "降低吸收、燃燒脂肪、包覆油脂都像減重功效。維持醣類正常代謝是鉻的常見句，仍然是品牌說法。沒有毫克，不能把這些句子寫成已經對到的含量。",
         "claimedBenefits": [
           "10月5日品牌文的標題寫餐前一條降低吸收。",
@@ -22689,6 +24518,291 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "黑松股份有限公司",
         "manufacturer": "黑松股份有限公司（樂天愛買頁的廠商欄，地址在桃園市中壢區中園路178號；沒有另列代工廠名稱）",
         "taiwanImporterOrDistributor": "黑松股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "高纖高蛋白是品名，菊苣纖維公克沒有寫，不要自行補每日纖維數字。蛋白質8.5克以好市多商品敘述為準。",
+        "claimedBenefits": [
+          "好市多商品敘述：每份提供8.5克蛋白質，100%純漿還原豆漿，無額外添加糖。",
+          "好市多商品敘述：口感醇厚、豆香十足，一粉多用，可飲用也可搭配料理。",
+          "好市多商品敘述：嚴選非基因改造黃豆。這是通路句子，不是這次讀到的檢驗。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "健司",
+            "formFactor": "powder",
+            "isThisProduct": true,
+            "keyIngredients": "豆漿粉、菊苣纖維。每份蛋白質8.5克。菊苣纖維公克待確認。",
+            "name": "每日元氣高纖高蛋白豆漿",
+            "price": "TWD 429／30公克×24包，好市多線上",
+            "pricePerServing": "TWD 17.88",
+            "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+          },
+          {
+            "brand": "里仁",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "里仁官網：豆漿粉、菊糖。每包以200毫升溫水沖泡。蛋白質克數這次沒有從官網讀到。",
+            "name": "高纖豆漿粉",
+            "price": "TWD 380／25公克×20包，里仁官網",
+            "pricePerServing": "TWD 19",
+            "url": "https://www.leezen.com.tw/product/detail/369"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：燕麥風味植物蛋白飲。這次沒有重讀該瓶營養標示。",
+            "name": "純植蛋白奶",
+            "price": "TWD 39／375毫升，先前日報寫的全家單罐觀察價",
+            "pricePerServing": "TWD 39",
+            "url": "https://www.sfworldwide.com/news-products-page436"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "品名寫高纖，成分只有菊苣纖維、沒有公克。若要做差異，把每包纖維克數印在蛋白質8.5克旁邊。",
+          "里仁高纖豆漿粉用菊糖、單盒380元。好市多箱要寫清楚一包價格與沖泡水量，才好跟20包盒裝比。",
+          "官網沒有每日包數。早餐情境可以寫一包，但不要自行寫成每日建議量。",
+          "賣場399元與線上429元並存。通路價要分開寫，不要只拿較低的賣場價當代表價。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從好市多商品頁讀到完整成分、429元與每份8.5克蛋白質，再用好市價雷達與雷不雷的2026-12-12、好物情報站2026-12-13對上台灣上架日，沒有跨月。完整營養標示與菊苣纖維公克沒有讀到。賣場399元只當通路價，代表價用線上429元。這次沒有找到這款在好市多以外的更早上市日。IG、FB、抖音、蝦皮、momo、露天沒有對到可核對的上市貼文。趨勢用好市多、雷達、雷不雷與商品異動頁。",
+        "scoutDate": "2026-12-20"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "好市多頁：含大豆及其製品。含菊苣纖維，過量可能脹氣或腸胃不適。全素。",
+        "fullIngredientList": "好市多規格表：豆漿粉、菊苣纖維。商品敘述寫無額外添加糖、無添加人工香料、色素、防腐劑及賦形劑，100%純漿還原豆漿，嚴選非基因改造黃豆。菊苣纖維與蛋白質以外的營養數字這次沒有讀到。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "好市多商品敘述寫每份提供8.5克蛋白質。完整營養標示這次沒有讀到。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "待確認。成分表有菊苣纖維，沒有每包公克。",
+            "brandedIngredient": "",
+            "name": "菊苣纖維"
+          },
+          {
+            "amountPerServing": "待確認。成分表第一項，沒有另寫大豆蛋白毫克。",
+            "brandedIngredient": "",
+            "name": "豆漿粉"
+          }
+        ],
+        "suggestedUsage": "好市多寫冷沖、熱沖皆可，可飲用也可搭配料理。注意事項寫避免滾水，建議溫水沖泡並充分攪拌。每日包數沒有寫。"
+      },
+      "id": "kenji-high-fiber-soy-milk",
+      "images": [
+        {
+          "caption": "好市多商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://www.costco.com.tw/medias/sys_master/images/he2/h83/526375666810910.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-12",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://radar.8890.tw/p/164594",
+          "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85",
+          "https://goodsweekly.com/daily/2026-12-13"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30公克×24包",
+            "platform": "好市多線上",
+            "price": 429,
+            "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30公克×24包。雷達寫2026-12-18賣場標籤。",
+            "platform": "好市多賣場",
+            "price": 399,
+            "url": "https://radar.8890.tw/p/164594"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "好市價雷達與雷不雷都寫台灣好市多線上從2026年12月12日起有這箱429元，好物情報站12月13日仍列為新上架，沒有跨月。線上429元、24包，一包17.88元；12月18日賣場標籤是399元，兩種價格都留著。里仁高纖豆漿粉官網380元、25公克×20包，成分是豆漿粉與菊糖，每包單價19元，這款每包蛋白質寫8.5克、纖維來源改成菊苣。機會是好市多家庭箱加上無加糖與高蛋白數字。風險是完整營養標示與菊苣纖維公克沒有公開，高纖兩個字目前只能對到成分表有菊苣纖維。",
+        "similarProductsInTaiwan": []
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "好市多商品敘述把無加糖、8.5克蛋白質與冷熱沖泡寫在同一段。",
+            "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "無加糖高纖高蛋白豆漿，每份8.5克蛋白質，冷沖熱沖皆可。",
+        "promotions": [
+          "好市多線上429元，含運。",
+          "好市價雷達寫2026-12-18賣場標籤399元。"
+        ]
+      },
+      "names": {
+        "brand": "健司",
+        "formFactor": "powder",
+        "productEn": "Kenji Daily Vitality High-Fiber High-Protein Soy Milk Powder",
+        "productZh": "每日元氣高纖高蛋白豆漿",
+        "variant": "30公克×24包"
+      },
+      "packaging": {
+        "flavours": [
+          "原味豆漿"
+        ],
+        "formFactor": "powder",
+        "packSize": "30公克×24包",
+        "packagingNotes": "獨立小包。好市多寫開封後請儘速食用。總重720公克。",
+        "servings": "24。一包30公克當一份。每日包數官網沒有寫。",
+        "userExperience": "待確認。沒有讀到買家對沖泡口感的評價。官網只寫口感醇厚、豆香十足，並提醒避免滾水以免結塊。",
+        "variants": [
+          "30公克×24包"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://goodsweekly.com/daily/2026-12-13",
+          "summary": "12月12日上架後，雷不雷、好市價雷達與12月13日商品異動頁有紀錄。Threads有好市多新品整理提到賣場399元。沒有統計已售數。"
+        },
+        "observedDate": "2026-12-20",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好市多",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每份8.5克蛋白質，成分只有豆漿粉與菊苣纖維",
+          "無額外添加糖，全素，冷沖熱沖皆可",
+          "好市多24包箱，線上一包約17.88元"
+        ],
+        "marketingAngle": "把高蛋白豆漿做成好市多一次買齊的隨身包。",
+        "targetAudience": "想在家沖無加糖豆漿、又要植物蛋白與纖維的家庭與早餐族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30公克×24包",
+        "price": 429,
+        "priceNote": "代表價用好市多線上429元。官網寫每份8.5克蛋白質、一包30公克，一包當一份，429/24=17.875，記17.88，與官網每包17.88元一致。雷達寫12月18日賣場標籤399元，399/24=16.625，不拿賣場價當代表價。官網沒有寫每日幾包。",
+        "pricePerServing": 17.88,
+        "servings": 24
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。沒有讀到買家負評。好市多注意事項寫蛋白質含量高，滾水容易結塊。"
+        ],
+        "commonPraise": [
+          "待確認。沒有讀到買家好評。"
+        ],
+        "observedDate": "2026-12-20",
+        "platforms": [
+          {
+            "platform": "好市多線上",
+            "rating": "待確認",
+            "ratingCount": "這次打開的頁面沒有星等。",
+            "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+          },
+          {
+            "platform": "雷不雷",
+            "rating": "待確認",
+            "ratingCount": "頁面寫還沒有人投票。",
+            "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "Costco好市多",
+          "title": "好市多健司每日元氣高纖高蛋白豆漿",
+          "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594",
+          "whatItContributes": "線上429元、成分豆漿粉與菊苣纖維、每份8.5克蛋白質、全素、真弓通商、產地台灣。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "好市價雷達",
+          "title": "好市價雷達164594",
+          "url": "https://radar.8890.tw/p/164594",
+          "whatItContributes": "2026/12/12起線上429元沒變。12月18日賣場標籤399元。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "雷不雷",
+          "title": "雷不雷健司高纖高蛋白豆漿",
+          "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85",
+          "whatItContributes": "官網首次出現2026/12/12，價格紀錄同一天429元。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "好物情報站",
+          "title": "好物情報站2026-12-13商品異動",
+          "url": "https://goodsweekly.com/daily/2026-12-13",
+          "whatItContributes": "2026-12-13把健司每日元氣高纖高蛋白豆漿列為新上架，品號164594。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "brand_site",
+          "publisher": "里仁",
+          "title": "里仁高纖豆漿粉",
+          "url": "https://www.leezen.com.tw/product/detail/369",
+          "whatItContributes": "競品：380元、500公克20包、成分豆漿粉與菊糖。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "好市價雷達寫164594線上429元，2026/12/12起價格沒變過。12月18日賣場標籤399元。",
+            "url": "https://radar.8890.tw/p/164594"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "雷不雷寫官網首次出現2026/12/12，線上429元，每份8.5克蛋白質。",
+            "url": "https://leibulei.tw/costco/%E5%81%A5%E5%8F%B8-%E6%AF%8F%E6%97%A5%E5%85%83%E6%B0%A3%E9%AB%98%E7%BA%96%E9%AB%98%E8%9B%8B%E7%99%BD%E8%B1%86%E6%BC%BF-30%E5%85%AC%E5%85%8B-X-24%E5%8C%85"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "好市多線上頁標429元、成分豆漿粉與菊苣纖維、全素、每份8.5克蛋白質。",
+            "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Kenji-Daily-Vitality-High-Fiber-High-Protein-Soy-Milk-Powder-30-g-X-24-Pack/p/164594"
+          }
+        ],
+        "whyTrending": "2026年12月12日台灣好市多才出現這箱無加糖高蛋白豆漿粉，隔日商品異動頁仍列為新上架。"
+      },
+      "vendor": {
+        "brandOwner": "健司。好市多品牌欄寫 Kenji 健司。",
+        "manufacturer": "未知。好市多頁把製造/委製/進口商寫成台灣真弓通商股份有限公司，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "台灣真弓通商股份有限公司。好市多頁地址台北市內湖區內湖路一段91巷35弄40號1樓。食品業者登錄字號 A-179995261-00000-6。"
       }
     },
     {
@@ -24732,6 +26846,300 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "民間全民電視股份有限公司（娘家生技）",
         "manufacturer": "大江生醫股份有限公司",
         "taiwanImporterOrDistributor": "民間全民電視股份有限公司（娘家生技）"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "調節發炎、維持循環、神經系統是TVBS文章的一般說明，不能寫成這款軟糖的療效。兒童劑量官網沒有另寫，不要把新聞的每日1粒當成包裝標示。",
+        "claimedBenefits": [
+          "好市多商品敘述：日本製EPA與DHA魚油軟糖，芒果風味，不必再吞大顆魚油膠囊。",
+          "今購百科賣場情報：魚油有助於調節生理機能。這是通路句子，不是這次讀到的檢驗。",
+          "TVBS轉述網友：打嗝沒有魚油味、甜度不高。這是食用感想，不是官方宣稱。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "NISSUI 日水",
+            "formFactor": "gummy",
+            "isThisProduct": true,
+            "keyIngredients": "賣場情報：每日2粒 EPA 240毫克、DHA 104毫克。精製魚油毫克待確認。",
+            "name": "日水魚油軟糖（含EPA&DHA）",
+            "price": "TWD 929／90粒",
+            "pricePerServing": "TWD 20.64",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+          },
+          {
+            "brand": "Lovita 愛維他",
+            "formFactor": "gummy",
+            "isThisProduct": false,
+            "keyIngredients": "PChome：單顆DHA 305毫克、EPA 125毫克，並寫維生素D 400 IU。每日1顆。",
+            "name": "Omega-3高濃度魚油QQ凍",
+            "price": "TWD 780／30顆，PChome網路價",
+            "pricePerServing": "TWD 780",
+            "url": "https://24h.pchome.com.tw/prod/DBADSI-A900J19AL"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "gummy",
+            "isThisProduct": false,
+            "keyIngredients": "Yahoo頁寫足量Omega-3、DHA、EPA、維生素D3，沒有在這次打開的頁面重寫毫克。營養五分鐘2025-12-08寫DHA 181毫克、EPA 74毫克、30粒。",
+            "name": "高濃度兒童魚油軟糖",
+            "price": "Yahoo建議售價 TWD 1000／30粒，活動價790元",
+            "pricePerServing": "待確認。營養五分鐘寫每日1到3顆。",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E5%A4%A7%E7%A0%94%E7%94%9F%E9%86%AB-%E9%AB%98%E6%BF%83%E5%BA%A6%E5%85%92%E7%AB%A5%E9%AD%9A%E6%B2%B9%E8%BB%9F%E7%B3%96-30%E7%B2%92-11086649.html"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "每日2粒的EPA與DHA要和精製魚油毫克分開寫。這款官網沒有魚油毫克，買方會拿兒童軟糖的單顆數字來比。",
+          "家庭箱90粒和兒童盒30粒不是同一個貨架。若要做差異，先寫清楚成人每日份與兒童每日份，不要只比整盒價。",
+          "含糖與D-山梨醇要寫在口味旁邊。無腥不等於無糖。",
+          "日本好市多至少2023年已有同規格。文案若寫新品，要寫台灣通路新上架，不要寫成新配方。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從好市多商品頁讀到完整成分、929元與康能生醫，再用好市價雷達2026-10-28與今購百科2026-10-30對上台灣上架月份，沒有跨月。EPA與DHA毫克官網沒寫，改用今購百科賣場情報，並註明官網沒有重寫。TVBS與三立11月16日是爆紅新聞，不當上市日。日本好市多2023年已有同規格，所以寫成台灣通路新上架。IG、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的台灣上市貼文。趨勢用好市多、雷達與臉書社團新聞。",
+        "scoutDate": "2026-12-20"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "好市多頁：含魚類、芒果及其製品。產線有處理小麥、蛋、乳製品。一次吃太多可能軟便或腹瀉。孕婦、哺乳與正在治療者先問醫師或藥師。",
+        "fullIngredientList": "好市多規格表：砂糖、水飴、精製魚油（含EPA、DHA）、明膠（豬皮）、濃縮芒果汁、修飾澱粉（乙醯化磷酸二澱粉）、甜味劑（D-山梨醇）、維生素C、乳化劑（脂肪酸甘油酯）、水、調味劑（檸檬酸）、乳酸鈣、香料（芒果、檸檬）、澱粉加工品（馬鈴薯澱粉、玉米澱粉）、複方著色劑（普通焦糖色素、紅椒色素）、複方品質改良劑（棕櫚蠟、蜂蠟）。精製魚油的毫克沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "今購百科2026-10-30賣場情報寫每日2粒含EPA 240毫克。好市多官網規格表沒有重寫這個毫克，TVBS轉述同一組數字。",
+            "brandedIngredient": "",
+            "name": "EPA"
+          },
+          {
+            "amountPerServing": "今購百科寫每日2粒含DHA 104毫克。好市多官網沒有重寫。",
+            "brandedIngredient": "",
+            "name": "DHA"
+          },
+          {
+            "amountPerServing": "待確認。成分表有維生素C，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          }
+        ],
+        "suggestedUsage": "好市多官網寫一日2粒。兒童及年長者要充分咀嚼。臼齒尚未長齊的幼兒不要吃。"
+      },
+      "id": "nissui-fish-oil-gummy",
+      "images": [
+        {
+          "caption": "好市多商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://www.costco.com.tw/medias/sys_master/images/h43/h4c/519858716409886.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-28",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://radar.8890.tw/p/164381",
+          "https://www.daybuy.tw/costco/medicines-and-health-products/health-products/vitamins/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日本",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30粒×3袋",
+            "platform": "好市多線上",
+            "price": 929,
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "好市價雷達寫台灣好市多線上從2026年10月28日起就有929元，今購百科10月30日賣場情報也有這款，11月16日TVBS與三立才寫社團分享後爆紅。線上929元、每日2粒，每份20.64元；新聞轉述的賣場價是899元，兩種價格都留著。台灣兒童魚油軟糖常見是30粒一盒，愛維他QQ凍PChome網路價780元、單顆DHA 305毫克與EPA 125毫克，這款是90粒家庭箱，每日2粒的EPA反而比較高。機會是不用吞膠囊、味道被寫成沒有魚腥。風險是含糖與糖醇，日本好市多至少2023年8月就有同規格，台灣這次是通路新上架，不是新配方。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "好市多商品敘述把軟糖寫成不必再吞大顆魚油膠囊的全家選擇。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "日本製芒果魚油軟糖，一日2粒，不必吞膠囊。",
+        "promotions": [
+          "好市多線上929元，含運。雷達寫這件不在近期會員護照DM上。",
+          "TVBS轉述的賣場分享寫899元。"
+        ]
+      },
+      "names": {
+        "brand": "NISSUI 日水",
+        "formFactor": "gummy",
+        "productEn": "NISSUI Fish Oil Gummies (EPA&DHA)",
+        "productZh": "日水魚油軟糖（含EPA&DHA）",
+        "variant": "30粒×3袋，芒果口味"
+      },
+      "packaging": {
+        "flavours": [
+          "芒果"
+        ],
+        "formFactor": "gummy",
+        "packSize": "30粒×3袋",
+        "packagingNotes": "三袋鋁袋，好市多寫開封後拉鍊封好。新聞轉述三葉草造型，偶爾有四葉。",
+        "servings": "45。官網寫一日2粒。",
+        "userExperience": "TVBS與三立轉述：芒果味、甜度不高、打嗝沒有魚腥味，孩子會找造型。日本好市多評價寫口感偏硬、要咀嚼。台灣好市多頁沒有星等。",
+        "variants": [
+          "30粒×3袋"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://news.tvbs.com.tw/travel/4051112",
+          "summary": "2026-11-16 TVBS與三立都寫社團貼文引發討論。貼文按讚數與留言數這次沒有讀到。"
+        },
+        "observedDate": "2026-12-20",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好市多",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "軟糖劑型，芒果口味，新聞轉述打嗝沒有魚腥味",
+          "賣場情報寫每日2粒 EPA 240毫克、DHA 104毫克",
+          "三葉草造型，新聞轉述偶爾有四葉幸運草"
+        ],
+        "marketingAngle": "把魚油做成好市多家庭會一起找造型的軟糖。",
+        "targetAudience": "不想吞魚油膠囊、也想讓孩子一起吃的家庭。新聞轉述的分享是先買給孩子，大人跟著吃。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30粒×3袋，共90粒",
+        "price": 929,
+        "priceNote": "代表價用好市多線上929元。官網寫一日2粒，90粒等於45份，929/45=20.6444，記20.64。TVBS 2026-11-16轉述的賣場分享寫一盒899元，和線上929元不同，不拿899來算每份。12歲以下每日1粒是新聞轉述，官網只寫一日2粒。",
+        "pricePerServing": 20.64,
+        "servings": 45
+      },
+      "reviews": {
+        "commonComplaints": [
+          "三立轉述有人說這款之前很紅、後來好像改版。沒有寫改了什麼。",
+          "TVBS寫部分門市沒有貨。"
+        ],
+        "commonPraise": [
+          "TVBS與三立轉述：打嗝沒有魚腥味、芒果味、孩子會找四葉造型。",
+          "日本好市多頁的評價寫好入口、不腥、長輩也吃得下。那是日本通路，不是台灣評價。"
+        ],
+        "observedDate": "2026-12-20",
+        "platforms": [
+          {
+            "platform": "TVBS轉述臉書社團",
+            "rating": "待確認",
+            "ratingCount": "新聞沒有星等，只轉述留言。",
+            "url": "https://news.tvbs.com.tw/travel/4051112"
+          },
+          {
+            "platform": "日本好市多",
+            "rating": 4.6,
+            "ratingCount": 45,
+            "url": "https://www.costco.co.jp/c/Nissui-Gummy-EPADHA-90-Counts/p/53133"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "Costco好市多",
+          "title": "好市多日水魚油軟糖商品頁",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381",
+          "whatItContributes": "線上929元、一日2粒、完整成分、產地日本、進口商康能生醫。規格表沒有EPA與DHA毫克。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "好市價雷達",
+          "title": "好市價雷達164381",
+          "url": "https://radar.8890.tw/p/164381",
+          "whatItContributes": "2026/10/28起線上929元沒變。當作台灣通路最早可核對的上架觀察日。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "今購百科",
+          "title": "今購百科好市多保健品賣場情報",
+          "url": "https://www.daybuy.tw/costco/medicines-and-health-products/health-products/vitamins/",
+          "whatItContributes": "2026-10-30賣場情報：EPA 240毫克、DHA 104毫克、每日2粒、30粒×3袋。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "launch_news",
+          "publisher": "TVBS",
+          "title": "TVBS好市多魚油軟糖",
+          "url": "https://news.tvbs.com.tw/travel/4051112",
+          "whatItContributes": "2026-11-16。轉述社團分享、賣場899元、部分門市缺貨。不是上架首日。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "launch_news",
+          "publisher": "三立新聞網",
+          "title": "三立好市多魚油軟糖",
+          "url": "https://www.setn.com/news/1939636",
+          "whatItContributes": "2026-11-16。同一波討論，並寫官網一日2粒與兒童咀嚼提醒。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "Costco Japan",
+          "title": "日本好市多NISSUIグミサプリ",
+          "url": "https://www.costco.co.jp/c/Nissui-Gummy-EPADHA-90-Counts/p/53133",
+          "whatItContributes": "日本通路同規格90粒、每日2粒EPA 240毫克與DHA 104毫克。評價4.6分、45則。只用來對照，不當台灣上市日。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "buyer_review",
+          "publisher": "ママ薬剤師の『くらしQOL向上ラボ』",
+          "title": "日本藥師部落格2023年好市多開箱",
+          "url": "https://mama-yakuzaishi-labo.com/1123/",
+          "whatItContributes": "2023-08-17已在日本好市多介紹同規格芒果軟糖。用來寫日本不是2026年新品。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "好市價雷達寫164381線上929元，2026/10/28起價格沒變過。",
+            "url": "https://radar.8890.tw/p/164381"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "facebook",
+            "signal": "TVBS 2026-11-16轉述臉書社團「COSTCO好市多商品經驗老實說」的分享，並寫部分門市沒有貨。",
+            "url": "https://news.tvbs.com.tw/travel/4051112"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "好市多線上頁標929元、一日2粒，完整成分與康能生醫都寫在規格表。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/NISSUI-Fish-Oil-Gummies-EPADHA-90-Gummies-30-Gummies-X-3-Bags/p/164381"
+          }
+        ],
+        "whyTrending": "2026年10月底台灣好市多才出現這款日本魚油軟糖，11月16日新聞寫臉書社團分享後爆紅，部分門市缺貨。"
+      },
+      "vendor": {
+        "brandOwner": "日本水産。好市多品牌欄寫 Nissui，台灣新聞寫日本NISSUI。",
+        "manufacturer": "未知。好市多頁寫產地日本，沒有製造廠名稱。",
+        "taiwanImporterOrDistributor": "康能生醫股份有限公司。好市多頁把製造/委製/進口商寫成這家，地址台南市永康區蔦松二街3號。"
       }
     },
     {
@@ -30693,6 +33101,611 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "聯華食品工業股份有限公司（品牌頁版權與Yahoo商品頁的品牌都是萬歲牌，研發寫聯華食品）",
         "manufacturer": "未知。品牌頁寫聯華食品研發團隊，沒有寫工廠地址。",
         "taiwanImporterOrDistributor": "聯華食品工業股份有限公司。國產堅果，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "肌少、肌力回升、肌肉細胞分化是研究句子，不能寫成這款食品的療效。外泌體是同品牌其他品項的用語，這款粉包頁寫的是靈芝外囊泡，不要混成醫療製劑。",
+        "claimedBenefits": [
+          "工商時報：五大營養配方，提供熟齡族群日常補給。這是品牌定位，不是這次讀到的人體結果。",
+          "工商時報轉述北醫合作：小鼠口服靈芝萃取物後肌力有回升趨勢。這是動物試驗，不是這盒粉的人體結果。",
+          "品牌頁：每包6.8公克是整包重量，不是蛋白質克數。蛋白質要看外盒營養標示，這次沒有讀到。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "原生泌",
+            "formFactor": "powder",
+            "isThisProduct": true,
+            "keyIngredients": "靈芝萃取、BODYBALANCE、BCAA、蕎麥B群、蕎麥D3。每包毫克待確認。",
+            "name": "小泌素賦肌胜肽精萃",
+            "price": "TWD 1380／30包",
+            "pricePerServing": "待確認。每日1到3包。",
+            "url": "https://www.etmall.com.tw/i/8041180"
+          },
+          {
+            "brand": "GELITA 嘉利達",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "單方BODYBALANCE。momo頁寫每天5公克，Yahoo頁寫每天15公克，兩種吃法都留著。",
+            "name": "專利BODYBALANCE活性膠原蛋白胜肽",
+            "price": "TWD 1024／300公克，momo促銷價",
+            "pricePerServing": "待確認。每日公克數兩頁不一致。",
+            "url": "https://www.momoshop.com.tw/product/12085981"
+          },
+          {
+            "brand": "萬歲牌",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "全聯頁：分離大豆蛋白、五種豆、濃縮乳清蛋白。品牌寫每杯12公克蛋白質。",
+            "name": "機能高蛋白質五豆堅果飲",
+            "price": "聯華e購網標價 TWD 150／10包",
+            "pricePerServing": "TWD 15",
+            "url": "https://shop.lianhwa.com.tw/product_detail?product_sn=4360"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "每日1到3包時不要只寫盒價。每包蛋白質、BCAA與膠原毫克要印出來，否則買方會拿單方BODYBALANCE粉來比。",
+          "6.8公克條包和15公克原料粉不是同一種吃法。若要做差異，把免量匙和每包營養標示放在同一行。",
+          "動物試驗不要寫成這盒的人體結果。品牌頁已經寫成品還要再確認，包裝應跟著這句。",
+          "同品牌還有外用微晶精萃。熟齡粉包不要借用外泌體保養的句子。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從工商時報2026-12-14看到展會亮相，再用醫療科技展官網把展期對成12月3日至6日，上市日放12月3日。價格與每日包數讀東森和品牌店。完整成分順序與毫克沒有讀到外盒，配方欄標待確認。每日包數是區間，每份價格留空。前一日報曾因只有一則新聞且沒有價格而不收，這次已有東森價與品牌頁。IG、FB、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。",
+        "scoutDate": "2026-12-20"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "品牌頁：含膠原蛋白胜肽，不適合素食。東森標葷。過敏原框這次沒有讀到。",
+        "fullIngredientList": "完整原料順序待確認。工商時報寫外盒背面有成分與營養標示，這次沒有讀到那張表。品牌頁與東森只列出五大配方：靈芝萃取物（品牌頁寫含靈芝外囊泡）、BODYBALANCE膠原蛋白胜肽、BCAA、Cultavit蕎麥維生素B群、Cultavit蕎麥維生素D3。各項毫克都沒有。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。品牌頁寫含靈芝外囊泡，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "靈芝萃取物"
+          },
+          {
+            "amountPerServing": "待確認。品牌頁寫德國GELITA原料，沒有每包毫克。",
+            "brandedIngredient": "BODYBALANCE",
+            "name": "膠原蛋白胜肽"
+          },
+          {
+            "amountPerServing": "待確認。品牌頁寫白胺酸、異白胺酸與纈胺酸，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "支鏈胺基酸"
+          },
+          {
+            "amountPerServing": "待確認。品牌頁寫萌芽蕎麥粉末提供八種B群，沒有毫克。",
+            "brandedIngredient": "Cultavit",
+            "name": "維生素B群"
+          },
+          {
+            "amountPerServing": "待確認。品牌頁寫來自萌芽蕎麥，沒有微克。",
+            "brandedIngredient": "Cultavit",
+            "name": "維生素D3"
+          }
+        ],
+        "suggestedUsage": "東森與品牌頁：每日1到3包，可直接食用或搭配冷水、溫水。工商時報寫可依包裝以冷水或溫水沖泡。每日包數是區間。"
+      },
+      "id": "xiaomisu-muscle-peptide",
+      "images": [
+        {
+          "caption": "東森商品圖",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://media.etmall.com.tw/nximg/008041/8041180/8041180_xxl.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-03",
+        "launchDateBasis": "trade_show_debut",
+        "launchDateSources": [
+          "https://www.ctee.com.tw/news/20261213700486-431205",
+          "https://expo.taiwan-healthcare.org/zh/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "6.8公克×30包",
+            "platform": "東森購物",
+            "price": 1380,
+            "url": "https://www.etmall.com.tw/i/8041180"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "頁面寫2280元劃掉、1380元",
+            "platform": "原生泌品牌店",
+            "price": 1380,
+            "url": "https://www.twgmi.com/"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "工商時報2026年12月14日寫這款在2026醫療科技展初次亮相，展期官網是12月3日至6日，上市日放12月3日。東森網路價1380元、30包，每日1到3包，每份價格不算。台灣已有單方BODYBALANCE粉，momo嘉利達300公克促銷價1024元，這款把靈芝、BCAA與維生素放進6.8公克條包，單盒價格高過那袋原料粉。機會是熟齡條包與展會曝光。風險是每包毫克與完整成分順序都沒公開，北醫細胞與動物試驗是原料研究，品牌頁自己也寫成品人體結果還要再確認。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "東森主圖寫健身補給、熟齡保養，五大配方並列。",
+            "url": "https://www.etmall.com.tw/i/8041180"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "靈芝萃取加上肌力膠原胜肽，一包條狀補給。",
+        "promotions": [
+          "東森市價2280元、網路價1380元。",
+          "品牌店首頁同一組價格。"
+        ]
+      },
+      "names": {
+        "brand": "原生泌",
+        "formFactor": "powder",
+        "productEn": "Ev-Collagen",
+        "productZh": "小泌素賦肌胜肽精萃",
+        "variant": "6.8公克×30包，蜂蜜檸檬"
+      },
+      "packaging": {
+        "flavours": [
+          "蜂蜜檸檬"
+        ],
+        "formFactor": "powder",
+        "packSize": "6.8公克×30包",
+        "packagingNotes": "鋁箔獨立條包。東森寫免沖泡、可直接食用。每包24.8大卡。",
+        "servings": "待確認。每日1到3包，30包不是固定日份。",
+        "userExperience": "待確認。沒有讀到買家對口味的評價。品牌頁只寫蜂蜜檸檬。",
+        "variants": [
+          "30包／盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.ctee.com.tw/news/20261213700486-431205",
+          "summary": "12月14日工商時報與12月11日品牌頁。貼文數與已售數沒有統計。"
+        },
+        "observedDate": "2026-12-20",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "東森購物",
+          "url": "https://www.etmall.com.tw/i/8041180"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "靈芝萃取加上BODYBALANCE膠原胜肽、BCAA與蕎麥來源B群和D3",
+          "6.8公克獨立條包，寫成可直接入口",
+          "蜂蜜檸檬，每包24.8大卡"
+        ],
+        "marketingAngle": "把熟齡肌力補給做成不用量匙的條包。",
+        "targetAudience": "熟齡、想補胜肽又不想自己量粉的人。品牌頁也寫健走與重訓後的隨身補給。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "6.8公克×30包",
+        "price": 1380,
+        "priceNote": "代表價用東森網路價1380元，品牌店同一價格。市價寫2280元。食用方式是每日1到3包，份數是區間，每份價格留空，不硬算。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。沒有讀到買家負評。"
+        ],
+        "commonPraise": [
+          "待確認。沒有讀到買家好評。"
+        ],
+        "observedDate": "2026-12-20",
+        "platforms": [
+          {
+            "platform": "東森購物",
+            "rating": "待確認",
+            "ratingCount": "這次打開的頁面沒有評價則數。",
+            "url": "https://www.etmall.com.tw/i/8041180"
+          },
+          {
+            "platform": "工商時報",
+            "rating": "待確認",
+            "ratingCount": "新聞稿，沒有星等。",
+            "url": "https://www.ctee.com.tw/news/20261213700486-431205"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "launch_news",
+          "publisher": "工商時報",
+          "title": "工商時報小泌素賦肌胜肽精萃",
+          "url": "https://www.ctee.com.tw/news/20261213700486-431205",
+          "whatItContributes": "2026-12-14。寫醫療科技展初次亮相、每包6.8公克、30包、五大配方。沒有毫克與完整成分順序。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "trade_show",
+          "publisher": "台灣醫療科技展",
+          "title": "2026台灣醫療科技展",
+          "url": "https://expo.taiwan-healthcare.org/zh/",
+          "whatItContributes": "展期2026-12-03至12-06。用來把初次亮相的日期放在12月3日。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "東森購物",
+          "title": "東森小泌素賦肌胜肽精萃",
+          "url": "https://www.etmall.com.tw/i/8041180",
+          "whatItContributes": "網路價1380元、市價2280元、每日1到3包、廠商一曜再生、產地台灣。沒有完整成分表。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "brand_site",
+          "publisher": "一曜再生",
+          "title": "品牌頁小泌素賦肌胜肽精萃",
+          "url": "https://twugrm.com/%e5%b0%8f%e6%b3%8c%e7%b4%a0%e8%b3%a6%e8%82%8c%e8%83%9c%e8%82%bd%e7%b2%be%e8%90%83/",
+          "whatItContributes": "五大原料說明、24.8大卡、可直接食用。並寫成品人體結果還要再確認。沒有毫克。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "原生泌",
+          "title": "原生泌品牌店首頁",
+          "url": "https://www.twgmi.com/",
+          "whatItContributes": "賦肌胜肽精萃標2280元與1380元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "工商時報2026-12-14：醫療科技展初次亮相，每包6.8公克、每盒30包。",
+            "url": "https://www.ctee.com.tw/news/20261213700486-431205"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "東森頁市價2280元、網路價1380元，每日1到3包。",
+            "url": "https://www.etmall.com.tw/i/8041180"
+          }
+        ],
+        "whyTrending": "2026年12月醫療科技展才亮相的熟齡粉包，12月14日工商時報寫推出，東森已用網路價1380元在賣。"
+      },
+      "vendor": {
+        "brandOwner": "一曜再生醫學科技股份有限公司。東森頁廠商名稱這樣寫。品牌欄寫原生泌。",
+        "manufacturer": "未知。這次打開的頁面沒有製造廠名稱。",
+        "taiwanImporterOrDistributor": "一曜再生醫學科技股份有限公司。東森頁地址寫新北市中和區圓通路301號。沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "30分鐘有感吸收、延長青春、水潤彈力是品牌句子，不能寫成這款食品的療效。每包膠原毫克官方頁沒有寫，不要把社群貼文的2000毫克當成標示。",
+        "claimedBenefits": [
+          "官方商城：500Da極小分子，30分鐘有感吸收。這是品牌句子，不是這次讀到的人體結果。",
+          "官方商城：神經醯胺、生物素、玻尿酸、維生素C，並寫不含雌激素、不含甜味劑、無腥味。",
+          "誠品頁：專利魚膠原蛋白搭配維生素C，並寫余甘子、時鐘果籽、玻尿酸與米胚芽神經醯胺。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "陽明生醫",
+            "formFactor": "other",
+            "isThisProduct": true,
+            "keyIngredients": "專利魚膠原蛋白，官方寫500Da。每包毫克待確認。另有維生素C、透明質酸鈉、神經醯胺、生物素。",
+            "name": "極耀膠原凍",
+            "price": "TWD 1380／14包",
+            "pricePerServing": "待確認。每日1至2包。",
+            "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：每包魚膠原6000毫克。",
+            "name": "娘家美日膠原青春飲",
+            "price": "TWD 850／10包，先前日報PChome價",
+            "pricePerServing": "TWD 85",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "brand": "乖乖生技",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：升級款每包毫克待確認，不套用原版1500毫克。",
+            "name": "水光燕窩酸膠原蛋白",
+            "price": "TWD 1580／28包，先前日報官網價",
+            "pricePerServing": "TWD 56.43",
+            "url": "https://www.kuaikuaibio.com.tw/"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "官方頁沒有每包膠原毫克。若要做差異，把500Da與每包毫克印在同一行，不要只寫小分子。",
+          "每日1至2包時不要只寫盒價。14包在每日2包時只有7天，要跟10包飲品的天數分開比。",
+          "成分表有砂糖。官方寫不含甜味劑，文案應同時寫含糖，避免買方以為無糖。",
+          "30分鐘有感吸收不要寫成吸收保證。社群貼文的2000毫克在官方頁核對前不要上包裝。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從品牌Threads 2026-07-20看到新品極耀膠原凍，再用官方商城、康是美與誠品對上現售價格與完整成分。第二則獨立的7月20日上市頁這次沒有找到；誠品圖檔路徑是2026年8月，10月Threads仍稱新出，所以上市日寫2026-07，並在日報註記交叉比其他四筆弱。每包膠原毫克官方頁沒有，不採用社群貼文的2000毫克。每日包數是區間，每份價格留空。IG、FB、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。",
+        "scoutDate": "2026-12-20"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官方商城：含有魚類、含麩質之穀物類。吞嚥困難者請小心食用。葷。特殊體質者先諮詢醫師或專業醫療人員。",
+        "fullIngredientList": "官方商城：水、砂糖、專利魚膠原蛋白、果凍粉(鹿角菜膠、蒟蒻粉、氯化鉀、葡萄糖、關華豆膠)、檸檬酸、香料、流行鏈球菌發酵物(含透明質酸鈉)、專利余甘子萃取物、乳化劑(水、椰子油、澱粉)、維生素C、米胚芽萃取物[β-環狀糊精、米胚芽萃取物(含神經醯胺)]、專利時鐘果籽萃取物[百香果籽萃取物(含白皮杉醇)、糊精]、蕎麥粉(含生物素)。魚膠原蛋白與各複方毫克官方頁沒有寫。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。官方頁寫平均分子量500Da，沒有每包毫克。Threads使用者貼文寫一條2000毫克，官方頁沒有重寫，不採用。",
+            "brandedIngredient": "",
+            "name": "專利魚膠原蛋白"
+          },
+          {
+            "amountPerServing": "待確認。成分表有維生素C，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "待確認。來自流行鏈球菌發酵物，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "透明質酸鈉"
+          },
+          {
+            "amountPerServing": "待確認。來自米胚芽萃取物，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "神經醯胺"
+          },
+          {
+            "amountPerServing": "待確認。來自蕎麥粉，沒有微克。",
+            "brandedIngredient": "",
+            "name": "生物素"
+          }
+        ],
+        "suggestedUsage": "官方商城：成人每日1至2包，可直接食用，多食無益。每日包數是區間。"
+      },
+      "id": "yangming-jiyao-collagen-jelly",
+      "images": [
+        {
+          "caption": "官方商城商品圖，盒面印極耀膠原凍與Aurora Collagen Jelly",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12035809/0/639322410835800000?v=1"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07",
+        "launchDateBasis": "social_post",
+        "launchDateSources": [
+          "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+          "https://www.eslite.com/product/100F2315532683209999009"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "15克×14包",
+            "platform": "陽明生醫官方商城",
+            "price": 1380,
+            "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "14入",
+            "platform": "康是美網購",
+            "price": 1380,
+            "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "14包／盒。頁面劃線價1380元。",
+            "platform": "誠品線上",
+            "price": 1242,
+            "url": "https://www.eslite.com/product/100F2315532683209999009"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "品牌Threads 2026年7月20日把極耀膠原凍寫成新品，並指向寶雅；誠品商品圖路徑落在2026年8月，10月4日仍有人在Threads稱陽明生醫新出的膠原果凍，所以上市月份記2026-07，沒有第二則把日期寫成7月20日的獨立頁。官方商城與康是美14包1380元，每日1至2包，每份價格不算；誠品線上1242元。娘家美日膠原青春飲先前日報是10包850元、每包6000毫克，這款官方頁沒有每包膠原毫克，買方目前只能比劑型與盒價。機會是果凍條加上藥妝與官方商城同步鋪貨。風險是膠原毫克沒有公開，30分鐘有感吸收這類句子有宣稱風險，而且上市日交叉仍比同日報其他四筆弱。",
+        "similarProductsInTaiwan": []
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官方商城主圖寫500Da、神經醯胺、生物素、玻尿酸與維生素C。",
+            "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "品牌公開徵求合作創作者",
+            "platform": "Threads",
+            "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP"
+          }
+        ],
+        "keyMessaging": "極致透亮澎潤。500Da小分子膠原果凍。",
+        "promotions": [
+          "官方商城14包1380元。",
+          "官方商城6日體驗組6包499元、新客2包249元。",
+          "官方商城寫派對機能保健任3件77折，期間2026-12-13至12-27。"
+        ]
+      },
+      "names": {
+        "brand": "陽明生醫",
+        "formFactor": "other",
+        "productEn": "Aurora Collagen Jelly。官方商城商品圖印這個英文。",
+        "productZh": "極耀膠原凍",
+        "variant": "15克×14包"
+      },
+      "packaging": {
+        "flavours": [
+          "待確認。官方頁沒有寫口味名。"
+        ],
+        "formFactor": "other",
+        "packSize": "15克×14包",
+        "packagingNotes": "條狀果凍。官方寫每包15克、1包22大卡、常溫2年。商品圖印Aurora Collagen Jelly。",
+        "servings": "待確認。每日1至2包，14包不是固定日份。",
+        "userExperience": "待確認。沒有讀到買家對口感的評價。官方只寫可直接食用、無腥味。",
+        "variants": [
+          "14包×1盒",
+          "2包體驗組",
+          "6包體驗組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+          "summary": "品牌Threads 2026-07-20徵創作者。2026-10-04有一則詢問成分的Threads。沒有統計hashtag則數。"
+        },
+        "observedDate": "2026-12-20",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "陽明生醫官方商城",
+          "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "500Da專利魚膠原蛋白做成條狀果凍",
+          "加上維生素C、玻尿酸、神經醯胺與生物素",
+          "官方寫不含雌激素、不含甜味劑、無腥味"
+        ],
+        "marketingAngle": "把小分子魚膠原做成藥妝通路拿了就走的果凍條。",
+        "targetAudience": "想吃膠原又不想沖粉的人。官方頁寫孕哺期安心配方，這是品牌句子。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "15克×14包",
+        "price": 1380,
+        "priceNote": "代表價用官方商城與康是美1380元。誠品線上1242元、劃線1380元。食用方式是每日1至2包，份數是區間，每份價格留空，不硬算。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。沒有讀到具體負評。Threads貼文在問果凍與粉末吸收是否不同，不是食用抱怨。"
+        ],
+        "commonPraise": [
+          "官方商城僅見1則五星，沒有寫出口味細節。"
+        ],
+        "observedDate": "2026-12-20",
+        "platforms": [
+          {
+            "platform": "陽明生醫官方商城",
+            "rating": 5,
+            "ratingCount": 1,
+            "url": "https://www.ymmall.com.tw/SalePage/Index/12035809"
+          },
+          {
+            "platform": "Threads",
+            "rating": "待確認",
+            "ratingCount": "單則詢問貼文，沒有星等。",
+            "url": "https://www.threads.com/@wei__212/post/DeF6pQvEz10"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-20",
+          "channel": "social",
+          "publisher": "陽明生醫 Threads",
+          "title": "陽明生醫Threads徵求極耀膠原凍創作者",
+          "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+          "whatItContributes": "2026-07-20。品牌把極耀膠原凍寫成新品，並寫寶雅看得到。沒有價格與成分表。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "陽明生醫",
+          "title": "陽明生醫官方商城極耀膠原凍",
+          "url": "https://www.ymmall.com.tw/SalePage/Index/12027998",
+          "whatItContributes": "14包1380元、完整成分、每日1至2包、15克、22大卡、葷。沒有每包膠原毫克。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "brand_site",
+          "publisher": "陽明生醫",
+          "title": "陽明生醫新品上市分類",
+          "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990",
+          "whatItContributes": "極耀膠原凍仍放在新品上市分類，並列體驗組價格。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "康是美網購",
+          "title": "康是美極耀膠原凍14入",
+          "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790",
+          "whatItContributes": "通路價1380元，劑型寫果凍狀。沒有上架日。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "ecommerce",
+          "publisher": "誠品線上",
+          "title": "誠品線上極耀膠原凍",
+          "url": "https://www.eslite.com/product/100F2315532683209999009",
+          "whatItContributes": "售價1242元、劃線1380元、負責廠商陽明生醫、每日1-2包。商品圖路徑含2026/08/13，只能證明至遲8月已有通路圖，不當7月20日的第二來源。"
+        },
+        {
+          "accessed": "2026-12-20",
+          "channel": "social",
+          "publisher": "Threads",
+          "title": "Threads詢問陽明生醫新出膠原果凍",
+          "url": "https://www.threads.com/@wei__212/post/DeF6pQvEz10",
+          "whatItContributes": "2026-10-04。仍稱新出，並列500Da與複方。貼文寫的2000毫克官方頁沒有重寫，不採用。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-20",
+            "platform": "threads",
+            "signal": "品牌帳號2026-07-20寫新品極耀膠原凍，並寫寶雅beauty看得到。",
+            "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "官方商城新品上市分類仍掛極耀膠原凍，14包1380元。",
+            "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990"
+          },
+          {
+            "observedDate": "2026-12-20",
+            "platform": "other",
+            "signal": "康是美網購14入標1380元。",
+            "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790"
+          }
+        ],
+        "whyTrending": "陽明生醫2026年7月在Threads把極耀膠原凍當新品找創作者，12月官方商城、康是美與誠品仍在賣14包盒。"
+      },
+      "vendor": {
+        "brandOwner": "陽明生醫股份有限公司。官方商城頁尾這樣寫。",
+        "manufacturer": "未知。誠品頁把製造廠商或國內負責廠商寫成陽明生醫股份有限公司，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "陽明生醫股份有限公司。誠品頁地址新北市中和區橋和路116號4樓。沒有另寫進口商。"
       }
     },
     {

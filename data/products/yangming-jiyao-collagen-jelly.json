@@ -1,0 +1,318 @@
+{
+  "id": "yangming-jiyao-collagen-jelly",
+  "example": false,
+  "names": {
+    "productZh": "極耀膠原凍",
+    "productEn": "Aurora Collagen Jelly。官方商城商品圖印這個英文。",
+    "brand": "陽明生醫",
+    "formFactor": "other",
+    "variant": "15克×14包"
+  },
+  "vendor": {
+    "brandOwner": "陽明生醫股份有限公司。官方商城頁尾這樣寫。",
+    "manufacturer": "未知。誠品頁把製造廠商或國內負責廠商寫成陽明生醫股份有限公司，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "陽明生醫股份有限公司。誠品頁地址新北市中和區橋和路116號4樓。沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-07",
+    "launchDateBasis": "social_post",
+    "launchDateSources": [
+      "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+      "https://www.eslite.com/product/100F2315532683209999009"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "陽明生醫2026年7月在Threads把極耀膠原凍當新品找創作者，12月官方商城、康是美與誠品仍在賣14包盒。",
+    "trendSignals": [
+      {
+        "platform": "threads",
+        "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+        "signal": "品牌帳號2026-07-20寫新品極耀膠原凍，並寫寶雅beauty看得到。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990",
+        "signal": "官方商城新品上市分類仍掛極耀膠原凍，14包1380元。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790",
+        "signal": "康是美網購14入標1380元。",
+        "observedDate": "2026-12-20"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "陽明生醫官方商城",
+        "url": "https://www.ymmall.com.tw/SalePage/Index/12027998",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "15克×14包"
+      },
+      {
+        "platform": "康是美網購",
+        "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "14入"
+      },
+      {
+        "platform": "誠品線上",
+        "url": "https://www.eslite.com/product/100F2315532683209999009",
+        "price": 1242,
+        "currency": "TWD",
+        "packSize": "14包／盒。頁面劃線價1380元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "15克×14包",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表價用官方商城與康是美1380元。誠品線上1242元、劃線1380元。食用方式是每日1至2包，份數是區間，每份價格留空，不硬算。"
+  },
+  "formula": {
+    "fullIngredientList": "官方商城：水、砂糖、專利魚膠原蛋白、果凍粉(鹿角菜膠、蒟蒻粉、氯化鉀、葡萄糖、關華豆膠)、檸檬酸、香料、流行鏈球菌發酵物(含透明質酸鈉)、專利余甘子萃取物、乳化劑(水、椰子油、澱粉)、維生素C、米胚芽萃取物[β-環狀糊精、米胚芽萃取物(含神經醯胺)]、專利時鐘果籽萃取物[百香果籽萃取物(含白皮杉醇)、糊精]、蕎麥粉(含生物素)。魚膠原蛋白與各複方毫克官方頁沒有寫。",
+    "keyIngredients": [
+      {
+        "name": "專利魚膠原蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官方頁寫平均分子量500Da，沒有每包毫克。Threads使用者貼文寫一條2000毫克，官方頁沒有重寫，不採用。"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分表有維生素C，沒有毫克。"
+      },
+      {
+        "name": "透明質酸鈉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。來自流行鏈球菌發酵物，沒有毫克。"
+      },
+      {
+        "name": "神經醯胺",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。來自米胚芽萃取物，沒有毫克。"
+      },
+      {
+        "name": "生物素",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。來自蕎麥粉，沒有微克。"
+      }
+    ],
+    "suggestedUsage": "官方商城：成人每日1至2包，可直接食用，多食無益。每日包數是區間。",
+    "allergensOrWarnings": "官方商城：含有魚類、含麩質之穀物類。吞嚥困難者請小心食用。葷。特殊體質者先諮詢醫師或專業醫療人員。"
+  },
+  "positioning": {
+    "targetAudience": "想吃膠原又不想沖粉的人。官方頁寫孕哺期安心配方，這是品牌句子。",
+    "mainSellingPoints": [
+      "500Da專利魚膠原蛋白做成條狀果凍",
+      "加上維生素C、玻尿酸、神經醯胺與生物素",
+      "官方寫不含雌激素、不含甜味劑、無腥味"
+    ],
+    "marketingAngle": "把小分子魚膠原做成藥妝通路拿了就走的果凍條。"
+  },
+  "marketInsight": {
+    "analysis": "品牌Threads 2026年7月20日把極耀膠原凍寫成新品，並指向寶雅；誠品商品圖路徑落在2026年8月，10月4日仍有人在Threads稱陽明生醫新出的膠原果凍，所以上市月份記2026-07，沒有第二則把日期寫成7月20日的獨立頁。官方商城與康是美14包1380元，每日1至2包，每份價格不算；誠品線上1242元。娘家美日膠原青春飲先前日報是10包850元、每包6000毫克，這款官方頁沒有每包膠原毫克，買方目前只能比劑型與盒價。機會是果凍條加上藥妝與官方商城同步鋪貨。風險是膠原毫克沒有公開，30分鐘有感吸收這類句子有宣稱風險，而且上市日交叉仍比同日報其他四筆弱。",
+    "similarProductsInTaiwan": []
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官方商城：500Da極小分子，30分鐘有感吸收。這是品牌句子，不是這次讀到的人體結果。",
+      "官方商城：神經醯胺、生物素、玻尿酸、維生素C，並寫不含雌激素、不含甜味劑、無腥味。",
+      "誠品頁：專利魚膠原蛋白搭配維生素C，並寫余甘子、時鐘果籽、玻尿酸與米胚芽神經醯胺。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "30分鐘有感吸收、延長青春、水潤彈力是品牌句子，不能寫成這款食品的療效。每包膠原毫克官方頁沒有寫，不要把社群貼文的2000毫克當成標示。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "陽明生醫官方商城",
+        "url": "https://www.ymmall.com.tw/SalePage/Index/12035809",
+        "rating": 5,
+        "ratingCount": 1
+      },
+      {
+        "platform": "Threads",
+        "url": "https://www.threads.com/@wei__212/post/DeF6pQvEz10",
+        "rating": "待確認",
+        "ratingCount": "單則詢問貼文，沒有星等。"
+      }
+    ],
+    "commonPraise": [
+      "官方商城僅見1則五星，沒有寫出口味細節。"
+    ],
+    "commonComplaints": [
+      "待確認。沒有讀到具體負評。Threads貼文在問果凍與粉末吸收是否不同，不是食用抱怨。"
+    ],
+    "observedDate": "2026-12-20"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "陽明生醫官方商城",
+      "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+    },
+    "discussionVolume": {
+      "summary": "品牌Threads 2026-07-20徵創作者。2026-10-04有一則詢問成分的Threads。沒有統計hashtag則數。",
+      "source": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-20"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "品牌公開徵求合作創作者",
+        "platform": "Threads",
+        "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP"
+      }
+    ],
+    "promotions": [
+      "官方商城14包1380元。",
+      "官方商城6日體驗組6包499元、新客2包249元。",
+      "官方商城寫派對機能保健任3件77折，期間2026-12-13至12-27。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官方商城主圖寫500Da、神經醯胺、生物素、玻尿酸與維生素C。",
+        "url": "https://www.ymmall.com.tw/SalePage/Index/12027998"
+      }
+    ],
+    "keyMessaging": "極致透亮澎潤。500Da小分子膠原果凍。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "極耀膠原凍",
+        "brand": "陽明生醫",
+        "keyIngredients": "專利魚膠原蛋白，官方寫500Da。每包毫克待確認。另有維生素C、透明質酸鈉、神經醯胺、生物素。",
+        "formFactor": "other",
+        "price": "TWD 1380／14包",
+        "pricePerServing": "待確認。每日1至2包。",
+        "url": "https://www.ymmall.com.tw/SalePage/Index/12027998",
+        "isThisProduct": true
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "先前日報：每包魚膠原6000毫克。",
+        "formFactor": "drink",
+        "price": "TWD 850／10包，先前日報PChome價",
+        "pricePerServing": "TWD 85",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": false
+      },
+      {
+        "name": "水光燕窩酸膠原蛋白",
+        "brand": "乖乖生技",
+        "keyIngredients": "先前日報：升級款每包毫克待確認，不套用原版1500毫克。",
+        "formFactor": "powder",
+        "price": "TWD 1580／28包，先前日報官網價",
+        "pricePerServing": "TWD 56.43",
+        "url": "https://www.kuaikuaibio.com.tw/",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "other",
+    "packSize": "15克×14包",
+    "servings": "待確認。每日1至2包，14包不是固定日份。",
+    "flavours": [
+      "待確認。官方頁沒有寫口味名。"
+    ],
+    "variants": [
+      "14包×1盒",
+      "2包體驗組",
+      "6包體驗組"
+    ],
+    "packagingNotes": "條狀果凍。官方寫每包15克、1包22大卡、常溫2年。商品圖印Aurora Collagen Jelly。",
+    "userExperience": "待確認。沒有讀到買家對口感的評價。官方只寫可直接食用、無腥味。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "官方頁沒有每包膠原毫克。若要做差異，把500Da與每包毫克印在同一行，不要只寫小分子。",
+      "每日1至2包時不要只寫盒價。14包在每日2包時只有7天，要跟10包飲品的天數分開比。",
+      "成分表有砂糖。官方寫不含甜味劑，文案應同時寫含糖，避免買方以為無糖。",
+      "30分鐘有感吸收不要寫成吸收保證。社群貼文的2000毫克在官方頁核對前不要上包裝。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12035809/0/639322410835800000?v=1",
+      "localPath": "",
+      "caption": "官方商城商品圖，盒面印極耀膠原凍與Aurora Collagen Jelly",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "陽明生醫Threads徵求極耀膠原凍創作者",
+      "url": "https://www.threads.com/@ym_biomed1997/post/DbCZLM_mYGP",
+      "publisher": "陽明生醫 Threads",
+      "channel": "social",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-07-20。品牌把極耀膠原凍寫成新品，並寫寶雅看得到。沒有價格與成分表。"
+    },
+    {
+      "title": "陽明生醫官方商城極耀膠原凍",
+      "url": "https://www.ymmall.com.tw/SalePage/Index/12027998",
+      "publisher": "陽明生醫",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "14包1380元、完整成分、每日1至2包、15克、22大卡、葷。沒有每包膠原毫克。"
+    },
+    {
+      "title": "陽明生醫新品上市分類",
+      "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990",
+      "publisher": "陽明生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-20",
+      "whatItContributes": "極耀膠原凍仍放在新品上市分類，並列體驗組價格。"
+    },
+    {
+      "title": "康是美極耀膠原凍14入",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/12226790",
+      "publisher": "康是美網購",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "通路價1380元，劑型寫果凍狀。沒有上架日。"
+    },
+    {
+      "title": "誠品線上極耀膠原凍",
+      "url": "https://www.eslite.com/product/100F2315532683209999009",
+      "publisher": "誠品線上",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "售價1242元、劃線1380元、負責廠商陽明生醫、每日1-2包。商品圖路徑含2026/08/13，只能證明至遲8月已有通路圖，不當7月20日的第二來源。"
+    },
+    {
+      "title": "Threads詢問陽明生醫新出膠原果凍",
+      "url": "https://www.threads.com/@wei__212/post/DeF6pQvEz10",
+      "publisher": "Threads",
+      "channel": "social",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-10-04。仍稱新出，並列500Da與複方。貼文寫的2000毫克官方頁沒有重寫，不採用。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2026-12-20",
+    "notes": "從品牌Threads 2026-07-20看到新品極耀膠原凍，再用官方商城、康是美與誠品對上現售價格與完整成分。第二則獨立的7月20日上市頁這次沒有找到；誠品圖檔路徑是2026年8月，10月Threads仍稱新出，所以上市日寫2026-07，並在日報註記交叉比其他四筆弱。每包膠原毫克官方頁沒有，不採用社群貼文的2000毫克。每日包數是區間，每份價格留空。IG、FB、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。"
+  }
+}
