@@ -1,0 +1,311 @@
+{
+  "id": "gucui-buckwheat-rooibos-tea",
+  "example": false,
+  "names": {
+    "productZh": "穀萃蕎麥國寶茶",
+    "productEn": "GRAIN ESSENCE。PTT買家秀瓶身印這個英文，佳格新聞稿只用中文品名。",
+    "brand": "穀萃",
+    "formFactor": "drink",
+    "variant": "600毫升"
+  },
+  "vendor": {
+    "brandOwner": "佳格食品股份有限公司。新聞稿頁尾寫佳格食品集團，瓶身製造商寫佳格食品股份有限公司。",
+    "manufacturer": "佳格食品股份有限公司。PTT買家秀瓶身製造商欄這樣寫，地址桃園市中壢區吉林路13號。",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司。瓶身原產地台灣，沒有另寫進口商。販售通路是全台7-ELEVEN。"
+  },
+  "launch": {
+    "launchDate": "2026-07-07",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.sfworldwide.com/news-products-page440",
+      "https://www.ftvnews.com.tw/news/detail/2026707W0474",
+      "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=21dcaa76-453c-4756-aa45-d970e578da16"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "佳格2026年7月7日用新品牌穀萃切進7-ELEVEN無糖茶，主打0咖啡因與無加糖。9月PTT仍有人買不到。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.sfworldwide.com/news-products-page440",
+        "signal": "佳格2026-07-07新聞稿寫即日起全台7-ELEVEN限定販售，600毫升建議售價35元。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474",
+        "signal": "民視2026-07-07同日寫全新上市，規格與售價和品牌稿相同。",
+        "observedDate": "2026-12-20"
+      },
+      {
+        "platform": "other",
+        "url": "https://pttfoodtravel.com/CVS/1gjGoopo",
+        "signal": "PTT CVS 2026-09-24有開箱，寫35元、兩瓶55元，並附瓶身成分與營養標示照片。",
+        "observedDate": "2026-12-20"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "7-ELEVEN",
+        "url": "https://www.sfworldwide.com/news-products-page440",
+        "price": 35,
+        "currency": "TWD",
+        "packSize": "600毫升。新聞稿寫建議售價35元、全台7-ELEVEN限定。"
+      }
+    ]
+  },
+  "price": {
+    "price": 35,
+    "currency": "TWD",
+    "packSize": "600毫升",
+    "servings": 1,
+    "pricePerServing": 35,
+    "priceNote": "代表價用佳格新聞稿建議售價35元，一瓶當一份，35/1=35。PTT 2026-09-24寫門市35元、兩瓶55元，兩瓶價是促銷，不拿來當單瓶代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "PTT買家秀瓶身：水、綜合穀物萃取液[水、蕎麥、大麥、博士茶（國寶茶）、香料]。佳格新聞稿只寫台灣在地韃靼蕎麥與南非國寶茶，沒有寫大麥與香料。瓶身另寫咖啡因含量0 mg/100 mL。",
+    "keyIngredients": [
+      {
+        "name": "蕎麥",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞稿寫台灣在地韃靼蕎麥，瓶身沒有毫克。"
+      },
+      {
+        "name": "博士茶（國寶茶）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞稿寫南非國寶茶，瓶身沒有毫克。"
+      },
+      {
+        "name": "大麥",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。瓶身綜合穀物萃取液有大麥，新聞稿沒有寫，也沒有毫克。"
+      },
+      {
+        "name": "咖啡因",
+        "brandedIngredient": "",
+        "amountPerServing": "瓶身寫0 mg/100 mL。"
+      }
+    ],
+    "suggestedUsage": "瓶身沒有每日瓶數。新聞稿寫工作補水、午後與晚間都可飲用。開瓶後請冷藏並儘速飲用。",
+    "allergensOrWarnings": "瓶身：含有牛奶、芒果、大豆、堅果類、芝麻及其製品。本產品含有含麩質之穀物。新聞稿寫孕婦、小孩也能飲用，這是品牌句子。"
+  },
+  "positioning": {
+    "targetAudience": "想喝無糖、無咖啡因瓶裝茶的上班族，以及新聞稿點名的孕婦與兒童情境。",
+    "mainSellingPoints": [
+      "0咖啡因、無加糖，600毫升建議售價35元",
+      "台灣韃靼蕎麥搭配南非國寶茶",
+      "全台7-ELEVEN限定販售"
+    ],
+    "marketingAngle": "把穀物專業做成超商架上隨時可拿的無咖啡因瓶茶。"
+  },
+  "marketInsight": {
+    "analysis": "佳格2026年7月7日新聞稿寫穀萃蕎麥國寶茶即日起在全台7-ELEVEN上市，民視與MoneyDJ同一天重述600毫升35元，壹蘋在7月8日仍寫同一組規格。便利商店無咖啡因蕎麥茶已有全家FMC黃金蕎麥茶700毫升30元，這款容量較小、單瓶貴5元，但品牌稿把韃靼蕎麥與國寶茶寫成差異。瓶身成分還有大麥與香料，新聞稿沒有寫這兩項，買方若只看稿會以為只有蕎麥與國寶茶。機會是佳格用新品牌佔超商晚間無咖啡因茶。風險是每瓶只有4.8大卡、沒有保健功效數字，孕婦小孩安心飲用這類句子仍要對食品廣告界線。",
+    "similarProductsInTaiwan": []
+  },
+  "claims": {
+    "claimedBenefits": [
+      "佳格新聞稿：0咖啡因、無加糖，適合控糖、減少咖啡因，以及孕婦與小孩。這是品牌定位，不是這次讀到的檢驗報告。",
+      "佳格新聞稿：台灣韃靼蕎麥經脫殼與焙煎，再搭配南非國寶茶，入口清爽不苦澀。",
+      "瓶身營養標示：每瓶600毫升4.8大卡、糖0公克、咖啡因0 mg/100 mL。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "孕婦、小孩安心飲用是品牌句子，不是健康食品許可。0咖啡因要以瓶身0 mg/100 mL為準，不要寫成治療或助眠。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PTT CVS",
+        "url": "https://pttfoodtravel.com/CVS/1gjGoopo",
+        "rating": 85,
+        "ratingCount": "單篇開箱自評85分，不是平台平均。"
+      },
+      {
+        "platform": "民視新聞",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474",
+        "rating": "待確認",
+        "ratingCount": "新聞稿，沒有星等。"
+      }
+    ],
+    "commonPraise": [
+      "PTT開箱寫順口，戒糖戒咖啡因時可當選擇。",
+      "PTT推文寫無糖、有蕎麥與大麥香氣，可嘗鮮。"
+    ],
+    "commonComplaints": [
+      "PTT開箱寫喝不太出國寶茶味，比較像淡麥茶加一點冬瓜茶香。",
+      "PTT留言寫不好買，要多跑幾家。"
+    ],
+    "observedDate": "2026-12-20"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "7-ELEVEN",
+      "url": "https://www.sfworldwide.com/news-products-page440"
+    },
+    "discussionVolume": {
+      "summary": "2026-07-07品牌稿、民視、MoneyDJ同一波。PTT 2026-09-24有一篇開箱與數則推文。沒有統計超商銷量。",
+      "source": "https://pttfoodtravel.com/CVS/1gjGoopo"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-20"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "新聞稿建議售價35元。",
+      "PTT 2026-09-24寫門市兩瓶55元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌稿主視覺寫0咖啡因、無加糖，並放600毫升瓶身。",
+        "url": "https://www.sfworldwide.com/news-products-page440"
+      }
+    ],
+    "keyMessaging": "職人精研，萃鍊一味。無糖、0咖啡因，全天候暖心陪伴。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "穀萃蕎麥國寶茶",
+        "brand": "穀萃",
+        "keyIngredients": "瓶身：水、綜合穀物萃取液[水、蕎麥、大麥、博士茶（國寶茶）、香料]。咖啡因0 mg/100 mL。蕎麥與國寶茶毫克待確認。",
+        "formFactor": "drink",
+        "price": "TWD 35／600毫升",
+        "pricePerServing": "TWD 35",
+        "url": "https://www.sfworldwide.com/news-products-page440",
+        "isThisProduct": true
+      },
+      {
+        "name": "FMC黃金蕎麥茶",
+        "brand": "全家",
+        "keyIngredients": "全家行動購：水、蕎麥、大麥、菊苣纖維、糙米、決明子、南非國寶茶、維生素C鈉、小蘇打。每份350毫升12.8大卡。",
+        "formFactor": "drink",
+        "price": "TWD 30／700毫升，雷不雷寫全家單瓶價",
+        "pricePerServing": "TWD 30",
+        "url": "https://mart.family.com.tw/SalePage/Index/11132144",
+        "isThisProduct": false
+      },
+      {
+        "name": "漢方水荷葉薏仁",
+        "brand": "天地合補",
+        "keyIngredients": "先前日報：好市多450毫升×24入。這次沒有重讀該箱成分表。",
+        "formFactor": "drink",
+        "price": "TWD 789／450毫升×24入，先前日報好市多價",
+        "pricePerServing": "TWD 32.88",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Herbal-Water-Lotus-Leaf-Jobs-Tears-450-ml-X-24-Pack/p/159833",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "drink",
+    "packSize": "600毫升",
+    "servings": "1瓶。瓶身營養標示以600毫升為一份。",
+    "flavours": ["蕎麥國寶茶"],
+    "variants": ["600毫升"],
+    "packagingNotes": "利樂包。瓶身寫使用台灣在地韃靼蕎麥、多層次穀物清香、0咖啡因無加糖。保存期限16天，需冷藏。",
+    "userExperience": "PTT開箱寫順口，但國寶茶味不明顯，比較像淡麥茶加一點冬瓜茶香，並推測可能與香料有關。品牌稿寫清爽不苦澀。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "新聞稿與瓶身成分不一致。若要做差異，包裝正面就把蕎麥、大麥、國寶茶與香料一次寫完。",
+      "全家FMC黃金蕎麥茶700毫升30元已含國寶茶與菊苣纖維。600毫升35元要能說出焙煎或產地差異，不能只寫無糖。",
+      "每瓶4.8大卡、糖0公克可以當規格，不要延伸成代謝或助眠功效。",
+      "PTT寫不好買。超商限定新品要把鋪貨寫進上市溝通，否則討論停在找不到貨。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.sfworldwide.com/storage/architecture/page~98/page~100/2026/20260708/COVER2.jpg",
+      "localPath": "",
+      "caption": "佳格新聞稿產品圖",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://i.meee.com.tw/ZQ9Bi3Y.jpg",
+      "localPath": "",
+      "caption": "PTT買家秀瓶身成分與營養標示",
+      "source": "buyer_review",
+      "labelImage": true
+    },
+    {
+      "url": "https://i.meee.com.tw/zIKnviN.jpg",
+      "localPath": "",
+      "caption": "PTT買家秀瓶身正面",
+      "source": "buyer_review",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "佳格推出穀萃蕎麥國寶茶",
+      "url": "https://www.sfworldwide.com/news-products-page440",
+      "publisher": "佳格食品集團",
+      "channel": "brand_pr",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-07-07。即日起7-ELEVEN限定、600毫升、建議售價35元、0咖啡因無加糖。"
+    },
+    {
+      "title": "佳格穀萃品牌布局稿",
+      "url": "https://www.sfworldwide.com/news-products-page441",
+      "publisher": "佳格食品集團",
+      "channel": "brand_pr",
+      "accessed": "2026-12-20",
+      "whatItContributes": "同日另一則品牌稿，重述首發品名、容量、售價與通路，並引用無咖啡因即飲茶市場數字。"
+    },
+    {
+      "title": "民視穀萃蕎麥國寶茶全新上市",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026707W0474",
+      "publisher": "民視新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-07-07 14:59。與品牌稿同一天，規格與售價相同。"
+    },
+    {
+      "title": "MoneyDJ佳格推出穀萃",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=21dcaa76-453c-4756-aa45-d970e578da16",
+      "publisher": "MoneyDJ",
+      "channel": "launch_news",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-07-07 17:10。寫佳格今日指出並即日起7-ELEVEN販售。"
+    },
+    {
+      "title": "壹蘋穀萃蕎麥國寶茶",
+      "url": "https://news.nextapple.com/press/20260708/82D8DE08F9D33BD2502D41CDAC599860",
+      "publisher": "壹蘋新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-07-08。隔日仍寫同一規格與35元，沒有跨月。"
+    },
+    {
+      "title": "PTT CVS穀萃蕎麥國寶茶開箱",
+      "url": "https://pttfoodtravel.com/CVS/1gjGoopo",
+      "publisher": "PTT美食旅遊區轉載",
+      "channel": "buyer_review",
+      "accessed": "2026-12-20",
+      "whatItContributes": "2026-09-24。門市價、口味心得，以及瓶身成分與營養標示照片。完整成分以這張標示為準。"
+    },
+    {
+      "title": "全家FMC黃金蕎麥茶箱購頁",
+      "url": "https://mart.family.com.tw/SalePage/Index/11132144",
+      "publisher": "全家行動購",
+      "channel": "ecommerce",
+      "accessed": "2026-12-20",
+      "whatItContributes": "競品成分與700毫升規格。單瓶30元用雷不雷全家價，這頁是箱購600元。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-20",
+    "notes": "從佳格2026-07-07新聞稿看到7-ELEVEN首發，再用民視、MoneyDJ同日稿與壹蘋隔日稿交叉，沒有跨月。完整成分與營養標示來自PTT買家秀瓶身照，新聞稿沒有寫大麥與香料，所以配方以瓶身為準。IG、FB、Threads、抖音、蝦皮、momo、露天這次沒有對到可核對的上市貼文。趨勢用品牌稿、新聞與PTT。"
+  }
+}
