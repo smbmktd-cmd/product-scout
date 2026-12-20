@@ -1,0 +1,277 @@
+{
+  "id": "nutrilite-grace-age-plus",
+  "example": false,
+  "names": {
+    "productZh": "悅齡錠",
+    "productEn": "Grace Age Plus",
+    "brand": "紐崔萊 Nutrilite",
+    "formFactor": "tablet",
+    "variant": "60粒，每日2錠為30天份"
+  },
+  "vendor": {
+    "brandOwner": "紐崔萊 Nutrilite，台灣由安麗日用品股份有限公司銷售。",
+    "manufacturer": "NSF產品清單把 Grace Age Plus (Taiwan) 列在 Access Business Group, LLC 的 Facility #4 USA，地址寫美國密西根州 Ada。清單寫目前資料到2026-12-20。台灣商品頁沒有另寫工廠名。",
+    "taiwanImporterOrDistributor": "安麗日用品股份有限公司。官網寫本食品僅由安麗直銷商銷售。客服 (02)2175-5166。"
+  },
+  "launch": {
+    "launchDate": "2026-12-03",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.amway.com.tw/iShare/Post/Detail/42945",
+      "https://www.amway.com.tw/iShare/Monthly/Inner/42933/42938",
+      "https://www.amway.com.tw/indexnews.aspx"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月3日紐崔萊在台灣推出悅齡錠，把大豆胚芽異黃酮、鼠尾草與番紅花做成每日2錠，官網標新品上架、1650元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.amway.com.tw/iShare/Post/Detail/42945",
+        "signal": "安麗 iShare 發文日期2026-11-24，標題寫悅齡錠12/3上市。同月另有一篇標題寫悅齡錠12/3上市新品亮點一次看。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.amway.com.tw/indexnews.aspx",
+        "signal": "安麗台灣最新消息列出紐崔萊【悅齡錠】新品上市公告(11/26)。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.amway.com.tw/products/2255",
+        "signal": "安麗電商標新品上架，訂貨代碼2255，售價1650元，60粒，每日2錠。",
+        "observedDate": "2026-12-21"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "美國。NSF清單把台灣版列在美國 Ada 工廠。原料產地這次沒有在台灣頁看到，日本安麗頁寫大豆來自中國、鼠尾草來自波蘭、番紅花來自希臘，不把日本頁的產地抄成台灣標示。",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "安麗電商",
+        "url": "https://shop.amway.com.tw/products/2255",
+        "price": 1650,
+        "currency": "TWD",
+        "packSize": "60粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1650,
+    "currency": "TWD",
+    "packSize": "60粒",
+    "servings": 30,
+    "pricePerServing": 55,
+    "priceNote": "2026-12-21安麗電商售價1650元。頁面寫每天2錠、60粒，所以是30份，1650/30=55。這次沒有看到直銷商折扣後的成交價。"
+  },
+  "formula": {
+    "fullIngredientList": "安麗電商成分：鼠尾草萃取菁華、微晶纖維素、麥芽糊精、大豆萃取精華、交聯羧甲基纖維素鈉、硬脂酸、番紅花萃取菁華、二氧化矽、羥丙基甲基纖維素、甘油、棕櫚蠟。每份2錠：鼠尾草萃取菁華（取自鼠尾草葉）300毫克、大豆異黃酮（取自大豆胚芽）25.6毫克、番紅花萃取菁華（取自番紅花柱頭）6毫克。",
+    "keyIngredients": [
+      {
+        "name": "鼠尾草萃取菁華",
+        "brandedIngredient": "",
+        "amountPerServing": "每2錠300毫克"
+      },
+      {
+        "name": "大豆異黃酮",
+        "brandedIngredient": "",
+        "amountPerServing": "每2錠25.6毫克，取自大豆胚芽"
+      },
+      {
+        "name": "番紅花萃取菁華",
+        "brandedIngredient": "",
+        "amountPerServing": "每2錠6毫克，取自番紅花柱頭"
+      }
+    ],
+    "suggestedUsage": "請隨餐食用，每天2錠。",
+    "allergensOrWarnings": "本產品含有大豆或其製品。頁面寫不含化學色素、人工香料及防腐劑。懷孕、哺乳，以及子宮、卵巢或乳房有異物者不建議補充。40歲以上可開始使用，有醫療需求先問專業人員。"
+  },
+  "positioning": {
+    "targetAudience": "邁向熟齡轉換期的女性。常見問題寫建議40歲以上女性可開始使用。",
+    "mainSellingPoints": [
+      "每日2錠，鼠尾草300毫克、大豆異黃酮25.6毫克、番紅花6毫克",
+      "美國 NSF 清單列有 Grace Age Plus (Taiwan)",
+      "60粒，官網1650元"
+    ],
+    "marketingAngle": "用三種植萃，對準40歲後的熟齡轉換期。"
+  },
+  "marketInsight": {
+    "analysis": "安麗 iShare 在2026年11月24日寫12月3日上市，11月26日官網再列新品上市公告，12月21日電商仍標新品上架與1650元。一天55元，高於大研頂級大豆異黃酮官網優惠價750元、30粒、一天25元，也高於大研建議售價1125元的一天37.5元。差異是紐崔萊把鼠尾草300毫克和番紅花6毫克寫進每2錠，大豆異黃酮則是25.6毫克，低於大研頁面的每日50毫克。機會是直銷通路可以講清楚三個含量，讓熟齡女性拿來和大研的50毫克異黃酮比。風險是頁面寫調節生理機能、幫助舒適入睡，一般食品不能把這些句子當成功效廣告。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫邁向熟齡轉換期必備，科研支持3大植萃成分，調節生理機能。",
+      "官網寫每天2錠，幫助調節生理機能，燥熱時刻也能從容面對。",
+      "適用對象寫幫助舒適入睡、維持活力充沛。這是品牌頁句子，不是這次看到的試驗結果。"
+    ],
+    "certifications": [
+      "官網寫美國國家級NSF認證。",
+      "NSF膳食補充品清單列有 Grace Age Plus (Taiwan)，每日2錠。"
+    ],
+    "claimRiskNote": "調節生理機能、幫助舒適入睡、燥熱時刻從容面對，若產品不是查驗登記的健康食品，這些句子有被看成療效或健康食品宣稱的風險。"
+  },
+  "patent": {
+    "status": "unknown",
+    "refs": [],
+    "note": "這次沒有查專利。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "安麗電商",
+        "url": "https://shop.amway.com.tw/products/2255",
+        "rating": "待確認",
+        "ratingCount": "待確認。商品頁沒有讀到星等或則數。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到買家原文。"
+    ],
+    "commonComplaints": [
+      "待確認。這次沒有讀到買家原文。"
+    ],
+    "observedDate": "2026-12-21"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "安麗電商",
+      "url": "https://shop.amway.com.tw/products/2255"
+    },
+    "discussionVolume": {
+      "summary": "待確認。11月24日與11月26日有安麗自己的上市訊息，沒有貼文則數。",
+      "source": "https://www.amway.com.tw/iShare/Post/Detail/42945"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-21"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "待確認。商品頁這次沒有讀到上市折扣。"
+    ],
+    "adCreatives": [
+      {
+        "description": "安麗電商主視覺寫邁向熟齡轉換期必備，科研支持3大成分。",
+        "url": "https://shop.amway.com.tw/products/2255"
+      }
+    ],
+    "keyMessaging": "邁向熟齡轉換期必備，科研支持3大成分，愉悅安心。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "悅齡錠",
+        "brand": "紐崔萊 Nutrilite",
+        "keyIngredients": "每2錠鼠尾草萃取菁華300毫克、大豆異黃酮25.6毫克、番紅花萃取菁華6毫克。",
+        "formFactor": "tablet",
+        "price": "TWD 1650／60粒",
+        "pricePerServing": "TWD 55（每日2錠）",
+        "url": "https://shop.amway.com.tw/products/2255",
+        "isThisProduct": true
+      },
+      {
+        "name": "頂級大豆異黃酮軟膠囊",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫每日50毫克大豆異黃酮，並添加聖潔莓與月見草油。聖潔莓與月見草的毫克這次頁面沒有寫。",
+        "formFactor": "capsule",
+        "price": "官網建議售價 TWD 1125，優惠價 TWD 750／30粒",
+        "pricePerServing": "以優惠價750元、每日1粒計 TWD 25",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451200",
+        "isThisProduct": false
+      },
+      {
+        "name": "克寧晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "全聯頁寫每份芝麻素13.6毫克、色胺酸350毫克，並寫含鎂、高鈣與維生素E。",
+        "formFactor": "powder",
+        "price": "全聯全電商 TWD 458／15包",
+        "pricePerServing": "458/15，約 TWD 30.53",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "錠劑",
+    "packSize": "60粒",
+    "servings": "30份，每日2錠",
+    "flavours": [
+      "頁面沒有寫口味"
+    ],
+    "variants": [
+      "60粒單瓶"
+    ],
+    "packagingNotes": "官網寫請旋緊瓶蓋，置於25°C以下陰涼乾燥處。瓶身材質這次沒有寫明。",
+    "userExperience": "待確認。沒有讀到買家描述。食用方式是隨餐吞服。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "悅齡錠每2錠大豆異黃酮25.6毫克，大研官網寫每日50毫克。若做熟齡女性錠，應把異黃酮毫克印出來，並說明是否為去醣基型態。",
+      "一天55元高於大研優惠價一天25元。要用鼠尾草300毫克和番紅花6毫克做出差異，含量已經寫在商品頁，文案不要只寫三大植萃。",
+      "調節生理機能、幫助入睡不適合當一般食品主標。可以改成每日2錠、三個含量與不建議族群。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://images.contentstack.io/v3/assets/bltf59a0f025a7625f9/blt95308be9ab6d0b6e/6afc146c92ff9c55f0f937e0/Menopause%E6%82%85%E9%BD%A1%E9%8C%A0_%E7%94%A2%E5%93%81.png",
+      "localPath": "",
+      "caption": "安麗電商悅齡錠商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "紐崔萊悅齡錠 12/3上市",
+      "url": "https://www.amway.com.tw/iShare/Post/Detail/42945",
+      "publisher": "安麗台灣 iShare",
+      "channel": "brand_pr",
+      "accessed": "2026-12-21",
+      "whatItContributes": "發文日期2026-11-24，標題寫12/3上市。"
+    },
+    {
+      "title": "紐崔萊悅齡錠12/3上市 新品亮點一次看",
+      "url": "https://www.amway.com.tw/iShare/Monthly/Inner/42933/42938",
+      "publisher": "安麗台灣 iShare",
+      "channel": "brand_pr",
+      "accessed": "2026-12-21",
+      "whatItContributes": "另一篇 iShare 標題同樣寫悅齡錠12/3上市。"
+    },
+    {
+      "title": "安麗台灣最新消息",
+      "url": "https://www.amway.com.tw/indexnews.aspx",
+      "publisher": "安麗日用品股份有限公司",
+      "channel": "brand_pr",
+      "accessed": "2026-12-21",
+      "whatItContributes": "列出紐崔萊【悅齡錠】新品上市公告(11/26)。"
+    },
+    {
+      "title": "悅齡錠商品頁",
+      "url": "https://shop.amway.com.tw/products/2255",
+      "publisher": "安麗電商",
+      "channel": "brand_site",
+      "accessed": "2026-12-21",
+      "whatItContributes": "新品上架、1650元、完整成分、每2錠含量、食用方式與警語。"
+    },
+    {
+      "title": "NSF dietary supplement listing",
+      "url": "https://info.nsf.org/Certified/Dietary/Listings.asp?Company=C0066253&Standard=173",
+      "publisher": "NSF International",
+      "channel": "industry_report",
+      "accessed": "2026-12-21",
+      "whatItContributes": "Grace Age Plus (Taiwan) 列在 Access Business Group Facility #4 USA，每日2錠。清單寫目前資料到2026-12-20。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-21",
+    "notes": "從安麗最新消息的11月26日上市公告，追到 iShare 11月24日寫的12月3日，再讀電商成分與1650元。12月19日日報曾因公開頁沒有完整成分而不收，這次電商頁已列出成分與每2錠毫克。日本安麗頁寫的原料產地沒有抄進台灣標示。這次沒有找到直銷以外的通路價。"
+  }
+}

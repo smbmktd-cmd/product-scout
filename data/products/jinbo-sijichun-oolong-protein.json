@@ -1,0 +1,288 @@
+{
+  "id": "jinbo-sijichun-oolong-protein",
+  "example": false,
+  "names": {
+    "productZh": "四季春烏龍蛋白飲",
+    "productEn": "Taiwan SiJiChun Oolong Protein Drink",
+    "brand": "金博家",
+    "formFactor": "powder",
+    "variant": "30公克×30包"
+  },
+  "vendor": {
+    "brandOwner": "金博家。好市多品牌欄寫 Jinbo 金博家。",
+    "manufacturer": "未知個別工廠名。好市多製造／進口商欄寫金博概念股份有限公司，地址台北市中山區民生東路二段163號10樓。這是負責廠商，不是另列的代工廠。",
+    "taiwanImporterOrDistributor": "金博概念股份有限公司。好市多頁寫製造／進口商名稱，電話0800-278708，食品業者登錄字號 A-153767559-00000-5。"
+  },
+  "launch": {
+    "launchDate": "2026-09-14",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://radar.8890.tw/p/162172",
+      "https://www.daybuy.tw/costco/269021/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年9月金博家四季春烏龍蛋白飲出現在台灣好市多，線上959元、30包，12月好市多頁仍有4.5分、8則評價。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://radar.8890.tw/p/162172",
+        "signal": "好市價雷達寫商品162172線上959元，2026/9/14起價格一直沒變過。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.daybuy.tw/costco/269021/",
+        "signal": "今購百科2026-09-22寫好市多賣場價899元，30克30入，每份蛋白質18.4克、支鏈胺基酸3540毫克。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+        "signal": "好市多線上頁959元，4.5分、8則評價。頁面寫每份18.4公克蛋白質。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15783274",
+        "signal": "momo商品頁15783274寫促銷價1359元、限時折後價1259元、市售價1999元。",
+        "observedDate": "2026-12-21"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好市多線上",
+        "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+        "price": 959,
+        "currency": "TWD",
+        "packSize": "30公克×30包"
+      },
+      {
+        "platform": "好市多賣場",
+        "url": "https://www.daybuy.tw/costco/269021/",
+        "price": 899,
+        "currency": "TWD",
+        "packSize": "30克30入。今購百科2026-09-22與2026-12-15更新仍寫899元。"
+      },
+      {
+        "platform": "金博家官網",
+        "url": "https://www.jinbo-selection.com.tw/products/%E5%9B%9B%E5%AD%A3%E6%98%A5%E7%83%8F%E9%BE%8D%E8%9B%8B%E7%99%BD",
+        "price": 1450,
+        "currency": "TWD",
+        "packSize": "1盒30入。頁面標 Sold Out。"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBAH65-A900KJUXF",
+        "price": 1359,
+        "currency": "TWD",
+        "packSize": "30公克×30包。搜尋摘要價格。"
+      }
+    ]
+  },
+  "price": {
+    "price": 959,
+    "currency": "TWD",
+    "packSize": "30公克×30包",
+    "servings": 30,
+    "pricePerServing": 31.97,
+    "priceNote": "代表價用好市多線上959元。一包一份，959/30=31.966，記入31.97。賣場價今購百科寫899元，899/30=29.966，不改代表價。官網1450元且標售完。每日建議包數好市多頁沒有寫，所以一份就是一包。"
+  },
+  "formula": {
+    "fullIngredientList": "好市多成分：牛乳蛋白、大豆分離蛋白、奶精【葡萄糖漿,椰子油,乾酪素鈉,乳清粉,乳化劑 (脂肪酸甘油酯,卵磷脂),無水碳酸鈉,檸檬酸鈉, 二氧化矽】、即溶綠茶粉、研磨四季烏龍茶粉、二氧化矽、蔗糖素(甜味劑)。每份含有18.4公克蛋白質。今購百科另寫每份含支鏈胺基酸3540毫克。奶素。",
+    "keyIngredients": [
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "每包18.4公克。牛乳蛋白與大豆分離蛋白沒有再拆開。"
+      },
+      {
+        "name": "支鏈胺基酸",
+        "brandedIngredient": "",
+        "amountPerServing": "今購百科寫每份3540毫克。好市多商品頁這次沒有重寫這個數字。"
+      },
+      {
+        "name": "研磨四季烏龍茶粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分表有列，沒有毫克。"
+      }
+    ],
+    "suggestedUsage": "搭配200-250cc冷水，攪拌均勻後即可飲用。東森頁另寫水溫建議不超過40度。",
+    "allergensOrWarnings": "本產品含有牛奶、大豆及其衍生物，不適合其過敏體質者使用。東森頁寫使用研磨茶葉，若有沉澱實屬正常現象。"
+  },
+  "positioning": {
+    "targetAudience": "想用茶飲方式補充蛋白質的人。好市多把商品放在運動營養分類。",
+    "mainSellingPoints": [
+      "每份18.4公克蛋白質，牛乳蛋白加大大豆分離蛋白",
+      "添加台灣研磨四季春烏龍茶粉",
+      "無添加香料、防腐劑，冷水可沖"
+    ],
+    "marketingAngle": "把四季春烏龍茶香做進一包蛋白粉。"
+  },
+  "marketInsight": {
+    "analysis": "好市價雷達寫2026年9月14日起線上959元沒有變過，今購百科9月22日寫賣場899元，沒有跨月。線上一包約31.97元，低於先前日報裡桂格純植蛋白奶全家單罐39元，也低於TAKE-FIT好市多一瓶約66.6元。差異是茶粉蛋白，不是即飲瓶，蛋白質18.4公克低於TAKE-FIT的47公克。機會是量販通路可以用茶香切開甜味乳清。風險是成分含奶精與蔗糖素，和無添加香料的說法要分開寫，而且這次沒有找到品牌自己的上市新聞稿。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "好市多寫每份含有18.4公克蛋白質。",
+      "好市多寫清爽茶香、雙源蛋白，無添加香料、防腐劑。",
+      "今購百科寫每份含支鏈胺基酸3540毫克。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "蛋白質有助肌肉生長是營養素功能用語。這次好市多頁沒有看到疾病或療效句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "好市多",
+        "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+        "rating": 4.5,
+        "ratingCount": 8
+      }
+    ],
+    "commonPraise": [
+      "好市多評論區有人寫好喝營養，並給5星。留言沒有逐則抄完。"
+    ],
+    "commonComplaints": [
+      "好市多有1則1星。該則正文這次沒有讀到。"
+    ],
+    "observedDate": "2026-12-21"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+    },
+    "discussionVolume": {
+      "summary": "好市多8則評價。其他平台討論量待確認。",
+      "source": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-21"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "好市多線上959元，雷達寫近期沒有會員護照折扣。",
+      "官網1450元，頁面標售完。"
+    ],
+    "adCreatives": [
+      {
+        "description": "好市多商品敘述寫清爽茶香、法國進口牛乳蛋白、即開即沖。",
+        "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+      }
+    ],
+    "keyMessaging": "清爽茶香搭配濃醇蛋白，每份18.4公克蛋白質。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "四季春烏龍蛋白飲",
+        "brand": "金博家",
+        "keyIngredients": "每包蛋白質18.4公克。牛乳蛋白、大豆分離蛋白。支鏈胺基酸今購百科寫3540毫克。",
+        "formFactor": "powder",
+        "price": "好市多線上 TWD 959／30包",
+        "pricePerServing": "TWD 31.97",
+        "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+        "isThisProduct": true
+      },
+      {
+        "name": "純植蛋白奶",
+        "brand": "桂格",
+        "keyIngredients": "先前日報：原味每瓶蛋白質15公克。375毫升即飲。",
+        "formFactor": "drink",
+        "price": "2026-08-09巴哈寫全家單罐 TWD 39。這次沒有重載。",
+        "pricePerServing": "TWD 39",
+        "url": "https://home.gamer.com.tw/artwork.php?sn=6378493",
+        "isThisProduct": false
+      },
+      {
+        "name": "TAKE-FIT MONSTER 47g高蛋白飲",
+        "brand": "TAKE-FIT",
+        "keyIngredients": "先前日報：每瓶350毫升、蛋白質47公克。",
+        "formFactor": "drink",
+        "price": "好市多 TWD 1599／24瓶",
+        "pricePerServing": "1599/24，約 TWD 66.63",
+        "url": "https://money.udn.com/money/story/7843/9946064",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀",
+    "packSize": "30公克×30包",
+    "servings": "30份，一包一份",
+    "flavours": [
+      "四季春烏龍"
+    ],
+    "variants": [
+      "30包盒裝"
+    ],
+    "packagingNotes": "好市多寫隨身攜帶、即開即沖。單包材質這次沒有寫明。",
+    "userExperience": "好市多有人寫好喝營養。完整口感描述這次沒有逐則讀完。沖泡是冷水，不是熱飲。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若做茶蛋白，把牛乳蛋白與大豆分離蛋白的各別公克寫出來，不要只寫雙源蛋白。",
+      "好市多一包約32元，蛋白質18.4公克。要跟47公克即飲瓶比，應先寫清楚每公克蛋白成本，而不是只比單價。",
+      "成分有奶精與蔗糖素。包裝若寫無添加香料，應同時讓消費者看得到甜味劑。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.costco.com.tw/medias/sys_master/images/he5/hcd/504930896085022.jpg",
+      "localPath": "",
+      "caption": "好市多四季春烏龍蛋白飲商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好市價雷達 金博家四季春烏龍蛋白飲",
+      "url": "https://radar.8890.tw/p/162172",
+      "publisher": "好市價雷達",
+      "channel": "ecommerce",
+      "accessed": "2026-12-21",
+      "whatItContributes": "線上959元，2026-09-14起價格未變。"
+    },
+    {
+      "title": "今購百科 金博家四季春烏龍蛋白飲",
+      "url": "https://www.daybuy.tw/costco/269021/",
+      "publisher": "今購百科",
+      "channel": "ecommerce",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-09-22賣場價899元、蛋白質18.4克、支鏈胺基酸3540毫克。"
+    },
+    {
+      "title": "好市多商品頁",
+      "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+      "publisher": "台灣好市多",
+      "channel": "ecommerce",
+      "accessed": "2026-12-21",
+      "whatItContributes": "完整成分、959元、4.5分8則、負責廠商金博概念。"
+    },
+    {
+      "title": "金博家官網四季春烏龍蛋白",
+      "url": "https://www.jinbo-selection.com.tw/products/%E5%9B%9B%E5%AD%A3%E6%98%A5%E7%83%8F%E9%BE%8D%E8%9B%8B%E7%99%BD",
+      "publisher": "金博家",
+      "channel": "brand_site",
+      "accessed": "2026-12-21",
+      "whatItContributes": "英文品名、1450元、售完、無添加砂糖。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-21",
+    "notes": "從好市多保健品目擊表追到雷達9月14日與今購百科9月22日，再讀好市多成分與評價。這次沒有找到品牌新聞稿。2025年8月工商時報寫的是金博家茶乳，不是這款蛋白飲，所以不把茶乳上市日套過來。製造工廠名沒有寫，只寫負責廠商。"
+  }
+}

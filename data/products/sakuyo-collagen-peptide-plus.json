@@ -1,0 +1,288 @@
+{
+  "id": "sakuyo-collagen-peptide-plus",
+  "example": false,
+  "names": {
+    "productZh": "膠原蛋白胜肽升級版",
+    "productEn": "無英文品名。神腦與通路頁都用中文品名。",
+    "brand": "sakuyo",
+    "formFactor": "powder",
+    "variant": "5.5公克×30包，檸檬風味"
+  },
+  "vendor": {
+    "brandOwner": "sakuyo。神腦國際企業股份有限公司代理。",
+    "manufacturer": "未知個別工廠名。東森與神腦頁寫日本製造原裝進口、日本品質監製生產。鮮拾舊款頁寫產地日本愛知縣，那是20包舊規格，不把愛知縣套到升級版。",
+    "taiwanImporterOrDistributor": "神腦國際企業股份有限公司。東森頁寫廠商名稱，地址新北市新店區中正路531號2樓，食品業者登錄字號 F-112228473-00000-2。"
+  },
+  "launch": {
+    "launchDate": "2026-09-30",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://online.senao.com.tw/Article/detail/3969",
+      "https://online.senao.com.tw/Article/detail/4025"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "sakuyo至遲2019年已由神腦代理在台販售。工商時報2022-02-10寫神腦代理sakuyo，並列出膠原蛋白品項。原版膠原蛋白胜肽精確首賣日待確認。"
+  },
+  "trend": {
+    "whyTrending": "2026年9月30日神腦把sakuyo膠原蛋白胜肽升級版標成新品上市，30包原價1790元，momo後來標促銷價1530元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://online.senao.com.tw/Article/detail/3969",
+        "signal": "神腦生活誌2026-09-30寫升級版每日膠原蛋白5000毫克，並寫透明質酸鈉、維生素C與植萃。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "other",
+        "url": "https://online.senao.com.tw/Article/detail/4025",
+        "signal": "神腦生活誌2026-10-19仍寫升級版全新膠原、全新進化，每日膠原蛋白5000毫克。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15719679",
+        "signal": "momo商品頁寫促銷價1620元、市售價1790元，頁面標題帶2026年12月。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBAX76-A900KMPW9",
+        "signal": "PChome搜尋摘要寫1620元，頁面日期2026-11-15。",
+        "observedDate": "2026-12-21"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日本",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "神腦生活",
+        "url": "https://online.senao.com.tw/mart/1407206",
+        "price": 1790,
+        "currency": "TWD",
+        "packSize": "30條／盒。搜尋摘要寫原價1790元、折扣價1522元。"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15719679",
+        "price": 1620,
+        "currency": "TWD",
+        "packSize": "30包／盒。商品頁促銷價。"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBAX76-A900KMPW9",
+        "price": 1620,
+        "currency": "TWD",
+        "packSize": "30包／盒。搜尋摘要價格。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1790,
+    "currency": "TWD",
+    "packSize": "5.5公克×30包",
+    "servings": 30,
+    "pricePerServing": 59.67,
+    "priceNote": "代表價用神腦與momo的市售價1790元。每日1包，1790/30=59.666，記入59.67。神腦折扣價1522元、momo促銷價1620元是活動價，不改代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "Hami與東森成分：膠原蛋白、檸檬酸、天然香料、維生素C、流行鏈球菌發酵物(含透明質酸鈉)、葡萄籽萃取物、蔗糖素(甜味劑)、櫻花萃取物、薏苡仁萃取物。每份5.5公克，膠原蛋白5000毫克，維生素C 100毫克，蛋白質5.2公克。神腦生活誌另寫玫瑰果萃取，這兩份成分表沒有玫瑰果，所以不補進配方全文。",
+    "keyIngredients": [
+      {
+        "name": "膠原蛋白",
+        "brandedIngredient": "CollaTri™",
+        "amountPerServing": "每包5000毫克"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "每包100毫克"
+      },
+      {
+        "name": "透明質酸鈉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分寫在流行鏈球菌發酵物中，沒有毫克。"
+      }
+    ],
+    "suggestedUsage": "每日1包，可直接食用，亦可加入紅茶、水或其他飲品中攪拌均勻後食用。",
+    "allergensOrWarnings": "神腦生活誌寫含魚膠原、含豬來源膠原。Hami成分表這次沒有另列過敏原欄。孕婦、哺乳與長期服藥者，神腦文案建議先諮詢專業人員。"
+  },
+  "positioning": {
+    "targetAudience": "已有膠原補充習慣、想改成複方粉包的成人。",
+    "mainSellingPoints": [
+      "每包膠原蛋白5000毫克、維生素C 100毫克",
+      "添加透明質酸鈉、葡萄籽、櫻花與薏苡仁萃取",
+      "檸檬風味，日本原裝進口"
+    ],
+    "marketingAngle": "把原版膠原粉改成含玻尿酸與植萃的升級配方。"
+  },
+  "marketInsight": {
+    "analysis": "神腦生活誌2026年9月30日已寫升級版每日膠原5000毫克，10月19日另一篇仍稱全新進化，神腦商品頁到12月仍標新品上市。市售一天約59.67元，低於先前日報娘家美日膠原青春飲一天85元，也低於葡萄王每日煥采C膠原粉每日兩包一天92元，但規格與每日包數不同。差異是升級版把膠原寫成每包5000毫克，低於官網原版標的6000毫克，並加上透明質酸鈉與植萃。機會是進口粉包可以把5000毫克與100毫克維生素C寫清楚。風險是神腦文案寫玫瑰果，Hami與東森成分表沒有，兩邊不一致。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "神腦寫每日膠原蛋白5000毫克，作為日常美妍補給基礎。",
+      "神腦寫維生素C有助於膠原蛋白形成。",
+      "通路寫清新檸檬風味，清爽順口無腥味。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "美妍、透亮若寫成改變膚質，一般食品有宣稱風險。神腦文案的玫瑰果與通路成分表不一致，不能把文案成分當成標示。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "神腦生活",
+        "url": "https://online.senao.com.tw/mart/1407206",
+        "rating": "待確認",
+        "ratingCount": "搜尋摘要寫0則評論。"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15719679",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有整頁重載評價。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到升級版的買家原文。"
+    ],
+    "commonComplaints": [
+      "待確認。這次沒有讀到升級版的買家原文。"
+    ],
+    "observedDate": "2026-12-21"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15719679"
+    },
+    "discussionVolume": {
+      "summary": "神腦商品頁摘要寫0則評論。其他平台討論量待確認。",
+      "source": "https://online.senao.com.tw/mart/1407206"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-21"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "神腦商品頁把升級版標新品上市，單盒原價1790元、折扣價1522元。",
+      "momo商品頁促銷價1620元、市售價1790元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "神腦生活誌用換季美妍、CollaTri全時膠原與每日一包來寫升級版。",
+        "url": "https://online.senao.com.tw/Article/detail/3969"
+      }
+    ],
+    "keyMessaging": "CollaTri全時膠原，每日5000毫克，搭配維生素C與植萃。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "膠原蛋白胜肽升級版",
+        "brand": "sakuyo",
+        "keyIngredients": "每包膠原蛋白5000毫克、維生素C 100毫克。透明質酸鈉毫克待確認。",
+        "formFactor": "powder",
+        "price": "市售價 TWD 1790／30包",
+        "pricePerServing": "TWD 59.67",
+        "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559",
+        "isThisProduct": true
+      },
+      {
+        "name": "膠原蛋白胜肽原版",
+        "brand": "sakuyo",
+        "keyIngredients": "官網寫6000毫克小分子膠原蛋白胜肽，並含維生素C。這是原版，不是升級版。",
+        "formFactor": "powder",
+        "price": "官網建議售價 TWD 1300／30包，會員價 TWD 1170。頁面標售完。",
+        "pricePerServing": "1300/30，約 TWD 43.33",
+        "url": "https://www.sakuyo.com.tw/products/%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD30%E5%85%A5%E7%9B%92-1-1-2",
+        "isThisProduct": false
+      },
+      {
+        "name": "每日煥采C膠原粉",
+        "brand": "葡萄王",
+        "keyIngredients": "先前日報：4公克×30包。這次沒有重讀每包膠原毫克。",
+        "formFactor": "powder",
+        "price": "先前日報官網 TWD 1380／30包。這次沒有重載。",
+        "pricePerServing": "1380/30= TWD 46",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀",
+    "packSize": "5.5公克×30包",
+    "servings": "30份，每日1包",
+    "flavours": [
+      "檸檬"
+    ],
+    "variants": [
+      "30包盒裝",
+      "神腦另有2入組"
+    ],
+    "packagingNotes": "隨身包。神腦寫不添加色素、化學香料及防腐劑。",
+    "userExperience": "待確認。沒有讀到升級版買家口味。通路文案寫清爽順口無腥味，那是品牌說法。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "升級版膠原5000毫克，低於舊款頁面的6000毫克。若做升級，應把減量原因與新增成分毫克一起寫出來。",
+      "市售一天約60元，高於原版30包1300元的一天約43元。複方要能說明透明質酸鈉含量，否則只是比較貴的粉包。",
+      "神腦文案有玫瑰果、通路成分表沒有。自己的商品頁應以包裝成分表為準，不要讓文案多出一味。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://static.senao.com.tw/Scare/media/c858f150-6d6c-4e45-8de3-2f3a2d2e5e28.png",
+      "localPath": "",
+      "caption": "神腦生活誌2026-09-30文章附圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "神腦生活誌 換季美妍新提案",
+      "url": "https://online.senao.com.tw/Article/detail/3969",
+      "publisher": "神腦生活",
+      "channel": "ecommerce",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-09-30寫升級版特色與每日5000毫克。"
+    },
+    {
+      "title": "神腦生活誌 年末美妍續航",
+      "url": "https://online.senao.com.tw/Article/detail/4025",
+      "publisher": "神腦生活",
+      "channel": "ecommerce",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-10-19仍寫升級版全新進化與每日5000毫克。"
+    },
+    {
+      "title": "Hami 膠原蛋白胜肽升級版",
+      "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559",
+      "publisher": "Hami Point",
+      "channel": "ecommerce",
+      "accessed": "2026-12-21",
+      "whatItContributes": "完整成分、每份5000毫克膠原與100毫克維生素C。"
+    },
+    {
+      "title": "東森 膠原蛋白胜肽升級版",
+      "url": "https://www.etmall.com.tw/i/8025737",
+      "publisher": "東森購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-21",
+      "whatItContributes": "同一份成分表、日本原裝、負責廠商神腦國際。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-21",
+    "notes": "從神腦9月30日生活誌確認升級版，再用10月19日另一篇與 Hami、東森抄成分。原品牌2019年已在台、2022年報導已列膠原蛋白，所以標改版。玫瑰果只出現在神腦文案，成分表沒有，沒有補進去。製造工廠名沒有寫。原先引用的神腦10月活動頁這次打開是404，已改用仍可讀的生活誌。"
+  }
+}

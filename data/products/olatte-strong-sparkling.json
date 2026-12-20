@@ -1,0 +1,266 @@
+{
+  "id": "olatte-strong-sparkling",
+  "example": false,
+  "names": {
+    "productZh": "奧雷特強勁氣泡飲",
+    "productEn": "無英文品名。這次新聞稿只用中文品名。",
+    "brand": "奧雷特",
+    "formFactor": "drink",
+    "variant": "200毫升玻璃瓶"
+  },
+  "vendor": {
+    "brandOwner": "統一企業股份有限公司。經濟部智慧財產局商標資料寫奧雷特商標權人為統一企業，註冊日期2023-12-16。",
+    "manufacturer": "未知個別工廠名。這次新聞與通路文沒有寫製造廠。",
+    "taiwanImporterOrDistributor": "統一企業股份有限公司。商標權人與2026年9月順暢氣泡飲的ETtoday廣編都寫統一提供。國產飲料，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-12-09",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.walkerland.com.tw/subject/view/425978",
+      "https://www.storm.mg/article/11190748"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月奧雷特在7-ELEVEN推出強勁氣泡飲，每瓶寫2800毫克牛磺酸，嚐鮮價40元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.walkerland.com.tw/subject/view/425978",
+        "signal": "窩客島2026-12-13寫7-ELEVEN獨家玻璃瓶奧雷特煥晶與強勁氣泡飲，嚐鮮價期間是12月9日至2027年1月5日，單件40元。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.storm.mg/article/11190748",
+        "signal": "風傳媒2026-12-14寫強勁氣泡飲2800毫克牛磺酸、60毫克咖啡因與維生素B群，7-ELEVEN原價45元、嚐鮮價40元。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "google",
+        "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+        "signal": "壹蘋2026-12-15仍寫全系列7-ELEVEN獨賣，原價45元、嚐鮮價40元，並寫品牌資料稱牛磺酸為統一超商市售飲品中最高。",
+        "observedDate": "2026-12-21"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "7-ELEVEN",
+        "url": "https://www.walkerland.com.tw/subject/view/425978",
+        "price": 40,
+        "currency": "TWD",
+        "packSize": "200毫升玻璃瓶。40元是嚐鮮價，原價45元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 45,
+    "currency": "TWD",
+    "packSize": "200毫升",
+    "servings": 1,
+    "pricePerServing": 45,
+    "priceNote": "風傳媒與壹蘋寫原價45元、上市嚐鮮價40元。代表價用原價45元，一瓶一份，45/1=45。嚐鮮價到2027-01-05。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。這次新聞只寫每瓶牛磺酸2800毫克、咖啡因60毫克、維生素B群與葡萄糖，沒有完整原料順序。沒有打開瓶身背面，不補寫其他成分。",
+    "keyIngredients": [
+      {
+        "name": "牛磺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "每瓶2800毫克"
+      },
+      {
+        "name": "咖啡因",
+        "brandedIngredient": "",
+        "amountPerServing": "每瓶60毫克"
+      },
+      {
+        "name": "維生素B群",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞只寫有搭配，沒有各項毫克。"
+      },
+      {
+        "name": "葡萄糖",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞只寫有添加。"
+      }
+    ],
+    "suggestedUsage": "新聞沒有寫每日上限。含咖啡因，孩童、孕婦及對咖啡因敏感者應留意。",
+    "allergensOrWarnings": "含咖啡因。其他過敏原待確認，因為完整成分表沒有讀到。"
+  },
+  "positioning": {
+    "targetAudience": "工作忙碌、行程滿檔的成年消費者。新聞把孩童、孕婦列為咖啡因注意族群。",
+    "mainSellingPoints": [
+      "每瓶2800毫克牛磺酸",
+      "搭配60毫克咖啡因與維生素B群",
+      "7-ELEVEN獨家玻璃瓶，原價45元"
+    ],
+    "marketingAngle": "用經典品牌名，把高量牛磺酸做成超商氣泡飲。"
+  },
+  "marketInsight": {
+    "analysis": "窩客島2026年12月13日已寫嚐鮮價從12月9日開始，風傳媒12月14日與壹蘋12月15日仍寫同一波上市，沒有跨月。原價一瓶45元，高於PChome隨行取舒跑590毫升29元，也高於2023年舒跑Energy上市時寫的牛磺酸2500毫克。差異是200毫升玻璃瓶、2800毫克牛磺酸，而且只在7-ELEVEN賣。機會是超商機能飲可以用含量對照表，讓消費者看見牛磺酸與咖啡因。風險是完整成分與B群毫克還沒公開在這次讀到的新聞裡，提神或補充活力的句子也要避免寫成療效。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "風傳媒寫添加2800毫克牛磺酸，並搭配咖啡因及維生素B群，補充日常所需營養。",
+      "風傳媒寫配方另添加葡萄糖，提供身體利用的能量來源。",
+      "壹蘋寫品牌資料稱這是統一超商市售飲品中牛磺酸含量最高的產品。這是品牌提供的比較，不是這次自行盤點全店商品。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "補充活力、找回能量若寫成提神或消除疲勞，一般飲料有宣稱風險。新聞已提醒含咖啡因，不能取代睡眠。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "新聞與通路文",
+        "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有讀到買家評分。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到買家原文。"
+    ],
+    "commonComplaints": [
+      "待確認。這次沒有讀到買家原文。"
+    ],
+    "observedDate": "2026-12-21"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "7-ELEVEN",
+      "url": "https://www.walkerland.com.tw/subject/view/425978"
+    },
+    "discussionVolume": {
+      "summary": "待確認。12月13日至15日有多則上市稿，沒有貼文則數。",
+      "source": "https://www.storm.mg/article/11190748"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-21"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "原價45元，嚐鮮價40元，期間寫到2027-01-05。",
+      "7-ELEVEN獨家。"
+    ],
+    "adCreatives": [
+      {
+        "description": "上市稿用經典品牌回歸，強勁款主打2800毫克牛磺酸。",
+        "url": "https://www.storm.mg/article/11190748"
+      }
+    ],
+    "keyMessaging": "2800毫克牛磺酸搭配咖啡因與B群，隨時補充活力。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "奧雷特強勁氣泡飲",
+        "brand": "奧雷特",
+        "keyIngredients": "每瓶牛磺酸2800毫克、咖啡因60毫克。B群與葡萄糖毫克待確認。",
+        "formFactor": "drink",
+        "price": "原價 TWD 45／200毫升，嚐鮮價 TWD 40",
+        "pricePerServing": "TWD 45（原價）",
+        "url": "https://www.storm.mg/article/11190748",
+        "isThisProduct": true
+      },
+      {
+        "name": "舒跑運動飲料",
+        "brand": "舒跑",
+        "keyIngredients": "這次沒有重讀舒跑590毫升的完整成分。PChome隨行取頁只寫補充能量。",
+        "formFactor": "drink",
+        "price": "PChome 7-ELEVEN隨行取 TWD 29／590毫升",
+        "pricePerServing": "TWD 29",
+        "url": "https://24h.pchome.com.tw/prod/DBCRQ4-A900JUXYM",
+        "isThisProduct": false
+      },
+      {
+        "name": "舒跑Energy能量飲",
+        "brand": "舒跑",
+        "keyIngredients": "ETtoday 2023-04-13廣編寫電解質加牛磺酸2500毫克。這是2023年上市稿，不是這次重讀的現行標示。",
+        "formFactor": "drink",
+        "price": "2023年上市稿寫嚐鮮價一罐 TWD 29。現行價這次沒有重查。",
+        "pricePerServing": "2023年嚐鮮價 TWD 29",
+        "url": "https://www.ettoday.net/news/20230413/2478601.htm",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "飲品",
+    "packSize": "200毫升",
+    "servings": "1瓶1份",
+    "flavours": [
+      "新聞沒有另寫口味名，只稱強勁氣泡飲"
+    ],
+    "variants": [
+      "200毫升玻璃瓶"
+    ],
+    "packagingNotes": "窩客島寫玻璃瓶裝，7-ELEVEN獨家。",
+    "userExperience": "待確認。沒有讀到買家口味描述。窩客島只寫微氣泡結合果蔬汁香氣。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "新聞沒有完整成分表。自己的機能氣泡飲應把牛磺酸、咖啡因與各項B群毫克印在瓶身與商品頁。",
+      "原價45元高於舒跑隨行取29元。若主打2800毫克牛磺酸，應同時寫出咖啡因60毫克，避免只比含量。",
+      "補充活力不要寫成提神或消除疲勞。含咖啡因的產品要把注意族群寫在正面。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://images.storm.mg/cloud/5900783a97efa928dbda4d46416f36f17665f48f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272451%2F5M24fn9yHsofYlqG1h2iRa1lwN5nuWeWCYRPyn6J.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "localPath": "",
+      "caption": "風傳媒上市稿附圖，品牌提供的奧雷特氣泡飲畫面。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "7-11冬季新品與奧雷特嚐鮮價",
+      "url": "https://www.walkerland.com.tw/subject/view/425978",
+      "publisher": "窩客島 WalkerLand",
+      "channel": "launch_news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-12-13寫強勁氣泡飲已在7-ELEVEN，嚐鮮價12月9日至2027年1月5日、單件40元。"
+    },
+    {
+      "title": "奧雷特氣泡飲重磅回歸",
+      "url": "https://www.storm.mg/article/11190748",
+      "publisher": "風傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-12-14寫2800毫克牛磺酸、60毫克咖啡因、原價45元與嚐鮮價40元。"
+    },
+    {
+      "title": "奧雷特3款氣泡飲7-ELEVEN獨賣",
+      "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+      "publisher": "壹蘋新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-12-15交叉同一波上市、價格與咖啡因提醒。"
+    },
+    {
+      "title": "奧雷特商標資料",
+      "url": "https://www.findcompany.com.tw/trademark/02344547_112033584",
+      "publisher": "FindCompany，資料來源經濟部智慧財產局",
+      "channel": "industry_report",
+      "accessed": "2026-12-21",
+      "whatItContributes": "商標權人統一企業股份有限公司，註冊日期2023-12-16。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-21",
+    "notes": "從12月中的超商新品稿看到強勁氣泡飲，再用窩客島12月13日的嚐鮮價期間對到12月9日，風傳媒12月14日交叉含量與價格。完整成分表沒有讀到，配方欄寫待確認。1990年代的舊奧雷特不是這次的上市日。同系列順暢氣泡飲是2026年9月3日先上市，這次只收強勁款。"
+  }
+}
