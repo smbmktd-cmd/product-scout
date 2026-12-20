@@ -1,0 +1,259 @@
+{
+  "id": "olatte-smooth-sparkling",
+  "example": false,
+  "names": {
+    "productZh": "奧雷特順暢氣泡飲",
+    "productEn": "無英文品名。這次新聞稿只用中文品名。",
+    "brand": "奧雷特",
+    "formFactor": "drink",
+    "variant": "200毫升玻璃瓶"
+  },
+  "vendor": {
+    "brandOwner": "統一企業股份有限公司。ETtoday 2026-09-03廣編寫圖文由統一提供。經濟部智慧財產局商標資料寫奧雷特商標權人為統一企業。",
+    "manufacturer": "未知個別工廠名。這次新聞與通路文沒有寫製造廠。",
+    "taiwanImporterOrDistributor": "統一企業股份有限公司。商標權人與2026-09-03 ETtoday廣編都寫統一提供。國產飲料，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-09-03",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ettoday.net/news/20260903/3231159.htm",
+      "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年9月3日奧雷特在7-ELEVEN搶先推出順暢氣泡飲，每瓶寫10公克膳食纖維，上市嚐鮮價38元。12月全系列仍在超商，嚐鮮價改寫40元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ettoday.net/news/20260903/3231159.htm",
+        "signal": "ETtoday 2026-09-03廣編寫統一提供，順暢氣泡飲即日起在7-ELEVEN搶先購買，原價45元、嚐鮮價38元，每瓶10公克膳食纖維。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "google",
+        "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692",
+        "signal": "壹蘋2026-09-03寫即日起7-ELEVEN搶先開賣，200毫升、原價45元、嚐鮮價38元，並寫全寡糖、無添加砂糖及果糖。",
+        "observedDate": "2026-12-21"
+      },
+      {
+        "platform": "google",
+        "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+        "signal": "壹蘋2026-12-15仍寫順暢氣泡飲是今年9月率先登場，全系列原價45元、嚐鮮價40元。",
+        "observedDate": "2026-12-21"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "7-ELEVEN",
+        "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+        "price": 40,
+        "currency": "TWD",
+        "packSize": "200毫升玻璃瓶。40元是2026年12月全系列嚐鮮價，原價45元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 45,
+    "currency": "TWD",
+    "packSize": "200毫升",
+    "servings": 1,
+    "pricePerServing": 45,
+    "priceNote": "9月上市稿寫原價45元、嚐鮮價38元。12月15日壹蘋寫全系列原價45元、嚐鮮價40元。代表價用原價45元，一瓶一份，45/1=45。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。這次新聞只寫每瓶10公克水溶性膳食纖維、日本專利水溶性膳食纖維、全寡糖、不另外添加砂糖及果糖，沒有完整原料順序。沒有打開瓶身背面，不補寫其他成分。",
+    "keyIngredients": [
+      {
+        "name": "水溶性膳食纖維",
+        "brandedIngredient": "新聞寫日本專利水溶性膳食纖維，12月稿另寫通過FODMAP Friendly國際認證。專利原料商品名這次沒有寫出。",
+        "amountPerServing": "每瓶10公克"
+      },
+      {
+        "name": "寡糖",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞只寫全寡糖與雙益生元，沒有毫克。"
+      }
+    ],
+    "suggestedUsage": "新聞沒有寫每日上限。12月稿寫可直接打開瓶蓋飲用。",
+    "allergensOrWarnings": "待確認。完整成分表沒有讀到，過敏原不能從新聞稿補完。"
+  },
+  "positioning": {
+    "targetAudience": "外食、行程滿檔、想用氣泡飲補膳食纖維的上班族。",
+    "mainSellingPoints": [
+      "每瓶10公克水溶性膳食纖維",
+      "全寡糖，不另外添加砂糖及果糖",
+      "7-ELEVEN玻璃瓶，原價45元"
+    ],
+    "marketingAngle": "把膳食纖維做成超商就能買的微氣泡飲。"
+  },
+  "marketInsight": {
+    "analysis": "ETtoday與壹蘋都在2026年9月3日寫順暢氣泡飲即日起於7-ELEVEN搶先開賣，風傳媒隔日仍寫同一波，沒有跨月。原價一瓶45元，高於先前日報桂格油切百香檸檬飲上市稿的單入39元，並與麒麟iMUSE乳酸菌檸檬水建議售價45元相同。差異是200毫升玻璃瓶、每瓶10公克膳食纖維，而且新聞寫不另外添加砂糖及果糖。機會是超商機能飲可以用纖維公克數對照表，讓消費者看見一瓶補多少。風險是完整成分與熱量還沒公開在這次讀到的新聞裡，幫助維持消化道機能的句子也要避免寫成療效。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "ETtoday寫每瓶200毫升含10公克膳食纖維，使用日本專利水溶性膳食纖維。",
+      "ETtoday寫使用全寡糖、不另外添加砂糖及果糖。",
+      "12月新聞寫雙益生元配方，並寫能幫助維持消化道機能與促進腸道蠕動。這是新聞轉述的品牌說法。"
+    ],
+    "certifications": [
+      "12月新聞寫日本專利水溶性膳食纖維通過FODMAP Friendly國際認證。這次沒有另開認證機構頁核對。"
+    ],
+    "claimRiskNote": "幫助維持消化道機能、促進腸道蠕動若寫成改善便秘，一般飲料有宣稱風險。新聞已把膳食纖維寫成日常補充，不能寫成治療。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "新聞與通路文",
+        "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692",
+        "rating": "待確認",
+        "ratingCount": "待確認。這次沒有讀到買家評分。"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到買家原文。"
+    ],
+    "commonComplaints": [
+      "待確認。這次沒有讀到買家原文。"
+    ],
+    "observedDate": "2026-12-21"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "7-ELEVEN",
+      "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+    },
+    "discussionVolume": {
+      "summary": "待確認。9月與12月有多則上市稿，沒有貼文則數。",
+      "source": "https://www.ettoday.net/news/20260903/3231159.htm"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-21"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "9月上市嚐鮮價38元，原價45元。",
+      "12月全系列嚐鮮價40元，新聞寫到2027-01-05。",
+      "7-ELEVEN獨家。"
+    ],
+    "adCreatives": [
+      {
+        "description": "上市稿用品牌回歸、10公克膳食纖維與暢快啟動一瓶ALL RIGHT。",
+        "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+      }
+    ],
+    "keyMessaging": "每瓶10公克膳食纖維，全寡糖、無添加砂糖及果糖，暢快啟動。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "奧雷特順暢氣泡飲",
+        "brand": "奧雷特",
+        "keyIngredients": "每瓶水溶性膳食纖維10公克。寡糖毫克待確認。",
+        "formFactor": "drink",
+        "price": "原價 TWD 45／200毫升，12月嚐鮮價 TWD 40",
+        "pricePerServing": "TWD 45（原價）",
+        "url": "https://www.ettoday.net/news/20260903/3231159.htm",
+        "isThisProduct": true
+      },
+      {
+        "name": "油切百香檸檬飲",
+        "brand": "桂格",
+        "keyIngredients": "先前日報：每瓶Fibersol-2 5400毫克。450毫升。",
+        "formFactor": "drink",
+        "price": "先前日報上市稿單入建議售價 TWD 39。這次沒有重載。",
+        "pricePerServing": "TWD 39",
+        "url": "https://www.ettoday.net/news/20260625/3180261.htm",
+        "isThisProduct": false
+      },
+      {
+        "name": "iMUSE乳酸菌檸檬水",
+        "brand": "KIRIN 麒麟",
+        "keyIngredients": "先前日報：每瓶1000億個LC-Plasma。500毫升。",
+        "formFactor": "drink",
+        "price": "先前日報建議售價 TWD 45。這次沒有重載。",
+        "pricePerServing": "TWD 45",
+        "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "飲品",
+    "packSize": "200毫升",
+    "servings": "1瓶1份",
+    "flavours": [
+      "新聞沒有另寫口味名，只稱順暢氣泡飲"
+    ],
+    "variants": [
+      "200毫升玻璃瓶"
+    ],
+    "packagingNotes": "壹蘋寫200毫升玻璃瓶裝，7-ELEVEN搶先上市。",
+    "userExperience": "待確認。沒有讀到買家口味描述。新聞只寫清爽微氣泡口感。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "新聞沒有完整成分表。自己的纖維氣泡飲應把膳食纖維、寡糖與熱量印在瓶身與商品頁。",
+      "原價45元、每瓶10公克纖維，高於桂格油切飲上市稿的5400毫克與39元。若主打高纖，應同時寫出每100毫升含量，避免只比單瓶。",
+      "幫助維持消化道機能不要寫成改善便秘。無添加砂糖及果糖也要把實際糖含量寫出來。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://images.storm.mg/cloud/f4ff14e1337f4c0d9a9ef93a9639f838df3e3550.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2209959%2FwQJ9Zz1Ye7JkZd2LK8czqQLnVQ0TUbZB1HNQu7cD.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "localPath": "",
+      "caption": "風傳媒2026-09-04上市稿附圖，奧雷特順暢氣泡飲畫面。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "奧雷特品牌回歸 推出無添加糖膳食纖維氣泡飲",
+      "url": "https://www.ettoday.net/news/20260903/3231159.htm",
+      "publisher": "ETtoday新聞雲",
+      "channel": "launch_news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-09-03寫統一提供，即日起7-ELEVEN搶先購買，10公克膳食纖維、原價45元、嚐鮮價38元。"
+    },
+    {
+      "title": "奧雷特順暢氣泡飲超商38元開喝",
+      "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692",
+      "publisher": "壹蘋新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-09-03交叉同一天上市、200毫升玻璃瓶、全寡糖與無添加砂糖及果糖。"
+    },
+    {
+      "title": "奧雷特推出無添加糖膳食纖維氣泡飲",
+      "url": "https://www.storm.mg/article/11161828",
+      "publisher": "風傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-09-04仍寫即日起上市與同一組價格、含量。"
+    },
+    {
+      "title": "奧雷特3款氣泡飲7-ELEVEN獨賣",
+      "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+      "publisher": "壹蘋新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-21",
+      "whatItContributes": "2026-12-15寫順暢是今年9月率先登場，全系列原價45元、嚐鮮價40元。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-21",
+    "notes": "從12月奧雷特全系列稿回追到9月3日順暢氣泡飲上市。ETtoday寫統一提供，壹蘋同日交叉。完整成分表沒有讀到，配方欄寫待確認。同系列強勁氣泡飲另立一筆，因為配方是牛磺酸不是膳食纖維。康寶美味高蛋白粉因全聯11月20日起已有超級品牌月特價、與雷不雷寫的12月3日首次出現互相矛盾，這次不收。"
+  }
+}

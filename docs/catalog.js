@@ -3,6 +3,1398 @@ window.PRODUCT_CATALOG = {
   "days": [
     {
       "channelsCovered": [
+        "brand_pr",
+        "ecommerce",
+        "news"
+      ],
+      "date": "2026-12-21",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-21往回3年內，也都在近12個月。主管道是品牌新聞稿、電商、新聞。紐崔萊悅齡錠是安麗 iShare 2026-11-24寫的12月3日上市，官網11月26日再列新品公告；電商頁已有完整成分與每2錠毫克，1650元、每日2錠。金博家四季春烏龍蛋白飲是好市價雷達2026-09-14起線上959元，今購百科9月22日寫賣場899元；完整成分在好市多頁，沒有品牌新聞稿。奧雷特強勁氣泡飲是窩客島2026-12-13寫的嚐鮮價12月9日起，風傳媒12月14日與壹蘋12月15日交叉2800毫克牛磺酸與原價45元；完整成分表沒讀到。sakuyo膠原蛋白胜肽升級版是神腦生活誌2026-09-30寫升級版，10月19日另一篇仍稱全新進化；原品牌至遲2019年已由神腦代理，2022年報導已列膠原蛋白，所以標改版；Hami與東森成分表沒有神腦文案寫的玫瑰果。奧雷特順暢氣泡飲是ETtoday與壹蘋2026-09-03寫的即日起7-ELEVEN搶先開賣，風傳媒9月4日交叉；每瓶10公克膳食纖維、原價45元，完整成分表沒讀到。未列入：康寶美味高蛋白粉香濃玉米，雷不雷寫全聯2026-12-03首次出現，但特物情報局仍留有全聯超級品牌月11月20日至12月3日、特價402元的已結束優惠，日期互相矛盾。新鎂多官網頁datePublished是2026-07-05，12月10日至14日新聞又寫正式上市，日期互相矛盾。心機飲6000的品牌檢驗頁寫2024年2月上市首批，10月全家上架是通路擴張。天麗速活氧12月7日預購、12月11日第一批到貨，成分與價格仍沒有。安永保力佳是既有鱸魚精改果凍與烏梅。MezameLife伏甯8月3日部落格寫即將見面、12月16日新聞又寫推出，跨月。紫茶膠囊先前已排除，這次沒有新的單日。幼康純好益生菌只有工商時報2026-11-11一則，沒有通路頁。大研葉黃素山桑子精華飲沒有帶日期的上市日。好好生醫燕窩酸益生菌是2023年上市的長銷品。桂格高蛋白高鈣極細純黑芝麻粉momo摘要是11月22日、全聯12月15日才首次出現，沒有品牌上市日。費淨康只有10月下旬媒體露出，沒有單日。合他賜康12月14日新聞稿沒有寫上市日。比菲多益生菌顆粒粉仍只有品牌2026-03-27一則。MYPROTEIN好市多原味BCAA是既有莓果口味的新品項，比較接近新口味。前幾日已收的產品沒有再收。IG、FB、X、Threads、抖音、蝦皮、露天這次沒有找到可核對的上市貼文。趨勢訊號用安麗、好市多、雷達、今購百科、神腦、新聞與通路頁。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [
+              "官網寫美國國家級NSF認證。",
+              "NSF膳食補充品清單列有 Grace Age Plus (Taiwan)，每日2錠。"
+            ],
+            "claimRiskNote": "調節生理機能、幫助舒適入睡、燥熱時刻從容面對，若產品不是查驗登記的健康食品，這些句子有被看成療效或健康食品宣稱的風險。",
+            "claimedBenefits": [
+              "官網寫邁向熟齡轉換期必備，科研支持3大植萃成分，調節生理機能。",
+              "官網寫每天2錠，幫助調節生理機能，燥熱時刻也能從容面對。",
+              "適用對象寫幫助舒適入睡、維持活力充沛。這是品牌頁句子，不是這次看到的試驗結果。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "紐崔萊 Nutrilite",
+                "formFactor": "tablet",
+                "isThisProduct": true,
+                "keyIngredients": "每2錠鼠尾草萃取菁華300毫克、大豆異黃酮25.6毫克、番紅花萃取菁華6毫克。",
+                "name": "悅齡錠",
+                "price": "TWD 1650／60粒",
+                "pricePerServing": "TWD 55（每日2錠）",
+                "url": "https://shop.amway.com.tw/products/2255"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "capsule",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫每日50毫克大豆異黃酮，並添加聖潔莓與月見草油。聖潔莓與月見草的毫克這次頁面沒有寫。",
+                "name": "頂級大豆異黃酮軟膠囊",
+                "price": "官網建議售價 TWD 1125，優惠價 TWD 750／30粒",
+                "pricePerServing": "以優惠價750元、每日1粒計 TWD 25",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451200"
+              },
+              {
+                "brand": "克寧 KLIM",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "全聯頁寫每份芝麻素13.6毫克、色胺酸350毫克，並寫含鎂、高鈣與維生素E。",
+                "name": "克寧晚安芝麻素EX精萃配方",
+                "price": "全聯全電商 TWD 458／15包",
+                "pricePerServing": "458/15，約 TWD 30.53",
+                "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "悅齡錠每2錠大豆異黃酮25.6毫克，大研官網寫每日50毫克。若做熟齡女性錠，應把異黃酮毫克印出來，並說明是否為去醣基型態。",
+              "一天55元高於大研優惠價一天25元。要用鼠尾草300毫克和番紅花6毫克做出差異，含量已經寫在商品頁，文案不要只寫三大植萃。",
+              "調節生理機能、幫助入睡不適合當一般食品主標。可以改成每日2錠、三個含量與不建議族群。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從安麗最新消息的11月26日上市公告，追到 iShare 11月24日寫的12月3日，再讀電商成分與1650元。12月19日日報曾因公開頁沒有完整成分而不收，這次電商頁已列出成分與每2錠毫克。日本安麗頁寫的原料產地沒有抄進台灣標示。這次沒有找到直銷以外的通路價。",
+            "scoutDate": "2026-12-21"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "本產品含有大豆或其製品。頁面寫不含化學色素、人工香料及防腐劑。懷孕、哺乳，以及子宮、卵巢或乳房有異物者不建議補充。40歲以上可開始使用，有醫療需求先問專業人員。",
+            "fullIngredientList": "安麗電商成分：鼠尾草萃取菁華、微晶纖維素、麥芽糊精、大豆萃取精華、交聯羧甲基纖維素鈉、硬脂酸、番紅花萃取菁華、二氧化矽、羥丙基甲基纖維素、甘油、棕櫚蠟。每份2錠：鼠尾草萃取菁華（取自鼠尾草葉）300毫克、大豆異黃酮（取自大豆胚芽）25.6毫克、番紅花萃取菁華（取自番紅花柱頭）6毫克。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每2錠300毫克",
+                "brandedIngredient": "",
+                "name": "鼠尾草萃取菁華"
+              },
+              {
+                "amountPerServing": "每2錠25.6毫克，取自大豆胚芽",
+                "brandedIngredient": "",
+                "name": "大豆異黃酮"
+              },
+              {
+                "amountPerServing": "每2錠6毫克，取自番紅花柱頭",
+                "brandedIngredient": "",
+                "name": "番紅花萃取菁華"
+              }
+            ],
+            "suggestedUsage": "請隨餐食用，每天2錠。"
+          },
+          "id": "nutrilite-grace-age-plus",
+          "images": [
+            {
+              "caption": "安麗電商悅齡錠商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://images.contentstack.io/v3/assets/bltf59a0f025a7625f9/blt95308be9ab6d0b6e/6afc146c92ff9c55f0f937e0/Menopause%E6%82%85%E9%BD%A1%E9%8C%A0_%E7%94%A2%E5%93%81.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-03",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.amway.com.tw/iShare/Post/Detail/42945",
+              "https://www.amway.com.tw/iShare/Monthly/Inner/42933/42938",
+              "https://www.amway.com.tw/indexnews.aspx"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "美國。NSF清單把台灣版列在美國 Ada 工廠。原料產地這次沒有在台灣頁看到，日本安麗頁寫大豆來自中國、鼠尾草來自波蘭、番紅花來自希臘，不把日本頁的產地抄成台灣標示。",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "安麗電商",
+                "price": 1650,
+                "url": "https://shop.amway.com.tw/products/2255"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "安麗 iShare 在2026年11月24日寫12月3日上市，11月26日官網再列新品上市公告，12月21日電商仍標新品上架與1650元。一天55元，高於大研頂級大豆異黃酮官網優惠價750元、30粒、一天25元，也高於大研建議售價1125元的一天37.5元。差異是紐崔萊把鼠尾草300毫克和番紅花6毫克寫進每2錠，大豆異黃酮則是25.6毫克，低於大研頁面的每日50毫克。機會是直銷通路可以講清楚三個含量，讓熟齡女性拿來和大研的50毫克異黃酮比。風險是頁面寫調節生理機能、幫助舒適入睡，一般食品不能把這些句子當成功效廣告。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "安麗電商主視覺寫邁向熟齡轉換期必備，科研支持3大成分。",
+                "url": "https://shop.amway.com.tw/products/2255"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "邁向熟齡轉換期必備，科研支持3大成分，愉悅安心。",
+            "promotions": [
+              "待確認。商品頁這次沒有讀到上市折扣。"
+            ]
+          },
+          "names": {
+            "brand": "紐崔萊 Nutrilite",
+            "formFactor": "tablet",
+            "productEn": "Grace Age Plus",
+            "productZh": "悅齡錠",
+            "variant": "60粒，每日2錠為30天份"
+          },
+          "packaging": {
+            "flavours": [
+              "頁面沒有寫口味"
+            ],
+            "formFactor": "錠劑",
+            "packSize": "60粒",
+            "packagingNotes": "官網寫請旋緊瓶蓋，置於25°C以下陰涼乾燥處。瓶身材質這次沒有寫明。",
+            "servings": "30份，每日2錠",
+            "userExperience": "待確認。沒有讀到買家描述。食用方式是隨餐吞服。",
+            "variants": [
+              "60粒單瓶"
+            ]
+          },
+          "patent": {
+            "note": "這次沒有查專利。",
+            "refs": [],
+            "status": "unknown"
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.amway.com.tw/iShare/Post/Detail/42945",
+              "summary": "待確認。11月24日與11月26日有安麗自己的上市訊息，沒有貼文則數。"
+            },
+            "observedDate": "2026-12-21",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "安麗電商",
+              "url": "https://shop.amway.com.tw/products/2255"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每日2錠，鼠尾草300毫克、大豆異黃酮25.6毫克、番紅花6毫克",
+              "美國 NSF 清單列有 Grace Age Plus (Taiwan)",
+              "60粒，官網1650元"
+            ],
+            "marketingAngle": "用三種植萃，對準40歲後的熟齡轉換期。",
+            "targetAudience": "邁向熟齡轉換期的女性。常見問題寫建議40歲以上女性可開始使用。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "price": 1650,
+            "priceNote": "2026-12-21安麗電商售價1650元。頁面寫每天2錠、60粒，所以是30份，1650/30=55。這次沒有看到直銷商折扣後的成交價。",
+            "pricePerServing": 55,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-21",
+            "platforms": [
+              {
+                "platform": "安麗電商",
+                "rating": "待確認",
+                "ratingCount": "待確認。商品頁沒有讀到星等或則數。",
+                "url": "https://shop.amway.com.tw/products/2255"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "brand_pr",
+              "publisher": "安麗台灣 iShare",
+              "title": "紐崔萊悅齡錠 12/3上市",
+              "url": "https://www.amway.com.tw/iShare/Post/Detail/42945",
+              "whatItContributes": "發文日期2026-11-24，標題寫12/3上市。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "brand_pr",
+              "publisher": "安麗台灣 iShare",
+              "title": "紐崔萊悅齡錠12/3上市 新品亮點一次看",
+              "url": "https://www.amway.com.tw/iShare/Monthly/Inner/42933/42938",
+              "whatItContributes": "另一篇 iShare 標題同樣寫悅齡錠12/3上市。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "brand_pr",
+              "publisher": "安麗日用品股份有限公司",
+              "title": "安麗台灣最新消息",
+              "url": "https://www.amway.com.tw/indexnews.aspx",
+              "whatItContributes": "列出紐崔萊【悅齡錠】新品上市公告(11/26)。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "brand_site",
+              "publisher": "安麗電商",
+              "title": "悅齡錠商品頁",
+              "url": "https://shop.amway.com.tw/products/2255",
+              "whatItContributes": "新品上架、1650元、完整成分、每2錠含量、食用方式與警語。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "industry_report",
+              "publisher": "NSF International",
+              "title": "NSF dietary supplement listing",
+              "url": "https://info.nsf.org/Certified/Dietary/Listings.asp?Company=C0066253&Standard=173",
+              "whatItContributes": "Grace Age Plus (Taiwan) 列在 Access Business Group Facility #4 USA，每日2錠。清單寫目前資料到2026-12-20。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-21",
+                "platform": "google",
+                "signal": "安麗 iShare 發文日期2026-11-24，標題寫悅齡錠12/3上市。同月另有一篇標題寫悅齡錠12/3上市新品亮點一次看。",
+                "url": "https://www.amway.com.tw/iShare/Post/Detail/42945"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "google",
+                "signal": "安麗台灣最新消息列出紐崔萊【悅齡錠】新品上市公告(11/26)。",
+                "url": "https://www.amway.com.tw/indexnews.aspx"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "other",
+                "signal": "安麗電商標新品上架，訂貨代碼2255，售價1650元，60粒，每日2錠。",
+                "url": "https://shop.amway.com.tw/products/2255"
+              }
+            ],
+            "whyTrending": "2026年12月3日紐崔萊在台灣推出悅齡錠，把大豆胚芽異黃酮、鼠尾草與番紅花做成每日2錠，官網標新品上架、1650元。"
+          },
+          "vendor": {
+            "brandOwner": "紐崔萊 Nutrilite，台灣由安麗日用品股份有限公司銷售。",
+            "manufacturer": "NSF產品清單把 Grace Age Plus (Taiwan) 列在 Access Business Group, LLC 的 Facility #4 USA，地址寫美國密西根州 Ada。清單寫目前資料到2026-12-20。台灣商品頁沒有另寫工廠名。",
+            "taiwanImporterOrDistributor": "安麗日用品股份有限公司。官網寫本食品僅由安麗直銷商銷售。客服 (02)2175-5166。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "蛋白質有助肌肉生長是營養素功能用語。這次好市多頁沒有看到疾病或療效句子。",
+            "claimedBenefits": [
+              "好市多寫每份含有18.4公克蛋白質。",
+              "好市多寫清爽茶香、雙源蛋白，無添加香料、防腐劑。",
+              "今購百科寫每份含支鏈胺基酸3540毫克。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "金博家",
+                "formFactor": "powder",
+                "isThisProduct": true,
+                "keyIngredients": "每包蛋白質18.4公克。牛乳蛋白、大豆分離蛋白。支鏈胺基酸今購百科寫3540毫克。",
+                "name": "四季春烏龍蛋白飲",
+                "price": "好市多線上 TWD 959／30包",
+                "pricePerServing": "TWD 31.97",
+                "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：原味每瓶蛋白質15公克。375毫升即飲。",
+                "name": "純植蛋白奶",
+                "price": "2026-08-09巴哈寫全家單罐 TWD 39。這次沒有重載。",
+                "pricePerServing": "TWD 39",
+                "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+              },
+              {
+                "brand": "TAKE-FIT",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：每瓶350毫升、蛋白質47公克。",
+                "name": "TAKE-FIT MONSTER 47g高蛋白飲",
+                "price": "好市多 TWD 1599／24瓶",
+                "pricePerServing": "1599/24，約 TWD 66.63",
+                "url": "https://money.udn.com/money/story/7843/9946064"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若做茶蛋白，把牛乳蛋白與大豆分離蛋白的各別公克寫出來，不要只寫雙源蛋白。",
+              "好市多一包約32元，蛋白質18.4公克。要跟47公克即飲瓶比，應先寫清楚每公克蛋白成本，而不是只比單價。",
+              "成分有奶精與蔗糖素。包裝若寫無添加香料，應同時讓消費者看得到甜味劑。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從好市多保健品目擊表追到雷達9月14日與今購百科9月22日，再讀好市多成分與評價。這次沒有找到品牌新聞稿。2025年8月工商時報寫的是金博家茶乳，不是這款蛋白飲，所以不把茶乳上市日套過來。製造工廠名沒有寫，只寫負責廠商。",
+            "scoutDate": "2026-12-21"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "本產品含有牛奶、大豆及其衍生物，不適合其過敏體質者使用。東森頁寫使用研磨茶葉，若有沉澱實屬正常現象。",
+            "fullIngredientList": "好市多成分：牛乳蛋白、大豆分離蛋白、奶精【葡萄糖漿,椰子油,乾酪素鈉,乳清粉,乳化劑 (脂肪酸甘油酯,卵磷脂),無水碳酸鈉,檸檬酸鈉, 二氧化矽】、即溶綠茶粉、研磨四季烏龍茶粉、二氧化矽、蔗糖素(甜味劑)。每份含有18.4公克蛋白質。今購百科另寫每份含支鏈胺基酸3540毫克。奶素。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每包18.4公克。牛乳蛋白與大豆分離蛋白沒有再拆開。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "今購百科寫每份3540毫克。好市多商品頁這次沒有重寫這個數字。",
+                "brandedIngredient": "",
+                "name": "支鏈胺基酸"
+              },
+              {
+                "amountPerServing": "待確認。成分表有列，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "研磨四季烏龍茶粉"
+              }
+            ],
+            "suggestedUsage": "搭配200-250cc冷水，攪拌均勻後即可飲用。東森頁另寫水溫建議不超過40度。"
+          },
+          "id": "jinbo-sijichun-oolong-protein",
+          "images": [
+            {
+              "caption": "好市多四季春烏龍蛋白飲商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://www.costco.com.tw/medias/sys_master/images/he5/hcd/504930896085022.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09-14",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://radar.8890.tw/p/162172",
+              "https://www.daybuy.tw/costco/269021/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30公克×30包",
+                "platform": "好市多線上",
+                "price": 959,
+                "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30克30入。今購百科2026-09-22與2026-12-15更新仍寫899元。",
+                "platform": "好市多賣場",
+                "price": 899,
+                "url": "https://www.daybuy.tw/costco/269021/"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "1盒30入。頁面標 Sold Out。",
+                "platform": "金博家官網",
+                "price": 1450,
+                "url": "https://www.jinbo-selection.com.tw/products/%E5%9B%9B%E5%AD%A3%E6%98%A5%E7%83%8F%E9%BE%8D%E8%9B%8B%E7%99%BD"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30公克×30包。搜尋摘要價格。",
+                "platform": "PChome 24h",
+                "price": 1359,
+                "url": "https://24h.pchome.com.tw/prod/DBAH65-A900KJUXF"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "好市價雷達寫2026年9月14日起線上959元沒有變過，今購百科9月22日寫賣場899元，沒有跨月。線上一包約31.97元，低於先前日報裡桂格純植蛋白奶全家單罐39元，也低於TAKE-FIT好市多一瓶約66.6元。差異是茶粉蛋白，不是即飲瓶，蛋白質18.4公克低於TAKE-FIT的47公克。機會是量販通路可以用茶香切開甜味乳清。風險是成分含奶精與蔗糖素，和無添加香料的說法要分開寫，而且這次沒有找到品牌自己的上市新聞稿。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "好市多商品敘述寫清爽茶香、法國進口牛乳蛋白、即開即沖。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "清爽茶香搭配濃醇蛋白，每份18.4公克蛋白質。",
+            "promotions": [
+              "好市多線上959元，雷達寫近期沒有會員護照折扣。",
+              "官網1450元，頁面標售完。"
+            ]
+          },
+          "names": {
+            "brand": "金博家",
+            "formFactor": "powder",
+            "productEn": "Taiwan SiJiChun Oolong Protein Drink",
+            "productZh": "四季春烏龍蛋白飲",
+            "variant": "30公克×30包"
+          },
+          "packaging": {
+            "flavours": [
+              "四季春烏龍"
+            ],
+            "formFactor": "粉狀",
+            "packSize": "30公克×30包",
+            "packagingNotes": "好市多寫隨身攜帶、即開即沖。單包材質這次沒有寫明。",
+            "servings": "30份，一包一份",
+            "userExperience": "好市多有人寫好喝營養。完整口感描述這次沒有逐則讀完。沖泡是冷水，不是熱飲。",
+            "variants": [
+              "30包盒裝"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+              "summary": "好市多8則評價。其他平台討論量待確認。"
+            },
+            "observedDate": "2026-12-21",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好市多",
+              "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每份18.4公克蛋白質，牛乳蛋白加大大豆分離蛋白",
+              "添加台灣研磨四季春烏龍茶粉",
+              "無添加香料、防腐劑，冷水可沖"
+            ],
+            "marketingAngle": "把四季春烏龍茶香做進一包蛋白粉。",
+            "targetAudience": "想用茶飲方式補充蛋白質的人。好市多把商品放在運動營養分類。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30公克×30包",
+            "price": 959,
+            "priceNote": "代表價用好市多線上959元。一包一份，959/30=31.966，記入31.97。賣場價今購百科寫899元，899/30=29.966，不改代表價。官網1450元且標售完。每日建議包數好市多頁沒有寫，所以一份就是一包。",
+            "pricePerServing": 31.97,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "好市多有1則1星。該則正文這次沒有讀到。"
+            ],
+            "commonPraise": [
+              "好市多評論區有人寫好喝營養，並給5星。留言沒有逐則抄完。"
+            ],
+            "observedDate": "2026-12-21",
+            "platforms": [
+              {
+                "platform": "好市多",
+                "rating": 4.5,
+                "ratingCount": 8,
+                "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "ecommerce",
+              "publisher": "好市價雷達",
+              "title": "好市價雷達 金博家四季春烏龍蛋白飲",
+              "url": "https://radar.8890.tw/p/162172",
+              "whatItContributes": "線上959元，2026-09-14起價格未變。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "ecommerce",
+              "publisher": "今購百科",
+              "title": "今購百科 金博家四季春烏龍蛋白飲",
+              "url": "https://www.daybuy.tw/costco/269021/",
+              "whatItContributes": "2026-09-22賣場價899元、蛋白質18.4克、支鏈胺基酸3540毫克。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "ecommerce",
+              "publisher": "台灣好市多",
+              "title": "好市多商品頁",
+              "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+              "whatItContributes": "完整成分、959元、4.5分8則、負責廠商金博概念。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "brand_site",
+              "publisher": "金博家",
+              "title": "金博家官網四季春烏龍蛋白",
+              "url": "https://www.jinbo-selection.com.tw/products/%E5%9B%9B%E5%AD%A3%E6%98%A5%E7%83%8F%E9%BE%8D%E8%9B%8B%E7%99%BD",
+              "whatItContributes": "英文品名、1450元、售完、無添加砂糖。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-21",
+                "platform": "other",
+                "signal": "好市價雷達寫商品162172線上959元，2026/9/14起價格一直沒變過。",
+                "url": "https://radar.8890.tw/p/162172"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "other",
+                "signal": "今購百科2026-09-22寫好市多賣場價899元，30克30入，每份蛋白質18.4克、支鏈胺基酸3540毫克。",
+                "url": "https://www.daybuy.tw/costco/269021/"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "other",
+                "signal": "好市多線上頁959元，4.5分、8則評價。頁面寫每份18.4公克蛋白質。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "momo",
+                "signal": "momo商品頁15783274寫促銷價1359元、限時折後價1259元、市售價1999元。",
+                "url": "https://www.momoshop.com.tw/product/15783274"
+              }
+            ],
+            "whyTrending": "2026年9月金博家四季春烏龍蛋白飲出現在台灣好市多，線上959元、30包，12月好市多頁仍有4.5分、8則評價。"
+          },
+          "vendor": {
+            "brandOwner": "金博家。好市多品牌欄寫 Jinbo 金博家。",
+            "manufacturer": "未知個別工廠名。好市多製造／進口商欄寫金博概念股份有限公司，地址台北市中山區民生東路二段163號10樓。這是負責廠商，不是另列的代工廠。",
+            "taiwanImporterOrDistributor": "金博概念股份有限公司。好市多頁寫製造／進口商名稱，電話0800-278708，食品業者登錄字號 A-153767559-00000-5。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "補充活力、找回能量若寫成提神或消除疲勞，一般飲料有宣稱風險。新聞已提醒含咖啡因，不能取代睡眠。",
+            "claimedBenefits": [
+              "風傳媒寫添加2800毫克牛磺酸，並搭配咖啡因及維生素B群，補充日常所需營養。",
+              "風傳媒寫配方另添加葡萄糖，提供身體利用的能量來源。",
+              "壹蘋寫品牌資料稱這是統一超商市售飲品中牛磺酸含量最高的產品。這是品牌提供的比較，不是這次自行盤點全店商品。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "奧雷特",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "每瓶牛磺酸2800毫克、咖啡因60毫克。B群與葡萄糖毫克待確認。",
+                "name": "奧雷特強勁氣泡飲",
+                "price": "原價 TWD 45／200毫升，嚐鮮價 TWD 40",
+                "pricePerServing": "TWD 45（原價）",
+                "url": "https://www.storm.mg/article/11190748"
+              },
+              {
+                "brand": "舒跑",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "這次沒有重讀舒跑590毫升的完整成分。PChome隨行取頁只寫補充能量。",
+                "name": "舒跑運動飲料",
+                "price": "PChome 7-ELEVEN隨行取 TWD 29／590毫升",
+                "pricePerServing": "TWD 29",
+                "url": "https://24h.pchome.com.tw/prod/DBCRQ4-A900JUXYM"
+              },
+              {
+                "brand": "舒跑",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "ETtoday 2023-04-13廣編寫電解質加牛磺酸2500毫克。這是2023年上市稿，不是這次重讀的現行標示。",
+                "name": "舒跑Energy能量飲",
+                "price": "2023年上市稿寫嚐鮮價一罐 TWD 29。現行價這次沒有重查。",
+                "pricePerServing": "2023年嚐鮮價 TWD 29",
+                "url": "https://www.ettoday.net/news/20230413/2478601.htm"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "新聞沒有完整成分表。自己的機能氣泡飲應把牛磺酸、咖啡因與各項B群毫克印在瓶身與商品頁。",
+              "原價45元高於舒跑隨行取29元。若主打2800毫克牛磺酸，應同時寫出咖啡因60毫克，避免只比含量。",
+              "補充活力不要寫成提神或消除疲勞。含咖啡因的產品要把注意族群寫在正面。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從12月中的超商新品稿看到強勁氣泡飲，再用窩客島12月13日的嚐鮮價期間對到12月9日，風傳媒12月14日交叉含量與價格。完整成分表沒有讀到，配方欄寫待確認。1990年代的舊奧雷特不是這次的上市日。同系列順暢氣泡飲是2026年9月3日先上市，這次只收強勁款。",
+            "scoutDate": "2026-12-21"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含咖啡因。其他過敏原待確認，因為完整成分表沒有讀到。",
+            "fullIngredientList": "待確認。這次新聞只寫每瓶牛磺酸2800毫克、咖啡因60毫克、維生素B群與葡萄糖，沒有完整原料順序。沒有打開瓶身背面，不補寫其他成分。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每瓶2800毫克",
+                "brandedIngredient": "",
+                "name": "牛磺酸"
+              },
+              {
+                "amountPerServing": "每瓶60毫克",
+                "brandedIngredient": "",
+                "name": "咖啡因"
+              },
+              {
+                "amountPerServing": "待確認。新聞只寫有搭配，沒有各項毫克。",
+                "brandedIngredient": "",
+                "name": "維生素B群"
+              },
+              {
+                "amountPerServing": "待確認。新聞只寫有添加。",
+                "brandedIngredient": "",
+                "name": "葡萄糖"
+              }
+            ],
+            "suggestedUsage": "新聞沒有寫每日上限。含咖啡因，孩童、孕婦及對咖啡因敏感者應留意。"
+          },
+          "id": "olatte-strong-sparkling",
+          "images": [
+            {
+              "caption": "風傳媒上市稿附圖，品牌提供的奧雷特氣泡飲畫面。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://images.storm.mg/cloud/5900783a97efa928dbda4d46416f36f17665f48f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272451%2F5M24fn9yHsofYlqG1h2iRa1lwN5nuWeWCYRPyn6J.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-09",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.walkerland.com.tw/subject/view/425978",
+              "https://www.storm.mg/article/11190748"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "200毫升玻璃瓶。40元是嚐鮮價，原價45元。",
+                "platform": "7-ELEVEN",
+                "price": 40,
+                "url": "https://www.walkerland.com.tw/subject/view/425978"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "窩客島2026年12月13日已寫嚐鮮價從12月9日開始，風傳媒12月14日與壹蘋12月15日仍寫同一波上市，沒有跨月。原價一瓶45元，高於PChome隨行取舒跑590毫升29元，也高於2023年舒跑Energy上市時寫的牛磺酸2500毫克。差異是200毫升玻璃瓶、2800毫克牛磺酸，而且只在7-ELEVEN賣。機會是超商機能飲可以用含量對照表，讓消費者看見牛磺酸與咖啡因。風險是完整成分與B群毫克還沒公開在這次讀到的新聞裡，提神或補充活力的句子也要避免寫成療效。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "上市稿用經典品牌回歸，強勁款主打2800毫克牛磺酸。",
+                "url": "https://www.storm.mg/article/11190748"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "2800毫克牛磺酸搭配咖啡因與B群，隨時補充活力。",
+            "promotions": [
+              "原價45元，嚐鮮價40元，期間寫到2027-01-05。",
+              "7-ELEVEN獨家。"
+            ]
+          },
+          "names": {
+            "brand": "奧雷特",
+            "formFactor": "drink",
+            "productEn": "無英文品名。這次新聞稿只用中文品名。",
+            "productZh": "奧雷特強勁氣泡飲",
+            "variant": "200毫升玻璃瓶"
+          },
+          "packaging": {
+            "flavours": [
+              "新聞沒有另寫口味名，只稱強勁氣泡飲"
+            ],
+            "formFactor": "飲品",
+            "packSize": "200毫升",
+            "packagingNotes": "窩客島寫玻璃瓶裝，7-ELEVEN獨家。",
+            "servings": "1瓶1份",
+            "userExperience": "待確認。沒有讀到買家口味描述。窩客島只寫微氣泡結合果蔬汁香氣。",
+            "variants": [
+              "200毫升玻璃瓶"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.storm.mg/article/11190748",
+              "summary": "待確認。12月13日至15日有多則上市稿，沒有貼文則數。"
+            },
+            "observedDate": "2026-12-21",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "7-ELEVEN",
+              "url": "https://www.walkerland.com.tw/subject/view/425978"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每瓶2800毫克牛磺酸",
+              "搭配60毫克咖啡因與維生素B群",
+              "7-ELEVEN獨家玻璃瓶，原價45元"
+            ],
+            "marketingAngle": "用經典品牌名，把高量牛磺酸做成超商氣泡飲。",
+            "targetAudience": "工作忙碌、行程滿檔的成年消費者。新聞把孩童、孕婦列為咖啡因注意族群。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "200毫升",
+            "price": 45,
+            "priceNote": "風傳媒與壹蘋寫原價45元、上市嚐鮮價40元。代表價用原價45元，一瓶一份，45/1=45。嚐鮮價到2027-01-05。",
+            "pricePerServing": 45,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-21",
+            "platforms": [
+              {
+                "platform": "新聞與通路文",
+                "rating": "待確認",
+                "ratingCount": "待確認。這次沒有讀到買家評分。",
+                "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "launch_news",
+              "publisher": "窩客島 WalkerLand",
+              "title": "7-11冬季新品與奧雷特嚐鮮價",
+              "url": "https://www.walkerland.com.tw/subject/view/425978",
+              "whatItContributes": "2026-12-13寫強勁氣泡飲已在7-ELEVEN，嚐鮮價12月9日至2027年1月5日、單件40元。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "launch_news",
+              "publisher": "風傳媒",
+              "title": "奧雷特氣泡飲重磅回歸",
+              "url": "https://www.storm.mg/article/11190748",
+              "whatItContributes": "2026-12-14寫2800毫克牛磺酸、60毫克咖啡因、原價45元與嚐鮮價40元。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "launch_news",
+              "publisher": "壹蘋新聞網",
+              "title": "奧雷特3款氣泡飲7-ELEVEN獨賣",
+              "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+              "whatItContributes": "2026-12-15交叉同一波上市、價格與咖啡因提醒。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "industry_report",
+              "publisher": "FindCompany，資料來源經濟部智慧財產局",
+              "title": "奧雷特商標資料",
+              "url": "https://www.findcompany.com.tw/trademark/02344547_112033584",
+              "whatItContributes": "商標權人統一企業股份有限公司，註冊日期2023-12-16。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-21",
+                "platform": "google",
+                "signal": "窩客島2026-12-13寫7-ELEVEN獨家玻璃瓶奧雷特煥晶與強勁氣泡飲，嚐鮮價期間是12月9日至2027年1月5日，單件40元。",
+                "url": "https://www.walkerland.com.tw/subject/view/425978"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "google",
+                "signal": "風傳媒2026-12-14寫強勁氣泡飲2800毫克牛磺酸、60毫克咖啡因與維生素B群，7-ELEVEN原價45元、嚐鮮價40元。",
+                "url": "https://www.storm.mg/article/11190748"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "google",
+                "signal": "壹蘋2026-12-15仍寫全系列7-ELEVEN獨賣，原價45元、嚐鮮價40元，並寫品牌資料稱牛磺酸為統一超商市售飲品中最高。",
+                "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+              }
+            ],
+            "whyTrending": "2026年12月奧雷特在7-ELEVEN推出強勁氣泡飲，每瓶寫2800毫克牛磺酸，嚐鮮價40元。"
+          },
+          "vendor": {
+            "brandOwner": "統一企業股份有限公司。經濟部智慧財產局商標資料寫奧雷特商標權人為統一企業，註冊日期2023-12-16。",
+            "manufacturer": "未知個別工廠名。這次新聞與通路文沒有寫製造廠。",
+            "taiwanImporterOrDistributor": "統一企業股份有限公司。商標權人與2026年9月順暢氣泡飲的ETtoday廣編都寫統一提供。國產飲料，沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "美妍、透亮若寫成改變膚質，一般食品有宣稱風險。神腦文案的玫瑰果與通路成分表不一致，不能把文案成分當成標示。",
+            "claimedBenefits": [
+              "神腦寫每日膠原蛋白5000毫克，作為日常美妍補給基礎。",
+              "神腦寫維生素C有助於膠原蛋白形成。",
+              "通路寫清新檸檬風味，清爽順口無腥味。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "sakuyo",
+                "formFactor": "powder",
+                "isThisProduct": true,
+                "keyIngredients": "每包膠原蛋白5000毫克、維生素C 100毫克。透明質酸鈉毫克待確認。",
+                "name": "膠原蛋白胜肽升級版",
+                "price": "市售價 TWD 1790／30包",
+                "pricePerServing": "TWD 59.67",
+                "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559"
+              },
+              {
+                "brand": "sakuyo",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫6000毫克小分子膠原蛋白胜肽，並含維生素C。這是原版，不是升級版。",
+                "name": "膠原蛋白胜肽原版",
+                "price": "官網建議售價 TWD 1300／30包，會員價 TWD 1170。頁面標售完。",
+                "pricePerServing": "1300/30，約 TWD 43.33",
+                "url": "https://www.sakuyo.com.tw/products/%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD30%E5%85%A5%E7%9B%92-1-1-2"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "powder",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：4公克×30包。這次沒有重讀每包膠原毫克。",
+                "name": "每日煥采C膠原粉",
+                "price": "先前日報官網 TWD 1380／30包。這次沒有重載。",
+                "pricePerServing": "1380/30= TWD 46",
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "升級版膠原5000毫克，低於舊款頁面的6000毫克。若做升級，應把減量原因與新增成分毫克一起寫出來。",
+              "市售一天約60元，高於原版30包1300元的一天約43元。複方要能說明透明質酸鈉含量，否則只是比較貴的粉包。",
+              "神腦文案有玫瑰果、通路成分表沒有。自己的商品頁應以包裝成分表為準，不要讓文案多出一味。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從神腦9月30日生活誌確認升級版，再用10月19日另一篇與 Hami、東森抄成分。原品牌2019年已在台、2022年報導已列膠原蛋白，所以標改版。玫瑰果只出現在神腦文案，成分表沒有，沒有補進去。製造工廠名沒有寫。原先引用的神腦10月活動頁這次打開是404，已改用仍可讀的生活誌。",
+            "scoutDate": "2026-12-21"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "神腦生活誌寫含魚膠原、含豬來源膠原。Hami成分表這次沒有另列過敏原欄。孕婦、哺乳與長期服藥者，神腦文案建議先諮詢專業人員。",
+            "fullIngredientList": "Hami與東森成分：膠原蛋白、檸檬酸、天然香料、維生素C、流行鏈球菌發酵物(含透明質酸鈉)、葡萄籽萃取物、蔗糖素(甜味劑)、櫻花萃取物、薏苡仁萃取物。每份5.5公克，膠原蛋白5000毫克，維生素C 100毫克，蛋白質5.2公克。神腦生活誌另寫玫瑰果萃取，這兩份成分表沒有玫瑰果，所以不補進配方全文。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每包5000毫克",
+                "brandedIngredient": "CollaTri™",
+                "name": "膠原蛋白"
+              },
+              {
+                "amountPerServing": "每包100毫克",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "待確認。成分寫在流行鏈球菌發酵物中，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "透明質酸鈉"
+              }
+            ],
+            "suggestedUsage": "每日1包，可直接食用，亦可加入紅茶、水或其他飲品中攪拌均勻後食用。"
+          },
+          "id": "sakuyo-collagen-peptide-plus",
+          "images": [
+            {
+              "caption": "神腦生活誌2026-09-30文章附圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://static.senao.com.tw/Scare/media/c858f150-6d6c-4e45-8de3-2f3a2d2e5e28.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-09-30",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://online.senao.com.tw/Article/detail/3969",
+              "https://online.senao.com.tw/Article/detail/4025"
+            ],
+            "originalLaunch": "sakuyo至遲2019年已由神腦代理在台販售。工商時報2022-02-10寫神腦代理sakuyo，並列出膠原蛋白品項。原版膠原蛋白胜肽精確首賣日待確認。",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日本",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30條／盒。搜尋摘要寫原價1790元、折扣價1522元。",
+                "platform": "神腦生活",
+                "price": 1790,
+                "url": "https://online.senao.com.tw/mart/1407206"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30包／盒。商品頁促銷價。",
+                "platform": "momo",
+                "price": 1620,
+                "url": "https://www.momoshop.com.tw/product/15719679"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30包／盒。搜尋摘要價格。",
+                "platform": "PChome 24h",
+                "price": 1620,
+                "url": "https://24h.pchome.com.tw/prod/DBAX76-A900KMPW9"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "神腦生活誌2026年9月30日已寫升級版每日膠原5000毫克，10月19日另一篇仍稱全新進化，神腦商品頁到12月仍標新品上市。市售一天約59.67元，低於先前日報娘家美日膠原青春飲一天85元，也低於葡萄王每日煥采C膠原粉每日兩包一天92元，但規格與每日包數不同。差異是升級版把膠原寫成每包5000毫克，低於官網原版標的6000毫克，並加上透明質酸鈉與植萃。機會是進口粉包可以把5000毫克與100毫克維生素C寫清楚。風險是神腦文案寫玫瑰果，Hami與東森成分表沒有，兩邊不一致。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "神腦生活誌用換季美妍、CollaTri全時膠原與每日一包來寫升級版。",
+                "url": "https://online.senao.com.tw/Article/detail/3969"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "CollaTri全時膠原，每日5000毫克，搭配維生素C與植萃。",
+            "promotions": [
+              "神腦商品頁把升級版標新品上市，單盒原價1790元、折扣價1522元。",
+              "momo商品頁促銷價1620元、市售價1790元。"
+            ]
+          },
+          "names": {
+            "brand": "sakuyo",
+            "formFactor": "powder",
+            "productEn": "無英文品名。神腦與通路頁都用中文品名。",
+            "productZh": "膠原蛋白胜肽升級版",
+            "variant": "5.5公克×30包，檸檬風味"
+          },
+          "packaging": {
+            "flavours": [
+              "檸檬"
+            ],
+            "formFactor": "粉狀",
+            "packSize": "5.5公克×30包",
+            "packagingNotes": "隨身包。神腦寫不添加色素、化學香料及防腐劑。",
+            "servings": "30份，每日1包",
+            "userExperience": "待確認。沒有讀到升級版買家口味。通路文案寫清爽順口無腥味，那是品牌說法。",
+            "variants": [
+              "30包盒裝",
+              "神腦另有2入組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://online.senao.com.tw/mart/1407206",
+              "summary": "神腦商品頁摘要寫0則評論。其他平台討論量待確認。"
+            },
+            "observedDate": "2026-12-21",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15719679"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包膠原蛋白5000毫克、維生素C 100毫克",
+              "添加透明質酸鈉、葡萄籽、櫻花與薏苡仁萃取",
+              "檸檬風味，日本原裝進口"
+            ],
+            "marketingAngle": "把原版膠原粉改成含玻尿酸與植萃的升級配方。",
+            "targetAudience": "已有膠原補充習慣、想改成複方粉包的成人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "5.5公克×30包",
+            "price": 1790,
+            "priceNote": "代表價用神腦與momo的市售價1790元。每日1包，1790/30=59.666，記入59.67。神腦折扣價1522元、momo促銷價1620元是活動價，不改代表價。",
+            "pricePerServing": 59.67,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到升級版的買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到升級版的買家原文。"
+            ],
+            "observedDate": "2026-12-21",
+            "platforms": [
+              {
+                "platform": "神腦生活",
+                "rating": "待確認",
+                "ratingCount": "搜尋摘要寫0則評論。",
+                "url": "https://online.senao.com.tw/mart/1407206"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認。這次沒有整頁重載評價。",
+                "url": "https://www.momoshop.com.tw/product/15719679"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "ecommerce",
+              "publisher": "神腦生活",
+              "title": "神腦生活誌 換季美妍新提案",
+              "url": "https://online.senao.com.tw/Article/detail/3969",
+              "whatItContributes": "2026-09-30寫升級版特色與每日5000毫克。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "ecommerce",
+              "publisher": "神腦生活",
+              "title": "神腦生活誌 年末美妍續航",
+              "url": "https://online.senao.com.tw/Article/detail/4025",
+              "whatItContributes": "2026-10-19仍寫升級版全新進化與每日5000毫克。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "ecommerce",
+              "publisher": "Hami Point",
+              "title": "Hami 膠原蛋白胜肽升級版",
+              "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559",
+              "whatItContributes": "完整成分、每份5000毫克膠原與100毫克維生素C。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "ecommerce",
+              "publisher": "東森購物網",
+              "title": "東森 膠原蛋白胜肽升級版",
+              "url": "https://www.etmall.com.tw/i/8025737",
+              "whatItContributes": "同一份成分表、日本原裝、負責廠商神腦國際。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-21",
+                "platform": "other",
+                "signal": "神腦生活誌2026-09-30寫升級版每日膠原蛋白5000毫克，並寫透明質酸鈉、維生素C與植萃。",
+                "url": "https://online.senao.com.tw/Article/detail/3969"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "other",
+                "signal": "神腦生活誌2026-10-19仍寫升級版全新膠原、全新進化，每日膠原蛋白5000毫克。",
+                "url": "https://online.senao.com.tw/Article/detail/4025"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "momo",
+                "signal": "momo商品頁寫促銷價1620元、市售價1790元，頁面標題帶2026年12月。",
+                "url": "https://www.momoshop.com.tw/product/15719679"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "pchome",
+                "signal": "PChome搜尋摘要寫1620元，頁面日期2026-11-15。",
+                "url": "https://24h.pchome.com.tw/prod/DBAX76-A900KMPW9"
+              }
+            ],
+            "whyTrending": "2026年9月30日神腦把sakuyo膠原蛋白胜肽升級版標成新品上市，30包原價1790元，momo後來標促銷價1530元。"
+          },
+          "vendor": {
+            "brandOwner": "sakuyo。神腦國際企業股份有限公司代理。",
+            "manufacturer": "未知個別工廠名。東森與神腦頁寫日本製造原裝進口、日本品質監製生產。鮮拾舊款頁寫產地日本愛知縣，那是20包舊規格，不把愛知縣套到升級版。",
+            "taiwanImporterOrDistributor": "神腦國際企業股份有限公司。東森頁寫廠商名稱，地址新北市新店區中正路531號2樓，食品業者登錄字號 F-112228473-00000-2。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "12月新聞寫日本專利水溶性膳食纖維通過FODMAP Friendly國際認證。這次沒有另開認證機構頁核對。"
+            ],
+            "claimRiskNote": "幫助維持消化道機能、促進腸道蠕動若寫成改善便秘，一般飲料有宣稱風險。新聞已把膳食纖維寫成日常補充，不能寫成治療。",
+            "claimedBenefits": [
+              "ETtoday寫每瓶200毫升含10公克膳食纖維，使用日本專利水溶性膳食纖維。",
+              "ETtoday寫使用全寡糖、不另外添加砂糖及果糖。",
+              "12月新聞寫雙益生元配方，並寫能幫助維持消化道機能與促進腸道蠕動。這是新聞轉述的品牌說法。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "奧雷特",
+                "formFactor": "drink",
+                "isThisProduct": true,
+                "keyIngredients": "每瓶水溶性膳食纖維10公克。寡糖毫克待確認。",
+                "name": "奧雷特順暢氣泡飲",
+                "price": "原價 TWD 45／200毫升，12月嚐鮮價 TWD 40",
+                "pricePerServing": "TWD 45（原價）",
+                "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：每瓶Fibersol-2 5400毫克。450毫升。",
+                "name": "油切百香檸檬飲",
+                "price": "先前日報上市稿單入建議售價 TWD 39。這次沒有重載。",
+                "pricePerServing": "TWD 39",
+                "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+              },
+              {
+                "brand": "KIRIN 麒麟",
+                "formFactor": "drink",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：每瓶1000億個LC-Plasma。500毫升。",
+                "name": "iMUSE乳酸菌檸檬水",
+                "price": "先前日報建議售價 TWD 45。這次沒有重載。",
+                "pricePerServing": "TWD 45",
+                "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "新聞沒有完整成分表。自己的纖維氣泡飲應把膳食纖維、寡糖與熱量印在瓶身與商品頁。",
+              "原價45元、每瓶10公克纖維，高於桂格油切飲上市稿的5400毫克與39元。若主打高纖，應同時寫出每100毫升含量，避免只比單瓶。",
+              "幫助維持消化道機能不要寫成改善便秘。無添加砂糖及果糖也要把實際糖含量寫出來。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從12月奧雷特全系列稿回追到9月3日順暢氣泡飲上市。ETtoday寫統一提供，壹蘋同日交叉。完整成分表沒有讀到，配方欄寫待確認。同系列強勁氣泡飲另立一筆，因為配方是牛磺酸不是膳食纖維。康寶美味高蛋白粉因全聯11月20日起已有超級品牌月特價、與雷不雷寫的12月3日首次出現互相矛盾，這次不收。",
+            "scoutDate": "2026-12-21"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "待確認。完整成分表沒有讀到，過敏原不能從新聞稿補完。",
+            "fullIngredientList": "待確認。這次新聞只寫每瓶10公克水溶性膳食纖維、日本專利水溶性膳食纖維、全寡糖、不另外添加砂糖及果糖，沒有完整原料順序。沒有打開瓶身背面，不補寫其他成分。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每瓶10公克",
+                "brandedIngredient": "新聞寫日本專利水溶性膳食纖維，12月稿另寫通過FODMAP Friendly國際認證。專利原料商品名這次沒有寫出。",
+                "name": "水溶性膳食纖維"
+              },
+              {
+                "amountPerServing": "待確認。新聞只寫全寡糖與雙益生元，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "寡糖"
+              }
+            ],
+            "suggestedUsage": "新聞沒有寫每日上限。12月稿寫可直接打開瓶蓋飲用。"
+          },
+          "id": "olatte-smooth-sparkling",
+          "images": [
+            {
+              "caption": "風傳媒2026-09-04上市稿附圖，奧雷特順暢氣泡飲畫面。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://images.storm.mg/cloud/f4ff14e1337f4c0d9a9ef93a9639f838df3e3550.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2209959%2FwQJ9Zz1Ye7JkZd2LK8czqQLnVQ0TUbZB1HNQu7cD.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09-03",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ettoday.net/news/20260903/3231159.htm",
+              "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "200毫升玻璃瓶。40元是2026年12月全系列嚐鮮價，原價45元。",
+                "platform": "7-ELEVEN",
+                "price": 40,
+                "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "ETtoday與壹蘋都在2026年9月3日寫順暢氣泡飲即日起於7-ELEVEN搶先開賣，風傳媒隔日仍寫同一波，沒有跨月。原價一瓶45元，高於先前日報桂格油切百香檸檬飲上市稿的單入39元，並與麒麟iMUSE乳酸菌檸檬水建議售價45元相同。差異是200毫升玻璃瓶、每瓶10公克膳食纖維，而且新聞寫不另外添加砂糖及果糖。機會是超商機能飲可以用纖維公克數對照表，讓消費者看見一瓶補多少。風險是完整成分與熱量還沒公開在這次讀到的新聞裡，幫助維持消化道機能的句子也要避免寫成療效。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "上市稿用品牌回歸、10公克膳食纖維與暢快啟動一瓶ALL RIGHT。",
+                "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "每瓶10公克膳食纖維，全寡糖、無添加砂糖及果糖，暢快啟動。",
+            "promotions": [
+              "9月上市嚐鮮價38元，原價45元。",
+              "12月全系列嚐鮮價40元，新聞寫到2027-01-05。",
+              "7-ELEVEN獨家。"
+            ]
+          },
+          "names": {
+            "brand": "奧雷特",
+            "formFactor": "drink",
+            "productEn": "無英文品名。這次新聞稿只用中文品名。",
+            "productZh": "奧雷特順暢氣泡飲",
+            "variant": "200毫升玻璃瓶"
+          },
+          "packaging": {
+            "flavours": [
+              "新聞沒有另寫口味名，只稱順暢氣泡飲"
+            ],
+            "formFactor": "飲品",
+            "packSize": "200毫升",
+            "packagingNotes": "壹蘋寫200毫升玻璃瓶裝，7-ELEVEN搶先上市。",
+            "servings": "1瓶1份",
+            "userExperience": "待確認。沒有讀到買家口味描述。新聞只寫清爽微氣泡口感。",
+            "variants": [
+              "200毫升玻璃瓶"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.ettoday.net/news/20260903/3231159.htm",
+              "summary": "待確認。9月與12月有多則上市稿，沒有貼文則數。"
+            },
+            "observedDate": "2026-12-21",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "7-ELEVEN",
+              "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每瓶10公克水溶性膳食纖維",
+              "全寡糖，不另外添加砂糖及果糖",
+              "7-ELEVEN玻璃瓶，原價45元"
+            ],
+            "marketingAngle": "把膳食纖維做成超商就能買的微氣泡飲。",
+            "targetAudience": "外食、行程滿檔、想用氣泡飲補膳食纖維的上班族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "200毫升",
+            "price": 45,
+            "priceNote": "9月上市稿寫原價45元、嚐鮮價38元。12月15日壹蘋寫全系列原價45元、嚐鮮價40元。代表價用原價45元，一瓶一份，45/1=45。",
+            "pricePerServing": 45,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家原文。"
+            ],
+            "observedDate": "2026-12-21",
+            "platforms": [
+              {
+                "platform": "新聞與通路文",
+                "rating": "待確認",
+                "ratingCount": "待確認。這次沒有讀到買家評分。",
+                "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-21",
+              "channel": "launch_news",
+              "publisher": "ETtoday新聞雲",
+              "title": "奧雷特品牌回歸 推出無添加糖膳食纖維氣泡飲",
+              "url": "https://www.ettoday.net/news/20260903/3231159.htm",
+              "whatItContributes": "2026-09-03寫統一提供，即日起7-ELEVEN搶先購買，10公克膳食纖維、原價45元、嚐鮮價38元。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "launch_news",
+              "publisher": "壹蘋新聞網",
+              "title": "奧雷特順暢氣泡飲超商38元開喝",
+              "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692",
+              "whatItContributes": "2026-09-03交叉同一天上市、200毫升玻璃瓶、全寡糖與無添加砂糖及果糖。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "launch_news",
+              "publisher": "風傳媒",
+              "title": "奧雷特推出無添加糖膳食纖維氣泡飲",
+              "url": "https://www.storm.mg/article/11161828",
+              "whatItContributes": "2026-09-04仍寫即日起上市與同一組價格、含量。"
+            },
+            {
+              "accessed": "2026-12-21",
+              "channel": "launch_news",
+              "publisher": "壹蘋新聞網",
+              "title": "奧雷特3款氣泡飲7-ELEVEN獨賣",
+              "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+              "whatItContributes": "2026-12-15寫順暢是今年9月率先登場，全系列原價45元、嚐鮮價40元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-21",
+                "platform": "google",
+                "signal": "ETtoday 2026-09-03廣編寫統一提供，順暢氣泡飲即日起在7-ELEVEN搶先購買，原價45元、嚐鮮價38元，每瓶10公克膳食纖維。",
+                "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "google",
+                "signal": "壹蘋2026-09-03寫即日起7-ELEVEN搶先開賣，200毫升、原價45元、嚐鮮價38元，並寫全寡糖、無添加砂糖及果糖。",
+                "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+              },
+              {
+                "observedDate": "2026-12-21",
+                "platform": "google",
+                "signal": "壹蘋2026-12-15仍寫順暢氣泡飲是今年9月率先登場，全系列原價45元、嚐鮮價40元。",
+                "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+              }
+            ],
+            "whyTrending": "2026年9月3日奧雷特在7-ELEVEN搶先推出順暢氣泡飲，每瓶寫10公克膳食纖維，上市嚐鮮價38元。12月全系列仍在超商，嚐鮮價改寫40元。"
+          },
+          "vendor": {
+            "brandOwner": "統一企業股份有限公司。ETtoday 2026-09-03廣編寫圖文由統一提供。經濟部智慧財產局商標資料寫奧雷特商標權人為統一企業。",
+            "manufacturer": "未知個別工廠名。這次新聞與通路文沒有寫製造廠。",
+            "taiwanImporterOrDistributor": "統一企業股份有限公司。商標權人與2026-09-03 ETtoday廣編都寫統一提供。國產飲料，沒有另寫進口商。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-21 保健新品"
+    },
+    {
+      "channelsCovered": [
         "ecommerce",
         "news",
         "brand_pr",
@@ -24523,6 +25915,294 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "蛋白質有助肌肉生長是營養素功能用語。這次好市多頁沒有看到疾病或療效句子。",
+        "claimedBenefits": [
+          "好市多寫每份含有18.4公克蛋白質。",
+          "好市多寫清爽茶香、雙源蛋白，無添加香料、防腐劑。",
+          "今購百科寫每份含支鏈胺基酸3540毫克。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "金博家",
+            "formFactor": "powder",
+            "isThisProduct": true,
+            "keyIngredients": "每包蛋白質18.4公克。牛乳蛋白、大豆分離蛋白。支鏈胺基酸今購百科寫3540毫克。",
+            "name": "四季春烏龍蛋白飲",
+            "price": "好市多線上 TWD 959／30包",
+            "pricePerServing": "TWD 31.97",
+            "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：原味每瓶蛋白質15公克。375毫升即飲。",
+            "name": "純植蛋白奶",
+            "price": "2026-08-09巴哈寫全家單罐 TWD 39。這次沒有重載。",
+            "pricePerServing": "TWD 39",
+            "url": "https://home.gamer.com.tw/artwork.php?sn=6378493"
+          },
+          {
+            "brand": "TAKE-FIT",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：每瓶350毫升、蛋白質47公克。",
+            "name": "TAKE-FIT MONSTER 47g高蛋白飲",
+            "price": "好市多 TWD 1599／24瓶",
+            "pricePerServing": "1599/24，約 TWD 66.63",
+            "url": "https://money.udn.com/money/story/7843/9946064"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若做茶蛋白，把牛乳蛋白與大豆分離蛋白的各別公克寫出來，不要只寫雙源蛋白。",
+          "好市多一包約32元，蛋白質18.4公克。要跟47公克即飲瓶比，應先寫清楚每公克蛋白成本，而不是只比單價。",
+          "成分有奶精與蔗糖素。包裝若寫無添加香料，應同時讓消費者看得到甜味劑。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從好市多保健品目擊表追到雷達9月14日與今購百科9月22日，再讀好市多成分與評價。這次沒有找到品牌新聞稿。2025年8月工商時報寫的是金博家茶乳，不是這款蛋白飲，所以不把茶乳上市日套過來。製造工廠名沒有寫，只寫負責廠商。",
+        "scoutDate": "2026-12-21"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "本產品含有牛奶、大豆及其衍生物，不適合其過敏體質者使用。東森頁寫使用研磨茶葉，若有沉澱實屬正常現象。",
+        "fullIngredientList": "好市多成分：牛乳蛋白、大豆分離蛋白、奶精【葡萄糖漿,椰子油,乾酪素鈉,乳清粉,乳化劑 (脂肪酸甘油酯,卵磷脂),無水碳酸鈉,檸檬酸鈉, 二氧化矽】、即溶綠茶粉、研磨四季烏龍茶粉、二氧化矽、蔗糖素(甜味劑)。每份含有18.4公克蛋白質。今購百科另寫每份含支鏈胺基酸3540毫克。奶素。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每包18.4公克。牛乳蛋白與大豆分離蛋白沒有再拆開。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "今購百科寫每份3540毫克。好市多商品頁這次沒有重寫這個數字。",
+            "brandedIngredient": "",
+            "name": "支鏈胺基酸"
+          },
+          {
+            "amountPerServing": "待確認。成分表有列，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "研磨四季烏龍茶粉"
+          }
+        ],
+        "suggestedUsage": "搭配200-250cc冷水，攪拌均勻後即可飲用。東森頁另寫水溫建議不超過40度。"
+      },
+      "id": "jinbo-sijichun-oolong-protein",
+      "images": [
+        {
+          "caption": "好市多四季春烏龍蛋白飲商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://www.costco.com.tw/medias/sys_master/images/he5/hcd/504930896085022.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09-14",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://radar.8890.tw/p/162172",
+          "https://www.daybuy.tw/costco/269021/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30公克×30包",
+            "platform": "好市多線上",
+            "price": 959,
+            "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30克30入。今購百科2026-09-22與2026-12-15更新仍寫899元。",
+            "platform": "好市多賣場",
+            "price": 899,
+            "url": "https://www.daybuy.tw/costco/269021/"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "1盒30入。頁面標 Sold Out。",
+            "platform": "金博家官網",
+            "price": 1450,
+            "url": "https://www.jinbo-selection.com.tw/products/%E5%9B%9B%E5%AD%A3%E6%98%A5%E7%83%8F%E9%BE%8D%E8%9B%8B%E7%99%BD"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30公克×30包。搜尋摘要價格。",
+            "platform": "PChome 24h",
+            "price": 1359,
+            "url": "https://24h.pchome.com.tw/prod/DBAH65-A900KJUXF"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "好市價雷達寫2026年9月14日起線上959元沒有變過，今購百科9月22日寫賣場899元，沒有跨月。線上一包約31.97元，低於先前日報裡桂格純植蛋白奶全家單罐39元，也低於TAKE-FIT好市多一瓶約66.6元。差異是茶粉蛋白，不是即飲瓶，蛋白質18.4公克低於TAKE-FIT的47公克。機會是量販通路可以用茶香切開甜味乳清。風險是成分含奶精與蔗糖素，和無添加香料的說法要分開寫，而且這次沒有找到品牌自己的上市新聞稿。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "好市多商品敘述寫清爽茶香、法國進口牛乳蛋白、即開即沖。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "清爽茶香搭配濃醇蛋白，每份18.4公克蛋白質。",
+        "promotions": [
+          "好市多線上959元，雷達寫近期沒有會員護照折扣。",
+          "官網1450元，頁面標售完。"
+        ]
+      },
+      "names": {
+        "brand": "金博家",
+        "formFactor": "powder",
+        "productEn": "Taiwan SiJiChun Oolong Protein Drink",
+        "productZh": "四季春烏龍蛋白飲",
+        "variant": "30公克×30包"
+      },
+      "packaging": {
+        "flavours": [
+          "四季春烏龍"
+        ],
+        "formFactor": "粉狀",
+        "packSize": "30公克×30包",
+        "packagingNotes": "好市多寫隨身攜帶、即開即沖。單包材質這次沒有寫明。",
+        "servings": "30份，一包一份",
+        "userExperience": "好市多有人寫好喝營養。完整口感描述這次沒有逐則讀完。沖泡是冷水，不是熱飲。",
+        "variants": [
+          "30包盒裝"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+          "summary": "好市多8則評價。其他平台討論量待確認。"
+        },
+        "observedDate": "2026-12-21",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好市多",
+          "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每份18.4公克蛋白質，牛乳蛋白加大大豆分離蛋白",
+          "添加台灣研磨四季春烏龍茶粉",
+          "無添加香料、防腐劑，冷水可沖"
+        ],
+        "marketingAngle": "把四季春烏龍茶香做進一包蛋白粉。",
+        "targetAudience": "想用茶飲方式補充蛋白質的人。好市多把商品放在運動營養分類。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30公克×30包",
+        "price": 959,
+        "priceNote": "代表價用好市多線上959元。一包一份，959/30=31.966，記入31.97。賣場價今購百科寫899元，899/30=29.966，不改代表價。官網1450元且標售完。每日建議包數好市多頁沒有寫，所以一份就是一包。",
+        "pricePerServing": 31.97,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "好市多有1則1星。該則正文這次沒有讀到。"
+        ],
+        "commonPraise": [
+          "好市多評論區有人寫好喝營養，並給5星。留言沒有逐則抄完。"
+        ],
+        "observedDate": "2026-12-21",
+        "platforms": [
+          {
+            "platform": "好市多",
+            "rating": 4.5,
+            "ratingCount": 8,
+            "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "ecommerce",
+          "publisher": "好市價雷達",
+          "title": "好市價雷達 金博家四季春烏龍蛋白飲",
+          "url": "https://radar.8890.tw/p/162172",
+          "whatItContributes": "線上959元，2026-09-14起價格未變。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "ecommerce",
+          "publisher": "今購百科",
+          "title": "今購百科 金博家四季春烏龍蛋白飲",
+          "url": "https://www.daybuy.tw/costco/269021/",
+          "whatItContributes": "2026-09-22賣場價899元、蛋白質18.4克、支鏈胺基酸3540毫克。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "ecommerce",
+          "publisher": "台灣好市多",
+          "title": "好市多商品頁",
+          "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172",
+          "whatItContributes": "完整成分、959元、4.5分8則、負責廠商金博概念。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "brand_site",
+          "publisher": "金博家",
+          "title": "金博家官網四季春烏龍蛋白",
+          "url": "https://www.jinbo-selection.com.tw/products/%E5%9B%9B%E5%AD%A3%E6%98%A5%E7%83%8F%E9%BE%8D%E8%9B%8B%E7%99%BD",
+          "whatItContributes": "英文品名、1450元、售完、無添加砂糖。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-21",
+            "platform": "other",
+            "signal": "好市價雷達寫商品162172線上959元，2026/9/14起價格一直沒變過。",
+            "url": "https://radar.8890.tw/p/162172"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "other",
+            "signal": "今購百科2026-09-22寫好市多賣場價899元，30克30入，每份蛋白質18.4克、支鏈胺基酸3540毫克。",
+            "url": "https://www.daybuy.tw/costco/269021/"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "other",
+            "signal": "好市多線上頁959元，4.5分、8則評價。頁面寫每份18.4公克蛋白質。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Jinbo-Taiwan-Sijichun-Oolong-Protein-Drink-30-g-X-30-Pack/p/162172"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "momo",
+            "signal": "momo商品頁15783274寫促銷價1359元、限時折後價1259元、市售價1999元。",
+            "url": "https://www.momoshop.com.tw/product/15783274"
+          }
+        ],
+        "whyTrending": "2026年9月金博家四季春烏龍蛋白飲出現在台灣好市多，線上959元、30包，12月好市多頁仍有4.5分、8則評價。"
+      },
+      "vendor": {
+        "brandOwner": "金博家。好市多品牌欄寫 Jinbo 金博家。",
+        "manufacturer": "未知個別工廠名。好市多製造／進口商欄寫金博概念股份有限公司，地址台北市中山區民生東路二段163號10樓。這是負責廠商，不是另列的代工廠。",
+        "taiwanImporterOrDistributor": "金博概念股份有限公司。好市多頁寫製造／進口商名稱，電話0800-278708，食品業者登錄字號 A-153767559-00000-5。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "高纖高蛋白是品名，菊苣纖維公克沒有寫，不要自行補每日纖維數字。蛋白質8.5克以好市多商品敘述為準。",
         "claimedBenefits": [
           "好市多商品敘述：每份提供8.5克蛋白質，100%純漿還原豆漿，無額外添加糖。",
@@ -27429,6 +29109,283 @@ window.PRODUCT_CATALOG = {
     },
     {
       "claims": {
+        "certifications": [
+          "官網寫美國國家級NSF認證。",
+          "NSF膳食補充品清單列有 Grace Age Plus (Taiwan)，每日2錠。"
+        ],
+        "claimRiskNote": "調節生理機能、幫助舒適入睡、燥熱時刻從容面對，若產品不是查驗登記的健康食品，這些句子有被看成療效或健康食品宣稱的風險。",
+        "claimedBenefits": [
+          "官網寫邁向熟齡轉換期必備，科研支持3大植萃成分，調節生理機能。",
+          "官網寫每天2錠，幫助調節生理機能，燥熱時刻也能從容面對。",
+          "適用對象寫幫助舒適入睡、維持活力充沛。這是品牌頁句子，不是這次看到的試驗結果。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "紐崔萊 Nutrilite",
+            "formFactor": "tablet",
+            "isThisProduct": true,
+            "keyIngredients": "每2錠鼠尾草萃取菁華300毫克、大豆異黃酮25.6毫克、番紅花萃取菁華6毫克。",
+            "name": "悅齡錠",
+            "price": "TWD 1650／60粒",
+            "pricePerServing": "TWD 55（每日2錠）",
+            "url": "https://shop.amway.com.tw/products/2255"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "capsule",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫每日50毫克大豆異黃酮，並添加聖潔莓與月見草油。聖潔莓與月見草的毫克這次頁面沒有寫。",
+            "name": "頂級大豆異黃酮軟膠囊",
+            "price": "官網建議售價 TWD 1125，優惠價 TWD 750／30粒",
+            "pricePerServing": "以優惠價750元、每日1粒計 TWD 25",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451200"
+          },
+          {
+            "brand": "克寧 KLIM",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "全聯頁寫每份芝麻素13.6毫克、色胺酸350毫克，並寫含鎂、高鈣與維生素E。",
+            "name": "克寧晚安芝麻素EX精萃配方",
+            "price": "全聯全電商 TWD 458／15包",
+            "pricePerServing": "458/15，約 TWD 30.53",
+            "url": "https://pxbox.es.pxmart.com.tw/product/661535"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "悅齡錠每2錠大豆異黃酮25.6毫克，大研官網寫每日50毫克。若做熟齡女性錠，應把異黃酮毫克印出來，並說明是否為去醣基型態。",
+          "一天55元高於大研優惠價一天25元。要用鼠尾草300毫克和番紅花6毫克做出差異，含量已經寫在商品頁，文案不要只寫三大植萃。",
+          "調節生理機能、幫助入睡不適合當一般食品主標。可以改成每日2錠、三個含量與不建議族群。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從安麗最新消息的11月26日上市公告，追到 iShare 11月24日寫的12月3日，再讀電商成分與1650元。12月19日日報曾因公開頁沒有完整成分而不收，這次電商頁已列出成分與每2錠毫克。日本安麗頁寫的原料產地沒有抄進台灣標示。這次沒有找到直銷以外的通路價。",
+        "scoutDate": "2026-12-21"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "本產品含有大豆或其製品。頁面寫不含化學色素、人工香料及防腐劑。懷孕、哺乳，以及子宮、卵巢或乳房有異物者不建議補充。40歲以上可開始使用，有醫療需求先問專業人員。",
+        "fullIngredientList": "安麗電商成分：鼠尾草萃取菁華、微晶纖維素、麥芽糊精、大豆萃取精華、交聯羧甲基纖維素鈉、硬脂酸、番紅花萃取菁華、二氧化矽、羥丙基甲基纖維素、甘油、棕櫚蠟。每份2錠：鼠尾草萃取菁華（取自鼠尾草葉）300毫克、大豆異黃酮（取自大豆胚芽）25.6毫克、番紅花萃取菁華（取自番紅花柱頭）6毫克。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每2錠300毫克",
+            "brandedIngredient": "",
+            "name": "鼠尾草萃取菁華"
+          },
+          {
+            "amountPerServing": "每2錠25.6毫克，取自大豆胚芽",
+            "brandedIngredient": "",
+            "name": "大豆異黃酮"
+          },
+          {
+            "amountPerServing": "每2錠6毫克，取自番紅花柱頭",
+            "brandedIngredient": "",
+            "name": "番紅花萃取菁華"
+          }
+        ],
+        "suggestedUsage": "請隨餐食用，每天2錠。"
+      },
+      "id": "nutrilite-grace-age-plus",
+      "images": [
+        {
+          "caption": "安麗電商悅齡錠商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://images.contentstack.io/v3/assets/bltf59a0f025a7625f9/blt95308be9ab6d0b6e/6afc146c92ff9c55f0f937e0/Menopause%E6%82%85%E9%BD%A1%E9%8C%A0_%E7%94%A2%E5%93%81.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-03",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.amway.com.tw/iShare/Post/Detail/42945",
+          "https://www.amway.com.tw/iShare/Monthly/Inner/42933/42938",
+          "https://www.amway.com.tw/indexnews.aspx"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "美國。NSF清單把台灣版列在美國 Ada 工廠。原料產地這次沒有在台灣頁看到，日本安麗頁寫大豆來自中國、鼠尾草來自波蘭、番紅花來自希臘，不把日本頁的產地抄成台灣標示。",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "安麗電商",
+            "price": 1650,
+            "url": "https://shop.amway.com.tw/products/2255"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "安麗 iShare 在2026年11月24日寫12月3日上市，11月26日官網再列新品上市公告，12月21日電商仍標新品上架與1650元。一天55元，高於大研頂級大豆異黃酮官網優惠價750元、30粒、一天25元，也高於大研建議售價1125元的一天37.5元。差異是紐崔萊把鼠尾草300毫克和番紅花6毫克寫進每2錠，大豆異黃酮則是25.6毫克，低於大研頁面的每日50毫克。機會是直銷通路可以講清楚三個含量，讓熟齡女性拿來和大研的50毫克異黃酮比。風險是頁面寫調節生理機能、幫助舒適入睡，一般食品不能把這些句子當成功效廣告。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "安麗電商主視覺寫邁向熟齡轉換期必備，科研支持3大成分。",
+            "url": "https://shop.amway.com.tw/products/2255"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "邁向熟齡轉換期必備，科研支持3大成分，愉悅安心。",
+        "promotions": [
+          "待確認。商品頁這次沒有讀到上市折扣。"
+        ]
+      },
+      "names": {
+        "brand": "紐崔萊 Nutrilite",
+        "formFactor": "tablet",
+        "productEn": "Grace Age Plus",
+        "productZh": "悅齡錠",
+        "variant": "60粒，每日2錠為30天份"
+      },
+      "packaging": {
+        "flavours": [
+          "頁面沒有寫口味"
+        ],
+        "formFactor": "錠劑",
+        "packSize": "60粒",
+        "packagingNotes": "官網寫請旋緊瓶蓋，置於25°C以下陰涼乾燥處。瓶身材質這次沒有寫明。",
+        "servings": "30份，每日2錠",
+        "userExperience": "待確認。沒有讀到買家描述。食用方式是隨餐吞服。",
+        "variants": [
+          "60粒單瓶"
+        ]
+      },
+      "patent": {
+        "note": "這次沒有查專利。",
+        "refs": [],
+        "status": "unknown"
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.amway.com.tw/iShare/Post/Detail/42945",
+          "summary": "待確認。11月24日與11月26日有安麗自己的上市訊息，沒有貼文則數。"
+        },
+        "observedDate": "2026-12-21",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "安麗電商",
+          "url": "https://shop.amway.com.tw/products/2255"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每日2錠，鼠尾草300毫克、大豆異黃酮25.6毫克、番紅花6毫克",
+          "美國 NSF 清單列有 Grace Age Plus (Taiwan)",
+          "60粒，官網1650元"
+        ],
+        "marketingAngle": "用三種植萃，對準40歲後的熟齡轉換期。",
+        "targetAudience": "邁向熟齡轉換期的女性。常見問題寫建議40歲以上女性可開始使用。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒",
+        "price": 1650,
+        "priceNote": "2026-12-21安麗電商售價1650元。頁面寫每天2錠、60粒，所以是30份，1650/30=55。這次沒有看到直銷商折扣後的成交價。",
+        "pricePerServing": 55,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-21",
+        "platforms": [
+          {
+            "platform": "安麗電商",
+            "rating": "待確認",
+            "ratingCount": "待確認。商品頁沒有讀到星等或則數。",
+            "url": "https://shop.amway.com.tw/products/2255"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "brand_pr",
+          "publisher": "安麗台灣 iShare",
+          "title": "紐崔萊悅齡錠 12/3上市",
+          "url": "https://www.amway.com.tw/iShare/Post/Detail/42945",
+          "whatItContributes": "發文日期2026-11-24，標題寫12/3上市。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "brand_pr",
+          "publisher": "安麗台灣 iShare",
+          "title": "紐崔萊悅齡錠12/3上市 新品亮點一次看",
+          "url": "https://www.amway.com.tw/iShare/Monthly/Inner/42933/42938",
+          "whatItContributes": "另一篇 iShare 標題同樣寫悅齡錠12/3上市。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "brand_pr",
+          "publisher": "安麗日用品股份有限公司",
+          "title": "安麗台灣最新消息",
+          "url": "https://www.amway.com.tw/indexnews.aspx",
+          "whatItContributes": "列出紐崔萊【悅齡錠】新品上市公告(11/26)。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "brand_site",
+          "publisher": "安麗電商",
+          "title": "悅齡錠商品頁",
+          "url": "https://shop.amway.com.tw/products/2255",
+          "whatItContributes": "新品上架、1650元、完整成分、每2錠含量、食用方式與警語。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "industry_report",
+          "publisher": "NSF International",
+          "title": "NSF dietary supplement listing",
+          "url": "https://info.nsf.org/Certified/Dietary/Listings.asp?Company=C0066253&Standard=173",
+          "whatItContributes": "Grace Age Plus (Taiwan) 列在 Access Business Group Facility #4 USA，每日2錠。清單寫目前資料到2026-12-20。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-21",
+            "platform": "google",
+            "signal": "安麗 iShare 發文日期2026-11-24，標題寫悅齡錠12/3上市。同月另有一篇標題寫悅齡錠12/3上市新品亮點一次看。",
+            "url": "https://www.amway.com.tw/iShare/Post/Detail/42945"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "google",
+            "signal": "安麗台灣最新消息列出紐崔萊【悅齡錠】新品上市公告(11/26)。",
+            "url": "https://www.amway.com.tw/indexnews.aspx"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "other",
+            "signal": "安麗電商標新品上架，訂貨代碼2255，售價1650元，60粒，每日2錠。",
+            "url": "https://shop.amway.com.tw/products/2255"
+          }
+        ],
+        "whyTrending": "2026年12月3日紐崔萊在台灣推出悅齡錠，把大豆胚芽異黃酮、鼠尾草與番紅花做成每日2錠，官網標新品上架、1650元。"
+      },
+      "vendor": {
+        "brandOwner": "紐崔萊 Nutrilite，台灣由安麗日用品股份有限公司銷售。",
+        "manufacturer": "NSF產品清單把 Grace Age Plus (Taiwan) 列在 Access Business Group, LLC 的 Facility #4 USA，地址寫美國密西根州 Ada。清單寫目前資料到2026-12-20。台灣商品頁沒有另寫工廠名。",
+        "taiwanImporterOrDistributor": "安麗日用品股份有限公司。官網寫本食品僅由安麗直銷商銷售。客服 (02)2175-5166。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [],
         "claimRiskNote": "屈臣氏頁索引在成分段附近出現「吃的瘦瘦針」「吃的瘦瘦筆」。這次沒有重新打開頁面核對是不是正文。若商品頁用這些字，會把食品說成藥。鉻的句子應停在維持醣類正常代謝，不能寫成降血糖或減重藥。",
         "claimedBenefits": [
@@ -27697,6 +29654,531 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "台灣屈臣氏個人用品商店股份有限公司（屈臣氏頁的藥商欄。活沛多是其獨家保健品牌）",
         "manufacturer": "大江生醫股份有限公司（屈臣氏商品頁製造商名稱。這次重新抓頁逾時，名稱來自該頁索引）",
         "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司。製造在台灣，不是進口成品。食品業者登錄字號 T-112292039-00002-7 出現在同一則商品頁索引。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "12月新聞寫日本專利水溶性膳食纖維通過FODMAP Friendly國際認證。這次沒有另開認證機構頁核對。"
+        ],
+        "claimRiskNote": "幫助維持消化道機能、促進腸道蠕動若寫成改善便秘，一般飲料有宣稱風險。新聞已把膳食纖維寫成日常補充，不能寫成治療。",
+        "claimedBenefits": [
+          "ETtoday寫每瓶200毫升含10公克膳食纖維，使用日本專利水溶性膳食纖維。",
+          "ETtoday寫使用全寡糖、不另外添加砂糖及果糖。",
+          "12月新聞寫雙益生元配方，並寫能幫助維持消化道機能與促進腸道蠕動。這是新聞轉述的品牌說法。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "奧雷特",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "每瓶水溶性膳食纖維10公克。寡糖毫克待確認。",
+            "name": "奧雷特順暢氣泡飲",
+            "price": "原價 TWD 45／200毫升，12月嚐鮮價 TWD 40",
+            "pricePerServing": "TWD 45（原價）",
+            "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：每瓶Fibersol-2 5400毫克。450毫升。",
+            "name": "油切百香檸檬飲",
+            "price": "先前日報上市稿單入建議售價 TWD 39。這次沒有重載。",
+            "pricePerServing": "TWD 39",
+            "url": "https://www.ettoday.net/news/20260625/3180261.htm"
+          },
+          {
+            "brand": "KIRIN 麒麟",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：每瓶1000億個LC-Plasma。500毫升。",
+            "name": "iMUSE乳酸菌檸檬水",
+            "price": "先前日報建議售價 TWD 45。這次沒有重載。",
+            "pricePerServing": "TWD 45",
+            "url": "https://www.kirinholdings.com/en/newsroom/release/2026/0624_02.html"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "新聞沒有完整成分表。自己的纖維氣泡飲應把膳食纖維、寡糖與熱量印在瓶身與商品頁。",
+          "原價45元、每瓶10公克纖維，高於桂格油切飲上市稿的5400毫克與39元。若主打高纖，應同時寫出每100毫升含量，避免只比單瓶。",
+          "幫助維持消化道機能不要寫成改善便秘。無添加砂糖及果糖也要把實際糖含量寫出來。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從12月奧雷特全系列稿回追到9月3日順暢氣泡飲上市。ETtoday寫統一提供，壹蘋同日交叉。完整成分表沒有讀到，配方欄寫待確認。同系列強勁氣泡飲另立一筆，因為配方是牛磺酸不是膳食纖維。康寶美味高蛋白粉因全聯11月20日起已有超級品牌月特價、與雷不雷寫的12月3日首次出現互相矛盾，這次不收。",
+        "scoutDate": "2026-12-21"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "待確認。完整成分表沒有讀到，過敏原不能從新聞稿補完。",
+        "fullIngredientList": "待確認。這次新聞只寫每瓶10公克水溶性膳食纖維、日本專利水溶性膳食纖維、全寡糖、不另外添加砂糖及果糖，沒有完整原料順序。沒有打開瓶身背面，不補寫其他成分。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每瓶10公克",
+            "brandedIngredient": "新聞寫日本專利水溶性膳食纖維，12月稿另寫通過FODMAP Friendly國際認證。專利原料商品名這次沒有寫出。",
+            "name": "水溶性膳食纖維"
+          },
+          {
+            "amountPerServing": "待確認。新聞只寫全寡糖與雙益生元，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "寡糖"
+          }
+        ],
+        "suggestedUsage": "新聞沒有寫每日上限。12月稿寫可直接打開瓶蓋飲用。"
+      },
+      "id": "olatte-smooth-sparkling",
+      "images": [
+        {
+          "caption": "風傳媒2026-09-04上市稿附圖，奧雷特順暢氣泡飲畫面。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://images.storm.mg/cloud/f4ff14e1337f4c0d9a9ef93a9639f838df3e3550.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2209959%2FwQJ9Zz1Ye7JkZd2LK8czqQLnVQ0TUbZB1HNQu7cD.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09-03",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ettoday.net/news/20260903/3231159.htm",
+          "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "200毫升玻璃瓶。40元是2026年12月全系列嚐鮮價，原價45元。",
+            "platform": "7-ELEVEN",
+            "price": 40,
+            "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "ETtoday與壹蘋都在2026年9月3日寫順暢氣泡飲即日起於7-ELEVEN搶先開賣，風傳媒隔日仍寫同一波，沒有跨月。原價一瓶45元，高於先前日報桂格油切百香檸檬飲上市稿的單入39元，並與麒麟iMUSE乳酸菌檸檬水建議售價45元相同。差異是200毫升玻璃瓶、每瓶10公克膳食纖維，而且新聞寫不另外添加砂糖及果糖。機會是超商機能飲可以用纖維公克數對照表，讓消費者看見一瓶補多少。風險是完整成分與熱量還沒公開在這次讀到的新聞裡，幫助維持消化道機能的句子也要避免寫成療效。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "上市稿用品牌回歸、10公克膳食纖維與暢快啟動一瓶ALL RIGHT。",
+            "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "每瓶10公克膳食纖維，全寡糖、無添加砂糖及果糖，暢快啟動。",
+        "promotions": [
+          "9月上市嚐鮮價38元，原價45元。",
+          "12月全系列嚐鮮價40元，新聞寫到2027-01-05。",
+          "7-ELEVEN獨家。"
+        ]
+      },
+      "names": {
+        "brand": "奧雷特",
+        "formFactor": "drink",
+        "productEn": "無英文品名。這次新聞稿只用中文品名。",
+        "productZh": "奧雷特順暢氣泡飲",
+        "variant": "200毫升玻璃瓶"
+      },
+      "packaging": {
+        "flavours": [
+          "新聞沒有另寫口味名，只稱順暢氣泡飲"
+        ],
+        "formFactor": "飲品",
+        "packSize": "200毫升",
+        "packagingNotes": "壹蘋寫200毫升玻璃瓶裝，7-ELEVEN搶先上市。",
+        "servings": "1瓶1份",
+        "userExperience": "待確認。沒有讀到買家口味描述。新聞只寫清爽微氣泡口感。",
+        "variants": [
+          "200毫升玻璃瓶"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.ettoday.net/news/20260903/3231159.htm",
+          "summary": "待確認。9月與12月有多則上市稿，沒有貼文則數。"
+        },
+        "observedDate": "2026-12-21",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "7-ELEVEN",
+          "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每瓶10公克水溶性膳食纖維",
+          "全寡糖，不另外添加砂糖及果糖",
+          "7-ELEVEN玻璃瓶，原價45元"
+        ],
+        "marketingAngle": "把膳食纖維做成超商就能買的微氣泡飲。",
+        "targetAudience": "外食、行程滿檔、想用氣泡飲補膳食纖維的上班族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "200毫升",
+        "price": 45,
+        "priceNote": "9月上市稿寫原價45元、嚐鮮價38元。12月15日壹蘋寫全系列原價45元、嚐鮮價40元。代表價用原價45元，一瓶一份，45/1=45。",
+        "pricePerServing": 45,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-21",
+        "platforms": [
+          {
+            "platform": "新聞與通路文",
+            "rating": "待確認",
+            "ratingCount": "待確認。這次沒有讀到買家評分。",
+            "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "launch_news",
+          "publisher": "ETtoday新聞雲",
+          "title": "奧雷特品牌回歸 推出無添加糖膳食纖維氣泡飲",
+          "url": "https://www.ettoday.net/news/20260903/3231159.htm",
+          "whatItContributes": "2026-09-03寫統一提供，即日起7-ELEVEN搶先購買，10公克膳食纖維、原價45元、嚐鮮價38元。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "launch_news",
+          "publisher": "壹蘋新聞網",
+          "title": "奧雷特順暢氣泡飲超商38元開喝",
+          "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692",
+          "whatItContributes": "2026-09-03交叉同一天上市、200毫升玻璃瓶、全寡糖與無添加砂糖及果糖。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "launch_news",
+          "publisher": "風傳媒",
+          "title": "奧雷特推出無添加糖膳食纖維氣泡飲",
+          "url": "https://www.storm.mg/article/11161828",
+          "whatItContributes": "2026-09-04仍寫即日起上市與同一組價格、含量。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "launch_news",
+          "publisher": "壹蘋新聞網",
+          "title": "奧雷特3款氣泡飲7-ELEVEN獨賣",
+          "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+          "whatItContributes": "2026-12-15寫順暢是今年9月率先登場，全系列原價45元、嚐鮮價40元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-21",
+            "platform": "google",
+            "signal": "ETtoday 2026-09-03廣編寫統一提供，順暢氣泡飲即日起在7-ELEVEN搶先購買，原價45元、嚐鮮價38元，每瓶10公克膳食纖維。",
+            "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "google",
+            "signal": "壹蘋2026-09-03寫即日起7-ELEVEN搶先開賣，200毫升、原價45元、嚐鮮價38元，並寫全寡糖、無添加砂糖及果糖。",
+            "url": "https://news.nextapple.com/press/20260903/8FD0C3702818D60898A082EC6173F692"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "google",
+            "signal": "壹蘋2026-12-15仍寫順暢氣泡飲是今年9月率先登場，全系列原價45元、嚐鮮價40元。",
+            "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+          }
+        ],
+        "whyTrending": "2026年9月3日奧雷特在7-ELEVEN搶先推出順暢氣泡飲，每瓶寫10公克膳食纖維，上市嚐鮮價38元。12月全系列仍在超商，嚐鮮價改寫40元。"
+      },
+      "vendor": {
+        "brandOwner": "統一企業股份有限公司。ETtoday 2026-09-03廣編寫圖文由統一提供。經濟部智慧財產局商標資料寫奧雷特商標權人為統一企業。",
+        "manufacturer": "未知個別工廠名。這次新聞與通路文沒有寫製造廠。",
+        "taiwanImporterOrDistributor": "統一企業股份有限公司。商標權人與2026-09-03 ETtoday廣編都寫統一提供。國產飲料，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "補充活力、找回能量若寫成提神或消除疲勞，一般飲料有宣稱風險。新聞已提醒含咖啡因，不能取代睡眠。",
+        "claimedBenefits": [
+          "風傳媒寫添加2800毫克牛磺酸，並搭配咖啡因及維生素B群，補充日常所需營養。",
+          "風傳媒寫配方另添加葡萄糖，提供身體利用的能量來源。",
+          "壹蘋寫品牌資料稱這是統一超商市售飲品中牛磺酸含量最高的產品。這是品牌提供的比較，不是這次自行盤點全店商品。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "奧雷特",
+            "formFactor": "drink",
+            "isThisProduct": true,
+            "keyIngredients": "每瓶牛磺酸2800毫克、咖啡因60毫克。B群與葡萄糖毫克待確認。",
+            "name": "奧雷特強勁氣泡飲",
+            "price": "原價 TWD 45／200毫升，嚐鮮價 TWD 40",
+            "pricePerServing": "TWD 45（原價）",
+            "url": "https://www.storm.mg/article/11190748"
+          },
+          {
+            "brand": "舒跑",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "這次沒有重讀舒跑590毫升的完整成分。PChome隨行取頁只寫補充能量。",
+            "name": "舒跑運動飲料",
+            "price": "PChome 7-ELEVEN隨行取 TWD 29／590毫升",
+            "pricePerServing": "TWD 29",
+            "url": "https://24h.pchome.com.tw/prod/DBCRQ4-A900JUXYM"
+          },
+          {
+            "brand": "舒跑",
+            "formFactor": "drink",
+            "isThisProduct": false,
+            "keyIngredients": "ETtoday 2023-04-13廣編寫電解質加牛磺酸2500毫克。這是2023年上市稿，不是這次重讀的現行標示。",
+            "name": "舒跑Energy能量飲",
+            "price": "2023年上市稿寫嚐鮮價一罐 TWD 29。現行價這次沒有重查。",
+            "pricePerServing": "2023年嚐鮮價 TWD 29",
+            "url": "https://www.ettoday.net/news/20230413/2478601.htm"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "新聞沒有完整成分表。自己的機能氣泡飲應把牛磺酸、咖啡因與各項B群毫克印在瓶身與商品頁。",
+          "原價45元高於舒跑隨行取29元。若主打2800毫克牛磺酸，應同時寫出咖啡因60毫克，避免只比含量。",
+          "補充活力不要寫成提神或消除疲勞。含咖啡因的產品要把注意族群寫在正面。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從12月中的超商新品稿看到強勁氣泡飲，再用窩客島12月13日的嚐鮮價期間對到12月9日，風傳媒12月14日交叉含量與價格。完整成分表沒有讀到，配方欄寫待確認。1990年代的舊奧雷特不是這次的上市日。同系列順暢氣泡飲是2026年9月3日先上市，這次只收強勁款。",
+        "scoutDate": "2026-12-21"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含咖啡因。其他過敏原待確認，因為完整成分表沒有讀到。",
+        "fullIngredientList": "待確認。這次新聞只寫每瓶牛磺酸2800毫克、咖啡因60毫克、維生素B群與葡萄糖，沒有完整原料順序。沒有打開瓶身背面，不補寫其他成分。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每瓶2800毫克",
+            "brandedIngredient": "",
+            "name": "牛磺酸"
+          },
+          {
+            "amountPerServing": "每瓶60毫克",
+            "brandedIngredient": "",
+            "name": "咖啡因"
+          },
+          {
+            "amountPerServing": "待確認。新聞只寫有搭配，沒有各項毫克。",
+            "brandedIngredient": "",
+            "name": "維生素B群"
+          },
+          {
+            "amountPerServing": "待確認。新聞只寫有添加。",
+            "brandedIngredient": "",
+            "name": "葡萄糖"
+          }
+        ],
+        "suggestedUsage": "新聞沒有寫每日上限。含咖啡因，孩童、孕婦及對咖啡因敏感者應留意。"
+      },
+      "id": "olatte-strong-sparkling",
+      "images": [
+        {
+          "caption": "風傳媒上市稿附圖，品牌提供的奧雷特氣泡飲畫面。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://images.storm.mg/cloud/5900783a97efa928dbda4d46416f36f17665f48f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272451%2F5M24fn9yHsofYlqG1h2iRa1lwN5nuWeWCYRPyn6J.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-09",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.walkerland.com.tw/subject/view/425978",
+          "https://www.storm.mg/article/11190748"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "200毫升玻璃瓶。40元是嚐鮮價，原價45元。",
+            "platform": "7-ELEVEN",
+            "price": 40,
+            "url": "https://www.walkerland.com.tw/subject/view/425978"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "窩客島2026年12月13日已寫嚐鮮價從12月9日開始，風傳媒12月14日與壹蘋12月15日仍寫同一波上市，沒有跨月。原價一瓶45元，高於PChome隨行取舒跑590毫升29元，也高於2023年舒跑Energy上市時寫的牛磺酸2500毫克。差異是200毫升玻璃瓶、2800毫克牛磺酸，而且只在7-ELEVEN賣。機會是超商機能飲可以用含量對照表，讓消費者看見牛磺酸與咖啡因。風險是完整成分與B群毫克還沒公開在這次讀到的新聞裡，提神或補充活力的句子也要避免寫成療效。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "上市稿用經典品牌回歸，強勁款主打2800毫克牛磺酸。",
+            "url": "https://www.storm.mg/article/11190748"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "2800毫克牛磺酸搭配咖啡因與B群，隨時補充活力。",
+        "promotions": [
+          "原價45元，嚐鮮價40元，期間寫到2027-01-05。",
+          "7-ELEVEN獨家。"
+        ]
+      },
+      "names": {
+        "brand": "奧雷特",
+        "formFactor": "drink",
+        "productEn": "無英文品名。這次新聞稿只用中文品名。",
+        "productZh": "奧雷特強勁氣泡飲",
+        "variant": "200毫升玻璃瓶"
+      },
+      "packaging": {
+        "flavours": [
+          "新聞沒有另寫口味名，只稱強勁氣泡飲"
+        ],
+        "formFactor": "飲品",
+        "packSize": "200毫升",
+        "packagingNotes": "窩客島寫玻璃瓶裝，7-ELEVEN獨家。",
+        "servings": "1瓶1份",
+        "userExperience": "待確認。沒有讀到買家口味描述。窩客島只寫微氣泡結合果蔬汁香氣。",
+        "variants": [
+          "200毫升玻璃瓶"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.storm.mg/article/11190748",
+          "summary": "待確認。12月13日至15日有多則上市稿，沒有貼文則數。"
+        },
+        "observedDate": "2026-12-21",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "7-ELEVEN",
+          "url": "https://www.walkerland.com.tw/subject/view/425978"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每瓶2800毫克牛磺酸",
+          "搭配60毫克咖啡因與維生素B群",
+          "7-ELEVEN獨家玻璃瓶，原價45元"
+        ],
+        "marketingAngle": "用經典品牌名，把高量牛磺酸做成超商氣泡飲。",
+        "targetAudience": "工作忙碌、行程滿檔的成年消費者。新聞把孩童、孕婦列為咖啡因注意族群。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "200毫升",
+        "price": 45,
+        "priceNote": "風傳媒與壹蘋寫原價45元、上市嚐鮮價40元。代表價用原價45元，一瓶一份，45/1=45。嚐鮮價到2027-01-05。",
+        "pricePerServing": 45,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家原文。"
+        ],
+        "observedDate": "2026-12-21",
+        "platforms": [
+          {
+            "platform": "新聞與通路文",
+            "rating": "待確認",
+            "ratingCount": "待確認。這次沒有讀到買家評分。",
+            "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "launch_news",
+          "publisher": "窩客島 WalkerLand",
+          "title": "7-11冬季新品與奧雷特嚐鮮價",
+          "url": "https://www.walkerland.com.tw/subject/view/425978",
+          "whatItContributes": "2026-12-13寫強勁氣泡飲已在7-ELEVEN，嚐鮮價12月9日至2027年1月5日、單件40元。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "launch_news",
+          "publisher": "風傳媒",
+          "title": "奧雷特氣泡飲重磅回歸",
+          "url": "https://www.storm.mg/article/11190748",
+          "whatItContributes": "2026-12-14寫2800毫克牛磺酸、60毫克咖啡因、原價45元與嚐鮮價40元。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "launch_news",
+          "publisher": "壹蘋新聞網",
+          "title": "奧雷特3款氣泡飲7-ELEVEN獨賣",
+          "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+          "whatItContributes": "2026-12-15交叉同一波上市、價格與咖啡因提醒。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "industry_report",
+          "publisher": "FindCompany，資料來源經濟部智慧財產局",
+          "title": "奧雷特商標資料",
+          "url": "https://www.findcompany.com.tw/trademark/02344547_112033584",
+          "whatItContributes": "商標權人統一企業股份有限公司，註冊日期2023-12-16。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-21",
+            "platform": "google",
+            "signal": "窩客島2026-12-13寫7-ELEVEN獨家玻璃瓶奧雷特煥晶與強勁氣泡飲，嚐鮮價期間是12月9日至2027年1月5日，單件40元。",
+            "url": "https://www.walkerland.com.tw/subject/view/425978"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "google",
+            "signal": "風傳媒2026-12-14寫強勁氣泡飲2800毫克牛磺酸、60毫克咖啡因與維生素B群，7-ELEVEN原價45元、嚐鮮價40元。",
+            "url": "https://www.storm.mg/article/11190748"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "google",
+            "signal": "壹蘋2026-12-15仍寫全系列7-ELEVEN獨賣，原價45元、嚐鮮價40元，並寫品牌資料稱牛磺酸為統一超商市售飲品中最高。",
+            "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+          }
+        ],
+        "whyTrending": "2026年12月奧雷特在7-ELEVEN推出強勁氣泡飲，每瓶寫2800毫克牛磺酸，嚐鮮價40元。"
+      },
+      "vendor": {
+        "brandOwner": "統一企業股份有限公司。經濟部智慧財產局商標資料寫奧雷特商標權人為統一企業，註冊日期2023-12-16。",
+        "manufacturer": "未知個別工廠名。這次新聞與通路文沒有寫製造廠。",
+        "taiwanImporterOrDistributor": "統一企業股份有限公司。商標權人與2026年9月順暢氣泡飲的ETtoday廣編都寫統一提供。國產飲料，沒有另寫進口商。"
       }
     },
     {
@@ -29436,6 +31918,294 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "佳格食品股份有限公司",
         "manufacturer": "未知。2026-04-15產品稿沒有寫這款的工廠。",
         "taiwanImporterOrDistributor": "佳格食品股份有限公司。國產。新聞寫全聯、超市、量販與全家。客服0800-006-600。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "美妍、透亮若寫成改變膚質，一般食品有宣稱風險。神腦文案的玫瑰果與通路成分表不一致，不能把文案成分當成標示。",
+        "claimedBenefits": [
+          "神腦寫每日膠原蛋白5000毫克，作為日常美妍補給基礎。",
+          "神腦寫維生素C有助於膠原蛋白形成。",
+          "通路寫清新檸檬風味，清爽順口無腥味。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "sakuyo",
+            "formFactor": "powder",
+            "isThisProduct": true,
+            "keyIngredients": "每包膠原蛋白5000毫克、維生素C 100毫克。透明質酸鈉毫克待確認。",
+            "name": "膠原蛋白胜肽升級版",
+            "price": "市售價 TWD 1790／30包",
+            "pricePerServing": "TWD 59.67",
+            "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559"
+          },
+          {
+            "brand": "sakuyo",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫6000毫克小分子膠原蛋白胜肽，並含維生素C。這是原版，不是升級版。",
+            "name": "膠原蛋白胜肽原版",
+            "price": "官網建議售價 TWD 1300／30包，會員價 TWD 1170。頁面標售完。",
+            "pricePerServing": "1300/30，約 TWD 43.33",
+            "url": "https://www.sakuyo.com.tw/products/%E8%86%A0%E5%8E%9F%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD30%E5%85%A5%E7%9B%92-1-1-2"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "powder",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：4公克×30包。這次沒有重讀每包膠原毫克。",
+            "name": "每日煥采C膠原粉",
+            "price": "先前日報官網 TWD 1380／30包。這次沒有重載。",
+            "pricePerServing": "1380/30= TWD 46",
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "升級版膠原5000毫克，低於舊款頁面的6000毫克。若做升級，應把減量原因與新增成分毫克一起寫出來。",
+          "市售一天約60元，高於原版30包1300元的一天約43元。複方要能說明透明質酸鈉含量，否則只是比較貴的粉包。",
+          "神腦文案有玫瑰果、通路成分表沒有。自己的商品頁應以包裝成分表為準，不要讓文案多出一味。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從神腦9月30日生活誌確認升級版，再用10月19日另一篇與 Hami、東森抄成分。原品牌2019年已在台、2022年報導已列膠原蛋白，所以標改版。玫瑰果只出現在神腦文案，成分表沒有，沒有補進去。製造工廠名沒有寫。原先引用的神腦10月活動頁這次打開是404，已改用仍可讀的生活誌。",
+        "scoutDate": "2026-12-21"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "神腦生活誌寫含魚膠原、含豬來源膠原。Hami成分表這次沒有另列過敏原欄。孕婦、哺乳與長期服藥者，神腦文案建議先諮詢專業人員。",
+        "fullIngredientList": "Hami與東森成分：膠原蛋白、檸檬酸、天然香料、維生素C、流行鏈球菌發酵物(含透明質酸鈉)、葡萄籽萃取物、蔗糖素(甜味劑)、櫻花萃取物、薏苡仁萃取物。每份5.5公克，膠原蛋白5000毫克，維生素C 100毫克，蛋白質5.2公克。神腦生活誌另寫玫瑰果萃取，這兩份成分表沒有玫瑰果，所以不補進配方全文。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每包5000毫克",
+            "brandedIngredient": "CollaTri™",
+            "name": "膠原蛋白"
+          },
+          {
+            "amountPerServing": "每包100毫克",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "待確認。成分寫在流行鏈球菌發酵物中，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "透明質酸鈉"
+          }
+        ],
+        "suggestedUsage": "每日1包，可直接食用，亦可加入紅茶、水或其他飲品中攪拌均勻後食用。"
+      },
+      "id": "sakuyo-collagen-peptide-plus",
+      "images": [
+        {
+          "caption": "神腦生活誌2026-09-30文章附圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://static.senao.com.tw/Scare/media/c858f150-6d6c-4e45-8de3-2f3a2d2e5e28.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-09-30",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://online.senao.com.tw/Article/detail/3969",
+          "https://online.senao.com.tw/Article/detail/4025"
+        ],
+        "originalLaunch": "sakuyo至遲2019年已由神腦代理在台販售。工商時報2022-02-10寫神腦代理sakuyo，並列出膠原蛋白品項。原版膠原蛋白胜肽精確首賣日待確認。",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日本",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30條／盒。搜尋摘要寫原價1790元、折扣價1522元。",
+            "platform": "神腦生活",
+            "price": 1790,
+            "url": "https://online.senao.com.tw/mart/1407206"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30包／盒。商品頁促銷價。",
+            "platform": "momo",
+            "price": 1620,
+            "url": "https://www.momoshop.com.tw/product/15719679"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30包／盒。搜尋摘要價格。",
+            "platform": "PChome 24h",
+            "price": 1620,
+            "url": "https://24h.pchome.com.tw/prod/DBAX76-A900KMPW9"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "神腦生活誌2026年9月30日已寫升級版每日膠原5000毫克，10月19日另一篇仍稱全新進化，神腦商品頁到12月仍標新品上市。市售一天約59.67元，低於先前日報娘家美日膠原青春飲一天85元，也低於葡萄王每日煥采C膠原粉每日兩包一天92元，但規格與每日包數不同。差異是升級版把膠原寫成每包5000毫克，低於官網原版標的6000毫克，並加上透明質酸鈉與植萃。機會是進口粉包可以把5000毫克與100毫克維生素C寫清楚。風險是神腦文案寫玫瑰果，Hami與東森成分表沒有，兩邊不一致。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "神腦生活誌用換季美妍、CollaTri全時膠原與每日一包來寫升級版。",
+            "url": "https://online.senao.com.tw/Article/detail/3969"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "CollaTri全時膠原，每日5000毫克，搭配維生素C與植萃。",
+        "promotions": [
+          "神腦商品頁把升級版標新品上市，單盒原價1790元、折扣價1522元。",
+          "momo商品頁促銷價1620元、市售價1790元。"
+        ]
+      },
+      "names": {
+        "brand": "sakuyo",
+        "formFactor": "powder",
+        "productEn": "無英文品名。神腦與通路頁都用中文品名。",
+        "productZh": "膠原蛋白胜肽升級版",
+        "variant": "5.5公克×30包，檸檬風味"
+      },
+      "packaging": {
+        "flavours": [
+          "檸檬"
+        ],
+        "formFactor": "粉狀",
+        "packSize": "5.5公克×30包",
+        "packagingNotes": "隨身包。神腦寫不添加色素、化學香料及防腐劑。",
+        "servings": "30份，每日1包",
+        "userExperience": "待確認。沒有讀到升級版買家口味。通路文案寫清爽順口無腥味，那是品牌說法。",
+        "variants": [
+          "30包盒裝",
+          "神腦另有2入組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://online.senao.com.tw/mart/1407206",
+          "summary": "神腦商品頁摘要寫0則評論。其他平台討論量待確認。"
+        },
+        "observedDate": "2026-12-21",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15719679"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包膠原蛋白5000毫克、維生素C 100毫克",
+          "添加透明質酸鈉、葡萄籽、櫻花與薏苡仁萃取",
+          "檸檬風味，日本原裝進口"
+        ],
+        "marketingAngle": "把原版膠原粉改成含玻尿酸與植萃的升級配方。",
+        "targetAudience": "已有膠原補充習慣、想改成複方粉包的成人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "5.5公克×30包",
+        "price": 1790,
+        "priceNote": "代表價用神腦與momo的市售價1790元。每日1包，1790/30=59.666，記入59.67。神腦折扣價1522元、momo促銷價1620元是活動價，不改代表價。",
+        "pricePerServing": 59.67,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次沒有讀到升級版的買家原文。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到升級版的買家原文。"
+        ],
+        "observedDate": "2026-12-21",
+        "platforms": [
+          {
+            "platform": "神腦生活",
+            "rating": "待確認",
+            "ratingCount": "搜尋摘要寫0則評論。",
+            "url": "https://online.senao.com.tw/mart/1407206"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認。這次沒有整頁重載評價。",
+            "url": "https://www.momoshop.com.tw/product/15719679"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-21",
+          "channel": "ecommerce",
+          "publisher": "神腦生活",
+          "title": "神腦生活誌 換季美妍新提案",
+          "url": "https://online.senao.com.tw/Article/detail/3969",
+          "whatItContributes": "2026-09-30寫升級版特色與每日5000毫克。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "ecommerce",
+          "publisher": "神腦生活",
+          "title": "神腦生活誌 年末美妍續航",
+          "url": "https://online.senao.com.tw/Article/detail/4025",
+          "whatItContributes": "2026-10-19仍寫升級版全新進化與每日5000毫克。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "ecommerce",
+          "publisher": "Hami Point",
+          "title": "Hami 膠原蛋白胜肽升級版",
+          "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559",
+          "whatItContributes": "完整成分、每份5000毫克膠原與100毫克維生素C。"
+        },
+        {
+          "accessed": "2026-12-21",
+          "channel": "ecommerce",
+          "publisher": "東森購物網",
+          "title": "東森 膠原蛋白胜肽升級版",
+          "url": "https://www.etmall.com.tw/i/8025737",
+          "whatItContributes": "同一份成分表、日本原裝、負責廠商神腦國際。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-21",
+            "platform": "other",
+            "signal": "神腦生活誌2026-09-30寫升級版每日膠原蛋白5000毫克，並寫透明質酸鈉、維生素C與植萃。",
+            "url": "https://online.senao.com.tw/Article/detail/3969"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "other",
+            "signal": "神腦生活誌2026-10-19仍寫升級版全新膠原、全新進化，每日膠原蛋白5000毫克。",
+            "url": "https://online.senao.com.tw/Article/detail/4025"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "momo",
+            "signal": "momo商品頁寫促銷價1620元、市售價1790元，頁面標題帶2026年12月。",
+            "url": "https://www.momoshop.com.tw/product/15719679"
+          },
+          {
+            "observedDate": "2026-12-21",
+            "platform": "pchome",
+            "signal": "PChome搜尋摘要寫1620元，頁面日期2026-11-15。",
+            "url": "https://24h.pchome.com.tw/prod/DBAX76-A900KMPW9"
+          }
+        ],
+        "whyTrending": "2026年9月30日神腦把sakuyo膠原蛋白胜肽升級版標成新品上市，30包原價1790元，momo後來標促銷價1530元。"
+      },
+      "vendor": {
+        "brandOwner": "sakuyo。神腦國際企業股份有限公司代理。",
+        "manufacturer": "未知個別工廠名。東森與神腦頁寫日本製造原裝進口、日本品質監製生產。鮮拾舊款頁寫產地日本愛知縣，那是20包舊規格，不把愛知縣套到升級版。",
+        "taiwanImporterOrDistributor": "神腦國際企業股份有限公司。東森頁寫廠商名稱，地址新北市新店區中正路531號2樓，食品業者登錄字號 F-112228473-00000-2。"
       }
     },
     {
