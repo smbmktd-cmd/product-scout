@@ -1,0 +1,281 @@
+{
+  "id": "pmc-calcium-pancake",
+  "example": false,
+  "names": {
+    "productZh": "鳴哥機能鈣粉漿蛋餅粉",
+    "productEn": "無英文品名。女子漾、威傳媒與官網選單只用中文品名。",
+    "brand": "百醫生技",
+    "formFactor": "powder",
+    "variant": "香菜風味，47克×5包"
+  },
+  "vendor": {
+    "brandOwner": "百醫生技。威傳媒寫由營養師簡蕙琦於2022年創辦。官網頁尾地址在新北市新莊區新北大道四段187號15樓。",
+    "manufacturer": "未知個別工廠名。威傳媒寫品牌有自有製造體系，並通過ISO 22000與HACCP，沒有寫廠名。",
+    "taiwanImporterOrDistributor": "百醫生技。國產，官方商城與康是美網購有賣。客服電話頁尾為0800-060-777。"
+  },
+  "launch": {
+    "launchDate": "2026-10-15",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.winnews.com.tw/283119/",
+      "https://www.twdreamlife.com/pmc/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月15日的發表會把鈣鎂粉漿和莎莎的香蕉鬆餅放進同一則新聞，康是美已能查到47克乘5包。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "https://www.winnews.com.tw/283119/",
+        "signal": "威傳媒2026-10-16寫前一日發表會，莎莎做膠原香蕉鬆餅，鈣鎂款寫檸檬酸鈣300毫克、鎂150毫克、香菜。",
+        "observedDate": "2026-12-22"
+      },
+      {
+        "platform": "google",
+        "url": "https://woman.udn.com/woman/story/123163/9819249",
+        "signal": "女子漾2026-10-16把三款粉漿寫成新品，5入500元，鈣鎂款點名台灣香菜。",
+        "observedDate": "2026-12-22"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89",
+        "signal": "康是美鬆餅粉分類列出鳴哥機能鈣粉漿蛋餅粉47克×5包，標價499元、售價350元，並標已售完。",
+        "observedDate": "2026-12-22"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "百醫生技官網",
+        "url": "https://woman.udn.com/woman/story/123163/9819249",
+        "price": 500,
+        "currency": "TWD",
+        "packSize": "女子漾寫三款5入都是500元。官網商品頁這次沒有單獨打開鈣鎂款。"
+      },
+      {
+        "platform": "康是美網購",
+        "url": "https://shop.cosmed.com.tw/SalePage/Index/12115717",
+        "price": 350,
+        "currency": "TWD",
+        "packSize": "47克×5包。分類頁標價499元、售價350元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 500,
+    "currency": "TWD",
+    "packSize": "47克×5包",
+    "servings": 5,
+    "pricePerServing": 100,
+    "priceNote": "代表價用女子漾寫的5入500元。康是美分類頁是499元與350元，FindPrice也列350元。一份以一包計，500/5=100。發表會寫一包加約80毫升水煎成一份。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。沒有讀到包裝上的原料順序。威傳媒2026-10-16寫鈣鎂款添加天然來源檸檬酸鈣300毫克、鎂150毫克，風味用台灣香菜。台南健康展商品說明寫黃金鈣鎂比300:150毫克，並寫香菜（芫荽）。官網11月6日缺鈣文章討論的紅藻海藻鈣是另一段選購說明，沒有寫成這包粉的成分，不併入。",
+    "keyIngredients": [
+      {
+        "name": "檸檬酸鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "300毫克。威傳媒寫一份這個數字。展售說明寫鈣鎂比300:150毫克。"
+      },
+      {
+        "name": "鎂",
+        "brandedIngredient": "",
+        "amountPerServing": "150毫克。出處同上。鎂的化合物名稱只有展售頁寫在比例裡，沒有另行列出。"
+      },
+      {
+        "name": "香菜（芫荽）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。只有風味描述。"
+      }
+    ],
+    "suggestedUsage": "威傳媒寫每包粉加約80毫升水，攪拌後下鍋，可再加蛋液。水量可調。沒有寫一天幾包。",
+    "allergensOrWarnings": "待確認。完整成分與過敏原沒有讀到。香菜是風味原料，對芫荽敏感者需要等包裝標示。"
+  },
+  "positioning": {
+    "targetAudience": "想從早餐補鈣、又不想吞鈣片的家庭。發表會點名兒童、青少年、外食上班族與年長者。",
+    "mainSellingPoints": [
+      "粉漿蛋餅，一份對應檸檬酸鈣300毫克與鎂150毫克",
+      "香菜風味",
+      "5入，女子漾寫500元",
+      "發表會說高溫烹調後仍可檢出鈣、鎂，並提到SGS。這次沒有打開報告。"
+    ],
+    "marketingAngle": "把鈣鎂放進國民早餐蛋餅，用香菜而不是甜味機能粉。"
+  },
+  "marketInsight": {
+    "analysis": "威傳媒寫2026年10月15日發表三款機能粉漿，莎莎在現場做了膠原香蕉鬆餅，隔天女子漾把系列放進美容保健新品。鈣鎂款5入500元、一份100元，康是美賣350元；同品牌膠原粉漿10入原價990元。差異是鹹香的香菜蛋餅加上標出的300毫克鈣與150毫克鎂，不是甜膠原飲。機會是正餐化、全家人一起吃，風險是膠原款在2026年4月20日的品牌文已經出現，所以這次只把10月15日一同發表、4月文沒有提到的鈣鎂款當新品，而且完整成分順序還沒有對到包裝。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "威傳媒轉述一份可補充相當於一杯牛奶的鈣含量，並寫鈣鎂比有助維持神經與肌肉正常功能、支持骨骼健康。",
+      "台南健康展商品說明寫通過SGS，加熱後可檢出鈣、鎂。",
+      "女子漾只把香菜鈣鎂款列為系列口味，沒有另寫療效。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "支持骨骼健康、相當於一杯牛奶若被寫成治療骨鬆或保證吸收，有宣稱風險。展售說明是賣方句子，這次沒有看到核准字號。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "康是美網購",
+        "url": "https://shop.cosmed.com.tw/SalePage/Index/12115717",
+        "rating": "待確認",
+        "ratingCount": "待確認。分類頁標已售完，沒有讀到星等。"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-22"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "康是美網購",
+      "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89"
+    },
+    "discussionVolume": {
+      "summary": "待確認。10月15至16日有發表會新聞，沒有讀到已售數或貼文數。",
+      "source": "威傳媒、女子漾、康是美"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-22"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "莎莎",
+        "platform": "發表會",
+        "url": "https://www.winnews.com.tw/283119/"
+      },
+      {
+        "name": "林佳蓉",
+        "platform": "發表會",
+        "url": "https://www.winnews.com.tw/283119/"
+      }
+    ],
+    "promotions": [
+      "女子漾寫5入500元，膠原款另有10入990元。",
+      "康是美分類頁標價499元、售價350元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "威傳媒用莎莎的膠原香蕉鬆餅當發表會畫面，內文同時介紹鈣鎂香菜款。",
+        "url": "https://www.winnews.com.tw/283119/"
+      }
+    ],
+    "keyMessaging": "早餐蛋餅就能補鈣，香菜風味，一份鈣鎂300比150毫克。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "鳴哥機能鈣粉漿蛋餅粉",
+        "brand": "百醫生技",
+        "keyIngredients": "檸檬酸鈣300毫克、鎂150毫克、香菜。完整順序待確認。",
+        "formFactor": "粉，47克×5包",
+        "price": "TWD 500。康是美350元。",
+        "pricePerServing": "以500元、5包計，TWD 100",
+        "url": "https://www.winnews.com.tw/283119/",
+        "isThisProduct": true
+      },
+      {
+        "name": "鳴哥機能Trucolla膠原粉漿蛋餅粉",
+        "brand": "百醫生技",
+        "keyIngredients": "官網寫每份德國膠原胜肽6000毫克、蛋白質9.8公克。來源為豬。",
+        "formFactor": "粉，56克×10包",
+        "price": "原價TWD 990，售價693。",
+        "pricePerServing": "以990元、10包計，TWD 99。",
+        "url": "https://www.pmclifego.com.tw/zh-TW/products/collageneggcake10-lineshopping",
+        "isThisProduct": false
+      },
+      {
+        "name": "水手牌粉漿蛋餅粉",
+        "brand": "聯華製粉",
+        "keyIngredients": "一般粉漿。這次沒有抄成分，也沒有機能鈣鎂標示。",
+        "formFactor": "粉，250克",
+        "price": "待確認。FindPrice有列出全聯品項，價格沒有對到這一列。",
+        "pricePerServing": "待確認",
+        "url": "https://www.findprice.com.tw/a/%E7%B2%89%E6%BC%BF%E8%9B%8B%E9%A4%85%E7%B2%89",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "預拌粉",
+    "packSize": "47克×5包",
+    "servings": "5",
+    "flavours": ["香菜（芫荽）"],
+    "variants": ["同系列還有膠原粉漿與B群粉漿。膠原款4月已有品牌文，不併入這筆。"],
+    "packagingNotes": "獨立粉包。一包約加80毫升水，可下鍋煎。康是美寫47克×5包。",
+    "userExperience": "待確認。沒有讀到買家對香菜味或餅皮口感的評價。發表會說香菜味道溫和，那是展售文案。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把完整原料順序與每包含量放上商品頁。現在300毫克與150毫克只出現在新聞和展售說明。",
+      "香菜會擋住不吃香菜的人。可保留鈣鎂劑量，另做蔥花或原味，仍用同一袋重。",
+      "5入500元、一份100元高於一般粉漿。若康是美350元能穩定供貨，官網不必鎖在500元。",
+      "文案用早餐補鈣的毫克比較，不要寫治療骨鬆或保證等於一杯牛奶的吸收。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "機能粉漿蛋餅發表會",
+      "url": "https://www.winnews.com.tw/283119/",
+      "publisher": "威傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-10-16寫前一日發表三款新品，鈣鎂款有檸檬酸鈣300毫克、鎂150毫克與香菜，並寫莎莎、林佳蓉出席。"
+    },
+    {
+      "title": "百醫生技粉漿蛋餅粉系列",
+      "url": "https://www.twdreamlife.com/pmc/",
+      "publisher": "夢想誌",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-10-15的發表活動報導，交叉莎莎與三款配方方向。"
+    },
+    {
+      "title": "女子漾秋季新品整理",
+      "url": "https://woman.udn.com/woman/story/123163/9819249",
+      "publisher": "udn女子漾",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "5入500元，鈣鎂款寫台灣香菜，膠原款另有10入990元。"
+    },
+    {
+      "title": "台南健康展商品說明",
+      "url": "https://tnhealth-fair.top-link.com.tw/store/goods/169844",
+      "publisher": "台南健康展攤商頁",
+      "channel": "trade_show",
+      "accessed": "2026-12-22",
+      "whatItContributes": "原價500元、現場275元，並寫鈣鎂300:150毫克、香菜與加熱後可檢出鈣鎂。"
+    },
+    {
+      "title": "康是美鬆餅粉分類",
+      "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89",
+      "publisher": "康是美",
+      "channel": "ecommerce",
+      "accessed": "2026-12-22",
+      "whatItContributes": "47克×5包，標價499元、售價350元，頁面標已售完。"
+    },
+    {
+      "title": "同品牌膠原粉漿10入，用來對照而不是把鈣鎂款寫成4月舊品",
+      "url": "https://www.pmclifego.com.tw/zh-TW/blogs/update/functional_food_press_release",
+      "publisher": "百醫生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-04-20的文章只寫膠原粉漿已在賣。鈣鎂款沒有出現在那篇，所以這筆只收鈣鎂款。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-22",
+    "notes": "從女子漾的莎莎鬆餅新品整理追到威傳媒10月15日發表會，再用台南展售頁與康是美對鈣鎂毫克、47克乘5包和350元。膠原款4月已有品牌文，這筆不收。完整原料順序沒有對到包裝。"
+  }
+}

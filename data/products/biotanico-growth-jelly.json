@@ -1,0 +1,288 @@
+{
+  "id": "biotanico-growth-jelly",
+  "example": false,
+  "names": {
+    "productZh": "變大人精華凍",
+    "productEn": "無英文品名。工商時報、經濟日報與官網只用中文品名。",
+    "brand": "港香蘭",
+    "formFactor": "other",
+    "variant": "女｜15入，每包15克"
+  },
+  "vendor": {
+    "brandOwner": "港香蘭應用生技股份有限公司。試用活動辦法頁尾與經濟日報都這樣寫。",
+    "manufacturer": "未知。商品頁與兩則新聞都沒有寫工廠名。",
+    "taiwanImporterOrDistributor": "港香蘭應用生技股份有限公司。自有門市與官方商城販售，不是進口成品。"
+  },
+  "launch": {
+    "launchDate": "2026-11-03",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ctee.com.tw/news/20261103701345-431205",
+      "https://money.udn.com/money/story/11799/9853584"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "工商時報與經濟日報都在2026年11月3日寫新品上市，並用10個據點免費試用拉到2027年1月31日。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ctee.com.tw/news/20261103701345-431205",
+        "signal": "工商時報2026-11-03寫新品上市，每盒原價980元，兩盒以上每盒900元，每盒加贈1條。",
+        "observedDate": "2026-12-22"
+      },
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/11799/9853584",
+        "signal": "經濟日報2026-11-03 16:03寫即日起10個據點限量試用，價格與贈條規則相同。",
+        "observedDate": "2026-12-22"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1",
+        "signal": "女版15入商品頁標價980元，摘要寫枸杞、紅棗、山藥與鈣、D3、K2、鐵、葉酸，頁面曾顯示售完。",
+        "observedDate": "2026-12-22"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "港香蘭官方商城",
+        "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1",
+        "price": 980,
+        "currency": "TWD",
+        "packSize": "女版15克×15入"
+      },
+      {
+        "platform": "港香蘭官方商城",
+        "url": "https://shop.biotanico.com.tw/categories/growth-care",
+        "price": 980,
+        "currency": "TWD",
+        "packSize": "男版、女版單盒都標980元。3盒組標價2940元、售價2488元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 980,
+    "currency": "TWD",
+    "packSize": "15克×15入",
+    "servings": 15,
+    "pricePerServing": 65.33,
+    "priceNote": "女版單盒原價980元，與工商時報、經濟日報一致。商品頁寫每天一包，980/15=65.33。活動至2027-01-31：每盒加贈1條；兩盒以上每盒900元。贈條後的實際每日成本這次不另算。男版同價，配方不同。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。沒有讀到原料順序。女版商品頁摘要寫：枸杞、紅棗、山藥，以及鈣、D3、K2、鐵、葉酸。15克一包、15包、奶蛋素。男版是另一配方，商品頁摘要寫西洋參、黃耆、紅棗、黑棗，以及鈣、D3、K2、鋅，不併進這份成分表。各營養素毫克沒有。",
+    "keyIngredients": [
+      {
+        "name": "枸杞",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。女版頁面有列名稱。"
+      },
+      {
+        "name": "紅棗",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "山藥",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "維生素D3",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "維生素K2",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "鐵",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "葉酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "女版商品頁寫每天一包。沒有寫飯前或飯後。",
+    "allergensOrWarnings": "女版頁面標奶蛋素。其他過敏原與完整警語待確認。試用活動寫未成年人應由家長或法定代理人申請，那是活動規則，不是食用警語。"
+  },
+  "positioning": {
+    "targetAudience": "青春期孩子的家長。女版頁面寫女孩，男版另有配方。",
+    "mainSellingPoints": [
+      "15克果凍，頁面寫無苦澀、開封即食",
+      "女版用枸杞、紅棗、山藥，加上鈣、D3、K2、鐵、葉酸",
+      "男女分售，單盒都是980元、15入",
+      "上市同時有10個據點免費試用"
+    ],
+    "marketingAngle": "把青春期營養從膠囊改成果凍，用男女分配方與門市試用讓家長先拿一條。"
+  },
+  "marketInsight": {
+    "analysis": "工商時報與經濟日報都在2026年11月3日寫新品上市，試用活動拉到2027年1月31日，所以現在仍在檔期內。單盒980元、每日一包約65元，低於多數成人膠原飲的單包價格，也低於同品牌變大人膠囊90粒1500元的單盒價。差異是果凍與男女分草本，女版頁面寫鐵與葉酸，男版頁面寫鋅。機會是孩子不吞膠囊的使用情境，風險是黃金成長期若被寫成幫助長高就有宣稱問題，而且各營養素毫克與原料順序還沒有公開。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "女版商品頁寫抓住黃金成長期、補足成長期關鍵所需、養出好氣色。",
+      "工商時報寫專為青春期營養補給，結合漢方與現代營養，獨立條裝方便攜帶。",
+      "經濟日報寫即日起10個據點可免費試用，沒有寫臨床效果。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "黃金成長期、補營養、養體質若延伸成幫助長高、治療發育或改善疾病，有療效宣稱風險。這次讀到的新聞停在營養補給，沒有寫成核准功效。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "港香蘭官方商城",
+        "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1",
+        "rating": "待確認",
+        "ratingCount": "頁面寫沒有評價。"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-22"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "港香蘭官方商城",
+      "url": "https://shop.biotanico.com.tw/categories/growth-care"
+    },
+    "discussionVolume": {
+      "summary": "待確認。11月3日有工商時報與經濟日報兩則上市稿，沒有讀到社群則數。女版商品頁曾顯示售完。",
+      "source": "工商時報、經濟日報、官方商城"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-22"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "至2027-01-31，每買一盒加贈1條。",
+      "一次買兩盒以上，每盒900元，每盒仍加贈1條。",
+      "加入官方LINE可申請試用包，每人一份，活動頁寫送完為止。"
+    ],
+    "adCreatives": [
+      {
+        "description": "經濟日報配圖說明寫新品上市、10個據點限量試用。",
+        "url": "https://money.udn.com/money/story/11799/9853584"
+      }
+    ],
+    "keyMessaging": "每天一包抓住黃金成長期，果凍沒有苦澀。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "變大人精華凍（女）",
+        "brand": "港香蘭",
+        "keyIngredients": "頁面摘要：枸杞、紅棗、山藥、鈣、D3、K2、鐵、葉酸。毫克待確認。",
+        "formFactor": "果凍，15克×15入",
+        "price": "TWD 980",
+        "pricePerServing": "每日1包，TWD 65.33",
+        "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1",
+        "isThisProduct": true
+      },
+      {
+        "name": "變大人膠囊（女）",
+        "brand": "港香蘭",
+        "keyIngredients": "分類頁只有膠囊90粒與價格，成分這次沒有打開。",
+        "formFactor": "膠囊，90粒",
+        "price": "TWD 1500",
+        "pricePerServing": "每日粒數待確認",
+        "url": "https://shop.biotanico.com.tw/categories/growth-care",
+        "isThisProduct": false
+      },
+      {
+        "name": "鳴哥機能鈣粉漿蛋餅粉",
+        "brand": "百醫生技",
+        "keyIngredients": "發表會稿寫檸檬酸鈣300毫克、鎂150毫克。完整成分待確認。",
+        "formFactor": "粉，47克×5包",
+        "price": "女子漾寫5入TWD 500。康是美頁面為499元與350元。",
+        "pricePerServing": "以500元、5包計，TWD 100。",
+        "url": "https://woman.udn.com/woman/story/123163/9819249",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "果凍條",
+    "packSize": "15克×15入",
+    "servings": "15",
+    "flavours": [],
+    "variants": ["女版", "男版。男版摘要是西洋參、黃耆、紅棗、黑棗與鈣、D3、K2、鋅。"],
+    "packagingNotes": "獨立條裝。頁面寫Q彈、開封即食、奶蛋素。分類頁另有3盒與5盒組。",
+    "userExperience": "待確認。商品頁寫無苦澀、孩子接受度高，那是商品文案，不是買家評價。頁面沒有評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把女版每包的鈣、D3、K2、鐵、葉酸毫克印在商品頁。現在只有名稱，家長無法對照每日建議量。",
+      "果凍可以維持，但單條售價若能靠近30至40元，會比65元更接近點心而不是保健禮盒。",
+      "男女分配方是差異，文案應停在營養素不同，不要寫長高或轉骨療效。",
+      "同品牌已有90粒膠囊1500元。果凍若只是換劑型，需要用孩子實際吃完的比例來說明，而不是只寫無苦澀。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "港香蘭變大人精華凍新品上市",
+      "url": "https://www.ctee.com.tw/news/20261103701345-431205",
+      "publisher": "工商時報",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-11-03上市、原價980元、兩盒900元、每盒加贈1條、試用至2027-01-31。"
+    },
+    {
+      "title": "經濟日報同日上市稿",
+      "url": "https://money.udn.com/money/story/11799/9853584",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "同一天交叉即日起試用與相同價格、贈品規則，並給出官方商城網址。"
+    },
+    {
+      "title": "變大人精華凍女版商品頁",
+      "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1",
+      "publisher": "港香蘭",
+      "channel": "brand_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "女版15克、15入、980元、奶蛋素，以及枸杞、紅棗、山藥與鈣、D3、K2、鐵、葉酸的摘要。"
+    },
+    {
+      "title": "成長通關分類頁",
+      "url": "https://shop.biotanico.com.tw/categories/growth-care",
+      "publisher": "港香蘭",
+      "channel": "brand_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "男版女版單盒980元，膠囊90粒1500元，3盒組2488元。"
+    },
+    {
+      "title": "變大人精華凍免費試用活動辦法",
+      "url": "https://shop.biotanico.com.tw/pages/%E6%B8%AF%E9%A6%99%E8%98%AD%EF%BD%9C%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D%E5%85%8D%E8%B2%BB%E8%A9%A6%E7%94%A8%E6%B4%BB%E5%8B%95%E8%BE%A6%E6%B3%95",
+      "publisher": "港香蘭應用生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "活動至2027-01-31、主辦單位公司全名。頁面寫即日起，沒有另寫一個上市日。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-22",
+    "notes": "從工商時報2026-11-03的上市稿找到經濟日報同日稿，再打開官方女版商品頁與分類頁對價格和配方摘要。完整原料順序與毫克沒有。男版只當同系列對照，成分不併入女版。"
+  }
+}
