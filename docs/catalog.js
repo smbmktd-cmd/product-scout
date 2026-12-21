@@ -3,6 +3,1495 @@ window.PRODUCT_CATALOG = {
   "days": [
     {
       "channelsCovered": [
+        "news",
+        "ecommerce",
+        "influencer"
+      ],
+      "date": "2026-12-22",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有兩個日期來源，且落在2026-12-22往回3年內，也都在近12個月。主管道是新聞、電商、網紅。TIKO三胜肽光泌賦活飲與晶采BB金盞花葉黃素是經濟日報2026-06-23回述的6月11日W飯店發表會，睿傳媒6月12日同一場。飲品成分順序抄販奇網，原價8800元；官網另讀到12800元與14880元，標價不一致。葉黃素30顆在官網、希望商店與販奇網都是1380元，毫克沒有。NARUKO OUT荳發光美姬飲是@cosme登錄的2026-10-15，女子漾與Beauty321隔天仍稱新品，定價560元；25毫升乘7入只出現在蝦皮組合商品名稱。港香蘭變大人精華凍是工商時報與經濟日報2026-11-03的同一天，女版15入980元，完整原料順序沒有。百醫鳴哥機能鈣粉漿蛋餅粉是威傳媒寫的10月15日發表會，莎莎出席，檸檬酸鈣300毫克、鎂150毫克，5入500元、康是美350元。同品牌膠原粉漿在2026-04-20品牌文已出現，所以不收膠原款。未列入：台糖好漾黑珍珠有2025-12-18品牌稿與經濟日報，成分表完整，但健康易購、蝦皮與新聞都沒有讀到售價。新鎂多12月新聞寫登台，官網圖檔路徑在2026/09，與7月頁面日期互相矛盾。比菲多益生菌顆粒粉只有品牌2026-03-27。幼康純好益生菌只有工商時報2026-11-11。威納力香瓜膠囊酷吧10月29日與經濟日報11月4日跨月。m2超能膠原新生飲在@cosme 2026-03-22已有人喝過。AB+益菌優酪乳6月10日與6月15日都寫即日起。米森好菌搖搖21包是好市多規格，10包先前已在其他店。Gloré聚光軟糖4月16日品牌文與7月15日夏天推出互相矛盾。LightFIT滑蛋姬6月10日多篇是同一則廣編。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [
+              "新聞寫相關技術獲2025年韓國首爾國際發明展金獎與WIPO獎項。這是獎項敘述，不是這次讀到的檢驗報告。"
+            ],
+            "claimRiskNote": "從內在發光、修護、7天或21天有感等句子，在台灣容易被看成療效或醫療美容效果。販奇網成分頁沒有把這些句子寫成核准功效，對外應維持食品營養補充的說法。",
+            "claimedBenefits": [
+              "官網寫水潤、飽滿、光采完整循環，以及21天體驗。",
+              "睿傳媒轉述品牌說專利膠原蛋白搭配日本專利穀泌素與韓國授權三胜肽，並寫從內在發光。",
+              "經濟日報轉述發明人說產品有300+道爾頓專利膠原蛋白，並獲得韓國原廠授權的PDRN與三胜肽。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "TIKO 提刻",
+                "formFactor": "20毫升飲品，21瓶",
+                "isThisProduct": true,
+                "keyIngredients": "成分順序有豬膠原、魚膠原胜肽、鮭魚精巢萃取物、穀胱甘肽。毫克待確認。",
+                "name": "三胜肽光泌賦活飲",
+                "price": "原價TWD 8800。販奇網網購價4980，官網另見12800。",
+                "pricePerServing": "以原價與每日1瓶計，TWD 419.05",
+                "url": "https://www.fancynet.com.tw/product/detail17829"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "飲品，10袋",
+                "isThisProduct": false,
+                "keyIngredients": "官網標題寫12000毫克膠原蛋白與燕窩萃取。每袋毫克這次沒有重抄包裝。",
+                "name": "水潤極光EX12000膠原飲",
+                "price": "TWD 1380。同頁另見1680。",
+                "pricePerServing": "若一袋一份，TWD 138。每日袋數待確認。",
+                "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+              },
+              {
+                "brand": "m2 美度",
+                "formFactor": "飲品，8入",
+                "isThisProduct": false,
+                "keyIngredients": "全聯頁寫每包魚膠原，商品特色寫6000毫克濃密型雙胜膠原，並列鮭魚精巢萃取物。",
+                "name": "超能膠原新生飲",
+                "price": "全聯頁標價TWD 1380，特價780。",
+                "pricePerServing": "以1380元、每日1包計，TWD 172.5。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/991148"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "公開每一瓶膠原蛋白、胜肽、鮭魚精巢萃取物與穀胱甘肽的毫克，否則高價很難和已標6000或12000毫克的飲品比較。",
+              "把每日瓶數與每瓶熱量寫在同一塊標示。現在只有21天體驗，份數價格會隨喝法改變。",
+              "若要做差異，可做單瓶200至300元、毫克寫清楚的小瓶，避開這款4980至12800元的標價落差。",
+              "文案停在營養補充，不要沿用發光、修護、有感天數。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從2026年6月美容保健新聞追到睿傳媒與經濟日報的6月11日發表會，再用販奇網抄成分與價格，並對官網售價。官網與販奇網標價不一致，代表價用兩處都出現過的原價8800元。",
+            "scoutDate": "2026-12-22"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "販奇網備註：含魚類、大豆、牛奶及其製品。添加穀胱甘肽（圓酵母來源）會有微發酵風味。對穀胱甘肽過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用。沉澱或顏色變深，頁面寫屬正常現象。",
+            "fullIngredientList": "純水、膠原蛋白（德國進口-豬來源）、桃濃縮汁、膠原蛋白（含胜肽；韓國進口-魚來源）、維生素C、檸檬酸、流行鏈球菌發酵物(含透明質酸鈉)、DL-蘋果酸、水蜜桃香料(丙二醇、水、香料)、米糠大豆發酵物(糊精、米糠及大豆發酵物)、蔗糖素(甜味劑)、鮭魚精巢萃取物、濃縮牛奶蛋白粉、穀胱甘肽、櫻花萃取物(麥芽糊精、櫻花萃取物、抗壞血酸、DL-蘋果酸)、玫瑰花瓣萃取物(玫瑰花瓣萃取物、糊精)、維生素B1、維生素B2、維生素B6、葉酸、維生素B12。原文抄自販奇網商品規格，2026-12-22讀取。各成分毫克沒有寫在這段成分順序裡。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。成分表有列，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "膠原蛋白（德國進口，豬來源）"
+              },
+              {
+                "amountPerServing": "待確認。成分表有列，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "膠原蛋白（含胜肽；韓國進口，魚來源）"
+              },
+              {
+                "amountPerServing": "待確認。成分表有列，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "鮭魚精巢萃取物"
+              },
+              {
+                "amountPerServing": "待確認。成分表有列，沒有毫克。備註寫圓酵母來源。",
+                "brandedIngredient": "",
+                "name": "穀胱甘肽"
+              },
+              {
+                "amountPerServing": "待確認。寫在流行鏈球菌發酵物括號內，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "透明質酸鈉"
+              }
+            ],
+            "suggestedUsage": "官網文案寫21天體驗。每日幾瓶、飯前或飯後，販奇網這段規格沒有寫。"
+          },
+          "id": "tiko-tripeptide-radiant-drink",
+          "images": [
+            {
+              "caption": "TIKO官網21入商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/694e3cc29522e724a044b5a6/original.jpg?1766735042=&owner_id=691ad358abf066005707518d"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-06-11",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://money.udn.com/money/story/11799/9581159",
+              "https://www.right-media.news/archives/216319"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "21瓶。2026-12-22讀到劃線價14880元、售價12800元。同頁稍早摘要曾顯示8800元與4880元。",
+                "platform": "TIKO官網",
+                "price": 12800,
+                "url": "https://www.tiko.love/products/tiko-my-beauty-21-pack"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "20毫升×21瓶。頁面原價8800元、網購價4980元。",
+                "platform": "販奇網",
+                "price": 4980,
+                "url": "https://www.fancynet.com.tw/product/detail17829"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年6月11日的W飯店發表會把這款和鳳小岳一起送上新聞，屬於近半年的內服美容新品。台灣膠原飲常見一盒約850至1380元，這款21瓶原價8800元、以每日1瓶計每瓶約419元，落在高價禮盒。差異是20毫升小瓶，成分順序同時寫豬膠原、魚膠原胜肽與鮭魚精巢萃取物，但各項毫克沒有公開。機會是小瓶與代言的話題，風險是通路標價從4980元到12800元落差大，而且發光、修護類文句靠近易被誤解的功效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "販奇網商品標題用鳳小岳代言，主文是三胜肽乘PDRN與韓國首爾發明大獎金牌。",
+                "url": "https://www.fancynet.com.tw/product/detail17829"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "鳳小岳",
+                "platform": "發表會／新聞",
+                "url": "https://money.udn.com/money/story/11799/9581159"
+              }
+            ],
+            "keyMessaging": "素顏小光瓶、21天體驗、三胜肽乘PDRN。",
+            "promotions": [
+              "官網結帳文案寫輸入「初次見面」可滿千折百，並寫可累計。",
+              "販奇網顯示原價8800元、網購價4980元。",
+              "官網2026-12-22讀到的售價是12800元、劃線價14880元，與販奇網不同。"
+            ]
+          },
+          "names": {
+            "brand": "TIKO 提刻",
+            "formFactor": "drink",
+            "productEn": "Radiant Boost Tripeptide Drinks。官網英文標題為 TIKO my Beauty。",
+            "productZh": "三胜肽光泌賦活飲",
+            "variant": "20毫升×21瓶"
+          },
+          "packaging": {
+            "flavours": [
+              "水蜜桃。成分表有桃濃縮汁與水蜜桃香料。"
+            ],
+            "formFactor": "液劑飲品",
+            "packSize": "20毫升×21瓶",
+            "packagingNotes": "獨立小瓶。販奇網寫單盒21瓶。",
+            "servings": "21。依官網21天體驗，以每日1瓶估算。",
+            "userExperience": "待確認。這次沒有讀到買家對口味或是否好吞的評價。",
+            "variants": [
+              "官網另有EX PLUS 28入，售價頁面與21入不同，這次沒有併成同一筆。"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "經濟日報、睿傳媒、販奇網",
+              "summary": "待確認。這次對到的是6月發表會新聞與通路商品頁，沒有貼文數或已售數。"
+            },
+            "observedDate": "2026-12-22",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "官網與販奇網",
+              "url": "https://www.fancynet.com.tw/product/detail17829"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "20毫升乘21瓶，官網稱21天體驗",
+              "成分表同時有德國豬來源膠原與韓國魚來源膠原胜肽",
+              "成分表列有鮭魚精巢萃取物與穀胱甘肽",
+              "鳳小岳出席2026年6月11日發表會，販奇網仍寫代言"
+            ],
+            "marketingAngle": "把膠原飲做成可連喝21天的小光瓶，用發表會與代言帶內服美容。",
+            "targetAudience": "想做內服美容、接受小瓶每日一瓶儀式的成人。品牌自己把孕婦、哺乳婦女與嬰幼兒列為應避免。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "20毫升×21瓶",
+            "price": 8800,
+            "priceNote": "代表價用販奇網標示的原價8800元。同頁網購價4980元。官網2026-12-22一次讀到14880元與12800元，另一次摘要是8800元與4880元，通路標價不一致。官網寫21天體驗，以每日1瓶、21瓶計，8800/21=419.05。若每日不是1瓶，每份價格要重算。",
+            "pricePerServing": 419.05,
+            "servings": 21
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-22",
+            "platforms": [
+              {
+                "platform": "TIKO官網",
+                "rating": "待確認",
+                "ratingCount": "待確認。頁面上的評價模板沒有渲染出分數與則數。",
+                "url": "https://www.tiko.love/products/tiko-my-beauty-21-pack"
+              },
+              {
+                "platform": "販奇網",
+                "rating": "待確認",
+                "ratingCount": "待確認。頁面有使用心得區塊，這次沒有讀到已刊登的評價。",
+                "url": "https://www.fancynet.com.tw/product/detail17829"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "總統府接見報導中回述6月11日W飯店新品發表會",
+              "url": "https://money.udn.com/money/story/11799/9581159",
+              "whatItContributes": "寫明6月11日發表會，並點名素顏小光瓶與BB葉黃素、鳳小岳。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "睿傳媒",
+              "title": "TIKO提刻攜手日本醫療集團發表光養理念",
+              "url": "https://www.right-media.news/archives/216319",
+              "whatItContributes": "2026-06-12報導發表會亮相三胜肽光泌賦活飲，並寫專利膠原、穀泌素與韓國授權三胜肽。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "ecommerce",
+              "publisher": "販奇網",
+              "title": "販奇網三胜肽光泌賦活飲21入商品規格",
+              "url": "https://www.fancynet.com.tw/product/detail17829",
+              "whatItContributes": "完整成分順序、20毫升乘21瓶、原價8800元與網購價4980元、過敏原備註。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "brand_site",
+              "publisher": "TIKO",
+              "title": "TIKO my Beauty 21入官網",
+              "url": "https://www.tiko.love/products/tiko-my-beauty-21-pack",
+              "whatItContributes": "英文品名、21天體驗文案、頁尾沛怡國際有限公司，以及當下讀到的14880元與12800元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "經濟日報2026-06-23寫6月11日台北W飯店新品發表會，鳳小岳談素顏小光瓶與BB葉黃素。",
+                "url": "https://money.udn.com/money/story/11799/9581159"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "睿傳媒2026-06-12寫W飯店發表會亮相提刻三胜肽光泌賦活飲，並寫鳳小岳與稻見直邦出席。",
+                "url": "https://www.right-media.news/archives/216319"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "other",
+                "signal": "販奇網商品頁標題仍寫鳳小岳代言，原價8800元、網購價4980元，規格20毫升乘21瓶。",
+                "url": "https://www.fancynet.com.tw/product/detail17829"
+              }
+            ],
+            "whyTrending": "2026年6月11日台北W飯店發表會把這款和鳳小岳一起推上新聞，販奇網仍把鳳小岳代言放在商品標題。"
+          },
+          "vendor": {
+            "brandOwner": "官網頁尾為沛怡國際有限公司。經濟日報寫發明人陸素菁，並稱 TIKO 提刻為日本醫研品牌。這次沒有再查公司登記，品牌擁有者先寫頁尾公司。",
+            "manufacturer": "未知。販奇網寫原產地台灣，沒有工廠名。",
+            "taiwanImporterOrDistributor": "沛怡國際有限公司。官網頁尾地址在台北市北投區文林北路286號4樓，並註明非實體店面。販奇網寫台灣產製，不是進口成品。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "晶亮、光盾、防護螢幕傷害等句子若寫成改善眼睛疾病或治療視覺疲勞，有療效宣稱風險。目前讀到的食用方式頁沒有把這些句子寫成核准功效。",
+            "claimedBenefits": [
+              "官網寫晶采、光盾與3加3一次到位，並寫葉黃素、玉米黃素、消旋玉米黃素10:2:10。",
+              "睿傳媒寫BB葉黃素結合光盾專利蟲草素及消旋玉米黃素MZ12，對象是3C螢幕使用者。",
+              "販奇網寫國際發明展金獎與第三方檢驗合格、無重金屬及西藥殘留。這次沒有打開報告。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "TIKO 提刻",
+                "formFactor": "液態植物膠囊，30顆",
+                "isThisProduct": true,
+                "keyIngredients": "金盞花萃取油含葉黃素與玉米黃素。官網比例10:2:10。毫克待確認。另有蛹蟲草、蝦紅素、亞麻仁油。",
+                "name": "晶采BB金盞花葉黃素",
+                "price": "TWD 1380。劃線價1980。",
+                "pricePerServing": "以1顆一份計，TWD 46",
+                "url": "https://www.tiko.love/products/tiko-my-light"
+              },
+              {
+                "brand": "Happy Habit 每日衡好",
+                "formFactor": "膠囊，30顆",
+                "isThisProduct": false,
+                "keyIngredients": "頁面寫美國專利FloraGLO葉黃素。每顆毫克這次沒有重抄。",
+                "name": "每日衡好葉黃素",
+                "price": "TWD 990",
+                "pricePerServing": "若每日顆數未在這次頁面確認，先不換算每日成本。以30顆計每顆TWD 33。",
+                "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+              },
+              {
+                "brand": "悠活原力",
+                "formFactor": "膠囊，30粒",
+                "isThisProduct": false,
+                "keyIngredients": "頁面標題寫FloraGLO與蝦紅素，30粒。毫克這次沒有重抄。",
+                "name": "FloraGLO加蝦紅素",
+                "price": "優惠價TWD 1180，另一標價1380。",
+                "pricePerServing": "以1180元、30粒、1粒一份計，TWD 39.33。",
+                "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每顆葉黃素、玉米黃素與消旋玉米黃素的毫克寫出來。只有10:2:10時，消費者無法和每2顆10毫克的產品比。",
+              "若要避開蟲草的孕婦與兒童限制，可做不含蛹蟲草的清爽版，把對象放回一般3C成人。",
+              "價格可對準30顆990至1180元。1380元需要用公開毫克而不是獎項來解釋。",
+              "膠囊色素已列食用色素與二氧化鈦，若要做差異，可改透明植物膠囊並減少著色劑。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從6月11日發表會新聞看到BB葉黃素與三胜肽飲同時亮相，再打開官網、販奇網與希望商店對價格與成分。三個賣場的售價都是1380元。毫克仍沒有。",
+            "scoutDate": "2026-12-22"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含麩質之穀物、大豆及其製品。添加蛹蟲草子實體粉，不建議嬰幼兒、兒童、孕婦與真菌過敏者使用。膠囊著色劑含食用紅色四十號、藍色一號、黃色四號、黃色五號與二氧化鈦。",
+            "fullIngredientList": "亞麻仁油、金盞花萃取油(含葉黃素、玉米黃素；葵花籽油、金盞花萃取物)、菸鹼醯胺、維生素E油、維生素A粉【乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E(抗氧化劑)】、蛹蟲草子實體粉【Cordyceps militaris (L. ex Fr.) Link，固態培養】、藍莓萃取物(含多酚；藍莓萃取物、麥芽糊精)、本多酸鈣、維生素B1、維生素B6、維生素B2、米糠大豆發酵物(糊精、米糠及大豆發酵物)、余甘子萃取物、紅藻萃取物(含蝦紅素；紅藻萃取物、糊精)、流行鏈球菌發酵物(含透明質酸鈉)、葡萄萃取物(含白藜蘆醇；葡萄皮萃取物、葡萄籽萃取物)、葉酸、生物素、維生素B12。食品添加物：羥丙基甲基纖維素、純水、鹿角菜膠、食用紅色四十號、氯化鉀、食用藍色一號、二氧化鈦、食用黃色四號、食用黃色五號。原文抄自販奇網。希望商店的成分用字略有不同，毫克仍沒有寫出。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。官網文案寫與玉米黃素、消旋玉米黃素的比例為10:2:10，沒有毫克。",
+                "brandedIngredient": "",
+                "name": "葉黃素"
+              },
+              {
+                "amountPerServing": "待確認。只見到10:2:10這組比例。",
+                "brandedIngredient": "",
+                "name": "玉米黃素"
+              },
+              {
+                "amountPerServing": "待確認。比例文案有寫，成分順序沒有單獨列出毫克。",
+                "brandedIngredient": "新聞寫MZ12",
+                "name": "消旋玉米黃素"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "蛹蟲草子實體粉"
+              },
+              {
+                "amountPerServing": "待確認。寫在紅藻萃取物括號內。",
+                "brandedIngredient": "",
+                "name": "蝦紅素"
+              }
+            ],
+            "suggestedUsage": "販奇網與希望商店：每日1至2次，每次1顆，一日請勿超過2顆。搭配冷溫開水，飯前飯後皆可。"
+          },
+          "id": "tiko-bb-lutein",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-06-11",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://money.udn.com/money/story/11799/9581159",
+              "https://www.right-media.news/archives/216319"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30顆。劃線價1980元。",
+                "platform": "TIKO官網",
+                "price": 1380,
+                "url": "https://www.tiko.love/products/tiko-my-light"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30顆。頁面另寫1980元。",
+                "platform": "希望商店",
+                "price": 1380,
+                "url": "https://myhope.com.tw/product-920"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30顆。頁面另見3960元，沒有當成原價使用。",
+                "platform": "販奇網",
+                "price": 1380,
+                "url": "https://www.fancynet.com.tw/product/detail17830"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款與三胜肽飲同一天在2026年6月11日發表，葉黃素仍是台灣保健的前段品類，所以發表會用它補3C情境。每日衡好30顆是990元、悠活原力30顆優惠價1180元，這款30顆1380元、每粒46元，落在中高價。差異是行銷寫10:2:10，並把蛹蟲草與亞麻仁油放進同一顆液態膠囊，但葉黃素毫克沒有寫在讀到的成分順序裡。機會是素食膠囊與螢幕族切角，風險是沒有毫克就無法和已標出每顆含量的產品比劑量，而且蟲草讓孕婦與兒童被品牌自己排除。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用頂規配方、光盾專利與10:2:10黃金配比做商品首屏。",
+                "url": "https://www.tiko.love/products/tiko-my-light"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "鳳小岳",
+                "platform": "發表會／新聞",
+                "url": "https://money.udn.com/money/story/11799/9581159"
+              }
+            ],
+            "keyMessaging": "10:2:10、液態植物膠囊、3C晶采。",
+            "promotions": [
+              "官網售價1380元、劃線價1980元，結帳文案同樣寫初次見面滿千折百。",
+              "希望商店售價1380元、另一標價1980元。"
+            ]
+          },
+          "names": {
+            "brand": "TIKO 提刻",
+            "formFactor": "capsule",
+            "productEn": "Marigold Extract Lutein Capsules。官網英文標題為 TIKO my Light。",
+            "productZh": "晶采BB金盞花葉黃素",
+            "variant": "30顆"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "液態植物膠囊",
+            "packSize": "30顆",
+            "packagingNotes": "販奇網寫植物液態膠囊，膠囊著色。保存期限3年，未開封。",
+            "servings": "30。以每次1顆計。每日可吃1或2顆。",
+            "userExperience": "待確認。沒有讀到吞服或氣味的評價。",
+            "variants": [
+              "官網另有EX PLUS晶采BB，售價4680至4880元，這次沒有併入。"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "經濟日報、睿傳媒",
+              "summary": "待確認。討論主要出現在6月發表會新聞，沒有讀到貼文數或已售數。"
+            },
+            "observedDate": "2026-12-22",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "TIKO官網",
+              "url": "https://www.tiko.love/products/tiko-my-light"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "液態植物膠囊，販奇網寫素食可食",
+              "官網用葉黃素、玉米黃素、消旋玉米黃素10:2:10做配比",
+              "成分有亞麻仁油、蛹蟲草、蝦紅素與B群",
+              "30顆售價1380元"
+            ],
+            "marketingAngle": "用3C光害與三色黃斑色素配比，把葉黃素做成可跟美容飲一起賣的植物膠囊。",
+            "targetAudience": "長時間看螢幕、想用植物膠囊補充葉黃素的成人。品牌自己不建議嬰幼兒、兒童、孕婦與真菌過敏者。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "price": 1380,
+            "priceNote": "官網、希望商店與販奇網的售價都是1380元。官網劃線價1980元。食用方式是每日1至2次、每次1顆、一日不超過2顆。這裡以1顆為一份，1380/30=46。若每日吃2顆，每日成本92元，一盒15天。",
+            "pricePerServing": 46,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-22",
+            "platforms": [
+              {
+                "platform": "TIKO官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.tiko.love/products/tiko-my-light"
+              },
+              {
+                "platform": "販奇網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.fancynet.com.tw/product/detail17830"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "經濟日報回述6月11日發表會談BB葉黃素",
+              "url": "https://money.udn.com/money/story/11799/9581159",
+              "whatItContributes": "把BB葉黃素和6月11日W飯店發表會、鳳小岳連在一起。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "睿傳媒",
+              "title": "睿傳媒光養理念發表會",
+              "url": "https://www.right-media.news/archives/216319",
+              "whatItContributes": "寫BB葉黃素與三胜肽飲同步在發表會亮相，並提到MZ12與B群。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "ecommerce",
+              "publisher": "販奇網",
+              "title": "販奇網晶采BB金盞花葉黃素規格",
+              "url": "https://www.fancynet.com.tw/product/detail17830",
+              "whatItContributes": "完整成分順序、添加物、每日1至2顆、30顆與1380元。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "brand_site",
+              "publisher": "TIKO",
+              "title": "TIKO my Light官網",
+              "url": "https://www.tiko.love/products/tiko-my-light",
+              "whatItContributes": "10:2:10文案、1380元與1980元、30顆。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "ecommerce",
+              "publisher": "希望商店",
+              "title": "希望商店晶采BB金盞花葉黃素",
+              "url": "https://myhope.com.tw/product-920",
+              "whatItContributes": "交叉成分用字、食用方式與1380元售價。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "經濟日報2026-06-23寫鳳小岳在6月11日發表會談BB葉黃素。",
+                "url": "https://money.udn.com/money/story/11799/9581159"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "睿傳媒2026-06-12寫同步上市的提刻BB葉黃素，並寫消旋玉米黃素MZ12與B群。",
+                "url": "https://www.right-media.news/archives/216319"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "other",
+                "signal": "官網商品頁仍在，售價1380元、劃線價1980元，文案寫葉黃素、玉米黃素、消旋玉米黃素10:2:10。",
+                "url": "https://www.tiko.love/products/tiko-my-light"
+              }
+            ],
+            "whyTrending": "它和三胜肽光泌賦活飲同一場2026年6月11日發表會亮相，官網仍用10:2:10的黃斑色素配比做3C切角。"
+          },
+          "vendor": {
+            "brandOwner": "官網頁尾公司與三胜肽飲相同，為沛怡國際有限公司。這次沒有再查公司登記。",
+            "manufacturer": "未知。販奇網與希望商店都寫原產地台灣，沒有工廠名。",
+            "taiwanImporterOrDistributor": "沛怡國際有限公司。成品標示台灣產製。希望商店也在賣同名30顆盒。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "淨荳、抗痘、改善暗沉若被理解成治療痤瘡或改變皮膚病理，有療效宣稱風險。品牌新聞自己已寫本產品為食品、非藥品、不具醫療效能。",
+            "claimedBenefits": [
+              "@cosme商品說明寫淨荳舒緩、改善暗沉、調理油光、細緻膚況。",
+              "@cosme新聞寫維生素A、菸鹼醯胺與酵母鋅有助維持皮膚與黏膜的正常健康。",
+              "女子漾寫這是給油光、粉刺困擾族群的每日一包機能飲，並提醒不能直接治療青春痘。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "NARUKO 牛爾親研",
+                "formFactor": "飲品。組合頁寫25毫升×7入。",
+                "isThisProduct": true,
+                "keyIngredients": "新聞列橄欖果、桔梗、玉米鬚、洋甘菊、金銀花、維生素A、菸鹼醯胺、酵母鋅、維生素C、櫻花萃取、冰晶番茄。毫克待確認。",
+                "name": "OUT荳發光美姬飲",
+                "price": "定價TWD 560",
+                "pricePerServing": "若7入每日1包，TWD 80",
+                "url": "https://www.cosme.net.tw/products/130004"
+              },
+              {
+                "brand": "m2 美度",
+                "formFactor": "飲品，8入",
+                "isThisProduct": false,
+                "keyIngredients": "全聯頁特色寫6000毫克濃密型雙胜膠原，並列鮭魚精巢萃取物。",
+                "name": "超能膠原新生飲",
+                "price": "全聯標價TWD 1380，特價780。",
+                "pricePerServing": "以1380元、8包、每日1包計，TWD 172.5。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/991148"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "飲品，10袋",
+                "isThisProduct": false,
+                "keyIngredients": "官網標題寫12000毫克膠原蛋白與燕窩萃取。",
+                "name": "水潤極光EX12000膠原飲",
+                "price": "TWD 1380。同頁另見1680。",
+                "pricePerServing": "若一袋一份，TWD 138。",
+                "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "先把原料順序和維生素A、菸鹼醯胺、鋅、維生素C的每包含量印在銷售頁。現在只有名稱。",
+              "7入、每包80元的定價可以做成14入補充包，讓保養品牌的月用量更接近一個保養週期。",
+              "文案改寫成每日營養補充，不要用淨荳、抗痘當主標。女子漾已提醒不能治療青春痘。",
+              "若要和茶樹保養分開賣，可做不含保養療效字眼的油切外食版，成分仍要把毫克寫清。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "先在@cosme商品頁看到上市日期2026-10-15與560元，再用同站新聞、女子漾與Beauty321交叉成分名稱，最後用FindPrice上的蝦皮組合名稱補25毫升乘7入。完整原料順序沒有。",
+            "scoutDate": "2026-12-22"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "@cosme新聞寫：本產品為食品，非藥品，不具醫療效能，不得取代正常飲食。請依建議攝取量食用，勿過量。特殊體質、孕婦或服藥中者，食用前先諮詢醫師或營養師。完整過敏原待確認。",
+            "fullIngredientList": "待確認。沒有讀到原料順序。@cosme新聞與女子漾列出的名稱是：專利橄欖果萃取、桔梗、玉米鬚、洋甘菊、金銀花、維生素A、菸鹼醯胺（B3）、酵母鋅、維生素C、專利日本櫻花萃取、專利冰晶番茄。各項毫克沒有。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "專利橄欖果萃取"
+              },
+              {
+                "amountPerServing": "待確認。新聞寫為五重草本的其中幾項，沒有分開標毫克。",
+                "brandedIngredient": "",
+                "name": "桔梗、玉米鬚、洋甘菊、金銀花"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "維生素A"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "菸鹼醯胺（維生素B3）"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "酵母鋅"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "專利日本櫻花萃取"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "專利冰晶番茄"
+              }
+            ],
+            "suggestedUsage": "新聞寫每日一包。沒有寫飯前或飯後。"
+          },
+          "id": "naruko-outdou-glow-drink",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-15",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/products/130004",
+              "https://www.cosme.net.tw/beautynews/31198"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "頁面沒有寫入數。定價560元。",
+                "platform": "@cosme",
+                "price": 560,
+                "url": "https://www.cosme.net.tw/products/130004"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "分類頁標題寫搶先購275元起，沒有寫這是單盒還是組合價。",
+                "platform": "NARUKO官網",
+                "price": 275,
+                "url": "https://www.naruko.com.tw/v2/official/SalePageCategory/602815"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "組合：發光美姬飲25毫升×7入1盒，加茶樹晚安凍膜80克。465元是組合價。",
+                "platform": "蝦皮商城（FindPrice轉列）",
+                "price": 465,
+                "url": "https://www.findprice.com.tw/fg/%E3%80%90NARUKO%E7%89%9B%E7%88%BE%E3%80%91OUT%E8%8D%B3%21%E7%99%BC%E5%85%89%E7%BE%8E%E5%A7%AC%E9%A3%B225ml%2A7%E5%85%A5%281%E9%87%92%29%2B%E8%8C%B6%E6%A8%B9%E7%97%98%E7%97%98%E7%B2%89%E5%88%BA%E8%AA%BF%E7%90%86%E6%99%9A%E5%AE%89%E5%87%8D%E8%86%9C80g%28%E7%97%98%E7%97%98%2F%E7%B2%89%E5%88%BA%2F%E7%BE%8E%E9%A1%8F%29"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "2026年10月15日@cosme登錄上市日，隔天女子漾與Beauty321都把它放進秋季內服新品，所以熱度來自保養媒體而不是藥局補貨。定價560元、若7入每日一包則每包80元，低於這次讀到的1380元8入膠原飲，也不是以膠原毫克計價。差異是它不拼膠原毫克，而用油痘、暗沉與茶樹保養的既有客群。機會是保養品牌的回購客，風險是淨荳、抗荳文句容易被看成療效，而且完整成分順序與毫克這次沒有讀到。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "@cosme品牌新聞用淨、亮、美三段說明五重草本、維生素A／B3／鋅與櫻花、冰晶番茄。",
+                "url": "https://www.cosme.net.tw/beautynews/31198"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "每日一包，抗痘不要只靠擦。",
+            "promotions": [
+              "官網分類頁標題寫搶先購275元起。",
+              "FindPrice轉列的蝦皮組合是美姬飲7入加茶樹晚安凍膜，465元。",
+              "@cosme與女子漾的單品定價是560元。"
+            ]
+          },
+          "names": {
+            "brand": "NARUKO 牛爾親研",
+            "formFactor": "drink",
+            "productEn": "無英文品名。@cosme、女子漾與官網分類頁只用中文品名。",
+            "productZh": "OUT荳發光美姬飲",
+            "variant": "25毫升×7入"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "小包飲品",
+            "packSize": "25毫升×7入。入數來自組合商品名稱。",
+            "packagingNotes": "新聞寫獨立包裝，可放通勤與外出。官網分類頁沒有展開單盒規格。",
+            "servings": "7。新聞寫每日一包。",
+            "userExperience": "待確認。@cosme買過則數是0，沒有口味或順口度的評價。",
+            "variants": []
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "@cosme商品頁，2026-12-22",
+              "summary": "@cosme商品頁人氣40、升火6、買過0。沒有讀到蝦皮已售數。"
+            },
+            "observedDate": "2026-12-22",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "@cosme",
+              "url": "https://www.cosme.net.tw/products/130004"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "保養品牌跨到每日一包的機能飲",
+              "文案把11項營養素分成淨、亮、美",
+              "定價560元，組合頁寫25毫升乘7入",
+              "建議搭配茶樹系列保養"
+            ],
+            "marketingAngle": "抗痘不要只擦，改成每天一包的內服，接在茶樹保養後面賣。",
+            "targetAudience": "油光、粉刺與反覆長痘困擾，同時已在用茶樹保養的人。新聞也點名熬夜與外食的上班族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "25毫升×7入",
+            "price": 560,
+            "priceNote": "代表價用@cosme與女子漾的定價560元。入數來自FindPrice上蝦皮組合商品名稱「25ml*7入(1盒)」，不是單盒頁的規格表。若每日1包，560/7=80。官網分類頁另寫搶先購275元起，沒有採用為代表價。",
+            "pricePerServing": 80,
+            "servings": 7
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。買過則數是0，沒有評價內文。"
+            ],
+            "observedDate": "2026-12-22",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "人氣40、升火6。不是星等。",
+                "ratingCount": "買過0",
+                "url": "https://www.cosme.net.tw/products/130004"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme OUT荳發光美姬飲商品頁",
+              "url": "https://www.cosme.net.tw/products/130004",
+              "whatItContributes": "上市日期2026.10.15、定價560元、人氣40、升火6、買過0。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "brand_pr",
+              "publisher": "@cosme／NARUKO提供",
+              "title": "@cosme品牌新聞：OUT荳發光美姬飲",
+              "url": "https://www.cosme.net.tw/beautynews/31198",
+              "whatItContributes": "2026.10.15的成分名稱、每日一包，以及食品非藥品的警語。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "udn女子漾",
+              "title": "女子漾2026美容保健4大新品",
+              "url": "https://woman.udn.com/woman/story/123163/9819249",
+              "whatItContributes": "2026-10-16仍稱新品，定價560元，並提醒不能治療青春痘。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "Beauty321",
+              "title": "Beauty321油痘肌報導",
+              "url": "https://www.beauty321.com/post/73467",
+              "whatItContributes": "2026-10-16交叉五重草本與維生素A、B3、鋅的說法。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "ecommerce",
+              "publisher": "FindPrice／蝦皮商城",
+              "title": "FindPrice轉列蝦皮組合商品名",
+              "url": "https://www.findprice.com.tw/fg/%E3%80%90NARUKO%E7%89%9B%E7%88%BE%E3%80%91OUT%E8%8D%B3%21%E7%99%BC%E5%85%89%E7%BE%8E%E5%A7%AC%E9%A3%B225ml%2A7%E5%85%A5%281%E9%87%92%29%2B%E8%8C%B6%E6%A8%B9%E7%97%98%E7%97%98%E7%B2%89%E5%88%BA%E8%AA%BF%E7%90%86%E6%99%9A%E5%AE%89%E5%87%8D%E8%86%9C80g%28%E7%97%98%E7%97%98%2F%E7%B2%89%E5%88%BA%2F%E7%BE%8E%E9%A1%8F%29",
+              "whatItContributes": "商品名稱寫25毫升×7入，組合價465元。入數只在組合名稱出現。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-22",
+                "platform": "other",
+                "signal": "2026-12-22讀到上市日期2026.10.15、價格560元，人氣40、升火6、買過0。",
+                "url": "https://www.cosme.net.tw/products/130004"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "女子漾2026-10-16把OUT荳發光美姬飲列為2026秋季新品，定價560元。",
+                "url": "https://woman.udn.com/woman/story/123163/9819249"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "Beauty321於2026-10-16寫這款以五重草本加維生素A、B3與鋅做內在補給。",
+                "url": "https://www.beauty321.com/post/73467"
+              }
+            ],
+            "whyTrending": "@cosme把上市日標成2026年10月15日，隔天女子漾把這款放進秋季四款內服美容新品。"
+          },
+          "vendor": {
+            "brandOwner": "官網頁尾為塞席爾商美之本國際有限公司台灣分公司。",
+            "manufacturer": "未知。這次讀到的商品頁沒有寫製造廠。",
+            "taiwanImporterOrDistributor": "塞席爾商美之本國際有限公司台灣分公司。商品在台灣官網、@cosme與蝦皮商城販售。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "黃金成長期、補營養、養體質若延伸成幫助長高、治療發育或改善疾病，有療效宣稱風險。這次讀到的新聞停在營養補給，沒有寫成核准功效。",
+            "claimedBenefits": [
+              "女版商品頁寫抓住黃金成長期、補足成長期關鍵所需、養出好氣色。",
+              "工商時報寫專為青春期營養補給，結合漢方與現代營養，獨立條裝方便攜帶。",
+              "經濟日報寫即日起10個據點可免費試用，沒有寫臨床效果。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "港香蘭",
+                "formFactor": "果凍，15克×15入",
+                "isThisProduct": true,
+                "keyIngredients": "頁面摘要：枸杞、紅棗、山藥、鈣、D3、K2、鐵、葉酸。毫克待確認。",
+                "name": "變大人精華凍（女）",
+                "price": "TWD 980",
+                "pricePerServing": "每日1包，TWD 65.33",
+                "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1"
+              },
+              {
+                "brand": "港香蘭",
+                "formFactor": "膠囊，90粒",
+                "isThisProduct": false,
+                "keyIngredients": "分類頁只有膠囊90粒與價格，成分這次沒有打開。",
+                "name": "變大人膠囊（女）",
+                "price": "TWD 1500",
+                "pricePerServing": "每日粒數待確認",
+                "url": "https://shop.biotanico.com.tw/categories/growth-care"
+              },
+              {
+                "brand": "百醫生技",
+                "formFactor": "粉，47克×5包",
+                "isThisProduct": false,
+                "keyIngredients": "發表會稿寫檸檬酸鈣300毫克、鎂150毫克。完整成分待確認。",
+                "name": "鳴哥機能鈣粉漿蛋餅粉",
+                "price": "女子漾寫5入TWD 500。康是美頁面為499元與350元。",
+                "pricePerServing": "以500元、5包計，TWD 100。",
+                "url": "https://woman.udn.com/woman/story/123163/9819249"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把女版每包的鈣、D3、K2、鐵、葉酸毫克印在商品頁。現在只有名稱，家長無法對照每日建議量。",
+              "果凍可以維持，但單條售價若能靠近30至40元，會比65元更接近點心而不是保健禮盒。",
+              "男女分配方是差異，文案應停在營養素不同，不要寫長高或轉骨療效。",
+              "同品牌已有90粒膠囊1500元。果凍若只是換劑型，需要用孩子實際吃完的比例來說明，而不是只寫無苦澀。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從工商時報2026-11-03的上市稿找到經濟日報同日稿，再打開官方女版商品頁與分類頁對價格和配方摘要。完整原料順序與毫克沒有。男版只當同系列對照，成分不併入女版。",
+            "scoutDate": "2026-12-22"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "女版頁面標奶蛋素。其他過敏原與完整警語待確認。試用活動寫未成年人應由家長或法定代理人申請，那是活動規則，不是食用警語。",
+            "fullIngredientList": "待確認。沒有讀到原料順序。女版商品頁摘要寫：枸杞、紅棗、山藥，以及鈣、D3、K2、鐵、葉酸。15克一包、15包、奶蛋素。男版是另一配方，商品頁摘要寫西洋參、黃耆、紅棗、黑棗，以及鈣、D3、K2、鋅，不併進這份成分表。各營養素毫克沒有。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。女版頁面有列名稱。",
+                "brandedIngredient": "",
+                "name": "枸杞"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "紅棗"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "山藥"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "鈣"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "維生素D3"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "維生素K2"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "鐵"
+              },
+              {
+                "amountPerServing": "待確認",
+                "brandedIngredient": "",
+                "name": "葉酸"
+              }
+            ],
+            "suggestedUsage": "女版商品頁寫每天一包。沒有寫飯前或飯後。"
+          },
+          "id": "biotanico-growth-jelly",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-03",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ctee.com.tw/news/20261103701345-431205",
+              "https://money.udn.com/money/story/11799/9853584"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "女版15克×15入",
+                "platform": "港香蘭官方商城",
+                "price": 980,
+                "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "男版、女版單盒都標980元。3盒組標價2940元、售價2488元。",
+                "platform": "港香蘭官方商城",
+                "price": 980,
+                "url": "https://shop.biotanico.com.tw/categories/growth-care"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "工商時報與經濟日報都在2026年11月3日寫新品上市，試用活動拉到2027年1月31日，所以現在仍在檔期內。單盒980元、每日一包約65元，低於多數成人膠原飲的單包價格，也低於同品牌變大人膠囊90粒1500元的單盒價。差異是果凍與男女分草本，女版頁面寫鐵與葉酸，男版頁面寫鋅。機會是孩子不吞膠囊的使用情境，風險是黃金成長期若被寫成幫助長高就有宣稱問題，而且各營養素毫克與原料順序還沒有公開。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "經濟日報配圖說明寫新品上市、10個據點限量試用。",
+                "url": "https://money.udn.com/money/story/11799/9853584"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "每天一包抓住黃金成長期，果凍沒有苦澀。",
+            "promotions": [
+              "至2027-01-31，每買一盒加贈1條。",
+              "一次買兩盒以上，每盒900元，每盒仍加贈1條。",
+              "加入官方LINE可申請試用包，每人一份，活動頁寫送完為止。"
+            ]
+          },
+          "names": {
+            "brand": "港香蘭",
+            "formFactor": "other",
+            "productEn": "無英文品名。工商時報、經濟日報與官網只用中文品名。",
+            "productZh": "變大人精華凍",
+            "variant": "女｜15入，每包15克"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "果凍條",
+            "packSize": "15克×15入",
+            "packagingNotes": "獨立條裝。頁面寫Q彈、開封即食、奶蛋素。分類頁另有3盒與5盒組。",
+            "servings": "15",
+            "userExperience": "待確認。商品頁寫無苦澀、孩子接受度高，那是商品文案，不是買家評價。頁面沒有評價。",
+            "variants": [
+              "女版",
+              "男版。男版摘要是西洋參、黃耆、紅棗、黑棗與鈣、D3、K2、鋅。"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "工商時報、經濟日報、官方商城",
+              "summary": "待確認。11月3日有工商時報與經濟日報兩則上市稿，沒有讀到社群則數。女版商品頁曾顯示售完。"
+            },
+            "observedDate": "2026-12-22",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "港香蘭官方商城",
+              "url": "https://shop.biotanico.com.tw/categories/growth-care"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "15克果凍，頁面寫無苦澀、開封即食",
+              "女版用枸杞、紅棗、山藥，加上鈣、D3、K2、鐵、葉酸",
+              "男女分售，單盒都是980元、15入",
+              "上市同時有10個據點免費試用"
+            ],
+            "marketingAngle": "把青春期營養從膠囊改成果凍，用男女分配方與門市試用讓家長先拿一條。",
+            "targetAudience": "青春期孩子的家長。女版頁面寫女孩，男版另有配方。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "15克×15入",
+            "price": 980,
+            "priceNote": "女版單盒原價980元，與工商時報、經濟日報一致。商品頁寫每天一包，980/15=65.33。活動至2027-01-31：每盒加贈1條；兩盒以上每盒900元。贈條後的實際每日成本這次不另算。男版同價，配方不同。",
+            "pricePerServing": 65.33,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-22",
+            "platforms": [
+              {
+                "platform": "港香蘭官方商城",
+                "rating": "待確認",
+                "ratingCount": "頁面寫沒有評價。",
+                "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "工商時報",
+              "title": "港香蘭變大人精華凍新品上市",
+              "url": "https://www.ctee.com.tw/news/20261103701345-431205",
+              "whatItContributes": "2026-11-03上市、原價980元、兩盒900元、每盒加贈1條、試用至2027-01-31。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "經濟日報同日上市稿",
+              "url": "https://money.udn.com/money/story/11799/9853584",
+              "whatItContributes": "同一天交叉即日起試用與相同價格、贈品規則，並給出官方商城網址。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "brand_site",
+              "publisher": "港香蘭",
+              "title": "變大人精華凍女版商品頁",
+              "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1",
+              "whatItContributes": "女版15克、15入、980元、奶蛋素，以及枸杞、紅棗、山藥與鈣、D3、K2、鐵、葉酸的摘要。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "brand_site",
+              "publisher": "港香蘭",
+              "title": "成長通關分類頁",
+              "url": "https://shop.biotanico.com.tw/categories/growth-care",
+              "whatItContributes": "男版女版單盒980元，膠囊90粒1500元，3盒組2488元。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "brand_site",
+              "publisher": "港香蘭應用生技",
+              "title": "變大人精華凍免費試用活動辦法",
+              "url": "https://shop.biotanico.com.tw/pages/%E6%B8%AF%E9%A6%99%E8%98%AD%EF%BD%9C%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D%E5%85%8D%E8%B2%BB%E8%A9%A6%E7%94%A8%E6%B4%BB%E5%8B%95%E8%BE%A6%E6%B3%95",
+              "whatItContributes": "活動至2027-01-31、主辦單位公司全名。頁面寫即日起，沒有另寫一個上市日。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "工商時報2026-11-03寫新品上市，每盒原價980元，兩盒以上每盒900元，每盒加贈1條。",
+                "url": "https://www.ctee.com.tw/news/20261103701345-431205"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "經濟日報2026-11-03 16:03寫即日起10個據點限量試用，價格與贈條規則相同。",
+                "url": "https://money.udn.com/money/story/11799/9853584"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "other",
+                "signal": "女版15入商品頁標價980元，摘要寫枸杞、紅棗、山藥與鈣、D3、K2、鐵、葉酸，頁面曾顯示售完。",
+                "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1"
+              }
+            ],
+            "whyTrending": "工商時報與經濟日報都在2026年11月3日寫新品上市，並用10個據點免費試用拉到2027年1月31日。"
+          },
+          "vendor": {
+            "brandOwner": "港香蘭應用生技股份有限公司。試用活動辦法頁尾與經濟日報都這樣寫。",
+            "manufacturer": "未知。商品頁與兩則新聞都沒有寫工廠名。",
+            "taiwanImporterOrDistributor": "港香蘭應用生技股份有限公司。自有門市與官方商城販售，不是進口成品。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "支持骨骼健康、相當於一杯牛奶若被寫成治療骨鬆或保證吸收，有宣稱風險。展售說明是賣方句子，這次沒有看到核准字號。",
+            "claimedBenefits": [
+              "威傳媒轉述一份可補充相當於一杯牛奶的鈣含量，並寫鈣鎂比有助維持神經與肌肉正常功能、支持骨骼健康。",
+              "台南健康展商品說明寫通過SGS，加熱後可檢出鈣、鎂。",
+              "女子漾只把香菜鈣鎂款列為系列口味，沒有另寫療效。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "百醫生技",
+                "formFactor": "粉，47克×5包",
+                "isThisProduct": true,
+                "keyIngredients": "檸檬酸鈣300毫克、鎂150毫克、香菜。完整順序待確認。",
+                "name": "鳴哥機能鈣粉漿蛋餅粉",
+                "price": "TWD 500。康是美350元。",
+                "pricePerServing": "以500元、5包計，TWD 100",
+                "url": "https://www.winnews.com.tw/283119/"
+              },
+              {
+                "brand": "百醫生技",
+                "formFactor": "粉，56克×10包",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫每份德國膠原胜肽6000毫克、蛋白質9.8公克。來源為豬。",
+                "name": "鳴哥機能Trucolla膠原粉漿蛋餅粉",
+                "price": "原價TWD 990，售價693。",
+                "pricePerServing": "以990元、10包計，TWD 99。",
+                "url": "https://www.pmclifego.com.tw/zh-TW/products/collageneggcake10-lineshopping"
+              },
+              {
+                "brand": "聯華製粉",
+                "formFactor": "粉，250克",
+                "isThisProduct": false,
+                "keyIngredients": "一般粉漿。這次沒有抄成分，也沒有機能鈣鎂標示。",
+                "name": "水手牌粉漿蛋餅粉",
+                "price": "待確認。FindPrice有列出全聯品項，價格沒有對到這一列。",
+                "pricePerServing": "待確認",
+                "url": "https://www.findprice.com.tw/a/%E7%B2%89%E6%BC%BF%E8%9B%8B%E9%A4%85%E7%B2%89"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把完整原料順序與每包含量放上商品頁。現在300毫克與150毫克只出現在新聞和展售說明。",
+              "香菜會擋住不吃香菜的人。可保留鈣鎂劑量，另做蔥花或原味，仍用同一袋重。",
+              "5入500元、一份100元高於一般粉漿。若康是美350元能穩定供貨，官網不必鎖在500元。",
+              "文案用早餐補鈣的毫克比較，不要寫治療骨鬆或保證等於一杯牛奶的吸收。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從女子漾的莎莎鬆餅新品整理追到威傳媒10月15日發表會，再用台南展售頁與康是美對鈣鎂毫克、47克乘5包和350元。膠原款4月已有品牌文，這筆不收。完整原料順序沒有對到包裝。",
+            "scoutDate": "2026-12-22"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "待確認。完整成分與過敏原沒有讀到。香菜是風味原料，對芫荽敏感者需要等包裝標示。",
+            "fullIngredientList": "待確認。沒有讀到包裝上的原料順序。威傳媒2026-10-16寫鈣鎂款添加天然來源檸檬酸鈣300毫克、鎂150毫克，風味用台灣香菜。台南健康展商品說明寫黃金鈣鎂比300:150毫克，並寫香菜（芫荽）。官網11月6日缺鈣文章討論的紅藻海藻鈣是另一段選購說明，沒有寫成這包粉的成分，不併入。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "300毫克。威傳媒寫一份這個數字。展售說明寫鈣鎂比300:150毫克。",
+                "brandedIngredient": "",
+                "name": "檸檬酸鈣"
+              },
+              {
+                "amountPerServing": "150毫克。出處同上。鎂的化合物名稱只有展售頁寫在比例裡，沒有另行列出。",
+                "brandedIngredient": "",
+                "name": "鎂"
+              },
+              {
+                "amountPerServing": "待確認。只有風味描述。",
+                "brandedIngredient": "",
+                "name": "香菜（芫荽）"
+              }
+            ],
+            "suggestedUsage": "威傳媒寫每包粉加約80毫升水，攪拌後下鍋，可再加蛋液。水量可調。沒有寫一天幾包。"
+          },
+          "id": "pmc-calcium-pancake",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-15",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.winnews.com.tw/283119/",
+              "https://www.twdreamlife.com/pmc/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "女子漾寫三款5入都是500元。官網商品頁這次沒有單獨打開鈣鎂款。",
+                "platform": "百醫生技官網",
+                "price": 500,
+                "url": "https://woman.udn.com/woman/story/123163/9819249"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "47克×5包。分類頁標價499元、售價350元。",
+                "platform": "康是美網購",
+                "price": 350,
+                "url": "https://shop.cosmed.com.tw/SalePage/Index/12115717"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "威傳媒寫2026年10月15日發表三款機能粉漿，莎莎在現場做了膠原香蕉鬆餅，隔天女子漾把系列放進美容保健新品。鈣鎂款5入500元、一份100元，康是美賣350元；同品牌膠原粉漿10入原價990元。差異是鹹香的香菜蛋餅加上標出的300毫克鈣與150毫克鎂，不是甜膠原飲。機會是正餐化、全家人一起吃，風險是膠原款在2026年4月20日的品牌文已經出現，所以這次只把10月15日一同發表、4月文沒有提到的鈣鎂款當新品，而且完整成分順序還沒有對到包裝。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "威傳媒用莎莎的膠原香蕉鬆餅當發表會畫面，內文同時介紹鈣鎂香菜款。",
+                "url": "https://www.winnews.com.tw/283119/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "莎莎",
+                "platform": "發表會",
+                "url": "https://www.winnews.com.tw/283119/"
+              },
+              {
+                "name": "林佳蓉",
+                "platform": "發表會",
+                "url": "https://www.winnews.com.tw/283119/"
+              }
+            ],
+            "keyMessaging": "早餐蛋餅就能補鈣，香菜風味，一份鈣鎂300比150毫克。",
+            "promotions": [
+              "女子漾寫5入500元，膠原款另有10入990元。",
+              "康是美分類頁標價499元、售價350元。"
+            ]
+          },
+          "names": {
+            "brand": "百醫生技",
+            "formFactor": "powder",
+            "productEn": "無英文品名。女子漾、威傳媒與官網選單只用中文品名。",
+            "productZh": "鳴哥機能鈣粉漿蛋餅粉",
+            "variant": "香菜風味，47克×5包"
+          },
+          "packaging": {
+            "flavours": [
+              "香菜（芫荽）"
+            ],
+            "formFactor": "預拌粉",
+            "packSize": "47克×5包",
+            "packagingNotes": "獨立粉包。一包約加80毫升水，可下鍋煎。康是美寫47克×5包。",
+            "servings": "5",
+            "userExperience": "待確認。沒有讀到買家對香菜味或餅皮口感的評價。發表會說香菜味道溫和，那是展售文案。",
+            "variants": [
+              "同系列還有膠原粉漿與B群粉漿。膠原款4月已有品牌文，不併入這筆。"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "威傳媒、女子漾、康是美",
+              "summary": "待確認。10月15至16日有發表會新聞，沒有讀到已售數或貼文數。"
+            },
+            "observedDate": "2026-12-22",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "康是美網購",
+              "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "粉漿蛋餅，一份對應檸檬酸鈣300毫克與鎂150毫克",
+              "香菜風味",
+              "5入，女子漾寫500元",
+              "發表會說高溫烹調後仍可檢出鈣、鎂，並提到SGS。這次沒有打開報告。"
+            ],
+            "marketingAngle": "把鈣鎂放進國民早餐蛋餅，用香菜而不是甜味機能粉。",
+            "targetAudience": "想從早餐補鈣、又不想吞鈣片的家庭。發表會點名兒童、青少年、外食上班族與年長者。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "47克×5包",
+            "price": 500,
+            "priceNote": "代表價用女子漾寫的5入500元。康是美分類頁是499元與350元，FindPrice也列350元。一份以一包計，500/5=100。發表會寫一包加約80毫升水煎成一份。",
+            "pricePerServing": 100,
+            "servings": 5
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-22",
+            "platforms": [
+              {
+                "platform": "康是美網購",
+                "rating": "待確認",
+                "ratingCount": "待確認。分類頁標已售完，沒有讀到星等。",
+                "url": "https://shop.cosmed.com.tw/SalePage/Index/12115717"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "威傳媒",
+              "title": "機能粉漿蛋餅發表會",
+              "url": "https://www.winnews.com.tw/283119/",
+              "whatItContributes": "2026-10-16寫前一日發表三款新品，鈣鎂款有檸檬酸鈣300毫克、鎂150毫克與香菜，並寫莎莎、林佳蓉出席。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "夢想誌",
+              "title": "百醫生技粉漿蛋餅粉系列",
+              "url": "https://www.twdreamlife.com/pmc/",
+              "whatItContributes": "2026-10-15的發表活動報導，交叉莎莎與三款配方方向。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "launch_news",
+              "publisher": "udn女子漾",
+              "title": "女子漾秋季新品整理",
+              "url": "https://woman.udn.com/woman/story/123163/9819249",
+              "whatItContributes": "5入500元，鈣鎂款寫台灣香菜，膠原款另有10入990元。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "trade_show",
+              "publisher": "台南健康展攤商頁",
+              "title": "台南健康展商品說明",
+              "url": "https://tnhealth-fair.top-link.com.tw/store/goods/169844",
+              "whatItContributes": "原價500元、現場275元，並寫鈣鎂300:150毫克、香菜與加熱後可檢出鈣鎂。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "ecommerce",
+              "publisher": "康是美",
+              "title": "康是美鬆餅粉分類",
+              "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89",
+              "whatItContributes": "47克×5包，標價499元、售價350元，頁面標已售完。"
+            },
+            {
+              "accessed": "2026-12-22",
+              "channel": "brand_site",
+              "publisher": "百醫生技",
+              "title": "同品牌膠原粉漿10入，用來對照而不是把鈣鎂款寫成4月舊品",
+              "url": "https://www.pmclifego.com.tw/zh-TW/blogs/update/functional_food_press_release",
+              "whatItContributes": "2026-04-20的文章只寫膠原粉漿已在賣。鈣鎂款沒有出現在那篇，所以這筆只收鈣鎂款。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-22",
+                "platform": "influencer",
+                "signal": "威傳媒2026-10-16寫前一日發表會，莎莎做膠原香蕉鬆餅，鈣鎂款寫檸檬酸鈣300毫克、鎂150毫克、香菜。",
+                "url": "https://www.winnews.com.tw/283119/"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "google",
+                "signal": "女子漾2026-10-16把三款粉漿寫成新品，5入500元，鈣鎂款點名台灣香菜。",
+                "url": "https://woman.udn.com/woman/story/123163/9819249"
+              },
+              {
+                "observedDate": "2026-12-22",
+                "platform": "other",
+                "signal": "康是美鬆餅粉分類列出鳴哥機能鈣粉漿蛋餅粉47克×5包，標價499元、售價350元，並標已售完。",
+                "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89"
+              }
+            ],
+            "whyTrending": "2026年10月15日的發表會把鈣鎂粉漿和莎莎的香蕉鬆餅放進同一則新聞，康是美已能查到47克乘5包。"
+          },
+          "vendor": {
+            "brandOwner": "百醫生技。威傳媒寫由營養師簡蕙琦於2022年創辦。官網頁尾地址在新北市新莊區新北大道四段187號15樓。",
+            "manufacturer": "未知個別工廠名。威傳媒寫品牌有自有製造體系，並通過ISO 22000與HACCP，沒有寫廠名。",
+            "taiwanImporterOrDistributor": "百醫生技。國產，官方商城與康是美網購有賣。客服電話頁尾為0800-060-777。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-22 保健新品"
+    },
+    {
+      "channelsCovered": [
         "brand_pr",
         "ecommerce",
         "news"
@@ -19053,6 +20542,301 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "黃金成長期、補營養、養體質若延伸成幫助長高、治療發育或改善疾病，有療效宣稱風險。這次讀到的新聞停在營養補給，沒有寫成核准功效。",
+        "claimedBenefits": [
+          "女版商品頁寫抓住黃金成長期、補足成長期關鍵所需、養出好氣色。",
+          "工商時報寫專為青春期營養補給，結合漢方與現代營養，獨立條裝方便攜帶。",
+          "經濟日報寫即日起10個據點可免費試用，沒有寫臨床效果。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "港香蘭",
+            "formFactor": "果凍，15克×15入",
+            "isThisProduct": true,
+            "keyIngredients": "頁面摘要：枸杞、紅棗、山藥、鈣、D3、K2、鐵、葉酸。毫克待確認。",
+            "name": "變大人精華凍（女）",
+            "price": "TWD 980",
+            "pricePerServing": "每日1包，TWD 65.33",
+            "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1"
+          },
+          {
+            "brand": "港香蘭",
+            "formFactor": "膠囊，90粒",
+            "isThisProduct": false,
+            "keyIngredients": "分類頁只有膠囊90粒與價格，成分這次沒有打開。",
+            "name": "變大人膠囊（女）",
+            "price": "TWD 1500",
+            "pricePerServing": "每日粒數待確認",
+            "url": "https://shop.biotanico.com.tw/categories/growth-care"
+          },
+          {
+            "brand": "百醫生技",
+            "formFactor": "粉，47克×5包",
+            "isThisProduct": false,
+            "keyIngredients": "發表會稿寫檸檬酸鈣300毫克、鎂150毫克。完整成分待確認。",
+            "name": "鳴哥機能鈣粉漿蛋餅粉",
+            "price": "女子漾寫5入TWD 500。康是美頁面為499元與350元。",
+            "pricePerServing": "以500元、5包計，TWD 100。",
+            "url": "https://woman.udn.com/woman/story/123163/9819249"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把女版每包的鈣、D3、K2、鐵、葉酸毫克印在商品頁。現在只有名稱，家長無法對照每日建議量。",
+          "果凍可以維持，但單條售價若能靠近30至40元，會比65元更接近點心而不是保健禮盒。",
+          "男女分配方是差異，文案應停在營養素不同，不要寫長高或轉骨療效。",
+          "同品牌已有90粒膠囊1500元。果凍若只是換劑型，需要用孩子實際吃完的比例來說明，而不是只寫無苦澀。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從工商時報2026-11-03的上市稿找到經濟日報同日稿，再打開官方女版商品頁與分類頁對價格和配方摘要。完整原料順序與毫克沒有。男版只當同系列對照，成分不併入女版。",
+        "scoutDate": "2026-12-22"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "女版頁面標奶蛋素。其他過敏原與完整警語待確認。試用活動寫未成年人應由家長或法定代理人申請，那是活動規則，不是食用警語。",
+        "fullIngredientList": "待確認。沒有讀到原料順序。女版商品頁摘要寫：枸杞、紅棗、山藥，以及鈣、D3、K2、鐵、葉酸。15克一包、15包、奶蛋素。男版是另一配方，商品頁摘要寫西洋參、黃耆、紅棗、黑棗，以及鈣、D3、K2、鋅，不併進這份成分表。各營養素毫克沒有。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。女版頁面有列名稱。",
+            "brandedIngredient": "",
+            "name": "枸杞"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "紅棗"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "山藥"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "鈣"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "維生素D3"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "維生素K2"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "鐵"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "葉酸"
+          }
+        ],
+        "suggestedUsage": "女版商品頁寫每天一包。沒有寫飯前或飯後。"
+      },
+      "id": "biotanico-growth-jelly",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-03",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ctee.com.tw/news/20261103701345-431205",
+          "https://money.udn.com/money/story/11799/9853584"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "女版15克×15入",
+            "platform": "港香蘭官方商城",
+            "price": 980,
+            "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "男版、女版單盒都標980元。3盒組標價2940元、售價2488元。",
+            "platform": "港香蘭官方商城",
+            "price": 980,
+            "url": "https://shop.biotanico.com.tw/categories/growth-care"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "工商時報與經濟日報都在2026年11月3日寫新品上市，試用活動拉到2027年1月31日，所以現在仍在檔期內。單盒980元、每日一包約65元，低於多數成人膠原飲的單包價格，也低於同品牌變大人膠囊90粒1500元的單盒價。差異是果凍與男女分草本，女版頁面寫鐵與葉酸，男版頁面寫鋅。機會是孩子不吞膠囊的使用情境，風險是黃金成長期若被寫成幫助長高就有宣稱問題，而且各營養素毫克與原料順序還沒有公開。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "經濟日報配圖說明寫新品上市、10個據點限量試用。",
+            "url": "https://money.udn.com/money/story/11799/9853584"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "每天一包抓住黃金成長期，果凍沒有苦澀。",
+        "promotions": [
+          "至2027-01-31，每買一盒加贈1條。",
+          "一次買兩盒以上，每盒900元，每盒仍加贈1條。",
+          "加入官方LINE可申請試用包，每人一份，活動頁寫送完為止。"
+        ]
+      },
+      "names": {
+        "brand": "港香蘭",
+        "formFactor": "other",
+        "productEn": "無英文品名。工商時報、經濟日報與官網只用中文品名。",
+        "productZh": "變大人精華凍",
+        "variant": "女｜15入，每包15克"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "果凍條",
+        "packSize": "15克×15入",
+        "packagingNotes": "獨立條裝。頁面寫Q彈、開封即食、奶蛋素。分類頁另有3盒與5盒組。",
+        "servings": "15",
+        "userExperience": "待確認。商品頁寫無苦澀、孩子接受度高，那是商品文案，不是買家評價。頁面沒有評價。",
+        "variants": [
+          "女版",
+          "男版。男版摘要是西洋參、黃耆、紅棗、黑棗與鈣、D3、K2、鋅。"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "工商時報、經濟日報、官方商城",
+          "summary": "待確認。11月3日有工商時報與經濟日報兩則上市稿，沒有讀到社群則數。女版商品頁曾顯示售完。"
+        },
+        "observedDate": "2026-12-22",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "港香蘭官方商城",
+          "url": "https://shop.biotanico.com.tw/categories/growth-care"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "15克果凍，頁面寫無苦澀、開封即食",
+          "女版用枸杞、紅棗、山藥，加上鈣、D3、K2、鐵、葉酸",
+          "男女分售，單盒都是980元、15入",
+          "上市同時有10個據點免費試用"
+        ],
+        "marketingAngle": "把青春期營養從膠囊改成果凍，用男女分配方與門市試用讓家長先拿一條。",
+        "targetAudience": "青春期孩子的家長。女版頁面寫女孩，男版另有配方。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "15克×15入",
+        "price": 980,
+        "priceNote": "女版單盒原價980元，與工商時報、經濟日報一致。商品頁寫每天一包，980/15=65.33。活動至2027-01-31：每盒加贈1條；兩盒以上每盒900元。贈條後的實際每日成本這次不另算。男版同價，配方不同。",
+        "pricePerServing": 65.33,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-22",
+        "platforms": [
+          {
+            "platform": "港香蘭官方商城",
+            "rating": "待確認",
+            "ratingCount": "頁面寫沒有評價。",
+            "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "工商時報",
+          "title": "港香蘭變大人精華凍新品上市",
+          "url": "https://www.ctee.com.tw/news/20261103701345-431205",
+          "whatItContributes": "2026-11-03上市、原價980元、兩盒900元、每盒加贈1條、試用至2027-01-31。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "經濟日報同日上市稿",
+          "url": "https://money.udn.com/money/story/11799/9853584",
+          "whatItContributes": "同一天交叉即日起試用與相同價格、贈品規則，並給出官方商城網址。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "brand_site",
+          "publisher": "港香蘭",
+          "title": "變大人精華凍女版商品頁",
+          "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1",
+          "whatItContributes": "女版15克、15入、980元、奶蛋素，以及枸杞、紅棗、山藥與鈣、D3、K2、鐵、葉酸的摘要。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "brand_site",
+          "publisher": "港香蘭",
+          "title": "成長通關分類頁",
+          "url": "https://shop.biotanico.com.tw/categories/growth-care",
+          "whatItContributes": "男版女版單盒980元，膠囊90粒1500元，3盒組2488元。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "brand_site",
+          "publisher": "港香蘭應用生技",
+          "title": "變大人精華凍免費試用活動辦法",
+          "url": "https://shop.biotanico.com.tw/pages/%E6%B8%AF%E9%A6%99%E8%98%AD%EF%BD%9C%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D%E5%85%8D%E8%B2%BB%E8%A9%A6%E7%94%A8%E6%B4%BB%E5%8B%95%E8%BE%A6%E6%B3%95",
+          "whatItContributes": "活動至2027-01-31、主辦單位公司全名。頁面寫即日起，沒有另寫一個上市日。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "工商時報2026-11-03寫新品上市，每盒原價980元，兩盒以上每盒900元，每盒加贈1條。",
+            "url": "https://www.ctee.com.tw/news/20261103701345-431205"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "經濟日報2026-11-03 16:03寫即日起10個據點限量試用，價格與贈條規則相同。",
+            "url": "https://money.udn.com/money/story/11799/9853584"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "other",
+            "signal": "女版15入商品頁標價980元，摘要寫枸杞、紅棗、山藥與鈣、D3、K2、鐵、葉酸，頁面曾顯示售完。",
+            "url": "https://shop.biotanico.com.tw/products/%E6%B8%AF%E9%A6%99%E8%98%AD%E8%AE%8A%E5%A4%A7%E4%BA%BA%E7%B2%BE%E8%8F%AF%E5%87%8D-1"
+          }
+        ],
+        "whyTrending": "工商時報與經濟日報都在2026年11月3日寫新品上市，並用10個據點免費試用拉到2027年1月31日。"
+      },
+      "vendor": {
+        "brandOwner": "港香蘭應用生技股份有限公司。試用活動辦法頁尾與經濟日報都這樣寫。",
+        "manufacturer": "未知。商品頁與兩則新聞都沒有寫工廠名。",
+        "taiwanImporterOrDistributor": "港香蘭應用生技股份有限公司。自有門市與官方商城販售，不是進口成品。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "飽足感若寫成減重或控制食慾，會超出這個穀物粉目前看得到的說法。這次沒有看到健康食品標章。",
         "claimedBenefits": [
           "日享傳媒寫這款含膳食纖維、喝起來更有飽足感。",
@@ -28210,6 +29994,305 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "淨荳、抗痘、改善暗沉若被理解成治療痤瘡或改變皮膚病理，有療效宣稱風險。品牌新聞自己已寫本產品為食品、非藥品、不具醫療效能。",
+        "claimedBenefits": [
+          "@cosme商品說明寫淨荳舒緩、改善暗沉、調理油光、細緻膚況。",
+          "@cosme新聞寫維生素A、菸鹼醯胺與酵母鋅有助維持皮膚與黏膜的正常健康。",
+          "女子漾寫這是給油光、粉刺困擾族群的每日一包機能飲，並提醒不能直接治療青春痘。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "NARUKO 牛爾親研",
+            "formFactor": "飲品。組合頁寫25毫升×7入。",
+            "isThisProduct": true,
+            "keyIngredients": "新聞列橄欖果、桔梗、玉米鬚、洋甘菊、金銀花、維生素A、菸鹼醯胺、酵母鋅、維生素C、櫻花萃取、冰晶番茄。毫克待確認。",
+            "name": "OUT荳發光美姬飲",
+            "price": "定價TWD 560",
+            "pricePerServing": "若7入每日1包，TWD 80",
+            "url": "https://www.cosme.net.tw/products/130004"
+          },
+          {
+            "brand": "m2 美度",
+            "formFactor": "飲品，8入",
+            "isThisProduct": false,
+            "keyIngredients": "全聯頁特色寫6000毫克濃密型雙胜膠原，並列鮭魚精巢萃取物。",
+            "name": "超能膠原新生飲",
+            "price": "全聯標價TWD 1380，特價780。",
+            "pricePerServing": "以1380元、8包、每日1包計，TWD 172.5。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/991148"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "飲品，10袋",
+            "isThisProduct": false,
+            "keyIngredients": "官網標題寫12000毫克膠原蛋白與燕窩萃取。",
+            "name": "水潤極光EX12000膠原飲",
+            "price": "TWD 1380。同頁另見1680。",
+            "pricePerServing": "若一袋一份，TWD 138。",
+            "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "先把原料順序和維生素A、菸鹼醯胺、鋅、維生素C的每包含量印在銷售頁。現在只有名稱。",
+          "7入、每包80元的定價可以做成14入補充包，讓保養品牌的月用量更接近一個保養週期。",
+          "文案改寫成每日營養補充，不要用淨荳、抗痘當主標。女子漾已提醒不能治療青春痘。",
+          "若要和茶樹保養分開賣，可做不含保養療效字眼的油切外食版，成分仍要把毫克寫清。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "先在@cosme商品頁看到上市日期2026-10-15與560元，再用同站新聞、女子漾與Beauty321交叉成分名稱，最後用FindPrice上的蝦皮組合名稱補25毫升乘7入。完整原料順序沒有。",
+        "scoutDate": "2026-12-22"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "@cosme新聞寫：本產品為食品，非藥品，不具醫療效能，不得取代正常飲食。請依建議攝取量食用，勿過量。特殊體質、孕婦或服藥中者，食用前先諮詢醫師或營養師。完整過敏原待確認。",
+        "fullIngredientList": "待確認。沒有讀到原料順序。@cosme新聞與女子漾列出的名稱是：專利橄欖果萃取、桔梗、玉米鬚、洋甘菊、金銀花、維生素A、菸鹼醯胺（B3）、酵母鋅、維生素C、專利日本櫻花萃取、專利冰晶番茄。各項毫克沒有。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "專利橄欖果萃取"
+          },
+          {
+            "amountPerServing": "待確認。新聞寫為五重草本的其中幾項，沒有分開標毫克。",
+            "brandedIngredient": "",
+            "name": "桔梗、玉米鬚、洋甘菊、金銀花"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "維生素A"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "菸鹼醯胺（維生素B3）"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "酵母鋅"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "專利日本櫻花萃取"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "專利冰晶番茄"
+          }
+        ],
+        "suggestedUsage": "新聞寫每日一包。沒有寫飯前或飯後。"
+      },
+      "id": "naruko-outdou-glow-drink",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-15",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/products/130004",
+          "https://www.cosme.net.tw/beautynews/31198"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "頁面沒有寫入數。定價560元。",
+            "platform": "@cosme",
+            "price": 560,
+            "url": "https://www.cosme.net.tw/products/130004"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "分類頁標題寫搶先購275元起，沒有寫這是單盒還是組合價。",
+            "platform": "NARUKO官網",
+            "price": 275,
+            "url": "https://www.naruko.com.tw/v2/official/SalePageCategory/602815"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "組合：發光美姬飲25毫升×7入1盒，加茶樹晚安凍膜80克。465元是組合價。",
+            "platform": "蝦皮商城（FindPrice轉列）",
+            "price": 465,
+            "url": "https://www.findprice.com.tw/fg/%E3%80%90NARUKO%E7%89%9B%E7%88%BE%E3%80%91OUT%E8%8D%B3%21%E7%99%BC%E5%85%89%E7%BE%8E%E5%A7%AC%E9%A3%B225ml%2A7%E5%85%A5%281%E9%87%92%29%2B%E8%8C%B6%E6%A8%B9%E7%97%98%E7%97%98%E7%B2%89%E5%88%BA%E8%AA%BF%E7%90%86%E6%99%9A%E5%AE%89%E5%87%8D%E8%86%9C80g%28%E7%97%98%E7%97%98%2F%E7%B2%89%E5%88%BA%2F%E7%BE%8E%E9%A1%8F%29"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年10月15日@cosme登錄上市日，隔天女子漾與Beauty321都把它放進秋季內服新品，所以熱度來自保養媒體而不是藥局補貨。定價560元、若7入每日一包則每包80元，低於這次讀到的1380元8入膠原飲，也不是以膠原毫克計價。差異是它不拼膠原毫克，而用油痘、暗沉與茶樹保養的既有客群。機會是保養品牌的回購客，風險是淨荳、抗荳文句容易被看成療效，而且完整成分順序與毫克這次沒有讀到。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "@cosme品牌新聞用淨、亮、美三段說明五重草本、維生素A／B3／鋅與櫻花、冰晶番茄。",
+            "url": "https://www.cosme.net.tw/beautynews/31198"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "每日一包，抗痘不要只靠擦。",
+        "promotions": [
+          "官網分類頁標題寫搶先購275元起。",
+          "FindPrice轉列的蝦皮組合是美姬飲7入加茶樹晚安凍膜，465元。",
+          "@cosme與女子漾的單品定價是560元。"
+        ]
+      },
+      "names": {
+        "brand": "NARUKO 牛爾親研",
+        "formFactor": "drink",
+        "productEn": "無英文品名。@cosme、女子漾與官網分類頁只用中文品名。",
+        "productZh": "OUT荳發光美姬飲",
+        "variant": "25毫升×7入"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "小包飲品",
+        "packSize": "25毫升×7入。入數來自組合商品名稱。",
+        "packagingNotes": "新聞寫獨立包裝，可放通勤與外出。官網分類頁沒有展開單盒規格。",
+        "servings": "7。新聞寫每日一包。",
+        "userExperience": "待確認。@cosme買過則數是0，沒有口味或順口度的評價。",
+        "variants": []
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "@cosme商品頁，2026-12-22",
+          "summary": "@cosme商品頁人氣40、升火6、買過0。沒有讀到蝦皮已售數。"
+        },
+        "observedDate": "2026-12-22",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "@cosme",
+          "url": "https://www.cosme.net.tw/products/130004"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "保養品牌跨到每日一包的機能飲",
+          "文案把11項營養素分成淨、亮、美",
+          "定價560元，組合頁寫25毫升乘7入",
+          "建議搭配茶樹系列保養"
+        ],
+        "marketingAngle": "抗痘不要只擦，改成每天一包的內服，接在茶樹保養後面賣。",
+        "targetAudience": "油光、粉刺與反覆長痘困擾，同時已在用茶樹保養的人。新聞也點名熬夜與外食的上班族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "25毫升×7入",
+        "price": 560,
+        "priceNote": "代表價用@cosme與女子漾的定價560元。入數來自FindPrice上蝦皮組合商品名稱「25ml*7入(1盒)」，不是單盒頁的規格表。若每日1包，560/7=80。官網分類頁另寫搶先購275元起，沒有採用為代表價。",
+        "pricePerServing": 80,
+        "servings": 7
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。買過則數是0，沒有評價內文。"
+        ],
+        "observedDate": "2026-12-22",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "人氣40、升火6。不是星等。",
+            "ratingCount": "買過0",
+            "url": "https://www.cosme.net.tw/products/130004"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme OUT荳發光美姬飲商品頁",
+          "url": "https://www.cosme.net.tw/products/130004",
+          "whatItContributes": "上市日期2026.10.15、定價560元、人氣40、升火6、買過0。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "brand_pr",
+          "publisher": "@cosme／NARUKO提供",
+          "title": "@cosme品牌新聞：OUT荳發光美姬飲",
+          "url": "https://www.cosme.net.tw/beautynews/31198",
+          "whatItContributes": "2026.10.15的成分名稱、每日一包，以及食品非藥品的警語。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "udn女子漾",
+          "title": "女子漾2026美容保健4大新品",
+          "url": "https://woman.udn.com/woman/story/123163/9819249",
+          "whatItContributes": "2026-10-16仍稱新品，定價560元，並提醒不能治療青春痘。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "Beauty321",
+          "title": "Beauty321油痘肌報導",
+          "url": "https://www.beauty321.com/post/73467",
+          "whatItContributes": "2026-10-16交叉五重草本與維生素A、B3、鋅的說法。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "ecommerce",
+          "publisher": "FindPrice／蝦皮商城",
+          "title": "FindPrice轉列蝦皮組合商品名",
+          "url": "https://www.findprice.com.tw/fg/%E3%80%90NARUKO%E7%89%9B%E7%88%BE%E3%80%91OUT%E8%8D%B3%21%E7%99%BC%E5%85%89%E7%BE%8E%E5%A7%AC%E9%A3%B225ml%2A7%E5%85%A5%281%E9%87%92%29%2B%E8%8C%B6%E6%A8%B9%E7%97%98%E7%97%98%E7%B2%89%E5%88%BA%E8%AA%BF%E7%90%86%E6%99%9A%E5%AE%89%E5%87%8D%E8%86%9C80g%28%E7%97%98%E7%97%98%2F%E7%B2%89%E5%88%BA%2F%E7%BE%8E%E9%A1%8F%29",
+          "whatItContributes": "商品名稱寫25毫升×7入，組合價465元。入數只在組合名稱出現。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-22",
+            "platform": "other",
+            "signal": "2026-12-22讀到上市日期2026.10.15、價格560元，人氣40、升火6、買過0。",
+            "url": "https://www.cosme.net.tw/products/130004"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "女子漾2026-10-16把OUT荳發光美姬飲列為2026秋季新品，定價560元。",
+            "url": "https://woman.udn.com/woman/story/123163/9819249"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "Beauty321於2026-10-16寫這款以五重草本加維生素A、B3與鋅做內在補給。",
+            "url": "https://www.beauty321.com/post/73467"
+          }
+        ],
+        "whyTrending": "@cosme把上市日標成2026年10月15日，隔天女子漾把這款放進秋季四款內服美容新品。"
+      },
+      "vendor": {
+        "brandOwner": "官網頁尾為塞席爾商美之本國際有限公司台灣分公司。",
+        "manufacturer": "未知。這次讀到的商品頁沒有寫製造廠。",
+        "taiwanImporterOrDistributor": "塞席爾商美之本國際有限公司台灣分公司。商品在台灣官網、@cosme與蝦皮商城販售。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "7天有感、豐潤、青春、有效吸收都像美容效果。試用徵文寫有人體實驗，本研究沒有核對試驗報告。食品若把短期美容寫成確定效果，有宣稱風險。",
         "claimedBenefits": [
           "品牌說每包6000毫克極美雙胜膠原，分子量小於500Da，訴求高效吸收。",
@@ -30179,6 +32262,295 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "統一企業股份有限公司。經濟部智慧財產局商標資料寫奧雷特商標權人為統一企業，註冊日期2023-12-16。",
         "manufacturer": "未知個別工廠名。這次新聞與通路文沒有寫製造廠。",
         "taiwanImporterOrDistributor": "統一企業股份有限公司。商標權人與2026年9月順暢氣泡飲的ETtoday廣編都寫統一提供。國產飲料，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "支持骨骼健康、相當於一杯牛奶若被寫成治療骨鬆或保證吸收，有宣稱風險。展售說明是賣方句子，這次沒有看到核准字號。",
+        "claimedBenefits": [
+          "威傳媒轉述一份可補充相當於一杯牛奶的鈣含量，並寫鈣鎂比有助維持神經與肌肉正常功能、支持骨骼健康。",
+          "台南健康展商品說明寫通過SGS，加熱後可檢出鈣、鎂。",
+          "女子漾只把香菜鈣鎂款列為系列口味，沒有另寫療效。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "百醫生技",
+            "formFactor": "粉，47克×5包",
+            "isThisProduct": true,
+            "keyIngredients": "檸檬酸鈣300毫克、鎂150毫克、香菜。完整順序待確認。",
+            "name": "鳴哥機能鈣粉漿蛋餅粉",
+            "price": "TWD 500。康是美350元。",
+            "pricePerServing": "以500元、5包計，TWD 100",
+            "url": "https://www.winnews.com.tw/283119/"
+          },
+          {
+            "brand": "百醫生技",
+            "formFactor": "粉，56克×10包",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫每份德國膠原胜肽6000毫克、蛋白質9.8公克。來源為豬。",
+            "name": "鳴哥機能Trucolla膠原粉漿蛋餅粉",
+            "price": "原價TWD 990，售價693。",
+            "pricePerServing": "以990元、10包計，TWD 99。",
+            "url": "https://www.pmclifego.com.tw/zh-TW/products/collageneggcake10-lineshopping"
+          },
+          {
+            "brand": "聯華製粉",
+            "formFactor": "粉，250克",
+            "isThisProduct": false,
+            "keyIngredients": "一般粉漿。這次沒有抄成分，也沒有機能鈣鎂標示。",
+            "name": "水手牌粉漿蛋餅粉",
+            "price": "待確認。FindPrice有列出全聯品項，價格沒有對到這一列。",
+            "pricePerServing": "待確認",
+            "url": "https://www.findprice.com.tw/a/%E7%B2%89%E6%BC%BF%E8%9B%8B%E9%A4%85%E7%B2%89"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把完整原料順序與每包含量放上商品頁。現在300毫克與150毫克只出現在新聞和展售說明。",
+          "香菜會擋住不吃香菜的人。可保留鈣鎂劑量，另做蔥花或原味，仍用同一袋重。",
+          "5入500元、一份100元高於一般粉漿。若康是美350元能穩定供貨，官網不必鎖在500元。",
+          "文案用早餐補鈣的毫克比較，不要寫治療骨鬆或保證等於一杯牛奶的吸收。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從女子漾的莎莎鬆餅新品整理追到威傳媒10月15日發表會，再用台南展售頁與康是美對鈣鎂毫克、47克乘5包和350元。膠原款4月已有品牌文，這筆不收。完整原料順序沒有對到包裝。",
+        "scoutDate": "2026-12-22"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "待確認。完整成分與過敏原沒有讀到。香菜是風味原料，對芫荽敏感者需要等包裝標示。",
+        "fullIngredientList": "待確認。沒有讀到包裝上的原料順序。威傳媒2026-10-16寫鈣鎂款添加天然來源檸檬酸鈣300毫克、鎂150毫克，風味用台灣香菜。台南健康展商品說明寫黃金鈣鎂比300:150毫克，並寫香菜（芫荽）。官網11月6日缺鈣文章討論的紅藻海藻鈣是另一段選購說明，沒有寫成這包粉的成分，不併入。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "300毫克。威傳媒寫一份這個數字。展售說明寫鈣鎂比300:150毫克。",
+            "brandedIngredient": "",
+            "name": "檸檬酸鈣"
+          },
+          {
+            "amountPerServing": "150毫克。出處同上。鎂的化合物名稱只有展售頁寫在比例裡，沒有另行列出。",
+            "brandedIngredient": "",
+            "name": "鎂"
+          },
+          {
+            "amountPerServing": "待確認。只有風味描述。",
+            "brandedIngredient": "",
+            "name": "香菜（芫荽）"
+          }
+        ],
+        "suggestedUsage": "威傳媒寫每包粉加約80毫升水，攪拌後下鍋，可再加蛋液。水量可調。沒有寫一天幾包。"
+      },
+      "id": "pmc-calcium-pancake",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-15",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.winnews.com.tw/283119/",
+          "https://www.twdreamlife.com/pmc/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "女子漾寫三款5入都是500元。官網商品頁這次沒有單獨打開鈣鎂款。",
+            "platform": "百醫生技官網",
+            "price": 500,
+            "url": "https://woman.udn.com/woman/story/123163/9819249"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "47克×5包。分類頁標價499元、售價350元。",
+            "platform": "康是美網購",
+            "price": 350,
+            "url": "https://shop.cosmed.com.tw/SalePage/Index/12115717"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "威傳媒寫2026年10月15日發表三款機能粉漿，莎莎在現場做了膠原香蕉鬆餅，隔天女子漾把系列放進美容保健新品。鈣鎂款5入500元、一份100元，康是美賣350元；同品牌膠原粉漿10入原價990元。差異是鹹香的香菜蛋餅加上標出的300毫克鈣與150毫克鎂，不是甜膠原飲。機會是正餐化、全家人一起吃，風險是膠原款在2026年4月20日的品牌文已經出現，所以這次只把10月15日一同發表、4月文沒有提到的鈣鎂款當新品，而且完整成分順序還沒有對到包裝。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "威傳媒用莎莎的膠原香蕉鬆餅當發表會畫面，內文同時介紹鈣鎂香菜款。",
+            "url": "https://www.winnews.com.tw/283119/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "莎莎",
+            "platform": "發表會",
+            "url": "https://www.winnews.com.tw/283119/"
+          },
+          {
+            "name": "林佳蓉",
+            "platform": "發表會",
+            "url": "https://www.winnews.com.tw/283119/"
+          }
+        ],
+        "keyMessaging": "早餐蛋餅就能補鈣，香菜風味，一份鈣鎂300比150毫克。",
+        "promotions": [
+          "女子漾寫5入500元，膠原款另有10入990元。",
+          "康是美分類頁標價499元、售價350元。"
+        ]
+      },
+      "names": {
+        "brand": "百醫生技",
+        "formFactor": "powder",
+        "productEn": "無英文品名。女子漾、威傳媒與官網選單只用中文品名。",
+        "productZh": "鳴哥機能鈣粉漿蛋餅粉",
+        "variant": "香菜風味，47克×5包"
+      },
+      "packaging": {
+        "flavours": [
+          "香菜（芫荽）"
+        ],
+        "formFactor": "預拌粉",
+        "packSize": "47克×5包",
+        "packagingNotes": "獨立粉包。一包約加80毫升水，可下鍋煎。康是美寫47克×5包。",
+        "servings": "5",
+        "userExperience": "待確認。沒有讀到買家對香菜味或餅皮口感的評價。發表會說香菜味道溫和，那是展售文案。",
+        "variants": [
+          "同系列還有膠原粉漿與B群粉漿。膠原款4月已有品牌文，不併入這筆。"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "威傳媒、女子漾、康是美",
+          "summary": "待確認。10月15至16日有發表會新聞，沒有讀到已售數或貼文數。"
+        },
+        "observedDate": "2026-12-22",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "康是美網購",
+          "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "粉漿蛋餅，一份對應檸檬酸鈣300毫克與鎂150毫克",
+          "香菜風味",
+          "5入，女子漾寫500元",
+          "發表會說高溫烹調後仍可檢出鈣、鎂，並提到SGS。這次沒有打開報告。"
+        ],
+        "marketingAngle": "把鈣鎂放進國民早餐蛋餅，用香菜而不是甜味機能粉。",
+        "targetAudience": "想從早餐補鈣、又不想吞鈣片的家庭。發表會點名兒童、青少年、外食上班族與年長者。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "47克×5包",
+        "price": 500,
+        "priceNote": "代表價用女子漾寫的5入500元。康是美分類頁是499元與350元，FindPrice也列350元。一份以一包計，500/5=100。發表會寫一包加約80毫升水煎成一份。",
+        "pricePerServing": 100,
+        "servings": 5
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-22",
+        "platforms": [
+          {
+            "platform": "康是美網購",
+            "rating": "待確認",
+            "ratingCount": "待確認。分類頁標已售完，沒有讀到星等。",
+            "url": "https://shop.cosmed.com.tw/SalePage/Index/12115717"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "威傳媒",
+          "title": "機能粉漿蛋餅發表會",
+          "url": "https://www.winnews.com.tw/283119/",
+          "whatItContributes": "2026-10-16寫前一日發表三款新品，鈣鎂款有檸檬酸鈣300毫克、鎂150毫克與香菜，並寫莎莎、林佳蓉出席。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "夢想誌",
+          "title": "百醫生技粉漿蛋餅粉系列",
+          "url": "https://www.twdreamlife.com/pmc/",
+          "whatItContributes": "2026-10-15的發表活動報導，交叉莎莎與三款配方方向。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "udn女子漾",
+          "title": "女子漾秋季新品整理",
+          "url": "https://woman.udn.com/woman/story/123163/9819249",
+          "whatItContributes": "5入500元，鈣鎂款寫台灣香菜，膠原款另有10入990元。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "trade_show",
+          "publisher": "台南健康展攤商頁",
+          "title": "台南健康展商品說明",
+          "url": "https://tnhealth-fair.top-link.com.tw/store/goods/169844",
+          "whatItContributes": "原價500元、現場275元，並寫鈣鎂300:150毫克、香菜與加熱後可檢出鈣鎂。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "ecommerce",
+          "publisher": "康是美",
+          "title": "康是美鬆餅粉分類",
+          "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89",
+          "whatItContributes": "47克×5包，標價499元、售價350元，頁面標已售完。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "brand_site",
+          "publisher": "百醫生技",
+          "title": "同品牌膠原粉漿10入，用來對照而不是把鈣鎂款寫成4月舊品",
+          "url": "https://www.pmclifego.com.tw/zh-TW/blogs/update/functional_food_press_release",
+          "whatItContributes": "2026-04-20的文章只寫膠原粉漿已在賣。鈣鎂款沒有出現在那篇，所以這筆只收鈣鎂款。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-22",
+            "platform": "influencer",
+            "signal": "威傳媒2026-10-16寫前一日發表會，莎莎做膠原香蕉鬆餅，鈣鎂款寫檸檬酸鈣300毫克、鎂150毫克、香菜。",
+            "url": "https://www.winnews.com.tw/283119/"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "女子漾2026-10-16把三款粉漿寫成新品，5入500元，鈣鎂款點名台灣香菜。",
+            "url": "https://woman.udn.com/woman/story/123163/9819249"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "other",
+            "signal": "康是美鬆餅粉分類列出鳴哥機能鈣粉漿蛋餅粉47克×5包，標價499元、售價350元，並標已售完。",
+            "url": "https://shop.cosmed.com.tw/tagCategory/%E9%AC%86%E9%A4%85%E7%B2%89"
+          }
+        ],
+        "whyTrending": "2026年10月15日的發表會把鈣鎂粉漿和莎莎的香蕉鬆餅放進同一則新聞，康是美已能查到47克乘5包。"
+      },
+      "vendor": {
+        "brandOwner": "百醫生技。威傳媒寫由營養師簡蕙琦於2022年創辦。官網頁尾地址在新北市新莊區新北大道四段187號15樓。",
+        "manufacturer": "未知個別工廠名。威傳媒寫品牌有自有製造體系，並通過ISO 22000與HACCP，沒有寫廠名。",
+        "taiwanImporterOrDistributor": "百醫生技。國產，官方商城與康是美網購有賣。客服電話頁尾為0800-060-777。"
       }
     },
     {
@@ -33903,6 +36275,598 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "佳格食品股份有限公司",
         "manufacturer": "佳格食品股份有限公司。好市多頁把製造/進口商寫成這家，地址是桃園市大園區和平西路一段369號。",
         "taiwanImporterOrDistributor": "佳格食品股份有限公司。好市多頁食品業登錄字號 A-122102473-00000-9。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "晶亮、光盾、防護螢幕傷害等句子若寫成改善眼睛疾病或治療視覺疲勞，有療效宣稱風險。目前讀到的食用方式頁沒有把這些句子寫成核准功效。",
+        "claimedBenefits": [
+          "官網寫晶采、光盾與3加3一次到位，並寫葉黃素、玉米黃素、消旋玉米黃素10:2:10。",
+          "睿傳媒寫BB葉黃素結合光盾專利蟲草素及消旋玉米黃素MZ12，對象是3C螢幕使用者。",
+          "販奇網寫國際發明展金獎與第三方檢驗合格、無重金屬及西藥殘留。這次沒有打開報告。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "TIKO 提刻",
+            "formFactor": "液態植物膠囊，30顆",
+            "isThisProduct": true,
+            "keyIngredients": "金盞花萃取油含葉黃素與玉米黃素。官網比例10:2:10。毫克待確認。另有蛹蟲草、蝦紅素、亞麻仁油。",
+            "name": "晶采BB金盞花葉黃素",
+            "price": "TWD 1380。劃線價1980。",
+            "pricePerServing": "以1顆一份計，TWD 46",
+            "url": "https://www.tiko.love/products/tiko-my-light"
+          },
+          {
+            "brand": "Happy Habit 每日衡好",
+            "formFactor": "膠囊，30顆",
+            "isThisProduct": false,
+            "keyIngredients": "頁面寫美國專利FloraGLO葉黃素。每顆毫克這次沒有重抄。",
+            "name": "每日衡好葉黃素",
+            "price": "TWD 990",
+            "pricePerServing": "若每日顆數未在這次頁面確認，先不換算每日成本。以30顆計每顆TWD 33。",
+            "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein"
+          },
+          {
+            "brand": "悠活原力",
+            "formFactor": "膠囊，30粒",
+            "isThisProduct": false,
+            "keyIngredients": "頁面標題寫FloraGLO與蝦紅素，30粒。毫克這次沒有重抄。",
+            "name": "FloraGLO加蝦紅素",
+            "price": "優惠價TWD 1180，另一標價1380。",
+            "pricePerServing": "以1180元、30粒、1粒一份計，TWD 39.33。",
+            "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每顆葉黃素、玉米黃素與消旋玉米黃素的毫克寫出來。只有10:2:10時，消費者無法和每2顆10毫克的產品比。",
+          "若要避開蟲草的孕婦與兒童限制，可做不含蛹蟲草的清爽版，把對象放回一般3C成人。",
+          "價格可對準30顆990至1180元。1380元需要用公開毫克而不是獎項來解釋。",
+          "膠囊色素已列食用色素與二氧化鈦，若要做差異，可改透明植物膠囊並減少著色劑。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從6月11日發表會新聞看到BB葉黃素與三胜肽飲同時亮相，再打開官網、販奇網與希望商店對價格與成分。三個賣場的售價都是1380元。毫克仍沒有。",
+        "scoutDate": "2026-12-22"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含麩質之穀物、大豆及其製品。添加蛹蟲草子實體粉，不建議嬰幼兒、兒童、孕婦與真菌過敏者使用。膠囊著色劑含食用紅色四十號、藍色一號、黃色四號、黃色五號與二氧化鈦。",
+        "fullIngredientList": "亞麻仁油、金盞花萃取油(含葉黃素、玉米黃素；葵花籽油、金盞花萃取物)、菸鹼醯胺、維生素E油、維生素A粉【乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E(抗氧化劑)】、蛹蟲草子實體粉【Cordyceps militaris (L. ex Fr.) Link，固態培養】、藍莓萃取物(含多酚；藍莓萃取物、麥芽糊精)、本多酸鈣、維生素B1、維生素B6、維生素B2、米糠大豆發酵物(糊精、米糠及大豆發酵物)、余甘子萃取物、紅藻萃取物(含蝦紅素；紅藻萃取物、糊精)、流行鏈球菌發酵物(含透明質酸鈉)、葡萄萃取物(含白藜蘆醇；葡萄皮萃取物、葡萄籽萃取物)、葉酸、生物素、維生素B12。食品添加物：羥丙基甲基纖維素、純水、鹿角菜膠、食用紅色四十號、氯化鉀、食用藍色一號、二氧化鈦、食用黃色四號、食用黃色五號。原文抄自販奇網。希望商店的成分用字略有不同，毫克仍沒有寫出。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。官網文案寫與玉米黃素、消旋玉米黃素的比例為10:2:10，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "葉黃素"
+          },
+          {
+            "amountPerServing": "待確認。只見到10:2:10這組比例。",
+            "brandedIngredient": "",
+            "name": "玉米黃素"
+          },
+          {
+            "amountPerServing": "待確認。比例文案有寫，成分順序沒有單獨列出毫克。",
+            "brandedIngredient": "新聞寫MZ12",
+            "name": "消旋玉米黃素"
+          },
+          {
+            "amountPerServing": "待確認",
+            "brandedIngredient": "",
+            "name": "蛹蟲草子實體粉"
+          },
+          {
+            "amountPerServing": "待確認。寫在紅藻萃取物括號內。",
+            "brandedIngredient": "",
+            "name": "蝦紅素"
+          }
+        ],
+        "suggestedUsage": "販奇網與希望商店：每日1至2次，每次1顆，一日請勿超過2顆。搭配冷溫開水，飯前飯後皆可。"
+      },
+      "id": "tiko-bb-lutein",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-06-11",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://money.udn.com/money/story/11799/9581159",
+          "https://www.right-media.news/archives/216319"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30顆。劃線價1980元。",
+            "platform": "TIKO官網",
+            "price": 1380,
+            "url": "https://www.tiko.love/products/tiko-my-light"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30顆。頁面另寫1980元。",
+            "platform": "希望商店",
+            "price": 1380,
+            "url": "https://myhope.com.tw/product-920"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30顆。頁面另見3960元，沒有當成原價使用。",
+            "platform": "販奇網",
+            "price": 1380,
+            "url": "https://www.fancynet.com.tw/product/detail17830"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款與三胜肽飲同一天在2026年6月11日發表，葉黃素仍是台灣保健的前段品類，所以發表會用它補3C情境。每日衡好30顆是990元、悠活原力30顆優惠價1180元，這款30顆1380元、每粒46元，落在中高價。差異是行銷寫10:2:10，並把蛹蟲草與亞麻仁油放進同一顆液態膠囊，但葉黃素毫克沒有寫在讀到的成分順序裡。機會是素食膠囊與螢幕族切角，風險是沒有毫克就無法和已標出每顆含量的產品比劑量，而且蟲草讓孕婦與兒童被品牌自己排除。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用頂規配方、光盾專利與10:2:10黃金配比做商品首屏。",
+            "url": "https://www.tiko.love/products/tiko-my-light"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "鳳小岳",
+            "platform": "發表會／新聞",
+            "url": "https://money.udn.com/money/story/11799/9581159"
+          }
+        ],
+        "keyMessaging": "10:2:10、液態植物膠囊、3C晶采。",
+        "promotions": [
+          "官網售價1380元、劃線價1980元，結帳文案同樣寫初次見面滿千折百。",
+          "希望商店售價1380元、另一標價1980元。"
+        ]
+      },
+      "names": {
+        "brand": "TIKO 提刻",
+        "formFactor": "capsule",
+        "productEn": "Marigold Extract Lutein Capsules。官網英文標題為 TIKO my Light。",
+        "productZh": "晶采BB金盞花葉黃素",
+        "variant": "30顆"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "液態植物膠囊",
+        "packSize": "30顆",
+        "packagingNotes": "販奇網寫植物液態膠囊，膠囊著色。保存期限3年，未開封。",
+        "servings": "30。以每次1顆計。每日可吃1或2顆。",
+        "userExperience": "待確認。沒有讀到吞服或氣味的評價。",
+        "variants": [
+          "官網另有EX PLUS晶采BB，售價4680至4880元，這次沒有併入。"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "經濟日報、睿傳媒",
+          "summary": "待確認。討論主要出現在6月發表會新聞，沒有讀到貼文數或已售數。"
+        },
+        "observedDate": "2026-12-22",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "TIKO官網",
+          "url": "https://www.tiko.love/products/tiko-my-light"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "液態植物膠囊，販奇網寫素食可食",
+          "官網用葉黃素、玉米黃素、消旋玉米黃素10:2:10做配比",
+          "成分有亞麻仁油、蛹蟲草、蝦紅素與B群",
+          "30顆售價1380元"
+        ],
+        "marketingAngle": "用3C光害與三色黃斑色素配比，把葉黃素做成可跟美容飲一起賣的植物膠囊。",
+        "targetAudience": "長時間看螢幕、想用植物膠囊補充葉黃素的成人。品牌自己不建議嬰幼兒、兒童、孕婦與真菌過敏者。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30顆",
+        "price": 1380,
+        "priceNote": "官網、希望商店與販奇網的售價都是1380元。官網劃線價1980元。食用方式是每日1至2次、每次1顆、一日不超過2顆。這裡以1顆為一份，1380/30=46。若每日吃2顆，每日成本92元，一盒15天。",
+        "pricePerServing": 46,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-22",
+        "platforms": [
+          {
+            "platform": "TIKO官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.tiko.love/products/tiko-my-light"
+          },
+          {
+            "platform": "販奇網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.fancynet.com.tw/product/detail17830"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "經濟日報回述6月11日發表會談BB葉黃素",
+          "url": "https://money.udn.com/money/story/11799/9581159",
+          "whatItContributes": "把BB葉黃素和6月11日W飯店發表會、鳳小岳連在一起。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "睿傳媒",
+          "title": "睿傳媒光養理念發表會",
+          "url": "https://www.right-media.news/archives/216319",
+          "whatItContributes": "寫BB葉黃素與三胜肽飲同步在發表會亮相，並提到MZ12與B群。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "ecommerce",
+          "publisher": "販奇網",
+          "title": "販奇網晶采BB金盞花葉黃素規格",
+          "url": "https://www.fancynet.com.tw/product/detail17830",
+          "whatItContributes": "完整成分順序、添加物、每日1至2顆、30顆與1380元。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "brand_site",
+          "publisher": "TIKO",
+          "title": "TIKO my Light官網",
+          "url": "https://www.tiko.love/products/tiko-my-light",
+          "whatItContributes": "10:2:10文案、1380元與1980元、30顆。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "ecommerce",
+          "publisher": "希望商店",
+          "title": "希望商店晶采BB金盞花葉黃素",
+          "url": "https://myhope.com.tw/product-920",
+          "whatItContributes": "交叉成分用字、食用方式與1380元售價。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "經濟日報2026-06-23寫鳳小岳在6月11日發表會談BB葉黃素。",
+            "url": "https://money.udn.com/money/story/11799/9581159"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "睿傳媒2026-06-12寫同步上市的提刻BB葉黃素，並寫消旋玉米黃素MZ12與B群。",
+            "url": "https://www.right-media.news/archives/216319"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "other",
+            "signal": "官網商品頁仍在，售價1380元、劃線價1980元，文案寫葉黃素、玉米黃素、消旋玉米黃素10:2:10。",
+            "url": "https://www.tiko.love/products/tiko-my-light"
+          }
+        ],
+        "whyTrending": "它和三胜肽光泌賦活飲同一場2026年6月11日發表會亮相，官網仍用10:2:10的黃斑色素配比做3C切角。"
+      },
+      "vendor": {
+        "brandOwner": "官網頁尾公司與三胜肽飲相同，為沛怡國際有限公司。這次沒有再查公司登記。",
+        "manufacturer": "未知。販奇網與希望商店都寫原產地台灣，沒有工廠名。",
+        "taiwanImporterOrDistributor": "沛怡國際有限公司。成品標示台灣產製。希望商店也在賣同名30顆盒。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "新聞寫相關技術獲2025年韓國首爾國際發明展金獎與WIPO獎項。這是獎項敘述，不是這次讀到的檢驗報告。"
+        ],
+        "claimRiskNote": "從內在發光、修護、7天或21天有感等句子，在台灣容易被看成療效或醫療美容效果。販奇網成分頁沒有把這些句子寫成核准功效，對外應維持食品營養補充的說法。",
+        "claimedBenefits": [
+          "官網寫水潤、飽滿、光采完整循環，以及21天體驗。",
+          "睿傳媒轉述品牌說專利膠原蛋白搭配日本專利穀泌素與韓國授權三胜肽，並寫從內在發光。",
+          "經濟日報轉述發明人說產品有300+道爾頓專利膠原蛋白，並獲得韓國原廠授權的PDRN與三胜肽。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "TIKO 提刻",
+            "formFactor": "20毫升飲品，21瓶",
+            "isThisProduct": true,
+            "keyIngredients": "成分順序有豬膠原、魚膠原胜肽、鮭魚精巢萃取物、穀胱甘肽。毫克待確認。",
+            "name": "三胜肽光泌賦活飲",
+            "price": "原價TWD 8800。販奇網網購價4980，官網另見12800。",
+            "pricePerServing": "以原價與每日1瓶計，TWD 419.05",
+            "url": "https://www.fancynet.com.tw/product/detail17829"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "飲品，10袋",
+            "isThisProduct": false,
+            "keyIngredients": "官網標題寫12000毫克膠原蛋白與燕窩萃取。每袋毫克這次沒有重抄包裝。",
+            "name": "水潤極光EX12000膠原飲",
+            "price": "TWD 1380。同頁另見1680。",
+            "pricePerServing": "若一袋一份，TWD 138。每日袋數待確認。",
+            "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+          },
+          {
+            "brand": "m2 美度",
+            "formFactor": "飲品，8入",
+            "isThisProduct": false,
+            "keyIngredients": "全聯頁寫每包魚膠原，商品特色寫6000毫克濃密型雙胜膠原，並列鮭魚精巢萃取物。",
+            "name": "超能膠原新生飲",
+            "price": "全聯頁標價TWD 1380，特價780。",
+            "pricePerServing": "以1380元、每日1包計，TWD 172.5。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/991148"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "公開每一瓶膠原蛋白、胜肽、鮭魚精巢萃取物與穀胱甘肽的毫克，否則高價很難和已標6000或12000毫克的飲品比較。",
+          "把每日瓶數與每瓶熱量寫在同一塊標示。現在只有21天體驗，份數價格會隨喝法改變。",
+          "若要做差異，可做單瓶200至300元、毫克寫清楚的小瓶，避開這款4980至12800元的標價落差。",
+          "文案停在營養補充，不要沿用發光、修護、有感天數。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從2026年6月美容保健新聞追到睿傳媒與經濟日報的6月11日發表會，再用販奇網抄成分與價格，並對官網售價。官網與販奇網標價不一致，代表價用兩處都出現過的原價8800元。",
+        "scoutDate": "2026-12-22"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "販奇網備註：含魚類、大豆、牛奶及其製品。添加穀胱甘肽（圓酵母來源）會有微發酵風味。對穀胱甘肽過敏者、孕婦、哺乳婦女及嬰幼兒應避免食用。沉澱或顏色變深，頁面寫屬正常現象。",
+        "fullIngredientList": "純水、膠原蛋白（德國進口-豬來源）、桃濃縮汁、膠原蛋白（含胜肽；韓國進口-魚來源）、維生素C、檸檬酸、流行鏈球菌發酵物(含透明質酸鈉)、DL-蘋果酸、水蜜桃香料(丙二醇、水、香料)、米糠大豆發酵物(糊精、米糠及大豆發酵物)、蔗糖素(甜味劑)、鮭魚精巢萃取物、濃縮牛奶蛋白粉、穀胱甘肽、櫻花萃取物(麥芽糊精、櫻花萃取物、抗壞血酸、DL-蘋果酸)、玫瑰花瓣萃取物(玫瑰花瓣萃取物、糊精)、維生素B1、維生素B2、維生素B6、葉酸、維生素B12。原文抄自販奇網商品規格，2026-12-22讀取。各成分毫克沒有寫在這段成分順序裡。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。成分表有列，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "膠原蛋白（德國進口，豬來源）"
+          },
+          {
+            "amountPerServing": "待確認。成分表有列，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "膠原蛋白（含胜肽；韓國進口，魚來源）"
+          },
+          {
+            "amountPerServing": "待確認。成分表有列，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "鮭魚精巢萃取物"
+          },
+          {
+            "amountPerServing": "待確認。成分表有列，沒有毫克。備註寫圓酵母來源。",
+            "brandedIngredient": "",
+            "name": "穀胱甘肽"
+          },
+          {
+            "amountPerServing": "待確認。寫在流行鏈球菌發酵物括號內，沒有毫克。",
+            "brandedIngredient": "",
+            "name": "透明質酸鈉"
+          }
+        ],
+        "suggestedUsage": "官網文案寫21天體驗。每日幾瓶、飯前或飯後，販奇網這段規格沒有寫。"
+      },
+      "id": "tiko-tripeptide-radiant-drink",
+      "images": [
+        {
+          "caption": "TIKO官網21入商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/694e3cc29522e724a044b5a6/original.jpg?1766735042=&owner_id=691ad358abf066005707518d"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-06-11",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://money.udn.com/money/story/11799/9581159",
+          "https://www.right-media.news/archives/216319"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "21瓶。2026-12-22讀到劃線價14880元、售價12800元。同頁稍早摘要曾顯示8800元與4880元。",
+            "platform": "TIKO官網",
+            "price": 12800,
+            "url": "https://www.tiko.love/products/tiko-my-beauty-21-pack"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "20毫升×21瓶。頁面原價8800元、網購價4980元。",
+            "platform": "販奇網",
+            "price": 4980,
+            "url": "https://www.fancynet.com.tw/product/detail17829"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "2026年6月11日的W飯店發表會把這款和鳳小岳一起送上新聞，屬於近半年的內服美容新品。台灣膠原飲常見一盒約850至1380元，這款21瓶原價8800元、以每日1瓶計每瓶約419元，落在高價禮盒。差異是20毫升小瓶，成分順序同時寫豬膠原、魚膠原胜肽與鮭魚精巢萃取物，但各項毫克沒有公開。機會是小瓶與代言的話題，風險是通路標價從4980元到12800元落差大，而且發光、修護類文句靠近易被誤解的功效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "販奇網商品標題用鳳小岳代言，主文是三胜肽乘PDRN與韓國首爾發明大獎金牌。",
+            "url": "https://www.fancynet.com.tw/product/detail17829"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "鳳小岳",
+            "platform": "發表會／新聞",
+            "url": "https://money.udn.com/money/story/11799/9581159"
+          }
+        ],
+        "keyMessaging": "素顏小光瓶、21天體驗、三胜肽乘PDRN。",
+        "promotions": [
+          "官網結帳文案寫輸入「初次見面」可滿千折百，並寫可累計。",
+          "販奇網顯示原價8800元、網購價4980元。",
+          "官網2026-12-22讀到的售價是12800元、劃線價14880元，與販奇網不同。"
+        ]
+      },
+      "names": {
+        "brand": "TIKO 提刻",
+        "formFactor": "drink",
+        "productEn": "Radiant Boost Tripeptide Drinks。官網英文標題為 TIKO my Beauty。",
+        "productZh": "三胜肽光泌賦活飲",
+        "variant": "20毫升×21瓶"
+      },
+      "packaging": {
+        "flavours": [
+          "水蜜桃。成分表有桃濃縮汁與水蜜桃香料。"
+        ],
+        "formFactor": "液劑飲品",
+        "packSize": "20毫升×21瓶",
+        "packagingNotes": "獨立小瓶。販奇網寫單盒21瓶。",
+        "servings": "21。依官網21天體驗，以每日1瓶估算。",
+        "userExperience": "待確認。這次沒有讀到買家對口味或是否好吞的評價。",
+        "variants": [
+          "官網另有EX PLUS 28入，售價頁面與21入不同，這次沒有併成同一筆。"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "經濟日報、睿傳媒、販奇網",
+          "summary": "待確認。這次對到的是6月發表會新聞與通路商品頁，沒有貼文數或已售數。"
+        },
+        "observedDate": "2026-12-22",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "官網與販奇網",
+          "url": "https://www.fancynet.com.tw/product/detail17829"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "20毫升乘21瓶，官網稱21天體驗",
+          "成分表同時有德國豬來源膠原與韓國魚來源膠原胜肽",
+          "成分表列有鮭魚精巢萃取物與穀胱甘肽",
+          "鳳小岳出席2026年6月11日發表會，販奇網仍寫代言"
+        ],
+        "marketingAngle": "把膠原飲做成可連喝21天的小光瓶，用發表會與代言帶內服美容。",
+        "targetAudience": "想做內服美容、接受小瓶每日一瓶儀式的成人。品牌自己把孕婦、哺乳婦女與嬰幼兒列為應避免。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "20毫升×21瓶",
+        "price": 8800,
+        "priceNote": "代表價用販奇網標示的原價8800元。同頁網購價4980元。官網2026-12-22一次讀到14880元與12800元，另一次摘要是8800元與4880元，通路標價不一致。官網寫21天體驗，以每日1瓶、21瓶計，8800/21=419.05。若每日不是1瓶，每份價格要重算。",
+        "pricePerServing": 419.05,
+        "servings": 21
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-22",
+        "platforms": [
+          {
+            "platform": "TIKO官網",
+            "rating": "待確認",
+            "ratingCount": "待確認。頁面上的評價模板沒有渲染出分數與則數。",
+            "url": "https://www.tiko.love/products/tiko-my-beauty-21-pack"
+          },
+          {
+            "platform": "販奇網",
+            "rating": "待確認",
+            "ratingCount": "待確認。頁面有使用心得區塊，這次沒有讀到已刊登的評價。",
+            "url": "https://www.fancynet.com.tw/product/detail17829"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "總統府接見報導中回述6月11日W飯店新品發表會",
+          "url": "https://money.udn.com/money/story/11799/9581159",
+          "whatItContributes": "寫明6月11日發表會，並點名素顏小光瓶與BB葉黃素、鳳小岳。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "launch_news",
+          "publisher": "睿傳媒",
+          "title": "TIKO提刻攜手日本醫療集團發表光養理念",
+          "url": "https://www.right-media.news/archives/216319",
+          "whatItContributes": "2026-06-12報導發表會亮相三胜肽光泌賦活飲，並寫專利膠原、穀泌素與韓國授權三胜肽。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "ecommerce",
+          "publisher": "販奇網",
+          "title": "販奇網三胜肽光泌賦活飲21入商品規格",
+          "url": "https://www.fancynet.com.tw/product/detail17829",
+          "whatItContributes": "完整成分順序、20毫升乘21瓶、原價8800元與網購價4980元、過敏原備註。"
+        },
+        {
+          "accessed": "2026-12-22",
+          "channel": "brand_site",
+          "publisher": "TIKO",
+          "title": "TIKO my Beauty 21入官網",
+          "url": "https://www.tiko.love/products/tiko-my-beauty-21-pack",
+          "whatItContributes": "英文品名、21天體驗文案、頁尾沛怡國際有限公司，以及當下讀到的14880元與12800元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "經濟日報2026-06-23寫6月11日台北W飯店新品發表會，鳳小岳談素顏小光瓶與BB葉黃素。",
+            "url": "https://money.udn.com/money/story/11799/9581159"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "google",
+            "signal": "睿傳媒2026-06-12寫W飯店發表會亮相提刻三胜肽光泌賦活飲，並寫鳳小岳與稻見直邦出席。",
+            "url": "https://www.right-media.news/archives/216319"
+          },
+          {
+            "observedDate": "2026-12-22",
+            "platform": "other",
+            "signal": "販奇網商品頁標題仍寫鳳小岳代言，原價8800元、網購價4980元，規格20毫升乘21瓶。",
+            "url": "https://www.fancynet.com.tw/product/detail17829"
+          }
+        ],
+        "whyTrending": "2026年6月11日台北W飯店發表會把這款和鳳小岳一起推上新聞，販奇網仍把鳳小岳代言放在商品標題。"
+      },
+      "vendor": {
+        "brandOwner": "官網頁尾為沛怡國際有限公司。經濟日報寫發明人陸素菁，並稱 TIKO 提刻為日本醫研品牌。這次沒有再查公司登記，品牌擁有者先寫頁尾公司。",
+        "manufacturer": "未知。販奇網寫原產地台灣，沒有工廠名。",
+        "taiwanImporterOrDistributor": "沛怡國際有限公司。官網頁尾地址在台北市北投區文林北路286號4樓，並註明非實體店面。販奇網寫台灣產製，不是進口成品。"
       }
     },
     {

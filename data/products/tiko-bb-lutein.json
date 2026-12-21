@@ -1,0 +1,291 @@
+{
+  "id": "tiko-bb-lutein",
+  "example": false,
+  "names": {
+    "productZh": "晶采BB金盞花葉黃素",
+    "productEn": "Marigold Extract Lutein Capsules。官網英文標題為 TIKO my Light。",
+    "brand": "TIKO 提刻",
+    "formFactor": "capsule",
+    "variant": "30顆"
+  },
+  "vendor": {
+    "brandOwner": "官網頁尾公司與三胜肽飲相同，為沛怡國際有限公司。這次沒有再查公司登記。",
+    "manufacturer": "未知。販奇網與希望商店都寫原產地台灣，沒有工廠名。",
+    "taiwanImporterOrDistributor": "沛怡國際有限公司。成品標示台灣產製。希望商店也在賣同名30顆盒。"
+  },
+  "launch": {
+    "launchDate": "2026-06-11",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://money.udn.com/money/story/11799/9581159",
+      "https://www.right-media.news/archives/216319"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "它和三胜肽光泌賦活飲同一場2026年6月11日發表會亮相，官網仍用10:2:10的黃斑色素配比做3C切角。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/11799/9581159",
+        "signal": "經濟日報2026-06-23寫鳳小岳在6月11日發表會談BB葉黃素。",
+        "observedDate": "2026-12-22"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.right-media.news/archives/216319",
+        "signal": "睿傳媒2026-06-12寫同步上市的提刻BB葉黃素，並寫消旋玉米黃素MZ12與B群。",
+        "observedDate": "2026-12-22"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.tiko.love/products/tiko-my-light",
+        "signal": "官網商品頁仍在，售價1380元、劃線價1980元，文案寫葉黃素、玉米黃素、消旋玉米黃素10:2:10。",
+        "observedDate": "2026-12-22"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "TIKO官網",
+        "url": "https://www.tiko.love/products/tiko-my-light",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "30顆。劃線價1980元。"
+      },
+      {
+        "platform": "希望商店",
+        "url": "https://myhope.com.tw/product-920",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "30顆。頁面另寫1980元。"
+      },
+      {
+        "platform": "販奇網",
+        "url": "https://www.fancynet.com.tw/product/detail17830",
+        "price": 1380,
+        "currency": "TWD",
+        "packSize": "30顆。頁面另見3960元，沒有當成原價使用。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "30顆",
+    "servings": 30,
+    "pricePerServing": 46,
+    "priceNote": "官網、希望商店與販奇網的售價都是1380元。官網劃線價1980元。食用方式是每日1至2次、每次1顆、一日不超過2顆。這裡以1顆為一份，1380/30=46。若每日吃2顆，每日成本92元，一盒15天。"
+  },
+  "formula": {
+    "fullIngredientList": "亞麻仁油、金盞花萃取油(含葉黃素、玉米黃素；葵花籽油、金盞花萃取物)、菸鹼醯胺、維生素E油、維生素A粉【乾燥葡萄糖漿、阿拉伯膠、玉米澱粉、維生素A乙酸酯、維生素E(抗氧化劑)】、蛹蟲草子實體粉【Cordyceps militaris (L. ex Fr.) Link，固態培養】、藍莓萃取物(含多酚；藍莓萃取物、麥芽糊精)、本多酸鈣、維生素B1、維生素B6、維生素B2、米糠大豆發酵物(糊精、米糠及大豆發酵物)、余甘子萃取物、紅藻萃取物(含蝦紅素；紅藻萃取物、糊精)、流行鏈球菌發酵物(含透明質酸鈉)、葡萄萃取物(含白藜蘆醇；葡萄皮萃取物、葡萄籽萃取物)、葉酸、生物素、維生素B12。食品添加物：羥丙基甲基纖維素、純水、鹿角菜膠、食用紅色四十號、氯化鉀、食用藍色一號、二氧化鈦、食用黃色四號、食用黃色五號。原文抄自販奇網。希望商店的成分用字略有不同，毫克仍沒有寫出。",
+    "keyIngredients": [
+      {
+        "name": "葉黃素",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網文案寫與玉米黃素、消旋玉米黃素的比例為10:2:10，沒有毫克。"
+      },
+      {
+        "name": "玉米黃素",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。只見到10:2:10這組比例。"
+      },
+      {
+        "name": "消旋玉米黃素",
+        "brandedIngredient": "新聞寫MZ12",
+        "amountPerServing": "待確認。比例文案有寫，成分順序沒有單獨列出毫克。"
+      },
+      {
+        "name": "蛹蟲草子實體粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "蝦紅素",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。寫在紅藻萃取物括號內。"
+      }
+    ],
+    "suggestedUsage": "販奇網與希望商店：每日1至2次，每次1顆，一日請勿超過2顆。搭配冷溫開水，飯前飯後皆可。",
+    "allergensOrWarnings": "含麩質之穀物、大豆及其製品。添加蛹蟲草子實體粉，不建議嬰幼兒、兒童、孕婦與真菌過敏者使用。膠囊著色劑含食用紅色四十號、藍色一號、黃色四號、黃色五號與二氧化鈦。"
+  },
+  "positioning": {
+    "targetAudience": "長時間看螢幕、想用植物膠囊補充葉黃素的成人。品牌自己不建議嬰幼兒、兒童、孕婦與真菌過敏者。",
+    "mainSellingPoints": [
+      "液態植物膠囊，販奇網寫素食可食",
+      "官網用葉黃素、玉米黃素、消旋玉米黃素10:2:10做配比",
+      "成分有亞麻仁油、蛹蟲草、蝦紅素與B群",
+      "30顆售價1380元"
+    ],
+    "marketingAngle": "用3C光害與三色黃斑色素配比，把葉黃素做成可跟美容飲一起賣的植物膠囊。"
+  },
+  "marketInsight": {
+    "analysis": "這款與三胜肽飲同一天在2026年6月11日發表，葉黃素仍是台灣保健的前段品類，所以發表會用它補3C情境。每日衡好30顆是990元、悠活原力30顆優惠價1180元，這款30顆1380元、每粒46元，落在中高價。差異是行銷寫10:2:10，並把蛹蟲草與亞麻仁油放進同一顆液態膠囊，但葉黃素毫克沒有寫在讀到的成分順序裡。機會是素食膠囊與螢幕族切角，風險是沒有毫克就無法和已標出每顆含量的產品比劑量，而且蟲草讓孕婦與兒童被品牌自己排除。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫晶采、光盾與3加3一次到位，並寫葉黃素、玉米黃素、消旋玉米黃素10:2:10。",
+      "睿傳媒寫BB葉黃素結合光盾專利蟲草素及消旋玉米黃素MZ12，對象是3C螢幕使用者。",
+      "販奇網寫國際發明展金獎與第三方檢驗合格、無重金屬及西藥殘留。這次沒有打開報告。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "晶亮、光盾、防護螢幕傷害等句子若寫成改善眼睛疾病或治療視覺疲勞，有療效宣稱風險。目前讀到的食用方式頁沒有把這些句子寫成核准功效。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "TIKO官網",
+        "url": "https://www.tiko.love/products/tiko-my-light",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "販奇網",
+        "url": "https://www.fancynet.com.tw/product/detail17830",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-22"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "TIKO官網",
+      "url": "https://www.tiko.love/products/tiko-my-light"
+    },
+    "discussionVolume": {
+      "summary": "待確認。討論主要出現在6月發表會新聞，沒有讀到貼文數或已售數。",
+      "source": "經濟日報、睿傳媒"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-22"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "鳳小岳",
+        "platform": "發表會／新聞",
+        "url": "https://money.udn.com/money/story/11799/9581159"
+      }
+    ],
+    "promotions": [
+      "官網售價1380元、劃線價1980元，結帳文案同樣寫初次見面滿千折百。",
+      "希望商店售價1380元、另一標價1980元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用頂規配方、光盾專利與10:2:10黃金配比做商品首屏。",
+        "url": "https://www.tiko.love/products/tiko-my-light"
+      }
+    ],
+    "keyMessaging": "10:2:10、液態植物膠囊、3C晶采。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "晶采BB金盞花葉黃素",
+        "brand": "TIKO 提刻",
+        "keyIngredients": "金盞花萃取油含葉黃素與玉米黃素。官網比例10:2:10。毫克待確認。另有蛹蟲草、蝦紅素、亞麻仁油。",
+        "formFactor": "液態植物膠囊，30顆",
+        "price": "TWD 1380。劃線價1980。",
+        "pricePerServing": "以1顆一份計，TWD 46",
+        "url": "https://www.tiko.love/products/tiko-my-light",
+        "isThisProduct": true
+      },
+      {
+        "name": "每日衡好葉黃素",
+        "brand": "Happy Habit 每日衡好",
+        "keyIngredients": "頁面寫美國專利FloraGLO葉黃素。每顆毫克這次沒有重抄。",
+        "formFactor": "膠囊，30顆",
+        "price": "TWD 990",
+        "pricePerServing": "若每日顆數未在這次頁面確認，先不換算每日成本。以30顆計每顆TWD 33。",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+        "isThisProduct": false
+      },
+      {
+        "name": "FloraGLO加蝦紅素",
+        "brand": "悠活原力",
+        "keyIngredients": "頁面標題寫FloraGLO與蝦紅素，30粒。毫克這次沒有重抄。",
+        "formFactor": "膠囊，30粒",
+        "price": "優惠價TWD 1180，另一標價1380。",
+        "pricePerServing": "以1180元、30粒、1粒一份計，TWD 39.33。",
+        "url": "https://www.yohopower.tw/products/floraglo-lutein-astalif-astaxanthin-soft-capsule",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "液態植物膠囊",
+    "packSize": "30顆",
+    "servings": "30。以每次1顆計。每日可吃1或2顆。",
+    "flavours": [],
+    "variants": ["官網另有EX PLUS晶采BB，售價4680至4880元，這次沒有併入。"],
+    "packagingNotes": "販奇網寫植物液態膠囊，膠囊著色。保存期限3年，未開封。",
+    "userExperience": "待確認。沒有讀到吞服或氣味的評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每顆葉黃素、玉米黃素與消旋玉米黃素的毫克寫出來。只有10:2:10時，消費者無法和每2顆10毫克的產品比。",
+      "若要避開蟲草的孕婦與兒童限制，可做不含蛹蟲草的清爽版，把對象放回一般3C成人。",
+      "價格可對準30顆990至1180元。1380元需要用公開毫克而不是獎項來解釋。",
+      "膠囊色素已列食用色素與二氧化鈦，若要做差異，可改透明植物膠囊並減少著色劑。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "經濟日報回述6月11日發表會談BB葉黃素",
+      "url": "https://money.udn.com/money/story/11799/9581159",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "把BB葉黃素和6月11日W飯店發表會、鳳小岳連在一起。"
+    },
+    {
+      "title": "睿傳媒光養理念發表會",
+      "url": "https://www.right-media.news/archives/216319",
+      "publisher": "睿傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "寫BB葉黃素與三胜肽飲同步在發表會亮相，並提到MZ12與B群。"
+    },
+    {
+      "title": "販奇網晶采BB金盞花葉黃素規格",
+      "url": "https://www.fancynet.com.tw/product/detail17830",
+      "publisher": "販奇網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-22",
+      "whatItContributes": "完整成分順序、添加物、每日1至2顆、30顆與1380元。"
+    },
+    {
+      "title": "TIKO my Light官網",
+      "url": "https://www.tiko.love/products/tiko-my-light",
+      "publisher": "TIKO",
+      "channel": "brand_site",
+      "accessed": "2026-12-22",
+      "whatItContributes": "10:2:10文案、1380元與1980元、30顆。"
+    },
+    {
+      "title": "希望商店晶采BB金盞花葉黃素",
+      "url": "https://myhope.com.tw/product-920",
+      "publisher": "希望商店",
+      "channel": "ecommerce",
+      "accessed": "2026-12-22",
+      "whatItContributes": "交叉成分用字、食用方式與1380元售價。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-22",
+    "notes": "從6月11日發表會新聞看到BB葉黃素與三胜肽飲同時亮相，再打開官網、販奇網與希望商店對價格與成分。三個賣場的售價都是1380元。毫克仍沒有。"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": "naruko-outdou-glow-drink",
+  "example": false,
+  "names": {
+    "productZh": "OUT荳發光美姬飲",
+    "productEn": "無英文品名。@cosme、女子漾與官網分類頁只用中文品名。",
+    "brand": "NARUKO 牛爾親研",
+    "formFactor": "drink",
+    "variant": "25毫升×7入"
+  },
+  "vendor": {
+    "brandOwner": "官網頁尾為塞席爾商美之本國際有限公司台灣分公司。",
+    "manufacturer": "未知。這次讀到的商品頁沒有寫製造廠。",
+    "taiwanImporterOrDistributor": "塞席爾商美之本國際有限公司台灣分公司。商品在台灣官網、@cosme與蝦皮商城販售。"
+  },
+  "launch": {
+    "launchDate": "2026-10-15",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/products/130004",
+      "https://www.cosme.net.tw/beautynews/31198"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "@cosme把上市日標成2026年10月15日，隔天女子漾把這款放進秋季四款內服美容新品。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/130004",
+        "signal": "2026-12-22讀到上市日期2026.10.15、價格560元，人氣40、升火6、買過0。",
+        "observedDate": "2026-12-22"
+      },
+      {
+        "platform": "google",
+        "url": "https://woman.udn.com/woman/story/123163/9819249",
+        "signal": "女子漾2026-10-16把OUT荳發光美姬飲列為2026秋季新品，定價560元。",
+        "observedDate": "2026-12-22"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.beauty321.com/post/73467",
+        "signal": "Beauty321於2026-10-16寫這款以五重草本加維生素A、B3與鋅做內在補給。",
+        "observedDate": "2026-12-22"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/130004",
+        "price": 560,
+        "currency": "TWD",
+        "packSize": "頁面沒有寫入數。定價560元。"
+      },
+      {
+        "platform": "NARUKO官網",
+        "url": "https://www.naruko.com.tw/v2/official/SalePageCategory/602815",
+        "price": 275,
+        "currency": "TWD",
+        "packSize": "分類頁標題寫搶先購275元起，沒有寫這是單盒還是組合價。"
+      },
+      {
+        "platform": "蝦皮商城（FindPrice轉列）",
+        "url": "https://www.findprice.com.tw/fg/%E3%80%90NARUKO%E7%89%9B%E7%88%BE%E3%80%91OUT%E8%8D%B3%21%E7%99%BC%E5%85%89%E7%BE%8E%E5%A7%AC%E9%A3%B225ml%2A7%E5%85%A5%281%E9%87%92%29%2B%E8%8C%B6%E6%A8%B9%E7%97%98%E7%97%98%E7%B2%89%E5%88%BA%E8%AA%BF%E7%90%86%E6%99%9A%E5%AE%89%E5%87%8D%E8%86%9C80g%28%E7%97%98%E7%97%98%2F%E7%B2%89%E5%88%BA%2F%E7%BE%8E%E9%A1%8F%29",
+        "price": 465,
+        "currency": "TWD",
+        "packSize": "組合：發光美姬飲25毫升×7入1盒，加茶樹晚安凍膜80克。465元是組合價。"
+      }
+    ]
+  },
+  "price": {
+    "price": 560,
+    "currency": "TWD",
+    "packSize": "25毫升×7入",
+    "servings": 7,
+    "pricePerServing": 80,
+    "priceNote": "代表價用@cosme與女子漾的定價560元。入數來自FindPrice上蝦皮組合商品名稱「25ml*7入(1盒)」，不是單盒頁的規格表。若每日1包，560/7=80。官網分類頁另寫搶先購275元起，沒有採用為代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。沒有讀到原料順序。@cosme新聞與女子漾列出的名稱是：專利橄欖果萃取、桔梗、玉米鬚、洋甘菊、金銀花、維生素A、菸鹼醯胺（B3）、酵母鋅、維生素C、專利日本櫻花萃取、專利冰晶番茄。各項毫克沒有。",
+    "keyIngredients": [
+      {
+        "name": "專利橄欖果萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "桔梗、玉米鬚、洋甘菊、金銀花",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞寫為五重草本的其中幾項，沒有分開標毫克。"
+      },
+      {
+        "name": "維生素A",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "菸鹼醯胺（維生素B3）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "酵母鋅",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "專利日本櫻花萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      },
+      {
+        "name": "專利冰晶番茄",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認"
+      }
+    ],
+    "suggestedUsage": "新聞寫每日一包。沒有寫飯前或飯後。",
+    "allergensOrWarnings": "@cosme新聞寫：本產品為食品，非藥品，不具醫療效能，不得取代正常飲食。請依建議攝取量食用，勿過量。特殊體質、孕婦或服藥中者，食用前先諮詢醫師或營養師。完整過敏原待確認。"
+  },
+  "positioning": {
+    "targetAudience": "油光、粉刺與反覆長痘困擾，同時已在用茶樹保養的人。新聞也點名熬夜與外食的上班族。",
+    "mainSellingPoints": [
+      "保養品牌跨到每日一包的機能飲",
+      "文案把11項營養素分成淨、亮、美",
+      "定價560元，組合頁寫25毫升乘7入",
+      "建議搭配茶樹系列保養"
+    ],
+    "marketingAngle": "抗痘不要只擦，改成每天一包的內服，接在茶樹保養後面賣。"
+  },
+  "marketInsight": {
+    "analysis": "2026年10月15日@cosme登錄上市日，隔天女子漾與Beauty321都把它放進秋季內服新品，所以熱度來自保養媒體而不是藥局補貨。定價560元、若7入每日一包則每包80元，低於這次讀到的1380元8入膠原飲，也不是以膠原毫克計價。差異是它不拼膠原毫克，而用油痘、暗沉與茶樹保養的既有客群。機會是保養品牌的回購客，風險是淨荳、抗荳文句容易被看成療效，而且完整成分順序與毫克這次沒有讀到。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "@cosme商品說明寫淨荳舒緩、改善暗沉、調理油光、細緻膚況。",
+      "@cosme新聞寫維生素A、菸鹼醯胺與酵母鋅有助維持皮膚與黏膜的正常健康。",
+      "女子漾寫這是給油光、粉刺困擾族群的每日一包機能飲，並提醒不能直接治療青春痘。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "淨荳、抗痘、改善暗沉若被理解成治療痤瘡或改變皮膚病理，有療效宣稱風險。品牌新聞自己已寫本產品為食品、非藥品、不具醫療效能。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/130004",
+        "rating": "人氣40、升火6。不是星等。",
+        "ratingCount": "買過0"
+      }
+    ],
+    "commonPraise": ["待確認。買過則數是0，沒有評價內文。"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-22"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "@cosme",
+      "url": "https://www.cosme.net.tw/products/130004"
+    },
+    "discussionVolume": {
+      "summary": "@cosme商品頁人氣40、升火6、買過0。沒有讀到蝦皮已售數。",
+      "source": "@cosme商品頁，2026-12-22"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-22"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網分類頁標題寫搶先購275元起。",
+      "FindPrice轉列的蝦皮組合是美姬飲7入加茶樹晚安凍膜，465元。",
+      "@cosme與女子漾的單品定價是560元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "@cosme品牌新聞用淨、亮、美三段說明五重草本、維生素A／B3／鋅與櫻花、冰晶番茄。",
+        "url": "https://www.cosme.net.tw/beautynews/31198"
+      }
+    ],
+    "keyMessaging": "每日一包，抗痘不要只靠擦。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "OUT荳發光美姬飲",
+        "brand": "NARUKO 牛爾親研",
+        "keyIngredients": "新聞列橄欖果、桔梗、玉米鬚、洋甘菊、金銀花、維生素A、菸鹼醯胺、酵母鋅、維生素C、櫻花萃取、冰晶番茄。毫克待確認。",
+        "formFactor": "飲品。組合頁寫25毫升×7入。",
+        "price": "定價TWD 560",
+        "pricePerServing": "若7入每日1包，TWD 80",
+        "url": "https://www.cosme.net.tw/products/130004",
+        "isThisProduct": true
+      },
+      {
+        "name": "超能膠原新生飲",
+        "brand": "m2 美度",
+        "keyIngredients": "全聯頁特色寫6000毫克濃密型雙胜膠原，並列鮭魚精巢萃取物。",
+        "formFactor": "飲品，8入",
+        "price": "全聯標價TWD 1380，特價780。",
+        "pricePerServing": "以1380元、8包、每日1包計，TWD 172.5。",
+        "url": "https://pxbox.es.pxmart.com.tw/product/991148",
+        "isThisProduct": false
+      },
+      {
+        "name": "水潤極光EX12000膠原飲",
+        "brand": "葡萄王",
+        "keyIngredients": "官網標題寫12000毫克膠原蛋白與燕窩萃取。",
+        "formFactor": "飲品，10袋",
+        "price": "TWD 1380。同頁另見1680。",
+        "pricePerServing": "若一袋一份，TWD 138。",
+        "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "小包飲品",
+    "packSize": "25毫升×7入。入數來自組合商品名稱。",
+    "servings": "7。新聞寫每日一包。",
+    "flavours": [],
+    "variants": [],
+    "packagingNotes": "新聞寫獨立包裝，可放通勤與外出。官網分類頁沒有展開單盒規格。",
+    "userExperience": "待確認。@cosme買過則數是0，沒有口味或順口度的評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "先把原料順序和維生素A、菸鹼醯胺、鋅、維生素C的每包含量印在銷售頁。現在只有名稱。",
+      "7入、每包80元的定價可以做成14入補充包，讓保養品牌的月用量更接近一個保養週期。",
+      "文案改寫成每日營養補充，不要用淨荳、抗痘當主標。女子漾已提醒不能治療青春痘。",
+      "若要和茶樹保養分開賣，可做不含保養療效字眼的油切外食版，成分仍要把毫克寫清。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "@cosme OUT荳發光美姬飲商品頁",
+      "url": "https://www.cosme.net.tw/products/130004",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-22",
+      "whatItContributes": "上市日期2026.10.15、定價560元、人氣40、升火6、買過0。"
+    },
+    {
+      "title": "@cosme品牌新聞：OUT荳發光美姬飲",
+      "url": "https://www.cosme.net.tw/beautynews/31198",
+      "publisher": "@cosme／NARUKO提供",
+      "channel": "brand_pr",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026.10.15的成分名稱、每日一包，以及食品非藥品的警語。"
+    },
+    {
+      "title": "女子漾2026美容保健4大新品",
+      "url": "https://woman.udn.com/woman/story/123163/9819249",
+      "publisher": "udn女子漾",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-10-16仍稱新品，定價560元，並提醒不能治療青春痘。"
+    },
+    {
+      "title": "Beauty321油痘肌報導",
+      "url": "https://www.beauty321.com/post/73467",
+      "publisher": "Beauty321",
+      "channel": "launch_news",
+      "accessed": "2026-12-22",
+      "whatItContributes": "2026-10-16交叉五重草本與維生素A、B3、鋅的說法。"
+    },
+    {
+      "title": "FindPrice轉列蝦皮組合商品名",
+      "url": "https://www.findprice.com.tw/fg/%E3%80%90NARUKO%E7%89%9B%E7%88%BE%E3%80%91OUT%E8%8D%B3%21%E7%99%BC%E5%85%89%E7%BE%8E%E5%A7%AC%E9%A3%B225ml%2A7%E5%85%A5%281%E9%87%92%29%2B%E8%8C%B6%E6%A8%B9%E7%97%98%E7%97%98%E7%B2%89%E5%88%BA%E8%AA%BF%E7%90%86%E6%99%9A%E5%AE%89%E5%87%8D%E8%86%9C80g%28%E7%97%98%E7%97%98%2F%E7%B2%89%E5%88%BA%2F%E7%BE%8E%E9%A1%8F%29",
+      "publisher": "FindPrice／蝦皮商城",
+      "channel": "ecommerce",
+      "accessed": "2026-12-22",
+      "whatItContributes": "商品名稱寫25毫升×7入，組合價465元。入數只在組合名稱出現。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-22",
+    "notes": "先在@cosme商品頁看到上市日期2026-10-15與560元，再用同站新聞、女子漾與Beauty321交叉成分名稱，最後用FindPrice上的蝦皮組合名稱補25毫升乘7入。完整原料順序沒有。"
+  }
+}
