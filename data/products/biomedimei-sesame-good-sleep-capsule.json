@@ -1,0 +1,300 @@
+{
+  "id": "biomedimei-sesame-good-sleep-capsule",
+  "example": false,
+  "names": {
+    "productZh": "顧好眠芝麻素膠囊",
+    "productEn": "無英文品名。官網與通路都只用中文品名。",
+    "brand": "義美生醫",
+    "formFactor": "capsule",
+    "variant": "90粒／盒"
+  },
+  "vendor": {
+    "brandOwner": "義美生醫技術股份有限公司",
+    "manufacturer": "義美生醫技術股份有限公司。PChome廠商欄寫這個名稱。這次沒有另外打開工廠登記。",
+    "taiwanImporterOrDistributor": "義美生醫技術股份有限公司。成品標示台灣產製，官網、momo與PChome都在台灣販售。"
+  },
+  "launch": {
+    "launchDate": "2026-06-26",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq",
+      "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/626724%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "待確認。舊款30粒仍出現在搜尋摘要，原上市日這次沒有對到單日。"
+  },
+  "trend": {
+    "whyTrending": "2026年6月26日品牌把顧好眠從芝麻素單方改成芝麻素、GABA、色胺酸與甘胺酸鎂複方，並改成90粒。",
+    "trendSignals": [
+      {
+        "platform": "facebook",
+        "url": "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq",
+        "signal": "特賣集轉載義美食品2026-06-26貼文，寫顧好眠芝麻素膠囊全新升級登場，門市與官網優惠960元。",
+        "observedDate": "2026-12-23"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15410002",
+        "signal": "momo商品頁已改成90粒，寫芝麻素、GABA、L-色胺酸與甘胺酸鎂，促銷價960元、市售價1200元。",
+        "observedDate": "2026-12-23"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8",
+        "signal": "PChome寫升級新上市與全新好眠複方，售價960元、標價1200元，評價5.0、17則。",
+        "observedDate": "2026-12-23"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "義美生醫官網",
+        "url": "https://www.biomedimei.com/products/sesame-capsule-90servings",
+        "price": 699,
+        "currency": "TWD",
+        "packSize": "90粒／盒。頁面同時列出1200元。"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15410002",
+        "price": 960,
+        "currency": "TWD",
+        "packSize": "90粒／盒"
+      },
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8",
+        "price": 960,
+        "currency": "TWD",
+        "packSize": "90粒／盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 960,
+    "currency": "TWD",
+    "packSize": "90粒／盒",
+    "servings": 30,
+    "pricePerServing": 32,
+    "priceNote": "代表價用momo與PChome在2026-12-23都看到的960元。官網同日讀到699元與1200元並列，標價不一致，不把699元當代表價。每日3粒，90粒為30份，960/30=32。"
+  },
+  "formula": {
+    "fullIngredientList": "膠囊內容物：甘胺酸鎂、氧化澱粉、L-色胺酸、γ-胺基丁酸（GABA）、芝麻素、硬脂酸鎂、二氧化矽。膠殼成分：羥丙基甲基纖維素、水、鹿角菜膠、氯化鉀。原文抄自官網與PChome。",
+    "keyIngredients": [
+      {
+        "name": "芝麻素",
+        "brandedIngredient": "義美精萃芝麻素",
+        "amountPerServing": "每份3粒15毫克。官網寫純度97%。"
+      },
+      {
+        "name": "GABA",
+        "brandedIngredient": "",
+        "amountPerServing": "每份87毫克。官網。"
+      },
+      {
+        "name": "L-色胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "每份200毫克。官網。"
+      },
+      {
+        "name": "鎂",
+        "brandedIngredient": "甘胺酸鎂",
+        "amountPerServing": "每份89.6毫克。官網。"
+      }
+    ],
+    "suggestedUsage": "官網：每日3粒，於睡前最後一餐餐後食用。",
+    "allergensOrWarnings": "含芝麻。本生產線亦生產含蛋類過敏原的製品。全素。使用本產品應避免同時飲酒或服用降血壓、鎮靜及癲癇藥物；孕婦、授乳者、嬰幼兒需諮詢醫師方可使用。"
+  },
+  "positioning": {
+    "targetAudience": "夜間不易入睡、白天精神不濟，且接受膠囊劑型的成人。官網也寫想維持活力與氣色的人。",
+    "mainSellingPoints": [
+      "每份芝麻素15毫克，品牌寫純度97%",
+      "同一份加上GABA 87毫克、L-色胺酸200毫克、鎂89.6毫克",
+      "全素膠囊，90粒為30天份",
+      "momo與PChome在2026-12-23的售價都是960元"
+    ],
+    "marketingAngle": "把芝麻素從單方助眠，改寫成睡前一次吃得到四種夜間營養的複方。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年6月26日以全新好眠複方重新推出，不是只換90粒包裝，因為舊款公開資料仍以芝麻素單方為主。每日960元除以30份是32元，低於大研好睡眠芝麻素GABA膠囊PChome 1185元、每日約39.5元，也高於克寧晚安芝麻素EX momo 366元、每日約24.4元。差異是四種成分的每日毫克都寫出來，而且是全素膠囊。機會是含量透明，方便和只寫幫助入睡的芝麻素產品比較。風險是幫助入睡、調整體質的句子若寫成治療失眠，會碰到宣稱界線，而且官網699元與通路960元同時存在，價格帶不穩。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫芝麻素、GABA、L-色胺酸及甘胺酸鎂有助於調節生理機能、健康維持。",
+      "官網寫四大關鍵成分幫助入睡。",
+      "官網寫每份芝麻素15毫克，達衛福部規定每日食用上限。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "幫助入睡、調整體質若寫成治療失眠或改善疾病，有療效宣稱風險。目前讀到的句子停在營養補充與幫助入睡。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8",
+        "rating": "5.0",
+        "ratingCount": "17"
+      },
+      {
+        "platform": "義美生醫官網",
+        "url": "https://www.biomedimei.com/products/sesame-capsule-90servings",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "PChome 2026-12-02評價寫吃了感覺效果不錯、多次回購。",
+      "PChome 2026-10-14評價寫睡前一小時服用，個人使用後算是滿有感覺。"
+    ],
+    "commonComplaints": [
+      "同一則2026-10-14評價提醒不能太晚睡、睡眠時間也要足夠。"
+    ],
+    "observedDate": "2026-12-23"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+    },
+    "discussionVolume": {
+      "summary": "PChome評價17則。沒有讀到貼文數或已售數。",
+      "source": "PChome"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-23"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026年6月26日至7月24日，義美門市與官網優惠價960元，原價1200元。",
+      "2026-12-23官網讀到699元，momo與PChome讀到960元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌貼文用全新好眠複方、97%芝麻素、GABA、L-色胺酸與甘胺酸鎂做升級主視覺。",
+        "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+      }
+    ],
+    "keyMessaging": "全新好眠複方，芝麻素15毫克加GABA、色胺酸與鎂。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "顧好眠芝麻素膠囊",
+        "brand": "義美生醫",
+        "keyIngredients": "每份芝麻素15毫克、GABA 87毫克、L-色胺酸200毫克、鎂89.6毫克。",
+        "formFactor": "全素膠囊，90粒",
+        "price": "通路TWD 960。官網同日另見699。",
+        "pricePerServing": "TWD 32",
+        "url": "https://www.biomedimei.com/products/sesame-capsule-90servings",
+        "isThisProduct": true
+      },
+      {
+        "name": "好睡眠芝麻素GABA膠囊",
+        "brand": "大研生醫",
+        "keyIngredients": "PChome寫每日3粒、芝麻素15毫克，並有GABA、色胺酸、鎂。這頁沒有把GABA與鎂的毫克寫死。",
+        "formFactor": "膠囊，90粒",
+        "price": "PChome折扣價TWD 1185。網路價1500。",
+        "pricePerServing": "以1185元、每日3粒、30天計，約TWD 39.5。",
+        "url": "https://24h.pchome.com.tw/prod/DBDF00-A900FNAE9",
+        "isThisProduct": false
+      },
+      {
+        "name": "克寧晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "每份芝麻素13.6毫克、色胺酸350毫克、鎂6.9毫克。",
+        "formFactor": "粉末，10公克×15包",
+        "price": "momo TWD 366",
+        "pricePerServing": "以15包366元計，每包TWD 24.4。",
+        "url": "https://www.momoshop.com.tw/product/15421057",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "全素膠囊",
+    "packSize": "90粒／盒",
+    "servings": "30。每日3粒。",
+    "flavours": [],
+    "variants": ["90粒／盒"],
+    "packagingNotes": "官網寫開罐後鎖緊瓶蓋，常溫陰涼保存，保存期限2年。",
+    "userExperience": "PChome評價多寫服用感受，沒有寫膠囊大小或氣味。口感細節待確認。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每日四種成分毫克印在正面。這款已經寫出芝麻素、GABA、色胺酸與鎂，競品若沒寫就比較吃虧。",
+      "通路960元、每日32元，若要跟克寧約24元競爭，需另做較低每日成本的規格，而不是只靠官網短促。",
+      "舊款30粒搜尋摘要還在，新舊包裝要分開標示，避免消費者以為只是換粒數。",
+      "幫助入睡的文案停在營養補充，並把芝麻過敏與藥物併用警語放在購買頁。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjExOTQwL3Byb2R1Y3RzLzM4MTU5MzYzLzE3OTYwMzA3MDhfMGMwYTUzYmZhZmRkY2I4N2QyYWIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=864fb883b4b6d72a",
+      "localPath": "",
+      "caption": "義美生醫官網的顧好眠芝麻素膠囊外觀。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBBBABA900K4IU8/000001_1782262645.jpg",
+      "localPath": "",
+      "caption": "PChome商品頁的顧好眠芝麻素膠囊外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "義美食品顧好眠芝麻素膠囊全新升級貼文轉載",
+      "url": "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq",
+      "publisher": "特賣集",
+      "channel": "social",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-06-26寫全新升級登場、四種複方與960元優惠。"
+    },
+    {
+      "title": "義美生醫顧好眠芝麻素新品上市活動頁",
+      "url": "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/626724%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98",
+      "publisher": "義美生醫",
+      "channel": "brand_pr",
+      "accessed": "2026-12-23",
+      "whatItContributes": "活動標題寫6/26至7/24新品上市、顧好眠芝麻素限時優惠8折。頁面正文這次沒有完整展開。"
+    },
+    {
+      "title": "義美生醫顧好眠芝麻素膠囊官網",
+      "url": "https://www.biomedimei.com/products/sesame-capsule-90servings",
+      "publisher": "義美生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "完整成分、每份毫克、每日3粒、全素與當日699元標價。"
+    },
+    {
+      "title": "PChome顧好眠芝麻素膠囊",
+      "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8",
+      "publisher": "PChome",
+      "channel": "ecommerce",
+      "accessed": "2026-12-23",
+      "whatItContributes": "960元、17則評價、升級新上市文案與廠商名稱。"
+    },
+    {
+      "title": "momo顧好眠芝麻素膠囊90粒",
+      "url": "https://www.momoshop.com.tw/product/15410002",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-23",
+      "whatItContributes": "交叉90粒規格與960元售價。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-23",
+    "notes": "從義美6月26日升級貼文與官網6/26至7/24新品活動頁對到同一天，再以官網、momo、PChome核對90粒複方與價格。PChome主圖時間戳換算為2026-06-24，比品牌貼文早兩天，沒有跨月。舊款30粒原上市日沒有對到。12月9日克寧日報只把舊資料當競品，沒有把這款立成正式產品。"
+  }
+}

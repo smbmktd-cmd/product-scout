@@ -1,0 +1,289 @@
+{
+  "id": "daiken-double-ginseng-drink",
+  "example": false,
+  "names": {
+    "productZh": "雙倍養氣人蔘皂苷滋補液",
+    "productEn": "無英文品名。官網與新聞都只用中文品名。",
+    "brand": "大研生醫",
+    "formFactor": "drink",
+    "variant": "30瓶／盒"
+  },
+  "vendor": {
+    "brandOwner": "大研生醫。官網頁尾英文名為 Daiken Biomedical Co., Ltd.。這次沒有再查公司登記全名。",
+    "manufacturer": "未知。官網沒有寫工廠名。",
+    "taiwanImporterOrDistributor": "大研生醫。官網與 momo 都由品牌自己販售，成品在台灣通路販售。"
+  },
+  "launch": {
+    "launchDate": "2026-09-21",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ftvnews.com.tw/news/detail/2026923W0464",
+      "https://www.daikenshop.com/page/teacher/index.php",
+      "https://money.udn.com/money/story/5710/9867097"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "民視2026年9月23日把它寫成全新滋補品，並從9月21日起拿來做教師贈品；經濟日報11月9日仍寫近期推出。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026923W0464",
+        "signal": "民視2026-09-23寫全新滋補品，9月21日至9月30日教師可申請3瓶，限量1000份。",
+        "observedDate": "2026-12-23"
+      },
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/5710/9867097",
+        "signal": "經濟日報2026-11-09寫近期推出雙倍養氣人蔘皂苷滋補液，開罐即飲。",
+        "observedDate": "2026-12-23"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15699761",
+        "signal": "momo商品頁促銷價1612元、市售價2520元，30瓶。",
+        "observedDate": "2026-12-23"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "大研生醫官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451217",
+        "price": 1612,
+        "currency": "TWD",
+        "packSize": "30瓶。建議售價2520元。"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15699761",
+        "price": 1612,
+        "currency": "TWD",
+        "packSize": "30瓶。市售價2520元。"
+      }
+    ]
+  },
+  "price": {
+    "price": 1612,
+    "currency": "TWD",
+    "packSize": "30瓶／盒",
+    "servings": 30,
+    "pricePerServing": 53.73,
+    "priceNote": "2026-12-23官網商品頁與momo優惠價都是1612元，建議售價2520元。同日官網人蔘分類頁寫1406元、新品分類頁寫1650元起，標價不一致，代表價用商品頁1612元。每日1瓶，1612/30=53.73。配方研究室11月23日寫的1680元是較早的優惠價，這次不用。"
+  },
+  "formula": {
+    "fullIngredientList": "官網沒有貼出包裝成分順序。官網與康健整理的配方素材為：6年根長白山白蔘、西洋蔘、百合、枇杷葉、療肺草、羅漢果、甘草、紅棗、薄荷、蜂蜜。完整包裝成分順序待確認。",
+    "keyIngredients": [
+      {
+        "name": "人蔘皂苷Rg2",
+        "brandedIngredient": "",
+        "amountPerServing": "每瓶2毫克。官網。"
+      },
+      {
+        "name": "白蔘",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網寫6年根長白山白蔘，沒有萃取毫克。"
+      },
+      {
+        "name": "西洋蔘",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網寫3至4年根長白山西洋蔘，沒有萃取毫克。"
+      }
+    ],
+    "suggestedUsage": "官網：平日建議每日1瓶隨餐飲用。若要加強，可早晚各1瓶。",
+    "allergensOrWarnings": "含蜂蜜，不適合1歲以下嬰兒。孕婦、哺乳、高血壓、糖尿病、自體免疫疾病或服用抗凝血藥物者，官網建議先諮詢醫師。"
+  },
+  "positioning": {
+    "targetAudience": "需要長時間說話、容易覺得燥熱、想喝人蔘飲的成人。官網也點名教師、客服與熟齡日常補養。",
+    "mainSellingPoints": [
+      "白蔘加西洋蔘，每瓶標示人蔘皂苷Rg2 2毫克",
+      "搭配百合、枇杷葉、薄荷與蜂蜜，主打潤喉",
+      "官網寫無人工香料、無防腐劑",
+      "30瓶優惠價1612元，每日約54元"
+    ],
+    "marketingAngle": "用人蔘皂苷毫克與雙蔘不燥，把人蔘飲從厚重補品改成可天天喝的潤喉飲。"
+  },
+  "marketInsight": {
+    "analysis": "民視9月把它當全新品做教師贈送，經濟日報11月仍寫近期推出，所以這不是長年人蔘飲的舊包裝。每日約54元，低於桂格養氣人蔘好市多31入1535元換算的單瓶價，也低於部分高麗蔘精的單包價。差異是標出每瓶Rg2 2毫克，並用西洋蔘把路線寫成溫和、可天天喝。機會是皂苷數字比只寫濃縮的人蔘飲好比較。風險是完整成分順序沒有公開，而且潤喉、補氣句子若寫成治療喉嚨疾病，會碰到宣稱界線。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫6年白蔘加西洋蔘，補中益氣、調理體質。",
+      "官網寫每瓶含人蔘皂苷Rg2 2毫克。",
+      "民視寫養氣溫補、潤喉回甘。"
+    ],
+    "certifications": [
+      "康健整理寫A.A.100%無添加認證。這次沒有打開證書。"
+    ],
+    "claimRiskNote": "潤喉、補氣、調整體質若寫成治療喉嚨發炎或改善疾病，有療效宣稱風險。目前官網句子停在日常滋補。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "大研生醫官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451217",
+        "rating": "0",
+        "ratingCount": "0"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15699761",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "配方研究室2026-11-23寫喝起來有淡淡蜂蜜清香、順口回甘。這是撰文者試飲，不是通路評分。"
+    ],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-23"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15699761"
+    },
+    "discussionVolume": {
+      "summary": "待確認。官網評論0則。沒有讀到貼文數。",
+      "source": "大研生醫官網、民視、經濟日報"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-23"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026年9月21日至9月30日，教師可申請3瓶，限量1000份。",
+      "官網與momo在2026-12-23的優惠價都是1612元，建議售價2520元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用雙蔘、潤喉、無人工香料與每瓶Rg2 2毫克做商品首屏。",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+      }
+    ],
+    "keyMessaging": "雙蔘、每瓶Rg2 2毫克、潤喉不燥。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "雙倍養氣人蔘皂苷滋補液",
+        "brand": "大研生醫",
+        "keyIngredients": "白蔘、西洋蔘。每瓶人蔘皂苷Rg2 2毫克。其餘草本毫克待確認。",
+        "formFactor": "即飲，30瓶",
+        "price": "優惠價TWD 1612。建議售價2520。",
+        "pricePerServing": "TWD 53.73",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451217",
+        "isThisProduct": true
+      },
+      {
+        "name": "養氣人蔘",
+        "brand": "桂格",
+        "keyIngredients": "水、冰糖、西洋蔘、白蔘片、蓮子、百合。好市多頁沒有寫Rg2毫克。",
+        "formFactor": "即飲，60毫升",
+        "price": "好市多31入TWD 1535",
+        "pricePerServing": "以31入1535元計，每瓶約TWD 49.52。",
+        "url": "https://www.costco.com.tw/c/Quaker-Ginseng-Drink-60-ml-X-31-Count/p/142408",
+        "isThisProduct": false
+      },
+      {
+        "name": "無糖養氣人蔘",
+        "brand": "桂格",
+        "keyIngredients": "水、西洋蔘、白蔘片、蓮子、百合。Yahoo杏一頁。",
+        "formFactor": "即飲，60毫升×12瓶",
+        "price": "Yahoo杏一活動價TWD 729",
+        "pricePerServing": "以12瓶729元計，每瓶約TWD 60.75。",
+        "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0216261962665",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "即飲瓶裝",
+    "packSize": "30瓶／盒",
+    "servings": "30。每日1瓶。",
+    "flavours": ["蜂蜜風味"],
+    "variants": ["30瓶"],
+    "packagingNotes": "官網寫開罐即飲。瓶內懸浮物是萃取精華，飲用前搖勻。",
+    "userExperience": "配方研究室2026-11-23寫有淡淡蜂蜜清香、順口回甘、不苦。這是單篇試飲，不是通路評分。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把包裝成分順序與每瓶容量公開。目前只有配方素材，沒有完整標示。",
+      "若要跟桂格好市多單瓶約50元競爭，每日成本要留在50元附近，並把Rg2以外的皂苷也標出來。",
+      "潤喉路線可以保留，但文案停在日常飲用，避免寫成改善喉嚨疾病。",
+      "含蜂蜜已排除1歲以下，若要做全家款，需另做無蜂蜜版本並重新標示。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://imgc.daikenshop.com/shop/upload_product/1785900390.jpg",
+      "localPath": "",
+      "caption": "大研生醫官網的雙倍養氣人蔘皂苷滋補液商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "民視大研生醫教師贈品報導",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026923W0464",
+      "publisher": "民視新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-09-23寫全新滋補品，活動自9月21日起，並列西洋蔘、白蔘與草本。"
+    },
+    {
+      "title": "大研生醫教師節獻禮活動頁",
+      "url": "https://www.daikenshop.com/page/teacher/index.php",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "活動期間寫2026.09.21至09.30，贈品為雙倍養氣人蔘皂苷滋補液3瓶。頁面申請已截止。"
+    },
+    {
+      "title": "經濟日報大研生醫第三季財報",
+      "url": "https://money.udn.com/money/story/5710/9867097",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-11-09仍寫近期推出這款即飲人蔘飲。"
+    },
+    {
+      "title": "大研生醫雙倍養氣人蔘商品頁",
+      "url": "https://www.daikenshop.com/product.php?code=4710255451217",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-23",
+      "whatItContributes": "Rg2每瓶2毫克、30瓶、建議售價、食用方式與警語。當日優惠價1612元。"
+    },
+    {
+      "title": "momo雙倍養氣人蔘皂苷滋補液",
+      "url": "https://www.momoshop.com.tw/product/15699761",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-23",
+      "whatItContributes": "交叉優惠價1612元與市售價2520元。"
+    },
+    {
+      "title": "康健人蔘飲成分整理",
+      "url": "https://www.commonhealth.com.tw/article/94982",
+      "publisher": "康健雜誌",
+      "channel": "industry_report",
+      "accessed": "2026-12-23",
+      "whatItContributes": "複方成分、Rg2 2毫克與無添加認證的整理。完整包裝順序仍沒有。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-23",
+    "notes": "從民視9月23日教師贈品新聞看到全新品名，再對官網教師活動頁的2026.09.21起始日，並用經濟日報11月9日交叉仍稱近期推出。價格與Rg2對官網與momo。完整成分順序沒有讀到。官網商品圖路徑時間戳換算為2026-08-05，頁面沒有寫上市日，所以不把圖檔時間當成上市日；公開可核對的最早日期是教師活動起始日9月21日，實際開賣可能更早。12月15日日報曾因沒有單日而不收，這次補到民視與官網活動頁兩個日期來源。"
+  }
+}

@@ -2,6 +2,1457 @@
   "days": [
     {
       "channelsCovered": [
+        "ecommerce",
+        "news",
+        "brand_pr",
+        "social"
+      ],
+      "date": "2026-12-23",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有兩個日期來源，且落在2026-12-23往回3年內，也都在近12個月。主管道是電商、新聞、品牌新聞稿、社群。老協珍高蛋白雞精是今購百科與好市價雷達2026-12-21的好市多上架，賣場1999元、線上含運2059元，每包蛋白質12公克。大研雙倍養氣人蔘皂苷滋補液是民視2026-09-23寫的全新品，官網教師活動頁寫9月21日起；12月15日曾因沒有單日而不收，這次補到這兩個日期。官網商品圖時間戳換算為8月5日，頁面沒有寫上市日，所以上市日仍用9月21日，並註明開賣可能更早。代表價用官網商品頁與momo的1612元。義美顧好眠芝麻素膠囊是2026-06-26品牌升級貼文與官網6/26至7/24新品活動，90粒複方，通路960元。義美W PROTEIN RECOVERY恢復膠囊是官網7/16至8/16新品活動，PChome主圖時間戳同一天，360元。威德高蛋白飲是全家2026-12-01粉專新品，找優惠與特賣集同日轉載，59元；完整成分表沒有讀到。未列入：大研雙倍養氣的圖檔時間早於9月，但沒有更早的公開上市頁。葡萄王接骨木莓蜂膠守護飲官網列新品，PChome 11月才上架，沒有上市新聞日。紅牛聰勁無加糖黑巧克力好市多線上價10月已有紀錄，12月16日才有賣場目擊，跨月，且同系列濃情巧克力已在賣。大研超燃乳清、山苦瓜雙層錠仍沒有單日。妮萃美三合一12月頁面仍寫預購，且先前已排除。MezameLife伏甯8月與12月跨月。台糖好漾黑珍珠仍沒有公開售價。天麗速活氧仍是預購。新鎂多日期互相矛盾。安永保力佳是既有鱸魚精改果凍。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "肌肉生長、熟齡保養若寫成治療肌少或疾病恢復，有療效宣稱風險。目前讀到的是營養補充句子。",
+            "claimedBenefits": [
+              "好市多寫每包12公克優質蛋白質，可用於肌肉生長。",
+              "好市多寫每包648.9毫克支鏈胺基酸。",
+              "好市多寫低鈉配方、0脂肪、0膽固醇，適合日常營養補充、運動健身及熟齡保養。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "老協珍",
+                "formFactor": "常溫飲品，70毫升×15入",
+                "isThisProduct": true,
+                "keyIngredients": "老母雞、膠原蛋白粉。每包蛋白質12公克、支鏈胺基酸648.9毫克。膠原毫克待確認。",
+                "name": "高蛋白雞精",
+                "price": "賣場TWD 1999。線上含運2059。",
+                "pricePerServing": "TWD 133.27",
+                "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+              },
+              {
+                "brand": "老協珍",
+                "formFactor": "常溫飲品，42毫升",
+                "isThisProduct": false,
+                "keyIngredients": "老母雞、豬肉。常溫款每包42毫升、蛋白質約5公克。",
+                "name": "熬雞精",
+                "price": "官網禮盒14入TWD 1980。18入通路常見標價待這次重對，不另估。",
+                "pricePerServing": "以官網14入1980元計，每包約TWD 141.43。",
+                "url": "https://lxz.com.tw/categories/chicken"
+              },
+              {
+                "brand": "白蘭氏",
+                "formFactor": "玻璃瓶飲品，68毫升",
+                "isThisProduct": false,
+                "keyIngredients": "雞精。每瓶68毫升。這次沒有重抄每瓶蛋白質。",
+                "name": "雞精",
+                "price": "momo六入TWD 319",
+                "pricePerServing": "以六入319元計，每瓶約TWD 53.17。",
+                "url": "https://www.momoshop.com.tw/product/1695381"
+              },
+              {
+                "brand": "芳茲",
+                "formFactor": "常溫飲品，50毫升",
+                "isThisProduct": false,
+                "keyIngredients": "滴雞精。每包50毫升、蛋白質5公克。",
+                "name": "日月養生滴雞精",
+                "price": "官網彩盒8包TWD 1280",
+                "pricePerServing": "TWD 160",
+                "url": "https://www.fun-s.com.tw/categories/essenceofchicken"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每包膠原蛋白毫克寫出來。只有寫魚來源膠原蛋白粉時，消費者無法和有標毫克的膠原飲比較。",
+              "若要跟白蘭氏單瓶約53元競爭，可做較小包裝或較低單包價，而不是只靠15入箱購。",
+              "蛋白質12公克已高於常見雞精每包約5公克，主打可以放在運動後補給，並把鈉含量一併標出。",
+              "好市多以外的通路這次沒讀到，若要擴大，需先確認常溫保存與單包售價。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從好市多保健上架紀錄看到12月21日的高蛋白雞精，再對好市價雷達賣場標籤與好市多商品頁。老協珍官網這次沒有同名商品。已售數與評價沒有讀到。",
+            "scoutDate": "2026-12-23"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含魚類。同一工廠也處理大豆、麩質穀物、堅果、蛋、螺貝類、芹菜、甲殼類、牛奶、軟體動物、芝麻、花生。痛風、高血壓及腎臟病患飲用前請先諮詢醫師。嬰幼兒不建議飲用。",
+            "fullIngredientList": "老母雞、膠原蛋白粉。原文抄自好市多商品頁。膠原蛋白粉的來源在商品敘述寫魚來源，過敏原寫含魚類。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每包12公克。好市多商品敘述。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "每包648.9毫克。好市多商品敘述。",
+                "brandedIngredient": "",
+                "name": "支鏈胺基酸"
+              },
+              {
+                "amountPerServing": "待確認。成分有列，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "膠原蛋白粉"
+              }
+            ],
+            "suggestedUsage": "好市多頁：每日一包。今購百科寫隔水加熱3分鐘更好喝。"
+          },
+          "id": "laoxiezhen-protein-chicken-essence",
+          "images": [
+            {
+              "caption": "好市多商品頁的高蛋白雞精外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://www.costco.com.tw/medias/sys_master/images/hfb/ha4/540619977490462.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-21",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.daybuy.tw/costco/290605/",
+              "https://radar.8890.tw/p/163857"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "70毫升×15入",
+                "platform": "好市多賣場",
+                "price": 1999,
+                "url": "https://radar.8890.tw/p/163857"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "70毫升×15入，含運",
+                "platform": "好市多線上",
+                "price": 2059,
+                "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年12月21日才出現在好市多賣場與追價頁，官網目前仍以熬雞精為主，所以熱度來自通路新上架。賣場15入1999元、每包約133元，高於白蘭氏雞精momo六入319元的單瓶價，也高於老協珍自己的常溫熬雞精。差異是每包蛋白質寫到12公克，並另外加魚來源膠原蛋白粉，不是只賣雞精本身。機會是好市多會員一次買15包、蛋白質數字好比較。風險是每包133元不便宜，而且膠原蛋白毫克沒有寫出，無法和有標毫克的膠原飲比劑量。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "好市多商品頁用12公克蛋白質、648.9毫克支鏈胺基酸、低鈉與0脂肪做賣點。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "每包12公克蛋白質、低鈉、0脂肪0膽固醇。",
+            "promotions": [
+              "好市多賣場價1999元，線上含運2059元。這次沒有讀到折價活動。"
+            ]
+          },
+          "names": {
+            "brand": "老協珍",
+            "formFactor": "drink",
+            "productEn": "Protein Chicken Essence。好市多英文品名為 Lao Xie Zhen Protein Chicken Essence。",
+            "productZh": "高蛋白雞精",
+            "variant": "70毫升×15入"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "常溫軟袋飲品",
+            "packSize": "70毫升×15入",
+            "packagingNotes": "好市多寫請置於陰涼乾燥處。今購百科寫隔水加熱3分鐘更好喝。",
+            "servings": "15。每日一包。",
+            "userExperience": "待確認。沒有讀到口味或腥味的評價。",
+            "variants": [
+              "70毫升×15入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "好市多、今購百科、好市價雷達",
+              "summary": "待確認。上架後兩天內沒有讀到開箱則數或已售數。"
+            },
+            "observedDate": "2026-12-23",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好市多",
+              "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包12公克蛋白質、648.9毫克支鏈胺基酸",
+              "低鈉、0脂肪、0膽固醇",
+              "成分只列老母雞與膠原蛋白粉",
+              "好市多15入賣場價1999元"
+            ],
+            "marketingAngle": "把雞精從補氣養生，改寫成可以算蛋白質克數的日常飲品。",
+            "targetAudience": "想補蛋白質、也接受雞精劑型的成人，包含運動後與熟齡日常補給。品牌自己不建議嬰幼兒飲用。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "70毫升×15入",
+            "price": 1999,
+            "priceNote": "代表價用好市多賣場1999元。線上含運2059元。食用方式每日一包，1999/15=133.27。這次沒有在老協珍官網讀到同名商品。",
+            "pricePerServing": 133.27,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-23",
+            "platforms": [
+              {
+                "platform": "好市多",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+              },
+              {
+                "platform": "今購百科",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.daybuy.tw/costco/290605/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "好市多",
+              "title": "好市多老協珍高蛋白雞精商品頁",
+              "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857",
+              "whatItContributes": "成分、蛋白質與支鏈胺基酸、每日一包、線上價2059元、製造商。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "今購百科",
+              "title": "今購百科好市多高蛋白雞精上架紀錄",
+              "url": "https://www.daybuy.tw/costco/290605/",
+              "whatItContributes": "2026-12-21賣場上架與原價1999元。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "好市價雷達",
+              "title": "好市價雷達高蛋白雞精價格",
+              "url": "https://radar.8890.tw/p/163857",
+              "whatItContributes": "賣場標籤日期2026-12-21、賣場1999元與線上2059元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-23",
+                "platform": "other",
+                "signal": "今購百科2026-12-21寫好市多上架，賣場原價1999元，每包12公克蛋白質。",
+                "url": "https://www.daybuy.tw/costco/290605/"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "other",
+                "signal": "好市價雷達記錄賣場價1999元，標籤日期2026-12-21；線上價2059元。",
+                "url": "https://radar.8890.tw/p/163857"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "other",
+                "signal": "好市多商品頁仍在架，線上含運2059元，成分寫老母雞、膠原蛋白粉。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+              }
+            ],
+            "whyTrending": "2026年12月21日好市多賣場出現這款常溫高蛋白雞精，主打每包12公克蛋白質，和既有熬雞精的補養路線分開。"
+          },
+          "vendor": {
+            "brandOwner": "老協珍股份有限公司",
+            "manufacturer": "老協珍股份有限公司。好市多頁製造／進口商寫老協珍股份有限公司，地址在新北市八里。這次沒有另外打開工廠登記。",
+            "taiwanImporterOrDistributor": "老協珍股份有限公司。成品標示台灣產製，好市多為目前讀到的販售通路。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "康健整理寫A.A.100%無添加認證。這次沒有打開證書。"
+            ],
+            "claimRiskNote": "潤喉、補氣、調整體質若寫成治療喉嚨發炎或改善疾病，有療效宣稱風險。目前官網句子停在日常滋補。",
+            "claimedBenefits": [
+              "官網寫6年白蔘加西洋蔘，補中益氣、調理體質。",
+              "官網寫每瓶含人蔘皂苷Rg2 2毫克。",
+              "民視寫養氣溫補、潤喉回甘。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "大研生醫",
+                "formFactor": "即飲，30瓶",
+                "isThisProduct": true,
+                "keyIngredients": "白蔘、西洋蔘。每瓶人蔘皂苷Rg2 2毫克。其餘草本毫克待確認。",
+                "name": "雙倍養氣人蔘皂苷滋補液",
+                "price": "優惠價TWD 1612。建議售價2520。",
+                "pricePerServing": "TWD 53.73",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "即飲，60毫升",
+                "isThisProduct": false,
+                "keyIngredients": "水、冰糖、西洋蔘、白蔘片、蓮子、百合。好市多頁沒有寫Rg2毫克。",
+                "name": "養氣人蔘",
+                "price": "好市多31入TWD 1535",
+                "pricePerServing": "以31入1535元計，每瓶約TWD 49.52。",
+                "url": "https://www.costco.com.tw/c/Quaker-Ginseng-Drink-60-ml-X-31-Count/p/142408"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "即飲，60毫升×12瓶",
+                "isThisProduct": false,
+                "keyIngredients": "水、西洋蔘、白蔘片、蓮子、百合。Yahoo杏一頁。",
+                "name": "無糖養氣人蔘",
+                "price": "Yahoo杏一活動價TWD 729",
+                "pricePerServing": "以12瓶729元計，每瓶約TWD 60.75。",
+                "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0216261962665"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把包裝成分順序與每瓶容量公開。目前只有配方素材，沒有完整標示。",
+              "若要跟桂格好市多單瓶約50元競爭，每日成本要留在50元附近，並把Rg2以外的皂苷也標出來。",
+              "潤喉路線可以保留，但文案停在日常飲用，避免寫成改善喉嚨疾病。",
+              "含蜂蜜已排除1歲以下，若要做全家款，需另做無蜂蜜版本並重新標示。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從民視9月23日教師贈品新聞看到全新品名，再對官網教師活動頁的2026.09.21起始日，並用經濟日報11月9日交叉仍稱近期推出。價格與Rg2對官網與momo。完整成分順序沒有讀到。官網商品圖路徑時間戳換算為2026-08-05，頁面沒有寫上市日，所以不把圖檔時間當成上市日；公開可核對的最早日期是教師活動起始日9月21日，實際開賣可能更早。12月15日日報曾因沒有單日而不收，這次補到民視與官網活動頁兩個日期來源。",
+            "scoutDate": "2026-12-23"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含蜂蜜，不適合1歲以下嬰兒。孕婦、哺乳、高血壓、糖尿病、自體免疫疾病或服用抗凝血藥物者，官網建議先諮詢醫師。",
+            "fullIngredientList": "官網沒有貼出包裝成分順序。官網與康健整理的配方素材為：6年根長白山白蔘、西洋蔘、百合、枇杷葉、療肺草、羅漢果、甘草、紅棗、薄荷、蜂蜜。完整包裝成分順序待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每瓶2毫克。官網。",
+                "brandedIngredient": "",
+                "name": "人蔘皂苷Rg2"
+              },
+              {
+                "amountPerServing": "待確認。官網寫6年根長白山白蔘，沒有萃取毫克。",
+                "brandedIngredient": "",
+                "name": "白蔘"
+              },
+              {
+                "amountPerServing": "待確認。官網寫3至4年根長白山西洋蔘，沒有萃取毫克。",
+                "brandedIngredient": "",
+                "name": "西洋蔘"
+              }
+            ],
+            "suggestedUsage": "官網：平日建議每日1瓶隨餐飲用。若要加強，可早晚各1瓶。"
+          },
+          "id": "daiken-double-ginseng-drink",
+          "images": [
+            {
+              "caption": "大研生醫官網的雙倍養氣人蔘皂苷滋補液商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://imgc.daikenshop.com/shop/upload_product/1785900390.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-09-21",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ftvnews.com.tw/news/detail/2026923W0464",
+              "https://www.daikenshop.com/page/teacher/index.php",
+              "https://money.udn.com/money/story/5710/9867097"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30瓶。建議售價2520元。",
+                "platform": "大研生醫官網",
+                "price": 1612,
+                "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30瓶。市售價2520元。",
+                "platform": "momo",
+                "price": 1612,
+                "url": "https://www.momoshop.com.tw/product/15699761"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "民視9月把它當全新品做教師贈送，經濟日報11月仍寫近期推出，所以這不是長年人蔘飲的舊包裝。每日約54元，低於桂格養氣人蔘好市多31入1535元換算的單瓶價，也低於部分高麗蔘精的單包價。差異是標出每瓶Rg2 2毫克，並用西洋蔘把路線寫成溫和、可天天喝。機會是皂苷數字比只寫濃縮的人蔘飲好比較。風險是完整成分順序沒有公開，而且潤喉、補氣句子若寫成治療喉嚨疾病，會碰到宣稱界線。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用雙蔘、潤喉、無人工香料與每瓶Rg2 2毫克做商品首屏。",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "雙蔘、每瓶Rg2 2毫克、潤喉不燥。",
+            "promotions": [
+              "2026年9月21日至9月30日，教師可申請3瓶，限量1000份。",
+              "官網與momo在2026-12-23的優惠價都是1612元，建議售價2520元。"
+            ]
+          },
+          "names": {
+            "brand": "大研生醫",
+            "formFactor": "drink",
+            "productEn": "無英文品名。官網與新聞都只用中文品名。",
+            "productZh": "雙倍養氣人蔘皂苷滋補液",
+            "variant": "30瓶／盒"
+          },
+          "packaging": {
+            "flavours": [
+              "蜂蜜風味"
+            ],
+            "formFactor": "即飲瓶裝",
+            "packSize": "30瓶／盒",
+            "packagingNotes": "官網寫開罐即飲。瓶內懸浮物是萃取精華，飲用前搖勻。",
+            "servings": "30。每日1瓶。",
+            "userExperience": "配方研究室2026-11-23寫有淡淡蜂蜜清香、順口回甘、不苦。這是單篇試飲，不是通路評分。",
+            "variants": [
+              "30瓶"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "大研生醫官網、民視、經濟日報",
+              "summary": "待確認。官網評論0則。沒有讀到貼文數。"
+            },
+            "observedDate": "2026-12-23",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15699761"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "白蔘加西洋蔘，每瓶標示人蔘皂苷Rg2 2毫克",
+              "搭配百合、枇杷葉、薄荷與蜂蜜，主打潤喉",
+              "官網寫無人工香料、無防腐劑",
+              "30瓶優惠價1612元，每日約54元"
+            ],
+            "marketingAngle": "用人蔘皂苷毫克與雙蔘不燥，把人蔘飲從厚重補品改成可天天喝的潤喉飲。",
+            "targetAudience": "需要長時間說話、容易覺得燥熱、想喝人蔘飲的成人。官網也點名教師、客服與熟齡日常補養。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30瓶／盒",
+            "price": 1612,
+            "priceNote": "2026-12-23官網商品頁與momo優惠價都是1612元，建議售價2520元。同日官網人蔘分類頁寫1406元、新品分類頁寫1650元起，標價不一致，代表價用商品頁1612元。每日1瓶，1612/30=53.73。配方研究室11月23日寫的1680元是較早的優惠價，這次不用。",
+            "pricePerServing": 53.73,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "配方研究室2026-11-23寫喝起來有淡淡蜂蜜清香、順口回甘。這是撰文者試飲，不是通路評分。"
+            ],
+            "observedDate": "2026-12-23",
+            "platforms": [
+              {
+                "platform": "大研生醫官網",
+                "rating": "0",
+                "ratingCount": "0",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15699761"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "launch_news",
+              "publisher": "民視新聞網",
+              "title": "民視大研生醫教師贈品報導",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026923W0464",
+              "whatItContributes": "2026-09-23寫全新滋補品，活動自9月21日起，並列西洋蔘、白蔘與草本。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "brand_site",
+              "publisher": "大研生醫",
+              "title": "大研生醫教師節獻禮活動頁",
+              "url": "https://www.daikenshop.com/page/teacher/index.php",
+              "whatItContributes": "活動期間寫2026.09.21至09.30，贈品為雙倍養氣人蔘皂苷滋補液3瓶。頁面申請已截止。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "經濟日報大研生醫第三季財報",
+              "url": "https://money.udn.com/money/story/5710/9867097",
+              "whatItContributes": "2026-11-09仍寫近期推出這款即飲人蔘飲。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "brand_site",
+              "publisher": "大研生醫",
+              "title": "大研生醫雙倍養氣人蔘商品頁",
+              "url": "https://www.daikenshop.com/product.php?code=4710255451217",
+              "whatItContributes": "Rg2每瓶2毫克、30瓶、建議售價、食用方式與警語。當日優惠價1612元。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo雙倍養氣人蔘皂苷滋補液",
+              "url": "https://www.momoshop.com.tw/product/15699761",
+              "whatItContributes": "交叉優惠價1612元與市售價2520元。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "industry_report",
+              "publisher": "康健雜誌",
+              "title": "康健人蔘飲成分整理",
+              "url": "https://www.commonhealth.com.tw/article/94982",
+              "whatItContributes": "複方成分、Rg2 2毫克與無添加認證的整理。完整包裝順序仍沒有。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-23",
+                "platform": "google",
+                "signal": "民視2026-09-23寫全新滋補品，9月21日至9月30日教師可申請3瓶，限量1000份。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026923W0464"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "google",
+                "signal": "經濟日報2026-11-09寫近期推出雙倍養氣人蔘皂苷滋補液，開罐即飲。",
+                "url": "https://money.udn.com/money/story/5710/9867097"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "momo",
+                "signal": "momo商品頁促銷價1612元、市售價2520元，30瓶。",
+                "url": "https://www.momoshop.com.tw/product/15699761"
+              }
+            ],
+            "whyTrending": "民視2026年9月23日把它寫成全新滋補品，並從9月21日起拿來做教師贈品；經濟日報11月9日仍寫近期推出。"
+          },
+          "vendor": {
+            "brandOwner": "大研生醫。官網頁尾英文名為 Daiken Biomedical Co., Ltd.。這次沒有再查公司登記全名。",
+            "manufacturer": "未知。官網沒有寫工廠名。",
+            "taiwanImporterOrDistributor": "大研生醫。官網與 momo 都由品牌自己販售，成品在台灣通路販售。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "幫助入睡、調整體質若寫成治療失眠或改善疾病，有療效宣稱風險。目前讀到的句子停在營養補充與幫助入睡。",
+            "claimedBenefits": [
+              "官網寫芝麻素、GABA、L-色胺酸及甘胺酸鎂有助於調節生理機能、健康維持。",
+              "官網寫四大關鍵成分幫助入睡。",
+              "官網寫每份芝麻素15毫克，達衛福部規定每日食用上限。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "義美生醫",
+                "formFactor": "全素膠囊，90粒",
+                "isThisProduct": true,
+                "keyIngredients": "每份芝麻素15毫克、GABA 87毫克、L-色胺酸200毫克、鎂89.6毫克。",
+                "name": "顧好眠芝麻素膠囊",
+                "price": "通路TWD 960。官網同日另見699。",
+                "pricePerServing": "TWD 32",
+                "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "膠囊，90粒",
+                "isThisProduct": false,
+                "keyIngredients": "PChome寫每日3粒、芝麻素15毫克，並有GABA、色胺酸、鎂。這頁沒有把GABA與鎂的毫克寫死。",
+                "name": "好睡眠芝麻素GABA膠囊",
+                "price": "PChome折扣價TWD 1185。網路價1500。",
+                "pricePerServing": "以1185元、每日3粒、30天計，約TWD 39.5。",
+                "url": "https://24h.pchome.com.tw/prod/DBDF00-A900FNAE9"
+              },
+              {
+                "brand": "克寧 KLIM",
+                "formFactor": "粉末，10公克×15包",
+                "isThisProduct": false,
+                "keyIngredients": "每份芝麻素13.6毫克、色胺酸350毫克、鎂6.9毫克。",
+                "name": "克寧晚安芝麻素EX精萃配方",
+                "price": "momo TWD 366",
+                "pricePerServing": "以15包366元計，每包TWD 24.4。",
+                "url": "https://www.momoshop.com.tw/product/15421057"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每日四種成分毫克印在正面。這款已經寫出芝麻素、GABA、色胺酸與鎂，競品若沒寫就比較吃虧。",
+              "通路960元、每日32元，若要跟克寧約24元競爭，需另做較低每日成本的規格，而不是只靠官網短促。",
+              "舊款30粒搜尋摘要還在，新舊包裝要分開標示，避免消費者以為只是換粒數。",
+              "幫助入睡的文案停在營養補充，並把芝麻過敏與藥物併用警語放在購買頁。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從義美6月26日升級貼文與官網6/26至7/24新品活動頁對到同一天，再以官網、momo、PChome核對90粒複方與價格。PChome主圖時間戳換算為2026-06-24，比品牌貼文早兩天，沒有跨月。舊款30粒原上市日沒有對到。12月9日克寧日報只把舊資料當競品，沒有把這款立成正式產品。",
+            "scoutDate": "2026-12-23"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含芝麻。本生產線亦生產含蛋類過敏原的製品。全素。使用本產品應避免同時飲酒或服用降血壓、鎮靜及癲癇藥物；孕婦、授乳者、嬰幼兒需諮詢醫師方可使用。",
+            "fullIngredientList": "膠囊內容物：甘胺酸鎂、氧化澱粉、L-色胺酸、γ-胺基丁酸（GABA）、芝麻素、硬脂酸鎂、二氧化矽。膠殼成分：羥丙基甲基纖維素、水、鹿角菜膠、氯化鉀。原文抄自官網與PChome。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每份3粒15毫克。官網寫純度97%。",
+                "brandedIngredient": "義美精萃芝麻素",
+                "name": "芝麻素"
+              },
+              {
+                "amountPerServing": "每份87毫克。官網。",
+                "brandedIngredient": "",
+                "name": "GABA"
+              },
+              {
+                "amountPerServing": "每份200毫克。官網。",
+                "brandedIngredient": "",
+                "name": "L-色胺酸"
+              },
+              {
+                "amountPerServing": "每份89.6毫克。官網。",
+                "brandedIngredient": "甘胺酸鎂",
+                "name": "鎂"
+              }
+            ],
+            "suggestedUsage": "官網：每日3粒，於睡前最後一餐餐後食用。"
+          },
+          "id": "biomedimei-sesame-good-sleep-capsule",
+          "images": [
+            {
+              "caption": "義美生醫官網的顧好眠芝麻素膠囊外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjExOTQwL3Byb2R1Y3RzLzM4MTU5MzYzLzE3OTYwMzA3MDhfMGMwYTUzYmZhZmRkY2I4N2QyYWIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=864fb883b4b6d72a"
+            },
+            {
+              "caption": "PChome商品頁的顧好眠芝麻素膠囊外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBBBABA900K4IU8/000001_1782262645.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-06-26",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq",
+              "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/626724%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98"
+            ],
+            "originalLaunch": "待確認。舊款30粒仍出現在搜尋摘要，原上市日這次沒有對到單日。",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "90粒／盒。頁面同時列出1200元。",
+                "platform": "義美生醫官網",
+                "price": 699,
+                "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "90粒／盒",
+                "platform": "momo",
+                "price": 960,
+                "url": "https://www.momoshop.com.tw/product/15410002"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "90粒／盒",
+                "platform": "PChome",
+                "price": 960,
+                "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年6月26日以全新好眠複方重新推出，不是只換90粒包裝，因為舊款公開資料仍以芝麻素單方為主。每日960元除以30份是32元，低於大研好睡眠芝麻素GABA膠囊PChome 1185元、每日約39.5元，也高於克寧晚安芝麻素EX momo 366元、每日約24.4元。差異是四種成分的每日毫克都寫出來，而且是全素膠囊。機會是含量透明，方便和只寫幫助入睡的芝麻素產品比較。風險是幫助入睡、調整體質的句子若寫成治療失眠，會碰到宣稱界線，而且官網699元與通路960元同時存在，價格帶不穩。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌貼文用全新好眠複方、97%芝麻素、GABA、L-色胺酸與甘胺酸鎂做升級主視覺。",
+                "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "全新好眠複方，芝麻素15毫克加GABA、色胺酸與鎂。",
+            "promotions": [
+              "2026年6月26日至7月24日，義美門市與官網優惠價960元，原價1200元。",
+              "2026-12-23官網讀到699元，momo與PChome讀到960元。"
+            ]
+          },
+          "names": {
+            "brand": "義美生醫",
+            "formFactor": "capsule",
+            "productEn": "無英文品名。官網與通路都只用中文品名。",
+            "productZh": "顧好眠芝麻素膠囊",
+            "variant": "90粒／盒"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "全素膠囊",
+            "packSize": "90粒／盒",
+            "packagingNotes": "官網寫開罐後鎖緊瓶蓋，常溫陰涼保存，保存期限2年。",
+            "servings": "30。每日3粒。",
+            "userExperience": "PChome評價多寫服用感受，沒有寫膠囊大小或氣味。口感細節待確認。",
+            "variants": [
+              "90粒／盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "PChome",
+              "summary": "PChome評價17則。沒有讀到貼文數或已售數。"
+            },
+            "observedDate": "2026-12-23",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "PChome",
+              "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每份芝麻素15毫克，品牌寫純度97%",
+              "同一份加上GABA 87毫克、L-色胺酸200毫克、鎂89.6毫克",
+              "全素膠囊，90粒為30天份",
+              "momo與PChome在2026-12-23的售價都是960元"
+            ],
+            "marketingAngle": "把芝麻素從單方助眠，改寫成睡前一次吃得到四種夜間營養的複方。",
+            "targetAudience": "夜間不易入睡、白天精神不濟，且接受膠囊劑型的成人。官網也寫想維持活力與氣色的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "90粒／盒",
+            "price": 960,
+            "priceNote": "代表價用momo與PChome在2026-12-23都看到的960元。官網同日讀到699元與1200元並列，標價不一致，不把699元當代表價。每日3粒，90粒為30份，960/30=32。",
+            "pricePerServing": 32,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "同一則2026-10-14評價提醒不能太晚睡、睡眠時間也要足夠。"
+            ],
+            "commonPraise": [
+              "PChome 2026-12-02評價寫吃了感覺效果不錯、多次回購。",
+              "PChome 2026-10-14評價寫睡前一小時服用，個人使用後算是滿有感覺。"
+            ],
+            "observedDate": "2026-12-23",
+            "platforms": [
+              {
+                "platform": "PChome",
+                "rating": "5.0",
+                "ratingCount": "17",
+                "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+              },
+              {
+                "platform": "義美生醫官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "social",
+              "publisher": "特賣集",
+              "title": "義美食品顧好眠芝麻素膠囊全新升級貼文轉載",
+              "url": "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq",
+              "whatItContributes": "2026-06-26寫全新升級登場、四種複方與960元優惠。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "brand_pr",
+              "publisher": "義美生醫",
+              "title": "義美生醫顧好眠芝麻素新品上市活動頁",
+              "url": "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/626724%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98",
+              "whatItContributes": "活動標題寫6/26至7/24新品上市、顧好眠芝麻素限時優惠8折。頁面正文這次沒有完整展開。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "brand_site",
+              "publisher": "義美生醫",
+              "title": "義美生醫顧好眠芝麻素膠囊官網",
+              "url": "https://www.biomedimei.com/products/sesame-capsule-90servings",
+              "whatItContributes": "完整成分、每份毫克、每日3粒、全素與當日699元標價。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "PChome",
+              "title": "PChome顧好眠芝麻素膠囊",
+              "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8",
+              "whatItContributes": "960元、17則評價、升級新上市文案與廠商名稱。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo顧好眠芝麻素膠囊90粒",
+              "url": "https://www.momoshop.com.tw/product/15410002",
+              "whatItContributes": "交叉90粒規格與960元售價。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-23",
+                "platform": "facebook",
+                "signal": "特賣集轉載義美食品2026-06-26貼文，寫顧好眠芝麻素膠囊全新升級登場，門市與官網優惠960元。",
+                "url": "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "momo",
+                "signal": "momo商品頁已改成90粒，寫芝麻素、GABA、L-色胺酸與甘胺酸鎂，促銷價960元、市售價1200元。",
+                "url": "https://www.momoshop.com.tw/product/15410002"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "pchome",
+                "signal": "PChome寫升級新上市與全新好眠複方，售價960元、標價1200元，評價5.0、17則。",
+                "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+              }
+            ],
+            "whyTrending": "2026年6月26日品牌把顧好眠從芝麻素單方改成芝麻素、GABA、色胺酸與甘胺酸鎂複方，並改成90粒。"
+          },
+          "vendor": {
+            "brandOwner": "義美生醫技術股份有限公司",
+            "manufacturer": "義美生醫技術股份有限公司。PChome廠商欄寫這個名稱。這次沒有另外打開工廠登記。",
+            "taiwanImporterOrDistributor": "義美生醫技術股份有限公司。成品標示台灣產製，官網、momo與PChome都在台灣販售。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "提升運動表現、組織修復若寫成治療運動傷害或疾病恢復，有療效宣稱風險。目前讀到的是營養補給句子。",
+            "claimedBenefits": [
+              "PChome寫酪蛋白水解物可作為營養補給，增強體力、提升運動表現。",
+              "PChome寫鎂有助於維持心臟、肌肉及神經的正常功能。",
+              "PChome寫鋅有助於維持能量、醣類、蛋白質與核酸的正常代謝。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "義美生醫",
+                "formFactor": "膠囊，60粒",
+                "isThisProduct": true,
+                "keyIngredients": "每份酪蛋白水解物1000毫克。鎂與鋅毫克待確認。",
+                "name": "W PROTEIN RECOVERY恢復膠囊",
+                "price": "TWD 360。標價450。",
+                "pricePerServing": "TWD 18",
+                "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+              },
+              {
+                "brand": "義美生醫",
+                "formFactor": "膠囊，120粒",
+                "isThisProduct": false,
+                "keyIngredients": "酪蛋白水解物、乳酸菌粉。每2粒近605毫克酪蛋白水解物。",
+                "name": "W SPORT RECOVERY恢復膠囊",
+                "price": "義美食品線上購TWD 750",
+                "pricePerServing": "以日常訓練每日2粒、60份計，每份TWD 12.5。",
+                "url": "https://imec.imeifoods.com.tw/products/biomedimei-wsportrecovery-capsule-60servings"
+              },
+              {
+                "brand": "義美生醫",
+                "formFactor": "保久乳飲品，250毫升",
+                "isThisProduct": false,
+                "keyIngredients": "水、生乳、濃縮牛奶蛋白、奶粉、蔗糖、可可粉。每瓶蛋白質21公克。",
+                "name": "即飲牛奶蛋白飲 可可風味",
+                "price": "好市多24入TWD 849",
+                "pricePerServing": "以24入849元計，每瓶約TWD 35.38。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Ready-to-Drink-Protein/I-Mei-Biomedicine-Whey-Protein-Shake-Cocoa-Flavor-250-ml-X-24-Count/p/152860"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每份鎂與鋅毫克寫出來。目前只有酪蛋白水解物有數字，無法和有標礦物質的運動膠囊比較。",
+              "舊款仍以750元、120粒在賣，新舊品名要分開，避免消費者以為只是改名。",
+              "每日18元已低於同品牌蛋白飲單瓶約35元，主打可以放在不喝乳清的人，並把奶類過敏寫清楚。",
+              "若要做差異，可把食用時機從只寫運動前，補上運動後的建議份數，但需先有品牌標示。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從PChome改版頁看到新品名，再對官網7/16至8/16新品活動標題，以及PChome主圖時間戳2026-07-16。價格對PChome、Yahoo與FindPrice。鎂與鋅毫克沒有讀到。舊款W SPORT仍在義美線上購販售，所以標成改版。",
+            "scoutDate": "2026-12-23"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含奶類。本生產線亦生產含蛋類、芝麻的產品。PChome成分段寫奶素，規格表另寫蛋奶素，這次以成分段奶素為準。",
+            "fullIngredientList": "膠囊內容物：酪蛋白水解物、氧化鎂、脂肪酸甘油酯、硬脂酸鎂、氧化鋅。膠殼成分：羥丙基甲基纖維素、水、鹿角菜膠、氯化鉀。原文抄自PChome。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每份3粒1000毫克。PChome。",
+                "brandedIngredient": "",
+                "name": "酪蛋白水解物"
+              },
+              {
+                "amountPerServing": "待確認。成分有氧化鎂，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "鎂"
+              },
+              {
+                "amountPerServing": "待確認。成分有氧化鋅，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "鋅"
+              }
+            ],
+            "suggestedUsage": "PChome：日常訓練前3粒，於運動前配水吞服。"
+          },
+          "id": "biomedimei-w-protein-recovery-capsule",
+          "images": [
+            {
+              "caption": "PChome商品頁的W PROTEIN RECOVERY恢復膠囊外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBBBFTA900K87XX/000001_1784193022.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-07-16",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/716816%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82w-protein-recovery%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98",
+              "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+            ],
+            "originalLaunch": "待確認。前身是W SPORT RECOVERY恢復膠囊120粒，原上市日這次沒有對到單日。",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒／盒。標價450元。",
+                "platform": "PChome",
+                "price": 360,
+                "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60粒／盒",
+                "platform": "Yahoo購物中心",
+                "price": 360,
+                "url": "https://tw.buy.yahoo.com/?catitemid=156483"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60粒／瓶",
+                "platform": "FindPrice彙整的momo",
+                "price": 360,
+                "url": "https://www.findprice.com.tw/fg/%E3%80%90%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB%E3%80%91W%20PROTEIN%20RECOVERY%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%20%2860%E7%B2%92%2F%E7%9B%92%29"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "官網7月16日新品活動與PChome同日主圖對得上，所以這是2026年中的改版，不是舊款120粒換包裝。每日360元除以20份是18元，低於多數乳清蛋白粉的單份價，也低於舊款W SPORT RECOVERY義美線上購750元、120粒的盒價。差異是酪蛋白水解物從舊款每2粒近605毫克，改成每3粒1000毫克，並拿掉乳酸菌、加上鎂與鋅。機會是劑量數字清楚、價格低。風險是鎂與鋅毫克沒有公開，而且組織修復、肌肉生長的句子若寫成治療傷害，會碰到宣稱界線。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "PChome用改版新升級、酪蛋白水解物1000毫克與鎂鋅做商品首屏。",
+                "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "改版新升級，每份酪蛋白水解物1000毫克，搭配鎂與鋅。",
+            "promotions": [
+              "官網活動標題寫2026年7月16日至8月16日新品上市、限時8折。",
+              "PChome在2026-12-23售價360元，12月1日起另有82折活動頁。"
+            ]
+          },
+          "names": {
+            "brand": "義美生醫",
+            "formFactor": "capsule",
+            "productEn": "W PROTEIN RECOVERY。通路與官網活動頁都用這個英文品名。",
+            "productZh": "W PROTEIN RECOVERY恢復膠囊",
+            "variant": "60粒／盒"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "膠囊",
+            "packSize": "60粒／盒",
+            "packagingNotes": "PChome寫保存期限2年，開罐後鎖緊瓶蓋。內容量規格表寫100公克。",
+            "servings": "20。每日3粒。",
+            "userExperience": "PChome 2026-10-31評價寫顆粒大小適中、好吞。這是單則評價，不是通路總評。",
+            "variants": [
+              "60粒／盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "PChome",
+              "summary": "PChome評價4則。沒有讀到已售數或貼文數。"
+            },
+            "observedDate": "2026-12-23",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "PChome",
+              "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每份酪蛋白水解物1000毫克",
+              "搭配鎂與鋅做運動營養補給",
+              "60粒、每日3粒，通路售價360元",
+              "義美自有工廠生產"
+            ],
+            "marketingAngle": "把舊款乳酸菌恢復膠囊，改寫成高劑量酪蛋白水解物加鎂鋅的運動前膠囊。",
+            "targetAudience": "馬拉松、單車、三鐵、越野、登山與重訓等長時間活動的成人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒／盒",
+            "price": 360,
+            "priceNote": "代表價用PChome、Yahoo與FindPrice在2026-12-23都看到的360元，標價450元。PChome 12月1日至2027年2月28日另有82折，折後約347元，這次不當代表價。每日3粒，60粒為20份，360/20=18。",
+            "pricePerServing": 18,
+            "servings": 20
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "PChome 2026-10-31評價寫顆粒大小適中、吞嚥感受好，並寫體力恢復較快。"
+            ],
+            "observedDate": "2026-12-23",
+            "platforms": [
+              {
+                "platform": "PChome",
+                "rating": "5.0",
+                "ratingCount": "4",
+                "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+              },
+              {
+                "platform": "Yahoo購物中心",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://tw.buy.yahoo.com/brands/41172314?sort=-ptime"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "brand_site",
+              "publisher": "義美生醫",
+              "title": "義美生醫W PROTEIN RECOVERY新品上市活動頁",
+              "url": "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/716816%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82w-protein-recovery%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98",
+              "whatItContributes": "活動標題寫7/16至8/16新品上市與8折。頁面正文這次沒有完整展開。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "PChome",
+              "title": "PChome W PROTEIN RECOVERY恢復膠囊",
+              "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX",
+              "whatItContributes": "完整成分、每份1000毫克、360元、4則評價與廠商。主圖時間戳換算為2026-07-16。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "FindPrice",
+              "title": "FindPrice恢復膠囊比價",
+              "url": "https://www.findprice.com.tw/fg/%E3%80%90%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB%E3%80%91W%20PROTEIN%20RECOVERY%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%20%2860%E7%B2%92%2F%E7%9B%92%29",
+              "whatItContributes": "交叉momo與Yahoo單盒360元。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "brand_site",
+              "publisher": "義美食品線上購",
+              "title": "義美食品線上購W SPORT RECOVERY恢復膠囊",
+              "url": "https://imec.imeifoods.com.tw/products/biomedimei-wsportrecovery-capsule-60servings",
+              "whatItContributes": "舊款120粒、750元、每2粒近605毫克與乳酸菌配方，用來對照改版差異。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-23",
+                "platform": "other",
+                "signal": "官網活動標題寫7/16至8/16新品上市W PROTEIN RECOVERY恢復膠囊，限時優惠8折。",
+                "url": "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/716816%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82w-protein-recovery%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "pchome",
+                "signal": "PChome寫改版配方新升級、酪蛋白水解物提升至1000毫克，售價360元、標價450元，評價5.0、4則。主圖時間戳換算為2026-07-16。",
+                "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "momo",
+                "signal": "FindPrice列出momo與Yahoo單盒360元，蝦皮直營三盒組1026元。",
+                "url": "https://www.findprice.com.tw/fg/%E3%80%90%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB%E3%80%91W%20PROTEIN%20RECOVERY%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%20%2860%E7%B2%92%2F%E7%9B%92%29"
+              }
+            ],
+            "whyTrending": "2026年7月16日官網以新品上市推出改版恢復膠囊，把酪蛋白水解物拉到每份1000毫克，並拿掉舊款的運動乳酸菌、改加鎂與鋅。"
+          },
+          "vendor": {
+            "brandOwner": "義美生醫技術股份有限公司",
+            "manufacturer": "義美生產。PChome寫W PROTEIN系列由義美生產製造，廠商欄寫義美生醫技術股份有限公司。這次沒有另外打開工廠登記。",
+            "taiwanImporterOrDistributor": "義美生醫技術股份有限公司。成品標示台灣產製，PChome、momo與Yahoo都在台灣販售。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "肌力加乘若寫成增加肌肉或治療肌少，有療效宣稱風險。目前讀到的是全家促銷句子。",
+            "claimedBenefits": [
+              "全家貼文寫富含22公克蛋白質。",
+              "全家貼文寫BCAA提供運動所需胺基酸。",
+              "全家貼文寫添加肌酸肌力加乘。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "威德",
+                "formFactor": "保久乳飲品，340毫升",
+                "isThisProduct": true,
+                "keyIngredients": "可可每瓶蛋白質22.8公克、糖約24.5公克。BCAA與肌酸毫克待確認。",
+                "name": "威德高蛋白飲",
+                "price": "全家TWD 59",
+                "pricePerServing": "TWD 59",
+                "url": "https://www.findcoupon.tw/news-23753.htm"
+              },
+              {
+                "brand": "義美生醫",
+                "formFactor": "保久乳飲品，250毫升",
+                "isThisProduct": false,
+                "keyIngredients": "每瓶蛋白質21公克。好市多成分：水、生乳、濃縮牛奶蛋白、奶粉、蔗糖、可可粉。",
+                "name": "即飲牛奶蛋白飲 可可風味",
+                "price": "好市多24入TWD 849",
+                "pricePerServing": "以24入849元計，每瓶約TWD 35.38。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Ready-to-Drink-Protein/I-Mei-Biomedicine-Whey-Protein-Shake-Cocoa-Flavor-250-ml-X-24-Count/p/152860"
+              },
+              {
+                "brand": "TAKE-FIT",
+                "formFactor": "即飲，350毫升",
+                "isThisProduct": false,
+                "keyIngredients": "每瓶蛋白質47公克。台灣中文完整成分這次沒有重抄。",
+                "name": "TAKE-FIT MONSTER 47g高蛋白飲",
+                "price": "好市多24入TWD 1599",
+                "pricePerServing": "以24入1599元計，每瓶約TWD 66.63。",
+                "url": "https://money.udn.com/money/story/7843/9946064"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把完整成分順序與BCAA、肌酸毫克印出來。目前只有蛋白質與糖看得到。",
+              "若要跟義美好市多單瓶約35元競爭，59元需要更低糖或更高蛋白來支撐。",
+              "可可與草莓糖分都偏高，可另做無加糖規格，並把每瓶糖量寫在正面。",
+              "全家以外通路這次沒讀到，若要擴大，需先確認常溫保存與單瓶售價。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從全家12月1日粉專貼文的轉載看到新品，再用特賣集與特物情報局交叉同一天與59元。蛋白質與糖分對12月17日開箱文。完整成分表、BCAA與肌酸毫克沒有讀到。威德官網這次沒有同名340毫升商品頁。",
+            "scoutDate": "2026-12-23"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "待確認。這次沒有讀到包裝過敏原欄。",
+            "fullIngredientList": "待確認。這次沒有讀到包裝完整成分順序。已讀到的標示是：可可每瓶蛋白質22.8公克、糖每100毫升7.2公克；草莓每瓶蛋白質22.1公克、糖每100毫升7.7公克。全家貼文另寫BCAA與肌酸，毫克沒有。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "可可每瓶22.8公克、草莓每瓶22.1公克。方格子2026-12-17抄瓶身。全家貼文寫富含22公克。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "可可整瓶約24.5公克、草莓整瓶約26.2公克。方格子依每100毫升含糖量換算。",
+                "brandedIngredient": "",
+                "name": "糖"
+              },
+              {
+                "amountPerServing": "待確認。全家貼文有寫，毫克沒有。",
+                "brandedIngredient": "",
+                "name": "BCAA"
+              },
+              {
+                "amountPerServing": "待確認。全家貼文有寫，毫克沒有。",
+                "brandedIngredient": "",
+                "name": "肌酸"
+              }
+            ],
+            "suggestedUsage": "待確認。全家貼文寫即時即飲，沒有另寫每日瓶數。"
+          },
+          "id": "weider-high-protein-drink",
+          "images": [
+            {
+              "caption": "找優惠轉載的全家威德高蛋白飲新品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://img.findcoupon.tw/fit/0x0/news/23000/23753_1.png"
+            },
+            {
+              "caption": "方格子開箱文的全家蛋白飲比較圖，內含威德高蛋白飲糖分。",
+              "labelImage": true,
+              "localPath": "",
+              "source": "buyer_review",
+              "url": "https://img.vocus.cc/uoGcr5gElO6DbdaIKKzd7995bsZwjBB5_OHzGLmiGSY/w:1200/el:1/f:png/plain/https://images.vocus.cc/1a6d041b-007f-49ba-960e-7a576a940227.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-01",
+            "launchDateBasis": "social_post",
+            "launchDateSources": [
+              "https://www.findcoupon.tw/news-23753.htm",
+              "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR",
+              "https://www.dealbureau.tw/deal/deal-approved-cmx6x388n0005l108kar9lujc"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "待確認。這次沒有讀到產地欄。",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "340毫升，可可或草莓",
+                "platform": "全家便利商店",
+                "price": 59,
+                "url": "https://www.findcoupon.tw/news-23753.htm"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年12月1日才由全家以新品獨家上架，12月17日開箱文仍把它當架上新品來看。單瓶59元，高於義美生醫牛奶蛋白飲好市多24入849元換算的單瓶約35元，也低於TAKE-FIT好市多單瓶約67元。差異是超商單瓶就能買，並把蛋白質寫到約22公克，但糖也寫到整瓶約25公克。機會是通路近、價格好懂。風險是完整成分表與BCAA、肌酸毫克都沒有公開，而且含糖量高，不適合拿來跟無加糖蛋白飲比。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "全家貼文用全家獨家、22公克蛋白質、BCAA與肌酸做新品推薦。",
+                "url": "https://www.findcoupon.tw/news-23753.htm"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "全家獨家，22公克蛋白質，第2件6折。",
+            "promotions": [
+              "2026年12月1日至2027年1月5日，全家威德高蛋白飲任選第2件6折，售價59元。"
+            ]
+          },
+          "names": {
+            "brand": "威德",
+            "formFactor": "drink",
+            "productEn": "無英文品名。全家與優惠頁都只用中文品名。",
+            "productZh": "威德高蛋白飲",
+            "variant": "340毫升，可可或草莓"
+          },
+          "packaging": {
+            "flavours": [
+              "可可",
+              "草莓"
+            ],
+            "formFactor": "保久乳飲品",
+            "packSize": "340毫升",
+            "packagingNotes": "方格子寫保久乳飲品。全家寫即時即飲。",
+            "servings": "1。一瓶即一份。",
+            "userExperience": "方格子2026-12-17沒有試喝，只依糖分判斷偏甜。實際口味待確認。",
+            "variants": [
+              "可可風味",
+              "草莓風味"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "全家貼文轉載、方格子",
+              "summary": "待確認。上架後三週內沒有讀到已售數或貼文則數。"
+            },
+            "observedDate": "2026-12-23",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全家",
+              "url": "https://www.findcoupon.tw/news-23753.htm"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每瓶約22公克蛋白質",
+              "全家獨家，可可與草莓兩種口味",
+              "單瓶59元，活動期間第2件6折",
+              "品牌另外寫BCAA與肌酸"
+            ],
+            "marketingAngle": "把保健品牌威德做成巷口全家就能買到的即飲蛋白飲。",
+            "targetAudience": "想在超商直接拿走蛋白飲的成人，包含運動後與日常補蛋白。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "340毫升",
+            "price": 59,
+            "priceNote": "全家貼寫售價59元一件。第2件6折是活動價，代表價用原價59元。一瓶即一份。",
+            "pricePerServing": 59,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "方格子2026-12-17寫含糖量偏高，作者因此沒有購買。"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-23",
+            "platforms": [
+              {
+                "platform": "方格子",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f"
+              },
+              {
+                "platform": "全家",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.findcoupon.tw/news-23753.htm"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-23",
+              "channel": "social",
+              "publisher": "找優惠",
+              "title": "找優惠轉載全家威德高蛋白飲新品",
+              "url": "https://www.findcoupon.tw/news-23753.htm",
+              "whatItContributes": "2026-12-01全家貼文，新品、獨家、59元、第2件6折到2027-01-05。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "social",
+              "publisher": "特賣集",
+              "title": "特賣集轉載全家威德高蛋白飲優惠",
+              "url": "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR",
+              "whatItContributes": "同一天轉載全家貼文，交叉22公克蛋白質與兩種口味。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "ecommerce",
+              "publisher": "特物情報局",
+              "title": "特物情報局全家威德高蛋白飲第2件6折",
+              "url": "https://www.dealbureau.tw/deal/deal-approved-cmx6x388n0005l108kar9lujc",
+              "whatItContributes": "寫圖片來源為全家官方粉專，活動12/1至2027/1/5，原價59元。"
+            },
+            {
+              "accessed": "2026-12-23",
+              "channel": "buyer_review",
+              "publisher": "方格子",
+              "title": "方格子全家蛋白飲糖分比較",
+              "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f",
+              "whatItContributes": "2026-12-17現場抄瓶身蛋白質與含糖量。完整成分順序沒有抄出。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-23",
+                "platform": "facebook",
+                "signal": "找優惠2026-12-01轉載全家貼文，寫新品推薦、全家獨家、可可與草莓、售價59元。",
+                "url": "https://www.findcoupon.tw/news-23753.htm"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "facebook",
+                "signal": "特賣集2026-12-01轉載同一則全家貼文，寫22公克蛋白質、BCAA與肌酸。",
+                "url": "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR"
+              },
+              {
+                "observedDate": "2026-12-23",
+                "platform": "other",
+                "signal": "方格子2026-12-17開箱寫全家架上有可可與草莓，可可蛋白質22.8公克、草莓22.1公克。",
+                "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f"
+              }
+            ],
+            "whyTrending": "2026年12月1日全家把威德高蛋白飲當獨家新品上架，並做到2027年1月5日的第2件6折。"
+          },
+          "vendor": {
+            "brandOwner": "望德斯股份有限公司。威德官網頁尾寫這個名稱。",
+            "manufacturer": "未知。全家貼文與開箱文都沒有寫工廠名。",
+            "taiwanImporterOrDistributor": "望德斯股份有限公司。全家寫全家獨家販售，成品在台灣超商通路。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-23 保健新品"
+    },
+    {
+      "channelsCovered": [
         "news",
         "ecommerce",
         "influencer"
@@ -20541,6 +21992,589 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "幫助入睡、調整體質若寫成治療失眠或改善疾病，有療效宣稱風險。目前讀到的句子停在營養補充與幫助入睡。",
+        "claimedBenefits": [
+          "官網寫芝麻素、GABA、L-色胺酸及甘胺酸鎂有助於調節生理機能、健康維持。",
+          "官網寫四大關鍵成分幫助入睡。",
+          "官網寫每份芝麻素15毫克，達衛福部規定每日食用上限。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "義美生醫",
+            "formFactor": "全素膠囊，90粒",
+            "isThisProduct": true,
+            "keyIngredients": "每份芝麻素15毫克、GABA 87毫克、L-色胺酸200毫克、鎂89.6毫克。",
+            "name": "顧好眠芝麻素膠囊",
+            "price": "通路TWD 960。官網同日另見699。",
+            "pricePerServing": "TWD 32",
+            "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "膠囊，90粒",
+            "isThisProduct": false,
+            "keyIngredients": "PChome寫每日3粒、芝麻素15毫克，並有GABA、色胺酸、鎂。這頁沒有把GABA與鎂的毫克寫死。",
+            "name": "好睡眠芝麻素GABA膠囊",
+            "price": "PChome折扣價TWD 1185。網路價1500。",
+            "pricePerServing": "以1185元、每日3粒、30天計，約TWD 39.5。",
+            "url": "https://24h.pchome.com.tw/prod/DBDF00-A900FNAE9"
+          },
+          {
+            "brand": "克寧 KLIM",
+            "formFactor": "粉末，10公克×15包",
+            "isThisProduct": false,
+            "keyIngredients": "每份芝麻素13.6毫克、色胺酸350毫克、鎂6.9毫克。",
+            "name": "克寧晚安芝麻素EX精萃配方",
+            "price": "momo TWD 366",
+            "pricePerServing": "以15包366元計，每包TWD 24.4。",
+            "url": "https://www.momoshop.com.tw/product/15421057"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每日四種成分毫克印在正面。這款已經寫出芝麻素、GABA、色胺酸與鎂，競品若沒寫就比較吃虧。",
+          "通路960元、每日32元，若要跟克寧約24元競爭，需另做較低每日成本的規格，而不是只靠官網短促。",
+          "舊款30粒搜尋摘要還在，新舊包裝要分開標示，避免消費者以為只是換粒數。",
+          "幫助入睡的文案停在營養補充，並把芝麻過敏與藥物併用警語放在購買頁。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從義美6月26日升級貼文與官網6/26至7/24新品活動頁對到同一天，再以官網、momo、PChome核對90粒複方與價格。PChome主圖時間戳換算為2026-06-24，比品牌貼文早兩天，沒有跨月。舊款30粒原上市日沒有對到。12月9日克寧日報只把舊資料當競品，沒有把這款立成正式產品。",
+        "scoutDate": "2026-12-23"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含芝麻。本生產線亦生產含蛋類過敏原的製品。全素。使用本產品應避免同時飲酒或服用降血壓、鎮靜及癲癇藥物；孕婦、授乳者、嬰幼兒需諮詢醫師方可使用。",
+        "fullIngredientList": "膠囊內容物：甘胺酸鎂、氧化澱粉、L-色胺酸、γ-胺基丁酸（GABA）、芝麻素、硬脂酸鎂、二氧化矽。膠殼成分：羥丙基甲基纖維素、水、鹿角菜膠、氯化鉀。原文抄自官網與PChome。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每份3粒15毫克。官網寫純度97%。",
+            "brandedIngredient": "義美精萃芝麻素",
+            "name": "芝麻素"
+          },
+          {
+            "amountPerServing": "每份87毫克。官網。",
+            "brandedIngredient": "",
+            "name": "GABA"
+          },
+          {
+            "amountPerServing": "每份200毫克。官網。",
+            "brandedIngredient": "",
+            "name": "L-色胺酸"
+          },
+          {
+            "amountPerServing": "每份89.6毫克。官網。",
+            "brandedIngredient": "甘胺酸鎂",
+            "name": "鎂"
+          }
+        ],
+        "suggestedUsage": "官網：每日3粒，於睡前最後一餐餐後食用。"
+      },
+      "id": "biomedimei-sesame-good-sleep-capsule",
+      "images": [
+        {
+          "caption": "義美生醫官網的顧好眠芝麻素膠囊外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjExOTQwL3Byb2R1Y3RzLzM4MTU5MzYzLzE3OTYwMzA3MDhfMGMwYTUzYmZhZmRkY2I4N2QyYWIuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=864fb883b4b6d72a"
+        },
+        {
+          "caption": "PChome商品頁的顧好眠芝麻素膠囊外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBBBABA900K4IU8/000001_1782262645.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-06-26",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq",
+          "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/626724%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98"
+        ],
+        "originalLaunch": "待確認。舊款30粒仍出現在搜尋摘要，原上市日這次沒有對到單日。",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "90粒／盒。頁面同時列出1200元。",
+            "platform": "義美生醫官網",
+            "price": 699,
+            "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "90粒／盒",
+            "platform": "momo",
+            "price": 960,
+            "url": "https://www.momoshop.com.tw/product/15410002"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "90粒／盒",
+            "platform": "PChome",
+            "price": 960,
+            "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年6月26日以全新好眠複方重新推出，不是只換90粒包裝，因為舊款公開資料仍以芝麻素單方為主。每日960元除以30份是32元，低於大研好睡眠芝麻素GABA膠囊PChome 1185元、每日約39.5元，也高於克寧晚安芝麻素EX momo 366元、每日約24.4元。差異是四種成分的每日毫克都寫出來，而且是全素膠囊。機會是含量透明，方便和只寫幫助入睡的芝麻素產品比較。風險是幫助入睡、調整體質的句子若寫成治療失眠，會碰到宣稱界線，而且官網699元與通路960元同時存在，價格帶不穩。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌貼文用全新好眠複方、97%芝麻素、GABA、L-色胺酸與甘胺酸鎂做升級主視覺。",
+            "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "全新好眠複方，芝麻素15毫克加GABA、色胺酸與鎂。",
+        "promotions": [
+          "2026年6月26日至7月24日，義美門市與官網優惠價960元，原價1200元。",
+          "2026-12-23官網讀到699元，momo與PChome讀到960元。"
+        ]
+      },
+      "names": {
+        "brand": "義美生醫",
+        "formFactor": "capsule",
+        "productEn": "無英文品名。官網與通路都只用中文品名。",
+        "productZh": "顧好眠芝麻素膠囊",
+        "variant": "90粒／盒"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "全素膠囊",
+        "packSize": "90粒／盒",
+        "packagingNotes": "官網寫開罐後鎖緊瓶蓋，常溫陰涼保存，保存期限2年。",
+        "servings": "30。每日3粒。",
+        "userExperience": "PChome評價多寫服用感受，沒有寫膠囊大小或氣味。口感細節待確認。",
+        "variants": [
+          "90粒／盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "PChome",
+          "summary": "PChome評價17則。沒有讀到貼文數或已售數。"
+        },
+        "observedDate": "2026-12-23",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每份芝麻素15毫克，品牌寫純度97%",
+          "同一份加上GABA 87毫克、L-色胺酸200毫克、鎂89.6毫克",
+          "全素膠囊，90粒為30天份",
+          "momo與PChome在2026-12-23的售價都是960元"
+        ],
+        "marketingAngle": "把芝麻素從單方助眠，改寫成睡前一次吃得到四種夜間營養的複方。",
+        "targetAudience": "夜間不易入睡、白天精神不濟，且接受膠囊劑型的成人。官網也寫想維持活力與氣色的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "90粒／盒",
+        "price": 960,
+        "priceNote": "代表價用momo與PChome在2026-12-23都看到的960元。官網同日讀到699元與1200元並列，標價不一致，不把699元當代表價。每日3粒，90粒為30份，960/30=32。",
+        "pricePerServing": 32,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "同一則2026-10-14評價提醒不能太晚睡、睡眠時間也要足夠。"
+        ],
+        "commonPraise": [
+          "PChome 2026-12-02評價寫吃了感覺效果不錯、多次回購。",
+          "PChome 2026-10-14評價寫睡前一小時服用，個人使用後算是滿有感覺。"
+        ],
+        "observedDate": "2026-12-23",
+        "platforms": [
+          {
+            "platform": "PChome",
+            "rating": "5.0",
+            "ratingCount": "17",
+            "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+          },
+          {
+            "platform": "義美生醫官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.biomedimei.com/products/sesame-capsule-90servings"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "social",
+          "publisher": "特賣集",
+          "title": "義美食品顧好眠芝麻素膠囊全新升級貼文轉載",
+          "url": "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq",
+          "whatItContributes": "2026-06-26寫全新升級登場、四種複方與960元優惠。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "brand_pr",
+          "publisher": "義美生醫",
+          "title": "義美生醫顧好眠芝麻素新品上市活動頁",
+          "url": "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/626724%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98",
+          "whatItContributes": "活動標題寫6/26至7/24新品上市、顧好眠芝麻素限時優惠8折。頁面正文這次沒有完整展開。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "brand_site",
+          "publisher": "義美生醫",
+          "title": "義美生醫顧好眠芝麻素膠囊官網",
+          "url": "https://www.biomedimei.com/products/sesame-capsule-90servings",
+          "whatItContributes": "完整成分、每份毫克、每日3粒、全素與當日699元標價。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "PChome",
+          "title": "PChome顧好眠芝麻素膠囊",
+          "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8",
+          "whatItContributes": "960元、17則評價、升級新上市文案與廠商名稱。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo顧好眠芝麻素膠囊90粒",
+          "url": "https://www.momoshop.com.tw/product/15410002",
+          "whatItContributes": "交叉90粒規格與960元售價。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-23",
+            "platform": "facebook",
+            "signal": "特賣集轉載義美食品2026-06-26貼文，寫顧好眠芝麻素膠囊全新升級登場，門市與官網優惠960元。",
+            "url": "https://tw.sale-events.com/sale/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81-%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB-%E9%A1%A7%E5%A5%BD%E7%9C%A0%E8%8A%9D%E9%BA%BB%E7%B4%A0%E8%86%A0%E5%9B%8A-%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A%E7%99%BB%E5%A0%B4%0A-%0A%E7%99%BD%E5%A4%A9%E5%8A%AA%E5%8A%9B%E6%89%93%E6%8B%9A-%E6%99%9A%E4%B8%8A%E6%9B%B4%E8%A6%81%E5%A5%BD%E5%A5%BD%E4%BC%91%E6%81%AF%0A%E8%80%97%E6%99%82%E7%A0%94%E7%99%BC-%E7%82%BA%E7%9A%84%E6%98%AF%E9%99%AA%E4%BD%A0%E7%9C%9F%E6%AD%A3-_RLGdq"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "momo",
+            "signal": "momo商品頁已改成90粒，寫芝麻素、GABA、L-色胺酸與甘胺酸鎂，促銷價960元、市售價1200元。",
+            "url": "https://www.momoshop.com.tw/product/15410002"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "pchome",
+            "signal": "PChome寫升級新上市與全新好眠複方，售價960元、標價1200元，評價5.0、17則。",
+            "url": "https://24h.pchome.com.tw/prod/DBBBAB-A900K4IU8"
+          }
+        ],
+        "whyTrending": "2026年6月26日品牌把顧好眠從芝麻素單方改成芝麻素、GABA、色胺酸與甘胺酸鎂複方，並改成90粒。"
+      },
+      "vendor": {
+        "brandOwner": "義美生醫技術股份有限公司",
+        "manufacturer": "義美生醫技術股份有限公司。PChome廠商欄寫這個名稱。這次沒有另外打開工廠登記。",
+        "taiwanImporterOrDistributor": "義美生醫技術股份有限公司。成品標示台灣產製，官網、momo與PChome都在台灣販售。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "提升運動表現、組織修復若寫成治療運動傷害或疾病恢復，有療效宣稱風險。目前讀到的是營養補給句子。",
+        "claimedBenefits": [
+          "PChome寫酪蛋白水解物可作為營養補給，增強體力、提升運動表現。",
+          "PChome寫鎂有助於維持心臟、肌肉及神經的正常功能。",
+          "PChome寫鋅有助於維持能量、醣類、蛋白質與核酸的正常代謝。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "義美生醫",
+            "formFactor": "膠囊，60粒",
+            "isThisProduct": true,
+            "keyIngredients": "每份酪蛋白水解物1000毫克。鎂與鋅毫克待確認。",
+            "name": "W PROTEIN RECOVERY恢復膠囊",
+            "price": "TWD 360。標價450。",
+            "pricePerServing": "TWD 18",
+            "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+          },
+          {
+            "brand": "義美生醫",
+            "formFactor": "膠囊，120粒",
+            "isThisProduct": false,
+            "keyIngredients": "酪蛋白水解物、乳酸菌粉。每2粒近605毫克酪蛋白水解物。",
+            "name": "W SPORT RECOVERY恢復膠囊",
+            "price": "義美食品線上購TWD 750",
+            "pricePerServing": "以日常訓練每日2粒、60份計，每份TWD 12.5。",
+            "url": "https://imec.imeifoods.com.tw/products/biomedimei-wsportrecovery-capsule-60servings"
+          },
+          {
+            "brand": "義美生醫",
+            "formFactor": "保久乳飲品，250毫升",
+            "isThisProduct": false,
+            "keyIngredients": "水、生乳、濃縮牛奶蛋白、奶粉、蔗糖、可可粉。每瓶蛋白質21公克。",
+            "name": "即飲牛奶蛋白飲 可可風味",
+            "price": "好市多24入TWD 849",
+            "pricePerServing": "以24入849元計，每瓶約TWD 35.38。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Ready-to-Drink-Protein/I-Mei-Biomedicine-Whey-Protein-Shake-Cocoa-Flavor-250-ml-X-24-Count/p/152860"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每份鎂與鋅毫克寫出來。目前只有酪蛋白水解物有數字，無法和有標礦物質的運動膠囊比較。",
+          "舊款仍以750元、120粒在賣，新舊品名要分開，避免消費者以為只是改名。",
+          "每日18元已低於同品牌蛋白飲單瓶約35元，主打可以放在不喝乳清的人，並把奶類過敏寫清楚。",
+          "若要做差異，可把食用時機從只寫運動前，補上運動後的建議份數，但需先有品牌標示。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從PChome改版頁看到新品名，再對官網7/16至8/16新品活動標題，以及PChome主圖時間戳2026-07-16。價格對PChome、Yahoo與FindPrice。鎂與鋅毫克沒有讀到。舊款W SPORT仍在義美線上購販售，所以標成改版。",
+        "scoutDate": "2026-12-23"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含奶類。本生產線亦生產含蛋類、芝麻的產品。PChome成分段寫奶素，規格表另寫蛋奶素，這次以成分段奶素為準。",
+        "fullIngredientList": "膠囊內容物：酪蛋白水解物、氧化鎂、脂肪酸甘油酯、硬脂酸鎂、氧化鋅。膠殼成分：羥丙基甲基纖維素、水、鹿角菜膠、氯化鉀。原文抄自PChome。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每份3粒1000毫克。PChome。",
+            "brandedIngredient": "",
+            "name": "酪蛋白水解物"
+          },
+          {
+            "amountPerServing": "待確認。成分有氧化鎂，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "鎂"
+          },
+          {
+            "amountPerServing": "待確認。成分有氧化鋅，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "鋅"
+          }
+        ],
+        "suggestedUsage": "PChome：日常訓練前3粒，於運動前配水吞服。"
+      },
+      "id": "biomedimei-w-protein-recovery-capsule",
+      "images": [
+        {
+          "caption": "PChome商品頁的W PROTEIN RECOVERY恢復膠囊外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBBBFTA900K87XX/000001_1784193022.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-07-16",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/716816%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82w-protein-recovery%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98",
+          "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+        ],
+        "originalLaunch": "待確認。前身是W SPORT RECOVERY恢復膠囊120粒，原上市日這次沒有對到單日。",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒／盒。標價450元。",
+            "platform": "PChome",
+            "price": 360,
+            "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60粒／盒",
+            "platform": "Yahoo購物中心",
+            "price": 360,
+            "url": "https://tw.buy.yahoo.com/?catitemid=156483"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60粒／瓶",
+            "platform": "FindPrice彙整的momo",
+            "price": 360,
+            "url": "https://www.findprice.com.tw/fg/%E3%80%90%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB%E3%80%91W%20PROTEIN%20RECOVERY%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%20%2860%E7%B2%92%2F%E7%9B%92%29"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "官網7月16日新品活動與PChome同日主圖對得上，所以這是2026年中的改版，不是舊款120粒換包裝。每日360元除以20份是18元，低於多數乳清蛋白粉的單份價，也低於舊款W SPORT RECOVERY義美線上購750元、120粒的盒價。差異是酪蛋白水解物從舊款每2粒近605毫克，改成每3粒1000毫克，並拿掉乳酸菌、加上鎂與鋅。機會是劑量數字清楚、價格低。風險是鎂與鋅毫克沒有公開，而且組織修復、肌肉生長的句子若寫成治療傷害，會碰到宣稱界線。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "PChome用改版新升級、酪蛋白水解物1000毫克與鎂鋅做商品首屏。",
+            "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "改版新升級，每份酪蛋白水解物1000毫克，搭配鎂與鋅。",
+        "promotions": [
+          "官網活動標題寫2026年7月16日至8月16日新品上市、限時8折。",
+          "PChome在2026-12-23售價360元，12月1日起另有82折活動頁。"
+        ]
+      },
+      "names": {
+        "brand": "義美生醫",
+        "formFactor": "capsule",
+        "productEn": "W PROTEIN RECOVERY。通路與官網活動頁都用這個英文品名。",
+        "productZh": "W PROTEIN RECOVERY恢復膠囊",
+        "variant": "60粒／盒"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "膠囊",
+        "packSize": "60粒／盒",
+        "packagingNotes": "PChome寫保存期限2年，開罐後鎖緊瓶蓋。內容量規格表寫100公克。",
+        "servings": "20。每日3粒。",
+        "userExperience": "PChome 2026-10-31評價寫顆粒大小適中、好吞。這是單則評價，不是通路總評。",
+        "variants": [
+          "60粒／盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "PChome",
+          "summary": "PChome評價4則。沒有讀到已售數或貼文數。"
+        },
+        "observedDate": "2026-12-23",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每份酪蛋白水解物1000毫克",
+          "搭配鎂與鋅做運動營養補給",
+          "60粒、每日3粒，通路售價360元",
+          "義美自有工廠生產"
+        ],
+        "marketingAngle": "把舊款乳酸菌恢復膠囊，改寫成高劑量酪蛋白水解物加鎂鋅的運動前膠囊。",
+        "targetAudience": "馬拉松、單車、三鐵、越野、登山與重訓等長時間活動的成人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒／盒",
+        "price": 360,
+        "priceNote": "代表價用PChome、Yahoo與FindPrice在2026-12-23都看到的360元，標價450元。PChome 12月1日至2027年2月28日另有82折，折後約347元，這次不當代表價。每日3粒，60粒為20份，360/20=18。",
+        "pricePerServing": 18,
+        "servings": 20
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "PChome 2026-10-31評價寫顆粒大小適中、吞嚥感受好，並寫體力恢復較快。"
+        ],
+        "observedDate": "2026-12-23",
+        "platforms": [
+          {
+            "platform": "PChome",
+            "rating": "5.0",
+            "ratingCount": "4",
+            "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+          },
+          {
+            "platform": "Yahoo購物中心",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://tw.buy.yahoo.com/brands/41172314?sort=-ptime"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "brand_site",
+          "publisher": "義美生醫",
+          "title": "義美生醫W PROTEIN RECOVERY新品上市活動頁",
+          "url": "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/716816%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82w-protein-recovery%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98",
+          "whatItContributes": "活動標題寫7/16至8/16新品上市與8折。頁面正文這次沒有完整展開。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "PChome",
+          "title": "PChome W PROTEIN RECOVERY恢復膠囊",
+          "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX",
+          "whatItContributes": "完整成分、每份1000毫克、360元、4則評價與廠商。主圖時間戳換算為2026-07-16。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "FindPrice",
+          "title": "FindPrice恢復膠囊比價",
+          "url": "https://www.findprice.com.tw/fg/%E3%80%90%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB%E3%80%91W%20PROTEIN%20RECOVERY%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%20%2860%E7%B2%92%2F%E7%9B%92%29",
+          "whatItContributes": "交叉momo與Yahoo單盒360元。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "brand_site",
+          "publisher": "義美食品線上購",
+          "title": "義美食品線上購W SPORT RECOVERY恢復膠囊",
+          "url": "https://imec.imeifoods.com.tw/products/biomedimei-wsportrecovery-capsule-60servings",
+          "whatItContributes": "舊款120粒、750元、每2粒近605毫克與乳酸菌配方，用來對照改版差異。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-23",
+            "platform": "other",
+            "signal": "官網活動標題寫7/16至8/16新品上市W PROTEIN RECOVERY恢復膠囊，限時優惠8折。",
+            "url": "https://www.biomedimei.com/categories/%E6%9C%AC%E6%9C%88%E7%B2%BE%E9%81%B8%E6%B4%BB%E5%8B%95/716816%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82w-protein-recovery%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%E9%99%90%E6%99%82%E5%84%AA%E6%83%A08%E6%8A%98"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "pchome",
+            "signal": "PChome寫改版配方新升級、酪蛋白水解物提升至1000毫克，售價360元、標價450元，評價5.0、4則。主圖時間戳換算為2026-07-16。",
+            "url": "https://24h.pchome.com.tw/prod/DBBBFT-A900K87XX"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "momo",
+            "signal": "FindPrice列出momo與Yahoo單盒360元，蝦皮直營三盒組1026元。",
+            "url": "https://www.findprice.com.tw/fg/%E3%80%90%E7%BE%A9%E7%BE%8E%E7%94%9F%E9%86%AB%E3%80%91W%20PROTEIN%20RECOVERY%E6%81%A2%E5%BE%A9%E8%86%A0%E5%9B%8A%20%2860%E7%B2%92%2F%E7%9B%92%29"
+          }
+        ],
+        "whyTrending": "2026年7月16日官網以新品上市推出改版恢復膠囊，把酪蛋白水解物拉到每份1000毫克，並拿掉舊款的運動乳酸菌、改加鎂與鋅。"
+      },
+      "vendor": {
+        "brandOwner": "義美生醫技術股份有限公司",
+        "manufacturer": "義美生產。PChome寫W PROTEIN系列由義美生產製造，廠商欄寫義美生醫技術股份有限公司。這次沒有另外打開工廠登記。",
+        "taiwanImporterOrDistributor": "義美生醫技術股份有限公司。成品標示台灣產製，PChome、momo與Yahoo都在台灣販售。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "黃金成長期、補營養、養體質若延伸成幫助長高、治療發育或改善疾病，有療效宣稱風險。這次讀到的新聞停在營養補給，沒有寫成核准功效。",
         "claimedBenefits": [
           "女版商品頁寫抓住黃金成長期、補足成長期關鍵所需、養出好氣色。",
@@ -20831,6 +22865,301 @@
         "brandOwner": "港香蘭應用生技股份有限公司。試用活動辦法頁尾與經濟日報都這樣寫。",
         "manufacturer": "未知。商品頁與兩則新聞都沒有寫工廠名。",
         "taiwanImporterOrDistributor": "港香蘭應用生技股份有限公司。自有門市與官方商城販售，不是進口成品。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "康健整理寫A.A.100%無添加認證。這次沒有打開證書。"
+        ],
+        "claimRiskNote": "潤喉、補氣、調整體質若寫成治療喉嚨發炎或改善疾病，有療效宣稱風險。目前官網句子停在日常滋補。",
+        "claimedBenefits": [
+          "官網寫6年白蔘加西洋蔘，補中益氣、調理體質。",
+          "官網寫每瓶含人蔘皂苷Rg2 2毫克。",
+          "民視寫養氣溫補、潤喉回甘。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "大研生醫",
+            "formFactor": "即飲，30瓶",
+            "isThisProduct": true,
+            "keyIngredients": "白蔘、西洋蔘。每瓶人蔘皂苷Rg2 2毫克。其餘草本毫克待確認。",
+            "name": "雙倍養氣人蔘皂苷滋補液",
+            "price": "優惠價TWD 1612。建議售價2520。",
+            "pricePerServing": "TWD 53.73",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "即飲，60毫升",
+            "isThisProduct": false,
+            "keyIngredients": "水、冰糖、西洋蔘、白蔘片、蓮子、百合。好市多頁沒有寫Rg2毫克。",
+            "name": "養氣人蔘",
+            "price": "好市多31入TWD 1535",
+            "pricePerServing": "以31入1535元計，每瓶約TWD 49.52。",
+            "url": "https://www.costco.com.tw/c/Quaker-Ginseng-Drink-60-ml-X-31-Count/p/142408"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "即飲，60毫升×12瓶",
+            "isThisProduct": false,
+            "keyIngredients": "水、西洋蔘、白蔘片、蓮子、百合。Yahoo杏一頁。",
+            "name": "無糖養氣人蔘",
+            "price": "Yahoo杏一活動價TWD 729",
+            "pricePerServing": "以12瓶729元計，每瓶約TWD 60.75。",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0216261962665"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把包裝成分順序與每瓶容量公開。目前只有配方素材，沒有完整標示。",
+          "若要跟桂格好市多單瓶約50元競爭，每日成本要留在50元附近，並把Rg2以外的皂苷也標出來。",
+          "潤喉路線可以保留，但文案停在日常飲用，避免寫成改善喉嚨疾病。",
+          "含蜂蜜已排除1歲以下，若要做全家款，需另做無蜂蜜版本並重新標示。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從民視9月23日教師贈品新聞看到全新品名，再對官網教師活動頁的2026.09.21起始日，並用經濟日報11月9日交叉仍稱近期推出。價格與Rg2對官網與momo。完整成分順序沒有讀到。官網商品圖路徑時間戳換算為2026-08-05，頁面沒有寫上市日，所以不把圖檔時間當成上市日；公開可核對的最早日期是教師活動起始日9月21日，實際開賣可能更早。12月15日日報曾因沒有單日而不收，這次補到民視與官網活動頁兩個日期來源。",
+        "scoutDate": "2026-12-23"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含蜂蜜，不適合1歲以下嬰兒。孕婦、哺乳、高血壓、糖尿病、自體免疫疾病或服用抗凝血藥物者，官網建議先諮詢醫師。",
+        "fullIngredientList": "官網沒有貼出包裝成分順序。官網與康健整理的配方素材為：6年根長白山白蔘、西洋蔘、百合、枇杷葉、療肺草、羅漢果、甘草、紅棗、薄荷、蜂蜜。完整包裝成分順序待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每瓶2毫克。官網。",
+            "brandedIngredient": "",
+            "name": "人蔘皂苷Rg2"
+          },
+          {
+            "amountPerServing": "待確認。官網寫6年根長白山白蔘，沒有萃取毫克。",
+            "brandedIngredient": "",
+            "name": "白蔘"
+          },
+          {
+            "amountPerServing": "待確認。官網寫3至4年根長白山西洋蔘，沒有萃取毫克。",
+            "brandedIngredient": "",
+            "name": "西洋蔘"
+          }
+        ],
+        "suggestedUsage": "官網：平日建議每日1瓶隨餐飲用。若要加強，可早晚各1瓶。"
+      },
+      "id": "daiken-double-ginseng-drink",
+      "images": [
+        {
+          "caption": "大研生醫官網的雙倍養氣人蔘皂苷滋補液商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://imgc.daikenshop.com/shop/upload_product/1785900390.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-09-21",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ftvnews.com.tw/news/detail/2026923W0464",
+          "https://www.daikenshop.com/page/teacher/index.php",
+          "https://money.udn.com/money/story/5710/9867097"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30瓶。建議售價2520元。",
+            "platform": "大研生醫官網",
+            "price": 1612,
+            "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30瓶。市售價2520元。",
+            "platform": "momo",
+            "price": 1612,
+            "url": "https://www.momoshop.com.tw/product/15699761"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "民視9月把它當全新品做教師贈送，經濟日報11月仍寫近期推出，所以這不是長年人蔘飲的舊包裝。每日約54元，低於桂格養氣人蔘好市多31入1535元換算的單瓶價，也低於部分高麗蔘精的單包價。差異是標出每瓶Rg2 2毫克，並用西洋蔘把路線寫成溫和、可天天喝。機會是皂苷數字比只寫濃縮的人蔘飲好比較。風險是完整成分順序沒有公開，而且潤喉、補氣句子若寫成治療喉嚨疾病，會碰到宣稱界線。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用雙蔘、潤喉、無人工香料與每瓶Rg2 2毫克做商品首屏。",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "雙蔘、每瓶Rg2 2毫克、潤喉不燥。",
+        "promotions": [
+          "2026年9月21日至9月30日，教師可申請3瓶，限量1000份。",
+          "官網與momo在2026-12-23的優惠價都是1612元，建議售價2520元。"
+        ]
+      },
+      "names": {
+        "brand": "大研生醫",
+        "formFactor": "drink",
+        "productEn": "無英文品名。官網與新聞都只用中文品名。",
+        "productZh": "雙倍養氣人蔘皂苷滋補液",
+        "variant": "30瓶／盒"
+      },
+      "packaging": {
+        "flavours": [
+          "蜂蜜風味"
+        ],
+        "formFactor": "即飲瓶裝",
+        "packSize": "30瓶／盒",
+        "packagingNotes": "官網寫開罐即飲。瓶內懸浮物是萃取精華，飲用前搖勻。",
+        "servings": "30。每日1瓶。",
+        "userExperience": "配方研究室2026-11-23寫有淡淡蜂蜜清香、順口回甘、不苦。這是單篇試飲，不是通路評分。",
+        "variants": [
+          "30瓶"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "大研生醫官網、民視、經濟日報",
+          "summary": "待確認。官網評論0則。沒有讀到貼文數。"
+        },
+        "observedDate": "2026-12-23",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15699761"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "白蔘加西洋蔘，每瓶標示人蔘皂苷Rg2 2毫克",
+          "搭配百合、枇杷葉、薄荷與蜂蜜，主打潤喉",
+          "官網寫無人工香料、無防腐劑",
+          "30瓶優惠價1612元，每日約54元"
+        ],
+        "marketingAngle": "用人蔘皂苷毫克與雙蔘不燥，把人蔘飲從厚重補品改成可天天喝的潤喉飲。",
+        "targetAudience": "需要長時間說話、容易覺得燥熱、想喝人蔘飲的成人。官網也點名教師、客服與熟齡日常補養。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30瓶／盒",
+        "price": 1612,
+        "priceNote": "2026-12-23官網商品頁與momo優惠價都是1612元，建議售價2520元。同日官網人蔘分類頁寫1406元、新品分類頁寫1650元起，標價不一致，代表價用商品頁1612元。每日1瓶，1612/30=53.73。配方研究室11月23日寫的1680元是較早的優惠價，這次不用。",
+        "pricePerServing": 53.73,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "配方研究室2026-11-23寫喝起來有淡淡蜂蜜清香、順口回甘。這是撰文者試飲，不是通路評分。"
+        ],
+        "observedDate": "2026-12-23",
+        "platforms": [
+          {
+            "platform": "大研生醫官網",
+            "rating": "0",
+            "ratingCount": "0",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451217"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15699761"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "launch_news",
+          "publisher": "民視新聞網",
+          "title": "民視大研生醫教師贈品報導",
+          "url": "https://www.ftvnews.com.tw/news/detail/2026923W0464",
+          "whatItContributes": "2026-09-23寫全新滋補品，活動自9月21日起，並列西洋蔘、白蔘與草本。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "brand_site",
+          "publisher": "大研生醫",
+          "title": "大研生醫教師節獻禮活動頁",
+          "url": "https://www.daikenshop.com/page/teacher/index.php",
+          "whatItContributes": "活動期間寫2026.09.21至09.30，贈品為雙倍養氣人蔘皂苷滋補液3瓶。頁面申請已截止。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "經濟日報大研生醫第三季財報",
+          "url": "https://money.udn.com/money/story/5710/9867097",
+          "whatItContributes": "2026-11-09仍寫近期推出這款即飲人蔘飲。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "brand_site",
+          "publisher": "大研生醫",
+          "title": "大研生醫雙倍養氣人蔘商品頁",
+          "url": "https://www.daikenshop.com/product.php?code=4710255451217",
+          "whatItContributes": "Rg2每瓶2毫克、30瓶、建議售價、食用方式與警語。當日優惠價1612元。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo雙倍養氣人蔘皂苷滋補液",
+          "url": "https://www.momoshop.com.tw/product/15699761",
+          "whatItContributes": "交叉優惠價1612元與市售價2520元。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "industry_report",
+          "publisher": "康健雜誌",
+          "title": "康健人蔘飲成分整理",
+          "url": "https://www.commonhealth.com.tw/article/94982",
+          "whatItContributes": "複方成分、Rg2 2毫克與無添加認證的整理。完整包裝順序仍沒有。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-23",
+            "platform": "google",
+            "signal": "民視2026-09-23寫全新滋補品，9月21日至9月30日教師可申請3瓶，限量1000份。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026923W0464"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "google",
+            "signal": "經濟日報2026-11-09寫近期推出雙倍養氣人蔘皂苷滋補液，開罐即飲。",
+            "url": "https://money.udn.com/money/story/5710/9867097"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "momo",
+            "signal": "momo商品頁促銷價1612元、市售價2520元，30瓶。",
+            "url": "https://www.momoshop.com.tw/product/15699761"
+          }
+        ],
+        "whyTrending": "民視2026年9月23日把它寫成全新滋補品，並從9月21日起拿來做教師贈品；經濟日報11月9日仍寫近期推出。"
+      },
+      "vendor": {
+        "brandOwner": "大研生醫。官網頁尾英文名為 Daiken Biomedical Co., Ltd.。這次沒有再查公司登記全名。",
+        "manufacturer": "未知。官網沒有寫工廠名。",
+        "taiwanImporterOrDistributor": "大研生醫。官網與 momo 都由品牌自己販售，成品在台灣通路販售。"
       }
     },
     {
@@ -29420,6 +31749,281 @@
         "brandOwner": "乖乖生技股份有限公司。官網頁尾著作權寫 Kuaikuai Biotech Co., Ltd.。",
         "manufacturer": "未知。這次打開的頁面沒有製造廠名稱。",
         "taiwanImporterOrDistributor": "乖乖生技股份有限公司。原料寫來自日、台、韓，成品頁沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "肌肉生長、熟齡保養若寫成治療肌少或疾病恢復，有療效宣稱風險。目前讀到的是營養補充句子。",
+        "claimedBenefits": [
+          "好市多寫每包12公克優質蛋白質，可用於肌肉生長。",
+          "好市多寫每包648.9毫克支鏈胺基酸。",
+          "好市多寫低鈉配方、0脂肪、0膽固醇，適合日常營養補充、運動健身及熟齡保養。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "老協珍",
+            "formFactor": "常溫飲品，70毫升×15入",
+            "isThisProduct": true,
+            "keyIngredients": "老母雞、膠原蛋白粉。每包蛋白質12公克、支鏈胺基酸648.9毫克。膠原毫克待確認。",
+            "name": "高蛋白雞精",
+            "price": "賣場TWD 1999。線上含運2059。",
+            "pricePerServing": "TWD 133.27",
+            "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+          },
+          {
+            "brand": "老協珍",
+            "formFactor": "常溫飲品，42毫升",
+            "isThisProduct": false,
+            "keyIngredients": "老母雞、豬肉。常溫款每包42毫升、蛋白質約5公克。",
+            "name": "熬雞精",
+            "price": "官網禮盒14入TWD 1980。18入通路常見標價待這次重對，不另估。",
+            "pricePerServing": "以官網14入1980元計，每包約TWD 141.43。",
+            "url": "https://lxz.com.tw/categories/chicken"
+          },
+          {
+            "brand": "白蘭氏",
+            "formFactor": "玻璃瓶飲品，68毫升",
+            "isThisProduct": false,
+            "keyIngredients": "雞精。每瓶68毫升。這次沒有重抄每瓶蛋白質。",
+            "name": "雞精",
+            "price": "momo六入TWD 319",
+            "pricePerServing": "以六入319元計，每瓶約TWD 53.17。",
+            "url": "https://www.momoshop.com.tw/product/1695381"
+          },
+          {
+            "brand": "芳茲",
+            "formFactor": "常溫飲品，50毫升",
+            "isThisProduct": false,
+            "keyIngredients": "滴雞精。每包50毫升、蛋白質5公克。",
+            "name": "日月養生滴雞精",
+            "price": "官網彩盒8包TWD 1280",
+            "pricePerServing": "TWD 160",
+            "url": "https://www.fun-s.com.tw/categories/essenceofchicken"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每包膠原蛋白毫克寫出來。只有寫魚來源膠原蛋白粉時，消費者無法和有標毫克的膠原飲比較。",
+          "若要跟白蘭氏單瓶約53元競爭，可做較小包裝或較低單包價，而不是只靠15入箱購。",
+          "蛋白質12公克已高於常見雞精每包約5公克，主打可以放在運動後補給，並把鈉含量一併標出。",
+          "好市多以外的通路這次沒讀到，若要擴大，需先確認常溫保存與單包售價。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從好市多保健上架紀錄看到12月21日的高蛋白雞精，再對好市價雷達賣場標籤與好市多商品頁。老協珍官網這次沒有同名商品。已售數與評價沒有讀到。",
+        "scoutDate": "2026-12-23"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含魚類。同一工廠也處理大豆、麩質穀物、堅果、蛋、螺貝類、芹菜、甲殼類、牛奶、軟體動物、芝麻、花生。痛風、高血壓及腎臟病患飲用前請先諮詢醫師。嬰幼兒不建議飲用。",
+        "fullIngredientList": "老母雞、膠原蛋白粉。原文抄自好市多商品頁。膠原蛋白粉的來源在商品敘述寫魚來源，過敏原寫含魚類。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每包12公克。好市多商品敘述。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "每包648.9毫克。好市多商品敘述。",
+            "brandedIngredient": "",
+            "name": "支鏈胺基酸"
+          },
+          {
+            "amountPerServing": "待確認。成分有列，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "膠原蛋白粉"
+          }
+        ],
+        "suggestedUsage": "好市多頁：每日一包。今購百科寫隔水加熱3分鐘更好喝。"
+      },
+      "id": "laoxiezhen-protein-chicken-essence",
+      "images": [
+        {
+          "caption": "好市多商品頁的高蛋白雞精外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://www.costco.com.tw/medias/sys_master/images/hfb/ha4/540619977490462.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-21",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.daybuy.tw/costco/290605/",
+          "https://radar.8890.tw/p/163857"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "70毫升×15入",
+            "platform": "好市多賣場",
+            "price": 1999,
+            "url": "https://radar.8890.tw/p/163857"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "70毫升×15入，含運",
+            "platform": "好市多線上",
+            "price": 2059,
+            "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年12月21日才出現在好市多賣場與追價頁，官網目前仍以熬雞精為主，所以熱度來自通路新上架。賣場15入1999元、每包約133元，高於白蘭氏雞精momo六入319元的單瓶價，也高於老協珍自己的常溫熬雞精。差異是每包蛋白質寫到12公克，並另外加魚來源膠原蛋白粉，不是只賣雞精本身。機會是好市多會員一次買15包、蛋白質數字好比較。風險是每包133元不便宜，而且膠原蛋白毫克沒有寫出，無法和有標毫克的膠原飲比劑量。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "好市多商品頁用12公克蛋白質、648.9毫克支鏈胺基酸、低鈉與0脂肪做賣點。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "每包12公克蛋白質、低鈉、0脂肪0膽固醇。",
+        "promotions": [
+          "好市多賣場價1999元，線上含運2059元。這次沒有讀到折價活動。"
+        ]
+      },
+      "names": {
+        "brand": "老協珍",
+        "formFactor": "drink",
+        "productEn": "Protein Chicken Essence。好市多英文品名為 Lao Xie Zhen Protein Chicken Essence。",
+        "productZh": "高蛋白雞精",
+        "variant": "70毫升×15入"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "常溫軟袋飲品",
+        "packSize": "70毫升×15入",
+        "packagingNotes": "好市多寫請置於陰涼乾燥處。今購百科寫隔水加熱3分鐘更好喝。",
+        "servings": "15。每日一包。",
+        "userExperience": "待確認。沒有讀到口味或腥味的評價。",
+        "variants": [
+          "70毫升×15入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "好市多、今購百科、好市價雷達",
+          "summary": "待確認。上架後兩天內沒有讀到開箱則數或已售數。"
+        },
+        "observedDate": "2026-12-23",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好市多",
+          "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包12公克蛋白質、648.9毫克支鏈胺基酸",
+          "低鈉、0脂肪、0膽固醇",
+          "成分只列老母雞與膠原蛋白粉",
+          "好市多15入賣場價1999元"
+        ],
+        "marketingAngle": "把雞精從補氣養生，改寫成可以算蛋白質克數的日常飲品。",
+        "targetAudience": "想補蛋白質、也接受雞精劑型的成人，包含運動後與熟齡日常補給。品牌自己不建議嬰幼兒飲用。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "70毫升×15入",
+        "price": 1999,
+        "priceNote": "代表價用好市多賣場1999元。線上含運2059元。食用方式每日一包，1999/15=133.27。這次沒有在老協珍官網讀到同名商品。",
+        "pricePerServing": 133.27,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-23",
+        "platforms": [
+          {
+            "platform": "好市多",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+          },
+          {
+            "platform": "今購百科",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.daybuy.tw/costco/290605/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "好市多",
+          "title": "好市多老協珍高蛋白雞精商品頁",
+          "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857",
+          "whatItContributes": "成分、蛋白質與支鏈胺基酸、每日一包、線上價2059元、製造商。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "今購百科",
+          "title": "今購百科好市多高蛋白雞精上架紀錄",
+          "url": "https://www.daybuy.tw/costco/290605/",
+          "whatItContributes": "2026-12-21賣場上架與原價1999元。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "好市價雷達",
+          "title": "好市價雷達高蛋白雞精價格",
+          "url": "https://radar.8890.tw/p/163857",
+          "whatItContributes": "賣場標籤日期2026-12-21、賣場1999元與線上2059元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-23",
+            "platform": "other",
+            "signal": "今購百科2026-12-21寫好市多上架，賣場原價1999元，每包12公克蛋白質。",
+            "url": "https://www.daybuy.tw/costco/290605/"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "other",
+            "signal": "好市價雷達記錄賣場價1999元，標籤日期2026-12-21；線上價2059元。",
+            "url": "https://radar.8890.tw/p/163857"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "other",
+            "signal": "好市多商品頁仍在架，線上含運2059元，成分寫老母雞、膠原蛋白粉。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+          }
+        ],
+        "whyTrending": "2026年12月21日好市多賣場出現這款常溫高蛋白雞精，主打每包12公克蛋白質，和既有熬雞精的補養路線分開。"
+      },
+      "vendor": {
+        "brandOwner": "老協珍股份有限公司",
+        "manufacturer": "老協珍股份有限公司。好市多頁製造／進口商寫老協珍股份有限公司，地址在新北市八里。這次沒有另外打開工廠登記。",
+        "taiwanImporterOrDistributor": "老協珍股份有限公司。成品標示台灣產製，好市多為目前讀到的販售通路。"
       }
     },
     {
@@ -38834,6 +41438,289 @@
         "brandOwner": "聯華食品工業股份有限公司（品牌頁版權與Yahoo商品頁的品牌都是萬歲牌，研發寫聯華食品）",
         "manufacturer": "未知。品牌頁寫聯華食品研發團隊，沒有寫工廠地址。",
         "taiwanImporterOrDistributor": "聯華食品工業股份有限公司。國產堅果，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "肌力加乘若寫成增加肌肉或治療肌少，有療效宣稱風險。目前讀到的是全家促銷句子。",
+        "claimedBenefits": [
+          "全家貼文寫富含22公克蛋白質。",
+          "全家貼文寫BCAA提供運動所需胺基酸。",
+          "全家貼文寫添加肌酸肌力加乘。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "威德",
+            "formFactor": "保久乳飲品，340毫升",
+            "isThisProduct": true,
+            "keyIngredients": "可可每瓶蛋白質22.8公克、糖約24.5公克。BCAA與肌酸毫克待確認。",
+            "name": "威德高蛋白飲",
+            "price": "全家TWD 59",
+            "pricePerServing": "TWD 59",
+            "url": "https://www.findcoupon.tw/news-23753.htm"
+          },
+          {
+            "brand": "義美生醫",
+            "formFactor": "保久乳飲品，250毫升",
+            "isThisProduct": false,
+            "keyIngredients": "每瓶蛋白質21公克。好市多成分：水、生乳、濃縮牛奶蛋白、奶粉、蔗糖、可可粉。",
+            "name": "即飲牛奶蛋白飲 可可風味",
+            "price": "好市多24入TWD 849",
+            "pricePerServing": "以24入849元計，每瓶約TWD 35.38。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Ready-to-Drink-Protein/I-Mei-Biomedicine-Whey-Protein-Shake-Cocoa-Flavor-250-ml-X-24-Count/p/152860"
+          },
+          {
+            "brand": "TAKE-FIT",
+            "formFactor": "即飲，350毫升",
+            "isThisProduct": false,
+            "keyIngredients": "每瓶蛋白質47公克。台灣中文完整成分這次沒有重抄。",
+            "name": "TAKE-FIT MONSTER 47g高蛋白飲",
+            "price": "好市多24入TWD 1599",
+            "pricePerServing": "以24入1599元計，每瓶約TWD 66.63。",
+            "url": "https://money.udn.com/money/story/7843/9946064"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把完整成分順序與BCAA、肌酸毫克印出來。目前只有蛋白質與糖看得到。",
+          "若要跟義美好市多單瓶約35元競爭，59元需要更低糖或更高蛋白來支撐。",
+          "可可與草莓糖分都偏高，可另做無加糖規格，並把每瓶糖量寫在正面。",
+          "全家以外通路這次沒讀到，若要擴大，需先確認常溫保存與單瓶售價。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從全家12月1日粉專貼文的轉載看到新品，再用特賣集與特物情報局交叉同一天與59元。蛋白質與糖分對12月17日開箱文。完整成分表、BCAA與肌酸毫克沒有讀到。威德官網這次沒有同名340毫升商品頁。",
+        "scoutDate": "2026-12-23"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "待確認。這次沒有讀到包裝過敏原欄。",
+        "fullIngredientList": "待確認。這次沒有讀到包裝完整成分順序。已讀到的標示是：可可每瓶蛋白質22.8公克、糖每100毫升7.2公克；草莓每瓶蛋白質22.1公克、糖每100毫升7.7公克。全家貼文另寫BCAA與肌酸，毫克沒有。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "可可每瓶22.8公克、草莓每瓶22.1公克。方格子2026-12-17抄瓶身。全家貼文寫富含22公克。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "可可整瓶約24.5公克、草莓整瓶約26.2公克。方格子依每100毫升含糖量換算。",
+            "brandedIngredient": "",
+            "name": "糖"
+          },
+          {
+            "amountPerServing": "待確認。全家貼文有寫，毫克沒有。",
+            "brandedIngredient": "",
+            "name": "BCAA"
+          },
+          {
+            "amountPerServing": "待確認。全家貼文有寫，毫克沒有。",
+            "brandedIngredient": "",
+            "name": "肌酸"
+          }
+        ],
+        "suggestedUsage": "待確認。全家貼文寫即時即飲，沒有另寫每日瓶數。"
+      },
+      "id": "weider-high-protein-drink",
+      "images": [
+        {
+          "caption": "找優惠轉載的全家威德高蛋白飲新品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://img.findcoupon.tw/fit/0x0/news/23000/23753_1.png"
+        },
+        {
+          "caption": "方格子開箱文的全家蛋白飲比較圖，內含威德高蛋白飲糖分。",
+          "labelImage": true,
+          "localPath": "",
+          "source": "buyer_review",
+          "url": "https://img.vocus.cc/uoGcr5gElO6DbdaIKKzd7995bsZwjBB5_OHzGLmiGSY/w:1200/el:1/f:png/plain/https://images.vocus.cc/1a6d041b-007f-49ba-960e-7a576a940227.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-01",
+        "launchDateBasis": "social_post",
+        "launchDateSources": [
+          "https://www.findcoupon.tw/news-23753.htm",
+          "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR",
+          "https://www.dealbureau.tw/deal/deal-approved-cmx6x388n0005l108kar9lujc"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "待確認。這次沒有讀到產地欄。",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "340毫升，可可或草莓",
+            "platform": "全家便利商店",
+            "price": 59,
+            "url": "https://www.findcoupon.tw/news-23753.htm"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年12月1日才由全家以新品獨家上架，12月17日開箱文仍把它當架上新品來看。單瓶59元，高於義美生醫牛奶蛋白飲好市多24入849元換算的單瓶約35元，也低於TAKE-FIT好市多單瓶約67元。差異是超商單瓶就能買，並把蛋白質寫到約22公克，但糖也寫到整瓶約25公克。機會是通路近、價格好懂。風險是完整成分表與BCAA、肌酸毫克都沒有公開，而且含糖量高，不適合拿來跟無加糖蛋白飲比。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "全家貼文用全家獨家、22公克蛋白質、BCAA與肌酸做新品推薦。",
+            "url": "https://www.findcoupon.tw/news-23753.htm"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "全家獨家，22公克蛋白質，第2件6折。",
+        "promotions": [
+          "2026年12月1日至2027年1月5日，全家威德高蛋白飲任選第2件6折，售價59元。"
+        ]
+      },
+      "names": {
+        "brand": "威德",
+        "formFactor": "drink",
+        "productEn": "無英文品名。全家與優惠頁都只用中文品名。",
+        "productZh": "威德高蛋白飲",
+        "variant": "340毫升，可可或草莓"
+      },
+      "packaging": {
+        "flavours": [
+          "可可",
+          "草莓"
+        ],
+        "formFactor": "保久乳飲品",
+        "packSize": "340毫升",
+        "packagingNotes": "方格子寫保久乳飲品。全家寫即時即飲。",
+        "servings": "1。一瓶即一份。",
+        "userExperience": "方格子2026-12-17沒有試喝，只依糖分判斷偏甜。實際口味待確認。",
+        "variants": [
+          "可可風味",
+          "草莓風味"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "全家貼文轉載、方格子",
+          "summary": "待確認。上架後三週內沒有讀到已售數或貼文則數。"
+        },
+        "observedDate": "2026-12-23",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全家",
+          "url": "https://www.findcoupon.tw/news-23753.htm"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每瓶約22公克蛋白質",
+          "全家獨家，可可與草莓兩種口味",
+          "單瓶59元，活動期間第2件6折",
+          "品牌另外寫BCAA與肌酸"
+        ],
+        "marketingAngle": "把保健品牌威德做成巷口全家就能買到的即飲蛋白飲。",
+        "targetAudience": "想在超商直接拿走蛋白飲的成人，包含運動後與日常補蛋白。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "340毫升",
+        "price": 59,
+        "priceNote": "全家貼寫售價59元一件。第2件6折是活動價，代表價用原價59元。一瓶即一份。",
+        "pricePerServing": 59,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "方格子2026-12-17寫含糖量偏高，作者因此沒有購買。"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-23",
+        "platforms": [
+          {
+            "platform": "方格子",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f"
+          },
+          {
+            "platform": "全家",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.findcoupon.tw/news-23753.htm"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-23",
+          "channel": "social",
+          "publisher": "找優惠",
+          "title": "找優惠轉載全家威德高蛋白飲新品",
+          "url": "https://www.findcoupon.tw/news-23753.htm",
+          "whatItContributes": "2026-12-01全家貼文，新品、獨家、59元、第2件6折到2027-01-05。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "social",
+          "publisher": "特賣集",
+          "title": "特賣集轉載全家威德高蛋白飲優惠",
+          "url": "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR",
+          "whatItContributes": "同一天轉載全家貼文，交叉22公克蛋白質與兩種口味。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "ecommerce",
+          "publisher": "特物情報局",
+          "title": "特物情報局全家威德高蛋白飲第2件6折",
+          "url": "https://www.dealbureau.tw/deal/deal-approved-cmx6x388n0005l108kar9lujc",
+          "whatItContributes": "寫圖片來源為全家官方粉專，活動12/1至2027/1/5，原價59元。"
+        },
+        {
+          "accessed": "2026-12-23",
+          "channel": "buyer_review",
+          "publisher": "方格子",
+          "title": "方格子全家蛋白飲糖分比較",
+          "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f",
+          "whatItContributes": "2026-12-17現場抄瓶身蛋白質與含糖量。完整成分順序沒有抄出。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-23",
+            "platform": "facebook",
+            "signal": "找優惠2026-12-01轉載全家貼文，寫新品推薦、全家獨家、可可與草莓、售價59元。",
+            "url": "https://www.findcoupon.tw/news-23753.htm"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "facebook",
+            "signal": "特賣集2026-12-01轉載同一則全家貼文，寫22公克蛋白質、BCAA與肌酸。",
+            "url": "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR"
+          },
+          {
+            "observedDate": "2026-12-23",
+            "platform": "other",
+            "signal": "方格子2026-12-17開箱寫全家架上有可可與草莓，可可蛋白質22.8公克、草莓22.1公克。",
+            "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f"
+          }
+        ],
+        "whyTrending": "2026年12月1日全家把威德高蛋白飲當獨家新品上架，並做到2027年1月5日的第2件6折。"
+      },
+      "vendor": {
+        "brandOwner": "望德斯股份有限公司。威德官網頁尾寫這個名稱。",
+        "manufacturer": "未知。全家貼文與開箱文都沒有寫工廠名。",
+        "taiwanImporterOrDistributor": "望德斯股份有限公司。全家寫全家獨家販售，成品在台灣超商通路。"
       }
     },
     {
