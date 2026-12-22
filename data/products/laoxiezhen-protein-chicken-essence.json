@@ -1,0 +1,269 @@
+{
+  "id": "laoxiezhen-protein-chicken-essence",
+  "example": false,
+  "names": {
+    "productZh": "高蛋白雞精",
+    "productEn": "Protein Chicken Essence。好市多英文品名為 Lao Xie Zhen Protein Chicken Essence。",
+    "brand": "老協珍",
+    "formFactor": "drink",
+    "variant": "70毫升×15入"
+  },
+  "vendor": {
+    "brandOwner": "老協珍股份有限公司",
+    "manufacturer": "老協珍股份有限公司。好市多頁製造／進口商寫老協珍股份有限公司，地址在新北市八里。這次沒有另外打開工廠登記。",
+    "taiwanImporterOrDistributor": "老協珍股份有限公司。成品標示台灣產製，好市多為目前讀到的販售通路。"
+  },
+  "launch": {
+    "launchDate": "2026-12-21",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.daybuy.tw/costco/290605/",
+      "https://radar.8890.tw/p/163857"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月21日好市多賣場出現這款常溫高蛋白雞精，主打每包12公克蛋白質，和既有熬雞精的補養路線分開。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.daybuy.tw/costco/290605/",
+        "signal": "今購百科2026-12-21寫好市多上架，賣場原價1999元，每包12公克蛋白質。",
+        "observedDate": "2026-12-23"
+      },
+      {
+        "platform": "other",
+        "url": "https://radar.8890.tw/p/163857",
+        "signal": "好市價雷達記錄賣場價1999元，標籤日期2026-12-21；線上價2059元。",
+        "observedDate": "2026-12-23"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857",
+        "signal": "好市多商品頁仍在架，線上含運2059元，成分寫老母雞、膠原蛋白粉。",
+        "observedDate": "2026-12-23"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好市多賣場",
+        "url": "https://radar.8890.tw/p/163857",
+        "price": 1999,
+        "currency": "TWD",
+        "packSize": "70毫升×15入"
+      },
+      {
+        "platform": "好市多線上",
+        "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857",
+        "price": 2059,
+        "currency": "TWD",
+        "packSize": "70毫升×15入，含運"
+      }
+    ]
+  },
+  "price": {
+    "price": 1999,
+    "currency": "TWD",
+    "packSize": "70毫升×15入",
+    "servings": 15,
+    "pricePerServing": 133.27,
+    "priceNote": "代表價用好市多賣場1999元。線上含運2059元。食用方式每日一包，1999/15=133.27。這次沒有在老協珍官網讀到同名商品。"
+  },
+  "formula": {
+    "fullIngredientList": "老母雞、膠原蛋白粉。原文抄自好市多商品頁。膠原蛋白粉的來源在商品敘述寫魚來源，過敏原寫含魚類。",
+    "keyIngredients": [
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "每包12公克。好市多商品敘述。"
+      },
+      {
+        "name": "支鏈胺基酸",
+        "brandedIngredient": "",
+        "amountPerServing": "每包648.9毫克。好市多商品敘述。"
+      },
+      {
+        "name": "膠原蛋白粉",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列，毫克沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "好市多頁：每日一包。今購百科寫隔水加熱3分鐘更好喝。",
+    "allergensOrWarnings": "含魚類。同一工廠也處理大豆、麩質穀物、堅果、蛋、螺貝類、芹菜、甲殼類、牛奶、軟體動物、芝麻、花生。痛風、高血壓及腎臟病患飲用前請先諮詢醫師。嬰幼兒不建議飲用。"
+  },
+  "positioning": {
+    "targetAudience": "想補蛋白質、也接受雞精劑型的成人，包含運動後與熟齡日常補給。品牌自己不建議嬰幼兒飲用。",
+    "mainSellingPoints": [
+      "每包12公克蛋白質、648.9毫克支鏈胺基酸",
+      "低鈉、0脂肪、0膽固醇",
+      "成分只列老母雞與膠原蛋白粉",
+      "好市多15入賣場價1999元"
+    ],
+    "marketingAngle": "把雞精從補氣養生，改寫成可以算蛋白質克數的日常飲品。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年12月21日才出現在好市多賣場與追價頁，官網目前仍以熬雞精為主，所以熱度來自通路新上架。賣場15入1999元、每包約133元，高於白蘭氏雞精momo六入319元的單瓶價，也高於老協珍自己的常溫熬雞精。差異是每包蛋白質寫到12公克，並另外加魚來源膠原蛋白粉，不是只賣雞精本身。機會是好市多會員一次買15包、蛋白質數字好比較。風險是每包133元不便宜，而且膠原蛋白毫克沒有寫出，無法和有標毫克的膠原飲比劑量。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "好市多寫每包12公克優質蛋白質，可用於肌肉生長。",
+      "好市多寫每包648.9毫克支鏈胺基酸。",
+      "好市多寫低鈉配方、0脂肪、0膽固醇，適合日常營養補充、運動健身及熟齡保養。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "肌肉生長、熟齡保養若寫成治療肌少或疾病恢復，有療效宣稱風險。目前讀到的是營養補充句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "好市多",
+        "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "今購百科",
+        "url": "https://www.daybuy.tw/costco/290605/",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-23"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+    },
+    "discussionVolume": {
+      "summary": "待確認。上架後兩天內沒有讀到開箱則數或已售數。",
+      "source": "好市多、今購百科、好市價雷達"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-23"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "好市多賣場價1999元，線上含運2059元。這次沒有讀到折價活動。"
+    ],
+    "adCreatives": [
+      {
+        "description": "好市多商品頁用12公克蛋白質、648.9毫克支鏈胺基酸、低鈉與0脂肪做賣點。",
+        "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857"
+      }
+    ],
+    "keyMessaging": "每包12公克蛋白質、低鈉、0脂肪0膽固醇。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "高蛋白雞精",
+        "brand": "老協珍",
+        "keyIngredients": "老母雞、膠原蛋白粉。每包蛋白質12公克、支鏈胺基酸648.9毫克。膠原毫克待確認。",
+        "formFactor": "常溫飲品，70毫升×15入",
+        "price": "賣場TWD 1999。線上含運2059。",
+        "pricePerServing": "TWD 133.27",
+        "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857",
+        "isThisProduct": true
+      },
+      {
+        "name": "熬雞精",
+        "brand": "老協珍",
+        "keyIngredients": "老母雞、豬肉。常溫款每包42毫升、蛋白質約5公克。",
+        "formFactor": "常溫飲品，42毫升",
+        "price": "官網禮盒14入TWD 1980。18入通路常見標價待這次重對，不另估。",
+        "pricePerServing": "以官網14入1980元計，每包約TWD 141.43。",
+        "url": "https://lxz.com.tw/categories/chicken",
+        "isThisProduct": false
+      },
+      {
+        "name": "雞精",
+        "brand": "白蘭氏",
+        "keyIngredients": "雞精。每瓶68毫升。這次沒有重抄每瓶蛋白質。",
+        "formFactor": "玻璃瓶飲品，68毫升",
+        "price": "momo六入TWD 319",
+        "pricePerServing": "以六入319元計，每瓶約TWD 53.17。",
+        "url": "https://www.momoshop.com.tw/product/1695381",
+        "isThisProduct": false
+      },
+      {
+        "name": "日月養生滴雞精",
+        "brand": "芳茲",
+        "keyIngredients": "滴雞精。每包50毫升、蛋白質5公克。",
+        "formFactor": "常溫飲品，50毫升",
+        "price": "官網彩盒8包TWD 1280",
+        "pricePerServing": "TWD 160",
+        "url": "https://www.fun-s.com.tw/categories/essenceofchicken",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "常溫軟袋飲品",
+    "packSize": "70毫升×15入",
+    "servings": "15。每日一包。",
+    "flavours": [],
+    "variants": ["70毫升×15入"],
+    "packagingNotes": "好市多寫請置於陰涼乾燥處。今購百科寫隔水加熱3分鐘更好喝。",
+    "userExperience": "待確認。沒有讀到口味或腥味的評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每包膠原蛋白毫克寫出來。只有寫魚來源膠原蛋白粉時，消費者無法和有標毫克的膠原飲比較。",
+      "若要跟白蘭氏單瓶約53元競爭，可做較小包裝或較低單包價，而不是只靠15入箱購。",
+      "蛋白質12公克已高於常見雞精每包約5公克，主打可以放在運動後補給，並把鈉含量一併標出。",
+      "好市多以外的通路這次沒讀到，若要擴大，需先確認常溫保存與單包售價。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.costco.com.tw/medias/sys_master/images/hfb/ha4/540619977490462.jpg",
+      "localPath": "",
+      "caption": "好市多商品頁的高蛋白雞精外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好市多老協珍高蛋白雞精商品頁",
+      "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Lao-Xie-Zhen-Protein-Chicken-Essence-70-ml-X-15-Count/p/163857",
+      "publisher": "好市多",
+      "channel": "ecommerce",
+      "accessed": "2026-12-23",
+      "whatItContributes": "成分、蛋白質與支鏈胺基酸、每日一包、線上價2059元、製造商。"
+    },
+    {
+      "title": "今購百科好市多高蛋白雞精上架紀錄",
+      "url": "https://www.daybuy.tw/costco/290605/",
+      "publisher": "今購百科",
+      "channel": "ecommerce",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-12-21賣場上架與原價1999元。"
+    },
+    {
+      "title": "好市價雷達高蛋白雞精價格",
+      "url": "https://radar.8890.tw/p/163857",
+      "publisher": "好市價雷達",
+      "channel": "ecommerce",
+      "accessed": "2026-12-23",
+      "whatItContributes": "賣場標籤日期2026-12-21、賣場1999元與線上2059元。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-23",
+    "notes": "從好市多保健上架紀錄看到12月21日的高蛋白雞精，再對好市價雷達賣場標籤與好市多商品頁。老協珍官網這次沒有同名商品。已售數與評價沒有讀到。"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "weider-high-protein-drink",
+  "example": false,
+  "names": {
+    "productZh": "威德高蛋白飲",
+    "productEn": "無英文品名。全家與優惠頁都只用中文品名。",
+    "brand": "威德",
+    "formFactor": "drink",
+    "variant": "340毫升，可可或草莓"
+  },
+  "vendor": {
+    "brandOwner": "望德斯股份有限公司。威德官網頁尾寫這個名稱。",
+    "manufacturer": "未知。全家貼文與開箱文都沒有寫工廠名。",
+    "taiwanImporterOrDistributor": "望德斯股份有限公司。全家寫全家獨家販售，成品在台灣超商通路。"
+  },
+  "launch": {
+    "launchDate": "2026-12-01",
+    "launchDateBasis": "social_post",
+    "launchDateSources": [
+      "https://www.findcoupon.tw/news-23753.htm",
+      "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR",
+      "https://www.dealbureau.tw/deal/deal-approved-cmx6x388n0005l108kar9lujc"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月1日全家把威德高蛋白飲當獨家新品上架，並做到2027年1月5日的第2件6折。",
+    "trendSignals": [
+      {
+        "platform": "facebook",
+        "url": "https://www.findcoupon.tw/news-23753.htm",
+        "signal": "找優惠2026-12-01轉載全家貼文，寫新品推薦、全家獨家、可可與草莓、售價59元。",
+        "observedDate": "2026-12-23"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR",
+        "signal": "特賣集2026-12-01轉載同一則全家貼文，寫22公克蛋白質、BCAA與肌酸。",
+        "observedDate": "2026-12-23"
+      },
+      {
+        "platform": "other",
+        "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f",
+        "signal": "方格子2026-12-17開箱寫全家架上有可可與草莓，可可蛋白質22.8公克、草莓22.1公克。",
+        "observedDate": "2026-12-23"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "待確認。這次沒有讀到產地欄。",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全家便利商店",
+        "url": "https://www.findcoupon.tw/news-23753.htm",
+        "price": 59,
+        "currency": "TWD",
+        "packSize": "340毫升，可可或草莓"
+      }
+    ]
+  },
+  "price": {
+    "price": 59,
+    "currency": "TWD",
+    "packSize": "340毫升",
+    "servings": 1,
+    "pricePerServing": 59,
+    "priceNote": "全家貼寫售價59元一件。第2件6折是活動價，代表價用原價59元。一瓶即一份。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。這次沒有讀到包裝完整成分順序。已讀到的標示是：可可每瓶蛋白質22.8公克、糖每100毫升7.2公克；草莓每瓶蛋白質22.1公克、糖每100毫升7.7公克。全家貼文另寫BCAA與肌酸，毫克沒有。",
+    "keyIngredients": [
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "可可每瓶22.8公克、草莓每瓶22.1公克。方格子2026-12-17抄瓶身。全家貼文寫富含22公克。"
+      },
+      {
+        "name": "糖",
+        "brandedIngredient": "",
+        "amountPerServing": "可可整瓶約24.5公克、草莓整瓶約26.2公克。方格子依每100毫升含糖量換算。"
+      },
+      {
+        "name": "BCAA",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。全家貼文有寫，毫克沒有。"
+      },
+      {
+        "name": "肌酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。全家貼文有寫，毫克沒有。"
+      }
+    ],
+    "suggestedUsage": "待確認。全家貼文寫即時即飲，沒有另寫每日瓶數。",
+    "allergensOrWarnings": "待確認。這次沒有讀到包裝過敏原欄。"
+  },
+  "positioning": {
+    "targetAudience": "想在超商直接拿走蛋白飲的成人，包含運動後與日常補蛋白。",
+    "mainSellingPoints": [
+      "每瓶約22公克蛋白質",
+      "全家獨家，可可與草莓兩種口味",
+      "單瓶59元，活動期間第2件6折",
+      "品牌另外寫BCAA與肌酸"
+    ],
+    "marketingAngle": "把保健品牌威德做成巷口全家就能買到的即飲蛋白飲。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年12月1日才由全家以新品獨家上架，12月17日開箱文仍把它當架上新品來看。單瓶59元，高於義美生醫牛奶蛋白飲好市多24入849元換算的單瓶約35元，也低於TAKE-FIT好市多單瓶約67元。差異是超商單瓶就能買，並把蛋白質寫到約22公克，但糖也寫到整瓶約25公克。機會是通路近、價格好懂。風險是完整成分表與BCAA、肌酸毫克都沒有公開，而且含糖量高，不適合拿來跟無加糖蛋白飲比。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "全家貼文寫富含22公克蛋白質。",
+      "全家貼文寫BCAA提供運動所需胺基酸。",
+      "全家貼文寫添加肌酸肌力加乘。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "肌力加乘若寫成增加肌肉或治療肌少，有療效宣稱風險。目前讀到的是全家促銷句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "方格子",
+        "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "全家",
+        "url": "https://www.findcoupon.tw/news-23753.htm",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": [
+      "方格子2026-12-17寫含糖量偏高，作者因此沒有購買。"
+    ],
+    "observedDate": "2026-12-23"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全家",
+      "url": "https://www.findcoupon.tw/news-23753.htm"
+    },
+    "discussionVolume": {
+      "summary": "待確認。上架後三週內沒有讀到已售數或貼文則數。",
+      "source": "全家貼文轉載、方格子"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-23"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026年12月1日至2027年1月5日，全家威德高蛋白飲任選第2件6折，售價59元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "全家貼文用全家獨家、22公克蛋白質、BCAA與肌酸做新品推薦。",
+        "url": "https://www.findcoupon.tw/news-23753.htm"
+      }
+    ],
+    "keyMessaging": "全家獨家，22公克蛋白質，第2件6折。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "威德高蛋白飲",
+        "brand": "威德",
+        "keyIngredients": "可可每瓶蛋白質22.8公克、糖約24.5公克。BCAA與肌酸毫克待確認。",
+        "formFactor": "保久乳飲品，340毫升",
+        "price": "全家TWD 59",
+        "pricePerServing": "TWD 59",
+        "url": "https://www.findcoupon.tw/news-23753.htm",
+        "isThisProduct": true
+      },
+      {
+        "name": "即飲牛奶蛋白飲 可可風味",
+        "brand": "義美生醫",
+        "keyIngredients": "每瓶蛋白質21公克。好市多成分：水、生乳、濃縮牛奶蛋白、奶粉、蔗糖、可可粉。",
+        "formFactor": "保久乳飲品，250毫升",
+        "price": "好市多24入TWD 849",
+        "pricePerServing": "以24入849元計，每瓶約TWD 35.38。",
+        "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Ready-to-Drink-Protein/I-Mei-Biomedicine-Whey-Protein-Shake-Cocoa-Flavor-250-ml-X-24-Count/p/152860",
+        "isThisProduct": false
+      },
+      {
+        "name": "TAKE-FIT MONSTER 47g高蛋白飲",
+        "brand": "TAKE-FIT",
+        "keyIngredients": "每瓶蛋白質47公克。台灣中文完整成分這次沒有重抄。",
+        "formFactor": "即飲，350毫升",
+        "price": "好市多24入TWD 1599",
+        "pricePerServing": "以24入1599元計，每瓶約TWD 66.63。",
+        "url": "https://money.udn.com/money/story/7843/9946064",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "保久乳飲品",
+    "packSize": "340毫升",
+    "servings": "1。一瓶即一份。",
+    "flavours": ["可可", "草莓"],
+    "variants": ["可可風味", "草莓風味"],
+    "packagingNotes": "方格子寫保久乳飲品。全家寫即時即飲。",
+    "userExperience": "方格子2026-12-17沒有試喝，只依糖分判斷偏甜。實際口味待確認。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把完整成分順序與BCAA、肌酸毫克印出來。目前只有蛋白質與糖看得到。",
+      "若要跟義美好市多單瓶約35元競爭，59元需要更低糖或更高蛋白來支撐。",
+      "可可與草莓糖分都偏高，可另做無加糖規格，並把每瓶糖量寫在正面。",
+      "全家以外通路這次沒讀到，若要擴大，需先確認常溫保存與單瓶售價。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.findcoupon.tw/fit/0x0/news/23000/23753_1.png",
+      "localPath": "",
+      "caption": "找優惠轉載的全家威德高蛋白飲新品圖。",
+      "source": "other",
+      "labelImage": false
+    },
+    {
+      "url": "https://img.vocus.cc/uoGcr5gElO6DbdaIKKzd7995bsZwjBB5_OHzGLmiGSY/w:1200/el:1/f:png/plain/https://images.vocus.cc/1a6d041b-007f-49ba-960e-7a576a940227.png",
+      "localPath": "",
+      "caption": "方格子開箱文的全家蛋白飲比較圖，內含威德高蛋白飲糖分。",
+      "source": "buyer_review",
+      "labelImage": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "找優惠轉載全家威德高蛋白飲新品",
+      "url": "https://www.findcoupon.tw/news-23753.htm",
+      "publisher": "找優惠",
+      "channel": "social",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-12-01全家貼文，新品、獨家、59元、第2件6折到2027-01-05。"
+    },
+    {
+      "title": "特賣集轉載全家威德高蛋白飲優惠",
+      "url": "https://tw.sale-events.com/sale/%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97-%E5%8D%B3%E6%97%A5%E8%B5%B7-116-1-5%E4%BA%8C-%E5%A8%81%E5%BE%B7%E9%AB%98%E8%9B%8B%E7%99%BD%E9%A3%B2%E4%BB%BB%E9%81%B8%E7%AC%AC2%E4%BB%B6%E4%BA%AB6%E6%8A%98%E5%84%AA%E6%83%A0-%E5%94%AE%E5%83%B9-59-%E4%BB%B6-_wjZzR",
+      "publisher": "特賣集",
+      "channel": "social",
+      "accessed": "2026-12-23",
+      "whatItContributes": "同一天轉載全家貼文，交叉22公克蛋白質與兩種口味。"
+    },
+    {
+      "title": "特物情報局全家威德高蛋白飲第2件6折",
+      "url": "https://www.dealbureau.tw/deal/deal-approved-cmx6x388n0005l108kar9lujc",
+      "publisher": "特物情報局",
+      "channel": "ecommerce",
+      "accessed": "2026-12-23",
+      "whatItContributes": "寫圖片來源為全家官方粉專，活動12/1至2027/1/5，原價59元。"
+    },
+    {
+      "title": "方格子全家蛋白飲糖分比較",
+      "url": "https://vocus.cc/article/6b23d84cfd8978000106c26f",
+      "publisher": "方格子",
+      "channel": "buyer_review",
+      "accessed": "2026-12-23",
+      "whatItContributes": "2026-12-17現場抄瓶身蛋白質與含糖量。完整成分順序沒有抄出。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2026-12-23",
+    "notes": "從全家12月1日粉專貼文的轉載看到新品，再用特賣集與特物情報局交叉同一天與59元。蛋白質與糖分對12月17日開箱文。完整成分表、BCAA與肌酸毫克沒有讀到。威德官網這次沒有同名340毫升商品頁。"
+  }
+}
