@@ -1,0 +1,269 @@
+{
+  "id": "naturalbenefits-blueberry-tremella-drink",
+  "example": false,
+  "names": {
+    "productZh": "藍莓銀耳綜合飲",
+    "productEn": "Natural Benefits Blueberry & Snow Fungus Drink 1.2 L",
+    "brand": "純在",
+    "formFactor": "drink",
+    "variant": "1.2公升"
+  },
+  "vendor": {
+    "brandOwner": "純在。好市多品牌欄寫 Natural Benefits 純在。",
+    "manufacturer": "金利食安科技股份有限公司。好市多頁製造／委製／進口商寫這家，地址在屏東縣屏東市。這次沒有另外打開工廠登記。",
+    "taiwanImporterOrDistributor": "金利食安科技股份有限公司。成品標示台灣產製，好市多為目前讀到的販售通路。"
+  },
+  "launch": {
+    "launchDate": "2026-12-21",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.daybuy.tw/costco/290599/",
+      "https://radar.8890.tw/p/165847",
+      "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月21日好市多賣場出現這瓶冷藏藍莓銀耳飲，主打HPP、無加糖與花青素、膳食纖維，和既有純在果汁分開。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.daybuy.tw/costco/290599/",
+        "signal": "今購百科2026-12-21寫好市多上架，原價198元，容量1.2公升。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://radar.8890.tw/p/165847",
+        "signal": "好市價雷達記錄賣場價198元，這次頁面寫12/22標籤仍是198元。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.trynext.tw/foodlab/",
+        "signal": "食驗室把純在藍莓銀耳綜合飲列為美式賣場新品體驗，截止日寫01/07，申請人數這次讀到13。",
+        "observedDate": "2026-12-24"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好市多賣場",
+        "url": "https://radar.8890.tw/p/165847",
+        "price": 198,
+        "currency": "TWD",
+        "packSize": "1.2公升"
+      },
+      {
+        "platform": "好市多商品頁",
+        "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847",
+        "price": null,
+        "currency": "TWD",
+        "packSize": "賣場獨家，官網不公布價格"
+      }
+    ]
+  },
+  "price": {
+    "price": 198,
+    "currency": "TWD",
+    "packSize": "1.2公升",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表價用好市多賣場198元，出處是今購百科與好市價雷達。好市多商品頁規格欄寫1.2公升 X 16入，今購百科與雷達寫1.2公升，售價對得上單瓶，16入這次沒有對到箱購價。每份毫升與每日杯數官方頁沒有寫，所以份數與每份價格留空。"
+  },
+  "formula": {
+    "fullIngredientList": "藍莓、水、白木耳漿（水、白木耳）、蘋果、檸檬。原文抄自好市多商品頁。",
+    "keyIngredients": [
+      {
+        "name": "藍莓",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列，含量沒有寫出。"
+      },
+      {
+        "name": "白木耳",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分寫白木耳漿（水、白木耳），銀耳多醣毫克沒有寫出。"
+      },
+      {
+        "name": "蘋果、檸檬",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列，含量沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "好市多寫可依個人喜好搭配鮮奶飲用。食驗室體驗文寫可拌優格、加麥片或搭豆漿。每日建議杯數官方頁沒有寫。",
+    "allergensOrWarnings": "好市多寫本產品與其他含有芹菜類、芒果、奇異果、堅果、大豆製品、芝麻、種子類的產品共用同一產線。冷藏4°C以下，開封後7天內飲用完畢，請勿離開冷藏30分鐘。"
+  },
+  "positioning": {
+    "targetAudience": "想喝無加糖冷藏果汁、也接受銀耳口感的家庭與早餐族群。",
+    "mainSellingPoints": [
+      "HPP超高壓低溫殺菌",
+      "無添加糖、香料、色素，非濃縮還原果汁",
+      "成分含藍莓、白木耳、蘋果、檸檬",
+      "好市多賣場價198元、1.2公升"
+    ],
+    "marketingAngle": "把銀耳從甜湯改成可以倒進杯子的冷藏果汁。"
+  },
+  "marketInsight": {
+    "analysis": "這瓶在2026年12月21日才出現在好市多賣場與追價頁，食驗室也把它列成賣場新品體驗，所以熱度來自通路新上架。賣場1.2公升198元，高於桂格五白銀耳薏仁穀飲920毫升這次萬家福促銷價65元，也和光茵銀耳六罐599元的單罐價不是同一層。差異是藍莓果汁加上白木耳漿，走HPP冷藏，不是加糖銀耳甜湯。機會是好市多會員一次買大瓶、成分表很短。風險是每份毫升、熱量與銀耳含量官方頁都沒有寫，無法和有標多醣的銀耳飲比劑量。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "好市多寫含花青素與膳食纖維。",
+      "好市多寫無添加糖、香料、色素，非濃縮還原果汁。",
+      "今購百科寫全素可食。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "花青素與膳食纖維若寫成改善視力或治療疾病，有療效宣稱風險。目前讀到的是成分特色句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "好市多",
+        "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847",
+        "rating": "待確認",
+        "ratingCount": "0"
+      },
+      {
+        "platform": "食驗室",
+        "url": "https://www.trynext.tw/foodlab/",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-24"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+    },
+    "discussionVolume": {
+      "summary": "食驗室新品體驗申請人數這次讀到13。開箱則數與已售數待確認。",
+      "source": "https://www.trynext.tw/foodlab/"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-24"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "好市多賣場價198元。這次沒有讀到折價活動。",
+      "食驗室提供30份新品體驗，截止日寫01/07。"
+    ],
+    "adCreatives": [
+      {
+        "description": "好市多商品頁用HPP、無加糖、花青素與膳食纖維做賣點。",
+        "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+      }
+    ],
+    "keyMessaging": "HPP冷藏藍莓銀耳飲，無加糖，含花青素與膳食纖維。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "藍莓銀耳綜合飲",
+        "brand": "純在",
+        "keyIngredients": "藍莓、水、白木耳漿、蘋果、檸檬。含量待確認。",
+        "formFactor": "冷藏飲品，1.2公升",
+        "price": "賣場TWD 198",
+        "pricePerServing": "待確認",
+        "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847",
+        "isThisProduct": true
+      },
+      {
+        "name": "無糖有機鮮銀耳",
+        "brand": "光茵樂活",
+        "keyIngredients": "水、有機鮮銀耳。官網寫每罐銀耳多醣體588毫克、熱量7.8大卡、糖0公克。",
+        "formFactor": "罐裝，280公克",
+        "price": "momo六罐TWD 599",
+        "pricePerServing": "以六罐599元計，每罐約TWD 99.83",
+        "url": "https://www.momoshop.com.tw/product/13961520",
+        "isThisProduct": false
+      },
+      {
+        "name": "5白銀耳薏仁穀飲",
+        "brand": "桂格",
+        "keyIngredients": "水、燕麥、白薏仁粉、白芝麻醬、銀耳等。920毫升款通路成分見公開整理。",
+        "formFactor": "冷藏穀飲，920毫升",
+        "price": "萬家福線上促銷TWD 65，原價72",
+        "pricePerServing": "以920毫升一瓶計，促銷價TWD 65",
+        "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "冷藏瓶裝飲品",
+    "packSize": "1.2公升",
+    "servings": "待確認。官方頁沒有寫每份毫升。",
+    "flavours": ["藍莓銀耳"],
+    "variants": ["1.2公升"],
+    "packagingNotes": "好市多寫冷藏4°C以下，開封後7天內飲用完畢。賣場獨家，可Uber Eats外送。",
+    "userExperience": "待確認。上架後沒有讀到口味評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每瓶銀耳含量或膳食纖維克數寫出來。只有寫白木耳漿時，無法和有標多醣的銀耳飲比較。",
+      "若要跟桂格銀耳穀飲的通路價競爭，可做較小瓶或標出每100毫升價格，而不是只賣1.2公升。",
+      "營養標示這次沒有讀到，開發時應把熱量與糖量一併標出，避免無加糖被讀成無糖。",
+      "好市多以外的通路這次沒讀到，若要擴大，需先確認冷藏保存與單瓶售價。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.costco.com.tw/medias/sys_master/images/h90/h44/538228804026398.jpg",
+      "localPath": "",
+      "caption": "好市多商品頁的純在藍莓銀耳綜合飲外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好市多純在藍莓銀耳綜合飲商品頁",
+      "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847",
+      "publisher": "好市多",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "成分、HPP、保存方式、製造商與賣場獨家。"
+    },
+    {
+      "title": "今購百科好市多藍莓銀耳上架紀錄",
+      "url": "https://www.daybuy.tw/costco/290599/",
+      "publisher": "今購百科",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-12-21賣場上架與原價198元。"
+    },
+    {
+      "title": "好市價雷達藍莓銀耳價格",
+      "url": "https://radar.8890.tw/p/165847",
+      "publisher": "好市價雷達",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "賣場標籤日期2026-12-21與198元。"
+    },
+    {
+      "title": "食驗室新品體驗",
+      "url": "https://www.trynext.tw/foodlab/",
+      "publisher": "食驗室",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "賣場新品體驗與申請人數。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-24",
+    "notes": "從好市多12月新品與今購百科看到12月21日的藍莓銀耳飲，再對好市價雷達賣場標籤與好市多商品頁。營養標示與每份毫升沒有讀到。同品牌楊枝甘露減糖是既有品項減糖，這次不收。"
+  }
+}
