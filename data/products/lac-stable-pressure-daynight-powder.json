@@ -1,0 +1,256 @@
+{
+  "id": "lac-stable-pressure-daynight-powder",
+  "example": false,
+  "names": {
+    "productZh": "穩雪壓粉末-日夜雙效配方",
+    "productEn": "無英文品名。LAC官網品名使用中文。",
+    "brand": "LAC",
+    "formFactor": "powder",
+    "variant": "30包/盒，橘子口味"
+  },
+  "vendor": {
+    "brandOwner": "LAC。官網頁尾寫新加坡商利維喜開發股份有限公司台灣分公司。",
+    "manufacturer": "未知。官網寫日間配方原產地日本、夜間配方原產地台灣，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "新加坡商利維喜開發股份有限公司台灣分公司。官網為目前讀到的販售與負責通路。"
+  },
+  "launch": {
+    "launchDate": "2026-11-16",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj",
+      "https://www.findcoupon.tw/news-25457.htm",
+      "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年11月16日特賣集轉載LAC全新上市，12月14日美麗華專櫃仍把穩雪壓日夜雙效寫成新品上市。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj",
+        "signal": "特賣集2026-11-16寫LAC穩雪壓粉末日夜雙效配方全新上市。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.findcoupon.tw/news-25457.htm",
+        "signal": "找優惠2026-12-14寫美麗華LAC專櫃穩雪壓日夜雙效新品上市，限時單件6折。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E6%96%B0%E5%93%81.html/",
+        "signal": "LAC官網新品上市頁仍列穩雪壓粉末，售價1990元。",
+        "observedDate": "2026-12-24"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日間配方日本、夜間配方台灣",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "LAC官網",
+        "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others",
+        "price": 1990,
+        "currency": "TWD",
+        "packSize": "30包/盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1990,
+    "currency": "TWD",
+    "packSize": "30包/盒",
+    "servings": 15,
+    "pricePerServing": 132.67,
+    "priceNote": "代表價用官網售價1990元。每日日間1包加夜間1包，30包為15日份，1990/15=132.67。官網另寫新品優惠輸入代碼後1件1592元，這次不把折扣價當代表價。momo與PChome售價這次沒有讀到。"
+  },
+  "formula": {
+    "fullIngredientList": "日間配方：麥芽糖醇、難消化性麥芽糊精、葡萄籽萃取物、橄欖葉萃取物（橄欖葉萃取物、糊精）、柑橘果汁（糊精、柑橘果汁）、檸檬酸、芹菜粉末、巴西利粉末、薑粉末、石榴汁粉末（石榴果汁、糊精）、天然香料（柑橘）、菱角萃取物（菱角萃取物、糊精）、聖羅勒萃取物（聖羅勒萃取物、麥芽糊精）、蔬菜複合物粉末｛混合蔬菜粉（洋蔥粉末、米糠油、胡蘿蔔粉末）、油脂粉末（糊精、棕櫚油、阿拉伯膠、磷酸氫二鉀、脂肪酸聚合甘油酯、混合濃縮生育醇（抗氧化劑））、酵母菌、發酵酵母萃取物、糊精、米糠油、褐藻萃取物、脂肪酸聚合甘油酯、混合濃縮生育醇（抗氧化劑）｝、甜菊醣苷（甜味劑）、甜菊葉萃取物。夜間配方：橘子粉末（橘子濃縮汁、麥芽糊精）、難消化性麥芽糊精、芝麻萃取物（麥芽糊精、芝麻萃取物）、鰹魚萃取物（糊精、鰹魚萃取物）、亞麻仁萃取物（亞麻仁油、異麥芽寡糖、乾酪素鈉、脂肪酸甘油酯、抗壞血酸鈉（抗氧化劑））、葡萄籽萃取物、橄欖葉萃取物（橄欖葉萃取物、麥芽糊精）、克非爾乳酸菌發酵物（糊精、克非爾乳酸菌發酵物）、香瓜萃取物（麥芽糊精、小麥蛋白、香瓜萃取）、輔酵素Q10。原文抄自LAC官網。",
+    "keyIngredients": [
+      {
+        "name": "日間複方萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "每份440毫克。官網寫葡萄籽、橄欖葉、芹菜、巴西利、薑、菱角、聖羅勒。"
+      },
+      {
+        "name": "夜間複方",
+        "brandedIngredient": "",
+        "amountPerServing": "每份775毫克。官網寫難消化性麥芽糊精、芝麻、鰹魚、亞麻仁、葡萄籽、橄欖葉、克非爾、香瓜、輔酵素Q10。"
+      },
+      {
+        "name": "輔酵素Q10",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。夜間成分有列，毫克沒有單獨寫出。"
+      }
+    ],
+    "suggestedUsage": "日間配方每日1包，以50毫升以上開水沖泡。夜間配方每日1包，隨開水食用。",
+    "allergensOrWarnings": "含芝麻、魚類、牛奶及麩質之穀物製品。十五歲以下、懷孕或哺乳期間婦女及服用抗凝血藥品之病患不宜食用。日配方沖泡後粉末無法全部溶解。"
+  },
+  "positioning": {
+    "targetAudience": "想用日夜兩包做日常營養補給的成人與樂齡族群。官網寫樂齡生活日常保健。",
+    "mainSellingPoints": [
+      "日間與夜間分開配方",
+      "日間含聖羅勒、葡萄籽、橄欖葉等植萃",
+      "夜間含芝麻、亞麻仁萃取與輔酵素Q10",
+      "30包獨立包裝，橘子口味"
+    ],
+    "marketingAngle": "把循環保養拆成早上一包、晚上一包。"
+  },
+  "marketInsight": {
+    "analysis": "這盒在2026年11月16日被特賣集寫成全新上市，12月14日專櫃仍稱新品，所以熱度來自上市後的通路露出。官網售價1990元、每日兩包約133元，高於一般單方植萃粉包，也不是超商即飲的價格層。差異是日夜兩套配方放在同一盒，夜間還加鰹魚萃取與輔酵素Q10。機會是分時包裝好說明、成分表完整。風險是品名與促銷句子靠近血壓或健康數值，法規用語要收斂，而且日間原產地日本、夜間原產地台灣，供應要分開看。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫日間配方添加聖羅勒、葡萄籽、橄欖葉等多元植物萃取物。",
+      "官網寫夜間配方結合芝麻、亞麻仁萃取物與輔酵素Q10。",
+      "官網寫幫助維持身體正常機能。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "品名穩雪壓與促銷文案若寫成穩定血壓或治療疾病，有療效宣稱風險。官網正文目前寫維持身體正常機能。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "LAC官網",
+        "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-24"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "LAC官網",
+      "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+    },
+    "discussionVolume": {
+      "summary": "待確認。這次沒有讀到已售數或討論則數。",
+      "source": "LAC官網、特賣集、找優惠"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-24"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網售價1990元，新品優惠輸入代碼後1件1592元，每人限1次。",
+      "美麗華專櫃2026-12-14至12-31寫新品限時單件6折。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用日夜雙效、獨立包裝與無人工色素香料做賣點。",
+        "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+      }
+    ],
+    "keyMessaging": "日夜雙效營養補給，日間植萃、夜間芝麻與輔酵素Q10。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "穩雪壓粉末-日夜雙效配方",
+        "brand": "LAC",
+        "keyIngredients": "日間複方440毫克、夜間複方775毫克。輔酵素Q10毫克待確認。",
+        "formFactor": "粉包，30包",
+        "price": "官網TWD 1990",
+        "pricePerServing": "TWD 132.67",
+        "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others",
+        "isThisProduct": true
+      },
+      {
+        "name": "晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "先前日報：每份芝麻素13.6毫克、色胺酸350毫克、鈣220毫克、鎂6.9毫克。這是沖泡粉，不是日夜兩包。",
+        "formFactor": "粉包，10公克×15入",
+        "price": "momo這次促銷TWD 366，市售573",
+        "pricePerServing": "以促銷價計TWD 24.40",
+        "url": "https://www.momoshop.com.tw/product/15421057",
+        "isThisProduct": false
+      },
+      {
+        "name": "活性納麴Q10膠囊",
+        "brand": "LAC",
+        "keyIngredients": "官網每2粒：紅麴米抽出物660毫克、納豆菌抽出物112毫克、大豆抽出物60毫克、輔酵素Q10 30毫克。",
+        "formFactor": "膠囊，60顆",
+        "price": "官網售價TWD 1750，會員價1400",
+        "pricePerServing": "以售價每日2粒計，TWD 58.33",
+        "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E5%8A%A0%E7%A2%BC-3/lac-activated/%E6%B4%BB%E6%80%A7%E7%B4%8D%E9%BA%B4q10%E8%86%A0%E5%9B%8A-01403780.html?catId=%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_BeautynSlim",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "獨立粉包",
+    "packSize": "30包/盒，日夜各15包",
+    "servings": "15。每日日夜各1包。",
+    "flavours": ["橘子"],
+    "variants": ["30包/盒"],
+    "packagingNotes": "官網寫獨立包裝。請置於25°C以下陰涼乾燥處。",
+    "userExperience": "待確認。沒有讀到口味評價。官網寫日配方沖泡後粉末無法全部溶解。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "品名與促銷應避免血壓或健康數值句子，改寫成日夜營養補給。",
+      "輔酵素Q10與各萃取物毫克應分開標出。目前只有複方總毫克。",
+      "每日約133元偏高，可做較小盒或寫出單日成本。",
+      "日間日本製、夜間台灣製，通路頁應把兩套產地與過敏原寫在同一處。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.lac.com.tw/dw/image/v2/BCXD_PRD/on/demandware.static/-/Sites-masterCatalog_SITES/zh_TW/dwa7c5ef56/product-images/01407580_261109-2.jpg?sw=545&sh=408&sm=fit",
+      "localPath": "",
+      "caption": "LAC官網的穩雪壓粉末外觀。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "LAC穩雪壓粉末官網",
+      "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others",
+      "publisher": "LAC",
+      "channel": "brand_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "完整成分、食用方式、售價1990元、產地。"
+    },
+    {
+      "title": "特賣集LAC新品優惠",
+      "url": "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj",
+      "publisher": "特賣集",
+      "channel": "launch_news",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-11-16寫全新上市。"
+    },
+    {
+      "title": "找優惠美麗華LAC年末優惠",
+      "url": "https://www.findcoupon.tw/news-25457.htm",
+      "publisher": "找優惠",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-12-14專櫃仍稱新品上市。"
+    },
+    {
+      "title": "LAC新品上市頁",
+      "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E6%96%B0%E5%93%81.html/",
+      "publisher": "LAC",
+      "channel": "brand_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "官網仍把這款列在新品上市。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-24",
+    "notes": "從LAC官網新品頁追到特賣集11月16日上市轉載與12月14日專櫃優惠。完整成分在官網。製造廠沒有讀到。評價與已售數沒有讀到。競品對照改用芝麻素粉包與同品牌納麴Q10，不再用機能咖啡。"
+  }
+}

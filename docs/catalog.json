@@ -4,6 +4,1439 @@
       "channelsCovered": [
         "ecommerce",
         "news",
+        "social",
+        "brand_pr"
+      ],
+      "date": "2026-12-24",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-24往回3年內，也都在近12個月。主管道是電商、新聞、社群、品牌新聞稿。純在藍莓銀耳綜合飲是今購百科2026-12-21的好市多上架，好市價雷達這次寫12/22標籤仍是198元，成分抄好市多頁；每份毫升與營養標示沒有讀到，每份價格留空。好好生醫魚悅魚油94%是官網預購頁寫的2026-11-10出貨，品牌部落格11月28日已列現行規格；@cosme寫2026.09.03，上市日用出貨日並標改版，原上市日用舊款2025-07-13。LATIB白番茄穀胱甘肽飲是卡優新聞與鏡新聞2026-10-07的全家導入，全聯14入1499元；韓國2026-04-01已在Olive Young上市，穀胱甘肽毫克台灣頁沒有。豐傑712D益生菌-克菲爾PLUS無過敏原升級是@cosme上市日期2026.11.05，舊款標已停產，11月17日品牌新聞與12月23日新聞交叉，30包1280元；原系列從2022年6月起，所以標改版。LAC穩雪壓粉末是特賣集2026-11-16寫全新上市，找優惠12-14專櫃仍稱新品，官網1990元、完整成分有了。未列入：EAT MORE BEANS旨味蒸五色豆新聞寫12月10日與11日官網開賣，但官網商品頁到這次仍寫暫未開放販售，預購尚未正式開賣不收。東璧堂珍珠薏仁紅豆粉官網圖檔時間在2025-11-25，媽咪拜2026-08-06已有團購，12月新品標不能當成首次上市。金車滿福黃金蜆精12月18日已收。博勝山桑子葉黃素複方凍EX的PChome評價日期在2025-12-29與2026-01-06。Lithe萊輕燃白芸豆咖啡8月已有盲測文，日期互相矛盾。純在楊枝甘露減糖是既有品項減糖。華陀扶元堂近微米細目珍珠粉比價紀錄已超過兩個月。桂格完膳營養軟質餐momo價格紀錄從2026-09-21就有。亞培安素EX是既有配方的好市多通路上架。正官庄活氣力是長年代購品。CANADIAN VITA西洋參條中支9月已在賣，大支是規格延伸。天麗速活氧與青春元素C仍是預購或沒有公開成分價格。麗穩膳是2023年上市。奧雷特強勁與順暢前幾日已收，煥晶沒有完整成分表。台糖好漾黑珍珠仍沒有公開售價。MezameLife紫茶日期互相矛盾。新鎂多日期互相矛盾。安永保力佳是既有鱸魚精改果凍。好好生醫燕窩酸益生菌是長銷品。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "花青素與膳食纖維若寫成改善視力或治療疾病，有療效宣稱風險。目前讀到的是成分特色句子。",
+            "claimedBenefits": [
+              "好市多寫含花青素與膳食纖維。",
+              "好市多寫無添加糖、香料、色素，非濃縮還原果汁。",
+              "今購百科寫全素可食。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "純在",
+                "formFactor": "冷藏飲品，1.2公升",
+                "isThisProduct": true,
+                "keyIngredients": "藍莓、水、白木耳漿、蘋果、檸檬。含量待確認。",
+                "name": "藍莓銀耳綜合飲",
+                "price": "賣場TWD 198",
+                "pricePerServing": "待確認",
+                "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+              },
+              {
+                "brand": "光茵樂活",
+                "formFactor": "罐裝，280公克",
+                "isThisProduct": false,
+                "keyIngredients": "水、有機鮮銀耳。官網寫每罐銀耳多醣體588毫克、熱量7.8大卡、糖0公克。",
+                "name": "無糖有機鮮銀耳",
+                "price": "momo六罐TWD 599",
+                "pricePerServing": "以六罐599元計，每罐約TWD 99.83",
+                "url": "https://www.momoshop.com.tw/product/13961520"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "冷藏穀飲，920毫升",
+                "isThisProduct": false,
+                "keyIngredients": "水、燕麥、白薏仁粉、白芝麻醬、銀耳等。920毫升款通路成分見公開整理。",
+                "name": "5白銀耳薏仁穀飲",
+                "price": "萬家福線上促銷TWD 65，原價72",
+                "pricePerServing": "以920毫升一瓶計，促銷價TWD 65",
+                "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每瓶銀耳含量或膳食纖維克數寫出來。只有寫白木耳漿時，無法和有標多醣的銀耳飲比較。",
+              "若要跟桂格銀耳穀飲的通路價競爭，可做較小瓶或標出每100毫升價格，而不是只賣1.2公升。",
+              "營養標示這次沒有讀到，開發時應把熱量與糖量一併標出，避免無加糖被讀成無糖。",
+              "好市多以外的通路這次沒讀到，若要擴大，需先確認冷藏保存與單瓶售價。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從好市多12月新品與今購百科看到12月21日的藍莓銀耳飲，再對好市價雷達賣場標籤與好市多商品頁。營養標示與每份毫升沒有讀到。同品牌楊枝甘露減糖是既有品項減糖，這次不收。",
+            "scoutDate": "2026-12-24"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "好市多寫本產品與其他含有芹菜類、芒果、奇異果、堅果、大豆製品、芝麻、種子類的產品共用同一產線。冷藏4°C以下，開封後7天內飲用完畢，請勿離開冷藏30分鐘。",
+            "fullIngredientList": "藍莓、水、白木耳漿（水、白木耳）、蘋果、檸檬。原文抄自好市多商品頁。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。成分有列，含量沒有寫出。",
+                "brandedIngredient": "",
+                "name": "藍莓"
+              },
+              {
+                "amountPerServing": "待確認。成分寫白木耳漿（水、白木耳），銀耳多醣毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "白木耳"
+              },
+              {
+                "amountPerServing": "待確認。成分有列，含量沒有寫出。",
+                "brandedIngredient": "",
+                "name": "蘋果、檸檬"
+              }
+            ],
+            "suggestedUsage": "好市多寫可依個人喜好搭配鮮奶飲用。食驗室體驗文寫可拌優格、加麥片或搭豆漿。每日建議杯數官方頁沒有寫。"
+          },
+          "id": "naturalbenefits-blueberry-tremella-drink",
+          "images": [
+            {
+              "caption": "好市多商品頁的純在藍莓銀耳綜合飲外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://www.costco.com.tw/medias/sys_master/images/h90/h44/538228804026398.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-21",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.daybuy.tw/costco/290599/",
+              "https://radar.8890.tw/p/165847",
+              "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "1.2公升",
+                "platform": "好市多賣場",
+                "price": 198,
+                "url": "https://radar.8890.tw/p/165847"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "賣場獨家，官網不公布價格",
+                "platform": "好市多商品頁",
+                "price": null,
+                "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這瓶在2026年12月21日才出現在好市多賣場與追價頁，食驗室也把它列成賣場新品體驗，所以熱度來自通路新上架。賣場1.2公升198元，高於桂格五白銀耳薏仁穀飲920毫升這次萬家福促銷價65元，也和光茵銀耳六罐599元的單罐價不是同一層。差異是藍莓果汁加上白木耳漿，走HPP冷藏，不是加糖銀耳甜湯。機會是好市多會員一次買大瓶、成分表很短。風險是每份毫升、熱量與銀耳含量官方頁都沒有寫，無法和有標多醣的銀耳飲比劑量。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "好市多商品頁用HPP、無加糖、花青素與膳食纖維做賣點。",
+                "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "HPP冷藏藍莓銀耳飲，無加糖，含花青素與膳食纖維。",
+            "promotions": [
+              "好市多賣場價198元。這次沒有讀到折價活動。",
+              "食驗室提供30份新品體驗，截止日寫01/07。"
+            ]
+          },
+          "names": {
+            "brand": "純在",
+            "formFactor": "drink",
+            "productEn": "Natural Benefits Blueberry & Snow Fungus Drink 1.2 L",
+            "productZh": "藍莓銀耳綜合飲",
+            "variant": "1.2公升"
+          },
+          "packaging": {
+            "flavours": [
+              "藍莓銀耳"
+            ],
+            "formFactor": "冷藏瓶裝飲品",
+            "packSize": "1.2公升",
+            "packagingNotes": "好市多寫冷藏4°C以下，開封後7天內飲用完畢。賣場獨家，可Uber Eats外送。",
+            "servings": "待確認。官方頁沒有寫每份毫升。",
+            "userExperience": "待確認。上架後沒有讀到口味評價。",
+            "variants": [
+              "1.2公升"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.trynext.tw/foodlab/",
+              "summary": "食驗室新品體驗申請人數這次讀到13。開箱則數與已售數待確認。"
+            },
+            "observedDate": "2026-12-24",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好市多",
+              "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "HPP超高壓低溫殺菌",
+              "無添加糖、香料、色素，非濃縮還原果汁",
+              "成分含藍莓、白木耳、蘋果、檸檬",
+              "好市多賣場價198元、1.2公升"
+            ],
+            "marketingAngle": "把銀耳從甜湯改成可以倒進杯子的冷藏果汁。",
+            "targetAudience": "想喝無加糖冷藏果汁、也接受銀耳口感的家庭與早餐族群。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "1.2公升",
+            "price": 198,
+            "priceNote": "代表價用好市多賣場198元，出處是今購百科與好市價雷達。好市多商品頁規格欄寫1.2公升 X 16入，今購百科與雷達寫1.2公升，售價對得上單瓶，16入這次沒有對到箱購價。每份毫升與每日杯數官方頁沒有寫，所以份數與每份價格留空。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-24",
+            "platforms": [
+              {
+                "platform": "好市多",
+                "rating": "待確認",
+                "ratingCount": "0",
+                "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+              },
+              {
+                "platform": "食驗室",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.trynext.tw/foodlab/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "好市多",
+              "title": "好市多純在藍莓銀耳綜合飲商品頁",
+              "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847",
+              "whatItContributes": "成分、HPP、保存方式、製造商與賣場獨家。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "今購百科",
+              "title": "今購百科好市多藍莓銀耳上架紀錄",
+              "url": "https://www.daybuy.tw/costco/290599/",
+              "whatItContributes": "2026-12-21賣場上架與原價198元。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "好市價雷達",
+              "title": "好市價雷達藍莓銀耳價格",
+              "url": "https://radar.8890.tw/p/165847",
+              "whatItContributes": "賣場標籤日期2026-12-21與198元。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "食驗室",
+              "title": "食驗室新品體驗",
+              "url": "https://www.trynext.tw/foodlab/",
+              "whatItContributes": "賣場新品體驗與申請人數。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "今購百科2026-12-21寫好市多上架，原價198元，容量1.2公升。",
+                "url": "https://www.daybuy.tw/costco/290599/"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "好市價雷達記錄賣場價198元，這次頁面寫12/22標籤仍是198元。",
+                "url": "https://radar.8890.tw/p/165847"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "食驗室把純在藍莓銀耳綜合飲列為美式賣場新品體驗，截止日寫01/07，申請人數這次讀到13。",
+                "url": "https://www.trynext.tw/foodlab/"
+              }
+            ],
+            "whyTrending": "2026年12月21日好市多賣場出現這瓶冷藏藍莓銀耳飲，主打HPP、無加糖與花青素、膳食纖維，和既有純在果汁分開。"
+          },
+          "vendor": {
+            "brandOwner": "純在。好市多品牌欄寫 Natural Benefits 純在。",
+            "manufacturer": "金利食安科技股份有限公司。好市多頁製造／委製／進口商寫這家，地址在屏東縣屏東市。這次沒有另外打開工廠登記。",
+            "taiwanImporterOrDistributor": "金利食安科技股份有限公司。成品標示台灣產製，好市多為目前讀到的販售通路。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "IFOS國際魚油認證",
+              "A.A.無添加認證",
+              "Monde Selection特金獎"
+            ],
+            "claimRiskNote": "若把高EPA寫成改善發炎、穩膚或治療疾病，有療效宣稱風險。目前讀到的是濃度與劑型句子。",
+            "claimedBenefits": [
+              "官網寫Omega-3濃度94%，每日含720毫克EPA及240毫克DHA。",
+              "官網寫rTG劑型、純魚明膠膠囊與PTP單顆密封。",
+              "品牌說明升級後濃度由85%提升至94%。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "好好生醫",
+                "formFactor": "軟膠囊，60粒",
+                "isThisProduct": true,
+                "keyIngredients": "每日2粒EPA 720毫克、DHA 240毫克。濃度94%。",
+                "name": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+                "price": "官網TWD 1750",
+                "pricePerServing": "TWD 58.33",
+                "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "軟膠囊，60粒",
+                "isThisProduct": false,
+                "keyIngredients": "每日2粒EPA 576毫克、DHA 384毫克。濃度84%以上。",
+                "name": "德國頂級魚油",
+                "price": "momo TWD 1320",
+                "pricePerServing": "TWD 44",
+                "url": "https://www.momoshop.com.tw/product/15278001"
+              },
+              {
+                "brand": "達摩本草",
+                "formFactor": "軟膠囊，120顆",
+                "isThisProduct": false,
+                "keyIngredients": "每日4顆EPA 576毫克、DHA 432毫克。濃度92%。",
+                "name": "92% Omega-3 rTG高濃度魚油EX",
+                "price": "PChome TWD 1190",
+                "pricePerServing": "約TWD 39.67",
+                "url": "https://24h.pchome.com.tw/prod/DBDE0H-A900GK1S6"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若每日EPA與DHA毫克和85%舊款相同，包裝上應同時寫出濃度與每日毫克，避免只靠百分比。",
+              "每日約58元高於大研與達摩的通路價，可做較小盒或寫出每毫克成本。",
+              "魚明膠是和舊款豬膠皮的差異，應在成分表把膠囊來源寫清楚。",
+              "發表會晚於出貨日，通路若要跟進，需先確認現貨規格是94%而不是仍在架的85%。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從12月22日至23日的升級發表會新聞追到官網預購頁與@cosme。@cosme寫2026.09.03，官網寫11月10日出貨，經濟日報把發表會寫成10月22日，與NOWnews、中央社的12月22日不一致。這次上市日用官網出貨日2026-11-10，並標改版。原上市日用舊款@cosme的2025.07.13。製造廠沒有讀到。",
+            "scoutDate": "2026-12-24"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含有大豆、魚類及其製品，不適合對其過敏體質者食用。",
+            "fullIngredientList": "內容物：魚油（魚油、混合濃縮生育醇（抗氧化劑））。膠囊成分：魚明膠、甘油、純水。原文抄自好好生醫官網預購頁。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每日2粒720毫克。官網。",
+                "brandedIngredient": "VivoMega",
+                "name": "EPA"
+              },
+              {
+                "amountPerServing": "每日2粒240毫克。官網。",
+                "brandedIngredient": "VivoMega",
+                "name": "DHA"
+              },
+              {
+                "amountPerServing": "濃度94%。官網。品牌部落格寫SGS檢驗94.01%。",
+                "brandedIngredient": "",
+                "name": "Omega-3"
+              }
+            ],
+            "suggestedUsage": "每日1次，飯後每次2粒，搭配冷溫開水。一日請勿超過2粒。"
+          },
+          "id": "betterbio-joy-fish-oil-94",
+          "images": [
+            {
+              "caption": "@cosme商品頁的94%魚悅魚油外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130439/1/130439_20261202072742ocjWvBNOyX.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-11-10",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1",
+              "https://blog.betterbio.com.tw/fish-oil-recommendation/",
+              "https://www.cosme.net.tw/products/130439"
+            ],
+            "originalLaunch": "2025-07-13",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "好好生醫官網",
+                "price": 1750,
+                "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60顆",
+                "platform": "@cosme",
+                "price": 1680,
+                "url": "https://www.cosme.net.tw/products/130439"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "94%款在2026年9月已出現在@cosme，官網預購頁寫11月10日出貨，12月22日又辦升級發表會，所以這週熱度來自發表會而不是第一次上架。官網單盒1750元、每日約58元，高於大研德國頂級魚油momo 1320元與達摩本草92%魚油PChome 1190元。差異是濃度寫到94%、膠囊改魚明膠，每日EPA仍是720毫克，和舊款85%的每日毫克相同。機會是高濃度與魚膠對得上在意明膠來源的人。風險是每日成本偏高，而且85%舊款仍在官網販售，消費者可能分不清兩款。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用85%提升至94%、純魚膠與1.6公分小膠囊做賣點。",
+                "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "品牌代言人",
+                "platform": "發表會",
+                "url": "https://www.nownews.com/news/6902914"
+              }
+            ],
+            "keyMessaging": "全新升級94%挪威魚油，純魚膠，每日EPA 720毫克。",
+            "promotions": [
+              "官網94%單盒1750元，原價1880元。",
+              "預購頁曾寫1680元，預購價1540元，頁面目前顯示完售。"
+            ]
+          },
+          "names": {
+            "brand": "好好生醫",
+            "formFactor": "capsule",
+            "productEn": "Joy Fish Oil Concentrate 94% omega-3 rTG Joy Fish Oil with 720 EPA and 240 DHA",
+            "productZh": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+            "variant": "60粒"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "軟膠囊",
+            "packSize": "60粒",
+            "packagingNotes": "官網寫PTP單顆密封，膠囊約1.6公分，可咬破食用。保存於陰涼乾燥處。",
+            "servings": "30。每日2粒。",
+            "userExperience": "待確認。94%款這次沒有讀到心得。舊款85%有一則心得寫好入口、無腥味。",
+            "variants": [
+              "60粒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/130439",
+              "summary": "@cosme人氣這次讀到18，心得0篇。發表會新聞有NOWnews、中央社與經濟日報。"
+            },
+            "observedDate": "2026-12-24",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好好生醫官網",
+              "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "Omega-3濃度由85%提升至94%",
+              "每日EPA 720毫克、DHA 240毫克，比例3:1",
+              "純魚明膠膠囊，約1.6公分",
+              "PTP單顆密封"
+            ],
+            "marketingAngle": "把魚油升級寫成濃度、魚膠與單顆密封，並用發表會再講一次新鮮。",
+            "targetAudience": "想補高EPA魚油、也在意膠囊大小與腥味的成人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "price": 1750,
+            "priceNote": "代表價用官網單盒1750元。每日2粒、60粒為30份，1750/30=58.33。@cosme與預購頁寫1680元。品牌部落格2026-11-28也寫官網1750元、每日約58元。",
+            "pricePerServing": 58.33,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-24",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "待確認",
+                "ratingCount": "0",
+                "url": "https://www.cosme.net.tw/products/130439"
+              },
+              {
+                "platform": "好好生醫官網",
+                "rating": "待確認",
+                "ratingCount": "0",
+                "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "brand_site",
+              "publisher": "好好生醫",
+              "title": "好好生醫94%魚悅魚油預購頁",
+              "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1",
+              "whatItContributes": "成分、EPA與DHA、2026-11-10出貨、負責廠商。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "brand_site",
+              "publisher": "好好生醫",
+              "title": "好好生醫魚油比較文",
+              "url": "https://blog.betterbio.com.tw/fish-oil-recommendation/",
+              "whatItContributes": "2026-11-28已把94%款列為現行規格，官網1750元。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme 94%魚悅魚油",
+              "url": "https://www.cosme.net.tw/products/130439",
+              "whatItContributes": "上市日期2026.09.03、價格1680元、尚無心得。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "launch_news",
+              "publisher": "NOWnews",
+              "title": "NOWnews升級記者會",
+              "url": "https://www.nownews.com/news/6902914",
+              "whatItContributes": "2026-12-22升級記者會。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "launch_news",
+              "publisher": "中央社",
+              "title": "中央社升級發表會",
+              "url": "https://howlife.cna.com.tw/financial/20261223s006.aspx",
+              "whatItContributes": "交叉確認12月22日發表會。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "NOWnews 2026-12-22寫當天舉辦魚悅魚油全新升級記者會。",
+                "url": "https://www.nownews.com/news/6902914"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "中央社好生活2026-12-23寫12月22日舉辦魚油產品升級發表會。",
+                "url": "https://howlife.cna.com.tw/financial/20261223s006.aspx"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "官網94%單盒標價1750元，原價1880元。",
+                "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+              }
+            ],
+            "whyTrending": "2026年12月22日品牌辦升級發表會，把魚悅魚油從85%改成94%，新聞隔日仍在寫這場活動。"
+          },
+          "vendor": {
+            "brandOwner": "好好生醫。官網負責廠商寫仙女星股份有限公司。",
+            "manufacturer": "未知。官網寫原產地台灣、負責廠商仙女星股份有限公司，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "仙女星股份有限公司。官網地址台北市中山區。成品標示台灣產製。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "透亮、美妍若寫成美白、淡斑或治療皮膚疾病，有療效宣稱風險。目前讀到的是保養句子。",
+            "claimedBenefits": [
+              "全聯寫美妍補給由內而外。",
+              "寶雅寫白番茄搭配脂質體穀胱甘肽，主打透亮、抗氧化與美妍保養。",
+              "小三美日寫由內而外打造彈潤透亮好氣色。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "LATIB",
+                "formFactor": "飲品加錠劑，25毫升",
+                "isThisProduct": true,
+                "keyIngredients": "穀胱甘肽毫克待確認。Olive Young Global寫白番茄100毫克。每日1支加2錠。",
+                "name": "白番茄穀胱甘肽飲",
+                "price": "全聯14入TWD 1499",
+                "pricePerServing": "TWD 107.07",
+                "url": "https://pxbox.es.pxmart.com.tw/product/1000112"
+              },
+              {
+                "brand": "Ujuwon",
+                "formFactor": "飲品，25毫升×8包",
+                "isThisProduct": false,
+                "keyIngredients": "水、蔗糖、混合莓果濃縮汁、發酵胚芽酵母、維生素C、白番茄精華等。毫克待確認。",
+                "name": "奇蹟白番茄亮白飲",
+                "price": "官網TWD 1130，原價1500",
+                "pricePerServing": "約TWD 141.25",
+                "url": "https://ujuwon.com.tw/products/ujuwon-miracle-plus-tomato-skin-booster-8s"
+              },
+              {
+                "brand": "東璧堂",
+                "formFactor": "飲品，14包",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫NIPPI魚膠原、維生素C 75000微克、燕窩、穀胱甘肽。穀胱甘肽毫克待確認。",
+                "name": "奇蹟賦活美妍飲",
+                "price": "官網TWD 1480",
+                "pricePerServing": "約TWD 105.71",
+                "url": "https://www.twdongbitang.com/products/miracle-timeless-beauty-essence"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把穀胱甘肽與白番茄毫克寫在台灣包裝上。目前台灣通路只有成分名，無法和有標含量的競品比。",
+              "盒裝每支約107元高於部分單支通路，可做較小盒或寫出單支建議售價。",
+              "雙層瓶是差異，但要寫清楚錠劑與飲品各自的成分，避免消費者以為只有番茄汁。",
+              "美妍句子應停在營養補充，不要寫美白或淡斑。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從全家10月機能飲新聞追到全聯成分表、寶雅評價與韓國4月上市報導。台灣上市日用2026-10-07。穀胱甘肽毫克台灣頁沒有讀到。Dcard有一篇試用心得，沒有把論壇帳號寫進資料。",
+            "scoutDate": "2026-12-24"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全聯寫過敏體質者先確認成分。嬰幼兒、兒童、孕婦與哺乳期婦女請謹慎食用。寶雅寫含穀胱甘肽、牛奶、大豆、魚類及其製品。",
+            "fullIngredientList": "穀胱甘肽飲：紅番茄汁、檸檬汁、麝香葡萄混合濃縮液（麝香葡萄萃取液、綠葡萄濃縮液）、穀胱甘肽（圓酵母發酵）。白番茄錠：葡萄糖、結晶纖維素、維生素C、白番茄濃縮萃取粉、乳糖粉、維生素混合製劑（dl-α-生育酚乙酸酯、變性澱粉、葡萄糖漿粉、二氧化矽）、混合製劑（羥丙基甲基纖維素、二氧化鈦、三乙酸甘油酯、羧甲基纖維素鈣）、硬脂酸鎂、二氧化矽、氧化鋅、羥丙基甲基纖維素、維生素A混合製劑〔葡萄糖漿粉、玉米澱粉、阿拉伯膠、維生素A脂肪酸酯、維生素E（d-α-生育酚）〕、羧甲基纖維素鈉混合製劑（羧甲基纖維素鈉、麥芽糊精、葡萄糖、大豆卵磷脂）、檸檬酸鈉、魚膠原蛋白（低分子魚膠原蛋白）、混合製劑〔糊精、流行鏈球菌發酵物（含透明質酸鈉）〕、彈性蛋白水解物、乳蛋白濃縮物、甘油。原文抄自全聯全電商。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。台灣通路沒有寫毫克。Olive Young Global寫脂質體穀胱甘肽純度90%。",
+                "brandedIngredient": "",
+                "name": "穀胱甘肽"
+              },
+              {
+                "amountPerServing": "Olive Young Global寫含白番茄100毫克。台灣全聯頁沒有寫毫克。",
+                "brandedIngredient": "Vesta Pearl Tomato",
+                "name": "白番茄濃縮萃取"
+              },
+              {
+                "amountPerServing": "每日2錠。樂天免稅寫每錠500毫克，這是錠重，不是萃取物含量。",
+                "brandedIngredient": "",
+                "name": "白番茄錠"
+              }
+            ],
+            "suggestedUsage": "早晨空腹時，將穀胱甘肽飲搭配兩顆白番茄錠一起食用。"
+          },
+          "id": "latib-glutathione-white-tomato-shot",
+          "images": [
+            {
+              "caption": "全聯全電商的LATIB白番茄穀胱甘肽飲外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/00525109/d2c065eed7b44c5599e8b11be316a9da.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-07",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+              "https://www.mnews.tw/story/20261006nm033",
+              "https://www.enetnews.co.kr/news/articleView.html?idxno=48313"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "14入/盒",
+                "platform": "全聯全電商",
+                "price": 1499,
+                "url": "https://pxbox.es.pxmart.com.tw/product/1000112"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "14入/盒",
+                "platform": "momo",
+                "price": 1559,
+                "url": "https://www.momoshop.com.tw/product/15498521"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "單支25毫升",
+                "platform": "寶雅",
+                "price": 119,
+                "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "單支",
+                "platform": "小三美日",
+                "price": 109,
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "韓國2026年4月1日在Olive Young上市，台灣則是2026年10月7日全家新聞寫即日起導入，所以台灣熱度來自超商通路而不是韓國首發當天。全聯14入1499元、每支約107元，接近東璧堂奇蹟賦活美妍飲官網14包1480元的單包價，也和Ujuwon奇蹟白番茄亮白飲八入1130元的單包價同一層。差異是飲品加錠劑同一瓶，不是只有一包精華飲。機會是雙層劑型好拍、超商買得到。風險是穀胱甘肽毫克台灣頁沒有寫，而且美白、淡斑句子容易踩到療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "全聯頁用美妍補給由內而外、每日輕鬆保養做賣點。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/1000112"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "白番茄錠搭配穀胱甘肽飲，早晨空腹一起吃。",
+            "promotions": [
+              "全家上市時寫任選3件299元。",
+              "全聯全電商特價1499元，原價1975元。",
+              "momo 14入這次讀到1559元。"
+            ]
+          },
+          "names": {
+            "brand": "LATIB",
+            "formFactor": "drink",
+            "productEn": "LATIB Glutathione White Tomato Shot",
+            "productZh": "白番茄穀胱甘肽飲",
+            "variant": "25毫升＋白番茄錠2顆，14入"
+          },
+          "packaging": {
+            "flavours": [
+              "番茄檸檬"
+            ],
+            "formFactor": "雙層瓶，下層飲品、上層錠劑",
+            "packSize": "25毫升＋2錠，14入/盒",
+            "packagingNotes": "全聯寫常溫、保存期限18個月。開瓶時注意包裝邊緣。",
+            "servings": "14。每日1支。",
+            "userExperience": "寶雅評價寫口感清新、順滑。Dcard心得寫像番茄汁、價格偏高。",
+            "variants": [
+              "14入/盒",
+              "單支"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "寶雅、小三美日、Dcard",
+              "summary": "寶雅10則評價。小三美日已銷售161。Dcard 2026-10-23有一篇把這款和檸檬橄欖油飲一起寫。"
+            },
+            "observedDate": "2026-12-24",
+            "rankings": [],
+            "soldCount": {
+              "count": "161",
+              "platform": "小三美日",
+              "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "25毫升飲品加2顆白番茄錠的雙層包裝",
+              "穀胱甘肽搭配白番茄萃取",
+              "錠劑另含維生素C、魚膠原蛋白與透明質酸鈉",
+              "全家曾獨家導入，現在藥妝與電商也看得到"
+            ],
+            "marketingAngle": "把韓國Olive Young的晨間shot，做成超商與藥妝都買得到的一小瓶。",
+            "targetAudience": "想用即飲方式做日常美妍補給的成人。通路寫女性、男性、成年。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "14入/盒",
+            "price": 1499,
+            "priceNote": "代表價用全聯全電商特價1499元，原價1975元。每日1支，14支為14份，1499/14=107.07。momo同規格這次讀到1559元。寶雅單支119元、小三美日單支109元。全家上市時寫任選3件299元，單支原價新聞沒有寫出。",
+            "pricePerServing": 107.07,
+            "servings": 14
+          },
+          "reviews": {
+            "commonComplaints": [
+              "Dcard有心得寫價格偏高、口感像番茄汁。",
+              "跨境評價有人寫效果有限、要喝比較久。"
+            ],
+            "commonPraise": [
+              "寶雅評價寫口感清新、順滑。",
+              "寶雅評價寫喝起來像日常保養飲。"
+            ],
+            "observedDate": "2026-12-24",
+            "platforms": [
+              {
+                "platform": "寶雅",
+                "rating": "5",
+                "ratingCount": "10",
+                "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277"
+              },
+              {
+                "platform": "小三美日",
+                "rating": "待確認",
+                "ratingCount": "0",
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "launch_news",
+              "publisher": "卡優新聞",
+              "title": "卡優新聞全家機能飲",
+              "url": "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+              "whatItContributes": "2026-10-07全家導入白番茄穀胱甘肽飲。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "launch_news",
+              "publisher": "鏡新聞",
+              "title": "鏡新聞全家機能飲",
+              "url": "https://www.mnews.tw/story/20261006nm033",
+              "whatItContributes": "交叉確認10月7日全家上架與雙劑型。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商LATIB白番茄穀胱甘肽飲",
+              "url": "https://pxbox.es.pxmart.com.tw/product/1000112",
+              "whatItContributes": "完整成分、食用方式、1499元、錦達貿易。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "launch_news",
+              "publisher": "이넷뉴스",
+              "title": "韓國이넷뉴스上市報導",
+              "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=48313",
+              "whatItContributes": "韓國2026-04-01上市與Olive Young上架。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "寶雅",
+              "title": "寶雅LATIB白番茄穀胱甘肽飲",
+              "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277",
+              "whatItContributes": "單支119元與評價。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "鏡新聞2026-10-07寫全家即日起獨家導入白番茄穀胱甘肽飲，任選3件299元。",
+                "url": "https://www.mnews.tw/story/20261006nm033"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "寶雅線上單支119元，評價5分、10則。",
+                "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "小三美日單支109元，頁面寫已銷售161。",
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+              }
+            ],
+            "whyTrending": "2026年10月7日全家把韓國LATIB白番茄穀胱甘肽飲放進超商，之後全聯、momo、寶雅也看得到盒裝或單支。"
+          },
+          "vendor": {
+            "brandOwner": "LATIB。韓國報導寫品牌由行銷公司營運。",
+            "manufacturer": "NATURAL WAY。樂天免稅與新羅免稅頁寫生產地韓國京畿道抱川市。台灣通路沒有另寫台灣工廠。",
+            "taiwanImporterOrDistributor": "錦達貿易股份有限公司。全聯全電商與小三美日都寫這家為國內負責廠商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "A.A. 100%無添加驗證"
+            ],
+            "claimRiskNote": "調整體質、排便順暢若寫成治療腸道疾病，有療效宣稱風險。目前讀到的是營養補給句子。",
+            "claimedBenefits": [
+              "官網寫100%無過敏原、無乳糖、全素。",
+              "官網寫2年效期保證每包250億活菌，並添加200億克菲爾M1後生元。",
+              "新聞寫有助調整體質、維持消化道機能、使排便順暢。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "FJ豐傑生醫",
+                "formFactor": "粉包，30包",
+                "isThisProduct": true,
+                "keyIngredients": "每包保證活菌250億、後生元200億。β-葡聚醣毫克待確認。",
+                "name": "712D益生菌-克菲爾PLUS",
+                "price": "@cosme與新聞TWD 1280",
+                "pricePerServing": "TWD 42.67",
+                "url": "https://www.fjb100.com/products/probiotics"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "粉包，30包",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫1000億活菌、8支菌株。每日1包、30包。",
+                "name": "1000億益生菌粉包PLUS+",
+                "price": "官網優惠價TWD 1199，建議售價1799。momo這次也讀到限時947元。",
+                "pricePerServing": "以官網優惠價1199計，TWD 39.97",
+                "url": "https://www.daikenshop.com/product.php?code=4710255450760"
+              },
+              {
+                "brand": "健康好時光",
+                "formFactor": "粉包，30包",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：八合一複合益生菌，每包總菌數待確認。每日1包、30包。",
+                "name": "純淨暢快益生菌",
+                "price": "先前日報2026-12-10 Yahoo TWD 299",
+                "pricePerServing": "TWD 9.97",
+                "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "改版後應在包裝寫清楚這是無過敏原新配方，避免和已停產舊款混在同一貨架。",
+              "β-葡聚醣毫克應標出。目前只有成分名，無法和有寫益生元含量的競品比。",
+              "每日約43元高於部分通路益生菌，可寫出每百億活菌成本，而不只寫總菌數。",
+              "若舊款仍在通路，應把停產與新配方的菌株表分開，避免消費者以為只是換包裝。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從12月23日配方革新新聞追到@cosme上市日期2026.11.05、11月17日品牌新聞與官網成分表。這是2022年6月起系列的改版，舊款在@cosme標已停產。12月14日曾因沒有和第二個獨立日期對成同一天而不收；這次用@cosme單日，並用11月17日新聞與官網現行成分交叉。官網這次顯示售完與美元價，代表價用@cosme與新聞的1280元。製造廠沒有讀到。",
+            "scoutDate": "2026-12-24"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫100%無過敏原、無乳糖、全素。政府表列16項過敏原皆檢驗通過。有特殊情況者使用前請先諮詢醫師、營養師。",
+            "fullIngredientList": "果寡醣粉(非基改玉米澱粉、果寡醣)、乳酸菌(動物雙歧桿菌BAL06、植物乳桿菌LP28(專利菌株)、鼠李糖乳桿菌LRH113(專利菌株)、熱去活克菲爾乳桿菌M1、醱酵乳桿菌LF26、副乾酪乳桿菌LPC12、鼠李糖乳桿菌LRH10、長雙歧桿菌BL986、嗜酸乳桿菌LA1063、玉米來源可溶性纖維)、β-葡聚醣。原文抄自豐傑生醫官網一般版。加強版成分另列，不併進這份。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "2年效期保證每包250億。官網。",
+                "brandedIngredient": "SYNPACK",
+                "name": "活菌"
+              },
+              {
+                "amountPerServing": "每包200億。官網與@cosme新聞。",
+                "brandedIngredient": "克菲爾乳桿菌M1",
+                "name": "克菲爾乳桿菌M1後生元"
+              },
+              {
+                "amountPerServing": "待確認。成分有列，毫克沒有寫出。新聞寫用來取代舊款半乳寡醣。",
+                "brandedIngredient": "",
+                "name": "β-葡聚醣"
+              }
+            ],
+            "suggestedUsage": "每日1包，可任一時間搭配冷水食用。官網寫水溫勿超過40°C。"
+          },
+          "id": "fjbio-712d-allergen-free-probiotic",
+          "images": [
+            {
+              "caption": "@cosme商品頁的712D益生菌-克菲爾PLUS外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130189/1/130189_20261111084127zRBbdGAClD.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-11-05",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/products/130189",
+              "https://www.cosme.net.tw/beautynews/31280",
+              "https://www.fjb100.com/products/probiotics"
+            ],
+            "originalLaunch": "2022-06",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包/盒",
+                "platform": "豐傑生醫官網",
+                "price": 1280,
+                "url": "https://www.fjb100.com/products/probiotics"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30包",
+                "platform": "@cosme",
+                "price": 1280,
+                "url": "https://www.cosme.net.tw/products/130189"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年11月5日由@cosme列為新品，11月17日品牌新聞寫升級完成，12月23日新聞仍在重述配方革新，所以熱度來自改版而不是第一次出現這個品名。30包1280元、每日約43元，高於健康好時光純淨暢快益生菌先前日報的單盒價，也和大研1000億益生菌官網優惠價1199元接近。差異是非乳源發酵加上β-葡聚醣，舊款已在@cosme標停產。機會是全素與無乳糖句子好懂，菌株編號有寫。風險是這是2022年起的系列改版，貨架上可能還有舊包裝，而且β-葡聚醣毫克官方頁沒有寫。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用100%無過敏原、無乳糖、全素與250億保證菌數做賣點。",
+                "url": "https://www.fjb100.com/products/probiotics"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "2026升級無過敏原配方，全素、無乳糖，每日1包。",
+            "promotions": [
+              "@cosme與新聞寫30包參考售價1280元，新聞寫升級後價格不變。",
+              "官網這次寫單筆滿2500現折200，截止寫01/03。這次不把滿額折當代表價。"
+            ]
+          },
+          "names": {
+            "brand": "FJ豐傑生醫",
+            "formFactor": "powder",
+            "productEn": "FJ Fengjie Biomedical 712D Probiotics Kefir PLUS",
+            "productZh": "712D益生菌-克菲爾PLUS",
+            "variant": "30包/盒，2026無過敏原升級"
+          },
+          "packaging": {
+            "flavours": [
+              "待確認"
+            ],
+            "formFactor": "粉包",
+            "packSize": "30包/盒",
+            "packagingNotes": "官網寫置於室內陰涼乾燥通風處，開封後密封並於1個月內食用完畢。一般版效期頁面寫2028/09/14，加強版寫2028/10/18。",
+            "servings": "30。每日1包。",
+            "userExperience": "待確認。這次沒有把新配方的口味評價分開讀到。",
+            "variants": [
+              "30包一般版",
+              "30包調整體質加強版",
+              "15包"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/130189",
+              "summary": "@cosme人氣64、升火11、買過1。官網評價3237則含改版前累積。已售數待確認。"
+            },
+            "observedDate": "2026-12-24",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "豐傑生醫官網",
+              "url": "https://www.fjb100.com/products/probiotics"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "2026升級為非乳源發酵，無乳糖、全素",
+              "每包保證250億活菌，後生元200億克菲爾M1",
+              "益生元改為β-葡聚醣",
+              "30包參考售價1280元，新聞寫價格不變"
+            ],
+            "marketingAngle": "把既有益生菌改成乳糖不耐與全素也能選的無過敏原配方。",
+            "targetAudience": "在意乳糖、過敏原或全素飲食的成人與家庭。官網也寫孕婦小孩可參考添加物檢驗。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包/盒",
+            "price": 1280,
+            "priceNote": "代表價用@cosme與2026-12-23新聞的30包1280元。每日1包、30包為30份，1280/30=42.67。@cosme另寫15包778元。官網這次頁面顯示美元與售完，沒有重讀到新台幣標價，所以不把官網美元數字當代表價。新聞寫價格維持不變。",
+            "pricePerServing": 42.67,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "官網評價分數這次讀到5.0、3237則，但沒有把新舊配方分開。"
+            ],
+            "observedDate": "2026-12-24",
+            "platforms": [
+              {
+                "platform": "豐傑生醫官網",
+                "rating": "5.0",
+                "ratingCount": "3237",
+                "url": "https://www.fjb100.com/products/probiotics"
+              },
+              {
+                "platform": "@cosme",
+                "rating": "待確認",
+                "ratingCount": "人氣64",
+                "url": "https://www.cosme.net.tw/products/130189"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme 712D益生菌-克菲爾PLUS",
+              "url": "https://www.cosme.net.tw/products/130189",
+              "whatItContributes": "上市日期2026.11.05、舊款已停產、30包1280元。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "brand_pr",
+              "publisher": "@cosme",
+              "title": "@cosme豐傑升級新聞",
+              "url": "https://www.cosme.net.tw/beautynews/31280",
+              "whatItContributes": "2026.11.17寫升級零乳糖與無過敏原，價格1280元。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "brand_site",
+              "publisher": "豐傑生醫",
+              "title": "豐傑生醫官網712D益生菌",
+              "url": "https://www.fjb100.com/products/probiotics",
+              "whatItContributes": "完整成分、食用方式、保證菌數、2026升級說明。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "launch_news",
+              "publisher": "記者新聞網",
+              "title": "記者新聞網豐傑配方革新",
+              "url": "https://newsdaily.tw/news/v554osj7sma",
+              "whatItContributes": "2026-12-23仍寫配方革新與參考售價1280元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "@cosme寫上市日期2026.11.05，容量15/30包，價格778/1280元，舊款712D益生菌-克菲爾PLUS標已停產。",
+                "url": "https://www.cosme.net.tw/products/130189"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "@cosme 2026.11.17品牌新聞寫升級零乳糖、100%無過敏原，30包價格NT$1280。",
+                "url": "https://www.cosme.net.tw/beautynews/31280"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "記者新聞網2026-12-23寫配方全面革新，參考售價1280元／30包。",
+                "url": "https://newsdaily.tw/news/v554osj7sma"
+              }
+            ],
+            "whyTrending": "2026年11月5日@cosme把無過敏原升級款列為新品，舊款標已停產。12月23日新聞仍在寫這次配方革新。"
+          },
+          "vendor": {
+            "brandOwner": "豐傑生醫股份有限公司。官網頁尾寫這個公司名。",
+            "manufacturer": "未知。官網寫台灣MIT，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "豐傑生醫股份有限公司。官網地址新北市三重區。成品標示台灣品牌。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "品名穩雪壓與促銷文案若寫成穩定血壓或治療疾病，有療效宣稱風險。官網正文目前寫維持身體正常機能。",
+            "claimedBenefits": [
+              "官網寫日間配方添加聖羅勒、葡萄籽、橄欖葉等多元植物萃取物。",
+              "官網寫夜間配方結合芝麻、亞麻仁萃取物與輔酵素Q10。",
+              "官網寫幫助維持身體正常機能。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "LAC",
+                "formFactor": "粉包，30包",
+                "isThisProduct": true,
+                "keyIngredients": "日間複方440毫克、夜間複方775毫克。輔酵素Q10毫克待確認。",
+                "name": "穩雪壓粉末-日夜雙效配方",
+                "price": "官網TWD 1990",
+                "pricePerServing": "TWD 132.67",
+                "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+              },
+              {
+                "brand": "克寧 KLIM",
+                "formFactor": "粉包，10公克×15入",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：每份芝麻素13.6毫克、色胺酸350毫克、鈣220毫克、鎂6.9毫克。這是沖泡粉，不是日夜兩包。",
+                "name": "晚安芝麻素EX精萃配方",
+                "price": "momo這次促銷TWD 366，市售573",
+                "pricePerServing": "以促銷價計TWD 24.40",
+                "url": "https://www.momoshop.com.tw/product/15421057"
+              },
+              {
+                "brand": "LAC",
+                "formFactor": "膠囊，60顆",
+                "isThisProduct": false,
+                "keyIngredients": "官網每2粒：紅麴米抽出物660毫克、納豆菌抽出物112毫克、大豆抽出物60毫克、輔酵素Q10 30毫克。",
+                "name": "活性納麴Q10膠囊",
+                "price": "官網售價TWD 1750，會員價1400",
+                "pricePerServing": "以售價每日2粒計，TWD 58.33",
+                "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E5%8A%A0%E7%A2%BC-3/lac-activated/%E6%B4%BB%E6%80%A7%E7%B4%8D%E9%BA%B4q10%E8%86%A0%E5%9B%8A-01403780.html?catId=%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_BeautynSlim"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "品名與促銷應避免血壓或健康數值句子，改寫成日夜營養補給。",
+              "輔酵素Q10與各萃取物毫克應分開標出。目前只有複方總毫克。",
+              "每日約133元偏高，可做較小盒或寫出單日成本。",
+              "日間日本製、夜間台灣製，通路頁應把兩套產地與過敏原寫在同一處。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從LAC官網新品頁追到特賣集11月16日上市轉載與12月14日專櫃優惠。完整成分在官網。製造廠沒有讀到。評價與已售數沒有讀到。競品對照改用芝麻素粉包與同品牌納麴Q10，不再用機能咖啡。",
+            "scoutDate": "2026-12-24"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "含芝麻、魚類、牛奶及麩質之穀物製品。十五歲以下、懷孕或哺乳期間婦女及服用抗凝血藥品之病患不宜食用。日配方沖泡後粉末無法全部溶解。",
+            "fullIngredientList": "日間配方：麥芽糖醇、難消化性麥芽糊精、葡萄籽萃取物、橄欖葉萃取物（橄欖葉萃取物、糊精）、柑橘果汁（糊精、柑橘果汁）、檸檬酸、芹菜粉末、巴西利粉末、薑粉末、石榴汁粉末（石榴果汁、糊精）、天然香料（柑橘）、菱角萃取物（菱角萃取物、糊精）、聖羅勒萃取物（聖羅勒萃取物、麥芽糊精）、蔬菜複合物粉末｛混合蔬菜粉（洋蔥粉末、米糠油、胡蘿蔔粉末）、油脂粉末（糊精、棕櫚油、阿拉伯膠、磷酸氫二鉀、脂肪酸聚合甘油酯、混合濃縮生育醇（抗氧化劑））、酵母菌、發酵酵母萃取物、糊精、米糠油、褐藻萃取物、脂肪酸聚合甘油酯、混合濃縮生育醇（抗氧化劑）｝、甜菊醣苷（甜味劑）、甜菊葉萃取物。夜間配方：橘子粉末（橘子濃縮汁、麥芽糊精）、難消化性麥芽糊精、芝麻萃取物（麥芽糊精、芝麻萃取物）、鰹魚萃取物（糊精、鰹魚萃取物）、亞麻仁萃取物（亞麻仁油、異麥芽寡糖、乾酪素鈉、脂肪酸甘油酯、抗壞血酸鈉（抗氧化劑））、葡萄籽萃取物、橄欖葉萃取物（橄欖葉萃取物、麥芽糊精）、克非爾乳酸菌發酵物（糊精、克非爾乳酸菌發酵物）、香瓜萃取物（麥芽糊精、小麥蛋白、香瓜萃取）、輔酵素Q10。原文抄自LAC官網。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每份440毫克。官網寫葡萄籽、橄欖葉、芹菜、巴西利、薑、菱角、聖羅勒。",
+                "brandedIngredient": "",
+                "name": "日間複方萃取"
+              },
+              {
+                "amountPerServing": "每份775毫克。官網寫難消化性麥芽糊精、芝麻、鰹魚、亞麻仁、葡萄籽、橄欖葉、克非爾、香瓜、輔酵素Q10。",
+                "brandedIngredient": "",
+                "name": "夜間複方"
+              },
+              {
+                "amountPerServing": "待確認。夜間成分有列，毫克沒有單獨寫出。",
+                "brandedIngredient": "",
+                "name": "輔酵素Q10"
+              }
+            ],
+            "suggestedUsage": "日間配方每日1包，以50毫升以上開水沖泡。夜間配方每日1包，隨開水食用。"
+          },
+          "id": "lac-stable-pressure-daynight-powder",
+          "images": [
+            {
+              "caption": "LAC官網的穩雪壓粉末外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.lac.com.tw/dw/image/v2/BCXD_PRD/on/demandware.static/-/Sites-masterCatalog_SITES/zh_TW/dwa7c5ef56/product-images/01407580_261109-2.jpg?sw=545&sh=408&sm=fit"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-16",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj",
+              "https://www.findcoupon.tw/news-25457.htm",
+              "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日間配方日本、夜間配方台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包/盒",
+                "platform": "LAC官網",
+                "price": 1990,
+                "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這盒在2026年11月16日被特賣集寫成全新上市，12月14日專櫃仍稱新品，所以熱度來自上市後的通路露出。官網售價1990元、每日兩包約133元，高於一般單方植萃粉包，也不是超商即飲的價格層。差異是日夜兩套配方放在同一盒，夜間還加鰹魚萃取與輔酵素Q10。機會是分時包裝好說明、成分表完整。風險是品名與促銷句子靠近血壓或健康數值，法規用語要收斂，而且日間原產地日本、夜間原產地台灣，供應要分開看。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用日夜雙效、獨立包裝與無人工色素香料做賣點。",
+                "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "日夜雙效營養補給，日間植萃、夜間芝麻與輔酵素Q10。",
+            "promotions": [
+              "官網售價1990元，新品優惠輸入代碼後1件1592元，每人限1次。",
+              "美麗華專櫃2026-12-14至12-31寫新品限時單件6折。"
+            ]
+          },
+          "names": {
+            "brand": "LAC",
+            "formFactor": "powder",
+            "productEn": "無英文品名。LAC官網品名使用中文。",
+            "productZh": "穩雪壓粉末-日夜雙效配方",
+            "variant": "30包/盒，橘子口味"
+          },
+          "packaging": {
+            "flavours": [
+              "橘子"
+            ],
+            "formFactor": "獨立粉包",
+            "packSize": "30包/盒，日夜各15包",
+            "packagingNotes": "官網寫獨立包裝。請置於25°C以下陰涼乾燥處。",
+            "servings": "15。每日日夜各1包。",
+            "userExperience": "待確認。沒有讀到口味評價。官網寫日配方沖泡後粉末無法全部溶解。",
+            "variants": [
+              "30包/盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "LAC官網、特賣集、找優惠",
+              "summary": "待確認。這次沒有讀到已售數或討論則數。"
+            },
+            "observedDate": "2026-12-24",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "LAC官網",
+              "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "日間與夜間分開配方",
+              "日間含聖羅勒、葡萄籽、橄欖葉等植萃",
+              "夜間含芝麻、亞麻仁萃取與輔酵素Q10",
+              "30包獨立包裝，橘子口味"
+            ],
+            "marketingAngle": "把循環保養拆成早上一包、晚上一包。",
+            "targetAudience": "想用日夜兩包做日常營養補給的成人與樂齡族群。官網寫樂齡生活日常保健。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包/盒",
+            "price": 1990,
+            "priceNote": "代表價用官網售價1990元。每日日間1包加夜間1包，30包為15日份，1990/15=132.67。官網另寫新品優惠輸入代碼後1件1592元，這次不把折扣價當代表價。momo與PChome售價這次沒有讀到。",
+            "pricePerServing": 132.67,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-24",
+            "platforms": [
+              {
+                "platform": "LAC官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-24",
+              "channel": "brand_site",
+              "publisher": "LAC",
+              "title": "LAC穩雪壓粉末官網",
+              "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others",
+              "whatItContributes": "完整成分、食用方式、售價1990元、產地。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "launch_news",
+              "publisher": "特賣集",
+              "title": "特賣集LAC新品優惠",
+              "url": "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj",
+              "whatItContributes": "2026-11-16寫全新上市。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "ecommerce",
+              "publisher": "找優惠",
+              "title": "找優惠美麗華LAC年末優惠",
+              "url": "https://www.findcoupon.tw/news-25457.htm",
+              "whatItContributes": "2026-12-14專櫃仍稱新品上市。"
+            },
+            {
+              "accessed": "2026-12-24",
+              "channel": "brand_site",
+              "publisher": "LAC",
+              "title": "LAC新品上市頁",
+              "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E6%96%B0%E5%93%81.html/",
+              "whatItContributes": "官網仍把這款列在新品上市。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "特賣集2026-11-16寫LAC穩雪壓粉末日夜雙效配方全新上市。",
+                "url": "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "找優惠2026-12-14寫美麗華LAC專櫃穩雪壓日夜雙效新品上市，限時單件6折。",
+                "url": "https://www.findcoupon.tw/news-25457.htm"
+              },
+              {
+                "observedDate": "2026-12-24",
+                "platform": "other",
+                "signal": "LAC官網新品上市頁仍列穩雪壓粉末，售價1990元。",
+                "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E6%96%B0%E5%93%81.html/"
+              }
+            ],
+            "whyTrending": "2026年11月16日特賣集轉載LAC全新上市，12月14日美麗華專櫃仍把穩雪壓日夜雙效寫成新品上市。"
+          },
+          "vendor": {
+            "brandOwner": "LAC。官網頁尾寫新加坡商利維喜開發股份有限公司台灣分公司。",
+            "manufacturer": "未知。官網寫日間配方原產地日本、夜間配方原產地台灣，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "新加坡商利維喜開發股份有限公司台灣分公司。官網為目前讀到的販售與負責通路。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-24 保健新品"
+    },
+    {
+      "channelsCovered": [
+        "ecommerce",
+        "news",
         "brand_pr",
         "social"
       ],
@@ -21991,6 +23424,299 @@
     },
     {
       "claims": {
+        "certifications": [
+          "IFOS國際魚油認證",
+          "A.A.無添加認證",
+          "Monde Selection特金獎"
+        ],
+        "claimRiskNote": "若把高EPA寫成改善發炎、穩膚或治療疾病，有療效宣稱風險。目前讀到的是濃度與劑型句子。",
+        "claimedBenefits": [
+          "官網寫Omega-3濃度94%，每日含720毫克EPA及240毫克DHA。",
+          "官網寫rTG劑型、純魚明膠膠囊與PTP單顆密封。",
+          "品牌說明升級後濃度由85%提升至94%。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "好好生醫",
+            "formFactor": "軟膠囊，60粒",
+            "isThisProduct": true,
+            "keyIngredients": "每日2粒EPA 720毫克、DHA 240毫克。濃度94%。",
+            "name": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+            "price": "官網TWD 1750",
+            "pricePerServing": "TWD 58.33",
+            "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "軟膠囊，60粒",
+            "isThisProduct": false,
+            "keyIngredients": "每日2粒EPA 576毫克、DHA 384毫克。濃度84%以上。",
+            "name": "德國頂級魚油",
+            "price": "momo TWD 1320",
+            "pricePerServing": "TWD 44",
+            "url": "https://www.momoshop.com.tw/product/15278001"
+          },
+          {
+            "brand": "達摩本草",
+            "formFactor": "軟膠囊，120顆",
+            "isThisProduct": false,
+            "keyIngredients": "每日4顆EPA 576毫克、DHA 432毫克。濃度92%。",
+            "name": "92% Omega-3 rTG高濃度魚油EX",
+            "price": "PChome TWD 1190",
+            "pricePerServing": "約TWD 39.67",
+            "url": "https://24h.pchome.com.tw/prod/DBDE0H-A900GK1S6"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若每日EPA與DHA毫克和85%舊款相同，包裝上應同時寫出濃度與每日毫克，避免只靠百分比。",
+          "每日約58元高於大研與達摩的通路價，可做較小盒或寫出每毫克成本。",
+          "魚明膠是和舊款豬膠皮的差異，應在成分表把膠囊來源寫清楚。",
+          "發表會晚於出貨日，通路若要跟進，需先確認現貨規格是94%而不是仍在架的85%。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從12月22日至23日的升級發表會新聞追到官網預購頁與@cosme。@cosme寫2026.09.03，官網寫11月10日出貨，經濟日報把發表會寫成10月22日，與NOWnews、中央社的12月22日不一致。這次上市日用官網出貨日2026-11-10，並標改版。原上市日用舊款@cosme的2025.07.13。製造廠沒有讀到。",
+        "scoutDate": "2026-12-24"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含有大豆、魚類及其製品，不適合對其過敏體質者食用。",
+        "fullIngredientList": "內容物：魚油（魚油、混合濃縮生育醇（抗氧化劑））。膠囊成分：魚明膠、甘油、純水。原文抄自好好生醫官網預購頁。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每日2粒720毫克。官網。",
+            "brandedIngredient": "VivoMega",
+            "name": "EPA"
+          },
+          {
+            "amountPerServing": "每日2粒240毫克。官網。",
+            "brandedIngredient": "VivoMega",
+            "name": "DHA"
+          },
+          {
+            "amountPerServing": "濃度94%。官網。品牌部落格寫SGS檢驗94.01%。",
+            "brandedIngredient": "",
+            "name": "Omega-3"
+          }
+        ],
+        "suggestedUsage": "每日1次，飯後每次2粒，搭配冷溫開水。一日請勿超過2粒。"
+      },
+      "id": "betterbio-joy-fish-oil-94",
+      "images": [
+        {
+          "caption": "@cosme商品頁的94%魚悅魚油外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130439/1/130439_20261202072742ocjWvBNOyX.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-11-10",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1",
+          "https://blog.betterbio.com.tw/fish-oil-recommendation/",
+          "https://www.cosme.net.tw/products/130439"
+        ],
+        "originalLaunch": "2025-07-13",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "好好生醫官網",
+            "price": 1750,
+            "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60顆",
+            "platform": "@cosme",
+            "price": 1680,
+            "url": "https://www.cosme.net.tw/products/130439"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "94%款在2026年9月已出現在@cosme，官網預購頁寫11月10日出貨，12月22日又辦升級發表會，所以這週熱度來自發表會而不是第一次上架。官網單盒1750元、每日約58元，高於大研德國頂級魚油momo 1320元與達摩本草92%魚油PChome 1190元。差異是濃度寫到94%、膠囊改魚明膠，每日EPA仍是720毫克，和舊款85%的每日毫克相同。機會是高濃度與魚膠對得上在意明膠來源的人。風險是每日成本偏高，而且85%舊款仍在官網販售，消費者可能分不清兩款。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用85%提升至94%、純魚膠與1.6公分小膠囊做賣點。",
+            "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "品牌代言人",
+            "platform": "發表會",
+            "url": "https://www.nownews.com/news/6902914"
+          }
+        ],
+        "keyMessaging": "全新升級94%挪威魚油，純魚膠，每日EPA 720毫克。",
+        "promotions": [
+          "官網94%單盒1750元，原價1880元。",
+          "預購頁曾寫1680元，預購價1540元，頁面目前顯示完售。"
+        ]
+      },
+      "names": {
+        "brand": "好好生醫",
+        "formFactor": "capsule",
+        "productEn": "Joy Fish Oil Concentrate 94% omega-3 rTG Joy Fish Oil with 720 EPA and 240 DHA",
+        "productZh": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+        "variant": "60粒"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "軟膠囊",
+        "packSize": "60粒",
+        "packagingNotes": "官網寫PTP單顆密封，膠囊約1.6公分，可咬破食用。保存於陰涼乾燥處。",
+        "servings": "30。每日2粒。",
+        "userExperience": "待確認。94%款這次沒有讀到心得。舊款85%有一則心得寫好入口、無腥味。",
+        "variants": [
+          "60粒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/130439",
+          "summary": "@cosme人氣這次讀到18，心得0篇。發表會新聞有NOWnews、中央社與經濟日報。"
+        },
+        "observedDate": "2026-12-24",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好好生醫官網",
+          "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "Omega-3濃度由85%提升至94%",
+          "每日EPA 720毫克、DHA 240毫克，比例3:1",
+          "純魚明膠膠囊，約1.6公分",
+          "PTP單顆密封"
+        ],
+        "marketingAngle": "把魚油升級寫成濃度、魚膠與單顆密封，並用發表會再講一次新鮮。",
+        "targetAudience": "想補高EPA魚油、也在意膠囊大小與腥味的成人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒",
+        "price": 1750,
+        "priceNote": "代表價用官網單盒1750元。每日2粒、60粒為30份，1750/30=58.33。@cosme與預購頁寫1680元。品牌部落格2026-11-28也寫官網1750元、每日約58元。",
+        "pricePerServing": 58.33,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-24",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "待確認",
+            "ratingCount": "0",
+            "url": "https://www.cosme.net.tw/products/130439"
+          },
+          {
+            "platform": "好好生醫官網",
+            "rating": "待確認",
+            "ratingCount": "0",
+            "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "brand_site",
+          "publisher": "好好生醫",
+          "title": "好好生醫94%魚悅魚油預購頁",
+          "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1",
+          "whatItContributes": "成分、EPA與DHA、2026-11-10出貨、負責廠商。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "brand_site",
+          "publisher": "好好生醫",
+          "title": "好好生醫魚油比較文",
+          "url": "https://blog.betterbio.com.tw/fish-oil-recommendation/",
+          "whatItContributes": "2026-11-28已把94%款列為現行規格，官網1750元。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme 94%魚悅魚油",
+          "url": "https://www.cosme.net.tw/products/130439",
+          "whatItContributes": "上市日期2026.09.03、價格1680元、尚無心得。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "launch_news",
+          "publisher": "NOWnews",
+          "title": "NOWnews升級記者會",
+          "url": "https://www.nownews.com/news/6902914",
+          "whatItContributes": "2026-12-22升級記者會。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "launch_news",
+          "publisher": "中央社",
+          "title": "中央社升級發表會",
+          "url": "https://howlife.cna.com.tw/financial/20261223s006.aspx",
+          "whatItContributes": "交叉確認12月22日發表會。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "NOWnews 2026-12-22寫當天舉辦魚悅魚油全新升級記者會。",
+            "url": "https://www.nownews.com/news/6902914"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "中央社好生活2026-12-23寫12月22日舉辦魚油產品升級發表會。",
+            "url": "https://howlife.cna.com.tw/financial/20261223s006.aspx"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "官網94%單盒標價1750元，原價1880元。",
+            "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+          }
+        ],
+        "whyTrending": "2026年12月22日品牌辦升級發表會，把魚悅魚油從85%改成94%，新聞隔日仍在寫這場活動。"
+      },
+      "vendor": {
+        "brandOwner": "好好生醫。官網負責廠商寫仙女星股份有限公司。",
+        "manufacturer": "未知。官網寫原產地台灣、負責廠商仙女星股份有限公司，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "仙女星股份有限公司。官網地址台北市中山區。成品標示台灣產製。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [],
         "claimRiskNote": "幫助入睡、調整體質若寫成治療失眠或改善疾病，有療效宣稱風險。目前讀到的句子停在營養補充與幫助入睡。",
         "claimedBenefits": [
@@ -26273,6 +27999,287 @@
         "brandOwner": "遠東生物科技股份有限公司",
         "manufacturer": "遠東生物科技股份有限公司（與鐵粉綠藻同一公司；商品頁沒有另列工廠名稱）",
         "taiwanImporterOrDistributor": "遠東生物科技股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "A.A. 100%無添加驗證"
+        ],
+        "claimRiskNote": "調整體質、排便順暢若寫成治療腸道疾病，有療效宣稱風險。目前讀到的是營養補給句子。",
+        "claimedBenefits": [
+          "官網寫100%無過敏原、無乳糖、全素。",
+          "官網寫2年效期保證每包250億活菌，並添加200億克菲爾M1後生元。",
+          "新聞寫有助調整體質、維持消化道機能、使排便順暢。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "FJ豐傑生醫",
+            "formFactor": "粉包，30包",
+            "isThisProduct": true,
+            "keyIngredients": "每包保證活菌250億、後生元200億。β-葡聚醣毫克待確認。",
+            "name": "712D益生菌-克菲爾PLUS",
+            "price": "@cosme與新聞TWD 1280",
+            "pricePerServing": "TWD 42.67",
+            "url": "https://www.fjb100.com/products/probiotics"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "粉包，30包",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫1000億活菌、8支菌株。每日1包、30包。",
+            "name": "1000億益生菌粉包PLUS+",
+            "price": "官網優惠價TWD 1199，建議售價1799。momo這次也讀到限時947元。",
+            "pricePerServing": "以官網優惠價1199計，TWD 39.97",
+            "url": "https://www.daikenshop.com/product.php?code=4710255450760"
+          },
+          {
+            "brand": "健康好時光",
+            "formFactor": "粉包，30包",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：八合一複合益生菌，每包總菌數待確認。每日1包、30包。",
+            "name": "純淨暢快益生菌",
+            "price": "先前日報2026-12-10 Yahoo TWD 299",
+            "pricePerServing": "TWD 9.97",
+            "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "改版後應在包裝寫清楚這是無過敏原新配方，避免和已停產舊款混在同一貨架。",
+          "β-葡聚醣毫克應標出。目前只有成分名，無法和有寫益生元含量的競品比。",
+          "每日約43元高於部分通路益生菌，可寫出每百億活菌成本，而不只寫總菌數。",
+          "若舊款仍在通路，應把停產與新配方的菌株表分開，避免消費者以為只是換包裝。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從12月23日配方革新新聞追到@cosme上市日期2026.11.05、11月17日品牌新聞與官網成分表。這是2022年6月起系列的改版，舊款在@cosme標已停產。12月14日曾因沒有和第二個獨立日期對成同一天而不收；這次用@cosme單日，並用11月17日新聞與官網現行成分交叉。官網這次顯示售完與美元價，代表價用@cosme與新聞的1280元。製造廠沒有讀到。",
+        "scoutDate": "2026-12-24"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫100%無過敏原、無乳糖、全素。政府表列16項過敏原皆檢驗通過。有特殊情況者使用前請先諮詢醫師、營養師。",
+        "fullIngredientList": "果寡醣粉(非基改玉米澱粉、果寡醣)、乳酸菌(動物雙歧桿菌BAL06、植物乳桿菌LP28(專利菌株)、鼠李糖乳桿菌LRH113(專利菌株)、熱去活克菲爾乳桿菌M1、醱酵乳桿菌LF26、副乾酪乳桿菌LPC12、鼠李糖乳桿菌LRH10、長雙歧桿菌BL986、嗜酸乳桿菌LA1063、玉米來源可溶性纖維)、β-葡聚醣。原文抄自豐傑生醫官網一般版。加強版成分另列，不併進這份。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "2年效期保證每包250億。官網。",
+            "brandedIngredient": "SYNPACK",
+            "name": "活菌"
+          },
+          {
+            "amountPerServing": "每包200億。官網與@cosme新聞。",
+            "brandedIngredient": "克菲爾乳桿菌M1",
+            "name": "克菲爾乳桿菌M1後生元"
+          },
+          {
+            "amountPerServing": "待確認。成分有列，毫克沒有寫出。新聞寫用來取代舊款半乳寡醣。",
+            "brandedIngredient": "",
+            "name": "β-葡聚醣"
+          }
+        ],
+        "suggestedUsage": "每日1包，可任一時間搭配冷水食用。官網寫水溫勿超過40°C。"
+      },
+      "id": "fjbio-712d-allergen-free-probiotic",
+      "images": [
+        {
+          "caption": "@cosme商品頁的712D益生菌-克菲爾PLUS外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130189/1/130189_20261111084127zRBbdGAClD.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-11-05",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/products/130189",
+          "https://www.cosme.net.tw/beautynews/31280",
+          "https://www.fjb100.com/products/probiotics"
+        ],
+        "originalLaunch": "2022-06",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包/盒",
+            "platform": "豐傑生醫官網",
+            "price": 1280,
+            "url": "https://www.fjb100.com/products/probiotics"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30包",
+            "platform": "@cosme",
+            "price": 1280,
+            "url": "https://www.cosme.net.tw/products/130189"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年11月5日由@cosme列為新品，11月17日品牌新聞寫升級完成，12月23日新聞仍在重述配方革新，所以熱度來自改版而不是第一次出現這個品名。30包1280元、每日約43元，高於健康好時光純淨暢快益生菌先前日報的單盒價，也和大研1000億益生菌官網優惠價1199元接近。差異是非乳源發酵加上β-葡聚醣，舊款已在@cosme標停產。機會是全素與無乳糖句子好懂，菌株編號有寫。風險是這是2022年起的系列改版，貨架上可能還有舊包裝，而且β-葡聚醣毫克官方頁沒有寫。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用100%無過敏原、無乳糖、全素與250億保證菌數做賣點。",
+            "url": "https://www.fjb100.com/products/probiotics"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "2026升級無過敏原配方，全素、無乳糖，每日1包。",
+        "promotions": [
+          "@cosme與新聞寫30包參考售價1280元，新聞寫升級後價格不變。",
+          "官網這次寫單筆滿2500現折200，截止寫01/03。這次不把滿額折當代表價。"
+        ]
+      },
+      "names": {
+        "brand": "FJ豐傑生醫",
+        "formFactor": "powder",
+        "productEn": "FJ Fengjie Biomedical 712D Probiotics Kefir PLUS",
+        "productZh": "712D益生菌-克菲爾PLUS",
+        "variant": "30包/盒，2026無過敏原升級"
+      },
+      "packaging": {
+        "flavours": [
+          "待確認"
+        ],
+        "formFactor": "粉包",
+        "packSize": "30包/盒",
+        "packagingNotes": "官網寫置於室內陰涼乾燥通風處，開封後密封並於1個月內食用完畢。一般版效期頁面寫2028/09/14，加強版寫2028/10/18。",
+        "servings": "30。每日1包。",
+        "userExperience": "待確認。這次沒有把新配方的口味評價分開讀到。",
+        "variants": [
+          "30包一般版",
+          "30包調整體質加強版",
+          "15包"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/130189",
+          "summary": "@cosme人氣64、升火11、買過1。官網評價3237則含改版前累積。已售數待確認。"
+        },
+        "observedDate": "2026-12-24",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "豐傑生醫官網",
+          "url": "https://www.fjb100.com/products/probiotics"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "2026升級為非乳源發酵，無乳糖、全素",
+          "每包保證250億活菌，後生元200億克菲爾M1",
+          "益生元改為β-葡聚醣",
+          "30包參考售價1280元，新聞寫價格不變"
+        ],
+        "marketingAngle": "把既有益生菌改成乳糖不耐與全素也能選的無過敏原配方。",
+        "targetAudience": "在意乳糖、過敏原或全素飲食的成人與家庭。官網也寫孕婦小孩可參考添加物檢驗。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包/盒",
+        "price": 1280,
+        "priceNote": "代表價用@cosme與2026-12-23新聞的30包1280元。每日1包、30包為30份，1280/30=42.67。@cosme另寫15包778元。官網這次頁面顯示美元與售完，沒有重讀到新台幣標價，所以不把官網美元數字當代表價。新聞寫價格維持不變。",
+        "pricePerServing": 42.67,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "官網評價分數這次讀到5.0、3237則，但沒有把新舊配方分開。"
+        ],
+        "observedDate": "2026-12-24",
+        "platforms": [
+          {
+            "platform": "豐傑生醫官網",
+            "rating": "5.0",
+            "ratingCount": "3237",
+            "url": "https://www.fjb100.com/products/probiotics"
+          },
+          {
+            "platform": "@cosme",
+            "rating": "待確認",
+            "ratingCount": "人氣64",
+            "url": "https://www.cosme.net.tw/products/130189"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme 712D益生菌-克菲爾PLUS",
+          "url": "https://www.cosme.net.tw/products/130189",
+          "whatItContributes": "上市日期2026.11.05、舊款已停產、30包1280元。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "brand_pr",
+          "publisher": "@cosme",
+          "title": "@cosme豐傑升級新聞",
+          "url": "https://www.cosme.net.tw/beautynews/31280",
+          "whatItContributes": "2026.11.17寫升級零乳糖與無過敏原，價格1280元。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "brand_site",
+          "publisher": "豐傑生醫",
+          "title": "豐傑生醫官網712D益生菌",
+          "url": "https://www.fjb100.com/products/probiotics",
+          "whatItContributes": "完整成分、食用方式、保證菌數、2026升級說明。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "launch_news",
+          "publisher": "記者新聞網",
+          "title": "記者新聞網豐傑配方革新",
+          "url": "https://newsdaily.tw/news/v554osj7sma",
+          "whatItContributes": "2026-12-23仍寫配方革新與參考售價1280元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "@cosme寫上市日期2026.11.05，容量15/30包，價格778/1280元，舊款712D益生菌-克菲爾PLUS標已停產。",
+            "url": "https://www.cosme.net.tw/products/130189"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "@cosme 2026.11.17品牌新聞寫升級零乳糖、100%無過敏原，30包價格NT$1280。",
+            "url": "https://www.cosme.net.tw/beautynews/31280"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "記者新聞網2026-12-23寫配方全面革新，參考售價1280元／30包。",
+            "url": "https://newsdaily.tw/news/v554osj7sma"
+          }
+        ],
+        "whyTrending": "2026年11月5日@cosme把無過敏原升級款列為新品，舊款標已停產。12月23日新聞仍在寫這次配方革新。"
+      },
+      "vendor": {
+        "brandOwner": "豐傑生醫股份有限公司。官網頁尾寫這個公司名。",
+        "manufacturer": "未知。官網寫台灣MIT，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "豐傑生醫股份有限公司。官網地址新北市三重區。成品標示台灣品牌。"
       }
     },
     {
@@ -31754,6 +33761,270 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "品名穩雪壓與促銷文案若寫成穩定血壓或治療疾病，有療效宣稱風險。官網正文目前寫維持身體正常機能。",
+        "claimedBenefits": [
+          "官網寫日間配方添加聖羅勒、葡萄籽、橄欖葉等多元植物萃取物。",
+          "官網寫夜間配方結合芝麻、亞麻仁萃取物與輔酵素Q10。",
+          "官網寫幫助維持身體正常機能。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "LAC",
+            "formFactor": "粉包，30包",
+            "isThisProduct": true,
+            "keyIngredients": "日間複方440毫克、夜間複方775毫克。輔酵素Q10毫克待確認。",
+            "name": "穩雪壓粉末-日夜雙效配方",
+            "price": "官網TWD 1990",
+            "pricePerServing": "TWD 132.67",
+            "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+          },
+          {
+            "brand": "克寧 KLIM",
+            "formFactor": "粉包，10公克×15入",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：每份芝麻素13.6毫克、色胺酸350毫克、鈣220毫克、鎂6.9毫克。這是沖泡粉，不是日夜兩包。",
+            "name": "晚安芝麻素EX精萃配方",
+            "price": "momo這次促銷TWD 366，市售573",
+            "pricePerServing": "以促銷價計TWD 24.40",
+            "url": "https://www.momoshop.com.tw/product/15421057"
+          },
+          {
+            "brand": "LAC",
+            "formFactor": "膠囊，60顆",
+            "isThisProduct": false,
+            "keyIngredients": "官網每2粒：紅麴米抽出物660毫克、納豆菌抽出物112毫克、大豆抽出物60毫克、輔酵素Q10 30毫克。",
+            "name": "活性納麴Q10膠囊",
+            "price": "官網售價TWD 1750，會員價1400",
+            "pricePerServing": "以售價每日2粒計，TWD 58.33",
+            "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E5%8A%A0%E7%A2%BC-3/lac-activated/%E6%B4%BB%E6%80%A7%E7%B4%8D%E9%BA%B4q10%E8%86%A0%E5%9B%8A-01403780.html?catId=%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_BeautynSlim"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "品名與促銷應避免血壓或健康數值句子，改寫成日夜營養補給。",
+          "輔酵素Q10與各萃取物毫克應分開標出。目前只有複方總毫克。",
+          "每日約133元偏高，可做較小盒或寫出單日成本。",
+          "日間日本製、夜間台灣製，通路頁應把兩套產地與過敏原寫在同一處。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從LAC官網新品頁追到特賣集11月16日上市轉載與12月14日專櫃優惠。完整成分在官網。製造廠沒有讀到。評價與已售數沒有讀到。競品對照改用芝麻素粉包與同品牌納麴Q10，不再用機能咖啡。",
+        "scoutDate": "2026-12-24"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "含芝麻、魚類、牛奶及麩質之穀物製品。十五歲以下、懷孕或哺乳期間婦女及服用抗凝血藥品之病患不宜食用。日配方沖泡後粉末無法全部溶解。",
+        "fullIngredientList": "日間配方：麥芽糖醇、難消化性麥芽糊精、葡萄籽萃取物、橄欖葉萃取物（橄欖葉萃取物、糊精）、柑橘果汁（糊精、柑橘果汁）、檸檬酸、芹菜粉末、巴西利粉末、薑粉末、石榴汁粉末（石榴果汁、糊精）、天然香料（柑橘）、菱角萃取物（菱角萃取物、糊精）、聖羅勒萃取物（聖羅勒萃取物、麥芽糊精）、蔬菜複合物粉末｛混合蔬菜粉（洋蔥粉末、米糠油、胡蘿蔔粉末）、油脂粉末（糊精、棕櫚油、阿拉伯膠、磷酸氫二鉀、脂肪酸聚合甘油酯、混合濃縮生育醇（抗氧化劑））、酵母菌、發酵酵母萃取物、糊精、米糠油、褐藻萃取物、脂肪酸聚合甘油酯、混合濃縮生育醇（抗氧化劑）｝、甜菊醣苷（甜味劑）、甜菊葉萃取物。夜間配方：橘子粉末（橘子濃縮汁、麥芽糊精）、難消化性麥芽糊精、芝麻萃取物（麥芽糊精、芝麻萃取物）、鰹魚萃取物（糊精、鰹魚萃取物）、亞麻仁萃取物（亞麻仁油、異麥芽寡糖、乾酪素鈉、脂肪酸甘油酯、抗壞血酸鈉（抗氧化劑））、葡萄籽萃取物、橄欖葉萃取物（橄欖葉萃取物、麥芽糊精）、克非爾乳酸菌發酵物（糊精、克非爾乳酸菌發酵物）、香瓜萃取物（麥芽糊精、小麥蛋白、香瓜萃取）、輔酵素Q10。原文抄自LAC官網。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每份440毫克。官網寫葡萄籽、橄欖葉、芹菜、巴西利、薑、菱角、聖羅勒。",
+            "brandedIngredient": "",
+            "name": "日間複方萃取"
+          },
+          {
+            "amountPerServing": "每份775毫克。官網寫難消化性麥芽糊精、芝麻、鰹魚、亞麻仁、葡萄籽、橄欖葉、克非爾、香瓜、輔酵素Q10。",
+            "brandedIngredient": "",
+            "name": "夜間複方"
+          },
+          {
+            "amountPerServing": "待確認。夜間成分有列，毫克沒有單獨寫出。",
+            "brandedIngredient": "",
+            "name": "輔酵素Q10"
+          }
+        ],
+        "suggestedUsage": "日間配方每日1包，以50毫升以上開水沖泡。夜間配方每日1包，隨開水食用。"
+      },
+      "id": "lac-stable-pressure-daynight-powder",
+      "images": [
+        {
+          "caption": "LAC官網的穩雪壓粉末外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.lac.com.tw/dw/image/v2/BCXD_PRD/on/demandware.static/-/Sites-masterCatalog_SITES/zh_TW/dwa7c5ef56/product-images/01407580_261109-2.jpg?sw=545&sh=408&sm=fit"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-16",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj",
+          "https://www.findcoupon.tw/news-25457.htm",
+          "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日間配方日本、夜間配方台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包/盒",
+            "platform": "LAC官網",
+            "price": 1990,
+            "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這盒在2026年11月16日被特賣集寫成全新上市，12月14日專櫃仍稱新品，所以熱度來自上市後的通路露出。官網售價1990元、每日兩包約133元，高於一般單方植萃粉包，也不是超商即飲的價格層。差異是日夜兩套配方放在同一盒，夜間還加鰹魚萃取與輔酵素Q10。機會是分時包裝好說明、成分表完整。風險是品名與促銷句子靠近血壓或健康數值，法規用語要收斂，而且日間原產地日本、夜間原產地台灣，供應要分開看。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用日夜雙效、獨立包裝與無人工色素香料做賣點。",
+            "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "日夜雙效營養補給，日間植萃、夜間芝麻與輔酵素Q10。",
+        "promotions": [
+          "官網售價1990元，新品優惠輸入代碼後1件1592元，每人限1次。",
+          "美麗華專櫃2026-12-14至12-31寫新品限時單件6折。"
+        ]
+      },
+      "names": {
+        "brand": "LAC",
+        "formFactor": "powder",
+        "productEn": "無英文品名。LAC官網品名使用中文。",
+        "productZh": "穩雪壓粉末-日夜雙效配方",
+        "variant": "30包/盒，橘子口味"
+      },
+      "packaging": {
+        "flavours": [
+          "橘子"
+        ],
+        "formFactor": "獨立粉包",
+        "packSize": "30包/盒，日夜各15包",
+        "packagingNotes": "官網寫獨立包裝。請置於25°C以下陰涼乾燥處。",
+        "servings": "15。每日日夜各1包。",
+        "userExperience": "待確認。沒有讀到口味評價。官網寫日配方沖泡後粉末無法全部溶解。",
+        "variants": [
+          "30包/盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "LAC官網、特賣集、找優惠",
+          "summary": "待確認。這次沒有讀到已售數或討論則數。"
+        },
+        "observedDate": "2026-12-24",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "LAC官網",
+          "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "日間與夜間分開配方",
+          "日間含聖羅勒、葡萄籽、橄欖葉等植萃",
+          "夜間含芝麻、亞麻仁萃取與輔酵素Q10",
+          "30包獨立包裝，橘子口味"
+        ],
+        "marketingAngle": "把循環保養拆成早上一包、晚上一包。",
+        "targetAudience": "想用日夜兩包做日常營養補給的成人與樂齡族群。官網寫樂齡生活日常保健。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包/盒",
+        "price": 1990,
+        "priceNote": "代表價用官網售價1990元。每日日間1包加夜間1包，30包為15日份，1990/15=132.67。官網另寫新品優惠輸入代碼後1件1592元，這次不把折扣價當代表價。momo與PChome售價這次沒有讀到。",
+        "pricePerServing": 132.67,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-24",
+        "platforms": [
+          {
+            "platform": "LAC官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "brand_site",
+          "publisher": "LAC",
+          "title": "LAC穩雪壓粉末官網",
+          "url": "https://www.lac.com.tw/zh/brands_lac/lac-wellness/%E7%A9%A9%E9%9B%AA%E5%A3%93%E7%B2%89%E6%9C%AB-%E6%97%A5%E5%A4%9C%E9%9B%99%E6%95%88%E9%85%8D%E6%96%B9-01407580.html?catId=brands_lac_Others",
+          "whatItContributes": "完整成分、食用方式、售價1990元、產地。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "launch_news",
+          "publisher": "特賣集",
+          "title": "特賣集LAC新品優惠",
+          "url": "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj",
+          "whatItContributes": "2026-11-16寫全新上市。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "找優惠",
+          "title": "找優惠美麗華LAC年末優惠",
+          "url": "https://www.findcoupon.tw/news-25457.htm",
+          "whatItContributes": "2026-12-14專櫃仍稱新品上市。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "brand_site",
+          "publisher": "LAC",
+          "title": "LAC新品上市頁",
+          "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E6%96%B0%E5%93%81.html/",
+          "whatItContributes": "官網仍把這款列在新品上市。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "特賣集2026-11-16寫LAC穩雪壓粉末日夜雙效配方全新上市。",
+            "url": "https://tw.sale-events.com/sale/gnc-%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81-%E6%96%B0%E5%93%81%E9%99%90%E6%99%82%E5%84%AA%E6%83%A0%E4%B8%AD-_qV4Mj"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "找優惠2026-12-14寫美麗華LAC專櫃穩雪壓日夜雙效新品上市，限時單件6折。",
+            "url": "https://www.findcoupon.tw/news-25457.htm"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "LAC官網新品上市頁仍列穩雪壓粉末，售價1990元。",
+            "url": "https://www.lac.com.tw/zh/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95/%E4%BF%83%E9%8A%B7%E6%B4%BB%E5%8B%95_%E6%96%B0%E5%93%81.html/"
+          }
+        ],
+        "whyTrending": "2026年11月16日特賣集轉載LAC全新上市，12月14日美麗華專櫃仍把穩雪壓日夜雙效寫成新品上市。"
+      },
+      "vendor": {
+        "brandOwner": "LAC。官網頁尾寫新加坡商利維喜開發股份有限公司台灣分公司。",
+        "manufacturer": "未知。官網寫日間配方原產地日本、夜間配方原產地台灣，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "新加坡商利維喜開發股份有限公司台灣分公司。官網為目前讀到的販售與負責通路。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "肌肉生長、熟齡保養若寫成治療肌少或疾病恢復，有療效宣稱風險。目前讀到的是營養補充句子。",
         "claimedBenefits": [
           "好市多寫每包12公克優質蛋白質，可用於肌肉生長。",
@@ -32305,6 +34576,309 @@
         "brandOwner": "老協珍股份有限公司",
         "manufacturer": "未知。好市多頁把製造/進口商寫成老協珍股份有限公司，沒有另寫工廠名稱。",
         "taiwanImporterOrDistributor": "老協珍股份有限公司。好市多食品業登錄字號 A-129035400-00000-1。國產，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "透亮、美妍若寫成美白、淡斑或治療皮膚疾病，有療效宣稱風險。目前讀到的是保養句子。",
+        "claimedBenefits": [
+          "全聯寫美妍補給由內而外。",
+          "寶雅寫白番茄搭配脂質體穀胱甘肽，主打透亮、抗氧化與美妍保養。",
+          "小三美日寫由內而外打造彈潤透亮好氣色。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "LATIB",
+            "formFactor": "飲品加錠劑，25毫升",
+            "isThisProduct": true,
+            "keyIngredients": "穀胱甘肽毫克待確認。Olive Young Global寫白番茄100毫克。每日1支加2錠。",
+            "name": "白番茄穀胱甘肽飲",
+            "price": "全聯14入TWD 1499",
+            "pricePerServing": "TWD 107.07",
+            "url": "https://pxbox.es.pxmart.com.tw/product/1000112"
+          },
+          {
+            "brand": "Ujuwon",
+            "formFactor": "飲品，25毫升×8包",
+            "isThisProduct": false,
+            "keyIngredients": "水、蔗糖、混合莓果濃縮汁、發酵胚芽酵母、維生素C、白番茄精華等。毫克待確認。",
+            "name": "奇蹟白番茄亮白飲",
+            "price": "官網TWD 1130，原價1500",
+            "pricePerServing": "約TWD 141.25",
+            "url": "https://ujuwon.com.tw/products/ujuwon-miracle-plus-tomato-skin-booster-8s"
+          },
+          {
+            "brand": "東璧堂",
+            "formFactor": "飲品，14包",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫NIPPI魚膠原、維生素C 75000微克、燕窩、穀胱甘肽。穀胱甘肽毫克待確認。",
+            "name": "奇蹟賦活美妍飲",
+            "price": "官網TWD 1480",
+            "pricePerServing": "約TWD 105.71",
+            "url": "https://www.twdongbitang.com/products/miracle-timeless-beauty-essence"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把穀胱甘肽與白番茄毫克寫在台灣包裝上。目前台灣通路只有成分名，無法和有標含量的競品比。",
+          "盒裝每支約107元高於部分單支通路，可做較小盒或寫出單支建議售價。",
+          "雙層瓶是差異，但要寫清楚錠劑與飲品各自的成分，避免消費者以為只有番茄汁。",
+          "美妍句子應停在營養補充，不要寫美白或淡斑。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從全家10月機能飲新聞追到全聯成分表、寶雅評價與韓國4月上市報導。台灣上市日用2026-10-07。穀胱甘肽毫克台灣頁沒有讀到。Dcard有一篇試用心得，沒有把論壇帳號寫進資料。",
+        "scoutDate": "2026-12-24"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全聯寫過敏體質者先確認成分。嬰幼兒、兒童、孕婦與哺乳期婦女請謹慎食用。寶雅寫含穀胱甘肽、牛奶、大豆、魚類及其製品。",
+        "fullIngredientList": "穀胱甘肽飲：紅番茄汁、檸檬汁、麝香葡萄混合濃縮液（麝香葡萄萃取液、綠葡萄濃縮液）、穀胱甘肽（圓酵母發酵）。白番茄錠：葡萄糖、結晶纖維素、維生素C、白番茄濃縮萃取粉、乳糖粉、維生素混合製劑（dl-α-生育酚乙酸酯、變性澱粉、葡萄糖漿粉、二氧化矽）、混合製劑（羥丙基甲基纖維素、二氧化鈦、三乙酸甘油酯、羧甲基纖維素鈣）、硬脂酸鎂、二氧化矽、氧化鋅、羥丙基甲基纖維素、維生素A混合製劑〔葡萄糖漿粉、玉米澱粉、阿拉伯膠、維生素A脂肪酸酯、維生素E（d-α-生育酚）〕、羧甲基纖維素鈉混合製劑（羧甲基纖維素鈉、麥芽糊精、葡萄糖、大豆卵磷脂）、檸檬酸鈉、魚膠原蛋白（低分子魚膠原蛋白）、混合製劑〔糊精、流行鏈球菌發酵物（含透明質酸鈉）〕、彈性蛋白水解物、乳蛋白濃縮物、甘油。原文抄自全聯全電商。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。台灣通路沒有寫毫克。Olive Young Global寫脂質體穀胱甘肽純度90%。",
+            "brandedIngredient": "",
+            "name": "穀胱甘肽"
+          },
+          {
+            "amountPerServing": "Olive Young Global寫含白番茄100毫克。台灣全聯頁沒有寫毫克。",
+            "brandedIngredient": "Vesta Pearl Tomato",
+            "name": "白番茄濃縮萃取"
+          },
+          {
+            "amountPerServing": "每日2錠。樂天免稅寫每錠500毫克，這是錠重，不是萃取物含量。",
+            "brandedIngredient": "",
+            "name": "白番茄錠"
+          }
+        ],
+        "suggestedUsage": "早晨空腹時，將穀胱甘肽飲搭配兩顆白番茄錠一起食用。"
+      },
+      "id": "latib-glutathione-white-tomato-shot",
+      "images": [
+        {
+          "caption": "全聯全電商的LATIB白番茄穀胱甘肽飲外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/00525109/d2c065eed7b44c5599e8b11be316a9da.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-07",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+          "https://www.mnews.tw/story/20261006nm033",
+          "https://www.enetnews.co.kr/news/articleView.html?idxno=48313"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "14入/盒",
+            "platform": "全聯全電商",
+            "price": 1499,
+            "url": "https://pxbox.es.pxmart.com.tw/product/1000112"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "14入/盒",
+            "platform": "momo",
+            "price": 1559,
+            "url": "https://www.momoshop.com.tw/product/15498521"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "單支25毫升",
+            "platform": "寶雅",
+            "price": 119,
+            "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "單支",
+            "platform": "小三美日",
+            "price": 109,
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "韓國2026年4月1日在Olive Young上市，台灣則是2026年10月7日全家新聞寫即日起導入，所以台灣熱度來自超商通路而不是韓國首發當天。全聯14入1499元、每支約107元，接近東璧堂奇蹟賦活美妍飲官網14包1480元的單包價，也和Ujuwon奇蹟白番茄亮白飲八入1130元的單包價同一層。差異是飲品加錠劑同一瓶，不是只有一包精華飲。機會是雙層劑型好拍、超商買得到。風險是穀胱甘肽毫克台灣頁沒有寫，而且美白、淡斑句子容易踩到療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "全聯頁用美妍補給由內而外、每日輕鬆保養做賣點。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/1000112"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "白番茄錠搭配穀胱甘肽飲，早晨空腹一起吃。",
+        "promotions": [
+          "全家上市時寫任選3件299元。",
+          "全聯全電商特價1499元，原價1975元。",
+          "momo 14入這次讀到1559元。"
+        ]
+      },
+      "names": {
+        "brand": "LATIB",
+        "formFactor": "drink",
+        "productEn": "LATIB Glutathione White Tomato Shot",
+        "productZh": "白番茄穀胱甘肽飲",
+        "variant": "25毫升＋白番茄錠2顆，14入"
+      },
+      "packaging": {
+        "flavours": [
+          "番茄檸檬"
+        ],
+        "formFactor": "雙層瓶，下層飲品、上層錠劑",
+        "packSize": "25毫升＋2錠，14入/盒",
+        "packagingNotes": "全聯寫常溫、保存期限18個月。開瓶時注意包裝邊緣。",
+        "servings": "14。每日1支。",
+        "userExperience": "寶雅評價寫口感清新、順滑。Dcard心得寫像番茄汁、價格偏高。",
+        "variants": [
+          "14入/盒",
+          "單支"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "寶雅、小三美日、Dcard",
+          "summary": "寶雅10則評價。小三美日已銷售161。Dcard 2026-10-23有一篇把這款和檸檬橄欖油飲一起寫。"
+        },
+        "observedDate": "2026-12-24",
+        "rankings": [],
+        "soldCount": {
+          "count": "161",
+          "platform": "小三美日",
+          "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "25毫升飲品加2顆白番茄錠的雙層包裝",
+          "穀胱甘肽搭配白番茄萃取",
+          "錠劑另含維生素C、魚膠原蛋白與透明質酸鈉",
+          "全家曾獨家導入，現在藥妝與電商也看得到"
+        ],
+        "marketingAngle": "把韓國Olive Young的晨間shot，做成超商與藥妝都買得到的一小瓶。",
+        "targetAudience": "想用即飲方式做日常美妍補給的成人。通路寫女性、男性、成年。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "14入/盒",
+        "price": 1499,
+        "priceNote": "代表價用全聯全電商特價1499元，原價1975元。每日1支，14支為14份，1499/14=107.07。momo同規格這次讀到1559元。寶雅單支119元、小三美日單支109元。全家上市時寫任選3件299元，單支原價新聞沒有寫出。",
+        "pricePerServing": 107.07,
+        "servings": 14
+      },
+      "reviews": {
+        "commonComplaints": [
+          "Dcard有心得寫價格偏高、口感像番茄汁。",
+          "跨境評價有人寫效果有限、要喝比較久。"
+        ],
+        "commonPraise": [
+          "寶雅評價寫口感清新、順滑。",
+          "寶雅評價寫喝起來像日常保養飲。"
+        ],
+        "observedDate": "2026-12-24",
+        "platforms": [
+          {
+            "platform": "寶雅",
+            "rating": "5",
+            "ratingCount": "10",
+            "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277"
+          },
+          {
+            "platform": "小三美日",
+            "rating": "待確認",
+            "ratingCount": "0",
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "launch_news",
+          "publisher": "卡優新聞",
+          "title": "卡優新聞全家機能飲",
+          "url": "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+          "whatItContributes": "2026-10-07全家導入白番茄穀胱甘肽飲。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "launch_news",
+          "publisher": "鏡新聞",
+          "title": "鏡新聞全家機能飲",
+          "url": "https://www.mnews.tw/story/20261006nm033",
+          "whatItContributes": "交叉確認10月7日全家上架與雙劑型。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商LATIB白番茄穀胱甘肽飲",
+          "url": "https://pxbox.es.pxmart.com.tw/product/1000112",
+          "whatItContributes": "完整成分、食用方式、1499元、錦達貿易。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "launch_news",
+          "publisher": "이넷뉴스",
+          "title": "韓國이넷뉴스上市報導",
+          "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=48313",
+          "whatItContributes": "韓國2026-04-01上市與Olive Young上架。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "寶雅",
+          "title": "寶雅LATIB白番茄穀胱甘肽飲",
+          "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277",
+          "whatItContributes": "單支119元與評價。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "鏡新聞2026-10-07寫全家即日起獨家導入白番茄穀胱甘肽飲，任選3件299元。",
+            "url": "https://www.mnews.tw/story/20261006nm033"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "寶雅線上單支119元，評價5分、10則。",
+            "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "小三美日單支109元，頁面寫已銷售161。",
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+          }
+        ],
+        "whyTrending": "2026年10月7日全家把韓國LATIB白番茄穀胱甘肽飲放進超商，之後全聯、momo、寶雅也看得到盒裝或單支。"
+      },
+      "vendor": {
+        "brandOwner": "LATIB。韓國報導寫品牌由行銷公司營運。",
+        "manufacturer": "NATURAL WAY。樂天免稅與新羅免稅頁寫生產地韓國京畿道抱川市。台灣通路沒有另寫台灣工廠。",
+        "taiwanImporterOrDistributor": "錦達貿易股份有限公司。全聯全電商與小三美日都寫這家為國內負責廠商。"
       }
     },
     {
@@ -32891,6 +35465,283 @@
         "brandOwner": "官網頁尾為塞席爾商美之本國際有限公司台灣分公司。",
         "manufacturer": "未知。這次讀到的商品頁沒有寫製造廠。",
         "taiwanImporterOrDistributor": "塞席爾商美之本國際有限公司台灣分公司。商品在台灣官網、@cosme與蝦皮商城販售。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "花青素與膳食纖維若寫成改善視力或治療疾病，有療效宣稱風險。目前讀到的是成分特色句子。",
+        "claimedBenefits": [
+          "好市多寫含花青素與膳食纖維。",
+          "好市多寫無添加糖、香料、色素，非濃縮還原果汁。",
+          "今購百科寫全素可食。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "純在",
+            "formFactor": "冷藏飲品，1.2公升",
+            "isThisProduct": true,
+            "keyIngredients": "藍莓、水、白木耳漿、蘋果、檸檬。含量待確認。",
+            "name": "藍莓銀耳綜合飲",
+            "price": "賣場TWD 198",
+            "pricePerServing": "待確認",
+            "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+          },
+          {
+            "brand": "光茵樂活",
+            "formFactor": "罐裝，280公克",
+            "isThisProduct": false,
+            "keyIngredients": "水、有機鮮銀耳。官網寫每罐銀耳多醣體588毫克、熱量7.8大卡、糖0公克。",
+            "name": "無糖有機鮮銀耳",
+            "price": "momo六罐TWD 599",
+            "pricePerServing": "以六罐599元計，每罐約TWD 99.83",
+            "url": "https://www.momoshop.com.tw/product/13961520"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "冷藏穀飲，920毫升",
+            "isThisProduct": false,
+            "keyIngredients": "水、燕麥、白薏仁粉、白芝麻醬、銀耳等。920毫升款通路成分見公開整理。",
+            "name": "5白銀耳薏仁穀飲",
+            "price": "萬家福線上促銷TWD 65，原價72",
+            "pricePerServing": "以920毫升一瓶計，促銷價TWD 65",
+            "url": "https://online.uni-prosperity.com.tw/zh/1501406500101.html"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每瓶銀耳含量或膳食纖維克數寫出來。只有寫白木耳漿時，無法和有標多醣的銀耳飲比較。",
+          "若要跟桂格銀耳穀飲的通路價競爭，可做較小瓶或標出每100毫升價格，而不是只賣1.2公升。",
+          "營養標示這次沒有讀到，開發時應把熱量與糖量一併標出，避免無加糖被讀成無糖。",
+          "好市多以外的通路這次沒讀到，若要擴大，需先確認冷藏保存與單瓶售價。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從好市多12月新品與今購百科看到12月21日的藍莓銀耳飲，再對好市價雷達賣場標籤與好市多商品頁。營養標示與每份毫升沒有讀到。同品牌楊枝甘露減糖是既有品項減糖，這次不收。",
+        "scoutDate": "2026-12-24"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "好市多寫本產品與其他含有芹菜類、芒果、奇異果、堅果、大豆製品、芝麻、種子類的產品共用同一產線。冷藏4°C以下，開封後7天內飲用完畢，請勿離開冷藏30分鐘。",
+        "fullIngredientList": "藍莓、水、白木耳漿（水、白木耳）、蘋果、檸檬。原文抄自好市多商品頁。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。成分有列，含量沒有寫出。",
+            "brandedIngredient": "",
+            "name": "藍莓"
+          },
+          {
+            "amountPerServing": "待確認。成分寫白木耳漿（水、白木耳），銀耳多醣毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "白木耳"
+          },
+          {
+            "amountPerServing": "待確認。成分有列，含量沒有寫出。",
+            "brandedIngredient": "",
+            "name": "蘋果、檸檬"
+          }
+        ],
+        "suggestedUsage": "好市多寫可依個人喜好搭配鮮奶飲用。食驗室體驗文寫可拌優格、加麥片或搭豆漿。每日建議杯數官方頁沒有寫。"
+      },
+      "id": "naturalbenefits-blueberry-tremella-drink",
+      "images": [
+        {
+          "caption": "好市多商品頁的純在藍莓銀耳綜合飲外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://www.costco.com.tw/medias/sys_master/images/h90/h44/538228804026398.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-21",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.daybuy.tw/costco/290599/",
+          "https://radar.8890.tw/p/165847",
+          "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "1.2公升",
+            "platform": "好市多賣場",
+            "price": 198,
+            "url": "https://radar.8890.tw/p/165847"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "賣場獨家，官網不公布價格",
+            "platform": "好市多商品頁",
+            "price": null,
+            "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這瓶在2026年12月21日才出現在好市多賣場與追價頁，食驗室也把它列成賣場新品體驗，所以熱度來自通路新上架。賣場1.2公升198元，高於桂格五白銀耳薏仁穀飲920毫升這次萬家福促銷價65元，也和光茵銀耳六罐599元的單罐價不是同一層。差異是藍莓果汁加上白木耳漿，走HPP冷藏，不是加糖銀耳甜湯。機會是好市多會員一次買大瓶、成分表很短。風險是每份毫升、熱量與銀耳含量官方頁都沒有寫，無法和有標多醣的銀耳飲比劑量。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "好市多商品頁用HPP、無加糖、花青素與膳食纖維做賣點。",
+            "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "HPP冷藏藍莓銀耳飲，無加糖，含花青素與膳食纖維。",
+        "promotions": [
+          "好市多賣場價198元。這次沒有讀到折價活動。",
+          "食驗室提供30份新品體驗，截止日寫01/07。"
+        ]
+      },
+      "names": {
+        "brand": "純在",
+        "formFactor": "drink",
+        "productEn": "Natural Benefits Blueberry & Snow Fungus Drink 1.2 L",
+        "productZh": "藍莓銀耳綜合飲",
+        "variant": "1.2公升"
+      },
+      "packaging": {
+        "flavours": [
+          "藍莓銀耳"
+        ],
+        "formFactor": "冷藏瓶裝飲品",
+        "packSize": "1.2公升",
+        "packagingNotes": "好市多寫冷藏4°C以下，開封後7天內飲用完畢。賣場獨家，可Uber Eats外送。",
+        "servings": "待確認。官方頁沒有寫每份毫升。",
+        "userExperience": "待確認。上架後沒有讀到口味評價。",
+        "variants": [
+          "1.2公升"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.trynext.tw/foodlab/",
+          "summary": "食驗室新品體驗申請人數這次讀到13。開箱則數與已售數待確認。"
+        },
+        "observedDate": "2026-12-24",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好市多",
+          "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "HPP超高壓低溫殺菌",
+          "無添加糖、香料、色素，非濃縮還原果汁",
+          "成分含藍莓、白木耳、蘋果、檸檬",
+          "好市多賣場價198元、1.2公升"
+        ],
+        "marketingAngle": "把銀耳從甜湯改成可以倒進杯子的冷藏果汁。",
+        "targetAudience": "想喝無加糖冷藏果汁、也接受銀耳口感的家庭與早餐族群。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "1.2公升",
+        "price": 198,
+        "priceNote": "代表價用好市多賣場198元，出處是今購百科與好市價雷達。好市多商品頁規格欄寫1.2公升 X 16入，今購百科與雷達寫1.2公升，售價對得上單瓶，16入這次沒有對到箱購價。每份毫升與每日杯數官方頁沒有寫，所以份數與每份價格留空。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-24",
+        "platforms": [
+          {
+            "platform": "好市多",
+            "rating": "待確認",
+            "ratingCount": "0",
+            "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847"
+          },
+          {
+            "platform": "食驗室",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.trynext.tw/foodlab/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "好市多",
+          "title": "好市多純在藍莓銀耳綜合飲商品頁",
+          "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Chilled/Natural-Benefits-Blueberry-Snow-Fungus-Drink-12-L/p/165847",
+          "whatItContributes": "成分、HPP、保存方式、製造商與賣場獨家。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "今購百科",
+          "title": "今購百科好市多藍莓銀耳上架紀錄",
+          "url": "https://www.daybuy.tw/costco/290599/",
+          "whatItContributes": "2026-12-21賣場上架與原價198元。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "好市價雷達",
+          "title": "好市價雷達藍莓銀耳價格",
+          "url": "https://radar.8890.tw/p/165847",
+          "whatItContributes": "賣場標籤日期2026-12-21與198元。"
+        },
+        {
+          "accessed": "2026-12-24",
+          "channel": "ecommerce",
+          "publisher": "食驗室",
+          "title": "食驗室新品體驗",
+          "url": "https://www.trynext.tw/foodlab/",
+          "whatItContributes": "賣場新品體驗與申請人數。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "今購百科2026-12-21寫好市多上架，原價198元，容量1.2公升。",
+            "url": "https://www.daybuy.tw/costco/290599/"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "好市價雷達記錄賣場價198元，這次頁面寫12/22標籤仍是198元。",
+            "url": "https://radar.8890.tw/p/165847"
+          },
+          {
+            "observedDate": "2026-12-24",
+            "platform": "other",
+            "signal": "食驗室把純在藍莓銀耳綜合飲列為美式賣場新品體驗，截止日寫01/07，申請人數這次讀到13。",
+            "url": "https://www.trynext.tw/foodlab/"
+          }
+        ],
+        "whyTrending": "2026年12月21日好市多賣場出現這瓶冷藏藍莓銀耳飲，主打HPP、無加糖與花青素、膳食纖維，和既有純在果汁分開。"
+      },
+      "vendor": {
+        "brandOwner": "純在。好市多品牌欄寫 Natural Benefits 純在。",
+        "manufacturer": "金利食安科技股份有限公司。好市多頁製造／委製／進口商寫這家，地址在屏東縣屏東市。這次沒有另外打開工廠登記。",
+        "taiwanImporterOrDistributor": "金利食安科技股份有限公司。成品標示台灣產製，好市多為目前讀到的販售通路。"
       }
     },
     {

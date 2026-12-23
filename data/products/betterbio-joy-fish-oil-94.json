@@ -1,0 +1,287 @@
+{
+  "id": "betterbio-joy-fish-oil-94",
+  "example": false,
+  "names": {
+    "productZh": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+    "productEn": "Joy Fish Oil Concentrate 94% omega-3 rTG Joy Fish Oil with 720 EPA and 240 DHA",
+    "brand": "好好生醫",
+    "formFactor": "capsule",
+    "variant": "60粒"
+  },
+  "vendor": {
+    "brandOwner": "好好生醫。官網負責廠商寫仙女星股份有限公司。",
+    "manufacturer": "未知。官網寫原產地台灣、負責廠商仙女星股份有限公司，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "仙女星股份有限公司。官網地址台北市中山區。成品標示台灣產製。"
+  },
+  "launch": {
+    "launchDate": "2026-11-10",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1",
+      "https://blog.betterbio.com.tw/fish-oil-recommendation/",
+      "https://www.cosme.net.tw/products/130439"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "2025-07-13"
+  },
+  "trend": {
+    "whyTrending": "2026年12月22日品牌辦升級發表會，把魚悅魚油從85%改成94%，新聞隔日仍在寫這場活動。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.nownews.com/news/6902914",
+        "signal": "NOWnews 2026-12-22寫當天舉辦魚悅魚油全新升級記者會。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://howlife.cna.com.tw/financial/20261223s006.aspx",
+        "signal": "中央社好生活2026-12-23寫12月22日舉辦魚油產品升級發表會。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.betterbio.com.tw/pages/joy-fish-oil",
+        "signal": "官網94%單盒標價1750元，原價1880元。",
+        "observedDate": "2026-12-24"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好好生醫官網",
+        "url": "https://www.betterbio.com.tw/pages/joy-fish-oil",
+        "price": 1750,
+        "currency": "TWD",
+        "packSize": "60粒"
+      },
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/130439",
+        "price": 1680,
+        "currency": "TWD",
+        "packSize": "60顆"
+      }
+    ]
+  },
+  "price": {
+    "price": 1750,
+    "currency": "TWD",
+    "packSize": "60粒",
+    "servings": 30,
+    "pricePerServing": 58.33,
+    "priceNote": "代表價用官網單盒1750元。每日2粒、60粒為30份，1750/30=58.33。@cosme與預購頁寫1680元。品牌部落格2026-11-28也寫官網1750元、每日約58元。"
+  },
+  "formula": {
+    "fullIngredientList": "內容物：魚油（魚油、混合濃縮生育醇（抗氧化劑））。膠囊成分：魚明膠、甘油、純水。原文抄自好好生醫官網預購頁。",
+    "keyIngredients": [
+      {
+        "name": "EPA",
+        "brandedIngredient": "VivoMega",
+        "amountPerServing": "每日2粒720毫克。官網。"
+      },
+      {
+        "name": "DHA",
+        "brandedIngredient": "VivoMega",
+        "amountPerServing": "每日2粒240毫克。官網。"
+      },
+      {
+        "name": "Omega-3",
+        "brandedIngredient": "",
+        "amountPerServing": "濃度94%。官網。品牌部落格寫SGS檢驗94.01%。"
+      }
+    ],
+    "suggestedUsage": "每日1次，飯後每次2粒，搭配冷溫開水。一日請勿超過2粒。",
+    "allergensOrWarnings": "含有大豆、魚類及其製品，不適合對其過敏體質者食用。"
+  },
+  "positioning": {
+    "targetAudience": "想補高EPA魚油、也在意膠囊大小與腥味的成人。",
+    "mainSellingPoints": [
+      "Omega-3濃度由85%提升至94%",
+      "每日EPA 720毫克、DHA 240毫克，比例3:1",
+      "純魚明膠膠囊，約1.6公分",
+      "PTP單顆密封"
+    ],
+    "marketingAngle": "把魚油升級寫成濃度、魚膠與單顆密封，並用發表會再講一次新鮮。"
+  },
+  "marketInsight": {
+    "analysis": "94%款在2026年9月已出現在@cosme，官網預購頁寫11月10日出貨，12月22日又辦升級發表會，所以這週熱度來自發表會而不是第一次上架。官網單盒1750元、每日約58元，高於大研德國頂級魚油momo 1320元與達摩本草92%魚油PChome 1190元。差異是濃度寫到94%、膠囊改魚明膠，每日EPA仍是720毫克，和舊款85%的每日毫克相同。機會是高濃度與魚膠對得上在意明膠來源的人。風險是每日成本偏高，而且85%舊款仍在官網販售，消費者可能分不清兩款。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫Omega-3濃度94%，每日含720毫克EPA及240毫克DHA。",
+      "官網寫rTG劑型、純魚明膠膠囊與PTP單顆密封。",
+      "品牌說明升級後濃度由85%提升至94%。"
+    ],
+    "certifications": [
+      "IFOS國際魚油認證",
+      "A.A.無添加認證",
+      "Monde Selection特金獎"
+    ],
+    "claimRiskNote": "若把高EPA寫成改善發炎、穩膚或治療疾病，有療效宣稱風險。目前讀到的是濃度與劑型句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/130439",
+        "rating": "待確認",
+        "ratingCount": "0"
+      },
+      {
+        "platform": "好好生醫官網",
+        "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1",
+        "rating": "待確認",
+        "ratingCount": "0"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-24"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好好生醫官網",
+      "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+    },
+    "discussionVolume": {
+      "summary": "@cosme人氣這次讀到18，心得0篇。發表會新聞有NOWnews、中央社與經濟日報。",
+      "source": "https://www.cosme.net.tw/products/130439"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-24"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "品牌代言人",
+        "platform": "發表會",
+        "url": "https://www.nownews.com/news/6902914"
+      }
+    ],
+    "promotions": [
+      "官網94%單盒1750元，原價1880元。",
+      "預購頁曾寫1680元，預購價1540元，頁面目前顯示完售。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用85%提升至94%、純魚膠與1.6公分小膠囊做賣點。",
+        "url": "https://www.betterbio.com.tw/pages/joy-fish-oil"
+      }
+    ],
+    "keyMessaging": "全新升級94%挪威魚油，純魚膠，每日EPA 720毫克。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+        "brand": "好好生醫",
+        "keyIngredients": "每日2粒EPA 720毫克、DHA 240毫克。濃度94%。",
+        "formFactor": "軟膠囊，60粒",
+        "price": "官網TWD 1750",
+        "pricePerServing": "TWD 58.33",
+        "url": "https://www.betterbio.com.tw/pages/joy-fish-oil",
+        "isThisProduct": true
+      },
+      {
+        "name": "德國頂級魚油",
+        "brand": "大研生醫",
+        "keyIngredients": "每日2粒EPA 576毫克、DHA 384毫克。濃度84%以上。",
+        "formFactor": "軟膠囊，60粒",
+        "price": "momo TWD 1320",
+        "pricePerServing": "TWD 44",
+        "url": "https://www.momoshop.com.tw/product/15278001",
+        "isThisProduct": false
+      },
+      {
+        "name": "92% Omega-3 rTG高濃度魚油EX",
+        "brand": "達摩本草",
+        "keyIngredients": "每日4顆EPA 576毫克、DHA 432毫克。濃度92%。",
+        "formFactor": "軟膠囊，120顆",
+        "price": "PChome TWD 1190",
+        "pricePerServing": "約TWD 39.67",
+        "url": "https://24h.pchome.com.tw/prod/DBDE0H-A900GK1S6",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "軟膠囊",
+    "packSize": "60粒",
+    "servings": "30。每日2粒。",
+    "flavours": [],
+    "variants": ["60粒"],
+    "packagingNotes": "官網寫PTP單顆密封，膠囊約1.6公分，可咬破食用。保存於陰涼乾燥處。",
+    "userExperience": "待確認。94%款這次沒有讀到心得。舊款85%有一則心得寫好入口、無腥味。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若每日EPA與DHA毫克和85%舊款相同，包裝上應同時寫出濃度與每日毫克，避免只靠百分比。",
+      "每日約58元高於大研與達摩的通路價，可做較小盒或寫出每毫克成本。",
+      "魚明膠是和舊款豬膠皮的差異，應在成分表把膠囊來源寫清楚。",
+      "發表會晚於出貨日，通路若要跟進，需先確認現貨規格是94%而不是仍在架的85%。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130439/1/130439_20261202072742ocjWvBNOyX.png",
+      "localPath": "",
+      "caption": "@cosme商品頁的94%魚悅魚油外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "好好生醫94%魚悅魚油預購頁",
+      "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1",
+      "publisher": "好好生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "成分、EPA與DHA、2026-11-10出貨、負責廠商。"
+    },
+    {
+      "title": "好好生醫魚油比較文",
+      "url": "https://blog.betterbio.com.tw/fish-oil-recommendation/",
+      "publisher": "好好生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-11-28已把94%款列為現行規格，官網1750元。"
+    },
+    {
+      "title": "@cosme 94%魚悅魚油",
+      "url": "https://www.cosme.net.tw/products/130439",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "上市日期2026.09.03、價格1680元、尚無心得。"
+    },
+    {
+      "title": "NOWnews升級記者會",
+      "url": "https://www.nownews.com/news/6902914",
+      "publisher": "NOWnews",
+      "channel": "launch_news",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-12-22升級記者會。"
+    },
+    {
+      "title": "中央社升級發表會",
+      "url": "https://howlife.cna.com.tw/financial/20261223s006.aspx",
+      "publisher": "中央社",
+      "channel": "launch_news",
+      "accessed": "2026-12-24",
+      "whatItContributes": "交叉確認12月22日發表會。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-24",
+    "notes": "從12月22日至23日的升級發表會新聞追到官網預購頁與@cosme。@cosme寫2026.09.03，官網寫11月10日出貨，經濟日報把發表會寫成10月22日，與NOWnews、中央社的12月22日不一致。這次上市日用官網出貨日2026-11-10，並標改版。原上市日用舊款@cosme的2025.07.13。製造廠沒有讀到。"
+  }
+}

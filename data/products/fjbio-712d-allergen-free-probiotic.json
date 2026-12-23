@@ -1,0 +1,281 @@
+{
+  "id": "fjbio-712d-allergen-free-probiotic",
+  "example": false,
+  "names": {
+    "productZh": "712D益生菌-克菲爾PLUS",
+    "productEn": "FJ Fengjie Biomedical 712D Probiotics Kefir PLUS",
+    "brand": "FJ豐傑生醫",
+    "formFactor": "powder",
+    "variant": "30包/盒，2026無過敏原升級"
+  },
+  "vendor": {
+    "brandOwner": "豐傑生醫股份有限公司。官網頁尾寫這個公司名。",
+    "manufacturer": "未知。官網寫台灣MIT，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "豐傑生醫股份有限公司。官網地址新北市三重區。成品標示台灣品牌。"
+  },
+  "launch": {
+    "launchDate": "2026-11-05",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/products/130189",
+      "https://www.cosme.net.tw/beautynews/31280",
+      "https://www.fjb100.com/products/probiotics"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "2022-06"
+  },
+  "trend": {
+    "whyTrending": "2026年11月5日@cosme把無過敏原升級款列為新品，舊款標已停產。12月23日新聞仍在寫這次配方革新。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/130189",
+        "signal": "@cosme寫上市日期2026.11.05，容量15/30包，價格778/1280元，舊款712D益生菌-克菲爾PLUS標已停產。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/beautynews/31280",
+        "signal": "@cosme 2026.11.17品牌新聞寫升級零乳糖、100%無過敏原，30包價格NT$1280。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://newsdaily.tw/news/v554osj7sma",
+        "signal": "記者新聞網2026-12-23寫配方全面革新，參考售價1280元／30包。",
+        "observedDate": "2026-12-24"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "豐傑生醫官網",
+        "url": "https://www.fjb100.com/products/probiotics",
+        "price": 1280,
+        "currency": "TWD",
+        "packSize": "30包/盒"
+      },
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/130189",
+        "price": 1280,
+        "currency": "TWD",
+        "packSize": "30包"
+      }
+    ]
+  },
+  "price": {
+    "price": 1280,
+    "currency": "TWD",
+    "packSize": "30包/盒",
+    "servings": 30,
+    "pricePerServing": 42.67,
+    "priceNote": "代表價用@cosme與2026-12-23新聞的30包1280元。每日1包、30包為30份，1280/30=42.67。@cosme另寫15包778元。官網這次頁面顯示美元與售完，沒有重讀到新台幣標價，所以不把官網美元數字當代表價。新聞寫價格維持不變。"
+  },
+  "formula": {
+    "fullIngredientList": "果寡醣粉(非基改玉米澱粉、果寡醣)、乳酸菌(動物雙歧桿菌BAL06、植物乳桿菌LP28(專利菌株)、鼠李糖乳桿菌LRH113(專利菌株)、熱去活克菲爾乳桿菌M1、醱酵乳桿菌LF26、副乾酪乳桿菌LPC12、鼠李糖乳桿菌LRH10、長雙歧桿菌BL986、嗜酸乳桿菌LA1063、玉米來源可溶性纖維)、β-葡聚醣。原文抄自豐傑生醫官網一般版。加強版成分另列，不併進這份。",
+    "keyIngredients": [
+      {
+        "name": "活菌",
+        "brandedIngredient": "SYNPACK",
+        "amountPerServing": "2年效期保證每包250億。官網。"
+      },
+      {
+        "name": "克菲爾乳桿菌M1後生元",
+        "brandedIngredient": "克菲爾乳桿菌M1",
+        "amountPerServing": "每包200億。官網與@cosme新聞。"
+      },
+      {
+        "name": "β-葡聚醣",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列，毫克沒有寫出。新聞寫用來取代舊款半乳寡醣。"
+      }
+    ],
+    "suggestedUsage": "每日1包，可任一時間搭配冷水食用。官網寫水溫勿超過40°C。",
+    "allergensOrWarnings": "官網寫100%無過敏原、無乳糖、全素。政府表列16項過敏原皆檢驗通過。有特殊情況者使用前請先諮詢醫師、營養師。"
+  },
+  "positioning": {
+    "targetAudience": "在意乳糖、過敏原或全素飲食的成人與家庭。官網也寫孕婦小孩可參考添加物檢驗。",
+    "mainSellingPoints": [
+      "2026升級為非乳源發酵，無乳糖、全素",
+      "每包保證250億活菌，後生元200億克菲爾M1",
+      "益生元改為β-葡聚醣",
+      "30包參考售價1280元，新聞寫價格不變"
+    ],
+    "marketingAngle": "把既有益生菌改成乳糖不耐與全素也能選的無過敏原配方。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年11月5日由@cosme列為新品，11月17日品牌新聞寫升級完成，12月23日新聞仍在重述配方革新，所以熱度來自改版而不是第一次出現這個品名。30包1280元、每日約43元，高於健康好時光純淨暢快益生菌先前日報的單盒價，也和大研1000億益生菌官網優惠價1199元接近。差異是非乳源發酵加上β-葡聚醣，舊款已在@cosme標停產。機會是全素與無乳糖句子好懂，菌株編號有寫。風險是這是2022年起的系列改版，貨架上可能還有舊包裝，而且β-葡聚醣毫克官方頁沒有寫。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫100%無過敏原、無乳糖、全素。",
+      "官網寫2年效期保證每包250億活菌，並添加200億克菲爾M1後生元。",
+      "新聞寫有助調整體質、維持消化道機能、使排便順暢。"
+    ],
+    "certifications": [
+      "A.A. 100%無添加驗證"
+    ],
+    "claimRiskNote": "調整體質、排便順暢若寫成治療腸道疾病，有療效宣稱風險。目前讀到的是營養補給句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "豐傑生醫官網",
+        "url": "https://www.fjb100.com/products/probiotics",
+        "rating": "5.0",
+        "ratingCount": "3237"
+      },
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/130189",
+        "rating": "待確認",
+        "ratingCount": "人氣64"
+      }
+    ],
+    "commonPraise": [
+      "官網評價分數這次讀到5.0、3237則，但沒有把新舊配方分開。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-24"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "豐傑生醫官網",
+      "url": "https://www.fjb100.com/products/probiotics"
+    },
+    "discussionVolume": {
+      "summary": "@cosme人氣64、升火11、買過1。官網評價3237則含改版前累積。已售數待確認。",
+      "source": "https://www.cosme.net.tw/products/130189"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-24"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "@cosme與新聞寫30包參考售價1280元，新聞寫升級後價格不變。",
+      "官網這次寫單筆滿2500現折200，截止寫01/03。這次不把滿額折當代表價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用100%無過敏原、無乳糖、全素與250億保證菌數做賣點。",
+        "url": "https://www.fjb100.com/products/probiotics"
+      }
+    ],
+    "keyMessaging": "2026升級無過敏原配方，全素、無乳糖，每日1包。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "712D益生菌-克菲爾PLUS",
+        "brand": "FJ豐傑生醫",
+        "keyIngredients": "每包保證活菌250億、後生元200億。β-葡聚醣毫克待確認。",
+        "formFactor": "粉包，30包",
+        "price": "@cosme與新聞TWD 1280",
+        "pricePerServing": "TWD 42.67",
+        "url": "https://www.fjb100.com/products/probiotics",
+        "isThisProduct": true
+      },
+      {
+        "name": "1000億益生菌粉包PLUS+",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫1000億活菌、8支菌株。每日1包、30包。",
+        "formFactor": "粉包，30包",
+        "price": "官網優惠價TWD 1199，建議售價1799。momo這次也讀到限時947元。",
+        "pricePerServing": "以官網優惠價1199計，TWD 39.97",
+        "url": "https://www.daikenshop.com/product.php?code=4710255450760",
+        "isThisProduct": false
+      },
+      {
+        "name": "純淨暢快益生菌",
+        "brand": "健康好時光",
+        "keyIngredients": "先前日報：八合一複合益生菌，每包總菌數待確認。每日1包、30包。",
+        "formFactor": "粉包，30包",
+        "price": "先前日報2026-12-10 Yahoo TWD 299",
+        "pricePerServing": "TWD 9.97",
+        "url": "https://tw.buy.yahoo.com/gdsale/%E7%B5%B1%E4%B8%80-%E5%81%A5%E5%BA%B7%E5%A5%BD%E6%99%82%E5%85%89%E7%B4%94-%E6%B7%A8%E6%9A%A2%E5%BF%AB%E7%9B%8A%E7%94%9F%E8%8F%8C-30%E5%8C%85-30%E5%A4%A9%E4%BB%BD-1%E7%9B%92-12071988.html",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉包",
+    "packSize": "30包/盒",
+    "servings": "30。每日1包。",
+    "flavours": [
+      "待確認"
+    ],
+    "variants": [
+      "30包一般版",
+      "30包調整體質加強版",
+      "15包"
+    ],
+    "packagingNotes": "官網寫置於室內陰涼乾燥通風處，開封後密封並於1個月內食用完畢。一般版效期頁面寫2028/09/14，加強版寫2028/10/18。",
+    "userExperience": "待確認。這次沒有把新配方的口味評價分開讀到。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "改版後應在包裝寫清楚這是無過敏原新配方，避免和已停產舊款混在同一貨架。",
+      "β-葡聚醣毫克應標出。目前只有成分名，無法和有寫益生元含量的競品比。",
+      "每日約43元高於部分通路益生菌，可寫出每百億活菌成本，而不只寫總菌數。",
+      "若舊款仍在通路，應把停產與新配方的菌株表分開，避免消費者以為只是換包裝。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130189/1/130189_20261111084127zRBbdGAClD.jpg",
+      "localPath": "",
+      "caption": "@cosme商品頁的712D益生菌-克菲爾PLUS外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "@cosme 712D益生菌-克菲爾PLUS",
+      "url": "https://www.cosme.net.tw/products/130189",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "上市日期2026.11.05、舊款已停產、30包1280元。"
+    },
+    {
+      "title": "@cosme豐傑升級新聞",
+      "url": "https://www.cosme.net.tw/beautynews/31280",
+      "publisher": "@cosme",
+      "channel": "brand_pr",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026.11.17寫升級零乳糖與無過敏原，價格1280元。"
+    },
+    {
+      "title": "豐傑生醫官網712D益生菌",
+      "url": "https://www.fjb100.com/products/probiotics",
+      "publisher": "豐傑生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-24",
+      "whatItContributes": "完整成分、食用方式、保證菌數、2026升級說明。"
+    },
+    {
+      "title": "記者新聞網豐傑配方革新",
+      "url": "https://newsdaily.tw/news/v554osj7sma",
+      "publisher": "記者新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-12-23仍寫配方革新與參考售價1280元。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-24",
+    "notes": "從12月23日配方革新新聞追到@cosme上市日期2026.11.05、11月17日品牌新聞與官網成分表。這是2022年6月起系列的改版，舊款在@cosme標已停產。12月14日曾因沒有和第二個獨立日期對成同一天而不收；這次用@cosme單日，並用11月17日新聞與官網現行成分交叉。官網這次顯示售完與美元價，代表價用@cosme與新聞的1280元。製造廠沒有讀到。"
+  }
+}

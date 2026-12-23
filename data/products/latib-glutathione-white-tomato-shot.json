@@ -1,0 +1,298 @@
+{
+  "id": "latib-glutathione-white-tomato-shot",
+  "example": false,
+  "names": {
+    "productZh": "白番茄穀胱甘肽飲",
+    "productEn": "LATIB Glutathione White Tomato Shot",
+    "brand": "LATIB",
+    "formFactor": "drink",
+    "variant": "25毫升＋白番茄錠2顆，14入"
+  },
+  "vendor": {
+    "brandOwner": "LATIB。韓國報導寫品牌由行銷公司營運。",
+    "manufacturer": "NATURAL WAY。樂天免稅與新羅免稅頁寫生產地韓國京畿道抱川市。台灣通路沒有另寫台灣工廠。",
+    "taiwanImporterOrDistributor": "錦達貿易股份有限公司。全聯全電商與小三美日都寫這家為國內負責廠商。"
+  },
+  "launch": {
+    "launchDate": "2026-10-07",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+      "https://www.mnews.tw/story/20261006nm033",
+      "https://www.enetnews.co.kr/news/articleView.html?idxno=48313"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月7日全家把韓國LATIB白番茄穀胱甘肽飲放進超商，之後全聯、momo、寶雅也看得到盒裝或單支。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.mnews.tw/story/20261006nm033",
+        "signal": "鏡新聞2026-10-07寫全家即日起獨家導入白番茄穀胱甘肽飲，任選3件299元。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277",
+        "signal": "寶雅線上單支119元，評價5分、10則。",
+        "observedDate": "2026-12-24"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141",
+        "signal": "小三美日單支109元，頁面寫已銷售161。",
+        "observedDate": "2026-12-24"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1000112",
+        "price": 1499,
+        "currency": "TWD",
+        "packSize": "14入/盒"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15498521",
+        "price": 1559,
+        "currency": "TWD",
+        "packSize": "14入/盒"
+      },
+      {
+        "platform": "寶雅",
+        "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277",
+        "price": 119,
+        "currency": "TWD",
+        "packSize": "單支25毫升"
+      },
+      {
+        "platform": "小三美日",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141",
+        "price": 109,
+        "currency": "TWD",
+        "packSize": "單支"
+      }
+    ]
+  },
+  "price": {
+    "price": 1499,
+    "currency": "TWD",
+    "packSize": "14入/盒",
+    "servings": 14,
+    "pricePerServing": 107.07,
+    "priceNote": "代表價用全聯全電商特價1499元，原價1975元。每日1支，14支為14份，1499/14=107.07。momo同規格這次讀到1559元。寶雅單支119元、小三美日單支109元。全家上市時寫任選3件299元，單支原價新聞沒有寫出。"
+  },
+  "formula": {
+    "fullIngredientList": "穀胱甘肽飲：紅番茄汁、檸檬汁、麝香葡萄混合濃縮液（麝香葡萄萃取液、綠葡萄濃縮液）、穀胱甘肽（圓酵母發酵）。白番茄錠：葡萄糖、結晶纖維素、維生素C、白番茄濃縮萃取粉、乳糖粉、維生素混合製劑（dl-α-生育酚乙酸酯、變性澱粉、葡萄糖漿粉、二氧化矽）、混合製劑（羥丙基甲基纖維素、二氧化鈦、三乙酸甘油酯、羧甲基纖維素鈣）、硬脂酸鎂、二氧化矽、氧化鋅、羥丙基甲基纖維素、維生素A混合製劑〔葡萄糖漿粉、玉米澱粉、阿拉伯膠、維生素A脂肪酸酯、維生素E（d-α-生育酚）〕、羧甲基纖維素鈉混合製劑（羧甲基纖維素鈉、麥芽糊精、葡萄糖、大豆卵磷脂）、檸檬酸鈉、魚膠原蛋白（低分子魚膠原蛋白）、混合製劑〔糊精、流行鏈球菌發酵物（含透明質酸鈉）〕、彈性蛋白水解物、乳蛋白濃縮物、甘油。原文抄自全聯全電商。",
+    "keyIngredients": [
+      {
+        "name": "穀胱甘肽",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。台灣通路沒有寫毫克。Olive Young Global寫脂質體穀胱甘肽純度90%。"
+      },
+      {
+        "name": "白番茄濃縮萃取",
+        "brandedIngredient": "Vesta Pearl Tomato",
+        "amountPerServing": "Olive Young Global寫含白番茄100毫克。台灣全聯頁沒有寫毫克。"
+      },
+      {
+        "name": "白番茄錠",
+        "brandedIngredient": "",
+        "amountPerServing": "每日2錠。樂天免稅寫每錠500毫克，這是錠重，不是萃取物含量。"
+      }
+    ],
+    "suggestedUsage": "早晨空腹時，將穀胱甘肽飲搭配兩顆白番茄錠一起食用。",
+    "allergensOrWarnings": "全聯寫過敏體質者先確認成分。嬰幼兒、兒童、孕婦與哺乳期婦女請謹慎食用。寶雅寫含穀胱甘肽、牛奶、大豆、魚類及其製品。"
+  },
+  "positioning": {
+    "targetAudience": "想用即飲方式做日常美妍補給的成人。通路寫女性、男性、成年。",
+    "mainSellingPoints": [
+      "25毫升飲品加2顆白番茄錠的雙層包裝",
+      "穀胱甘肽搭配白番茄萃取",
+      "錠劑另含維生素C、魚膠原蛋白與透明質酸鈉",
+      "全家曾獨家導入，現在藥妝與電商也看得到"
+    ],
+    "marketingAngle": "把韓國Olive Young的晨間shot，做成超商與藥妝都買得到的一小瓶。"
+  },
+  "marketInsight": {
+    "analysis": "韓國2026年4月1日在Olive Young上市，台灣則是2026年10月7日全家新聞寫即日起導入，所以台灣熱度來自超商通路而不是韓國首發當天。全聯14入1499元、每支約107元，接近東璧堂奇蹟賦活美妍飲官網14包1480元的單包價，也和Ujuwon奇蹟白番茄亮白飲八入1130元的單包價同一層。差異是飲品加錠劑同一瓶，不是只有一包精華飲。機會是雙層劑型好拍、超商買得到。風險是穀胱甘肽毫克台灣頁沒有寫，而且美白、淡斑句子容易踩到療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "全聯寫美妍補給由內而外。",
+      "寶雅寫白番茄搭配脂質體穀胱甘肽，主打透亮、抗氧化與美妍保養。",
+      "小三美日寫由內而外打造彈潤透亮好氣色。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "透亮、美妍若寫成美白、淡斑或治療皮膚疾病，有療效宣稱風險。目前讀到的是保養句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "寶雅",
+        "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277",
+        "rating": "5",
+        "ratingCount": "10"
+      },
+      {
+        "platform": "小三美日",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141",
+        "rating": "待確認",
+        "ratingCount": "0"
+      }
+    ],
+    "commonPraise": [
+      "寶雅評價寫口感清新、順滑。",
+      "寶雅評價寫喝起來像日常保養飲。"
+    ],
+    "commonComplaints": [
+      "Dcard有心得寫價格偏高、口感像番茄汁。",
+      "跨境評價有人寫效果有限、要喝比較久。"
+    ],
+    "observedDate": "2026-12-24"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "161",
+      "platform": "小三美日",
+      "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+    },
+    "discussionVolume": {
+      "summary": "寶雅10則評價。小三美日已銷售161。Dcard 2026-10-23有一篇把這款和檸檬橄欖油飲一起寫。",
+      "source": "寶雅、小三美日、Dcard"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-24"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "全家上市時寫任選3件299元。",
+      "全聯全電商特價1499元，原價1975元。",
+      "momo 14入這次讀到1559元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "全聯頁用美妍補給由內而外、每日輕鬆保養做賣點。",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1000112"
+      }
+    ],
+    "keyMessaging": "白番茄錠搭配穀胱甘肽飲，早晨空腹一起吃。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "白番茄穀胱甘肽飲",
+        "brand": "LATIB",
+        "keyIngredients": "穀胱甘肽毫克待確認。Olive Young Global寫白番茄100毫克。每日1支加2錠。",
+        "formFactor": "飲品加錠劑，25毫升",
+        "price": "全聯14入TWD 1499",
+        "pricePerServing": "TWD 107.07",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1000112",
+        "isThisProduct": true
+      },
+      {
+        "name": "奇蹟白番茄亮白飲",
+        "brand": "Ujuwon",
+        "keyIngredients": "水、蔗糖、混合莓果濃縮汁、發酵胚芽酵母、維生素C、白番茄精華等。毫克待確認。",
+        "formFactor": "飲品，25毫升×8包",
+        "price": "官網TWD 1130，原價1500",
+        "pricePerServing": "約TWD 141.25",
+        "url": "https://ujuwon.com.tw/products/ujuwon-miracle-plus-tomato-skin-booster-8s",
+        "isThisProduct": false
+      },
+      {
+        "name": "奇蹟賦活美妍飲",
+        "brand": "東璧堂",
+        "keyIngredients": "官網寫NIPPI魚膠原、維生素C 75000微克、燕窩、穀胱甘肽。穀胱甘肽毫克待確認。",
+        "formFactor": "飲品，14包",
+        "price": "官網TWD 1480",
+        "pricePerServing": "約TWD 105.71",
+        "url": "https://www.twdongbitang.com/products/miracle-timeless-beauty-essence",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "雙層瓶，下層飲品、上層錠劑",
+    "packSize": "25毫升＋2錠，14入/盒",
+    "servings": "14。每日1支。",
+    "flavours": ["番茄檸檬"],
+    "variants": ["14入/盒", "單支"],
+    "packagingNotes": "全聯寫常溫、保存期限18個月。開瓶時注意包裝邊緣。",
+    "userExperience": "寶雅評價寫口感清新、順滑。Dcard心得寫像番茄汁、價格偏高。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把穀胱甘肽與白番茄毫克寫在台灣包裝上。目前台灣通路只有成分名，無法和有標含量的競品比。",
+      "盒裝每支約107元高於部分單支通路，可做較小盒或寫出單支建議售價。",
+      "雙層瓶是差異，但要寫清楚錠劑與飲品各自的成分，避免消費者以為只有番茄汁。",
+      "美妍句子應停在營養補充，不要寫美白或淡斑。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/00525109/d2c065eed7b44c5599e8b11be316a9da.jpg",
+      "localPath": "",
+      "caption": "全聯全電商的LATIB白番茄穀胱甘肽飲外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "卡優新聞全家機能飲",
+      "url": "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+      "publisher": "卡優新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-24",
+      "whatItContributes": "2026-10-07全家導入白番茄穀胱甘肽飲。"
+    },
+    {
+      "title": "鏡新聞全家機能飲",
+      "url": "https://www.mnews.tw/story/20261006nm033",
+      "publisher": "鏡新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-24",
+      "whatItContributes": "交叉確認10月7日全家上架與雙劑型。"
+    },
+    {
+      "title": "全聯全電商LATIB白番茄穀胱甘肽飲",
+      "url": "https://pxbox.es.pxmart.com.tw/product/1000112",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "完整成分、食用方式、1499元、錦達貿易。"
+    },
+    {
+      "title": "韓國이넷뉴스上市報導",
+      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=48313",
+      "publisher": "이넷뉴스",
+      "channel": "launch_news",
+      "accessed": "2026-12-24",
+      "whatItContributes": "韓國2026-04-01上市與Olive Young上架。"
+    },
+    {
+      "title": "寶雅LATIB白番茄穀胱甘肽飲",
+      "url": "https://www.poyabuy.com.tw/SalePage/Index/12237277",
+      "publisher": "寶雅",
+      "channel": "ecommerce",
+      "accessed": "2026-12-24",
+      "whatItContributes": "單支119元與評價。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2026-12-24",
+    "notes": "從全家10月機能飲新聞追到全聯成分表、寶雅評價與韓國4月上市報導。台灣上市日用2026-10-07。穀胱甘肽毫克台灣頁沒有讀到。Dcard有一篇試用心得，沒有把論壇帳號寫進資料。"
+  }
+}
