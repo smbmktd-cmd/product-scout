@@ -1,0 +1,299 @@
+{
+  "id": "drcink-oryza-ceramide-ex-plus",
+  "example": false,
+  "names": {
+    "productZh": "米粹姬光素EX(升級版)",
+    "productEn": "Oryza Ceramide EX",
+    "brand": "DR.CINK 達特聖克",
+    "formFactor": "powder",
+    "variant": "30包"
+  },
+  "vendor": {
+    "brandOwner": "達特聖克國際股份有限公司。官網地址高雄市左營區曾子路116號3樓。",
+    "manufacturer": "未知。官網寫通過GMP認證日本工廠製造，沒有寫出工廠名稱。",
+    "taiwanImporterOrDistributor": "達特聖克國際股份有限公司。商工登記有進出口資格，官網由原廠直營。"
+  },
+  "launch": {
+    "launchDate": "2026-04-09",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/products/127743",
+      "https://money.udn.com/money/story/11799/9932188",
+      "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "2022-09-01"
+  },
+  "trend": {
+    "whyTrending": "2026年4月升級上市後，12月品牌再公開每份神經醯胺含量，並把丹波新米做成歲末溝通，@cosme營養補給榜仍看得到這款。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/127743",
+        "signal": "@cosme寫上市日期2026.04.09，指數4.5、人氣879、心得10篇，營養補給排行榜NO.9。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/14837630",
+        "signal": "momo升級版30包這次折後價1055元，市售價2980元。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "other",
+        "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29",
+        "signal": "壹蘋2026-12-24寫升級版30包1390元，並公開每份60毫克米萃取、神經醯胺1800微克。",
+        "observedDate": "2026-12-25"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日本",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "DR.CINK官網",
+        "url": "https://www.drcink.com.hk/products/oryza",
+        "price": 1390,
+        "currency": "TWD",
+        "packSize": "30包"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/14837630",
+        "price": 1055,
+        "currency": "TWD",
+        "packSize": "30包"
+      }
+    ]
+  },
+  "price": {
+    "price": 1390,
+    "currency": "TWD",
+    "packSize": "30包",
+    "servings": 30,
+    "pricePerServing": 46.33,
+    "priceNote": "代表價用官網與新聞寫的1390元。每日1包時一盒30份，每份約46.33元。官網也寫加強可每日2包，若每日2包則一盒15份。momo這次折後1055元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。官方頁與新聞列出日本專利米萃取神經醯胺、日本專利秋葵籽萃取、日本專利鰹魚彈力蛋白、魚膠原蛋白、玻尿酸、維生素C與B群，桃子風味粉末。完整原料順序與輔料沒有讀到包裝原文。",
+    "keyIngredients": [
+      {
+        "name": "米萃取原料",
+        "brandedIngredient": "ORYZA CERAMIDE",
+        "amountPerServing": "60毫克，其中神經醯胺1800微克。經濟日報與壹蘋都這樣寫。"
+      },
+      {
+        "name": "秋葵籽萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。升級配方有列，毫克沒有寫出。"
+      },
+      {
+        "name": "鰹魚彈力蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。升級配方有列，毫克沒有寫出。"
+      },
+      {
+        "name": "魚膠原蛋白、玻尿酸、維生素C、維生素B群",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網有列，含量沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "官網寫每日1包即可。新聞寫每日空腹食用1包，加強可每日2包。@cosme心得寫一包約1.5公克。",
+    "allergensOrWarnings": "momo寫葷食。含魚膠原與鰹魚彈力蛋白。完整過敏原標示這次沒有讀到包裝原文，寫待確認。"
+  },
+  "positioning": {
+    "targetAudience": "想補口服神經醯胺、也接受粉末劑型的熟齡與輕保養族群。",
+    "mainSellingPoints": [
+      "日本專利米萃取神經醯胺，每份60毫克米萃取、神經醯胺1800微克",
+      "升級新增秋葵籽萃取與鰹魚彈力蛋白",
+      "日本GMP工廠製造",
+      "30包1390元，桃子風味"
+    ],
+    "marketingAngle": "把第一代米粹改成公開每份含量的升級粉，再用日本產地故事延長討論。"
+  },
+  "marketInsight": {
+    "analysis": "升級版在2026年4月9日才出現在@cosme，12月新聞又把每份含量與丹波產地拿出來講，所以現在的熱度來自改版後的資訊溝通，不是2022年第一代的舊聞。官網30包1390元、每日1包約46元，高於通路常見的單方神經醯胺粉或膠原粉。差異是米來源神經醯胺之外又加上秋葵籽與鰹魚彈力蛋白，而且是日本製造進口。機會是每份含量寫得比多數美妍粉清楚。風險是完整成分表這次沒有抄到，秋葵籽與彈力蛋白毫克也還沒公開，幫助入睡這類句子也有宣稱風險。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫日本製專利植物神經醯胺，幫助維持健康狀態。",
+      "官網寫添加魚膠原蛋白與玻尿酸，含維生素C與B群。",
+      "@cosme商品說明寫秋葵籽萃取有養妍美容、青春呵護、幫助入睡等日本專利機能。"
+    ],
+    "certifications": [
+      "日本GMP工廠製造（官網說法）",
+      "SGS 410項農藥檢測未檢出（@cosme商品說明）"
+    ],
+    "claimRiskNote": "幫助入睡、青春呵護若寫成治療失眠或抗老療效，有宣稱風險。目前讀到的是品牌與通路說明。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/127743",
+        "rating": "4.5",
+        "ratingCount": "10"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/14837630",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "桃子味、粉末細、比較沒有膠原腥味。",
+      "撕開可直接吃，方便攜帶。"
+    ],
+    "commonComplaints": [
+      "有人覺得桃子味很淡，帶一點藥粉味。",
+      "有人說還沒吃夠久，看不出效果。"
+    ],
+    "observedDate": "2026-12-25"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/14837630"
+    },
+    "discussionVolume": {
+      "summary": "@cosme人氣879、升火17、買過4、心得10篇。",
+      "source": "https://www.cosme.net.tw/products/127743"
+    },
+    "rankings": [
+      {
+        "platform": "@cosme",
+        "list": "營養補給排行榜",
+        "rank": "9",
+        "url": "https://www.cosme.net.tw/products/127743"
+      }
+    ],
+    "observedDate": "2026-12-25"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網定價1390元，頁面另寫原價2980元。",
+      "momo這次折後價1055元。",
+      "官網寫少量現貨，第二批貨先前寫11月底到貨。"
+    ],
+    "adCreatives": [
+      {
+        "description": "12月新聞用每份神經醯胺含量與丹波種米行程做溝通。",
+        "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29"
+      }
+    ],
+    "keyMessaging": "日本專利米神經醯胺升級版，每份含量寫清楚，桃子風味粉末。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "米粹姬光素EX(升級版)",
+        "brand": "DR.CINK 達特聖克",
+        "keyIngredients": "米萃取60毫克（神經醯胺1800微克）、秋葵籽萃取、鰹魚彈力蛋白、魚膠原、玻尿酸、維生素C與B群。後幾項毫克待確認。",
+        "formFactor": "粉末，30包",
+        "price": "官網TWD 1390",
+        "pricePerServing": "TWD 46.33",
+        "url": "https://www.drcink.com.hk/products/oryza",
+        "isThisProduct": true
+      },
+      {
+        "name": "潤姬桃子",
+        "brand": "URUHIME",
+        "keyIngredients": "樂天屈臣氏頁寫大米胚芽萃取物（含神經醯胺）、魚來源膠原蛋白、桃子果汁粉、維生素C與B群。神經醯胺微克這次沒有對到。",
+        "formFactor": "粉末，1.5克×30條",
+        "price": "屈臣氏／樂天約TWD 1240",
+        "pricePerServing": "以30條1240元計，每條約TWD 41.33",
+        "url": "https://www.rakuten.com.tw/shop/watsons/product/245527/",
+        "isThisProduct": false
+      },
+      {
+        "name": "潤漾姬玄米萃取(含神經醯胺)細顆粒",
+        "brand": "YBC",
+        "keyIngredients": "康是美寫玄米萃取含神經醯胺，3克×30包。毫克這次沒有對到。",
+        "formFactor": "細顆粒，30包",
+        "price": "康是美TWD 1080",
+        "pricePerServing": "以30包1080元計，每包TWD 36",
+        "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/606482",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉末條包",
+    "packSize": "30包",
+    "servings": "30（每日1包）",
+    "flavours": ["桃子"],
+    "variants": ["30包"],
+    "packagingNotes": "獨立條包。@cosme心得寫一包約1.5公克。",
+    "userExperience": "@cosme心得多寫桃子味、粉末細、可直接入口。也有人覺得味道淡、帶藥粉感。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把秋葵籽萃取與鰹魚彈力蛋白的每份毫克寫出來，才能和只標神經醯胺的競品比較。",
+      "完整原料順序應公開在台灣通路頁，避免只靠新聞列出主原料。",
+      "若要跟潤姬桃子、YBC潤漾姬的每包30到40元帶競爭，需要說明多出來的專利原料對應什麼價格。",
+      "幫助入睡這類機能句子應改成營養補充語氣，避免被讀成助眠療效。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/127743/1/127743_20260421085750PrcSTBqiwo.jpg",
+      "localPath": "",
+      "caption": "@cosme產品頁的米粹姬光素EX升級版外觀。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "@cosme米粹姬光素EX升級版",
+      "url": "https://www.cosme.net.tw/products/127743",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "上市日期2026.04.09、第一代2022-09-01已停產、評價與口感。"
+    },
+    {
+      "title": "DR.CINK米粹PLUS官網",
+      "url": "https://www.drcink.com.hk/products/oryza",
+      "publisher": "DR.CINK",
+      "channel": "brand_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "定價1390元、日本製造、食用方式與主要營養成分。"
+    },
+    {
+      "title": "經濟日報米粹PLUS含量報導",
+      "url": "https://money.udn.com/money/story/11799/9932188",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026年4月配方升級、每份60毫克米萃取與神經醯胺1800微克。"
+    },
+    {
+      "title": "壹蘋新聞網米粹升級報導",
+      "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29",
+      "publisher": "壹蘋新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-12-24仍在寫升級配方與1390元售價。"
+    },
+    {
+      "title": "momo米粹姬光素EX升級版",
+      "url": "https://www.momoshop.com.tw/product/14837630",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "通路折後價與日本原裝標示。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-25",
+    "notes": "從12月24日壹蘋與稍早經濟日報看到米粹PLUS升級，再對@cosme上市日2026.04.09與官網售價。第一代2022-09-01已停產，這次收的是配方升級版。完整成分順序沒有讀到包裝原文，配方欄寫待確認。"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "id": "hongmao-eysberry-glow-drink",
+  "example": false,
+  "names": {
+    "productZh": "適倍利黑醋栗玻尿酸水光飲",
+    "productEn": "Eysberry Glow Drink",
+    "brand": "弘茂生技",
+    "formFactor": "drink",
+    "variant": "25毫升"
+  },
+  "vendor": {
+    "brandOwner": "弘茂生技。官網品牌頁寫EysBerry。",
+    "manufacturer": "未知。官網沒有寫出這款水光飲的工廠名。",
+    "taiwanImporterOrDistributor": "弘茂生技。官網電話03-3313741。成品標示台灣品牌，這次沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-03-11",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a",
+      "https://views.learneating.com/rd-test/hongmao-eysberry/",
+      "https://adriannelife.com/blog/eysberry"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "2021-01"
+  },
+  "trend": {
+    "whyTrending": "2026年3月官方把精華飲升級成加水光與玻尿酸的水光飲，6月營養師實測、12月@cosme與團購文仍在推這款。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a",
+        "signal": "官網舊團購頁寫優惠期間2026/3/11至3/22，並寫精華飲升級為水光飲。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://adriannelife.com/blog/eysberry",
+        "signal": "團購部落格2026-10-20仍寫精華飲全面升級為水光飲，下次開團2027/1/12。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/beautynews/31369",
+        "signal": "@cosme 2026-12-08品牌情報再寫水光飲的莓果、玻尿酸與葉黃素。",
+        "observedDate": "2026-12-25"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "弘茂官網",
+        "url": "https://www.hmb.com.tw/pages/eysberry",
+        "price": 3000,
+        "currency": "TWD",
+        "packSize": "30瓶"
+      },
+      {
+        "platform": "弘茂官網",
+        "url": "https://www.hmb.com.tw/pages/eysberry",
+        "price": 790,
+        "currency": "TWD",
+        "packSize": "6瓶"
+      }
+    ]
+  },
+  "price": {
+    "price": 3000,
+    "currency": "TWD",
+    "packSize": "30瓶",
+    "servings": 10,
+    "pricePerServing": 300,
+    "priceNote": "代表價用官網30瓶優惠價3000元，原價3350元。官網全成分頁寫成人每日3瓶，30瓶為10份，每份300元。6瓶優惠價790元。團購頁2026年3月曾寫30瓶2900元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "純水、異麥芽寡醣、黑醋栗濃縮汁、綜合莓果萃取物(麥芽糊精、黑莓果粉、黑醋栗果粉、藍莓果粉、草莓果粉、覆盆莓果粉、蔓越莓果粉、巴西莓果粉)、流行鏈球菌發酵物(含透明質酸鈉)、黑醋栗濃萃取粉、葉黃素10%SG-VG金盞花萃取物(辛烯基丁二酸鈉澱粉、乾燥葡萄糖漿、蔗糖、葉黃素、維生素C、水)、甜菊糖苷(甜味劑)。原文抄自弘茂官網全成分頁。",
+    "keyIngredients": [
+      {
+        "name": "透明質酸鈉",
+        "brandedIngredient": "",
+        "amountPerServing": "每瓶80毫克。官網與營養師實測都這樣寫。成人每日3瓶時，一日量會高於單瓶。"
+      },
+      {
+        "name": "葉黃素",
+        "brandedIngredient": "FloraGLO",
+        "amountPerServing": "待確認。官網寫足量添加，沒有寫毫克。"
+      },
+      {
+        "name": "黑醋栗濃縮汁與綜合莓果",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列，含量沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "官網全成分頁寫成人每日3瓶。12歲以下孩童每日1瓶。一日請勿超過10瓶。行銷頁也寫25毫升可稀釋到250毫升。",
+    "allergensOrWarnings": "官網寫無添加防腐劑，開封後請儘速飲用完畢。植物性配方。完整過敏原這次沒有另列。"
+  },
+  "positioning": {
+    "targetAudience": "長時間看螢幕、也想喝莓果飲的3C族、學生與家庭。",
+    "mainSellingPoints": [
+      "紐西蘭黑醋栗加七種莓果",
+      "每瓶80毫克玻尿酸",
+      "FloraGLO葉黃素",
+      "每瓶14大卡，無防腐劑、色素、香料"
+    ],
+    "marketingAngle": "把舊款精華飲改名成水光飲，用玻尿酸把晶亮飲拉進美妍溝通。"
+  },
+  "marketInsight": {
+    "analysis": "水光飲在2026年3月11日的官網團購頁才以升級名義出現，6月營養師實測與12月品牌情報又把它拿出來講，所以這次收的是改版後的溝通，不是2021年精華飲的舊聞。官網30瓶3000元、依成人每日3瓶計算每日300元，高於超商葉黃素飲與單瓶機能飲。差異是黑醋栗飲加上每瓶80毫克玻尿酸，走喝的安瓶，不是膠囊葉黃素。機會是成分表完整、口味好入口。風險是葉黃素毫克沒有寫出，每日3瓶的玻尿酸總量也要對過法規上限，而且舊款已賣多年。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫1瓶3效：晶亮舒適、水潤光澤、光采亮妍。",
+      "官網寫每瓶80毫克玻尿酸，達衛生署頂規上限。",
+      "營養師實測文寫每瓶14大卡、無防腐劑色素香料。"
+    ],
+    "certifications": [
+      "第23屆國家品牌玉山獎最佳產品類（@cosme品牌情報）"
+    ],
+    "claimRiskNote": "改善乾燥、晶亮、亮妍若寫成治療眼疾或回春，有宣稱風險。目前讀到的是品牌與實測文句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/129281",
+        "rating": "2.8",
+        "ratingCount": "1"
+      },
+      {
+        "platform": "好食課營養師實測",
+        "url": "https://views.learneating.com/rd-test/hongmao-eysberry/",
+        "rating": "8.5",
+        "ratingCount": "30"
+      }
+    ],
+    "commonPraise": [
+      "營養師實測寫黑醋栗果香、酸甜平衡、好攜帶。",
+      "@cosme唯一心得寫組合裡的水光飲算是bonus。"
+    ],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-25"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "弘茂官網",
+      "url": "https://www.hmb.com.tw/pages/eysberry"
+    },
+    "discussionVolume": {
+      "summary": "@cosme人氣109、心得1篇。營養師實測30人。團購文仍在更新開團日。",
+      "source": "https://www.cosme.net.tw/products/129281"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-25"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "倩兒☓魯蛋 夢享生活",
+        "platform": "部落格團購",
+        "url": "https://adriannelife.com/blog/eysberry"
+      }
+    ],
+    "promotions": [
+      "官網6瓶優惠790元、30瓶優惠3000元。",
+      "官網寫滿4送1、滿8送2等組合贈品。",
+      "團購檔期由部落格另行公告。"
+    ],
+    "adCreatives": [
+      {
+        "description": "@cosme品牌情報把水光飲寫成3C世代的縮時保養安瓶。",
+        "url": "https://www.cosme.net.tw/beautynews/31369"
+      }
+    ],
+    "keyMessaging": "黑醋栗葉黃素飲加上每瓶80毫克玻尿酸，開瓶即飲。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "適倍利黑醋栗玻尿酸水光飲",
+        "brand": "弘茂生技",
+        "keyIngredients": "每瓶玻尿酸80毫克。葉黃素毫克待確認。黑醋栗與七種莓果。",
+        "formFactor": "飲品，25毫升",
+        "price": "官網30瓶TWD 3000",
+        "pricePerServing": "成人每日3瓶TWD 300",
+        "url": "https://www.hmb.com.tw/pages/eysberry",
+        "isThisProduct": true
+      },
+      {
+        "name": "ULTRA金盞花葉黃素飲",
+        "brand": "GA黃金甲",
+        "keyIngredients": "既有日報的葉黃素飲。詳細成分見該產品檔。",
+        "formFactor": "飲品，25毫升×15包",
+        "price": "見既有日報",
+        "pricePerServing": "待確認",
+        "url": "https://www.galife.com.tw/",
+        "isThisProduct": false
+      },
+      {
+        "name": "威德金盞花葉黃素飲",
+        "brand": "威德",
+        "keyIngredients": "全家健康日頁寫金盞花葉黃素飲。毫克這次沒有對到。",
+        "formFactor": "飲品",
+        "price": "全家原價TWD 89",
+        "pricePerServing": "TWD 89",
+        "url": "https://www.dealbureau.tw/deal/deal-approved-cmxsdte6r000pjm08h7ak7ujx",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "瓶裝飲品",
+    "packSize": "25毫升，6瓶或30瓶",
+    "servings": "30瓶裝依成人每日3瓶為10份",
+    "flavours": ["黑醋栗莓果"],
+    "variants": ["6瓶", "30瓶"],
+    "packagingNotes": "25毫升小瓶。常溫保存。可單喝或稀釋。",
+    "userExperience": "營養師實測寫果香清楚、酸甜適中、好攜帶。@cosme心得少，使用體驗仍以實測文為主。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每瓶葉黃素毫克寫出來。只寫FloraGLO足量時，無法和有標毫克的葉黃素飲比較。",
+      "成人每日3瓶與行銷常見的每日1瓶要寫成同一個食用方法，避免玻尿酸一日量被算錯。",
+      "若要跟全家89元的葉黃素飲競爭，需要更低的單瓶價或更小的每日瓶數。",
+      "改版應保留舊款與新款的成分對照，讓回購的人看得到玻尿酸是這次才加上的。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/129281/4/45792.jpg",
+      "localPath": "",
+      "caption": "@cosme產品頁的適倍利水光飲外觀。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "弘茂官網水光飲團購頁",
+      "url": "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a",
+      "publisher": "弘茂生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026/3/11至3/22優惠期間與精華飲升級為水光飲。"
+    },
+    {
+      "title": "弘茂官網全成分與營養標示",
+      "url": "https://www.hmb.com.tw/pages/eysberry",
+      "publisher": "弘茂生技",
+      "channel": "brand_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "完整成分、成人每日3瓶、30瓶與6瓶售價。"
+    },
+    {
+      "title": "好食課營養師實測",
+      "url": "https://views.learneating.com/rd-test/hongmao-eysberry/",
+      "publisher": "好食課",
+      "channel": "influencer",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-06-05實測、每瓶80毫克玻尿酸與口味回饋。"
+    },
+    {
+      "title": "團購部落格水光飲升級",
+      "url": "https://adriannelife.com/blog/eysberry",
+      "publisher": "倩兒☓魯蛋 夢享生活",
+      "channel": "influencer",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-10-20仍以升級款開團溝通。"
+    },
+    {
+      "title": "@cosme適倍利水光飲",
+      "url": "https://www.cosme.net.tw/products/129281",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "通路售價、心得與規格。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2026-12-25",
+    "notes": "從12月@cosme品牌情報與團購文看到水光飲，再對官網2026年3月11日升級頁、全成分與營養師實測。舊款精華飲2021年1月已有部落格開箱，所以標改版。原上市日只寫到月份。"
+  }
+}

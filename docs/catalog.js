@@ -3,6 +3,1504 @@ window.PRODUCT_CATALOG = {
   "days": [
     {
       "channelsCovered": [
+        "influencer",
+        "news",
+        "ecommerce",
+        "social"
+      ],
+      "date": "2026-12-25",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-25往回3年內。好好生醫智多勁膠囊是@cosme上市日2026-10-04，momo 10月16日起有售價，11月25日希澈發表會；品牌部落格9月3日已寫成分，上市日仍用10月4日。DR.CINK米粹姬光素EX升級版是@cosme 2026-04-09，經濟日報與壹蘋寫2026年4月升級，第一代2022-09-01已停產，所以標改版；完整成分順序沒有抄到。EXOVITAL rTG OMEGA 90+是今購百科2026-10-11的好市多上架，Threads 10月12日交叉，賣場1399元。LATIB橄欖油檸檬飲是Bella與上報寫的全家2026-08-05導入；韓國報導寫品牌5月已在台灣露出，上市日用全家導入日。同品牌白番茄款前一日已收。適倍利黑醋栗玻尿酸水光飲是官網2026-03-11團購頁寫的精華飲升級，6月營養師實測與10月團購文交叉；舊款2021年1月已有開箱，所以標改版。未列入：天麗速活氧、青春元素C、天植萃仍缺完整成分或公開售價。安永保力佳是既有鱸魚精改果凍。MezameLife伏甯日期互相矛盾。台糖好漾黑珍珠仍沒有公開售價。Organika苦瓜螯合鉻是加拿大長銷品，好市多10月上架是通路擴張。TRYALL芝麻奶豌豆蛋白2025年12月已有網購價。BODYGOALS豌豆蛋白飲是既有系列口味或組合。紅牛聰勁無加糖黑巧克力是既有系列口味。正官庄活氣力是長年代購品。CANADIAN VITA西洋參條是規格延伸。亞培安素EX是既有配方的好市多上架。葡萄王接骨木莓蜂膠守護飲仍沒有上市新聞日。幼康純粹葉黃素只有工商時報2026-11-09一則，沒有通路價。FIFTYFIVE極淨魚鱗膠原有10月28日發表會，單盒售價與每包克數沒有讀到。悠活原力英雄本攝官網網址含20250924，和11月康是美新品貼文對不成同一天。星耀膠原晶透番茄@cosme上市日是2021-11-01。潤姬桃子口服條樂天頁2026-04-28已更新，不是12月新品。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "提升吸收率、修復因子、心流順暢若寫成改善記憶、治療過動或疾病，有療效宣稱風險。目前讀到的是品牌科研句子。",
+            "claimedBenefits": [
+              "官網寫持續專注、做出正確的決策。",
+              "官網寫科研實證提升200％吸收率、2倍修復因子、7倍心流順暢。",
+              "官網寫海鮮素可食，膠皮純魚來源、不含豬膠牛膠。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "好好生醫",
+                "formFactor": "軟膠囊，30粒",
+                "isThisProduct": true,
+                "keyIngredients": "磷蝦萃取物、DHA藻油、維生素E。每粒700毫克，磷蝦與DHA毫克待確認。",
+                "name": "智多勁膠囊",
+                "price": "官網TWD 2880",
+                "pricePerServing": "每日1粒TWD 96",
+                "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box"
+              },
+              {
+                "brand": "好好生醫",
+                "formFactor": "軟膠囊，60粒",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫94％ Omega-3 rTG。詳細毫克見該產品檔。",
+                "name": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+                "price": "見既有日報通路價",
+                "pricePerServing": "待確認",
+                "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1"
+              },
+              {
+                "brand": "思憶康",
+                "formFactor": "膠囊",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報的思緒配方。詳細成分見該產品檔。",
+                "name": "思憶康PLUS智勝配方",
+                "price": "官網TWD 2580",
+                "pricePerServing": "待確認",
+                "url": "https://www.vitaelements.com.tw/"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每粒磷蝦萃取、LPC-DHA與EPA毫克寫出來。只有寫700毫克總重時，無法和有標DHA的魚油比較。",
+              "若要跟每日約14元的好市多高濃度魚油競爭，需要更清楚的每日成本，或把30粒盒做成較低的入門價。",
+              "思緒宣稱應停在營養補充句子，避免把動物實驗的吸收率、修復因子寫成對人的效果。",
+              "魚明膠與海鮮素可食是差異點，包裝上應同時寫清楚甲殼類與魚類過敏原。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從希澈11月發表會與12月美容媒體看到智多勁，再對@cosme上市日2026.10.04、官網成分與momo售價。品牌部落格2026-09-03已寫成分衛教，早於@cosme上市日，所以上市日仍用10月4日。同品牌魚悅魚油已在12月24日日報，這次不重複。",
+            "scoutDate": "2026-12-25"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫含甲殼類、大豆、魚類、螺貝類及其製品。非素食。魚明膠軟膠囊。與藥物建議間隔1到2小時。",
+            "fullIngredientList": "中鏈三酸甘油酯、DHA藻油(藻油、葵花油、混合濃縮生育醇(抗氧化劑))、磷蝦萃取物、乙酸dl-α-生育醇酯(維生素E)。膠囊成分：魚明膠、甘油、純水。原文抄自好好生醫官網。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。官網只寫每粒700毫克，沒有拆出磷蝦萃取或LPC-DHA毫克。",
+                "brandedIngredient": "LYSOVETA™",
+                "name": "磷蝦萃取物"
+              },
+              {
+                "amountPerServing": "待確認。成分有列，含量沒有寫出。",
+                "brandedIngredient": "",
+                "name": "DHA藻油"
+              },
+              {
+                "amountPerServing": "待確認。成分寫乙酸dl-α-生育醇酯，含量沒有寫出。",
+                "brandedIngredient": "",
+                "name": "維生素E"
+              }
+            ],
+            "suggestedUsage": "官網寫每日1～3次，飯後每次1粒，搭配冷溫開水。一日請勿超過3粒。建議白天飯後食用，3歲以上適用。"
+          },
+          "id": "betterbio-power-iq-softgel",
+          "images": [
+            {
+              "caption": "@cosme產品頁的智多勁膠囊外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130412/1/130412_20261203054953gcHlNfzoRo.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-04",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/products/130412",
+              "https://www.cosme.net.tw/new-products/result?brand=5330",
+              "https://price.shhwa.cc/product/momo/15712232"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30粒",
+                "platform": "好好生醫官網",
+                "price": 2880,
+                "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30粒",
+                "platform": "momo",
+                "price": 2279,
+                "url": "https://www.momoshop.com.tw/product/15712232"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年10月4日才出現在@cosme新品頁，11月希澈發表會與12月美容媒體又把它拉回討論，所以熱度來自新品加上代言，不是長年魚油促銷。官網一盒30粒2880元、每日1粒約96元，高於好好生醫自家魚悅魚油與好市多高濃度魚油的每日成本。差異是磷蝦LPC型態加上藻油，並做成魚明膠小膠囊，不是一般rTG魚油。機會是思緒、考試這條溝通比單純補Omega-3更好記。風險是每粒磷蝦與DHA毫克官方沒有拆開，吸收率與修復因子句子也容易被讀成療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "美麗佳人業配寫希澈與智多勁，主打磷蝦LPC-DHA、小膠囊與魚明膠。",
+                "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451"
+              },
+              {
+                "description": "品牌部落格用LPC-DHA通過血腦障壁的說法解釋配方。",
+                "url": "https://blog.betterbio.com.tw/lpc-dha-guide/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "希澈",
+                "platform": "新聞／發表會",
+                "url": "https://howlife.cna.com.tw/life/20261126s007.aspx"
+              }
+            ],
+            "keyMessaging": "南極磷蝦LPC-DHA，白天吃的思緒膠囊，魚明膠小顆好吞。",
+            "promotions": [
+              "官網多盒組：2盒5360元、3盒7740元、6盒14340元。",
+              "momo單盒這次促銷2279元，市售價2880元。"
+            ]
+          },
+          "names": {
+            "brand": "好好生醫",
+            "formFactor": "capsule",
+            "productEn": "POWER IQ Softgel",
+            "productZh": "智多勁膠囊",
+            "variant": "30粒"
+          },
+          "packaging": {
+            "flavours": [
+              "無口味標示"
+            ],
+            "formFactor": "軟膠囊",
+            "packSize": "30粒",
+            "packagingNotes": "官網寫約14毫米小膠囊。保存於陰涼乾燥處，開封後盡快食用。",
+            "servings": "30（每日1粒）",
+            "userExperience": "待確認。@cosme尚無心得。美麗佳人業配寫希澈稱空腹吃不刺激，這是代言人口述，不是買家評價。",
+            "variants": [
+              "30粒單盒",
+              "2盒",
+              "3盒",
+              "6盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/130412",
+              "summary": "@cosme人氣36、升火4、心得0。官網單盒頁這次顯示售完。"
+            },
+            "observedDate": "2026-12-25",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15712232"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "南極磷蝦萃取LPC-DHA／EPA，原料名LYSOVETA™",
+              "約14毫米小膠囊，魚明膠、不含牛豬膠",
+              "每粒700毫克、30粒一盒",
+              "官網定價2880元"
+            ],
+            "marketingAngle": "把魚油從日常補給改成白天的思緒膠囊，並用韓星代言放大聲量。",
+            "targetAudience": "需要長時間開會、考試或做決策的上班族與學生，以及在意膠囊來源的海鮮素族群。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30粒",
+            "price": 2880,
+            "priceNote": "代表價用官網定價2880元。每日1粒時一盒30份，每份96元。官網也寫每日可吃2到3粒，若每日2粒則一盒15份、每份192元。momo這次單盒促銷2279元，未當代表價。",
+            "pricePerServing": 96,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-25",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "待確認",
+                "ratingCount": "0",
+                "url": "https://www.cosme.net.tw/products/130412"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15712232"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme智多勁膠囊產品頁",
+              "url": "https://www.cosme.net.tw/products/130412",
+              "whatItContributes": "上市日期2026.10.04、定價2880元、規格30顆。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "brand_site",
+              "publisher": "好好生醫",
+              "title": "好好生醫智多勁官網",
+              "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box",
+              "whatItContributes": "完整成分、食用方式、過敏原、負責廠商與定價。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo智多勁膠囊",
+              "url": "https://www.momoshop.com.tw/product/15712232",
+              "whatItContributes": "通路售價與在架狀態。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "launch_news",
+              "publisher": "中央社",
+              "title": "中央社好生活希澈出席新品活動",
+              "url": "https://howlife.cna.com.tw/life/20261126s007.aspx",
+              "whatItContributes": "2026-11-25代言發表與新品定位。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "influencer",
+              "publisher": "美麗佳人",
+              "title": "美麗佳人智多勁業配",
+              "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451",
+              "whatItContributes": "網紅溝通句子與膠囊規格。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "@cosme產品頁寫上市日期2026.10.04，定價2880元、30顆。這次人氣36、升火4、買過0。",
+                "url": "https://www.cosme.net.tw/products/130412"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "momo",
+                "signal": "momo單盒頁仍在賣。比價紀錄寫10月16日起有售價，12月2日起促銷價2279元。",
+                "url": "https://www.momoshop.com.tw/product/15712232"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "influencer",
+                "signal": "中央社好生活2026-11-26寫希澈11月25日以代言人身分出席智多勁膠囊新品發表。",
+                "url": "https://howlife.cna.com.tw/life/20261126s007.aspx"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "美麗佳人2026-12-04更新希澈與智多勁的業配文，寫14毫米小膠囊與魚明膠。",
+                "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451"
+              }
+            ],
+            "whyTrending": "2026年10月4日@cosme登錄上市後，11月25日希澈出席新品活動，12月美容媒體仍在寫這款磷蝦LPC-DHA膠囊。"
+          },
+          "vendor": {
+            "brandOwner": "好好生醫。官網負責廠商寫仙女星股份有限公司。",
+            "manufacturer": "未知。官網寫原產地台灣、負責廠商仙女星股份有限公司，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "仙女星股份有限公司。官網地址台北市中山區中山北路三段27號9樓之3。成品標示台灣產製。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "日本GMP工廠製造（官網說法）",
+              "SGS 410項農藥檢測未檢出（@cosme商品說明）"
+            ],
+            "claimRiskNote": "幫助入睡、青春呵護若寫成治療失眠或抗老療效，有宣稱風險。目前讀到的是品牌與通路說明。",
+            "claimedBenefits": [
+              "官網寫日本製專利植物神經醯胺，幫助維持健康狀態。",
+              "官網寫添加魚膠原蛋白與玻尿酸，含維生素C與B群。",
+              "@cosme商品說明寫秋葵籽萃取有養妍美容、青春呵護、幫助入睡等日本專利機能。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "DR.CINK 達特聖克",
+                "formFactor": "粉末，30包",
+                "isThisProduct": true,
+                "keyIngredients": "米萃取60毫克（神經醯胺1800微克）、秋葵籽萃取、鰹魚彈力蛋白、魚膠原、玻尿酸、維生素C與B群。後幾項毫克待確認。",
+                "name": "米粹姬光素EX(升級版)",
+                "price": "官網TWD 1390",
+                "pricePerServing": "TWD 46.33",
+                "url": "https://www.drcink.com.hk/products/oryza"
+              },
+              {
+                "brand": "URUHIME",
+                "formFactor": "粉末，1.5克×30條",
+                "isThisProduct": false,
+                "keyIngredients": "樂天屈臣氏頁寫大米胚芽萃取物（含神經醯胺）、魚來源膠原蛋白、桃子果汁粉、維生素C與B群。神經醯胺微克這次沒有對到。",
+                "name": "潤姬桃子",
+                "price": "屈臣氏／樂天約TWD 1240",
+                "pricePerServing": "以30條1240元計，每條約TWD 41.33",
+                "url": "https://www.rakuten.com.tw/shop/watsons/product/245527/"
+              },
+              {
+                "brand": "YBC",
+                "formFactor": "細顆粒，30包",
+                "isThisProduct": false,
+                "keyIngredients": "康是美寫玄米萃取含神經醯胺，3克×30包。毫克這次沒有對到。",
+                "name": "潤漾姬玄米萃取(含神經醯胺)細顆粒",
+                "price": "康是美TWD 1080",
+                "pricePerServing": "以30包1080元計，每包TWD 36",
+                "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/606482"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把秋葵籽萃取與鰹魚彈力蛋白的每份毫克寫出來，才能和只標神經醯胺的競品比較。",
+              "完整原料順序應公開在台灣通路頁，避免只靠新聞列出主原料。",
+              "若要跟潤姬桃子、YBC潤漾姬的每包30到40元帶競爭，需要說明多出來的專利原料對應什麼價格。",
+              "幫助入睡這類機能句子應改成營養補充語氣，避免被讀成助眠療效。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從12月24日壹蘋與稍早經濟日報看到米粹PLUS升級，再對@cosme上市日2026.04.09與官網售價。第一代2022-09-01已停產，這次收的是配方升級版。完整成分順序沒有讀到包裝原文，配方欄寫待確認。",
+            "scoutDate": "2026-12-25"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "momo寫葷食。含魚膠原與鰹魚彈力蛋白。完整過敏原標示這次沒有讀到包裝原文，寫待確認。",
+            "fullIngredientList": "待確認。官方頁與新聞列出日本專利米萃取神經醯胺、日本專利秋葵籽萃取、日本專利鰹魚彈力蛋白、魚膠原蛋白、玻尿酸、維生素C與B群，桃子風味粉末。完整原料順序與輔料沒有讀到包裝原文。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "60毫克，其中神經醯胺1800微克。經濟日報與壹蘋都這樣寫。",
+                "brandedIngredient": "ORYZA CERAMIDE",
+                "name": "米萃取原料"
+              },
+              {
+                "amountPerServing": "待確認。升級配方有列，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "秋葵籽萃取"
+              },
+              {
+                "amountPerServing": "待確認。升級配方有列，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "鰹魚彈力蛋白"
+              },
+              {
+                "amountPerServing": "待確認。官網有列，含量沒有寫出。",
+                "brandedIngredient": "",
+                "name": "魚膠原蛋白、玻尿酸、維生素C、維生素B群"
+              }
+            ],
+            "suggestedUsage": "官網寫每日1包即可。新聞寫每日空腹食用1包，加強可每日2包。@cosme心得寫一包約1.5公克。"
+          },
+          "id": "drcink-oryza-ceramide-ex-plus",
+          "images": [
+            {
+              "caption": "@cosme產品頁的米粹姬光素EX升級版外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/127743/1/127743_20260421085750PrcSTBqiwo.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-04-09",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.cosme.net.tw/products/127743",
+              "https://money.udn.com/money/story/11799/9932188",
+              "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29"
+            ],
+            "originalLaunch": "2022-09-01",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日本",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包",
+                "platform": "DR.CINK官網",
+                "price": 1390,
+                "url": "https://www.drcink.com.hk/products/oryza"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30包",
+                "platform": "momo",
+                "price": 1055,
+                "url": "https://www.momoshop.com.tw/product/14837630"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "升級版在2026年4月9日才出現在@cosme，12月新聞又把每份含量與丹波產地拿出來講，所以現在的熱度來自改版後的資訊溝通，不是2022年第一代的舊聞。官網30包1390元、每日1包約46元，高於通路常見的單方神經醯胺粉或膠原粉。差異是米來源神經醯胺之外又加上秋葵籽與鰹魚彈力蛋白，而且是日本製造進口。機會是每份含量寫得比多數美妍粉清楚。風險是完整成分表這次沒有抄到，秋葵籽與彈力蛋白毫克也還沒公開，幫助入睡這類句子也有宣稱風險。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "12月新聞用每份神經醯胺含量與丹波種米行程做溝通。",
+                "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "日本專利米神經醯胺升級版，每份含量寫清楚，桃子風味粉末。",
+            "promotions": [
+              "官網定價1390元，頁面另寫原價2980元。",
+              "momo這次折後價1055元。",
+              "官網寫少量現貨，第二批貨先前寫11月底到貨。"
+            ]
+          },
+          "names": {
+            "brand": "DR.CINK 達特聖克",
+            "formFactor": "powder",
+            "productEn": "Oryza Ceramide EX",
+            "productZh": "米粹姬光素EX(升級版)",
+            "variant": "30包"
+          },
+          "packaging": {
+            "flavours": [
+              "桃子"
+            ],
+            "formFactor": "粉末條包",
+            "packSize": "30包",
+            "packagingNotes": "獨立條包。@cosme心得寫一包約1.5公克。",
+            "servings": "30（每日1包）",
+            "userExperience": "@cosme心得多寫桃子味、粉末細、可直接入口。也有人覺得味道淡、帶藥粉感。",
+            "variants": [
+              "30包"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/127743",
+              "summary": "@cosme人氣879、升火17、買過4、心得10篇。"
+            },
+            "observedDate": "2026-12-25",
+            "rankings": [
+              {
+                "list": "營養補給排行榜",
+                "platform": "@cosme",
+                "rank": "9",
+                "url": "https://www.cosme.net.tw/products/127743"
+              }
+            ],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/14837630"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "日本專利米萃取神經醯胺，每份60毫克米萃取、神經醯胺1800微克",
+              "升級新增秋葵籽萃取與鰹魚彈力蛋白",
+              "日本GMP工廠製造",
+              "30包1390元，桃子風味"
+            ],
+            "marketingAngle": "把第一代米粹改成公開每份含量的升級粉，再用日本產地故事延長討論。",
+            "targetAudience": "想補口服神經醯胺、也接受粉末劑型的熟齡與輕保養族群。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包",
+            "price": 1390,
+            "priceNote": "代表價用官網與新聞寫的1390元。每日1包時一盒30份，每份約46.33元。官網也寫加強可每日2包，若每日2包則一盒15份。momo這次折後1055元，未當代表價。",
+            "pricePerServing": 46.33,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "有人覺得桃子味很淡，帶一點藥粉味。",
+              "有人說還沒吃夠久，看不出效果。"
+            ],
+            "commonPraise": [
+              "桃子味、粉末細、比較沒有膠原腥味。",
+              "撕開可直接吃，方便攜帶。"
+            ],
+            "observedDate": "2026-12-25",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "4.5",
+                "ratingCount": "10",
+                "url": "https://www.cosme.net.tw/products/127743"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/14837630"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme米粹姬光素EX升級版",
+              "url": "https://www.cosme.net.tw/products/127743",
+              "whatItContributes": "上市日期2026.04.09、第一代2022-09-01已停產、評價與口感。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "brand_site",
+              "publisher": "DR.CINK",
+              "title": "DR.CINK米粹PLUS官網",
+              "url": "https://www.drcink.com.hk/products/oryza",
+              "whatItContributes": "定價1390元、日本製造、食用方式與主要營養成分。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "經濟日報米粹PLUS含量報導",
+              "url": "https://money.udn.com/money/story/11799/9932188",
+              "whatItContributes": "2026年4月配方升級、每份60毫克米萃取與神經醯胺1800微克。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "launch_news",
+              "publisher": "壹蘋新聞網",
+              "title": "壹蘋新聞網米粹升級報導",
+              "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29",
+              "whatItContributes": "2026-12-24仍在寫升級配方與1390元售價。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo米粹姬光素EX升級版",
+              "url": "https://www.momoshop.com.tw/product/14837630",
+              "whatItContributes": "通路折後價與日本原裝標示。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "@cosme寫上市日期2026.04.09，指數4.5、人氣879、心得10篇，營養補給排行榜NO.9。",
+                "url": "https://www.cosme.net.tw/products/127743"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "momo",
+                "signal": "momo升級版30包這次折後價1055元，市售價2980元。",
+                "url": "https://www.momoshop.com.tw/product/14837630"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "壹蘋2026-12-24寫升級版30包1390元，並公開每份60毫克米萃取、神經醯胺1800微克。",
+                "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29"
+              }
+            ],
+            "whyTrending": "2026年4月升級上市後，12月品牌再公開每份神經醯胺含量，並把丹波新米做成歲末溝通，@cosme營養補給榜仍看得到這款。"
+          },
+          "vendor": {
+            "brandOwner": "達特聖克國際股份有限公司。官網地址高雄市左營區曾子路116號3樓。",
+            "manufacturer": "未知。官網寫通過GMP認證日本工廠製造，沒有寫出工廠名稱。",
+            "taiwanImporterOrDistributor": "達特聖克國際股份有限公司。商工登記有進出口資格，官網由原廠直營。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "調節生理機能、促進新陳代謝若寫成治療心血管疾病，有療效宣稱風險。目前讀到的是通路規格句子。",
+            "claimedBenefits": [
+              "好市多寫魚油有助於調節生理機能。",
+              "好市多寫幫助調節生理機能，促進新陳代謝。",
+              "今購百科寫rTG型態魚油，容易吸收。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "EXOVITAL",
+                "formFactor": "軟膠囊，200粒",
+                "isThisProduct": true,
+                "keyIngredients": "每2粒Omega-3 1080毫克，EPA 648毫克、DHA 432毫克。",
+                "name": "rTG OMEGA 90+ 高濃度魚油軟膠囊",
+                "price": "賣場TWD 1399",
+                "pricePerServing": "TWD 13.99",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+              },
+              {
+                "brand": "Sports Research",
+                "formFactor": "軟膠囊，150粒",
+                "isThisProduct": false,
+                "keyIngredients": "好市多寫每粒魚油1250毫克，rTG型。EPA與DHA拆分這次沒有在商品頁讀到。",
+                "name": "Omega-3 濃縮魚油 1250mg",
+                "price": "好市多線上TWD 1629",
+                "pricePerServing": "每日1粒TWD 10.86",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Sports-Research-Omega-3-Fish-Oil-Triple-Strength-1250mg-150-Softgel/p/240666"
+              },
+              {
+                "brand": "船井生醫",
+                "formFactor": "軟膠囊，60顆",
+                "isThisProduct": false,
+                "keyIngredients": "東森寫每日2顆。Hello醫師整理寫每份Omega-3 1970毫克。濃度97%。",
+                "name": "97% Omega-3高濃度純淨魚油",
+                "price": "康是美TWD 1380",
+                "pricePerServing": "每日2顆約TWD 46",
+                "url": "https://shop.cosmed.com.tw/SalePage/Index/8941489"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每粒魚油重量寫進通路規格，不要只寫每2粒的Omega-3。",
+              "若要跟科克蘭的低每日成本競爭，需要更低的單粒價，或改成每日1粒的更高濃度。",
+              "牛來源明膠應在包裝正面寫清楚，方便不吃牛的消費者辨識。",
+              "好市多以外的公開評價這次很少，上市後應補通路心得，才能判斷腥味與吞嚥。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從好市多10月保健上架與今購百科看到EXOVITAL，再對Threads 10月12日貼文與好市多商品頁。原料挪威、成品台灣，所以不當進口成品。評價則數這次沒有讀到。",
+            "scoutDate": "2026-12-25"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "好市多寫含魚類製品。膠囊皮是牛來源明膠。服用抗凝血藥或凝血功能異常者，食用前先諮詢醫師。",
+            "fullIngredientList": "rTG魚油（含Omega-3魚油）、混合濃縮生育醇（抗氧化劑）；膠囊皮成分：明膠（牛來源）、甘油、純水。原文抄自好市多商品頁。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每2粒1080毫克。好市多寫EPA 648毫克、DHA 432毫克。",
+                "brandedIngredient": "",
+                "name": "Omega-3"
+              },
+              {
+                "amountPerServing": "待確認。比價文寫每粒600毫克魚油，好市多規格欄沒有寫每粒魚油重量。",
+                "brandedIngredient": "",
+                "name": "rTG魚油"
+              }
+            ],
+            "suggestedUsage": "好市多寫每日1次，每次2粒，隨餐或飯後搭配開水食用。"
+          },
+          "id": "exovital-rtg-omega-90",
+          "images": [
+            {
+              "caption": "好市多商品頁的EXOVITAL高濃度魚油外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://www.costco.com.tw/medias/sys_master/images/h7c/h06/506668934627358.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-11",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://www.daybuy.tw/costco/272066/",
+              "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+              "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "200粒",
+                "platform": "好市多賣場",
+                "price": 1399,
+                "url": "https://www.daybuy.tw/costco/272066/"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "200粒",
+                "platform": "好市多線上",
+                "price": 1429,
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "200粒",
+                "platform": "momo",
+                "price": 1773,
+                "url": "https://www.momoshop.com.tw/TP/TP0009954/goodsDetail/TP00099540001807"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年10月11日才出現在好市多上架紀錄，隔日Threads也把它寫成賣場魚油新選擇，所以熱度來自通路新上架。賣場200粒1399元、每日2粒約14元，高於科克蘭魚油，接近好市多另一款Sports Research rTG的每日成本。差異是台灣品牌、挪威原料、濃度標到90%以上，膠囊也比部分大顆魚油小。機會是好市多會員一次買100日份，規格寫得清楚。風險是每毫克成本仍高於賣場自有品牌，而且這次沒有讀到獨立的消費者心得。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "好市多商品頁用挪威深海魚油、rTG、每2粒Omega-3 1080毫克做賣點。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "好市多高濃度rTG魚油，每2粒補1080毫克Omega-3。",
+            "promotions": [
+              "好市多賣場價1399元，線上含運1429元。這次沒有讀到折價活動。"
+            ]
+          },
+          "names": {
+            "brand": "EXOVITAL",
+            "formFactor": "capsule",
+            "productEn": "EXOVITAL rTG OMEGA 90+ High-Concentration Fish Oil Softgels",
+            "productZh": "rTG OMEGA 90+ 高濃度魚油軟膠囊",
+            "variant": "200粒"
+          },
+          "packaging": {
+            "flavours": [
+              "無口味標示"
+            ],
+            "formFactor": "軟膠囊",
+            "packSize": "200粒",
+            "packagingNotes": "好市多大罐裝。開罐後請儘早食用完畢，置於陰涼乾燥處。",
+            "servings": "100（每日2粒）",
+            "userExperience": "待確認。這次沒有讀到口味或腥味評價。比價文寫膠囊比部分大顆魚油小、較好吞，這是整理文觀察，不是買家評分。",
+            "variants": [
+              "200粒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+              "summary": "Threads有新品貼文。好市多評價分數與則數這次沒有讀到。"
+            },
+            "observedDate": "2026-12-25",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好市多",
+              "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "挪威深海魚油，rTG型態",
+              "Omega-3純度90%以上",
+              "每2粒EPA 648毫克、DHA 432毫克",
+              "200粒賣場價1399元"
+            ],
+            "marketingAngle": "用好市多大罐高濃度魚油，對上賣場裡已經在賣的進口rTG款。",
+            "targetAudience": "想在好市多一次買高濃度rTG魚油、也接受每日2粒的會員。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "200粒",
+            "price": 1399,
+            "priceNote": "代表價用今購百科與賣場回報的1399元。每日2粒，200粒為100份，每份13.99元。好市多線上這次1429元含運，momo代購頁1773元，都未當代表價。原料是挪威魚油，成品在台灣製造，所以isImported寫false。",
+            "pricePerServing": 13.99,
+            "servings": 100
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-25",
+            "platforms": [
+              {
+                "platform": "好市多",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/TP/TP0009954/goodsDetail/TP00099540001807"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "今購百科",
+              "title": "今購百科好市多EXOVITAL上架紀錄",
+              "url": "https://www.daybuy.tw/costco/272066/",
+              "whatItContributes": "2026-10-11賣場上架與原價1399元。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "好市多",
+              "title": "好市多EXOVITAL商品頁",
+              "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722",
+              "whatItContributes": "完整成分、EPA／DHA、食用方式、廠商與線上價。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "social",
+              "publisher": "daybuy_tw",
+              "title": "Threads好市多魚油新品貼文",
+              "url": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+              "whatItContributes": "2026-10-12社群新品訊號。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "BALIMAN情報局",
+              "title": "BALIMAN好市多魚油比價",
+              "url": "https://baliman.tw/blog/post/costco-fish-oil",
+              "whatItContributes": "與Sports Research等賣場魚油的價格與每日成本對照。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "今購百科2026-10-11寫好市多上架，原價1399元、200粒。",
+                "url": "https://www.daybuy.tw/costco/272066/"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "threads",
+                "signal": "daybuy_tw在Threads 2026-10-12把這款寫成好市多魚油新選擇。",
+                "url": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "好市多線上這次標價1429元含運，每2粒Omega-3 1080毫克。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+              }
+            ],
+            "whyTrending": "2026年10月11日好市多賣場出現這款200粒高濃度rTG魚油，之後比價文把它和好市多其他魚油放在同一張表。"
+          },
+          "vendor": {
+            "brandOwner": "EXOVITAL。官網寫品牌屬唯有健康科技股份有限公司。",
+            "manufacturer": "未知。好市多寫產地台灣、製造／委製／進口商唯有健康科技股份有限公司，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "唯有健康科技股份有限公司。好市多地址台北市內湖區行善路128號2樓之3。成品標示台灣產製。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "多酚、晨間保養若寫成排毒、減重或治療疾病，有宣稱風險。目前讀到的是通路賣點句子。",
+            "claimedBenefits": [
+              "全家與新聞寫把韓國流行的橄欖油加檸檬做成即飲形式。",
+              "momo寫西班牙橄欖油、豐富多酚一次補充。",
+              "通路寫無添加糖。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "LATIB",
+                "formFactor": "飲品加膠囊，14入",
+                "isThisProduct": true,
+                "keyIngredients": "檸檬飲25毫升、橄欖油膠囊2顆、S7綜合植物精萃。橄欖油毫升與S7毫克待確認。",
+                "name": "橄欖油檸檬飲",
+                "price": "momo TWD 1399",
+                "pricePerServing": "TWD 99.93",
+                "url": "https://www.momoshop.com.tw/product/16027284"
+              },
+              {
+                "brand": "LATIB",
+                "formFactor": "飲品加錠，14入",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報的同品牌雙劑型。詳細成分見該產品檔。",
+                "name": "白番茄穀胱甘肽飲",
+                "price": "全聯TWD 1499",
+                "pricePerServing": "待確認",
+                "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163"
+              },
+              {
+                "brand": "奧雷特",
+                "formFactor": "氣泡飲",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫每瓶10公克膳食纖維。",
+                "name": "奧雷特順暢氣泡飲",
+                "price": "原價TWD 45",
+                "pricePerServing": "TWD 45",
+                "url": "https://www.daybuy.tw/"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每份橄欖油毫升與S7毫克寫出來，才能和自己在家倒的橄欖油比較。",
+              "超商單支與電商盒裝的每份價差應寫清楚，避免只看到109元或只看到盒裝價。",
+              "若要跟一般檸檬飲或氣泡機能飲競爭，需要說明雙劑型為什麼比較貴。",
+              "晨間排毒這類社群說法不要寫進包裝，以免變成療效宣稱。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從全家8月機能飲新聞看到橄欖油檸檬飲，再對Bella 8月6日的8月5日上架、momo成分與康是美檔期價。韓國報導寫品牌5月已在台灣露出，這次上市日用全家導入日。同品牌白番茄穀胱甘肽飲已在12月24日日報，這次不重複。",
+            "scoutDate": "2026-12-25"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "通路寫過敏體質者食用前先確認成分。嬰幼兒、兒童、孕婦與哺乳婦女請謹慎食用。產品可能有沉澱，屬自然現象。",
+            "fullIngredientList": "【檸檬飲】蘋果汁、檸檬汁、柳橙汁、橄欖香料、固體茶(S7綜合植物精萃)、乾燥酵母(含硒)、橄欖葉萃取物、硫酸錳、乾燥酵母(含鉻)、乾燥酵母(含鉬)、喜馬拉雅粉紅鹽。【橄欖油膠囊】橄欖油100%。膠囊基材：水、羥丙基磷酸二澱粉、鹿角菜膠、甘油。原文抄自momo與全聯全電商。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。通路寫每份2顆膠囊、橄欖油100%，毫升沒有寫出。",
+                "brandedIngredient": "",
+                "name": "特級初榨橄欖油"
+              },
+              {
+                "amountPerServing": "檸檬飲25毫升。蘋果汁、檸檬汁、柳橙汁的個別含量沒有寫出。",
+                "brandedIngredient": "",
+                "name": "檸檬汁與綜合果汁"
+              },
+              {
+                "amountPerServing": "待確認。成分有列，毫克沒有寫出。",
+                "brandedIngredient": "S7™",
+                "name": "S7綜合植物精萃"
+              }
+            ],
+            "suggestedUsage": "momo寫早晨空腹時，將檸檬飲搭配兩顆橄欖油膠囊一起食用。"
+          },
+          "id": "latib-olive-lemon-shot",
+          "images": [
+            {
+              "caption": "momo商品頁的LATIB橄欖油檸檬飲外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i3.momoshop.com.tw/1783441562/goodsimg/0015/235/445/15235445_R_m.webp"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-08-05",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026",
+              "https://www.upmedia.mg/tw/lifestyle/food/265807",
+              "https://udn.com/news/story/7270/9681619"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "25毫升單支",
+                "platform": "全家",
+                "price": 109,
+                "url": "https://www.walkerland.com.tw/subject/view/424586"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "14入",
+                "platform": "momo",
+                "price": 1399,
+                "url": "https://www.momoshop.com.tw/product/16027284"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "14入",
+                "platform": "康是美",
+                "price": 1459,
+                "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "14入×3盒",
+                "platform": "全聯全電商",
+                "price": 3680,
+                "url": "https://pxbox.es.pxmart.com.tw/product/910513"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年8月5日才由全家導入台灣超商，8月新聞與美容媒體同步在寫，所以熱度來自韓國流行加上通路新上架。全家單支109元、momo 14入約100元一份，高於一般檸檬飲，也和同品牌後來的白番茄穀胱甘肽飲不是同一個價格層。差異是油水分層的雙劑型，不是單方果汁或膠囊魚油。機會是超商就能完成晨間儀式，成分表也抄得到。風險是橄欖油毫升與S7毫克沒有寫出，韓國5月已有品牌登台說法，和8月全家上架不是同一天，而且同品牌白番茄款已在前一日日報。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "Bella把全家上架寫成口服保養與Daily Shot清單。",
+                "url": "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "韓國雙劑型橄欖油檸檬飲，早晨空腹一口喝完。",
+            "promotions": [
+              "全家2026-08-05至09-01優惠價99元，原價109元。",
+              "momo 14入這次1399元。",
+              "康是美12月25日起檔期單盒1459元。"
+            ]
+          },
+          "names": {
+            "brand": "LATIB",
+            "formFactor": "drink",
+            "productEn": "LATIB Olive Lemon Shot",
+            "productZh": "橄欖油檸檬飲",
+            "variant": "25毫升＋橄欖油膠囊2顆"
+          },
+          "packaging": {
+            "flavours": [
+              "檸檬果汁"
+            ],
+            "formFactor": "雙劑型飲品",
+            "packSize": "25毫升＋膠囊2顆，14入",
+            "packagingNotes": "隨身瓶。常溫保存，避開高溫潮濕與陽光。",
+            "servings": "14",
+            "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。",
+            "variants": [
+              "單支",
+              "14入",
+              "30入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.momoshop.com.tw/product/16027284",
+              "summary": "momo商品名寫韓國年銷850萬瓶，這是品牌銷量說法。台灣已售數待確認。"
+            },
+            "observedDate": "2026-12-25",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/16027284"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "雙劑型：橄欖油膠囊加25毫升檸檬飲",
+              "西班牙特級初榨橄欖油、義大利檸檬水",
+              "添加S7綜合植物精萃",
+              "全家單支原價109元，盒裝可在電商買"
+            ],
+            "marketingAngle": "把韓國Olive Young的Daily Shot做成全家就能買的晨間一口飲。",
+            "targetAudience": "想跟韓國晨間橄欖油加檸檬儀式、又希望在超商或電商直接買到的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "14入",
+            "price": 1399,
+            "priceNote": "代表價用momo 14入單組1399元。每日1份，一盒14份，每份約99.93元。全家單支原價109元。康是美檔期單盒1459元。全聯3盒3680元。",
+            "pricePerServing": 99.93,
+            "servings": 14
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-25",
+            "platforms": [
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/16027284"
+              },
+              {
+                "platform": "康是美",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "launch_news",
+              "publisher": "Bella儂儂",
+              "title": "Bella全家LATIB上架預告",
+              "url": "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026",
+              "whatItContributes": "2026-08-06寫全家將於8月5日獨家引進。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "launch_news",
+              "publisher": "上報",
+              "title": "上報全家導入LATIB",
+              "url": "https://www.upmedia.mg/tw/lifestyle/food/265807",
+              "whatItContributes": "8月5日起導入與雙劑型規格。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo LATIB橄欖油檸檬飲30入組",
+              "url": "https://www.momoshop.com.tw/product/15235445",
+              "whatItContributes": "完整成分、製造商、進口商與食用方式。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo LATIB 14入單組",
+              "url": "https://www.momoshop.com.tw/product/16027284",
+              "whatItContributes": "14入售價1399元。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商LATIB成分",
+              "url": "https://pxbox.es.pxmart.com.tw/product/910513",
+              "whatItContributes": "交叉核對成分與國內負責廠商。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "上報2026-08-10寫全家8月5日起導入LATIB橄欖油檸檬飲。",
+                "url": "https://www.upmedia.mg/tw/lifestyle/food/265807"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "momo",
+                "signal": "momo 14入盒這次單組1399元，並寫韓國年銷850萬瓶。",
+                "url": "https://www.momoshop.com.tw/product/16027284"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "康是美12月25日至1月14日活力補給站仍列LATIB橄欖油檸檬飲14入，單盒1459元。",
+                "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163"
+              }
+            ],
+            "whyTrending": "2026年8月5日全家把韓國橄欖油加檸檬的雙劑型飲導入超商，之後momo、全聯與康是美檔期仍看得到盒裝。"
+          },
+          "vendor": {
+            "brandOwner": "LATIB。韓國品牌。",
+            "manufacturer": "NATURAL WAY CO., LTD。momo寫製造商在韓國京畿道抱川市。",
+            "taiwanImporterOrDistributor": "錦達貿易股份有限公司。momo與全聯全電商都寫這家為進口商或國內負責廠商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "第23屆國家品牌玉山獎最佳產品類（@cosme品牌情報）"
+            ],
+            "claimRiskNote": "改善乾燥、晶亮、亮妍若寫成治療眼疾或回春，有宣稱風險。目前讀到的是品牌與實測文句子。",
+            "claimedBenefits": [
+              "官網寫1瓶3效：晶亮舒適、水潤光澤、光采亮妍。",
+              "官網寫每瓶80毫克玻尿酸，達衛生署頂規上限。",
+              "營養師實測文寫每瓶14大卡、無防腐劑色素香料。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "弘茂生技",
+                "formFactor": "飲品，25毫升",
+                "isThisProduct": true,
+                "keyIngredients": "每瓶玻尿酸80毫克。葉黃素毫克待確認。黑醋栗與七種莓果。",
+                "name": "適倍利黑醋栗玻尿酸水光飲",
+                "price": "官網30瓶TWD 3000",
+                "pricePerServing": "成人每日3瓶TWD 300",
+                "url": "https://www.hmb.com.tw/pages/eysberry"
+              },
+              {
+                "brand": "GA黃金甲",
+                "formFactor": "飲品，25毫升×15包",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報的葉黃素飲。詳細成分見該產品檔。",
+                "name": "ULTRA金盞花葉黃素飲",
+                "price": "見既有日報",
+                "pricePerServing": "待確認",
+                "url": "https://www.galife.com.tw/"
+              },
+              {
+                "brand": "威德",
+                "formFactor": "飲品",
+                "isThisProduct": false,
+                "keyIngredients": "全家健康日頁寫金盞花葉黃素飲。毫克這次沒有對到。",
+                "name": "威德金盞花葉黃素飲",
+                "price": "全家原價TWD 89",
+                "pricePerServing": "TWD 89",
+                "url": "https://www.dealbureau.tw/deal/deal-approved-cmxsdte6r000pjm08h7ak7ujx"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每瓶葉黃素毫克寫出來。只寫FloraGLO足量時，無法和有標毫克的葉黃素飲比較。",
+              "成人每日3瓶與行銷常見的每日1瓶要寫成同一個食用方法，避免玻尿酸一日量被算錯。",
+              "若要跟全家89元的葉黃素飲競爭，需要更低的單瓶價或更小的每日瓶數。",
+              "改版應保留舊款與新款的成分對照，讓回購的人看得到玻尿酸是這次才加上的。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從12月@cosme品牌情報與團購文看到水光飲，再對官網2026年3月11日升級頁、全成分與營養師實測。舊款精華飲2021年1月已有部落格開箱，所以標改版。原上市日只寫到月份。",
+            "scoutDate": "2026-12-25"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫無添加防腐劑，開封後請儘速飲用完畢。植物性配方。完整過敏原這次沒有另列。",
+            "fullIngredientList": "純水、異麥芽寡醣、黑醋栗濃縮汁、綜合莓果萃取物(麥芽糊精、黑莓果粉、黑醋栗果粉、藍莓果粉、草莓果粉、覆盆莓果粉、蔓越莓果粉、巴西莓果粉)、流行鏈球菌發酵物(含透明質酸鈉)、黑醋栗濃萃取粉、葉黃素10%SG-VG金盞花萃取物(辛烯基丁二酸鈉澱粉、乾燥葡萄糖漿、蔗糖、葉黃素、維生素C、水)、甜菊糖苷(甜味劑)。原文抄自弘茂官網全成分頁。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每瓶80毫克。官網與營養師實測都這樣寫。成人每日3瓶時，一日量會高於單瓶。",
+                "brandedIngredient": "",
+                "name": "透明質酸鈉"
+              },
+              {
+                "amountPerServing": "待確認。官網寫足量添加，沒有寫毫克。",
+                "brandedIngredient": "FloraGLO",
+                "name": "葉黃素"
+              },
+              {
+                "amountPerServing": "待確認。成分有列，含量沒有寫出。",
+                "brandedIngredient": "",
+                "name": "黑醋栗濃縮汁與綜合莓果"
+              }
+            ],
+            "suggestedUsage": "官網全成分頁寫成人每日3瓶。12歲以下孩童每日1瓶。一日請勿超過10瓶。行銷頁也寫25毫升可稀釋到250毫升。"
+          },
+          "id": "hongmao-eysberry-glow-drink",
+          "images": [
+            {
+              "caption": "@cosme產品頁的適倍利水光飲外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/129281/4/45792.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-03-11",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a",
+              "https://views.learneating.com/rd-test/hongmao-eysberry/",
+              "https://adriannelife.com/blog/eysberry"
+            ],
+            "originalLaunch": "2021-01",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30瓶",
+                "platform": "弘茂官網",
+                "price": 3000,
+                "url": "https://www.hmb.com.tw/pages/eysberry"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "6瓶",
+                "platform": "弘茂官網",
+                "price": 790,
+                "url": "https://www.hmb.com.tw/pages/eysberry"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "水光飲在2026年3月11日的官網團購頁才以升級名義出現，6月營養師實測與12月品牌情報又把它拿出來講，所以這次收的是改版後的溝通，不是2021年精華飲的舊聞。官網30瓶3000元、依成人每日3瓶計算每日300元，高於超商葉黃素飲與單瓶機能飲。差異是黑醋栗飲加上每瓶80毫克玻尿酸，走喝的安瓶，不是膠囊葉黃素。機會是成分表完整、口味好入口。風險是葉黃素毫克沒有寫出，每日3瓶的玻尿酸總量也要對過法規上限，而且舊款已賣多年。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "@cosme品牌情報把水光飲寫成3C世代的縮時保養安瓶。",
+                "url": "https://www.cosme.net.tw/beautynews/31369"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "倩兒☓魯蛋 夢享生活",
+                "platform": "部落格團購",
+                "url": "https://adriannelife.com/blog/eysberry"
+              }
+            ],
+            "keyMessaging": "黑醋栗葉黃素飲加上每瓶80毫克玻尿酸，開瓶即飲。",
+            "promotions": [
+              "官網6瓶優惠790元、30瓶優惠3000元。",
+              "官網寫滿4送1、滿8送2等組合贈品。",
+              "團購檔期由部落格另行公告。"
+            ]
+          },
+          "names": {
+            "brand": "弘茂生技",
+            "formFactor": "drink",
+            "productEn": "Eysberry Glow Drink",
+            "productZh": "適倍利黑醋栗玻尿酸水光飲",
+            "variant": "25毫升"
+          },
+          "packaging": {
+            "flavours": [
+              "黑醋栗莓果"
+            ],
+            "formFactor": "瓶裝飲品",
+            "packSize": "25毫升，6瓶或30瓶",
+            "packagingNotes": "25毫升小瓶。常溫保存。可單喝或稀釋。",
+            "servings": "30瓶裝依成人每日3瓶為10份",
+            "userExperience": "營養師實測寫果香清楚、酸甜適中、好攜帶。@cosme心得少，使用體驗仍以實測文為主。",
+            "variants": [
+              "6瓶",
+              "30瓶"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/129281",
+              "summary": "@cosme人氣109、心得1篇。營養師實測30人。團購文仍在更新開團日。"
+            },
+            "observedDate": "2026-12-25",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "弘茂官網",
+              "url": "https://www.hmb.com.tw/pages/eysberry"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "紐西蘭黑醋栗加七種莓果",
+              "每瓶80毫克玻尿酸",
+              "FloraGLO葉黃素",
+              "每瓶14大卡，無防腐劑、色素、香料"
+            ],
+            "marketingAngle": "把舊款精華飲改名成水光飲，用玻尿酸把晶亮飲拉進美妍溝通。",
+            "targetAudience": "長時間看螢幕、也想喝莓果飲的3C族、學生與家庭。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30瓶",
+            "price": 3000,
+            "priceNote": "代表價用官網30瓶優惠價3000元，原價3350元。官網全成分頁寫成人每日3瓶，30瓶為10份，每份300元。6瓶優惠價790元。團購頁2026年3月曾寫30瓶2900元，未當代表價。",
+            "pricePerServing": 300,
+            "servings": 10
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "營養師實測寫黑醋栗果香、酸甜平衡、好攜帶。",
+              "@cosme唯一心得寫組合裡的水光飲算是bonus。"
+            ],
+            "observedDate": "2026-12-25",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": "2.8",
+                "ratingCount": "1",
+                "url": "https://www.cosme.net.tw/products/129281"
+              },
+              {
+                "platform": "好食課營養師實測",
+                "rating": "8.5",
+                "ratingCount": "30",
+                "url": "https://views.learneating.com/rd-test/hongmao-eysberry/"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-25",
+              "channel": "brand_site",
+              "publisher": "弘茂生技",
+              "title": "弘茂官網水光飲團購頁",
+              "url": "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a",
+              "whatItContributes": "2026/3/11至3/22優惠期間與精華飲升級為水光飲。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "brand_site",
+              "publisher": "弘茂生技",
+              "title": "弘茂官網全成分與營養標示",
+              "url": "https://www.hmb.com.tw/pages/eysberry",
+              "whatItContributes": "完整成分、成人每日3瓶、30瓶與6瓶售價。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "influencer",
+              "publisher": "好食課",
+              "title": "好食課營養師實測",
+              "url": "https://views.learneating.com/rd-test/hongmao-eysberry/",
+              "whatItContributes": "2026-06-05實測、每瓶80毫克玻尿酸與口味回饋。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "influencer",
+              "publisher": "倩兒☓魯蛋 夢享生活",
+              "title": "團購部落格水光飲升級",
+              "url": "https://adriannelife.com/blog/eysberry",
+              "whatItContributes": "2026-10-20仍以升級款開團溝通。"
+            },
+            {
+              "accessed": "2026-12-25",
+              "channel": "ecommerce",
+              "publisher": "@cosme",
+              "title": "@cosme適倍利水光飲",
+              "url": "https://www.cosme.net.tw/products/129281",
+              "whatItContributes": "通路售價、心得與規格。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "官網舊團購頁寫優惠期間2026/3/11至3/22，並寫精華飲升級為水光飲。",
+                "url": "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "influencer",
+                "signal": "團購部落格2026-10-20仍寫精華飲全面升級為水光飲，下次開團2027/1/12。",
+                "url": "https://adriannelife.com/blog/eysberry"
+              },
+              {
+                "observedDate": "2026-12-25",
+                "platform": "other",
+                "signal": "@cosme 2026-12-08品牌情報再寫水光飲的莓果、玻尿酸與葉黃素。",
+                "url": "https://www.cosme.net.tw/beautynews/31369"
+              }
+            ],
+            "whyTrending": "2026年3月官方把精華飲升級成加水光與玻尿酸的水光飲，6月營養師實測、12月@cosme與團購文仍在推這款。"
+          },
+          "vendor": {
+            "brandOwner": "弘茂生技。官網品牌頁寫EysBerry。",
+            "manufacturer": "未知。官網沒有寫出這款水光飲的工廠名。",
+            "taiwanImporterOrDistributor": "弘茂生技。官網電話03-3313741。成品標示台灣品牌，這次沒有另寫進口商。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-25 保健新品"
+    },
+    {
+      "channelsCovered": [
         "ecommerce",
         "news",
         "social",
@@ -23719,6 +25217,310 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "提升吸收率、修復因子、心流順暢若寫成改善記憶、治療過動或疾病，有療效宣稱風險。目前讀到的是品牌科研句子。",
+        "claimedBenefits": [
+          "官網寫持續專注、做出正確的決策。",
+          "官網寫科研實證提升200％吸收率、2倍修復因子、7倍心流順暢。",
+          "官網寫海鮮素可食，膠皮純魚來源、不含豬膠牛膠。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "好好生醫",
+            "formFactor": "軟膠囊，30粒",
+            "isThisProduct": true,
+            "keyIngredients": "磷蝦萃取物、DHA藻油、維生素E。每粒700毫克，磷蝦與DHA毫克待確認。",
+            "name": "智多勁膠囊",
+            "price": "官網TWD 2880",
+            "pricePerServing": "每日1粒TWD 96",
+            "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box"
+          },
+          {
+            "brand": "好好生醫",
+            "formFactor": "軟膠囊，60粒",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫94％ Omega-3 rTG。詳細毫克見該產品檔。",
+            "name": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+            "price": "見既有日報通路價",
+            "pricePerServing": "待確認",
+            "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1"
+          },
+          {
+            "brand": "思憶康",
+            "formFactor": "膠囊",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報的思緒配方。詳細成分見該產品檔。",
+            "name": "思憶康PLUS智勝配方",
+            "price": "官網TWD 2580",
+            "pricePerServing": "待確認",
+            "url": "https://www.vitaelements.com.tw/"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每粒磷蝦萃取、LPC-DHA與EPA毫克寫出來。只有寫700毫克總重時，無法和有標DHA的魚油比較。",
+          "若要跟每日約14元的好市多高濃度魚油競爭，需要更清楚的每日成本，或把30粒盒做成較低的入門價。",
+          "思緒宣稱應停在營養補充句子，避免把動物實驗的吸收率、修復因子寫成對人的效果。",
+          "魚明膠與海鮮素可食是差異點，包裝上應同時寫清楚甲殼類與魚類過敏原。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從希澈11月發表會與12月美容媒體看到智多勁，再對@cosme上市日2026.10.04、官網成分與momo售價。品牌部落格2026-09-03已寫成分衛教，早於@cosme上市日，所以上市日仍用10月4日。同品牌魚悅魚油已在12月24日日報，這次不重複。",
+        "scoutDate": "2026-12-25"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫含甲殼類、大豆、魚類、螺貝類及其製品。非素食。魚明膠軟膠囊。與藥物建議間隔1到2小時。",
+        "fullIngredientList": "中鏈三酸甘油酯、DHA藻油(藻油、葵花油、混合濃縮生育醇(抗氧化劑))、磷蝦萃取物、乙酸dl-α-生育醇酯(維生素E)。膠囊成分：魚明膠、甘油、純水。原文抄自好好生醫官網。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。官網只寫每粒700毫克，沒有拆出磷蝦萃取或LPC-DHA毫克。",
+            "brandedIngredient": "LYSOVETA™",
+            "name": "磷蝦萃取物"
+          },
+          {
+            "amountPerServing": "待確認。成分有列，含量沒有寫出。",
+            "brandedIngredient": "",
+            "name": "DHA藻油"
+          },
+          {
+            "amountPerServing": "待確認。成分寫乙酸dl-α-生育醇酯，含量沒有寫出。",
+            "brandedIngredient": "",
+            "name": "維生素E"
+          }
+        ],
+        "suggestedUsage": "官網寫每日1～3次，飯後每次1粒，搭配冷溫開水。一日請勿超過3粒。建議白天飯後食用，3歲以上適用。"
+      },
+      "id": "betterbio-power-iq-softgel",
+      "images": [
+        {
+          "caption": "@cosme產品頁的智多勁膠囊外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130412/1/130412_20261203054953gcHlNfzoRo.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-04",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/products/130412",
+          "https://www.cosme.net.tw/new-products/result?brand=5330",
+          "https://price.shhwa.cc/product/momo/15712232"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30粒",
+            "platform": "好好生醫官網",
+            "price": 2880,
+            "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30粒",
+            "platform": "momo",
+            "price": 2279,
+            "url": "https://www.momoshop.com.tw/product/15712232"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年10月4日才出現在@cosme新品頁，11月希澈發表會與12月美容媒體又把它拉回討論，所以熱度來自新品加上代言，不是長年魚油促銷。官網一盒30粒2880元、每日1粒約96元，高於好好生醫自家魚悅魚油與好市多高濃度魚油的每日成本。差異是磷蝦LPC型態加上藻油，並做成魚明膠小膠囊，不是一般rTG魚油。機會是思緒、考試這條溝通比單純補Omega-3更好記。風險是每粒磷蝦與DHA毫克官方沒有拆開，吸收率與修復因子句子也容易被讀成療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "美麗佳人業配寫希澈與智多勁，主打磷蝦LPC-DHA、小膠囊與魚明膠。",
+            "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451"
+          },
+          {
+            "description": "品牌部落格用LPC-DHA通過血腦障壁的說法解釋配方。",
+            "url": "https://blog.betterbio.com.tw/lpc-dha-guide/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "希澈",
+            "platform": "新聞／發表會",
+            "url": "https://howlife.cna.com.tw/life/20261126s007.aspx"
+          }
+        ],
+        "keyMessaging": "南極磷蝦LPC-DHA，白天吃的思緒膠囊，魚明膠小顆好吞。",
+        "promotions": [
+          "官網多盒組：2盒5360元、3盒7740元、6盒14340元。",
+          "momo單盒這次促銷2279元，市售價2880元。"
+        ]
+      },
+      "names": {
+        "brand": "好好生醫",
+        "formFactor": "capsule",
+        "productEn": "POWER IQ Softgel",
+        "productZh": "智多勁膠囊",
+        "variant": "30粒"
+      },
+      "packaging": {
+        "flavours": [
+          "無口味標示"
+        ],
+        "formFactor": "軟膠囊",
+        "packSize": "30粒",
+        "packagingNotes": "官網寫約14毫米小膠囊。保存於陰涼乾燥處，開封後盡快食用。",
+        "servings": "30（每日1粒）",
+        "userExperience": "待確認。@cosme尚無心得。美麗佳人業配寫希澈稱空腹吃不刺激，這是代言人口述，不是買家評價。",
+        "variants": [
+          "30粒單盒",
+          "2盒",
+          "3盒",
+          "6盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/130412",
+          "summary": "@cosme人氣36、升火4、心得0。官網單盒頁這次顯示售完。"
+        },
+        "observedDate": "2026-12-25",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15712232"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "南極磷蝦萃取LPC-DHA／EPA，原料名LYSOVETA™",
+          "約14毫米小膠囊，魚明膠、不含牛豬膠",
+          "每粒700毫克、30粒一盒",
+          "官網定價2880元"
+        ],
+        "marketingAngle": "把魚油從日常補給改成白天的思緒膠囊，並用韓星代言放大聲量。",
+        "targetAudience": "需要長時間開會、考試或做決策的上班族與學生，以及在意膠囊來源的海鮮素族群。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30粒",
+        "price": 2880,
+        "priceNote": "代表價用官網定價2880元。每日1粒時一盒30份，每份96元。官網也寫每日可吃2到3粒，若每日2粒則一盒15份、每份192元。momo這次單盒促銷2279元，未當代表價。",
+        "pricePerServing": 96,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-25",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "待確認",
+            "ratingCount": "0",
+            "url": "https://www.cosme.net.tw/products/130412"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15712232"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme智多勁膠囊產品頁",
+          "url": "https://www.cosme.net.tw/products/130412",
+          "whatItContributes": "上市日期2026.10.04、定價2880元、規格30顆。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "brand_site",
+          "publisher": "好好生醫",
+          "title": "好好生醫智多勁官網",
+          "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box",
+          "whatItContributes": "完整成分、食用方式、過敏原、負責廠商與定價。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo智多勁膠囊",
+          "url": "https://www.momoshop.com.tw/product/15712232",
+          "whatItContributes": "通路售價與在架狀態。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "launch_news",
+          "publisher": "中央社",
+          "title": "中央社好生活希澈出席新品活動",
+          "url": "https://howlife.cna.com.tw/life/20261126s007.aspx",
+          "whatItContributes": "2026-11-25代言發表與新品定位。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "influencer",
+          "publisher": "美麗佳人",
+          "title": "美麗佳人智多勁業配",
+          "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451",
+          "whatItContributes": "網紅溝通句子與膠囊規格。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "@cosme產品頁寫上市日期2026.10.04，定價2880元、30顆。這次人氣36、升火4、買過0。",
+            "url": "https://www.cosme.net.tw/products/130412"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "momo",
+            "signal": "momo單盒頁仍在賣。比價紀錄寫10月16日起有售價，12月2日起促銷價2279元。",
+            "url": "https://www.momoshop.com.tw/product/15712232"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "influencer",
+            "signal": "中央社好生活2026-11-26寫希澈11月25日以代言人身分出席智多勁膠囊新品發表。",
+            "url": "https://howlife.cna.com.tw/life/20261126s007.aspx"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "美麗佳人2026-12-04更新希澈與智多勁的業配文，寫14毫米小膠囊與魚明膠。",
+            "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451"
+          }
+        ],
+        "whyTrending": "2026年10月4日@cosme登錄上市後，11月25日希澈出席新品活動，12月美容媒體仍在寫這款磷蝦LPC-DHA膠囊。"
+      },
+      "vendor": {
+        "brandOwner": "好好生醫。官網負責廠商寫仙女星股份有限公司。",
+        "manufacturer": "未知。官網寫原產地台灣、負責廠商仙女星股份有限公司，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "仙女星股份有限公司。官網地址台北市中山區中山北路三段27號9樓之3。成品標示台灣產製。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "幫助入睡、調整體質若寫成治療失眠或改善疾病，有療效宣稱風險。目前讀到的句子停在營養補充與幫助入睡。",
         "claimedBenefits": [
           "官網寫芝麻素、GABA、L-色胺酸及甘胺酸鎂有助於調節生理機能、健康維持。",
@@ -25448,6 +27250,309 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "丹特 DAMTUH（韓國品牌。經濟日報沒有寫韓國公司的法律名稱）",
         "manufacturer": "未知。全聯頁只寫國內負責廠商，沒有寫韓國製造廠名稱。",
         "taiwanImporterOrDistributor": "金車公司（經濟日報2026-07-21寫正式代理）。全聯商品頁的國內負責廠商欄是聯運股份有限公司。這次沒有查到兩名稱是不是同一家，所以兩筆都留下。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "日本GMP工廠製造（官網說法）",
+          "SGS 410項農藥檢測未檢出（@cosme商品說明）"
+        ],
+        "claimRiskNote": "幫助入睡、青春呵護若寫成治療失眠或抗老療效，有宣稱風險。目前讀到的是品牌與通路說明。",
+        "claimedBenefits": [
+          "官網寫日本製專利植物神經醯胺，幫助維持健康狀態。",
+          "官網寫添加魚膠原蛋白與玻尿酸，含維生素C與B群。",
+          "@cosme商品說明寫秋葵籽萃取有養妍美容、青春呵護、幫助入睡等日本專利機能。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "DR.CINK 達特聖克",
+            "formFactor": "粉末，30包",
+            "isThisProduct": true,
+            "keyIngredients": "米萃取60毫克（神經醯胺1800微克）、秋葵籽萃取、鰹魚彈力蛋白、魚膠原、玻尿酸、維生素C與B群。後幾項毫克待確認。",
+            "name": "米粹姬光素EX(升級版)",
+            "price": "官網TWD 1390",
+            "pricePerServing": "TWD 46.33",
+            "url": "https://www.drcink.com.hk/products/oryza"
+          },
+          {
+            "brand": "URUHIME",
+            "formFactor": "粉末，1.5克×30條",
+            "isThisProduct": false,
+            "keyIngredients": "樂天屈臣氏頁寫大米胚芽萃取物（含神經醯胺）、魚來源膠原蛋白、桃子果汁粉、維生素C與B群。神經醯胺微克這次沒有對到。",
+            "name": "潤姬桃子",
+            "price": "屈臣氏／樂天約TWD 1240",
+            "pricePerServing": "以30條1240元計，每條約TWD 41.33",
+            "url": "https://www.rakuten.com.tw/shop/watsons/product/245527/"
+          },
+          {
+            "brand": "YBC",
+            "formFactor": "細顆粒，30包",
+            "isThisProduct": false,
+            "keyIngredients": "康是美寫玄米萃取含神經醯胺，3克×30包。毫克這次沒有對到。",
+            "name": "潤漾姬玄米萃取(含神經醯胺)細顆粒",
+            "price": "康是美TWD 1080",
+            "pricePerServing": "以30包1080元計，每包TWD 36",
+            "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/606482"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把秋葵籽萃取與鰹魚彈力蛋白的每份毫克寫出來，才能和只標神經醯胺的競品比較。",
+          "完整原料順序應公開在台灣通路頁，避免只靠新聞列出主原料。",
+          "若要跟潤姬桃子、YBC潤漾姬的每包30到40元帶競爭，需要說明多出來的專利原料對應什麼價格。",
+          "幫助入睡這類機能句子應改成營養補充語氣，避免被讀成助眠療效。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從12月24日壹蘋與稍早經濟日報看到米粹PLUS升級，再對@cosme上市日2026.04.09與官網售價。第一代2022-09-01已停產，這次收的是配方升級版。完整成分順序沒有讀到包裝原文，配方欄寫待確認。",
+        "scoutDate": "2026-12-25"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "momo寫葷食。含魚膠原與鰹魚彈力蛋白。完整過敏原標示這次沒有讀到包裝原文，寫待確認。",
+        "fullIngredientList": "待確認。官方頁與新聞列出日本專利米萃取神經醯胺、日本專利秋葵籽萃取、日本專利鰹魚彈力蛋白、魚膠原蛋白、玻尿酸、維生素C與B群，桃子風味粉末。完整原料順序與輔料沒有讀到包裝原文。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "60毫克，其中神經醯胺1800微克。經濟日報與壹蘋都這樣寫。",
+            "brandedIngredient": "ORYZA CERAMIDE",
+            "name": "米萃取原料"
+          },
+          {
+            "amountPerServing": "待確認。升級配方有列，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "秋葵籽萃取"
+          },
+          {
+            "amountPerServing": "待確認。升級配方有列，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "鰹魚彈力蛋白"
+          },
+          {
+            "amountPerServing": "待確認。官網有列，含量沒有寫出。",
+            "brandedIngredient": "",
+            "name": "魚膠原蛋白、玻尿酸、維生素C、維生素B群"
+          }
+        ],
+        "suggestedUsage": "官網寫每日1包即可。新聞寫每日空腹食用1包，加強可每日2包。@cosme心得寫一包約1.5公克。"
+      },
+      "id": "drcink-oryza-ceramide-ex-plus",
+      "images": [
+        {
+          "caption": "@cosme產品頁的米粹姬光素EX升級版外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/127743/1/127743_20260421085750PrcSTBqiwo.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-04-09",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.cosme.net.tw/products/127743",
+          "https://money.udn.com/money/story/11799/9932188",
+          "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29"
+        ],
+        "originalLaunch": "2022-09-01",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日本",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包",
+            "platform": "DR.CINK官網",
+            "price": 1390,
+            "url": "https://www.drcink.com.hk/products/oryza"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30包",
+            "platform": "momo",
+            "price": 1055,
+            "url": "https://www.momoshop.com.tw/product/14837630"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "升級版在2026年4月9日才出現在@cosme，12月新聞又把每份含量與丹波產地拿出來講，所以現在的熱度來自改版後的資訊溝通，不是2022年第一代的舊聞。官網30包1390元、每日1包約46元，高於通路常見的單方神經醯胺粉或膠原粉。差異是米來源神經醯胺之外又加上秋葵籽與鰹魚彈力蛋白，而且是日本製造進口。機會是每份含量寫得比多數美妍粉清楚。風險是完整成分表這次沒有抄到，秋葵籽與彈力蛋白毫克也還沒公開，幫助入睡這類句子也有宣稱風險。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "12月新聞用每份神經醯胺含量與丹波種米行程做溝通。",
+            "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "日本專利米神經醯胺升級版，每份含量寫清楚，桃子風味粉末。",
+        "promotions": [
+          "官網定價1390元，頁面另寫原價2980元。",
+          "momo這次折後價1055元。",
+          "官網寫少量現貨，第二批貨先前寫11月底到貨。"
+        ]
+      },
+      "names": {
+        "brand": "DR.CINK 達特聖克",
+        "formFactor": "powder",
+        "productEn": "Oryza Ceramide EX",
+        "productZh": "米粹姬光素EX(升級版)",
+        "variant": "30包"
+      },
+      "packaging": {
+        "flavours": [
+          "桃子"
+        ],
+        "formFactor": "粉末條包",
+        "packSize": "30包",
+        "packagingNotes": "獨立條包。@cosme心得寫一包約1.5公克。",
+        "servings": "30（每日1包）",
+        "userExperience": "@cosme心得多寫桃子味、粉末細、可直接入口。也有人覺得味道淡、帶藥粉感。",
+        "variants": [
+          "30包"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/127743",
+          "summary": "@cosme人氣879、升火17、買過4、心得10篇。"
+        },
+        "observedDate": "2026-12-25",
+        "rankings": [
+          {
+            "list": "營養補給排行榜",
+            "platform": "@cosme",
+            "rank": "9",
+            "url": "https://www.cosme.net.tw/products/127743"
+          }
+        ],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/14837630"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "日本專利米萃取神經醯胺，每份60毫克米萃取、神經醯胺1800微克",
+          "升級新增秋葵籽萃取與鰹魚彈力蛋白",
+          "日本GMP工廠製造",
+          "30包1390元，桃子風味"
+        ],
+        "marketingAngle": "把第一代米粹改成公開每份含量的升級粉，再用日本產地故事延長討論。",
+        "targetAudience": "想補口服神經醯胺、也接受粉末劑型的熟齡與輕保養族群。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包",
+        "price": 1390,
+        "priceNote": "代表價用官網與新聞寫的1390元。每日1包時一盒30份，每份約46.33元。官網也寫加強可每日2包，若每日2包則一盒15份。momo這次折後1055元，未當代表價。",
+        "pricePerServing": 46.33,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "有人覺得桃子味很淡，帶一點藥粉味。",
+          "有人說還沒吃夠久，看不出效果。"
+        ],
+        "commonPraise": [
+          "桃子味、粉末細、比較沒有膠原腥味。",
+          "撕開可直接吃，方便攜帶。"
+        ],
+        "observedDate": "2026-12-25",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "4.5",
+            "ratingCount": "10",
+            "url": "https://www.cosme.net.tw/products/127743"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/14837630"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme米粹姬光素EX升級版",
+          "url": "https://www.cosme.net.tw/products/127743",
+          "whatItContributes": "上市日期2026.04.09、第一代2022-09-01已停產、評價與口感。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "brand_site",
+          "publisher": "DR.CINK",
+          "title": "DR.CINK米粹PLUS官網",
+          "url": "https://www.drcink.com.hk/products/oryza",
+          "whatItContributes": "定價1390元、日本製造、食用方式與主要營養成分。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "經濟日報米粹PLUS含量報導",
+          "url": "https://money.udn.com/money/story/11799/9932188",
+          "whatItContributes": "2026年4月配方升級、每份60毫克米萃取與神經醯胺1800微克。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "launch_news",
+          "publisher": "壹蘋新聞網",
+          "title": "壹蘋新聞網米粹升級報導",
+          "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29",
+          "whatItContributes": "2026-12-24仍在寫升級配方與1390元售價。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo米粹姬光素EX升級版",
+          "url": "https://www.momoshop.com.tw/product/14837630",
+          "whatItContributes": "通路折後價與日本原裝標示。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "@cosme寫上市日期2026.04.09，指數4.5、人氣879、心得10篇，營養補給排行榜NO.9。",
+            "url": "https://www.cosme.net.tw/products/127743"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "momo",
+            "signal": "momo升級版30包這次折後價1055元，市售價2980元。",
+            "url": "https://www.momoshop.com.tw/product/14837630"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "壹蘋2026-12-24寫升級版30包1390元，並公開每份60毫克米萃取、神經醯胺1800微克。",
+            "url": "https://news.nextapple.com/aesthetic/20261224/C8D16A066F7114068287457E81CE6B29"
+          }
+        ],
+        "whyTrending": "2026年4月升級上市後，12月品牌再公開每份神經醯胺含量，並把丹波新米做成歲末溝通，@cosme營養補給榜仍看得到這款。"
+      },
+      "vendor": {
+        "brandOwner": "達特聖克國際股份有限公司。官網地址高雄市左營區曾子路116號3樓。",
+        "manufacturer": "未知。官網寫通過GMP認證日本工廠製造，沒有寫出工廠名稱。",
+        "taiwanImporterOrDistributor": "達特聖克國際股份有限公司。商工登記有進出口資格，官網由原廠直營。"
       }
     },
     {
@@ -27451,6 +29556,284 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "詠霖生物科技有限公司",
         "manufacturer": "未知。商品頁與新聞寫日本岐阜縣生產、原裝進口，並與日本一丸共同開發，沒有寫出工廠名稱。",
         "taiwanImporterOrDistributor": "詠霖生物科技有限公司。官網頁尾地址苗栗縣頭份市中華路951號6樓之1。品傳媒2026-07-03把品牌創辦人與這家公司寫在一起。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "調節生理機能、促進新陳代謝若寫成治療心血管疾病，有療效宣稱風險。目前讀到的是通路規格句子。",
+        "claimedBenefits": [
+          "好市多寫魚油有助於調節生理機能。",
+          "好市多寫幫助調節生理機能，促進新陳代謝。",
+          "今購百科寫rTG型態魚油，容易吸收。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "EXOVITAL",
+            "formFactor": "軟膠囊，200粒",
+            "isThisProduct": true,
+            "keyIngredients": "每2粒Omega-3 1080毫克，EPA 648毫克、DHA 432毫克。",
+            "name": "rTG OMEGA 90+ 高濃度魚油軟膠囊",
+            "price": "賣場TWD 1399",
+            "pricePerServing": "TWD 13.99",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+          },
+          {
+            "brand": "Sports Research",
+            "formFactor": "軟膠囊，150粒",
+            "isThisProduct": false,
+            "keyIngredients": "好市多寫每粒魚油1250毫克，rTG型。EPA與DHA拆分這次沒有在商品頁讀到。",
+            "name": "Omega-3 濃縮魚油 1250mg",
+            "price": "好市多線上TWD 1629",
+            "pricePerServing": "每日1粒TWD 10.86",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Sports-Research-Omega-3-Fish-Oil-Triple-Strength-1250mg-150-Softgel/p/240666"
+          },
+          {
+            "brand": "船井生醫",
+            "formFactor": "軟膠囊，60顆",
+            "isThisProduct": false,
+            "keyIngredients": "東森寫每日2顆。Hello醫師整理寫每份Omega-3 1970毫克。濃度97%。",
+            "name": "97% Omega-3高濃度純淨魚油",
+            "price": "康是美TWD 1380",
+            "pricePerServing": "每日2顆約TWD 46",
+            "url": "https://shop.cosmed.com.tw/SalePage/Index/8941489"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每粒魚油重量寫進通路規格，不要只寫每2粒的Omega-3。",
+          "若要跟科克蘭的低每日成本競爭，需要更低的單粒價，或改成每日1粒的更高濃度。",
+          "牛來源明膠應在包裝正面寫清楚，方便不吃牛的消費者辨識。",
+          "好市多以外的公開評價這次很少，上市後應補通路心得，才能判斷腥味與吞嚥。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從好市多10月保健上架與今購百科看到EXOVITAL，再對Threads 10月12日貼文與好市多商品頁。原料挪威、成品台灣，所以不當進口成品。評價則數這次沒有讀到。",
+        "scoutDate": "2026-12-25"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "好市多寫含魚類製品。膠囊皮是牛來源明膠。服用抗凝血藥或凝血功能異常者，食用前先諮詢醫師。",
+        "fullIngredientList": "rTG魚油（含Omega-3魚油）、混合濃縮生育醇（抗氧化劑）；膠囊皮成分：明膠（牛來源）、甘油、純水。原文抄自好市多商品頁。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每2粒1080毫克。好市多寫EPA 648毫克、DHA 432毫克。",
+            "brandedIngredient": "",
+            "name": "Omega-3"
+          },
+          {
+            "amountPerServing": "待確認。比價文寫每粒600毫克魚油，好市多規格欄沒有寫每粒魚油重量。",
+            "brandedIngredient": "",
+            "name": "rTG魚油"
+          }
+        ],
+        "suggestedUsage": "好市多寫每日1次，每次2粒，隨餐或飯後搭配開水食用。"
+      },
+      "id": "exovital-rtg-omega-90",
+      "images": [
+        {
+          "caption": "好市多商品頁的EXOVITAL高濃度魚油外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://www.costco.com.tw/medias/sys_master/images/h7c/h06/506668934627358.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-11",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://www.daybuy.tw/costco/272066/",
+          "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+          "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "200粒",
+            "platform": "好市多賣場",
+            "price": 1399,
+            "url": "https://www.daybuy.tw/costco/272066/"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "200粒",
+            "platform": "好市多線上",
+            "price": 1429,
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "200粒",
+            "platform": "momo",
+            "price": 1773,
+            "url": "https://www.momoshop.com.tw/TP/TP0009954/goodsDetail/TP00099540001807"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年10月11日才出現在好市多上架紀錄，隔日Threads也把它寫成賣場魚油新選擇，所以熱度來自通路新上架。賣場200粒1399元、每日2粒約14元，高於科克蘭魚油，接近好市多另一款Sports Research rTG的每日成本。差異是台灣品牌、挪威原料、濃度標到90%以上，膠囊也比部分大顆魚油小。機會是好市多會員一次買100日份，規格寫得清楚。風險是每毫克成本仍高於賣場自有品牌，而且這次沒有讀到獨立的消費者心得。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "好市多商品頁用挪威深海魚油、rTG、每2粒Omega-3 1080毫克做賣點。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "好市多高濃度rTG魚油，每2粒補1080毫克Omega-3。",
+        "promotions": [
+          "好市多賣場價1399元，線上含運1429元。這次沒有讀到折價活動。"
+        ]
+      },
+      "names": {
+        "brand": "EXOVITAL",
+        "formFactor": "capsule",
+        "productEn": "EXOVITAL rTG OMEGA 90+ High-Concentration Fish Oil Softgels",
+        "productZh": "rTG OMEGA 90+ 高濃度魚油軟膠囊",
+        "variant": "200粒"
+      },
+      "packaging": {
+        "flavours": [
+          "無口味標示"
+        ],
+        "formFactor": "軟膠囊",
+        "packSize": "200粒",
+        "packagingNotes": "好市多大罐裝。開罐後請儘早食用完畢，置於陰涼乾燥處。",
+        "servings": "100（每日2粒）",
+        "userExperience": "待確認。這次沒有讀到口味或腥味評價。比價文寫膠囊比部分大顆魚油小、較好吞，這是整理文觀察，不是買家評分。",
+        "variants": [
+          "200粒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+          "summary": "Threads有新品貼文。好市多評價分數與則數這次沒有讀到。"
+        },
+        "observedDate": "2026-12-25",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好市多",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "挪威深海魚油，rTG型態",
+          "Omega-3純度90%以上",
+          "每2粒EPA 648毫克、DHA 432毫克",
+          "200粒賣場價1399元"
+        ],
+        "marketingAngle": "用好市多大罐高濃度魚油，對上賣場裡已經在賣的進口rTG款。",
+        "targetAudience": "想在好市多一次買高濃度rTG魚油、也接受每日2粒的會員。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "200粒",
+        "price": 1399,
+        "priceNote": "代表價用今購百科與賣場回報的1399元。每日2粒，200粒為100份，每份13.99元。好市多線上這次1429元含運，momo代購頁1773元，都未當代表價。原料是挪威魚油，成品在台灣製造，所以isImported寫false。",
+        "pricePerServing": 13.99,
+        "servings": 100
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-25",
+        "platforms": [
+          {
+            "platform": "好市多",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/TP/TP0009954/goodsDetail/TP00099540001807"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "今購百科",
+          "title": "今購百科好市多EXOVITAL上架紀錄",
+          "url": "https://www.daybuy.tw/costco/272066/",
+          "whatItContributes": "2026-10-11賣場上架與原價1399元。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "好市多",
+          "title": "好市多EXOVITAL商品頁",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722",
+          "whatItContributes": "完整成分、EPA／DHA、食用方式、廠商與線上價。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "social",
+          "publisher": "daybuy_tw",
+          "title": "Threads好市多魚油新品貼文",
+          "url": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+          "whatItContributes": "2026-10-12社群新品訊號。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "BALIMAN情報局",
+          "title": "BALIMAN好市多魚油比價",
+          "url": "https://baliman.tw/blog/post/costco-fish-oil",
+          "whatItContributes": "與Sports Research等賣場魚油的價格與每日成本對照。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "今購百科2026-10-11寫好市多上架，原價1399元、200粒。",
+            "url": "https://www.daybuy.tw/costco/272066/"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "threads",
+            "signal": "daybuy_tw在Threads 2026-10-12把這款寫成好市多魚油新選擇。",
+            "url": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "好市多線上這次標價1429元含運，每2粒Omega-3 1080毫克。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+          }
+        ],
+        "whyTrending": "2026年10月11日好市多賣場出現這款200粒高濃度rTG魚油，之後比價文把它和好市多其他魚油放在同一張表。"
+      },
+      "vendor": {
+        "brandOwner": "EXOVITAL。官網寫品牌屬唯有健康科技股份有限公司。",
+        "manufacturer": "未知。好市多寫產地台灣、製造／委製／進口商唯有健康科技股份有限公司，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "唯有健康科技股份有限公司。好市多地址台北市內湖區行善路128號2樓之3。成品標示台灣產製。"
       }
     },
     {
@@ -32034,6 +34417,302 @@ window.PRODUCT_CATALOG = {
     },
     {
       "claims": {
+        "certifications": [
+          "第23屆國家品牌玉山獎最佳產品類（@cosme品牌情報）"
+        ],
+        "claimRiskNote": "改善乾燥、晶亮、亮妍若寫成治療眼疾或回春，有宣稱風險。目前讀到的是品牌與實測文句子。",
+        "claimedBenefits": [
+          "官網寫1瓶3效：晶亮舒適、水潤光澤、光采亮妍。",
+          "官網寫每瓶80毫克玻尿酸，達衛生署頂規上限。",
+          "營養師實測文寫每瓶14大卡、無防腐劑色素香料。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "弘茂生技",
+            "formFactor": "飲品，25毫升",
+            "isThisProduct": true,
+            "keyIngredients": "每瓶玻尿酸80毫克。葉黃素毫克待確認。黑醋栗與七種莓果。",
+            "name": "適倍利黑醋栗玻尿酸水光飲",
+            "price": "官網30瓶TWD 3000",
+            "pricePerServing": "成人每日3瓶TWD 300",
+            "url": "https://www.hmb.com.tw/pages/eysberry"
+          },
+          {
+            "brand": "GA黃金甲",
+            "formFactor": "飲品，25毫升×15包",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報的葉黃素飲。詳細成分見該產品檔。",
+            "name": "ULTRA金盞花葉黃素飲",
+            "price": "見既有日報",
+            "pricePerServing": "待確認",
+            "url": "https://www.galife.com.tw/"
+          },
+          {
+            "brand": "威德",
+            "formFactor": "飲品",
+            "isThisProduct": false,
+            "keyIngredients": "全家健康日頁寫金盞花葉黃素飲。毫克這次沒有對到。",
+            "name": "威德金盞花葉黃素飲",
+            "price": "全家原價TWD 89",
+            "pricePerServing": "TWD 89",
+            "url": "https://www.dealbureau.tw/deal/deal-approved-cmxsdte6r000pjm08h7ak7ujx"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每瓶葉黃素毫克寫出來。只寫FloraGLO足量時，無法和有標毫克的葉黃素飲比較。",
+          "成人每日3瓶與行銷常見的每日1瓶要寫成同一個食用方法，避免玻尿酸一日量被算錯。",
+          "若要跟全家89元的葉黃素飲競爭，需要更低的單瓶價或更小的每日瓶數。",
+          "改版應保留舊款與新款的成分對照，讓回購的人看得到玻尿酸是這次才加上的。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從12月@cosme品牌情報與團購文看到水光飲，再對官網2026年3月11日升級頁、全成分與營養師實測。舊款精華飲2021年1月已有部落格開箱，所以標改版。原上市日只寫到月份。",
+        "scoutDate": "2026-12-25"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫無添加防腐劑，開封後請儘速飲用完畢。植物性配方。完整過敏原這次沒有另列。",
+        "fullIngredientList": "純水、異麥芽寡醣、黑醋栗濃縮汁、綜合莓果萃取物(麥芽糊精、黑莓果粉、黑醋栗果粉、藍莓果粉、草莓果粉、覆盆莓果粉、蔓越莓果粉、巴西莓果粉)、流行鏈球菌發酵物(含透明質酸鈉)、黑醋栗濃萃取粉、葉黃素10%SG-VG金盞花萃取物(辛烯基丁二酸鈉澱粉、乾燥葡萄糖漿、蔗糖、葉黃素、維生素C、水)、甜菊糖苷(甜味劑)。原文抄自弘茂官網全成分頁。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每瓶80毫克。官網與營養師實測都這樣寫。成人每日3瓶時，一日量會高於單瓶。",
+            "brandedIngredient": "",
+            "name": "透明質酸鈉"
+          },
+          {
+            "amountPerServing": "待確認。官網寫足量添加，沒有寫毫克。",
+            "brandedIngredient": "FloraGLO",
+            "name": "葉黃素"
+          },
+          {
+            "amountPerServing": "待確認。成分有列，含量沒有寫出。",
+            "brandedIngredient": "",
+            "name": "黑醋栗濃縮汁與綜合莓果"
+          }
+        ],
+        "suggestedUsage": "官網全成分頁寫成人每日3瓶。12歲以下孩童每日1瓶。一日請勿超過10瓶。行銷頁也寫25毫升可稀釋到250毫升。"
+      },
+      "id": "hongmao-eysberry-glow-drink",
+      "images": [
+        {
+          "caption": "@cosme產品頁的適倍利水光飲外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/129281/4/45792.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-03-11",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a",
+          "https://views.learneating.com/rd-test/hongmao-eysberry/",
+          "https://adriannelife.com/blog/eysberry"
+        ],
+        "originalLaunch": "2021-01",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30瓶",
+            "platform": "弘茂官網",
+            "price": 3000,
+            "url": "https://www.hmb.com.tw/pages/eysberry"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "6瓶",
+            "platform": "弘茂官網",
+            "price": 790,
+            "url": "https://www.hmb.com.tw/pages/eysberry"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "水光飲在2026年3月11日的官網團購頁才以升級名義出現，6月營養師實測與12月品牌情報又把它拿出來講，所以這次收的是改版後的溝通，不是2021年精華飲的舊聞。官網30瓶3000元、依成人每日3瓶計算每日300元，高於超商葉黃素飲與單瓶機能飲。差異是黑醋栗飲加上每瓶80毫克玻尿酸，走喝的安瓶，不是膠囊葉黃素。機會是成分表完整、口味好入口。風險是葉黃素毫克沒有寫出，每日3瓶的玻尿酸總量也要對過法規上限，而且舊款已賣多年。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "@cosme品牌情報把水光飲寫成3C世代的縮時保養安瓶。",
+            "url": "https://www.cosme.net.tw/beautynews/31369"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "倩兒☓魯蛋 夢享生活",
+            "platform": "部落格團購",
+            "url": "https://adriannelife.com/blog/eysberry"
+          }
+        ],
+        "keyMessaging": "黑醋栗葉黃素飲加上每瓶80毫克玻尿酸，開瓶即飲。",
+        "promotions": [
+          "官網6瓶優惠790元、30瓶優惠3000元。",
+          "官網寫滿4送1、滿8送2等組合贈品。",
+          "團購檔期由部落格另行公告。"
+        ]
+      },
+      "names": {
+        "brand": "弘茂生技",
+        "formFactor": "drink",
+        "productEn": "Eysberry Glow Drink",
+        "productZh": "適倍利黑醋栗玻尿酸水光飲",
+        "variant": "25毫升"
+      },
+      "packaging": {
+        "flavours": [
+          "黑醋栗莓果"
+        ],
+        "formFactor": "瓶裝飲品",
+        "packSize": "25毫升，6瓶或30瓶",
+        "packagingNotes": "25毫升小瓶。常溫保存。可單喝或稀釋。",
+        "servings": "30瓶裝依成人每日3瓶為10份",
+        "userExperience": "營養師實測寫果香清楚、酸甜適中、好攜帶。@cosme心得少，使用體驗仍以實測文為主。",
+        "variants": [
+          "6瓶",
+          "30瓶"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/129281",
+          "summary": "@cosme人氣109、心得1篇。營養師實測30人。團購文仍在更新開團日。"
+        },
+        "observedDate": "2026-12-25",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "弘茂官網",
+          "url": "https://www.hmb.com.tw/pages/eysberry"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "紐西蘭黑醋栗加七種莓果",
+          "每瓶80毫克玻尿酸",
+          "FloraGLO葉黃素",
+          "每瓶14大卡，無防腐劑、色素、香料"
+        ],
+        "marketingAngle": "把舊款精華飲改名成水光飲，用玻尿酸把晶亮飲拉進美妍溝通。",
+        "targetAudience": "長時間看螢幕、也想喝莓果飲的3C族、學生與家庭。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30瓶",
+        "price": 3000,
+        "priceNote": "代表價用官網30瓶優惠價3000元，原價3350元。官網全成分頁寫成人每日3瓶，30瓶為10份，每份300元。6瓶優惠價790元。團購頁2026年3月曾寫30瓶2900元，未當代表價。",
+        "pricePerServing": 300,
+        "servings": 10
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "營養師實測寫黑醋栗果香、酸甜平衡、好攜帶。",
+          "@cosme唯一心得寫組合裡的水光飲算是bonus。"
+        ],
+        "observedDate": "2026-12-25",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": "2.8",
+            "ratingCount": "1",
+            "url": "https://www.cosme.net.tw/products/129281"
+          },
+          {
+            "platform": "好食課營養師實測",
+            "rating": "8.5",
+            "ratingCount": "30",
+            "url": "https://views.learneating.com/rd-test/hongmao-eysberry/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "brand_site",
+          "publisher": "弘茂生技",
+          "title": "弘茂官網水光飲團購頁",
+          "url": "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a",
+          "whatItContributes": "2026/3/11至3/22優惠期間與精華飲升級為水光飲。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "brand_site",
+          "publisher": "弘茂生技",
+          "title": "弘茂官網全成分與營養標示",
+          "url": "https://www.hmb.com.tw/pages/eysberry",
+          "whatItContributes": "完整成分、成人每日3瓶、30瓶與6瓶售價。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "influencer",
+          "publisher": "好食課",
+          "title": "好食課營養師實測",
+          "url": "https://views.learneating.com/rd-test/hongmao-eysberry/",
+          "whatItContributes": "2026-06-05實測、每瓶80毫克玻尿酸與口味回饋。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "influencer",
+          "publisher": "倩兒☓魯蛋 夢享生活",
+          "title": "團購部落格水光飲升級",
+          "url": "https://adriannelife.com/blog/eysberry",
+          "whatItContributes": "2026-10-20仍以升級款開團溝通。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "@cosme",
+          "title": "@cosme適倍利水光飲",
+          "url": "https://www.cosme.net.tw/products/129281",
+          "whatItContributes": "通路售價、心得與規格。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "官網舊團購頁寫優惠期間2026/3/11至3/22，並寫精華飲升級為水光飲。",
+            "url": "https://www.hmb.com.tw/products/a32a8fe6-02f3-4ed8-b3f4-46fca2790f2a"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "influencer",
+            "signal": "團購部落格2026-10-20仍寫精華飲全面升級為水光飲，下次開團2027/1/12。",
+            "url": "https://adriannelife.com/blog/eysberry"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "@cosme 2026-12-08品牌情報再寫水光飲的莓果、玻尿酸與葉黃素。",
+            "url": "https://www.cosme.net.tw/beautynews/31369"
+          }
+        ],
+        "whyTrending": "2026年3月官方把精華飲升級成加水光與玻尿酸的水光飲，6月營養師實測、12月@cosme與團購文仍在推這款。"
+      },
+      "vendor": {
+        "brandOwner": "弘茂生技。官網品牌頁寫EysBerry。",
+        "manufacturer": "未知。官網沒有寫出這款水光飲的工廠名。",
+        "taiwanImporterOrDistributor": "弘茂生技。官網電話03-3313741。成品標示台灣品牌，這次沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [],
         "claimRiskNote": "蛋白質有助肌肉生長是營養素功能用語。這次好市多頁沒有看到疾病或療效句子。",
         "claimedBenefits": [
@@ -34880,6 +37559,308 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "LATIB。韓國報導寫品牌由行銷公司營運。",
         "manufacturer": "NATURAL WAY。樂天免稅與新羅免稅頁寫生產地韓國京畿道抱川市。台灣通路沒有另寫台灣工廠。",
         "taiwanImporterOrDistributor": "錦達貿易股份有限公司。全聯全電商與小三美日都寫這家為國內負責廠商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "多酚、晨間保養若寫成排毒、減重或治療疾病，有宣稱風險。目前讀到的是通路賣點句子。",
+        "claimedBenefits": [
+          "全家與新聞寫把韓國流行的橄欖油加檸檬做成即飲形式。",
+          "momo寫西班牙橄欖油、豐富多酚一次補充。",
+          "通路寫無添加糖。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "LATIB",
+            "formFactor": "飲品加膠囊，14入",
+            "isThisProduct": true,
+            "keyIngredients": "檸檬飲25毫升、橄欖油膠囊2顆、S7綜合植物精萃。橄欖油毫升與S7毫克待確認。",
+            "name": "橄欖油檸檬飲",
+            "price": "momo TWD 1399",
+            "pricePerServing": "TWD 99.93",
+            "url": "https://www.momoshop.com.tw/product/16027284"
+          },
+          {
+            "brand": "LATIB",
+            "formFactor": "飲品加錠，14入",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報的同品牌雙劑型。詳細成分見該產品檔。",
+            "name": "白番茄穀胱甘肽飲",
+            "price": "全聯TWD 1499",
+            "pricePerServing": "待確認",
+            "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163"
+          },
+          {
+            "brand": "奧雷特",
+            "formFactor": "氣泡飲",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫每瓶10公克膳食纖維。",
+            "name": "奧雷特順暢氣泡飲",
+            "price": "原價TWD 45",
+            "pricePerServing": "TWD 45",
+            "url": "https://www.daybuy.tw/"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每份橄欖油毫升與S7毫克寫出來，才能和自己在家倒的橄欖油比較。",
+          "超商單支與電商盒裝的每份價差應寫清楚，避免只看到109元或只看到盒裝價。",
+          "若要跟一般檸檬飲或氣泡機能飲競爭，需要說明雙劑型為什麼比較貴。",
+          "晨間排毒這類社群說法不要寫進包裝，以免變成療效宣稱。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從全家8月機能飲新聞看到橄欖油檸檬飲，再對Bella 8月6日的8月5日上架、momo成分與康是美檔期價。韓國報導寫品牌5月已在台灣露出，這次上市日用全家導入日。同品牌白番茄穀胱甘肽飲已在12月24日日報，這次不重複。",
+        "scoutDate": "2026-12-25"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "通路寫過敏體質者食用前先確認成分。嬰幼兒、兒童、孕婦與哺乳婦女請謹慎食用。產品可能有沉澱，屬自然現象。",
+        "fullIngredientList": "【檸檬飲】蘋果汁、檸檬汁、柳橙汁、橄欖香料、固體茶(S7綜合植物精萃)、乾燥酵母(含硒)、橄欖葉萃取物、硫酸錳、乾燥酵母(含鉻)、乾燥酵母(含鉬)、喜馬拉雅粉紅鹽。【橄欖油膠囊】橄欖油100%。膠囊基材：水、羥丙基磷酸二澱粉、鹿角菜膠、甘油。原文抄自momo與全聯全電商。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。通路寫每份2顆膠囊、橄欖油100%，毫升沒有寫出。",
+            "brandedIngredient": "",
+            "name": "特級初榨橄欖油"
+          },
+          {
+            "amountPerServing": "檸檬飲25毫升。蘋果汁、檸檬汁、柳橙汁的個別含量沒有寫出。",
+            "brandedIngredient": "",
+            "name": "檸檬汁與綜合果汁"
+          },
+          {
+            "amountPerServing": "待確認。成分有列，毫克沒有寫出。",
+            "brandedIngredient": "S7™",
+            "name": "S7綜合植物精萃"
+          }
+        ],
+        "suggestedUsage": "momo寫早晨空腹時，將檸檬飲搭配兩顆橄欖油膠囊一起食用。"
+      },
+      "id": "latib-olive-lemon-shot",
+      "images": [
+        {
+          "caption": "momo商品頁的LATIB橄欖油檸檬飲外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i3.momoshop.com.tw/1783441562/goodsimg/0015/235/445/15235445_R_m.webp"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-08-05",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026",
+          "https://www.upmedia.mg/tw/lifestyle/food/265807",
+          "https://udn.com/news/story/7270/9681619"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "25毫升單支",
+            "platform": "全家",
+            "price": 109,
+            "url": "https://www.walkerland.com.tw/subject/view/424586"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "14入",
+            "platform": "momo",
+            "price": 1399,
+            "url": "https://www.momoshop.com.tw/product/16027284"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "14入",
+            "platform": "康是美",
+            "price": 1459,
+            "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "14入×3盒",
+            "platform": "全聯全電商",
+            "price": 3680,
+            "url": "https://pxbox.es.pxmart.com.tw/product/910513"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年8月5日才由全家導入台灣超商，8月新聞與美容媒體同步在寫，所以熱度來自韓國流行加上通路新上架。全家單支109元、momo 14入約100元一份，高於一般檸檬飲，也和同品牌後來的白番茄穀胱甘肽飲不是同一個價格層。差異是油水分層的雙劑型，不是單方果汁或膠囊魚油。機會是超商就能完成晨間儀式，成分表也抄得到。風險是橄欖油毫升與S7毫克沒有寫出，韓國5月已有品牌登台說法，和8月全家上架不是同一天，而且同品牌白番茄款已在前一日日報。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "Bella把全家上架寫成口服保養與Daily Shot清單。",
+            "url": "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "韓國雙劑型橄欖油檸檬飲，早晨空腹一口喝完。",
+        "promotions": [
+          "全家2026-08-05至09-01優惠價99元，原價109元。",
+          "momo 14入這次1399元。",
+          "康是美12月25日起檔期單盒1459元。"
+        ]
+      },
+      "names": {
+        "brand": "LATIB",
+        "formFactor": "drink",
+        "productEn": "LATIB Olive Lemon Shot",
+        "productZh": "橄欖油檸檬飲",
+        "variant": "25毫升＋橄欖油膠囊2顆"
+      },
+      "packaging": {
+        "flavours": [
+          "檸檬果汁"
+        ],
+        "formFactor": "雙劑型飲品",
+        "packSize": "25毫升＋膠囊2顆，14入",
+        "packagingNotes": "隨身瓶。常溫保存，避開高溫潮濕與陽光。",
+        "servings": "14",
+        "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。",
+        "variants": [
+          "單支",
+          "14入",
+          "30入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.momoshop.com.tw/product/16027284",
+          "summary": "momo商品名寫韓國年銷850萬瓶，這是品牌銷量說法。台灣已售數待確認。"
+        },
+        "observedDate": "2026-12-25",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/16027284"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "雙劑型：橄欖油膠囊加25毫升檸檬飲",
+          "西班牙特級初榨橄欖油、義大利檸檬水",
+          "添加S7綜合植物精萃",
+          "全家單支原價109元，盒裝可在電商買"
+        ],
+        "marketingAngle": "把韓國Olive Young的Daily Shot做成全家就能買的晨間一口飲。",
+        "targetAudience": "想跟韓國晨間橄欖油加檸檬儀式、又希望在超商或電商直接買到的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "14入",
+        "price": 1399,
+        "priceNote": "代表價用momo 14入單組1399元。每日1份，一盒14份，每份約99.93元。全家單支原價109元。康是美檔期單盒1459元。全聯3盒3680元。",
+        "pricePerServing": 99.93,
+        "servings": 14
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-25",
+        "platforms": [
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/16027284"
+          },
+          {
+            "platform": "康是美",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-25",
+          "channel": "launch_news",
+          "publisher": "Bella儂儂",
+          "title": "Bella全家LATIB上架預告",
+          "url": "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026",
+          "whatItContributes": "2026-08-06寫全家將於8月5日獨家引進。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "launch_news",
+          "publisher": "上報",
+          "title": "上報全家導入LATIB",
+          "url": "https://www.upmedia.mg/tw/lifestyle/food/265807",
+          "whatItContributes": "8月5日起導入與雙劑型規格。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo LATIB橄欖油檸檬飲30入組",
+          "url": "https://www.momoshop.com.tw/product/15235445",
+          "whatItContributes": "完整成分、製造商、進口商與食用方式。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo LATIB 14入單組",
+          "url": "https://www.momoshop.com.tw/product/16027284",
+          "whatItContributes": "14入售價1399元。"
+        },
+        {
+          "accessed": "2026-12-25",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商LATIB成分",
+          "url": "https://pxbox.es.pxmart.com.tw/product/910513",
+          "whatItContributes": "交叉核對成分與國內負責廠商。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "上報2026-08-10寫全家8月5日起導入LATIB橄欖油檸檬飲。",
+            "url": "https://www.upmedia.mg/tw/lifestyle/food/265807"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "momo",
+            "signal": "momo 14入盒這次單組1399元，並寫韓國年銷850萬瓶。",
+            "url": "https://www.momoshop.com.tw/product/16027284"
+          },
+          {
+            "observedDate": "2026-12-25",
+            "platform": "other",
+            "signal": "康是美12月25日至1月14日活力補給站仍列LATIB橄欖油檸檬飲14入，單盒1459元。",
+            "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163"
+          }
+        ],
+        "whyTrending": "2026年8月5日全家把韓國橄欖油加檸檬的雙劑型飲導入超商，之後momo、全聯與康是美檔期仍看得到盒裝。"
+      },
+      "vendor": {
+        "brandOwner": "LATIB。韓國品牌。",
+        "manufacturer": "NATURAL WAY CO., LTD。momo寫製造商在韓國京畿道抱川市。",
+        "taiwanImporterOrDistributor": "錦達貿易股份有限公司。momo與全聯全電商都寫這家為進口商或國內負責廠商。"
       }
     },
     {

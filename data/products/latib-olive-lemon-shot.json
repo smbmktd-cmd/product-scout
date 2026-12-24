@@ -1,0 +1,292 @@
+{
+  "id": "latib-olive-lemon-shot",
+  "example": false,
+  "names": {
+    "productZh": "橄欖油檸檬飲",
+    "productEn": "LATIB Olive Lemon Shot",
+    "brand": "LATIB",
+    "formFactor": "drink",
+    "variant": "25毫升＋橄欖油膠囊2顆"
+  },
+  "vendor": {
+    "brandOwner": "LATIB。韓國品牌。",
+    "manufacturer": "NATURAL WAY CO., LTD。momo寫製造商在韓國京畿道抱川市。",
+    "taiwanImporterOrDistributor": "錦達貿易股份有限公司。momo與全聯全電商都寫這家為進口商或國內負責廠商。"
+  },
+  "launch": {
+    "launchDate": "2026-08-05",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026",
+      "https://www.upmedia.mg/tw/lifestyle/food/265807",
+      "https://udn.com/news/story/7270/9681619"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年8月5日全家把韓國橄欖油加檸檬的雙劑型飲導入超商，之後momo、全聯與康是美檔期仍看得到盒裝。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.upmedia.mg/tw/lifestyle/food/265807",
+        "signal": "上報2026-08-10寫全家8月5日起導入LATIB橄欖油檸檬飲。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/16027284",
+        "signal": "momo 14入盒這次單組1399元，並寫韓國年銷850萬瓶。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163",
+        "signal": "康是美12月25日至1月14日活力補給站仍列LATIB橄欖油檸檬飲14入，單盒1459元。",
+        "observedDate": "2026-12-25"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "全家",
+        "url": "https://www.walkerland.com.tw/subject/view/424586",
+        "price": 109,
+        "currency": "TWD",
+        "packSize": "25毫升單支"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/16027284",
+        "price": 1399,
+        "currency": "TWD",
+        "packSize": "14入"
+      },
+      {
+        "platform": "康是美",
+        "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163",
+        "price": 1459,
+        "currency": "TWD",
+        "packSize": "14入"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/910513",
+        "price": 3680,
+        "currency": "TWD",
+        "packSize": "14入×3盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1399,
+    "currency": "TWD",
+    "packSize": "14入",
+    "servings": 14,
+    "pricePerServing": 99.93,
+    "priceNote": "代表價用momo 14入單組1399元。每日1份，一盒14份，每份約99.93元。全家單支原價109元。康是美檔期單盒1459元。全聯3盒3680元。"
+  },
+  "formula": {
+    "fullIngredientList": "【檸檬飲】蘋果汁、檸檬汁、柳橙汁、橄欖香料、固體茶(S7綜合植物精萃)、乾燥酵母(含硒)、橄欖葉萃取物、硫酸錳、乾燥酵母(含鉻)、乾燥酵母(含鉬)、喜馬拉雅粉紅鹽。【橄欖油膠囊】橄欖油100%。膠囊基材：水、羥丙基磷酸二澱粉、鹿角菜膠、甘油。原文抄自momo與全聯全電商。",
+    "keyIngredients": [
+      {
+        "name": "特級初榨橄欖油",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。通路寫每份2顆膠囊、橄欖油100%，毫升沒有寫出。"
+      },
+      {
+        "name": "檸檬汁與綜合果汁",
+        "brandedIngredient": "",
+        "amountPerServing": "檸檬飲25毫升。蘋果汁、檸檬汁、柳橙汁的個別含量沒有寫出。"
+      },
+      {
+        "name": "S7綜合植物精萃",
+        "brandedIngredient": "S7™",
+        "amountPerServing": "待確認。成分有列，毫克沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "momo寫早晨空腹時，將檸檬飲搭配兩顆橄欖油膠囊一起食用。",
+    "allergensOrWarnings": "通路寫過敏體質者食用前先確認成分。嬰幼兒、兒童、孕婦與哺乳婦女請謹慎食用。產品可能有沉澱，屬自然現象。"
+  },
+  "positioning": {
+    "targetAudience": "想跟韓國晨間橄欖油加檸檬儀式、又希望在超商或電商直接買到的人。",
+    "mainSellingPoints": [
+      "雙劑型：橄欖油膠囊加25毫升檸檬飲",
+      "西班牙特級初榨橄欖油、義大利檸檬水",
+      "添加S7綜合植物精萃",
+      "全家單支原價109元，盒裝可在電商買"
+    ],
+    "marketingAngle": "把韓國Olive Young的Daily Shot做成全家就能買的晨間一口飲。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年8月5日才由全家導入台灣超商，8月新聞與美容媒體同步在寫，所以熱度來自韓國流行加上通路新上架。全家單支109元、momo 14入約100元一份，高於一般檸檬飲，也和同品牌後來的白番茄穀胱甘肽飲不是同一個價格層。差異是油水分層的雙劑型，不是單方果汁或膠囊魚油。機會是超商就能完成晨間儀式，成分表也抄得到。風險是橄欖油毫升與S7毫克沒有寫出，韓國5月已有品牌登台說法，和8月全家上架不是同一天，而且同品牌白番茄款已在前一日日報。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "全家與新聞寫把韓國流行的橄欖油加檸檬做成即飲形式。",
+      "momo寫西班牙橄欖油、豐富多酚一次補充。",
+      "通路寫無添加糖。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "多酚、晨間保養若寫成排毒、減重或治療疾病，有宣稱風險。目前讀到的是通路賣點句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/16027284",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "康是美",
+        "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-25"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/16027284"
+    },
+    "discussionVolume": {
+      "summary": "momo商品名寫韓國年銷850萬瓶，這是品牌銷量說法。台灣已售數待確認。",
+      "source": "https://www.momoshop.com.tw/product/16027284"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-25"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "全家2026-08-05至09-01優惠價99元，原價109元。",
+      "momo 14入這次1399元。",
+      "康是美12月25日起檔期單盒1459元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "Bella把全家上架寫成口服保養與Daily Shot清單。",
+        "url": "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026"
+      }
+    ],
+    "keyMessaging": "韓國雙劑型橄欖油檸檬飲，早晨空腹一口喝完。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "橄欖油檸檬飲",
+        "brand": "LATIB",
+        "keyIngredients": "檸檬飲25毫升、橄欖油膠囊2顆、S7綜合植物精萃。橄欖油毫升與S7毫克待確認。",
+        "formFactor": "飲品加膠囊，14入",
+        "price": "momo TWD 1399",
+        "pricePerServing": "TWD 99.93",
+        "url": "https://www.momoshop.com.tw/product/16027284",
+        "isThisProduct": true
+      },
+      {
+        "name": "白番茄穀胱甘肽飲",
+        "brand": "LATIB",
+        "keyIngredients": "既有日報的同品牌雙劑型。詳細成分見該產品檔。",
+        "formFactor": "飲品加錠，14入",
+        "price": "全聯TWD 1499",
+        "pricePerServing": "待確認",
+        "url": "https://shop.cosmed.com.tw/v2/official/SalePageCategory/609163",
+        "isThisProduct": false
+      },
+      {
+        "name": "奧雷特順暢氣泡飲",
+        "brand": "奧雷特",
+        "keyIngredients": "既有日報寫每瓶10公克膳食纖維。",
+        "formFactor": "氣泡飲",
+        "price": "原價TWD 45",
+        "pricePerServing": "TWD 45",
+        "url": "https://www.daybuy.tw/",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "雙劑型飲品",
+    "packSize": "25毫升＋膠囊2顆，14入",
+    "servings": "14",
+    "flavours": ["檸檬果汁"],
+    "variants": ["單支", "14入", "30入"],
+    "packagingNotes": "隨身瓶。常溫保存，避開高溫潮濕與陽光。",
+    "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每份橄欖油毫升與S7毫克寫出來，才能和自己在家倒的橄欖油比較。",
+      "超商單支與電商盒裝的每份價差應寫清楚，避免只看到109元或只看到盒裝價。",
+      "若要跟一般檸檬飲或氣泡機能飲競爭，需要說明雙劑型為什麼比較貴。",
+      "晨間排毒這類社群說法不要寫進包裝，以免變成療效宣稱。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://i3.momoshop.com.tw/1783441562/goodsimg/0015/235/445/15235445_R_m.webp",
+      "localPath": "",
+      "caption": "momo商品頁的LATIB橄欖油檸檬飲外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bella全家LATIB上架預告",
+      "url": "https://www.bella.tw/articles/travel&foodies/59315/familymart-2026",
+      "publisher": "Bella儂儂",
+      "channel": "launch_news",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-08-06寫全家將於8月5日獨家引進。"
+    },
+    {
+      "title": "上報全家導入LATIB",
+      "url": "https://www.upmedia.mg/tw/lifestyle/food/265807",
+      "publisher": "上報",
+      "channel": "launch_news",
+      "accessed": "2026-12-25",
+      "whatItContributes": "8月5日起導入與雙劑型規格。"
+    },
+    {
+      "title": "momo LATIB橄欖油檸檬飲30入組",
+      "url": "https://www.momoshop.com.tw/product/15235445",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "完整成分、製造商、進口商與食用方式。"
+    },
+    {
+      "title": "momo LATIB 14入單組",
+      "url": "https://www.momoshop.com.tw/product/16027284",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "14入售價1399元。"
+    },
+    {
+      "title": "全聯全電商LATIB成分",
+      "url": "https://pxbox.es.pxmart.com.tw/product/910513",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "交叉核對成分與國內負責廠商。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-25",
+    "notes": "從全家8月機能飲新聞看到橄欖油檸檬飲，再對Bella 8月6日的8月5日上架、momo成分與康是美檔期價。韓國報導寫品牌5月已在台灣露出，這次上市日用全家導入日。同品牌白番茄穀胱甘肽飲已在12月24日日報，這次不重複。"
+  }
+}
