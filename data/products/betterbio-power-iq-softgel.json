@@ -1,0 +1,293 @@
+{
+  "id": "betterbio-power-iq-softgel",
+  "example": false,
+  "names": {
+    "productZh": "智多勁膠囊",
+    "productEn": "POWER IQ Softgel",
+    "brand": "好好生醫",
+    "formFactor": "capsule",
+    "variant": "30粒"
+  },
+  "vendor": {
+    "brandOwner": "好好生醫。官網負責廠商寫仙女星股份有限公司。",
+    "manufacturer": "未知。官網寫原產地台灣、負責廠商仙女星股份有限公司，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "仙女星股份有限公司。官網地址台北市中山區中山北路三段27號9樓之3。成品標示台灣產製。"
+  },
+  "launch": {
+    "launchDate": "2026-10-04",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.cosme.net.tw/products/130412",
+      "https://www.cosme.net.tw/new-products/result?brand=5330",
+      "https://price.shhwa.cc/product/momo/15712232"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月4日@cosme登錄上市後，11月25日希澈出席新品活動，12月美容媒體仍在寫這款磷蝦LPC-DHA膠囊。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/130412",
+        "signal": "@cosme產品頁寫上市日期2026.10.04，定價2880元、30顆。這次人氣36、升火4、買過0。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15712232",
+        "signal": "momo單盒頁仍在賣。比價紀錄寫10月16日起有售價，12月2日起促銷價2279元。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "influencer",
+        "url": "https://howlife.cna.com.tw/life/20261126s007.aspx",
+        "signal": "中央社好生活2026-11-26寫希澈11月25日以代言人身分出席智多勁膠囊新品發表。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451",
+        "signal": "美麗佳人2026-12-04更新希澈與智多勁的業配文，寫14毫米小膠囊與魚明膠。",
+        "observedDate": "2026-12-25"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好好生醫官網",
+        "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box",
+        "price": 2880,
+        "currency": "TWD",
+        "packSize": "30粒"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15712232",
+        "price": 2279,
+        "currency": "TWD",
+        "packSize": "30粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 2880,
+    "currency": "TWD",
+    "packSize": "30粒",
+    "servings": 30,
+    "pricePerServing": 96,
+    "priceNote": "代表價用官網定價2880元。每日1粒時一盒30份，每份96元。官網也寫每日可吃2到3粒，若每日2粒則一盒15份、每份192元。momo這次單盒促銷2279元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "中鏈三酸甘油酯、DHA藻油(藻油、葵花油、混合濃縮生育醇(抗氧化劑))、磷蝦萃取物、乙酸dl-α-生育醇酯(維生素E)。膠囊成分：魚明膠、甘油、純水。原文抄自好好生醫官網。",
+    "keyIngredients": [
+      {
+        "name": "磷蝦萃取物",
+        "brandedIngredient": "LYSOVETA™",
+        "amountPerServing": "待確認。官網只寫每粒700毫克，沒有拆出磷蝦萃取或LPC-DHA毫克。"
+      },
+      {
+        "name": "DHA藻油",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列，含量沒有寫出。"
+      },
+      {
+        "name": "維生素E",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分寫乙酸dl-α-生育醇酯，含量沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "官網寫每日1～3次，飯後每次1粒，搭配冷溫開水。一日請勿超過3粒。建議白天飯後食用，3歲以上適用。",
+    "allergensOrWarnings": "官網寫含甲殼類、大豆、魚類、螺貝類及其製品。非素食。魚明膠軟膠囊。與藥物建議間隔1到2小時。"
+  },
+  "positioning": {
+    "targetAudience": "需要長時間開會、考試或做決策的上班族與學生，以及在意膠囊來源的海鮮素族群。",
+    "mainSellingPoints": [
+      "南極磷蝦萃取LPC-DHA／EPA，原料名LYSOVETA™",
+      "約14毫米小膠囊，魚明膠、不含牛豬膠",
+      "每粒700毫克、30粒一盒",
+      "官網定價2880元"
+    ],
+    "marketingAngle": "把魚油從日常補給改成白天的思緒膠囊，並用韓星代言放大聲量。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年10月4日才出現在@cosme新品頁，11月希澈發表會與12月美容媒體又把它拉回討論，所以熱度來自新品加上代言，不是長年魚油促銷。官網一盒30粒2880元、每日1粒約96元，高於好好生醫自家魚悅魚油與好市多高濃度魚油的每日成本。差異是磷蝦LPC型態加上藻油，並做成魚明膠小膠囊，不是一般rTG魚油。機會是思緒、考試這條溝通比單純補Omega-3更好記。風險是每粒磷蝦與DHA毫克官方沒有拆開，吸收率與修復因子句子也容易被讀成療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫持續專注、做出正確的決策。",
+      "官網寫科研實證提升200％吸收率、2倍修復因子、7倍心流順暢。",
+      "官網寫海鮮素可食，膠皮純魚來源、不含豬膠牛膠。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "提升吸收率、修復因子、心流順暢若寫成改善記憶、治療過動或疾病，有療效宣稱風險。目前讀到的是品牌科研句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/130412",
+        "rating": "待確認",
+        "ratingCount": "0"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15712232",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-25"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15712232"
+    },
+    "discussionVolume": {
+      "summary": "@cosme人氣36、升火4、心得0。官網單盒頁這次顯示售完。",
+      "source": "https://www.cosme.net.tw/products/130412"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-25"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "希澈",
+        "platform": "新聞／發表會",
+        "url": "https://howlife.cna.com.tw/life/20261126s007.aspx"
+      }
+    ],
+    "promotions": [
+      "官網多盒組：2盒5360元、3盒7740元、6盒14340元。",
+      "momo單盒這次促銷2279元，市售價2880元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "美麗佳人業配寫希澈與智多勁，主打磷蝦LPC-DHA、小膠囊與魚明膠。",
+        "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451"
+      },
+      {
+        "description": "品牌部落格用LPC-DHA通過血腦障壁的說法解釋配方。",
+        "url": "https://blog.betterbio.com.tw/lpc-dha-guide/"
+      }
+    ],
+    "keyMessaging": "南極磷蝦LPC-DHA，白天吃的思緒膠囊，魚明膠小顆好吞。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "智多勁膠囊",
+        "brand": "好好生醫",
+        "keyIngredients": "磷蝦萃取物、DHA藻油、維生素E。每粒700毫克，磷蝦與DHA毫克待確認。",
+        "formFactor": "軟膠囊，30粒",
+        "price": "官網TWD 2880",
+        "pricePerServing": "每日1粒TWD 96",
+        "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box",
+        "isThisProduct": true
+      },
+      {
+        "name": "魚悅魚油－94％ Omega-3 rTG高濃度EPA挪威魚油",
+        "brand": "好好生醫",
+        "keyIngredients": "既有日報寫94％ Omega-3 rTG。詳細毫克見該產品檔。",
+        "formFactor": "軟膠囊，60粒",
+        "price": "見既有日報通路價",
+        "pricePerServing": "待確認",
+        "url": "https://www.betterbio.com.tw/products/joy-fish-fis02x060aaa2609-preorder-1",
+        "isThisProduct": false
+      },
+      {
+        "name": "思憶康PLUS智勝配方",
+        "brand": "思憶康",
+        "keyIngredients": "既有日報的思緒配方。詳細成分見該產品檔。",
+        "formFactor": "膠囊",
+        "price": "官網TWD 2580",
+        "pricePerServing": "待確認",
+        "url": "https://www.vitaelements.com.tw/",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "軟膠囊",
+    "packSize": "30粒",
+    "servings": "30（每日1粒）",
+    "flavours": ["無口味標示"],
+    "variants": ["30粒單盒", "2盒", "3盒", "6盒"],
+    "packagingNotes": "官網寫約14毫米小膠囊。保存於陰涼乾燥處，開封後盡快食用。",
+    "userExperience": "待確認。@cosme尚無心得。美麗佳人業配寫希澈稱空腹吃不刺激，這是代言人口述，不是買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每粒磷蝦萃取、LPC-DHA與EPA毫克寫出來。只有寫700毫克總重時，無法和有標DHA的魚油比較。",
+      "若要跟每日約14元的好市多高濃度魚油競爭，需要更清楚的每日成本，或把30粒盒做成較低的入門價。",
+      "思緒宣稱應停在營養補充句子，避免把動物實驗的吸收率、修復因子寫成對人的效果。",
+      "魚明膠與海鮮素可食是差異點，包裝上應同時寫清楚甲殼類與魚類過敏原。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://dg9ugnb21lig7.cloudfront.net/uploads/product_image/130412/1/130412_20261203054953gcHlNfzoRo.png",
+      "localPath": "",
+      "caption": "@cosme產品頁的智多勁膠囊外觀。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "@cosme智多勁膠囊產品頁",
+      "url": "https://www.cosme.net.tw/products/130412",
+      "publisher": "@cosme",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "上市日期2026.10.04、定價2880元、規格30顆。"
+    },
+    {
+      "title": "好好生醫智多勁官網",
+      "url": "https://www.betterbio.com.tw/products/power-iq-softgel-piq01x030aaa2609-1box",
+      "publisher": "好好生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-25",
+      "whatItContributes": "完整成分、食用方式、過敏原、負責廠商與定價。"
+    },
+    {
+      "title": "momo智多勁膠囊",
+      "url": "https://www.momoshop.com.tw/product/15712232",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "通路售價與在架狀態。"
+    },
+    {
+      "title": "中央社好生活希澈出席新品活動",
+      "url": "https://howlife.cna.com.tw/life/20261126s007.aspx",
+      "publisher": "中央社",
+      "channel": "launch_news",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-11-25代言發表與新品定位。"
+    },
+    {
+      "title": "美麗佳人智多勁業配",
+      "url": "https://www.marieclaire.com.tw/beauty/skin-care/97451",
+      "publisher": "美麗佳人",
+      "channel": "influencer",
+      "accessed": "2026-12-25",
+      "whatItContributes": "網紅溝通句子與膠囊規格。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-25",
+    "notes": "從希澈11月發表會與12月美容媒體看到智多勁，再對@cosme上市日2026.10.04、官網成分與momo售價。品牌部落格2026-09-03已寫成分衛教，早於@cosme上市日，所以上市日仍用10月4日。同品牌魚悅魚油已在12月24日日報，這次不重複。"
+  }
+}

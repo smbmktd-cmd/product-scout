@@ -1,0 +1,270 @@
+{
+  "id": "exovital-rtg-omega-90",
+  "example": false,
+  "names": {
+    "productZh": "rTG OMEGA 90+ 高濃度魚油軟膠囊",
+    "productEn": "EXOVITAL rTG OMEGA 90+ High-Concentration Fish Oil Softgels",
+    "brand": "EXOVITAL",
+    "formFactor": "capsule",
+    "variant": "200粒"
+  },
+  "vendor": {
+    "brandOwner": "EXOVITAL。官網寫品牌屬唯有健康科技股份有限公司。",
+    "manufacturer": "未知。好市多寫產地台灣、製造／委製／進口商唯有健康科技股份有限公司，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "唯有健康科技股份有限公司。好市多地址台北市內湖區行善路128號2樓之3。成品標示台灣產製。"
+  },
+  "launch": {
+    "launchDate": "2026-10-11",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://www.daybuy.tw/costco/272066/",
+      "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+      "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月11日好市多賣場出現這款200粒高濃度rTG魚油，之後比價文把它和好市多其他魚油放在同一張表。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.daybuy.tw/costco/272066/",
+        "signal": "今購百科2026-10-11寫好市多上架，原價1399元、200粒。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "threads",
+        "url": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+        "signal": "daybuy_tw在Threads 2026-10-12把這款寫成好市多魚油新選擇。",
+        "observedDate": "2026-12-25"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722",
+        "signal": "好市多線上這次標價1429元含運，每2粒Omega-3 1080毫克。",
+        "observedDate": "2026-12-25"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好市多賣場",
+        "url": "https://www.daybuy.tw/costco/272066/",
+        "price": 1399,
+        "currency": "TWD",
+        "packSize": "200粒"
+      },
+      {
+        "platform": "好市多線上",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722",
+        "price": 1429,
+        "currency": "TWD",
+        "packSize": "200粒"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/TP/TP0009954/goodsDetail/TP00099540001807",
+        "price": 1773,
+        "currency": "TWD",
+        "packSize": "200粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1399,
+    "currency": "TWD",
+    "packSize": "200粒",
+    "servings": 100,
+    "pricePerServing": 13.99,
+    "priceNote": "代表價用今購百科與賣場回報的1399元。每日2粒，200粒為100份，每份13.99元。好市多線上這次1429元含運，momo代購頁1773元，都未當代表價。原料是挪威魚油，成品在台灣製造，所以isImported寫false。"
+  },
+  "formula": {
+    "fullIngredientList": "rTG魚油（含Omega-3魚油）、混合濃縮生育醇（抗氧化劑）；膠囊皮成分：明膠（牛來源）、甘油、純水。原文抄自好市多商品頁。",
+    "keyIngredients": [
+      {
+        "name": "Omega-3",
+        "brandedIngredient": "",
+        "amountPerServing": "每2粒1080毫克。好市多寫EPA 648毫克、DHA 432毫克。"
+      },
+      {
+        "name": "rTG魚油",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。比價文寫每粒600毫克魚油，好市多規格欄沒有寫每粒魚油重量。"
+      }
+    ],
+    "suggestedUsage": "好市多寫每日1次，每次2粒，隨餐或飯後搭配開水食用。",
+    "allergensOrWarnings": "好市多寫含魚類製品。膠囊皮是牛來源明膠。服用抗凝血藥或凝血功能異常者，食用前先諮詢醫師。"
+  },
+  "positioning": {
+    "targetAudience": "想在好市多一次買高濃度rTG魚油、也接受每日2粒的會員。",
+    "mainSellingPoints": [
+      "挪威深海魚油，rTG型態",
+      "Omega-3純度90%以上",
+      "每2粒EPA 648毫克、DHA 432毫克",
+      "200粒賣場價1399元"
+    ],
+    "marketingAngle": "用好市多大罐高濃度魚油，對上賣場裡已經在賣的進口rTG款。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年10月11日才出現在好市多上架紀錄，隔日Threads也把它寫成賣場魚油新選擇，所以熱度來自通路新上架。賣場200粒1399元、每日2粒約14元，高於科克蘭魚油，接近好市多另一款Sports Research rTG的每日成本。差異是台灣品牌、挪威原料、濃度標到90%以上，膠囊也比部分大顆魚油小。機會是好市多會員一次買100日份，規格寫得清楚。風險是每毫克成本仍高於賣場自有品牌，而且這次沒有讀到獨立的消費者心得。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "好市多寫魚油有助於調節生理機能。",
+      "好市多寫幫助調節生理機能，促進新陳代謝。",
+      "今購百科寫rTG型態魚油，容易吸收。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調節生理機能、促進新陳代謝若寫成治療心血管疾病，有療效宣稱風險。目前讀到的是通路規格句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "好市多",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/TP/TP0009954/goodsDetail/TP00099540001807",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-25"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+    },
+    "discussionVolume": {
+      "summary": "Threads有新品貼文。好市多評價分數與則數這次沒有讀到。",
+      "source": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-25"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "好市多賣場價1399元，線上含運1429元。這次沒有讀到折價活動。"
+    ],
+    "adCreatives": [
+      {
+        "description": "好市多商品頁用挪威深海魚油、rTG、每2粒Omega-3 1080毫克做賣點。",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722"
+      }
+    ],
+    "keyMessaging": "好市多高濃度rTG魚油，每2粒補1080毫克Omega-3。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "rTG OMEGA 90+ 高濃度魚油軟膠囊",
+        "brand": "EXOVITAL",
+        "keyIngredients": "每2粒Omega-3 1080毫克，EPA 648毫克、DHA 432毫克。",
+        "formFactor": "軟膠囊，200粒",
+        "price": "賣場TWD 1399",
+        "pricePerServing": "TWD 13.99",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722",
+        "isThisProduct": true
+      },
+      {
+        "name": "Omega-3 濃縮魚油 1250mg",
+        "brand": "Sports Research",
+        "keyIngredients": "好市多寫每粒魚油1250毫克，rTG型。EPA與DHA拆分這次沒有在商品頁讀到。",
+        "formFactor": "軟膠囊，150粒",
+        "price": "好市多線上TWD 1629",
+        "pricePerServing": "每日1粒TWD 10.86",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Sports-Research-Omega-3-Fish-Oil-Triple-Strength-1250mg-150-Softgel/p/240666",
+        "isThisProduct": false
+      },
+      {
+        "name": "97% Omega-3高濃度純淨魚油",
+        "brand": "船井生醫",
+        "keyIngredients": "東森寫每日2顆。Hello醫師整理寫每份Omega-3 1970毫克。濃度97%。",
+        "formFactor": "軟膠囊，60顆",
+        "price": "康是美TWD 1380",
+        "pricePerServing": "每日2顆約TWD 46",
+        "url": "https://shop.cosmed.com.tw/SalePage/Index/8941489",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "軟膠囊",
+    "packSize": "200粒",
+    "servings": "100（每日2粒）",
+    "flavours": ["無口味標示"],
+    "variants": ["200粒"],
+    "packagingNotes": "好市多大罐裝。開罐後請儘早食用完畢，置於陰涼乾燥處。",
+    "userExperience": "待確認。這次沒有讀到口味或腥味評價。比價文寫膠囊比部分大顆魚油小、較好吞，這是整理文觀察，不是買家評分。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每粒魚油重量寫進通路規格，不要只寫每2粒的Omega-3。",
+      "若要跟科克蘭的低每日成本競爭，需要更低的單粒價，或改成每日1粒的更高濃度。",
+      "牛來源明膠應在包裝正面寫清楚，方便不吃牛的消費者辨識。",
+      "好市多以外的公開評價這次很少，上市後應補通路心得，才能判斷腥味與吞嚥。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.costco.com.tw/medias/sys_master/images/h7c/h06/506668934627358.jpg",
+      "localPath": "",
+      "caption": "好市多商品頁的EXOVITAL高濃度魚油外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "今購百科好市多EXOVITAL上架紀錄",
+      "url": "https://www.daybuy.tw/costco/272066/",
+      "publisher": "今購百科",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-10-11賣場上架與原價1399元。"
+    },
+    {
+      "title": "好市多EXOVITAL商品頁",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/EXOVITAL-rTG-OMEGA-90-High-Concentration-Fish-Oil-Softgels-200-Softgel/p/163722",
+      "publisher": "好市多",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "完整成分、EPA／DHA、食用方式、廠商與線上價。"
+    },
+    {
+      "title": "Threads好市多魚油新品貼文",
+      "url": "https://www.threads.com/@daybuy_tw/post/Deayvy8jgFL/costco%E9%AD%9A%E6%B2%B9%E6%96%B0%E9%81%B8%E6%93%87exovital-%E9%AB%98%E6%BF%83%E5%BA%A6%E9%AD%9A%E6%B2%B9%E8%BB%9F%E8%86%A0%E5%9B%8Aomega-3%E7%B4%94%E5%BA%A6%E9%AB%98%E9%81%9490%E4%BB%A5%E4%B8%8A%E6%8E%A1%E7%94%A8rtg%E5%9E%8B%E6%85%8B%E8%BA%AB%E9%AB%94%E5%90%B8%E6%94%B6%E7%8E%87%E8%A1%A8%E7%8F%BE%E6%9B%B4%E5%A5%BD/",
+      "publisher": "daybuy_tw",
+      "channel": "social",
+      "accessed": "2026-12-25",
+      "whatItContributes": "2026-10-12社群新品訊號。"
+    },
+    {
+      "title": "BALIMAN好市多魚油比價",
+      "url": "https://baliman.tw/blog/post/costco-fish-oil",
+      "publisher": "BALIMAN情報局",
+      "channel": "ecommerce",
+      "accessed": "2026-12-25",
+      "whatItContributes": "與Sports Research等賣場魚油的價格與每日成本對照。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-25",
+    "notes": "從好市多10月保健上架與今購百科看到EXOVITAL，再對Threads 10月12日貼文與好市多商品頁。原料挪威、成品台灣，所以不當進口成品。評價則數這次沒有讀到。"
+  }
+}
