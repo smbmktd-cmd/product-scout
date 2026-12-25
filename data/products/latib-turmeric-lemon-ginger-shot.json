@@ -1,0 +1,276 @@
+{
+  "id": "latib-turmeric-lemon-ginger-shot",
+  "example": false,
+  "names": {
+    "productZh": "薑黃檸檬生薑飲",
+    "productEn": "LATIB Turmeric Lemon Ginger Shot",
+    "brand": "LATIB",
+    "formFactor": "drink",
+    "variant": "25毫升＋薑黃錠2顆，14入"
+  },
+  "vendor": {
+    "brandOwner": "LATIB。韓國品牌。",
+    "manufacturer": "未知。台灣通路寫韓國進口，沒有另列韓國工廠名。",
+    "taiwanImporterOrDistributor": "錦達貿易股份有限公司。小三美日與全聯全電商都寫這家為國內負責廠商。"
+  },
+  "launch": {
+    "launchDate": "2026-10-07",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+      "https://www.mnews.tw/story/20261006nm033"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月7日全家把韓國LATIB薑黃檸檬生薑飲放進超商，之後momo、全聯與小三美日也看得到盒裝或單支。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.mnews.tw/story/20261006nm033",
+        "signal": "鏡新聞2026-10-07寫全家即日起獨家導入薑黃檸檬生薑飲，任選3件299元。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396",
+        "signal": "momo 14入盒這次促銷價1499元，並列出檸檬生薑飲與薑黃錠成分。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140",
+        "signal": "小三美日單支109元，頁面寫已銷售89。",
+        "observedDate": "2026-12-26"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "小三美日",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140",
+        "price": 109,
+        "currency": "TWD",
+        "packSize": "單支"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396",
+        "price": 1499,
+        "currency": "TWD",
+        "packSize": "14入"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1000114",
+        "price": 1412,
+        "currency": "TWD",
+        "packSize": "14入"
+      }
+    ]
+  },
+  "price": {
+    "price": 1499,
+    "currency": "TWD",
+    "packSize": "14入",
+    "servings": 14,
+    "pricePerServing": 107.07,
+    "priceNote": "代表價用momo 14入單組1499元。每日1份，一盒14份，每份約107.07元。小三美日單支109元。全聯全電商14入特價1412元。全家導入時任選3件299元。"
+  },
+  "formula": {
+    "fullIngredientList": "【檸檬生薑飲】蘋果濃縮汁、薑濃縮萃取物、檸檬濃縮汁、鳳梨濃縮汁、維生素C、菸鹼醯胺、鹽酸硫胺明(維生素B1)、鹽酸吡哆辛(維生素B6)、核黃素(維生素B2)。【薑黃錠】糊精、微結晶狀α-纖維素、薑黃萃取物、混合製品(羥丙基甲基纖維素、二氧化鈦、三乙酸甘油酯)、羥丙基甲基纖維素、羧甲基纖維素鈣、梔子黃色素、硬脂酸鎂、二氧化矽、黑胡椒萃取物、混合製品(羧甲基纖維素鈉、麥芽糊精、葡萄糖、大豆卵磷脂、檸檬酸鈉)、甘油、甜菜紅色素。原文抄自momo。",
+    "keyIngredients": [
+      {
+        "name": "薑黃萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。通路寫每日2錠，薑黃或薑黃素毫克沒有寫出。"
+      },
+      {
+        "name": "薑濃縮萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。檸檬生薑飲25毫升，薑萃取含量沒有寫出。"
+      },
+      {
+        "name": "維生素C與B群",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列維生素C、B1、B2、B6與菸鹼醯胺，毫克沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "momo與小三美日都寫每日一瓶，檸檬飲搭配兩錠一起食用。",
+    "allergensOrWarnings": "通路寫含大豆及其製品。孕婦、哺乳婦女及服用抗凝血藥物者，食用前請諮詢醫師。產品可能有沉澱，屬自然現象。"
+  },
+  "positioning": {
+    "targetAudience": "想在超商或電商買到韓國雙劑型機能飲、並在意薑黃與生薑組合的上班族。",
+    "mainSellingPoints": [
+      "雙劑型：25毫升檸檬生薑飲加薑黃錠2顆",
+      "成分含水溶性薑黃訴求與維生素C、B群",
+      "全家導入時任選3件299元",
+      "momo 14入這次1499元"
+    ],
+    "marketingAngle": "把韓國Daily Shot的薑黃款做成全家就能買的一口飲。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年10月7日才由全家導入台灣超商，卡優新聞與鏡新聞同一天都寫到，所以熱度來自通路新上架，不是長年薑黃膠囊促銷。momo 14入1499元、每份約107元，高於一般薑黃膠囊的每日成本，也和同品牌橄欖油檸檬飲、白番茄穀胱甘肽飲落在相近的盒裝價。差異是薑黃錠加檸檬生薑飲的雙劑型，不是單方薑黃粉或錠。機會是超商就能完成每日一口，成分表也抄得到。風險是薑黃毫克沒有寫出，抗凝血相關警語要留在包裝，而且同品牌另外兩款已在先前日報。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "全家導入新聞寫機能飲可隨時補充身體能量。",
+      "momo寫水溶性薑黃素加B群，每日輕鬆保養。",
+      "小三美日寫促進代謝、滋補強身。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "促進代謝、滋補強身若寫成治療發炎、護肝或改善關節疾病，有療效宣稱風險。目前讀到的是通路保養句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "小三美日",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140",
+        "rating": "待確認",
+        "ratingCount": "0"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-26"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "89",
+      "platform": "小三美日",
+      "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+    },
+    "discussionVolume": {
+      "summary": "小三美日單支頁寫已銷售89、評價0則。全家導入新聞沒有公布銷量。",
+      "source": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-26"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "全家導入時任選3件299元。",
+      "momo 14入這次1499元。",
+      "全聯全電商14入特價1412元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "鏡新聞寫全家獨家導入LATIB薑黃檸檬生薑飲，雙劑型小包裝。",
+        "url": "https://www.mnews.tw/story/20261006nm033"
+      }
+    ],
+    "keyMessaging": "韓國雙劑型薑黃飲，檸檬生薑飲搭配兩顆薑黃錠。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "薑黃檸檬生薑飲",
+        "brand": "LATIB",
+        "keyIngredients": "薑黃萃取、薑濃縮萃取、維生素C與B群。薑黃毫克待確認。",
+        "formFactor": "飲品加錠，14入",
+        "price": "momo TWD 1499",
+        "pricePerServing": "TWD 107.07",
+        "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396",
+        "isThisProduct": true
+      },
+      {
+        "name": "橄欖油檸檬飲",
+        "brand": "LATIB",
+        "keyIngredients": "既有日報寫特級初榨橄欖油膠囊加檸檬飲。詳細成分見該產品檔。",
+        "formFactor": "飲品加膠囊，14入",
+        "price": "既有日報momo TWD 1399",
+        "pricePerServing": "既有日報約TWD 99.93",
+        "url": "https://www.momoshop.com.tw/product/16027284",
+        "isThisProduct": false
+      },
+      {
+        "name": "白番茄穀胱甘肽飲",
+        "brand": "LATIB",
+        "keyIngredients": "既有日報寫白番茄與穀胱甘肽。詳細成分見該產品檔。",
+        "formFactor": "飲品加錠",
+        "price": "既有日報通路價",
+        "pricePerServing": "待確認",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "飲品加錠",
+    "packSize": "14入，每份25毫升加2錠",
+    "servings": "14（每日1份）",
+    "flavours": ["檸檬生薑"],
+    "variants": ["單支", "14入"],
+    "packagingNotes": "小三美日寫內容物為檸檬生薑飲25毫升加薑黃錠2錠。開瓶時注意包裝邊緣。",
+    "userExperience": "待確認。小三美日尚無評分。通路文案寫酸甜順口、微帶生薑香氣，這是賣場說明，不是買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每份薑黃萃取與薑黃素毫克寫出來。只有寫薑黃錠時，無法和有標薑黃素的膠囊比較。",
+      "若要跟每日成本較低的薑黃膠囊競爭，需要更清楚的每份價格，或把14入盒做成較低的入門價。",
+      "抗凝血與孕哺警語應留在包裝正面附近，避免只寫在通路注意事項。",
+      "雙劑型是差異點，說明應同時寫清楚大豆過敏原與沉澱屬自然現象。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "卡優新聞全家導入薑黃檸檬生薑飲",
+      "url": "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+      "publisher": "卡優新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-10-07全家即日起導入薑黃檸檬生薑飲。"
+    },
+    {
+      "title": "鏡新聞全家獨家機能飲",
+      "url": "https://www.mnews.tw/story/20261006nm033",
+      "publisher": "鏡新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-26",
+      "whatItContributes": "交叉核對全家導入日與任選3件299元。"
+    },
+    {
+      "title": "momo薑黃檸檬生薑飲14入",
+      "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "完整成分、食用方式與1499元售價。"
+    },
+    {
+      "title": "小三美日薑黃檸檬生薑飲單支",
+      "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140",
+      "publisher": "小三美日",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "單支109元、已銷售數與國內負責廠商。"
+    },
+    {
+      "title": "全聯全電商薑黃檸檬生薑飲",
+      "url": "https://pxbox.es.pxmart.com.tw/product/1000114",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "14入特價1412元與國內負責廠商。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-26",
+    "notes": "從全家10月導入新聞看到薑黃檸檬生薑飲，再對卡優與鏡新聞同一天、momo成分與小三美日單支價。同品牌橄欖油檸檬飲與白番茄穀胱甘肽飲已在先前日報，這次不重複。"
+  }
+}

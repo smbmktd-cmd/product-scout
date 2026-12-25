@@ -1,0 +1,313 @@
+{
+  "id": "vitaverse-vitaxall-probiotic",
+  "example": false,
+  "names": {
+    "productZh": "VitaxAll™小罐菌益生菌",
+    "productEn": "VitaxAll Probiotic",
+    "brand": "維他宇宙 VitaVerse",
+    "formFactor": "powder",
+    "variant": "4公克×10罐"
+  },
+  "vendor": {
+    "brandOwner": "亞佳生醫有限公司。官網寫公司名稱亞佳生醫有限公司。",
+    "manufacturer": "未知。官網寫MIT台灣製造與GMP認證製程，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "亞佳生醫有限公司。全聯全電商寫這家為廠商，地址臺中市西屯區。"
+  },
+  "launch": {
+    "launchDate": "2026-05-30",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://gcm.org.tw/wom/vitaxall-dg/",
+      "https://vitaverse.com.tw/blogs/health-beauty/%E6%96%B0%E4%B8%96%E4%BB%A3%E7%9A%84%E5%81%A5%E5%BA%B7%E9%98%B2%E7%A6%A6%E8%88%87%E4%BB%A3%E8%AC%9D%E7%AE%A1%E7%90%86-%E5%B0%88%E7%82%BA%E6%82%A8%E8%A8%AD%E8%A8%88%E7%9A%84vitaverse%E5%B0%8F%E7%BD%90%E8%8F%8C%E7%9B%8A%E7%94%9F%E8%8F%8C",
+      "https://vitaverse.com.tw/pages/news"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年5月底已有醫事人員體驗，10月官網開站，11月工商時報再寫小罐菌，momo與全聯也看得到盒裝。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://gcm.org.tw/wom/vitaxall-dg/",
+        "signal": "醫友健賞團健賞期間2026-05-30至06-30，32人體驗，公布分數4.8。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/14892492",
+        "signal": "momo 10罐盒這次限時折後831元，促銷價1080元。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.ctee.com.tw/news/20261109701155-431205",
+        "signal": "工商時報2026-11-09寫維他宇宙小罐菌與93%存活率。",
+        "observedDate": "2026-12-26"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "維他宇宙官網",
+        "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6",
+        "price": 1080,
+        "currency": "TWD",
+        "packSize": "10罐"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/14892492",
+        "price": 831,
+        "currency": "TWD",
+        "packSize": "10罐"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/575945",
+        "price": 999,
+        "currency": "TWD",
+        "packSize": "10罐"
+      }
+    ]
+  },
+  "price": {
+    "price": 1080,
+    "currency": "TWD",
+    "packSize": "10罐",
+    "servings": 10,
+    "pricePerServing": 108,
+    "priceNote": "代表價用官網售價1080元。每日1罐時一盒10份，每份108元。官網原價1380元。momo這次831元、全聯999元，未當代表價。官網寫加強保養可每日2罐。"
+  },
+  "formula": {
+    "fullIngredientList": "專利水溶性膳食纖維、專利超級植萃複合益生菌粉(原菌粉(L. casei LC6、L. plantarum BB9、L. reuteri、L. rhamnosus BB1、L. fermentum、L. lactis LL4、L. paracasei、Pediococcus pentosaceus、Bifidobacterium bifidum BB2、Bifidobacterium lactis BL7)、麥芽糊精、乳糖、菊糖、果寡糖、綜合蔬果發酵粉(玉米來源可溶性纖維、諾麗果、水蜜桃、荔枝、紅葡萄柚、紅葡萄、蘋果、石榴、番茄、柳橙、蔓越莓、草莓、覆盆莓、櫻桃、黑醋栗、醋栗、白葡萄、胡蘿蔔、百香果、鳳梨、檸檬、綠花椰菜、芹菜、蘆筍、藍莓、楊梅、桑椹))、優酪乳粉(蔗糖、活性乳酸菌發酵乳、麥芽糊精、阿拉伯膠、葡萄糖、全脂煉乳、奶精、香料、檸檬酸、辛烯基丁二酸鈉澱粉、DL-蘋果酸、檸檬酸鈉、脂肪酸甘油酯)、IgY Max®蛋粉(含IGY免疫球蛋白)、專利植生型益生菌粉(高麗菜來源)(麥芽糊精、乳糖、乳酸菌粉(植物乳桿菌 Lactobacillus plantarum TW01、植物乳桿菌 Lactobacillus plantarum TW02)、菊糖)、L-麩醯胺酸、二氧化矽、專利益生萃益生菌發酵物粉(植物乳桿菌發酵萃取物、環狀糊精、柑橘果膠、蔗糖)。原文抄自官網與全聯全電商。",
+    "keyIngredients": [
+      {
+        "name": "益生菌",
+        "brandedIngredient": "",
+        "amountPerServing": "每罐生產時添加200億。官網列12種菌株。"
+      },
+      {
+        "name": "IgY蛋粉",
+        "brandedIngredient": "IgY Max®",
+        "amountPerServing": "待確認。成分有列，毫克沒有寫出。"
+      },
+      {
+        "name": "L-麩醯胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。成分有列，毫克沒有寫出。"
+      },
+      {
+        "name": "膳食纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "每份1.1公克。官網營養標示。"
+      }
+    ],
+    "suggestedUsage": "官網寫日常每次1罐、一日1～2次；加強每次2罐、一日1～2次。建議餐前食用。與抗生素間隔2小時以上。",
+    "allergensOrWarnings": "官網寫含牛奶、蛋及其製品。蛋奶素可食。"
+  },
+  "positioning": {
+    "targetAudience": "外食族、想用獨立小罐補充益生菌的成人，以及在意菌株標示的家庭。",
+    "mainSellingPoints": [
+      "12種菌株，每罐生產時添加200億",
+      "IgY蛋粉加益生元與後生元",
+      "獨立小罐，4公克一份",
+      "官網售價1080元、10罐"
+    ],
+    "marketingAngle": "把益生菌做成可隨身帶的小罐，並把菌株編號寫在問答裡。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年5月30日起已有醫事人員體驗紀錄，8月官網有配方文，10月再開站，所以熱度來自新品加上通路鋪貨，不是長年益生菌粉包。官網一盒10罐1080元、每日1罐108元，高於許多30包益生菌的每日成本。差異是獨立小罐加上IgY與高麗菜來源菌株，不是一般鋁箔粉包。機會是包裝好記，完整成分也抄得到。風險是一盒只有10份，每日成本偏高，93%存活率與調整體質句子也要停在品牌說法。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫專利凍晶包埋，存活率高達93%。",
+      "官網寫調整體質、消化順暢。",
+      "全聯寫維持消化道機能。"
+    ],
+    "certifications": [
+      "官網寫ISO 22000、HACCP、GMP認證製程"
+    ],
+    "claimRiskNote": "調整體質、存活率若寫成治療腸炎或改善疾病，有療效宣稱風險。目前讀到的是品牌與通路句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "醫友健賞團",
+        "url": "https://gcm.org.tw/wom/vitaxall-dg/",
+        "rating": "4.8",
+        "ratingCount": "32"
+      },
+      {
+        "platform": "維他宇宙官網",
+        "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6",
+        "rating": "待確認",
+        "ratingCount": "4"
+      }
+    ],
+    "commonPraise": [
+      "醫友健賞團心得寫包裝可愛、粉末細緻、可直接入口或加入飲品。",
+      "官網轉載心得寫營養標示有列菌株編號。"
+    ],
+    "commonComplaints": [
+      "醫友健賞團心得寫粉末一次倒太快可能嗆到。",
+      "醫友健賞團心得有人寫長期吃的性價比不夠高。"
+    ],
+    "observedDate": "2026-12-26"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/14892492"
+    },
+    "discussionVolume": {
+      "summary": "醫友健賞團32人、分數4.8。官網商品頁顯示4則評價。工商時報11月有品牌稿。",
+      "source": "https://gcm.org.tw/wom/vitaxall-dg/"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-26"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網開站期間第二件5折，活動到2026-10-25。",
+      "momo這次限時折後831元。",
+      "全聯全電商這次999元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "工商時報品牌稿寫小罐菌、93%存活率與12株好菌。",
+        "url": "https://www.ctee.com.tw/news/20261109701155-431205"
+      }
+    ],
+    "keyMessaging": "小罐裝益生菌，12種菌株加IgY，一天一罐。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "VitaxAll™小罐菌益生菌",
+        "brand": "維他宇宙 VitaVerse",
+        "keyIngredients": "12種菌株、每罐200億、IgY、麩醯胺酸、膳食纖維1.1公克。",
+        "formFactor": "粉狀小罐，10罐",
+        "price": "官網 TWD 1080",
+        "pricePerServing": "TWD 108",
+        "url": "https://vitaverse.com.tw/",
+        "isThisProduct": true
+      },
+      {
+        "name": "712D益生菌-克菲爾PLUS",
+        "brand": "FJ豐傑生醫",
+        "keyIngredients": "既有日報寫無過敏原升級配方。詳細成分見該產品檔。",
+        "formFactor": "粉包，30包",
+        "price": "既有日報約 TWD 1280",
+        "pricePerServing": "待確認",
+        "url": "https://www.fjb100.com/products/probiotics",
+        "isThisProduct": false
+      },
+      {
+        "name": "純淨暢快益生菌",
+        "brand": "健康好時光",
+        "keyIngredients": "既有日報寫益生菌、益生元、後生元。詳細成分見該產品檔。",
+        "formFactor": "粉包",
+        "price": "既有日報原價 TWD 598",
+        "pricePerServing": "待確認",
+        "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀小罐",
+    "packSize": "4公克×10罐",
+    "servings": "10（每日1罐）",
+    "flavours": ["優酪乳風味"],
+    "variants": ["10罐單盒", "兩入組", "四入組"],
+    "packagingNotes": "官網寫獨家小罐加鋁封膜，防透光、防漏、防透氣。用完可清洗當小儲物盒，這是體驗心得。",
+    "userExperience": "醫友健賞團心得寫粉末細緻、味道像不甜的優酪乳，直接入口或加入飲品都可以；一次倒太快可能嗆到。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把IgY與麩醯胺酸毫克寫出來。只有寫有添加時，無法和有標含量的益生菌比較。",
+      "一盒只有10份、每日108元，若要跟30包益生菌競爭，需要更清楚的每日成本或加大盒裝份數。",
+      "小罐包裝是差異點，應同時寫清楚牛奶與蛋過敏原。",
+      "存活率與調整體質句子應停在製程與營養補充，避免寫成疾病改善。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://vitaverse.com.tw/cdn/shop/files/b3d709181fc8d2d0359249ceec12bd9a.jpg?v=1792052407",
+      "localPath": "",
+      "caption": "維他宇宙官網VitaxAll小罐菌外觀。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://i3.momoshop.com.tw/1793175880/goodsimg/0014/892/492/14892492_R_m.webp",
+      "localPath": "",
+      "caption": "momo VitaxAll小罐菌商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "醫友健賞團VitaxAll體驗頁",
+      "url": "https://gcm.org.tw/wom/vitaxall-dg/",
+      "publisher": "上醫預防醫學發展協會",
+      "channel": "buyer_review",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-05-30起體驗，交叉核對產品當時已可提供試用。"
+    },
+    {
+      "title": "維他宇宙官網小罐菌配方文",
+      "url": "https://vitaverse.com.tw/blogs/health-beauty/%E6%96%B0%E4%B8%96%E4%BB%A3%E7%9A%84%E5%81%A5%E5%BA%B7%E9%98%B2%E7%A6%A6%E8%88%87%E4%BB%A3%E8%AC%9D%E7%AE%A1%E7%90%86-%E5%B0%88%E7%82%BA%E6%82%A8%E8%A8%AD%E8%A8%88%E7%9A%84vitaverse%E5%B0%8F%E7%BD%90%E8%8F%8C%E7%9B%8A%E7%94%9F%E8%8F%8C",
+      "publisher": "維他宇宙",
+      "channel": "brand_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-08-14官方配方說明，交叉核對上市後仍在販售。"
+    },
+    {
+      "title": "維他宇宙VitaxAll商品頁",
+      "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6",
+      "publisher": "維他宇宙",
+      "channel": "brand_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "完整成分、營養標示、食用方式與1080元售價。"
+    },
+    {
+      "title": "momo VitaxAll小罐菌",
+      "url": "https://www.momoshop.com.tw/product/14892492",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "通路售價與在架狀態。"
+    },
+    {
+      "title": "全聯全電商VitaxAll小罐菌",
+      "url": "https://pxbox.es.pxmart.com.tw/product/575945",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "完整成分與亞佳生醫為廠商。"
+    },
+    {
+      "title": "工商時報小罐菌品牌稿",
+      "url": "https://www.ctee.com.tw/news/20261109701155-431205",
+      "publisher": "工商時報",
+      "channel": "launch_news",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-11-09仍以新品溝通存活率與菌株。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-26",
+    "notes": "從11月工商時報與10月官網開站看到小罐菌，再對5月醫友健賞團體驗期、官網成分與momo售價。確切開賣日沒有讀到早於5月30日的單日，所以上市日用體驗開始日，並註明實際開賣可能更早。工商時報稿含營養師姓名，產品檔不轉載個人姓名。"
+  }
+}

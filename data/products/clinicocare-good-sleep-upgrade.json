@@ -1,0 +1,291 @@
+{
+  "id": "clinicocare-good-sleep-upgrade",
+  "example": false,
+  "names": {
+    "productZh": "覺好眠升級版",
+    "productEn": "Clinico Care Relax Mood Plus",
+    "brand": "科立健 Clinico Care",
+    "formFactor": "capsule",
+    "variant": "30顆"
+  },
+  "vendor": {
+    "brandOwner": "科立健生技股份有限公司。",
+    "manufacturer": "未知。官網寫科立健生技股份有限公司，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "科立健生技股份有限公司。官網地址新北市中和區。成品標示台灣品牌。"
+  },
+  "launch": {
+    "launchDate": "2026-09",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ftvnews.com.tw/news/detail/2026923W0428",
+      "https://www.clinicoshop.com/products/%E3%80%90%E8%A6%BA%E5%A5%BD%E7%9C%A0%E5%8D%87%E7%B4%9A%E7%89%88%E3%80%91gaba-%E9%85%AA%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD-30%E9%A1%86%E5%85%A5",
+      "https://www.clinicocare.com/blog/categories/official-statement"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "2022-06-13"
+  },
+  "trend": {
+    "whyTrending": "2026年9月民視寫覺好眠升級版新上市，12月品牌又公布膠囊防潮專利，momo仍在賣30顆盒裝。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428",
+        "signal": "民視2026-09-23寫科立健9月新上市覺好眠升級版。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15724473",
+        "signal": "momo 30顆盒這次促銷1169元，市售價1680元。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+        "signal": "官網30顆頁這次顯示售完，定價1680元、售價1299元。",
+        "observedDate": "2026-12-26"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "科立健官網",
+        "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+        "price": 1299,
+        "currency": "TWD",
+        "packSize": "30顆"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15724473",
+        "price": 1169,
+        "currency": "TWD",
+        "packSize": "30顆"
+      }
+    ]
+  },
+  "price": {
+    "price": 1680,
+    "currency": "TWD",
+    "packSize": "30顆",
+    "servings": 30,
+    "pricePerServing": 56,
+    "priceNote": "代表價用官網與momo市售價1680元。每日1顆時一盒30份，每份56元。官網售價1299元、momo這次1169元，未當代表價。若每日2顆則一盒15份。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。官網與momo只寫GABA、Lactium酪蛋白水解胜肽、羅布麻萃取、維生素B6與B12，沒有抄到完整成分順序與輔料。舊版覺好眠成分不能直接當成升級版。",
+    "keyIngredients": [
+      {
+        "name": "GABA",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。"
+      },
+      {
+        "name": "酪蛋白水解胜肽",
+        "brandedIngredient": "Lactium®",
+        "amountPerServing": "待確認。官網寫法國酪蛋白胜肽，毫克沒有寫出。"
+      },
+      {
+        "name": "羅布麻萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網寫羅布麻萃取加GABA，毫克沒有寫出。"
+      },
+      {
+        "name": "維生素B6與B12",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "官網寫睡前30分鐘搭配常溫開水。平時每日1顆，一日請勿超過2顆。",
+    "allergensOrWarnings": "官網寫奶素、含牛乳成分。孕婦、哺乳婦女或孩童食用前先諮詢醫師。避免與咖啡因、酒精或葡萄柚汁一起食用。"
+  },
+  "positioning": {
+    "targetAudience": "想用不含褪黑激素的睡前膠囊、並接受奶素配方的上班族。",
+    "mainSellingPoints": [
+      "GABA加羅布麻萃取",
+      "法國Lactium酪蛋白水解胜肽",
+      "維生素B6與B12",
+      "30顆盒裝，不含褪黑激素"
+    ],
+    "marketingAngle": "把舊版覺好眠改成奶素升級版，並用睡眠與營養專業句子溝通。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年9月才被民視寫成新上市，12月又有專利新聞，所以熱度來自改版新品，不是2022年舊版的長銷。官網定價1680元、每日1顆56元，高於克寧晚安芝麻素EX的通路單盒價。差異是膠囊劑型加上羅布麻與B群，舊版則是20顆、含魚子與雞精、屬葷食。機會是奶素與不含褪黑激素比舊版更好溝通。風險是完整成分與毫克都沒有公開，92.5%七天有感是品牌體驗句子，幫助入睡也容易被讀成療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫幫助入睡、調節生理機能。",
+      "官網寫92.5%親身體驗，7天入睡有感。",
+      "官網寫未添加褪黑激素或西藥。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "幫助入睡、7天有感若寫成治療失眠或改善睡眠疾病，有療效宣稱風險。目前讀到的是品牌體驗句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "科立健官網",
+        "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15724473",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-26"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15724473"
+    },
+    "discussionVolume": {
+      "summary": "官網30顆頁這次顯示售完。民視與品牌專利新聞有露出，沒有公布銷量。",
+      "source": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-26"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網會員首購1169元。",
+      "momo這次促銷1169元，市售價1680元。",
+      "官網組合包另有多盒價。"
+    ],
+    "adCreatives": [
+      {
+        "description": "民視報導寫9月新上市覺好眠升級版，添加GABA與法國酪蛋白水解胜肽。",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428"
+      }
+    ],
+    "keyMessaging": "GABA加酪蛋白胜肽的睡前膠囊，不含褪黑激素。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "覺好眠升級版",
+        "brand": "科立健 Clinico Care",
+        "keyIngredients": "GABA、Lactium酪蛋白胜肽、羅布麻、B6、B12。毫克待確認。",
+        "formFactor": "膠囊，30顆",
+        "price": "官網定價 TWD 1680",
+        "pricePerServing": "每日1顆 TWD 56",
+        "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+        "isThisProduct": true
+      },
+      {
+        "name": "覺好眠",
+        "brand": "科立健 Clinico Care",
+        "keyIngredients": "舊版寫GABA、酪蛋白水解胜肽、碳酸鎂、魚子精華、雞精雙胜肽。",
+        "formFactor": "膠囊，20顆",
+        "price": "官網福利品頁原價 TWD 899",
+        "pricePerServing": "待確認",
+        "url": "https://www.clinicocare.com/products/cc-realxamood-20-short-expiry-date",
+        "isThisProduct": false
+      },
+      {
+        "name": "克寧晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "既有日報寫芝麻素、色胺酸、鎂。詳細成分見該產品檔。",
+        "formFactor": "粉狀，15入",
+        "price": "momo這次約 TWD 366",
+        "pricePerServing": "待確認",
+        "url": "https://www.momoshop.com.tw/product/15421057",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "膠囊",
+    "packSize": "30顆",
+    "servings": "30（每日1顆）",
+    "flavours": ["無口味標示"],
+    "variants": ["10顆包", "30顆盒", "3盒", "6盒", "10盒"],
+    "packagingNotes": "官網寫奶素膠囊。12月品牌新聞寫低水活性膠囊結構防潮。",
+    "userExperience": "待確認。官網與momo這次沒有讀到公開買家評分。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把完整成分順序與每顆GABA、Lactium、羅布麻毫克寫出來。只有寫足量時，無法和有標含量的芝麻素飲比較。",
+      "若要跟克寧晚安芝麻素的通路價競爭，需要更清楚的每日成本，或把30顆盒做成較低的入門價。",
+      "幫助入睡宣稱應停在營養補充句子，避免把體驗百分比寫成對失眠的效果。",
+      "升級版與舊版應在包裝寫清楚葷素差異，避免舊客買錯。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://i1.momoshop.com.tw/1797523919/goodsimg/0015/724/473/15724473_R_m.webp",
+      "localPath": "",
+      "caption": "momo覺好眠升級版商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "民視科立健覺好眠升級版報導",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428",
+      "publisher": "民視新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026年9月新上市，交叉核對改版月份。"
+    },
+    {
+      "title": "科林線上購覺好眠升級版",
+      "url": "https://www.clinicoshop.com/products/%E3%80%90%E8%A6%BA%E5%A5%BD%E7%9C%A0%E5%8D%87%E7%B4%9A%E7%89%88%E3%80%91gaba-%E9%85%AA%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD-30%E9%A1%86%E5%85%A5",
+      "publisher": "科林線上購",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "新品上市標示、30顆規格與售價。"
+    },
+    {
+      "title": "科立健官網覺好眠升級版",
+      "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+      "publisher": "科立健",
+      "channel": "brand_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "主打成分、食用方式、奶素與定價。"
+    },
+    {
+      "title": "momo覺好眠升級版",
+      "url": "https://www.momoshop.com.tw/product/15724473",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "通路售價與在架狀態。"
+    },
+    {
+      "title": "中央社科林推出覺好眠",
+      "url": "https://www.cna.com.tw/postwrite/chi/317393",
+      "publisher": "中央社",
+      "channel": "launch_news",
+      "accessed": "2026-12-26",
+      "whatItContributes": "舊版2022-06-13上市，用來標原上市時間。"
+    },
+    {
+      "title": "科立健覺好眠升級版專利新聞",
+      "url": "https://www.clinicocare.com/blog/categories/official-statement",
+      "publisher": "科立健",
+      "channel": "brand_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-12-15仍以升級版溝通防潮膠囊。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-26",
+    "notes": "從民視9月報導看到覺好眠升級版，再對官網新品頁、momo售價與2022年舊版上市新聞。完整成分表這次沒有抄到，配方欄標待確認。舊版2022年上市已超過3年，這次只收升級版並標改版。"
+  }
+}

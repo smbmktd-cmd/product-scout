@@ -1,0 +1,292 @@
+{
+  "id": "teazen-apple-cider-vinegar-powder",
+  "example": false,
+  "names": {
+    "productZh": "蘋果醋粉",
+    "productEn": "TEAZEN Apple Cider Vinegar Powder",
+    "brand": "TEAZEN 茶禪",
+    "formFactor": "powder",
+    "variant": "5公克×30包"
+  },
+  "vendor": {
+    "brandOwner": "TEAZEN。韓國品牌。韓國包裝寫製造商為株式會社TEAZEN。",
+    "manufacturer": "株式會社TEAZEN。韓國包裝寫工廠在京畿道龍仁市。",
+    "taiwanImporterOrDistributor": "健康創富有限公司。momo與屈臣氏都寫這家為國內負責廠商。"
+  },
+  "launch": {
+    "launchDate": "2026-10-02",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://price.shhwa.cc/product/momo/15723553",
+      "https://www.dealbureau.tw/deal/deal-approved-cmwocgdg000btig07l2bm2mbq",
+      "https://www.findcoupon.tw/news-22209.htm"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月起momo已有售價紀錄，11月屈臣氏以新品檔上架，12月PTT仍有喝完一盒的心得。",
+    "trendSignals": [
+      {
+        "platform": "momo",
+        "url": "https://price.shhwa.cc/product/momo/15723553",
+        "signal": "比價紀錄寫10月2日起有售價499元，12月11日起424元。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817",
+        "signal": "屈臣氏蘋果和梨口味頁這次459元，並寫總銷量大於40。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html",
+        "signal": "PTT美妝板2026-12-14有屈臣氏買來喝完一盒的心得，回文提到加氣泡水較好入口。",
+        "observedDate": "2026-12-26"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817",
+        "price": 459,
+        "currency": "TWD",
+        "packSize": "30包"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15723553",
+        "price": 424,
+        "currency": "TWD",
+        "packSize": "30包"
+      }
+    ]
+  },
+  "price": {
+    "price": 459,
+    "currency": "TWD",
+    "packSize": "30包",
+    "servings": 30,
+    "pricePerServing": 15.3,
+    "priceNote": "代表價用屈臣氏單盒459元。每日1包時一盒30份，每份15.3元。momo這次單盒424元，未當代表價。PTT心得寫屈臣氏曾賣到399元。"
+  },
+  "formula": {
+    "fullIngredientList": "台灣屈臣氏與momo頁把成分寫成請見商品說明圖，這次沒有抄到台灣中文標全文。韓國包裝公開原料（蘋果和梨口味）：檸檬酸、蘋果醋粉30%〔蘋果醋｛青蘋果萃取物79%、濃縮蘋果汁21%｝75%、麥芽糊精〕、碳酸氫鈉、赤藻糖醇、膳食纖維、DL-蘋果酸、維生素C、蘋果濃縮粉、水梨濃縮混合粉、麥芽萃取粉、香料、蔗糖素、磷酸三鈣、後生元乳酸菌混合粉0.07%。每包蘋果醋粉1500毫克。台灣通路寫含麩質穀物。",
+    "keyIngredients": [
+      {
+        "name": "蘋果醋粉",
+        "brandedIngredient": "",
+        "amountPerServing": "1500毫克。韓國包裝與momo組合頁都寫每包1500毫克。"
+      },
+      {
+        "name": "後生元乳酸菌混合粉",
+        "brandedIngredient": "",
+        "amountPerServing": "0.07%。韓國包裝寫後生元，台灣屈臣氏文案寫胚芽乳酸桿菌，兩者用詞不同。"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。蘋果和梨口味韓國包裝有列，毫克沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "韓國包裝寫1包配300毫升水，或1包配200毫升水加冰塊。屈臣氏寫冷水即溶。",
+    "allergensOrWarnings": "台灣通路寫含麩質之穀物。製程廠房有處理牛奶、大豆和桃子。過量可能引起腹瀉，韓國包裝有此提醒。"
+  },
+  "positioning": {
+    "targetAudience": "想用餐後一杯取代含糖手搖、又希望隨身包方便攜帶的人。",
+    "mainSellingPoints": [
+      "每包1500毫克蘋果醋粉",
+      "粉末隨手包，冷水即溶",
+      "韓國包裝寫每包15大卡、糖0公克",
+      "屈臣氏單盒459元，momo這次424元"
+    ],
+    "marketingAngle": "把韓國Olive Young的蘋果醋粉做成屈臣氏與momo都能買的餐後一杯。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年10月2日已出現在momo比價紀錄，11月屈臣氏再以新品檔上架，所以熱度來自進口新品加上藥妝通路，不是台灣長年果醋品牌。屈臣氏一盒30包459元、每包15.3元，高於十全果醋飲隨手包與台糖瓶裝蘋果醋的單次成本。差異是粉末包加後生元，不是即飲瓶裝果醋。機會是低糖與隨身包比傳統醋飲更好帶。風險是台灣中文成分全文這次沒有抄到，熱量數字PTT心得與韓國包裝也不一致，減重或促進代謝句子也容易被讀成療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "屈臣氏寫幫助消化、使排便順暢。",
+      "屈臣氏寫大餐後飲用可促進新陳代謝。",
+      "momo寫促進排便順暢、無傳統蘋果醋嗆喉感。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "促進新陳代謝、幫助消化若寫成減重、治療胃食道逆流或改善疾病，有療效宣稱風險。目前讀到的是通路保養句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-30%E5%8C%85-twice%E5%BF%97%E6%95%88/p/BP_332816",
+        "rating": "5",
+        "ratingCount": "3"
+      },
+      {
+        "platform": "PTT",
+        "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "PTT心得寫冷水即溶、不咬喉，加氣泡水較好入口。",
+      "PTT心得寫無添加糖、比市售醋飲糖少。"
+    ],
+    "commonComplaints": [
+      "PTT回文有人寫喝完胃食道逆流。",
+      "PTT回文有人寫韓國買比較便宜。"
+    ],
+    "observedDate": "2026-12-26"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "大於40",
+      "platform": "屈臣氏",
+      "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+    },
+    "discussionVolume": {
+      "summary": "屈臣氏原味頁寫評分5、3則。PTT 2026-12-14有一則喝完一盒心得。",
+      "source": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-26"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "屈臣氏新品檔曾推兩盒798元。",
+      "momo這次單盒424元，市售價599元。",
+      "屈臣氏這次單盒459元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "屈臣氏上架文寫韓國Olive Young熱銷蘋果醋、粉末隨手包與冷水即溶。",
+        "url": "https://www.findcoupon.tw/news-22209.htm"
+      }
+    ],
+    "keyMessaging": "韓國蘋果醋粉隨手包，冷水即溶，餐後來一杯。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "蘋果醋粉",
+        "brand": "TEAZEN 茶禪",
+        "keyIngredients": "蘋果醋粉1500毫克／包。後生元0.07%。",
+        "formFactor": "粉狀，30包",
+        "price": "屈臣氏 TWD 459",
+        "pricePerServing": "TWD 15.3",
+        "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817",
+        "isThisProduct": true
+      },
+      {
+        "name": "果醋飲蘋果醋隨手包",
+        "brand": "十全",
+        "keyIngredients": "即飲蘋果醋。詳細成分待確認。",
+        "formFactor": "飲品，100毫升×30",
+        "price": "比價頁約 TWD 256",
+        "pricePerServing": "約 TWD 8.5",
+        "url": "https://www.findprice.com.tw/g/%E6%9E%9C%E9%86%8B%E9%A3%B2",
+        "isThisProduct": false
+      },
+      {
+        "name": "蘋果醋",
+        "brand": "台糖",
+        "keyIngredients": "瓶裝蘋果醋。詳細成分待確認。",
+        "formFactor": "飲品，600毫升",
+        "price": "PChome約 TWD 198",
+        "pricePerServing": "待確認",
+        "url": "https://24h.pchome.com.tw/search/%E8%98%8B%E6%9E%9C%E9%86%8B%E9%A3%B2",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀隨手包",
+    "packSize": "5公克×30包",
+    "servings": "30（每日1包）",
+    "flavours": ["原味", "蘋果和梨"],
+    "variants": ["30包單盒", "2盒", "3盒", "5盒"],
+    "packagingNotes": "屈臣氏寫淨重150公克、常溫保存。條狀包裝尖角較利。",
+    "userExperience": "PTT心得寫冷水即溶、沒有結塊，味道像稀釋蘋果醋，加氣泡水較順，加溫水會變嗆。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "台灣中文成分與營養標示應直接寫在通路頁，不要只放說明圖。這次熱量數字通路心得與韓國包裝不一致。",
+      "若要跟十全隨手包與台糖瓶裝醋競爭，需要更清楚的每份醋酸或蘋果醋含量，而不只寫1500毫克醋粉。",
+      "後生元與胚芽乳酸桿菌的用詞應統一，避免台灣文案與韓國包裝各寫一套。",
+      "減重、促進代謝句子應停在餐後飲用與低糖，避免寫成疾病改善。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://medias.watsons.com.tw/publishing/WTCTW-332817-front-nXgHquSS-cnFmrb9f-thumbnail.png?version=1798215152",
+      "localPath": "",
+      "caption": "屈臣氏蘋果和梨口味蘋果醋粉外觀。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "momo比價TEAZEN蘋果醋粉",
+      "url": "https://price.shhwa.cc/product/momo/15723553",
+      "publisher": "Lowcast比價",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-10-02起有售價紀錄，可交叉核對台灣上架月份。"
+    },
+    {
+      "title": "屈臣氏TEAZEN蘋果醋新品檔",
+      "url": "https://www.dealbureau.tw/deal/deal-approved-cmwocgdg000btig07l2bm2mbq",
+      "publisher": "特物情報局",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "屈臣氏11月4日起新品優惠，交叉核對藥妝上架。"
+    },
+    {
+      "title": "屈臣氏蘋果和梨口味商品頁",
+      "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817",
+      "publisher": "屈臣氏",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "459元、30包、原產地南韓、國內負責廠商登錄字號。"
+    },
+    {
+      "title": "momo TEAZEN蘋果醋粉",
+      "url": "https://www.momoshop.com.tw/product/15723553",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "單盒424元、每包1500毫克蘋果醋粉、健康創富為國內負責廠商。"
+    },
+    {
+      "title": "PTT TEAZEN蘋果醋粉心得",
+      "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html",
+      "publisher": "PTT",
+      "channel": "buyer_review",
+      "accessed": "2026-12-26",
+      "whatItContributes": "使用體驗、通路成交價與常見抱怨。"
+    },
+    {
+      "title": "韓國包裝成分對照",
+      "url": "https://hanguoyigou.com/snacks/teazen-apple-cider-vinegar-apple-pear-150g",
+      "publisher": "韓國易購",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "韓國包裝原料、每包1500毫克與營養標示。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-26",
+    "notes": "從屈臣氏11月新品檔看到TEAZEN蘋果醋粉，再對momo比價10月2日起有售價、屈臣氏商品頁與PTT心得。台灣通路頁沒有抄到中文成分全文，配方欄改抄韓國包裝並註明。"
+  }
+}

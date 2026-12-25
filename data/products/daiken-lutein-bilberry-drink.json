@@ -1,0 +1,304 @@
+{
+  "id": "daiken-lutein-bilberry-drink",
+  "example": false,
+  "names": {
+    "productZh": "頂級葉黃素山桑子精華飲",
+    "productEn": "Daiken Lutein Bilberry Essence Drink",
+    "brand": "大研生醫",
+    "formFactor": "drink",
+    "variant": "20毫升×15包"
+  },
+  "vendor": {
+    "brandOwner": "大研生醫國際股份有限公司。",
+    "manufacturer": "未知。PChome寫廠商大研生醫國際股份有限公司，其他應揭露事項寫東海，沒有寫明是否為製造廠。",
+    "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫這家為廠商，地址台北市大安區。"
+  },
+  "launch": {
+    "launchDate": "2026-08",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://biomedschool.com/article/eyes-supplement",
+      "https://www.momoshop.com.tw/product/15794416",
+      "https://www.daikenshop.com/product.php?code=4710255451286"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年8月葉黃素推薦文已寫到這款精華飲，11月momo上架，12月PChome仍在賣15包盒裝。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://biomedschool.com/article/eyes-supplement",
+        "signal": "健康醫學院2026-08-04推薦文已把頂級葉黃素山桑子精華飲列為葉黃素飲選項。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15794416",
+        "signal": "momo 15包盒這次限時折後790元，促銷價1000元。",
+        "observedDate": "2026-12-26"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G",
+        "signal": "PChome 15包盒這次折扣價790元，並列出完整內容物。",
+        "observedDate": "2026-12-26"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "大研生醫官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451286",
+        "price": 1000,
+        "currency": "TWD",
+        "packSize": "15包"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15794416",
+        "price": 790,
+        "currency": "TWD",
+        "packSize": "15包"
+      },
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G",
+        "price": 790,
+        "currency": "TWD",
+        "packSize": "15包"
+      }
+    ]
+  },
+  "price": {
+    "price": 1000,
+    "currency": "TWD",
+    "packSize": "15包",
+    "servings": 15,
+    "pricePerServing": 66.67,
+    "priceNote": "代表價用官網優惠價與momo促銷價1000元。每日1包時一盒15份，每份約66.67元。官網建議售價2970元。momo與PChome這次折後790元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "水、綜合百香果濃縮汁（百香果濃縮汁、蘋果濃縮汁、芒果泥、柳橙濃縮汁、鳳梨濃縮汁、水、檸檬濃縮汁）、D-木糖醇（甜味劑）、蘋果濃縮汁、山桑子萃取物、金盞花葉黃素（辛烯基丁二酸鈉澱粉、乾葡萄糖漿、蔗糖、葉黃素（金盞花萃取物）、抗壞血酸鈉（維生素C）、水）、香料、金盞花抽出物（蔗糖、辛烯基丁二酸鈉澱粉、金盞花抽出物（含5%玉米黃素））、智利酒果萃取物、維生素E（抗氧化劑）（維生素E（乙酸dl-a-生育醇酯）、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）。原文抄自PChome。",
+    "keyIngredients": [
+      {
+        "name": "葉黃素",
+        "brandedIngredient": "FloraGLO®",
+        "amountPerServing": "9毫克。官網寫游離型葉黃素9毫克。"
+      },
+      {
+        "name": "玉米黃素",
+        "brandedIngredient": "",
+        "amountPerServing": "1.8毫克。官網寫與葉黃素5:1。"
+      },
+      {
+        "name": "山桑子萃取物",
+        "brandedIngredient": "BS7®",
+        "amountPerServing": "160毫克。官網寫專利山桑子160毫克。"
+      },
+      {
+        "name": "智利酒果萃取物",
+        "brandedIngredient": "MaquiBright®",
+        "amountPerServing": "20毫克。官網寫智利酒果20毫克。"
+      },
+      {
+        "name": "維生素E",
+        "brandedIngredient": "",
+        "amountPerServing": "3.4毫克。官網寫維生素E 3.4毫克。"
+      }
+    ],
+    "suggestedUsage": "官網寫建議飯後食用，每日1包，持續補充4週以上。",
+    "allergensOrWarnings": "官網寫全素可食、0脂肪、0色素、0防腐劑。食用後舌頭可能短暫呈紫色，屬天然花青素。"
+  },
+  "positioning": {
+    "targetAudience": "長時間看螢幕、不想吞膠囊、又在意山桑子含量的成人與學齡兒童家庭。",
+    "mainSellingPoints": [
+      "山桑子160毫克",
+      "葉黃素9毫克加玉米黃素1.8毫克",
+      "智利酒果20毫克、維生素E 3.4毫克",
+      "液態精華飲，15包一盒"
+    ],
+    "marketingAngle": "把葉黃素從膠囊改成有標山桑子含量的液態飲。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年8月4日推薦文已出現，11月momo上架，所以熱度來自劑型延伸加上電商鋪貨，不是大研視易適膠囊的長年促銷。官網優惠價1000元、每包約67元，高於白蘭氏葉黃素精華飲與天地合補葉黃素功能飲的單瓶通路價。差異是山桑子160毫克寫得清楚，並做成20毫升精華飲。機會是含量透明，適合不想吞膠囊的人。風險是建議售價2970元與通路價落差大，馬上有感句子也容易被讀成療效宣稱，而且確切開賣日這次沒有讀到單日。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫液態精華吸收更有效率，一喝馬上有感。",
+      "官網寫山桑子160毫克，28天舒適有感。",
+      "官網寫全素可食、無添加。"
+    ],
+    "certifications": [
+      "官網寫A.A.無添加認證"
+    ],
+    "claimRiskNote": "馬上有感、28天舒適若寫成治療眼睛疾病或改善視力，有療效宣稱風險。目前讀到的是品牌保養句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "大研生醫官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451286",
+        "rating": "待確認",
+        "ratingCount": "0"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15794416",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-26"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15794416"
+    },
+    "discussionVolume": {
+      "summary": "官網商品頁寫0則評論。momo與PChome這次沒有讀到評價則數。",
+      "source": "https://www.daikenshop.com/product.php?code=4710255451286"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-26"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網優惠價1000元，建議售價2970元。",
+      "momo這次限時折後790元。",
+      "PChome這次折扣價790元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網主打山桑子160毫克、液態吸收與5比1葉黃素玉米黃素比例。",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+      }
+    ],
+    "keyMessaging": "山桑子160毫克的葉黃素精華飲，飯後一包。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "頂級葉黃素山桑子精華飲",
+        "brand": "大研生醫",
+        "keyIngredients": "葉黃素9毫克、玉米黃素1.8毫克、山桑子160毫克、智利酒果20毫克、維生素E 3.4毫克。",
+        "formFactor": "飲品，15包",
+        "price": "官網優惠 TWD 1000",
+        "pricePerServing": "TWD 66.67",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451286",
+        "isThisProduct": true
+      },
+      {
+        "name": "黑醋栗+金盞花葉黃素精華飲",
+        "brand": "白蘭氏",
+        "keyIngredients": "通路寫葉黃素與玉米黃素5:1、黑醋栗。詳細毫克待確認。",
+        "formFactor": "飲品，6入",
+        "price": "momo約 TWD 335",
+        "pricePerServing": "約 TWD 55.8",
+        "url": "https://www.momoshop.com.tw/product/5038439",
+        "isThisProduct": false
+      },
+      {
+        "name": "葉黃素功能飲",
+        "brand": "天地合補",
+        "keyIngredients": "PChome寫8毫克游離型葉黃素、枸杞藍莓、維生素A。",
+        "formFactor": "飲品，6入",
+        "price": "全聯小時達約 TWD 299",
+        "pricePerServing": "約 TWD 49.8",
+        "url": "https://shop.pxgo.com.tw/hourArrive/goods/248644-11060131-4710043037654",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "液態精華飲",
+    "packSize": "20毫升×15包",
+    "servings": "15（每日1包）",
+    "flavours": ["百香果汁"],
+    "variants": ["15包單盒", "2入", "4入"],
+    "packagingNotes": "PChome寫每包20毫升、保存期限730日。官網寫請置於陰涼乾燥處。",
+    "userExperience": "待確認。官網尚無評論。官網寫酸甜百香果風味，這是品牌說明，不是買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把建議售價與通路成交價的落差寫清楚。2970元與1000元同時出現時，消費者很難判斷真實價格帶。",
+      "若要跟白蘭氏、天地合補的單瓶葉黃素飲競爭，需要更接近對方的每份成本，或把15包盒做成更低的入門價。",
+      "馬上有感、28天舒適應停在營養補充句子，避免寫成改善視力或治療眼睛疾病。",
+      "液態劑型是差異點，包裝應同時寫清楚飯後食用與舌頭染色屬自然現象。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBDF03A900KTX8G/000001_1796959947.jpg",
+      "localPath": "",
+      "caption": "PChome頂級葉黃素山桑子精華飲商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://i4.momoshop.com.tw/1793867968/goodsimg/0015/794/416/15794416_R_m.webp",
+      "localPath": "",
+      "caption": "momo頂級葉黃素山桑子精華飲商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "健康醫學院葉黃素推薦文",
+      "url": "https://biomedschool.com/article/eyes-supplement",
+      "publisher": "健康醫學院",
+      "channel": "industry_report",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-08-04已寫到這款精華飲，用來核對上市月份。"
+    },
+    {
+      "title": "大研生醫官網精華飲",
+      "url": "https://www.daikenshop.com/product.php?code=4710255451286",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-26",
+      "whatItContributes": "含量、食用方式、建議售價與優惠價。"
+    },
+    {
+      "title": "PChome精華飲商品頁",
+      "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G",
+      "publisher": "PChome",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "完整內容物、規格與通路價。"
+    },
+    {
+      "title": "momo精華飲15包",
+      "url": "https://www.momoshop.com.tw/product/15794416",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-26",
+      "whatItContributes": "2026-11上架與通路售價。"
+    },
+    {
+      "title": "大研生醫法說會備忘錄",
+      "url": "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17",
+      "publisher": "富果直送",
+      "channel": "industry_report",
+      "accessed": "2026-12-26",
+      "whatItContributes": "公司把精華飲列為2026年眼部劑型延伸新品。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-26",
+    "notes": "從momo新品與PChome商品頁看到精華飲，再對官網含量與8月推薦文。確切開賣日沒有讀到單日，所以上市日寫2026-08，並註明月精度。同品牌雙倍養氣人蔘皂苷滋補液已在先前日報，這次不重複。"
+  }
+}
