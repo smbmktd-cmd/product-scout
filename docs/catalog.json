@@ -2,6 +2,1541 @@
   "days": [
     {
       "channelsCovered": [
+        "news",
+        "ecommerce",
+        "brand_pr"
+      ],
+      "date": "2026-12-26",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-26往回3年內，也都在近12個月。主管道是新聞、電商、品牌新聞稿。LATIB薑黃檸檬生薑飲是卡優新聞與鏡新聞2026-10-07的全家導入，momo 14入1499元，成分抄momo；薑黃毫克沒有寫出。同品牌橄欖油檸檬飲與白番茄款前幾日已收。TEAZEN蘋果醋粉是momo比價2026-10-02起有售價，屈臣氏11月新品檔交叉；台灣通路頁沒有抄到中文成分全文，配方改抄韓國包裝並註明。科立健覺好眠升級版是民視2026-09-23寫的9月新上市，舊版2022-06-13已上市，所以標改版；完整成分順序沒有抄到。維他宇宙VitaxAll小罐菌是醫友健賞團2026-05-30起體驗，8月官網配方文與10月開站交叉；確切開賣日沒有讀到早於5月30日的單日。大研頂級葉黃素山桑子精華飲是2026-08-04推薦文已寫到，11月momo上架與官網含量交叉；確切開賣日沒有讀到單日，所以上市日寫2026-08。未列入：健康力心機飲6000檢驗頁寫2024年上市首批，全家10月上架是通路擴張。m2美度My Melody是既有超能膠原飲換包裝。威客維HELLO KITTY威護伸PLUS通路寫與原升級版成分相同。幼康純好益生菌與純粹葉黃素仍沒有公開售價。悠活原力英雄本攝官網網址含20250924，和11月康是美新品貼文對不成同一天。葡萄王接骨木莓蜂膠守護飲仍沒有上市新聞日。FIFTYFIVE極淨魚鱗膠原仍沒有每包克數。奧雷特煥晶仍沒有完整成分表。威德酵素安睡飲仍沒有完整成分與明確上市日。天麗速活氧、青春元素C、天植萃仍缺完整成分或公開售價。三五生技COLLAFULL EX 2023年已有開箱。白蘭氏法式清湯雞湯精華飲2025年5月已上市。心機飲6000、大研精華飲以外的大研超燃乳清仍沒有單日。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "促進代謝、滋補強身若寫成治療發炎、護肝或改善關節疾病，有療效宣稱風險。目前讀到的是通路保養句子。",
+            "claimedBenefits": [
+              "全家導入新聞寫機能飲可隨時補充身體能量。",
+              "momo寫水溶性薑黃素加B群，每日輕鬆保養。",
+              "小三美日寫促進代謝、滋補強身。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "LATIB",
+                "formFactor": "飲品加錠，14入",
+                "isThisProduct": true,
+                "keyIngredients": "薑黃萃取、薑濃縮萃取、維生素C與B群。薑黃毫克待確認。",
+                "name": "薑黃檸檬生薑飲",
+                "price": "momo TWD 1499",
+                "pricePerServing": "TWD 107.07",
+                "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+              },
+              {
+                "brand": "LATIB",
+                "formFactor": "飲品加膠囊，14入",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫特級初榨橄欖油膠囊加檸檬飲。詳細成分見該產品檔。",
+                "name": "橄欖油檸檬飲",
+                "price": "既有日報momo TWD 1399",
+                "pricePerServing": "既有日報約TWD 99.93",
+                "url": "https://www.momoshop.com.tw/product/16027284"
+              },
+              {
+                "brand": "LATIB",
+                "formFactor": "飲品加錠",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫白番茄與穀胱甘肽。詳細成分見該產品檔。",
+                "name": "白番茄穀胱甘肽飲",
+                "price": "既有日報通路價",
+                "pricePerServing": "待確認",
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每份薑黃萃取與薑黃素毫克寫出來。只有寫薑黃錠時，無法和有標薑黃素的膠囊比較。",
+              "若要跟每日成本較低的薑黃膠囊競爭，需要更清楚的每份價格，或把14入盒做成較低的入門價。",
+              "抗凝血與孕哺警語應留在包裝正面附近，避免只寫在通路注意事項。",
+              "雙劑型是差異點，說明應同時寫清楚大豆過敏原與沉澱屬自然現象。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從全家10月導入新聞看到薑黃檸檬生薑飲，再對卡優與鏡新聞同一天、momo成分與小三美日單支價。同品牌橄欖油檸檬飲與白番茄穀胱甘肽飲已在先前日報，這次不重複。",
+            "scoutDate": "2026-12-26"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "通路寫含大豆及其製品。孕婦、哺乳婦女及服用抗凝血藥物者，食用前請諮詢醫師。產品可能有沉澱，屬自然現象。",
+            "fullIngredientList": "【檸檬生薑飲】蘋果濃縮汁、薑濃縮萃取物、檸檬濃縮汁、鳳梨濃縮汁、維生素C、菸鹼醯胺、鹽酸硫胺明(維生素B1)、鹽酸吡哆辛(維生素B6)、核黃素(維生素B2)。【薑黃錠】糊精、微結晶狀α-纖維素、薑黃萃取物、混合製品(羥丙基甲基纖維素、二氧化鈦、三乙酸甘油酯)、羥丙基甲基纖維素、羧甲基纖維素鈣、梔子黃色素、硬脂酸鎂、二氧化矽、黑胡椒萃取物、混合製品(羧甲基纖維素鈉、麥芽糊精、葡萄糖、大豆卵磷脂、檸檬酸鈉)、甘油、甜菜紅色素。原文抄自momo。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。通路寫每日2錠，薑黃或薑黃素毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "薑黃萃取物"
+              },
+              {
+                "amountPerServing": "待確認。檸檬生薑飲25毫升，薑萃取含量沒有寫出。",
+                "brandedIngredient": "",
+                "name": "薑濃縮萃取物"
+              },
+              {
+                "amountPerServing": "待確認。成分有列維生素C、B1、B2、B6與菸鹼醯胺，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "維生素C與B群"
+              }
+            ],
+            "suggestedUsage": "momo與小三美日都寫每日一瓶，檸檬飲搭配兩錠一起食用。"
+          },
+          "id": "latib-turmeric-lemon-ginger-shot",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-07",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+              "https://www.mnews.tw/story/20261006nm033"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "單支",
+                "platform": "小三美日",
+                "price": 109,
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "14入",
+                "platform": "momo",
+                "price": 1499,
+                "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "14入",
+                "platform": "全聯全電商",
+                "price": 1412,
+                "url": "https://pxbox.es.pxmart.com.tw/product/1000114"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年10月7日才由全家導入台灣超商，卡優新聞與鏡新聞同一天都寫到，所以熱度來自通路新上架，不是長年薑黃膠囊促銷。momo 14入1499元、每份約107元，高於一般薑黃膠囊的每日成本，也和同品牌橄欖油檸檬飲、白番茄穀胱甘肽飲落在相近的盒裝價。差異是薑黃錠加檸檬生薑飲的雙劑型，不是單方薑黃粉或錠。機會是超商就能完成每日一口，成分表也抄得到。風險是薑黃毫克沒有寫出，抗凝血相關警語要留在包裝，而且同品牌另外兩款已在先前日報。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "鏡新聞寫全家獨家導入LATIB薑黃檸檬生薑飲，雙劑型小包裝。",
+                "url": "https://www.mnews.tw/story/20261006nm033"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "韓國雙劑型薑黃飲，檸檬生薑飲搭配兩顆薑黃錠。",
+            "promotions": [
+              "全家導入時任選3件299元。",
+              "momo 14入這次1499元。",
+              "全聯全電商14入特價1412元。"
+            ]
+          },
+          "names": {
+            "brand": "LATIB",
+            "formFactor": "drink",
+            "productEn": "LATIB Turmeric Lemon Ginger Shot",
+            "productZh": "薑黃檸檬生薑飲",
+            "variant": "25毫升＋薑黃錠2顆，14入"
+          },
+          "packaging": {
+            "flavours": [
+              "檸檬生薑"
+            ],
+            "formFactor": "飲品加錠",
+            "packSize": "14入，每份25毫升加2錠",
+            "packagingNotes": "小三美日寫內容物為檸檬生薑飲25毫升加薑黃錠2錠。開瓶時注意包裝邊緣。",
+            "servings": "14（每日1份）",
+            "userExperience": "待確認。小三美日尚無評分。通路文案寫酸甜順口、微帶生薑香氣，這是賣場說明，不是買家評價。",
+            "variants": [
+              "單支",
+              "14入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140",
+              "summary": "小三美日單支頁寫已銷售89、評價0則。全家導入新聞沒有公布銷量。"
+            },
+            "observedDate": "2026-12-26",
+            "rankings": [],
+            "soldCount": {
+              "count": "89",
+              "platform": "小三美日",
+              "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "雙劑型：25毫升檸檬生薑飲加薑黃錠2顆",
+              "成分含水溶性薑黃訴求與維生素C、B群",
+              "全家導入時任選3件299元",
+              "momo 14入這次1499元"
+            ],
+            "marketingAngle": "把韓國Daily Shot的薑黃款做成全家就能買的一口飲。",
+            "targetAudience": "想在超商或電商買到韓國雙劑型機能飲、並在意薑黃與生薑組合的上班族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "14入",
+            "price": 1499,
+            "priceNote": "代表價用momo 14入單組1499元。每日1份，一盒14份，每份約107.07元。小三美日單支109元。全聯全電商14入特價1412元。全家導入時任選3件299元。",
+            "pricePerServing": 107.07,
+            "servings": 14
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-26",
+            "platforms": [
+              {
+                "platform": "小三美日",
+                "rating": "待確認",
+                "ratingCount": "0",
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "launch_news",
+              "publisher": "卡優新聞網",
+              "title": "卡優新聞全家導入薑黃檸檬生薑飲",
+              "url": "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+              "whatItContributes": "2026-10-07全家即日起導入薑黃檸檬生薑飲。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "launch_news",
+              "publisher": "鏡新聞",
+              "title": "鏡新聞全家獨家機能飲",
+              "url": "https://www.mnews.tw/story/20261006nm033",
+              "whatItContributes": "交叉核對全家導入日與任選3件299元。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo薑黃檸檬生薑飲14入",
+              "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396",
+              "whatItContributes": "完整成分、食用方式與1499元售價。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "小三美日",
+              "title": "小三美日薑黃檸檬生薑飲單支",
+              "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140",
+              "whatItContributes": "單支109元、已銷售數與國內負責廠商。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商薑黃檸檬生薑飲",
+              "url": "https://pxbox.es.pxmart.com.tw/product/1000114",
+              "whatItContributes": "14入特價1412元與國內負責廠商。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "鏡新聞2026-10-07寫全家即日起獨家導入薑黃檸檬生薑飲，任選3件299元。",
+                "url": "https://www.mnews.tw/story/20261006nm033"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "momo",
+                "signal": "momo 14入盒這次促銷價1499元，並列出檸檬生薑飲與薑黃錠成分。",
+                "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "小三美日單支109元，頁面寫已銷售89。",
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+              }
+            ],
+            "whyTrending": "2026年10月7日全家把韓國LATIB薑黃檸檬生薑飲放進超商，之後momo、全聯與小三美日也看得到盒裝或單支。"
+          },
+          "vendor": {
+            "brandOwner": "LATIB。韓國品牌。",
+            "manufacturer": "未知。台灣通路寫韓國進口，沒有另列韓國工廠名。",
+            "taiwanImporterOrDistributor": "錦達貿易股份有限公司。小三美日與全聯全電商都寫這家為國內負責廠商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "促進新陳代謝、幫助消化若寫成減重、治療胃食道逆流或改善疾病，有療效宣稱風險。目前讀到的是通路保養句子。",
+            "claimedBenefits": [
+              "屈臣氏寫幫助消化、使排便順暢。",
+              "屈臣氏寫大餐後飲用可促進新陳代謝。",
+              "momo寫促進排便順暢、無傳統蘋果醋嗆喉感。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "TEAZEN 茶禪",
+                "formFactor": "粉狀，30包",
+                "isThisProduct": true,
+                "keyIngredients": "蘋果醋粉1500毫克／包。後生元0.07%。",
+                "name": "蘋果醋粉",
+                "price": "屈臣氏 TWD 459",
+                "pricePerServing": "TWD 15.3",
+                "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+              },
+              {
+                "brand": "十全",
+                "formFactor": "飲品，100毫升×30",
+                "isThisProduct": false,
+                "keyIngredients": "即飲蘋果醋。詳細成分待確認。",
+                "name": "果醋飲蘋果醋隨手包",
+                "price": "比價頁約 TWD 256",
+                "pricePerServing": "約 TWD 8.5",
+                "url": "https://www.findprice.com.tw/g/%E6%9E%9C%E9%86%8B%E9%A3%B2"
+              },
+              {
+                "brand": "台糖",
+                "formFactor": "飲品，600毫升",
+                "isThisProduct": false,
+                "keyIngredients": "瓶裝蘋果醋。詳細成分待確認。",
+                "name": "蘋果醋",
+                "price": "PChome約 TWD 198",
+                "pricePerServing": "待確認",
+                "url": "https://24h.pchome.com.tw/search/%E8%98%8B%E6%9E%9C%E9%86%8B%E9%A3%B2"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "台灣中文成分與營養標示應直接寫在通路頁，不要只放說明圖。這次熱量數字通路心得與韓國包裝不一致。",
+              "若要跟十全隨手包與台糖瓶裝醋競爭，需要更清楚的每份醋酸或蘋果醋含量，而不只寫1500毫克醋粉。",
+              "後生元與胚芽乳酸桿菌的用詞應統一，避免台灣文案與韓國包裝各寫一套。",
+              "減重、促進代謝句子應停在餐後飲用與低糖，避免寫成疾病改善。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從屈臣氏11月新品檔看到TEAZEN蘋果醋粉，再對momo比價10月2日起有售價、屈臣氏商品頁與PTT心得。台灣通路頁沒有抄到中文成分全文，配方欄改抄韓國包裝並註明。",
+            "scoutDate": "2026-12-26"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "台灣通路寫含麩質之穀物。製程廠房有處理牛奶、大豆和桃子。過量可能引起腹瀉，韓國包裝有此提醒。",
+            "fullIngredientList": "台灣屈臣氏與momo頁把成分寫成請見商品說明圖，這次沒有抄到台灣中文標全文。韓國包裝公開原料（蘋果和梨口味）：檸檬酸、蘋果醋粉30%〔蘋果醋｛青蘋果萃取物79%、濃縮蘋果汁21%｝75%、麥芽糊精〕、碳酸氫鈉、赤藻糖醇、膳食纖維、DL-蘋果酸、維生素C、蘋果濃縮粉、水梨濃縮混合粉、麥芽萃取粉、香料、蔗糖素、磷酸三鈣、後生元乳酸菌混合粉0.07%。每包蘋果醋粉1500毫克。台灣通路寫含麩質穀物。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "1500毫克。韓國包裝與momo組合頁都寫每包1500毫克。",
+                "brandedIngredient": "",
+                "name": "蘋果醋粉"
+              },
+              {
+                "amountPerServing": "0.07%。韓國包裝寫後生元，台灣屈臣氏文案寫胚芽乳酸桿菌，兩者用詞不同。",
+                "brandedIngredient": "",
+                "name": "後生元乳酸菌混合粉"
+              },
+              {
+                "amountPerServing": "待確認。蘋果和梨口味韓國包裝有列，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              }
+            ],
+            "suggestedUsage": "韓國包裝寫1包配300毫升水，或1包配200毫升水加冰塊。屈臣氏寫冷水即溶。"
+          },
+          "id": "teazen-apple-cider-vinegar-powder",
+          "images": [
+            {
+              "caption": "屈臣氏蘋果和梨口味蘋果醋粉外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://medias.watsons.com.tw/publishing/WTCTW-332817-front-nXgHquSS-cnFmrb9f-thumbnail.png?version=1798215152"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-02",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://price.shhwa.cc/product/momo/15723553",
+              "https://www.dealbureau.tw/deal/deal-approved-cmwocgdg000btig07l2bm2mbq",
+              "https://www.findcoupon.tw/news-22209.htm"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30包",
+                "platform": "屈臣氏",
+                "price": 459,
+                "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30包",
+                "platform": "momo",
+                "price": 424,
+                "url": "https://www.momoshop.com.tw/product/15723553"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年10月2日已出現在momo比價紀錄，11月屈臣氏再以新品檔上架，所以熱度來自進口新品加上藥妝通路，不是台灣長年果醋品牌。屈臣氏一盒30包459元、每包15.3元，高於十全果醋飲隨手包與台糖瓶裝蘋果醋的單次成本。差異是粉末包加後生元，不是即飲瓶裝果醋。機會是低糖與隨身包比傳統醋飲更好帶。風險是台灣中文成分全文這次沒有抄到，熱量數字PTT心得與韓國包裝也不一致，減重或促進代謝句子也容易被讀成療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "屈臣氏上架文寫韓國Olive Young熱銷蘋果醋、粉末隨手包與冷水即溶。",
+                "url": "https://www.findcoupon.tw/news-22209.htm"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "韓國蘋果醋粉隨手包，冷水即溶，餐後來一杯。",
+            "promotions": [
+              "屈臣氏新品檔曾推兩盒798元。",
+              "momo這次單盒424元，市售價599元。",
+              "屈臣氏這次單盒459元。"
+            ]
+          },
+          "names": {
+            "brand": "TEAZEN 茶禪",
+            "formFactor": "powder",
+            "productEn": "TEAZEN Apple Cider Vinegar Powder",
+            "productZh": "蘋果醋粉",
+            "variant": "5公克×30包"
+          },
+          "packaging": {
+            "flavours": [
+              "原味",
+              "蘋果和梨"
+            ],
+            "formFactor": "粉狀隨手包",
+            "packSize": "5公克×30包",
+            "packagingNotes": "屈臣氏寫淨重150公克、常溫保存。條狀包裝尖角較利。",
+            "servings": "30（每日1包）",
+            "userExperience": "PTT心得寫冷水即溶、沒有結塊，味道像稀釋蘋果醋，加氣泡水較順，加溫水會變嗆。",
+            "variants": [
+              "30包單盒",
+              "2盒",
+              "3盒",
+              "5盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html",
+              "summary": "屈臣氏原味頁寫評分5、3則。PTT 2026-12-14有一則喝完一盒心得。"
+            },
+            "observedDate": "2026-12-26",
+            "rankings": [],
+            "soldCount": {
+              "count": "大於40",
+              "platform": "屈臣氏",
+              "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包1500毫克蘋果醋粉",
+              "粉末隨手包，冷水即溶",
+              "韓國包裝寫每包15大卡、糖0公克",
+              "屈臣氏單盒459元，momo這次424元"
+            ],
+            "marketingAngle": "把韓國Olive Young的蘋果醋粉做成屈臣氏與momo都能買的餐後一杯。",
+            "targetAudience": "想用餐後一杯取代含糖手搖、又希望隨身包方便攜帶的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30包",
+            "price": 459,
+            "priceNote": "代表價用屈臣氏單盒459元。每日1包時一盒30份，每份15.3元。momo這次單盒424元，未當代表價。PTT心得寫屈臣氏曾賣到399元。",
+            "pricePerServing": 15.3,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "PTT回文有人寫喝完胃食道逆流。",
+              "PTT回文有人寫韓國買比較便宜。"
+            ],
+            "commonPraise": [
+              "PTT心得寫冷水即溶、不咬喉，加氣泡水較好入口。",
+              "PTT心得寫無添加糖、比市售醋飲糖少。"
+            ],
+            "observedDate": "2026-12-26",
+            "platforms": [
+              {
+                "platform": "屈臣氏",
+                "rating": "5",
+                "ratingCount": "3",
+                "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-30%E5%8C%85-twice%E5%BF%97%E6%95%88/p/BP_332816"
+              },
+              {
+                "platform": "PTT",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "Lowcast比價",
+              "title": "momo比價TEAZEN蘋果醋粉",
+              "url": "https://price.shhwa.cc/product/momo/15723553",
+              "whatItContributes": "2026-10-02起有售價紀錄，可交叉核對台灣上架月份。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "特物情報局",
+              "title": "屈臣氏TEAZEN蘋果醋新品檔",
+              "url": "https://www.dealbureau.tw/deal/deal-approved-cmwocgdg000btig07l2bm2mbq",
+              "whatItContributes": "屈臣氏11月4日起新品優惠，交叉核對藥妝上架。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "屈臣氏",
+              "title": "屈臣氏蘋果和梨口味商品頁",
+              "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817",
+              "whatItContributes": "459元、30包、原產地南韓、國內負責廠商登錄字號。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo TEAZEN蘋果醋粉",
+              "url": "https://www.momoshop.com.tw/product/15723553",
+              "whatItContributes": "單盒424元、每包1500毫克蘋果醋粉、健康創富為國內負責廠商。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "buyer_review",
+              "publisher": "PTT",
+              "title": "PTT TEAZEN蘋果醋粉心得",
+              "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html",
+              "whatItContributes": "使用體驗、通路成交價與常見抱怨。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "韓國易購",
+              "title": "韓國包裝成分對照",
+              "url": "https://hanguoyigou.com/snacks/teazen-apple-cider-vinegar-apple-pear-150g",
+              "whatItContributes": "韓國包裝原料、每包1500毫克與營養標示。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-26",
+                "platform": "momo",
+                "signal": "比價紀錄寫10月2日起有售價499元，12月11日起424元。",
+                "url": "https://price.shhwa.cc/product/momo/15723553"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "屈臣氏蘋果和梨口味頁這次459元，並寫總銷量大於40。",
+                "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "PTT美妝板2026-12-14有屈臣氏買來喝完一盒的心得，回文提到加氣泡水較好入口。",
+                "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html"
+              }
+            ],
+            "whyTrending": "2026年10月起momo已有售價紀錄，11月屈臣氏以新品檔上架，12月PTT仍有喝完一盒的心得。"
+          },
+          "vendor": {
+            "brandOwner": "TEAZEN。韓國品牌。韓國包裝寫製造商為株式會社TEAZEN。",
+            "manufacturer": "株式會社TEAZEN。韓國包裝寫工廠在京畿道龍仁市。",
+            "taiwanImporterOrDistributor": "健康創富有限公司。momo與屈臣氏都寫這家為國內負責廠商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "幫助入睡、7天有感若寫成治療失眠或改善睡眠疾病，有療效宣稱風險。目前讀到的是品牌體驗句子。",
+            "claimedBenefits": [
+              "官網寫幫助入睡、調節生理機能。",
+              "官網寫92.5%親身體驗，7天入睡有感。",
+              "官網寫未添加褪黑激素或西藥。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "科立健 Clinico Care",
+                "formFactor": "膠囊，30顆",
+                "isThisProduct": true,
+                "keyIngredients": "GABA、Lactium酪蛋白胜肽、羅布麻、B6、B12。毫克待確認。",
+                "name": "覺好眠升級版",
+                "price": "官網定價 TWD 1680",
+                "pricePerServing": "每日1顆 TWD 56",
+                "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+              },
+              {
+                "brand": "科立健 Clinico Care",
+                "formFactor": "膠囊，20顆",
+                "isThisProduct": false,
+                "keyIngredients": "舊版寫GABA、酪蛋白水解胜肽、碳酸鎂、魚子精華、雞精雙胜肽。",
+                "name": "覺好眠",
+                "price": "官網福利品頁原價 TWD 899",
+                "pricePerServing": "待確認",
+                "url": "https://www.clinicocare.com/products/cc-realxamood-20-short-expiry-date"
+              },
+              {
+                "brand": "克寧 KLIM",
+                "formFactor": "粉狀，15入",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫芝麻素、色胺酸、鎂。詳細成分見該產品檔。",
+                "name": "克寧晚安芝麻素EX精萃配方",
+                "price": "momo這次約 TWD 366",
+                "pricePerServing": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15421057"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把完整成分順序與每顆GABA、Lactium、羅布麻毫克寫出來。只有寫足量時，無法和有標含量的芝麻素飲比較。",
+              "若要跟克寧晚安芝麻素的通路價競爭，需要更清楚的每日成本，或把30顆盒做成較低的入門價。",
+              "幫助入睡宣稱應停在營養補充句子，避免把體驗百分比寫成對失眠的效果。",
+              "升級版與舊版應在包裝寫清楚葷素差異，避免舊客買錯。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從民視9月報導看到覺好眠升級版，再對官網新品頁、momo售價與2022年舊版上市新聞。完整成分表這次沒有抄到，配方欄標待確認。舊版2022年上市已超過3年，這次只收升級版並標改版。",
+            "scoutDate": "2026-12-26"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫奶素、含牛乳成分。孕婦、哺乳婦女或孩童食用前先諮詢醫師。避免與咖啡因、酒精或葡萄柚汁一起食用。",
+            "fullIngredientList": "待確認。官網與momo只寫GABA、Lactium酪蛋白水解胜肽、羅布麻萃取、維生素B6與B12，沒有抄到完整成分順序與輔料。舊版覺好眠成分不能直接當成升級版。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "GABA"
+              },
+              {
+                "amountPerServing": "待確認。官網寫法國酪蛋白胜肽，毫克沒有寫出。",
+                "brandedIngredient": "Lactium®",
+                "name": "酪蛋白水解胜肽"
+              },
+              {
+                "amountPerServing": "待確認。官網寫羅布麻萃取加GABA，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "羅布麻萃取"
+              },
+              {
+                "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "維生素B6與B12"
+              }
+            ],
+            "suggestedUsage": "官網寫睡前30分鐘搭配常溫開水。平時每日1顆，一日請勿超過2顆。"
+          },
+          "id": "clinicocare-good-sleep-upgrade",
+          "images": [
+            {
+              "caption": "momo覺好眠升級版商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i1.momoshop.com.tw/1797523919/goodsimg/0015/724/473/15724473_R_m.webp"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-09",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ftvnews.com.tw/news/detail/2026923W0428",
+              "https://www.clinicoshop.com/products/%E3%80%90%E8%A6%BA%E5%A5%BD%E7%9C%A0%E5%8D%87%E7%B4%9A%E7%89%88%E3%80%91gaba-%E9%85%AA%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD-30%E9%A1%86%E5%85%A5",
+              "https://www.clinicocare.com/blog/categories/official-statement"
+            ],
+            "originalLaunch": "2022-06-13",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30顆",
+                "platform": "科立健官網",
+                "price": 1299,
+                "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30顆",
+                "platform": "momo",
+                "price": 1169,
+                "url": "https://www.momoshop.com.tw/product/15724473"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年9月才被民視寫成新上市，12月又有專利新聞，所以熱度來自改版新品，不是2022年舊版的長銷。官網定價1680元、每日1顆56元，高於克寧晚安芝麻素EX的通路單盒價。差異是膠囊劑型加上羅布麻與B群，舊版則是20顆、含魚子與雞精、屬葷食。機會是奶素與不含褪黑激素比舊版更好溝通。風險是完整成分與毫克都沒有公開，92.5%七天有感是品牌體驗句子，幫助入睡也容易被讀成療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "民視報導寫9月新上市覺好眠升級版，添加GABA與法國酪蛋白水解胜肽。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "GABA加酪蛋白胜肽的睡前膠囊，不含褪黑激素。",
+            "promotions": [
+              "官網會員首購1169元。",
+              "momo這次促銷1169元，市售價1680元。",
+              "官網組合包另有多盒價。"
+            ]
+          },
+          "names": {
+            "brand": "科立健 Clinico Care",
+            "formFactor": "capsule",
+            "productEn": "Clinico Care Relax Mood Plus",
+            "productZh": "覺好眠升級版",
+            "variant": "30顆"
+          },
+          "packaging": {
+            "flavours": [
+              "無口味標示"
+            ],
+            "formFactor": "膠囊",
+            "packSize": "30顆",
+            "packagingNotes": "官網寫奶素膠囊。12月品牌新聞寫低水活性膠囊結構防潮。",
+            "servings": "30（每日1顆）",
+            "userExperience": "待確認。官網與momo這次沒有讀到公開買家評分。",
+            "variants": [
+              "10顆包",
+              "30顆盒",
+              "3盒",
+              "6盒",
+              "10盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+              "summary": "官網30顆頁這次顯示售完。民視與品牌專利新聞有露出，沒有公布銷量。"
+            },
+            "observedDate": "2026-12-26",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15724473"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "GABA加羅布麻萃取",
+              "法國Lactium酪蛋白水解胜肽",
+              "維生素B6與B12",
+              "30顆盒裝，不含褪黑激素"
+            ],
+            "marketingAngle": "把舊版覺好眠改成奶素升級版，並用睡眠與營養專業句子溝通。",
+            "targetAudience": "想用不含褪黑激素的睡前膠囊、並接受奶素配方的上班族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "price": 1680,
+            "priceNote": "代表價用官網與momo市售價1680元。每日1顆時一盒30份，每份56元。官網售價1299元、momo這次1169元，未當代表價。若每日2顆則一盒15份。",
+            "pricePerServing": 56,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-26",
+            "platforms": [
+              {
+                "platform": "科立健官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15724473"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "launch_news",
+              "publisher": "民視新聞網",
+              "title": "民視科立健覺好眠升級版報導",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428",
+              "whatItContributes": "2026年9月新上市，交叉核對改版月份。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "科林線上購",
+              "title": "科林線上購覺好眠升級版",
+              "url": "https://www.clinicoshop.com/products/%E3%80%90%E8%A6%BA%E5%A5%BD%E7%9C%A0%E5%8D%87%E7%B4%9A%E7%89%88%E3%80%91gaba-%E9%85%AA%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD-30%E9%A1%86%E5%85%A5",
+              "whatItContributes": "新品上市標示、30顆規格與售價。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "brand_site",
+              "publisher": "科立健",
+              "title": "科立健官網覺好眠升級版",
+              "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+              "whatItContributes": "主打成分、食用方式、奶素與定價。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo覺好眠升級版",
+              "url": "https://www.momoshop.com.tw/product/15724473",
+              "whatItContributes": "通路售價與在架狀態。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "launch_news",
+              "publisher": "中央社",
+              "title": "中央社科林推出覺好眠",
+              "url": "https://www.cna.com.tw/postwrite/chi/317393",
+              "whatItContributes": "舊版2022-06-13上市，用來標原上市時間。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "brand_site",
+              "publisher": "科立健",
+              "title": "科立健覺好眠升級版專利新聞",
+              "url": "https://www.clinicocare.com/blog/categories/official-statement",
+              "whatItContributes": "2026-12-15仍以升級版溝通防潮膠囊。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "民視2026-09-23寫科立健9月新上市覺好眠升級版。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "momo",
+                "signal": "momo 30顆盒這次促銷1169元，市售價1680元。",
+                "url": "https://www.momoshop.com.tw/product/15724473"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "官網30顆頁這次顯示售完，定價1680元、售價1299元。",
+                "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+              }
+            ],
+            "whyTrending": "2026年9月民視寫覺好眠升級版新上市，12月品牌又公布膠囊防潮專利，momo仍在賣30顆盒裝。"
+          },
+          "vendor": {
+            "brandOwner": "科立健生技股份有限公司。",
+            "manufacturer": "未知。官網寫科立健生技股份有限公司，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "科立健生技股份有限公司。官網地址新北市中和區。成品標示台灣品牌。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "官網寫ISO 22000、HACCP、GMP認證製程"
+            ],
+            "claimRiskNote": "調整體質、存活率若寫成治療腸炎或改善疾病，有療效宣稱風險。目前讀到的是品牌與通路句子。",
+            "claimedBenefits": [
+              "官網寫專利凍晶包埋，存活率高達93%。",
+              "官網寫調整體質、消化順暢。",
+              "全聯寫維持消化道機能。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "維他宇宙 VitaVerse",
+                "formFactor": "粉狀小罐，10罐",
+                "isThisProduct": true,
+                "keyIngredients": "12種菌株、每罐200億、IgY、麩醯胺酸、膳食纖維1.1公克。",
+                "name": "VitaxAll™小罐菌益生菌",
+                "price": "官網 TWD 1080",
+                "pricePerServing": "TWD 108",
+                "url": "https://vitaverse.com.tw/"
+              },
+              {
+                "brand": "FJ豐傑生醫",
+                "formFactor": "粉包，30包",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫無過敏原升級配方。詳細成分見該產品檔。",
+                "name": "712D益生菌-克菲爾PLUS",
+                "price": "既有日報約 TWD 1280",
+                "pricePerServing": "待確認",
+                "url": "https://www.fjb100.com/products/probiotics"
+              },
+              {
+                "brand": "健康好時光",
+                "formFactor": "粉包",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫益生菌、益生元、後生元。詳細成分見該產品檔。",
+                "name": "純淨暢快益生菌",
+                "price": "既有日報原價 TWD 598",
+                "pricePerServing": "待確認",
+                "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把IgY與麩醯胺酸毫克寫出來。只有寫有添加時，無法和有標含量的益生菌比較。",
+              "一盒只有10份、每日108元，若要跟30包益生菌競爭，需要更清楚的每日成本或加大盒裝份數。",
+              "小罐包裝是差異點，應同時寫清楚牛奶與蛋過敏原。",
+              "存活率與調整體質句子應停在製程與營養補充，避免寫成疾病改善。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從11月工商時報與10月官網開站看到小罐菌，再對5月醫友健賞團體驗期、官網成分與momo售價。確切開賣日沒有讀到早於5月30日的單日，所以上市日用體驗開始日，並註明實際開賣可能更早。工商時報稿含營養師姓名，產品檔不轉載個人姓名。",
+            "scoutDate": "2026-12-26"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫含牛奶、蛋及其製品。蛋奶素可食。",
+            "fullIngredientList": "專利水溶性膳食纖維、專利超級植萃複合益生菌粉(原菌粉(L. casei LC6、L. plantarum BB9、L. reuteri、L. rhamnosus BB1、L. fermentum、L. lactis LL4、L. paracasei、Pediococcus pentosaceus、Bifidobacterium bifidum BB2、Bifidobacterium lactis BL7)、麥芽糊精、乳糖、菊糖、果寡糖、綜合蔬果發酵粉(玉米來源可溶性纖維、諾麗果、水蜜桃、荔枝、紅葡萄柚、紅葡萄、蘋果、石榴、番茄、柳橙、蔓越莓、草莓、覆盆莓、櫻桃、黑醋栗、醋栗、白葡萄、胡蘿蔔、百香果、鳳梨、檸檬、綠花椰菜、芹菜、蘆筍、藍莓、楊梅、桑椹))、優酪乳粉(蔗糖、活性乳酸菌發酵乳、麥芽糊精、阿拉伯膠、葡萄糖、全脂煉乳、奶精、香料、檸檬酸、辛烯基丁二酸鈉澱粉、DL-蘋果酸、檸檬酸鈉、脂肪酸甘油酯)、IgY Max®蛋粉(含IGY免疫球蛋白)、專利植生型益生菌粉(高麗菜來源)(麥芽糊精、乳糖、乳酸菌粉(植物乳桿菌 Lactobacillus plantarum TW01、植物乳桿菌 Lactobacillus plantarum TW02)、菊糖)、L-麩醯胺酸、二氧化矽、專利益生萃益生菌發酵物粉(植物乳桿菌發酵萃取物、環狀糊精、柑橘果膠、蔗糖)。原文抄自官網與全聯全電商。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每罐生產時添加200億。官網列12種菌株。",
+                "brandedIngredient": "",
+                "name": "益生菌"
+              },
+              {
+                "amountPerServing": "待確認。成分有列，毫克沒有寫出。",
+                "brandedIngredient": "IgY Max®",
+                "name": "IgY蛋粉"
+              },
+              {
+                "amountPerServing": "待確認。成分有列，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "L-麩醯胺酸"
+              },
+              {
+                "amountPerServing": "每份1.1公克。官網營養標示。",
+                "brandedIngredient": "",
+                "name": "膳食纖維"
+              }
+            ],
+            "suggestedUsage": "官網寫日常每次1罐、一日1～2次；加強每次2罐、一日1～2次。建議餐前食用。與抗生素間隔2小時以上。"
+          },
+          "id": "vitaverse-vitaxall-probiotic",
+          "images": [
+            {
+              "caption": "維他宇宙官網VitaxAll小罐菌外觀。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://vitaverse.com.tw/cdn/shop/files/b3d709181fc8d2d0359249ceec12bd9a.jpg?v=1792052407"
+            },
+            {
+              "caption": "momo VitaxAll小罐菌商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i3.momoshop.com.tw/1793175880/goodsimg/0014/892/492/14892492_R_m.webp"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05-30",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://gcm.org.tw/wom/vitaxall-dg/",
+              "https://vitaverse.com.tw/blogs/health-beauty/%E6%96%B0%E4%B8%96%E4%BB%A3%E7%9A%84%E5%81%A5%E5%BA%B7%E9%98%B2%E7%A6%A6%E8%88%87%E4%BB%A3%E8%AC%9D%E7%AE%A1%E7%90%86-%E5%B0%88%E7%82%BA%E6%82%A8%E8%A8%AD%E8%A8%88%E7%9A%84vitaverse%E5%B0%8F%E7%BD%90%E8%8F%8C%E7%9B%8A%E7%94%9F%E8%8F%8C",
+              "https://vitaverse.com.tw/pages/news"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "10罐",
+                "platform": "維他宇宙官網",
+                "price": 1080,
+                "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "10罐",
+                "platform": "momo",
+                "price": 831,
+                "url": "https://www.momoshop.com.tw/product/14892492"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "10罐",
+                "platform": "全聯全電商",
+                "price": 999,
+                "url": "https://pxbox.es.pxmart.com.tw/product/575945"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年5月30日起已有醫事人員體驗紀錄，8月官網有配方文，10月再開站，所以熱度來自新品加上通路鋪貨，不是長年益生菌粉包。官網一盒10罐1080元、每日1罐108元，高於許多30包益生菌的每日成本。差異是獨立小罐加上IgY與高麗菜來源菌株，不是一般鋁箔粉包。機會是包裝好記，完整成分也抄得到。風險是一盒只有10份，每日成本偏高，93%存活率與調整體質句子也要停在品牌說法。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "工商時報品牌稿寫小罐菌、93%存活率與12株好菌。",
+                "url": "https://www.ctee.com.tw/news/20261109701155-431205"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "小罐裝益生菌，12種菌株加IgY，一天一罐。",
+            "promotions": [
+              "官網開站期間第二件5折，活動到2026-10-25。",
+              "momo這次限時折後831元。",
+              "全聯全電商這次999元。"
+            ]
+          },
+          "names": {
+            "brand": "維他宇宙 VitaVerse",
+            "formFactor": "powder",
+            "productEn": "VitaxAll Probiotic",
+            "productZh": "VitaxAll™小罐菌益生菌",
+            "variant": "4公克×10罐"
+          },
+          "packaging": {
+            "flavours": [
+              "優酪乳風味"
+            ],
+            "formFactor": "粉狀小罐",
+            "packSize": "4公克×10罐",
+            "packagingNotes": "官網寫獨家小罐加鋁封膜，防透光、防漏、防透氣。用完可清洗當小儲物盒，這是體驗心得。",
+            "servings": "10（每日1罐）",
+            "userExperience": "醫友健賞團心得寫粉末細緻、味道像不甜的優酪乳，直接入口或加入飲品都可以；一次倒太快可能嗆到。",
+            "variants": [
+              "10罐單盒",
+              "兩入組",
+              "四入組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://gcm.org.tw/wom/vitaxall-dg/",
+              "summary": "醫友健賞團32人、分數4.8。官網商品頁顯示4則評價。工商時報11月有品牌稿。"
+            },
+            "observedDate": "2026-12-26",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/14892492"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "12種菌株，每罐生產時添加200億",
+              "IgY蛋粉加益生元與後生元",
+              "獨立小罐，4公克一份",
+              "官網售價1080元、10罐"
+            ],
+            "marketingAngle": "把益生菌做成可隨身帶的小罐，並把菌株編號寫在問答裡。",
+            "targetAudience": "外食族、想用獨立小罐補充益生菌的成人，以及在意菌株標示的家庭。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "10罐",
+            "price": 1080,
+            "priceNote": "代表價用官網售價1080元。每日1罐時一盒10份，每份108元。官網原價1380元。momo這次831元、全聯999元，未當代表價。官網寫加強保養可每日2罐。",
+            "pricePerServing": 108,
+            "servings": 10
+          },
+          "reviews": {
+            "commonComplaints": [
+              "醫友健賞團心得寫粉末一次倒太快可能嗆到。",
+              "醫友健賞團心得有人寫長期吃的性價比不夠高。"
+            ],
+            "commonPraise": [
+              "醫友健賞團心得寫包裝可愛、粉末細緻、可直接入口或加入飲品。",
+              "官網轉載心得寫營養標示有列菌株編號。"
+            ],
+            "observedDate": "2026-12-26",
+            "platforms": [
+              {
+                "platform": "醫友健賞團",
+                "rating": "4.8",
+                "ratingCount": "32",
+                "url": "https://gcm.org.tw/wom/vitaxall-dg/"
+              },
+              {
+                "platform": "維他宇宙官網",
+                "rating": "待確認",
+                "ratingCount": "4",
+                "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "buyer_review",
+              "publisher": "上醫預防醫學發展協會",
+              "title": "醫友健賞團VitaxAll體驗頁",
+              "url": "https://gcm.org.tw/wom/vitaxall-dg/",
+              "whatItContributes": "2026-05-30起體驗，交叉核對產品當時已可提供試用。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "brand_site",
+              "publisher": "維他宇宙",
+              "title": "維他宇宙官網小罐菌配方文",
+              "url": "https://vitaverse.com.tw/blogs/health-beauty/%E6%96%B0%E4%B8%96%E4%BB%A3%E7%9A%84%E5%81%A5%E5%BA%B7%E9%98%B2%E7%A6%A6%E8%88%87%E4%BB%A3%E8%AC%9D%E7%AE%A1%E7%90%86-%E5%B0%88%E7%82%BA%E6%82%A8%E8%A8%AD%E8%A8%88%E7%9A%84vitaverse%E5%B0%8F%E7%BD%90%E8%8F%8C%E7%9B%8A%E7%94%9F%E8%8F%8C",
+              "whatItContributes": "2026-08-14官方配方說明，交叉核對上市後仍在販售。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "brand_site",
+              "publisher": "維他宇宙",
+              "title": "維他宇宙VitaxAll商品頁",
+              "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6",
+              "whatItContributes": "完整成分、營養標示、食用方式與1080元售價。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo VitaxAll小罐菌",
+              "url": "https://www.momoshop.com.tw/product/14892492",
+              "whatItContributes": "通路售價與在架狀態。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商VitaxAll小罐菌",
+              "url": "https://pxbox.es.pxmart.com.tw/product/575945",
+              "whatItContributes": "完整成分與亞佳生醫為廠商。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "launch_news",
+              "publisher": "工商時報",
+              "title": "工商時報小罐菌品牌稿",
+              "url": "https://www.ctee.com.tw/news/20261109701155-431205",
+              "whatItContributes": "2026-11-09仍以新品溝通存活率與菌株。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "醫友健賞團健賞期間2026-05-30至06-30，32人體驗，公布分數4.8。",
+                "url": "https://gcm.org.tw/wom/vitaxall-dg/"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "momo",
+                "signal": "momo 10罐盒這次限時折後831元，促銷價1080元。",
+                "url": "https://www.momoshop.com.tw/product/14892492"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "工商時報2026-11-09寫維他宇宙小罐菌與93%存活率。",
+                "url": "https://www.ctee.com.tw/news/20261109701155-431205"
+              }
+            ],
+            "whyTrending": "2026年5月底已有醫事人員體驗，10月官網開站，11月工商時報再寫小罐菌，momo與全聯也看得到盒裝。"
+          },
+          "vendor": {
+            "brandOwner": "亞佳生醫有限公司。官網寫公司名稱亞佳生醫有限公司。",
+            "manufacturer": "未知。官網寫MIT台灣製造與GMP認證製程，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "亞佳生醫有限公司。全聯全電商寫這家為廠商，地址臺中市西屯區。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "官網寫A.A.無添加認證"
+            ],
+            "claimRiskNote": "馬上有感、28天舒適若寫成治療眼睛疾病或改善視力，有療效宣稱風險。目前讀到的是品牌保養句子。",
+            "claimedBenefits": [
+              "官網寫液態精華吸收更有效率，一喝馬上有感。",
+              "官網寫山桑子160毫克，28天舒適有感。",
+              "官網寫全素可食、無添加。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "大研生醫",
+                "formFactor": "飲品，15包",
+                "isThisProduct": true,
+                "keyIngredients": "葉黃素9毫克、玉米黃素1.8毫克、山桑子160毫克、智利酒果20毫克、維生素E 3.4毫克。",
+                "name": "頂級葉黃素山桑子精華飲",
+                "price": "官網優惠 TWD 1000",
+                "pricePerServing": "TWD 66.67",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+              },
+              {
+                "brand": "白蘭氏",
+                "formFactor": "飲品，6入",
+                "isThisProduct": false,
+                "keyIngredients": "通路寫葉黃素與玉米黃素5:1、黑醋栗。詳細毫克待確認。",
+                "name": "黑醋栗+金盞花葉黃素精華飲",
+                "price": "momo約 TWD 335",
+                "pricePerServing": "約 TWD 55.8",
+                "url": "https://www.momoshop.com.tw/product/5038439"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "飲品，6入",
+                "isThisProduct": false,
+                "keyIngredients": "PChome寫8毫克游離型葉黃素、枸杞藍莓、維生素A。",
+                "name": "葉黃素功能飲",
+                "price": "全聯小時達約 TWD 299",
+                "pricePerServing": "約 TWD 49.8",
+                "url": "https://shop.pxgo.com.tw/hourArrive/goods/248644-11060131-4710043037654"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把建議售價與通路成交價的落差寫清楚。2970元與1000元同時出現時，消費者很難判斷真實價格帶。",
+              "若要跟白蘭氏、天地合補的單瓶葉黃素飲競爭，需要更接近對方的每份成本，或把15包盒做成更低的入門價。",
+              "馬上有感、28天舒適應停在營養補充句子，避免寫成改善視力或治療眼睛疾病。",
+              "液態劑型是差異點，包裝應同時寫清楚飯後食用與舌頭染色屬自然現象。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從momo新品與PChome商品頁看到精華飲，再對官網含量與8月推薦文。確切開賣日沒有讀到單日，所以上市日寫2026-08，並註明月精度。同品牌雙倍養氣人蔘皂苷滋補液已在先前日報，這次不重複。",
+            "scoutDate": "2026-12-26"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫全素可食、0脂肪、0色素、0防腐劑。食用後舌頭可能短暫呈紫色，屬天然花青素。",
+            "fullIngredientList": "水、綜合百香果濃縮汁（百香果濃縮汁、蘋果濃縮汁、芒果泥、柳橙濃縮汁、鳳梨濃縮汁、水、檸檬濃縮汁）、D-木糖醇（甜味劑）、蘋果濃縮汁、山桑子萃取物、金盞花葉黃素（辛烯基丁二酸鈉澱粉、乾葡萄糖漿、蔗糖、葉黃素（金盞花萃取物）、抗壞血酸鈉（維生素C）、水）、香料、金盞花抽出物（蔗糖、辛烯基丁二酸鈉澱粉、金盞花抽出物（含5%玉米黃素））、智利酒果萃取物、維生素E（抗氧化劑）（維生素E（乙酸dl-a-生育醇酯）、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）。原文抄自PChome。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "9毫克。官網寫游離型葉黃素9毫克。",
+                "brandedIngredient": "FloraGLO®",
+                "name": "葉黃素"
+              },
+              {
+                "amountPerServing": "1.8毫克。官網寫與葉黃素5:1。",
+                "brandedIngredient": "",
+                "name": "玉米黃素"
+              },
+              {
+                "amountPerServing": "160毫克。官網寫專利山桑子160毫克。",
+                "brandedIngredient": "BS7®",
+                "name": "山桑子萃取物"
+              },
+              {
+                "amountPerServing": "20毫克。官網寫智利酒果20毫克。",
+                "brandedIngredient": "MaquiBright®",
+                "name": "智利酒果萃取物"
+              },
+              {
+                "amountPerServing": "3.4毫克。官網寫維生素E 3.4毫克。",
+                "brandedIngredient": "",
+                "name": "維生素E"
+              }
+            ],
+            "suggestedUsage": "官網寫建議飯後食用，每日1包，持續補充4週以上。"
+          },
+          "id": "daiken-lutein-bilberry-drink",
+          "images": [
+            {
+              "caption": "PChome頂級葉黃素山桑子精華飲商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBDF03A900KTX8G/000001_1796959947.jpg"
+            },
+            {
+              "caption": "momo頂級葉黃素山桑子精華飲商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i4.momoshop.com.tw/1793867968/goodsimg/0015/794/416/15794416_R_m.webp"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-08",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://biomedschool.com/article/eyes-supplement",
+              "https://www.momoshop.com.tw/product/15794416",
+              "https://www.daikenshop.com/product.php?code=4710255451286"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "15包",
+                "platform": "大研生醫官網",
+                "price": 1000,
+                "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "15包",
+                "platform": "momo",
+                "price": 790,
+                "url": "https://www.momoshop.com.tw/product/15794416"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "15包",
+                "platform": "PChome",
+                "price": 790,
+                "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年8月4日推薦文已出現，11月momo上架，所以熱度來自劑型延伸加上電商鋪貨，不是大研視易適膠囊的長年促銷。官網優惠價1000元、每包約67元，高於白蘭氏葉黃素精華飲與天地合補葉黃素功能飲的單瓶通路價。差異是山桑子160毫克寫得清楚，並做成20毫升精華飲。機會是含量透明，適合不想吞膠囊的人。風險是建議售價2970元與通路價落差大，馬上有感句子也容易被讀成療效宣稱，而且確切開賣日這次沒有讀到單日。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網主打山桑子160毫克、液態吸收與5比1葉黃素玉米黃素比例。",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "山桑子160毫克的葉黃素精華飲，飯後一包。",
+            "promotions": [
+              "官網優惠價1000元，建議售價2970元。",
+              "momo這次限時折後790元。",
+              "PChome這次折扣價790元。"
+            ]
+          },
+          "names": {
+            "brand": "大研生醫",
+            "formFactor": "drink",
+            "productEn": "Daiken Lutein Bilberry Essence Drink",
+            "productZh": "頂級葉黃素山桑子精華飲",
+            "variant": "20毫升×15包"
+          },
+          "packaging": {
+            "flavours": [
+              "百香果汁"
+            ],
+            "formFactor": "液態精華飲",
+            "packSize": "20毫升×15包",
+            "packagingNotes": "PChome寫每包20毫升、保存期限730日。官網寫請置於陰涼乾燥處。",
+            "servings": "15（每日1包）",
+            "userExperience": "待確認。官網尚無評論。官網寫酸甜百香果風味，這是品牌說明，不是買家評價。",
+            "variants": [
+              "15包單盒",
+              "2入",
+              "4入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.daikenshop.com/product.php?code=4710255451286",
+              "summary": "官網商品頁寫0則評論。momo與PChome這次沒有讀到評價則數。"
+            },
+            "observedDate": "2026-12-26",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15794416"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "山桑子160毫克",
+              "葉黃素9毫克加玉米黃素1.8毫克",
+              "智利酒果20毫克、維生素E 3.4毫克",
+              "液態精華飲，15包一盒"
+            ],
+            "marketingAngle": "把葉黃素從膠囊改成有標山桑子含量的液態飲。",
+            "targetAudience": "長時間看螢幕、不想吞膠囊、又在意山桑子含量的成人與學齡兒童家庭。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "15包",
+            "price": 1000,
+            "priceNote": "代表價用官網優惠價與momo促銷價1000元。每日1包時一盒15份，每份約66.67元。官網建議售價2970元。momo與PChome這次折後790元，未當代表價。",
+            "pricePerServing": 66.67,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-26",
+            "platforms": [
+              {
+                "platform": "大研生醫官網",
+                "rating": "待確認",
+                "ratingCount": "0",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15794416"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-26",
+              "channel": "industry_report",
+              "publisher": "健康醫學院",
+              "title": "健康醫學院葉黃素推薦文",
+              "url": "https://biomedschool.com/article/eyes-supplement",
+              "whatItContributes": "2026-08-04已寫到這款精華飲，用來核對上市月份。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "brand_site",
+              "publisher": "大研生醫",
+              "title": "大研生醫官網精華飲",
+              "url": "https://www.daikenshop.com/product.php?code=4710255451286",
+              "whatItContributes": "含量、食用方式、建議售價與優惠價。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "PChome",
+              "title": "PChome精華飲商品頁",
+              "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G",
+              "whatItContributes": "完整內容物、規格與通路價。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo精華飲15包",
+              "url": "https://www.momoshop.com.tw/product/15794416",
+              "whatItContributes": "2026-11上架與通路售價。"
+            },
+            {
+              "accessed": "2026-12-26",
+              "channel": "industry_report",
+              "publisher": "富果直送",
+              "title": "大研生醫法說會備忘錄",
+              "url": "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17",
+              "whatItContributes": "公司把精華飲列為2026年眼部劑型延伸新品。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-26",
+                "platform": "other",
+                "signal": "健康醫學院2026-08-04推薦文已把頂級葉黃素山桑子精華飲列為葉黃素飲選項。",
+                "url": "https://biomedschool.com/article/eyes-supplement"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "momo",
+                "signal": "momo 15包盒這次限時折後790元，促銷價1000元。",
+                "url": "https://www.momoshop.com.tw/product/15794416"
+              },
+              {
+                "observedDate": "2026-12-26",
+                "platform": "pchome",
+                "signal": "PChome 15包盒這次折扣價790元，並列出完整內容物。",
+                "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G"
+              }
+            ],
+            "whyTrending": "2026年8月葉黃素推薦文已寫到這款精華飲，11月momo上架，12月PChome仍在賣15包盒裝。"
+          },
+          "vendor": {
+            "brandOwner": "大研生醫國際股份有限公司。",
+            "manufacturer": "未知。PChome寫廠商大研生醫國際股份有限公司，其他應揭露事項寫東海，沒有寫明是否為製造廠。",
+            "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫這家為廠商，地址台北市大安區。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-26 保健新品"
+    },
+    {
+      "channelsCovered": [
         "influencer",
         "news",
         "ecommerce",
@@ -26397,6 +27932,309 @@
     },
     {
       "claims": {
+        "certifications": [],
+        "claimRiskNote": "幫助入睡、7天有感若寫成治療失眠或改善睡眠疾病，有療效宣稱風險。目前讀到的是品牌體驗句子。",
+        "claimedBenefits": [
+          "官網寫幫助入睡、調節生理機能。",
+          "官網寫92.5%親身體驗，7天入睡有感。",
+          "官網寫未添加褪黑激素或西藥。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "科立健 Clinico Care",
+            "formFactor": "膠囊，30顆",
+            "isThisProduct": true,
+            "keyIngredients": "GABA、Lactium酪蛋白胜肽、羅布麻、B6、B12。毫克待確認。",
+            "name": "覺好眠升級版",
+            "price": "官網定價 TWD 1680",
+            "pricePerServing": "每日1顆 TWD 56",
+            "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+          },
+          {
+            "brand": "科立健 Clinico Care",
+            "formFactor": "膠囊，20顆",
+            "isThisProduct": false,
+            "keyIngredients": "舊版寫GABA、酪蛋白水解胜肽、碳酸鎂、魚子精華、雞精雙胜肽。",
+            "name": "覺好眠",
+            "price": "官網福利品頁原價 TWD 899",
+            "pricePerServing": "待確認",
+            "url": "https://www.clinicocare.com/products/cc-realxamood-20-short-expiry-date"
+          },
+          {
+            "brand": "克寧 KLIM",
+            "formFactor": "粉狀，15入",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫芝麻素、色胺酸、鎂。詳細成分見該產品檔。",
+            "name": "克寧晚安芝麻素EX精萃配方",
+            "price": "momo這次約 TWD 366",
+            "pricePerServing": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15421057"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把完整成分順序與每顆GABA、Lactium、羅布麻毫克寫出來。只有寫足量時，無法和有標含量的芝麻素飲比較。",
+          "若要跟克寧晚安芝麻素的通路價競爭，需要更清楚的每日成本，或把30顆盒做成較低的入門價。",
+          "幫助入睡宣稱應停在營養補充句子，避免把體驗百分比寫成對失眠的效果。",
+          "升級版與舊版應在包裝寫清楚葷素差異，避免舊客買錯。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從民視9月報導看到覺好眠升級版，再對官網新品頁、momo售價與2022年舊版上市新聞。完整成分表這次沒有抄到，配方欄標待確認。舊版2022年上市已超過3年，這次只收升級版並標改版。",
+        "scoutDate": "2026-12-26"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫奶素、含牛乳成分。孕婦、哺乳婦女或孩童食用前先諮詢醫師。避免與咖啡因、酒精或葡萄柚汁一起食用。",
+        "fullIngredientList": "待確認。官網與momo只寫GABA、Lactium酪蛋白水解胜肽、羅布麻萃取、維生素B6與B12，沒有抄到完整成分順序與輔料。舊版覺好眠成分不能直接當成升級版。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "GABA"
+          },
+          {
+            "amountPerServing": "待確認。官網寫法國酪蛋白胜肽，毫克沒有寫出。",
+            "brandedIngredient": "Lactium®",
+            "name": "酪蛋白水解胜肽"
+          },
+          {
+            "amountPerServing": "待確認。官網寫羅布麻萃取加GABA，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "羅布麻萃取"
+          },
+          {
+            "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "維生素B6與B12"
+          }
+        ],
+        "suggestedUsage": "官網寫睡前30分鐘搭配常溫開水。平時每日1顆，一日請勿超過2顆。"
+      },
+      "id": "clinicocare-good-sleep-upgrade",
+      "images": [
+        {
+          "caption": "momo覺好眠升級版商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i1.momoshop.com.tw/1797523919/goodsimg/0015/724/473/15724473_R_m.webp"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-09",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ftvnews.com.tw/news/detail/2026923W0428",
+          "https://www.clinicoshop.com/products/%E3%80%90%E8%A6%BA%E5%A5%BD%E7%9C%A0%E5%8D%87%E7%B4%9A%E7%89%88%E3%80%91gaba-%E9%85%AA%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD-30%E9%A1%86%E5%85%A5",
+          "https://www.clinicocare.com/blog/categories/official-statement"
+        ],
+        "originalLaunch": "2022-06-13",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "platform": "科立健官網",
+            "price": 1299,
+            "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "platform": "momo",
+            "price": 1169,
+            "url": "https://www.momoshop.com.tw/product/15724473"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年9月才被民視寫成新上市，12月又有專利新聞，所以熱度來自改版新品，不是2022年舊版的長銷。官網定價1680元、每日1顆56元，高於克寧晚安芝麻素EX的通路單盒價。差異是膠囊劑型加上羅布麻與B群，舊版則是20顆、含魚子與雞精、屬葷食。機會是奶素與不含褪黑激素比舊版更好溝通。風險是完整成分與毫克都沒有公開，92.5%七天有感是品牌體驗句子，幫助入睡也容易被讀成療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "民視報導寫9月新上市覺好眠升級版，添加GABA與法國酪蛋白水解胜肽。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "GABA加酪蛋白胜肽的睡前膠囊，不含褪黑激素。",
+        "promotions": [
+          "官網會員首購1169元。",
+          "momo這次促銷1169元，市售價1680元。",
+          "官網組合包另有多盒價。"
+        ]
+      },
+      "names": {
+        "brand": "科立健 Clinico Care",
+        "formFactor": "capsule",
+        "productEn": "Clinico Care Relax Mood Plus",
+        "productZh": "覺好眠升級版",
+        "variant": "30顆"
+      },
+      "packaging": {
+        "flavours": [
+          "無口味標示"
+        ],
+        "formFactor": "膠囊",
+        "packSize": "30顆",
+        "packagingNotes": "官網寫奶素膠囊。12月品牌新聞寫低水活性膠囊結構防潮。",
+        "servings": "30（每日1顆）",
+        "userExperience": "待確認。官網與momo這次沒有讀到公開買家評分。",
+        "variants": [
+          "10顆包",
+          "30顆盒",
+          "3盒",
+          "6盒",
+          "10盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+          "summary": "官網30顆頁這次顯示售完。民視與品牌專利新聞有露出，沒有公布銷量。"
+        },
+        "observedDate": "2026-12-26",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15724473"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "GABA加羅布麻萃取",
+          "法國Lactium酪蛋白水解胜肽",
+          "維生素B6與B12",
+          "30顆盒裝，不含褪黑激素"
+        ],
+        "marketingAngle": "把舊版覺好眠改成奶素升級版，並用睡眠與營養專業句子溝通。",
+        "targetAudience": "想用不含褪黑激素的睡前膠囊、並接受奶素配方的上班族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30顆",
+        "price": 1680,
+        "priceNote": "代表價用官網與momo市售價1680元。每日1顆時一盒30份，每份56元。官網售價1299元、momo這次1169元，未當代表價。若每日2顆則一盒15份。",
+        "pricePerServing": 56,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-26",
+        "platforms": [
+          {
+            "platform": "科立健官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15724473"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "launch_news",
+          "publisher": "民視新聞網",
+          "title": "民視科立健覺好眠升級版報導",
+          "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428",
+          "whatItContributes": "2026年9月新上市，交叉核對改版月份。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "科林線上購",
+          "title": "科林線上購覺好眠升級版",
+          "url": "https://www.clinicoshop.com/products/%E3%80%90%E8%A6%BA%E5%A5%BD%E7%9C%A0%E5%8D%87%E7%B4%9A%E7%89%88%E3%80%91gaba-%E9%85%AA%E8%9B%8B%E7%99%BD%E8%83%9C%E8%82%BD-30%E9%A1%86%E5%85%A5",
+          "whatItContributes": "新品上市標示、30顆規格與售價。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "brand_site",
+          "publisher": "科立健",
+          "title": "科立健官網覺好眠升級版",
+          "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs",
+          "whatItContributes": "主打成分、食用方式、奶素與定價。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo覺好眠升級版",
+          "url": "https://www.momoshop.com.tw/product/15724473",
+          "whatItContributes": "通路售價與在架狀態。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "launch_news",
+          "publisher": "中央社",
+          "title": "中央社科林推出覺好眠",
+          "url": "https://www.cna.com.tw/postwrite/chi/317393",
+          "whatItContributes": "舊版2022-06-13上市，用來標原上市時間。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "brand_site",
+          "publisher": "科立健",
+          "title": "科立健覺好眠升級版專利新聞",
+          "url": "https://www.clinicocare.com/blog/categories/official-statement",
+          "whatItContributes": "2026-12-15仍以升級版溝通防潮膠囊。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "民視2026-09-23寫科立健9月新上市覺好眠升級版。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026923W0428"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "momo",
+            "signal": "momo 30顆盒這次促銷1169元，市售價1680元。",
+            "url": "https://www.momoshop.com.tw/product/15724473"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "官網30顆頁這次顯示售完，定價1680元、售價1299元。",
+            "url": "https://www.clinicocare.com/products/relaxmood-plus-30packs"
+          }
+        ],
+        "whyTrending": "2026年9月民視寫覺好眠升級版新上市，12月品牌又公布膠囊防潮專利，momo仍在賣30顆盒裝。"
+      },
+      "vendor": {
+        "brandOwner": "科立健生技股份有限公司。",
+        "manufacturer": "未知。官網寫科立健生技股份有限公司，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "科立健生技股份有限公司。官網地址新北市中和區。成品標示台灣品牌。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [
           "康健整理寫A.A.100%無添加認證。這次沒有打開證書。"
         ],
@@ -26688,6 +28526,320 @@
         "brandOwner": "大研生醫。官網頁尾英文名為 Daiken Biomedical Co., Ltd.。這次沒有再查公司登記全名。",
         "manufacturer": "未知。官網沒有寫工廠名。",
         "taiwanImporterOrDistributor": "大研生醫。官網與 momo 都由品牌自己販售，成品在台灣通路販售。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "官網寫A.A.無添加認證"
+        ],
+        "claimRiskNote": "馬上有感、28天舒適若寫成治療眼睛疾病或改善視力，有療效宣稱風險。目前讀到的是品牌保養句子。",
+        "claimedBenefits": [
+          "官網寫液態精華吸收更有效率，一喝馬上有感。",
+          "官網寫山桑子160毫克，28天舒適有感。",
+          "官網寫全素可食、無添加。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "大研生醫",
+            "formFactor": "飲品，15包",
+            "isThisProduct": true,
+            "keyIngredients": "葉黃素9毫克、玉米黃素1.8毫克、山桑子160毫克、智利酒果20毫克、維生素E 3.4毫克。",
+            "name": "頂級葉黃素山桑子精華飲",
+            "price": "官網優惠 TWD 1000",
+            "pricePerServing": "TWD 66.67",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+          },
+          {
+            "brand": "白蘭氏",
+            "formFactor": "飲品，6入",
+            "isThisProduct": false,
+            "keyIngredients": "通路寫葉黃素與玉米黃素5:1、黑醋栗。詳細毫克待確認。",
+            "name": "黑醋栗+金盞花葉黃素精華飲",
+            "price": "momo約 TWD 335",
+            "pricePerServing": "約 TWD 55.8",
+            "url": "https://www.momoshop.com.tw/product/5038439"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "飲品，6入",
+            "isThisProduct": false,
+            "keyIngredients": "PChome寫8毫克游離型葉黃素、枸杞藍莓、維生素A。",
+            "name": "葉黃素功能飲",
+            "price": "全聯小時達約 TWD 299",
+            "pricePerServing": "約 TWD 49.8",
+            "url": "https://shop.pxgo.com.tw/hourArrive/goods/248644-11060131-4710043037654"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把建議售價與通路成交價的落差寫清楚。2970元與1000元同時出現時，消費者很難判斷真實價格帶。",
+          "若要跟白蘭氏、天地合補的單瓶葉黃素飲競爭，需要更接近對方的每份成本，或把15包盒做成更低的入門價。",
+          "馬上有感、28天舒適應停在營養補充句子，避免寫成改善視力或治療眼睛疾病。",
+          "液態劑型是差異點，包裝應同時寫清楚飯後食用與舌頭染色屬自然現象。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從momo新品與PChome商品頁看到精華飲，再對官網含量與8月推薦文。確切開賣日沒有讀到單日，所以上市日寫2026-08，並註明月精度。同品牌雙倍養氣人蔘皂苷滋補液已在先前日報，這次不重複。",
+        "scoutDate": "2026-12-26"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫全素可食、0脂肪、0色素、0防腐劑。食用後舌頭可能短暫呈紫色，屬天然花青素。",
+        "fullIngredientList": "水、綜合百香果濃縮汁（百香果濃縮汁、蘋果濃縮汁、芒果泥、柳橙濃縮汁、鳳梨濃縮汁、水、檸檬濃縮汁）、D-木糖醇（甜味劑）、蘋果濃縮汁、山桑子萃取物、金盞花葉黃素（辛烯基丁二酸鈉澱粉、乾葡萄糖漿、蔗糖、葉黃素（金盞花萃取物）、抗壞血酸鈉（維生素C）、水）、香料、金盞花抽出物（蔗糖、辛烯基丁二酸鈉澱粉、金盞花抽出物（含5%玉米黃素））、智利酒果萃取物、維生素E（抗氧化劑）（維生素E（乙酸dl-a-生育醇酯）、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）。原文抄自PChome。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "9毫克。官網寫游離型葉黃素9毫克。",
+            "brandedIngredient": "FloraGLO®",
+            "name": "葉黃素"
+          },
+          {
+            "amountPerServing": "1.8毫克。官網寫與葉黃素5:1。",
+            "brandedIngredient": "",
+            "name": "玉米黃素"
+          },
+          {
+            "amountPerServing": "160毫克。官網寫專利山桑子160毫克。",
+            "brandedIngredient": "BS7®",
+            "name": "山桑子萃取物"
+          },
+          {
+            "amountPerServing": "20毫克。官網寫智利酒果20毫克。",
+            "brandedIngredient": "MaquiBright®",
+            "name": "智利酒果萃取物"
+          },
+          {
+            "amountPerServing": "3.4毫克。官網寫維生素E 3.4毫克。",
+            "brandedIngredient": "",
+            "name": "維生素E"
+          }
+        ],
+        "suggestedUsage": "官網寫建議飯後食用，每日1包，持續補充4週以上。"
+      },
+      "id": "daiken-lutein-bilberry-drink",
+      "images": [
+        {
+          "caption": "PChome頂級葉黃素山桑子精華飲商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBDF03A900KTX8G/000001_1796959947.jpg"
+        },
+        {
+          "caption": "momo頂級葉黃素山桑子精華飲商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i4.momoshop.com.tw/1793867968/goodsimg/0015/794/416/15794416_R_m.webp"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-08",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://biomedschool.com/article/eyes-supplement",
+          "https://www.momoshop.com.tw/product/15794416",
+          "https://www.daikenshop.com/product.php?code=4710255451286"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "15包",
+            "platform": "大研生醫官網",
+            "price": 1000,
+            "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "15包",
+            "platform": "momo",
+            "price": 790,
+            "url": "https://www.momoshop.com.tw/product/15794416"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "15包",
+            "platform": "PChome",
+            "price": 790,
+            "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年8月4日推薦文已出現，11月momo上架，所以熱度來自劑型延伸加上電商鋪貨，不是大研視易適膠囊的長年促銷。官網優惠價1000元、每包約67元，高於白蘭氏葉黃素精華飲與天地合補葉黃素功能飲的單瓶通路價。差異是山桑子160毫克寫得清楚，並做成20毫升精華飲。機會是含量透明，適合不想吞膠囊的人。風險是建議售價2970元與通路價落差大，馬上有感句子也容易被讀成療效宣稱，而且確切開賣日這次沒有讀到單日。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網主打山桑子160毫克、液態吸收與5比1葉黃素玉米黃素比例。",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "山桑子160毫克的葉黃素精華飲，飯後一包。",
+        "promotions": [
+          "官網優惠價1000元，建議售價2970元。",
+          "momo這次限時折後790元。",
+          "PChome這次折扣價790元。"
+        ]
+      },
+      "names": {
+        "brand": "大研生醫",
+        "formFactor": "drink",
+        "productEn": "Daiken Lutein Bilberry Essence Drink",
+        "productZh": "頂級葉黃素山桑子精華飲",
+        "variant": "20毫升×15包"
+      },
+      "packaging": {
+        "flavours": [
+          "百香果汁"
+        ],
+        "formFactor": "液態精華飲",
+        "packSize": "20毫升×15包",
+        "packagingNotes": "PChome寫每包20毫升、保存期限730日。官網寫請置於陰涼乾燥處。",
+        "servings": "15（每日1包）",
+        "userExperience": "待確認。官網尚無評論。官網寫酸甜百香果風味，這是品牌說明，不是買家評價。",
+        "variants": [
+          "15包單盒",
+          "2入",
+          "4入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.daikenshop.com/product.php?code=4710255451286",
+          "summary": "官網商品頁寫0則評論。momo與PChome這次沒有讀到評價則數。"
+        },
+        "observedDate": "2026-12-26",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15794416"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "山桑子160毫克",
+          "葉黃素9毫克加玉米黃素1.8毫克",
+          "智利酒果20毫克、維生素E 3.4毫克",
+          "液態精華飲，15包一盒"
+        ],
+        "marketingAngle": "把葉黃素從膠囊改成有標山桑子含量的液態飲。",
+        "targetAudience": "長時間看螢幕、不想吞膠囊、又在意山桑子含量的成人與學齡兒童家庭。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "15包",
+        "price": 1000,
+        "priceNote": "代表價用官網優惠價與momo促銷價1000元。每日1包時一盒15份，每份約66.67元。官網建議售價2970元。momo與PChome這次折後790元，未當代表價。",
+        "pricePerServing": 66.67,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-26",
+        "platforms": [
+          {
+            "platform": "大研生醫官網",
+            "rating": "待確認",
+            "ratingCount": "0",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15794416"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "industry_report",
+          "publisher": "健康醫學院",
+          "title": "健康醫學院葉黃素推薦文",
+          "url": "https://biomedschool.com/article/eyes-supplement",
+          "whatItContributes": "2026-08-04已寫到這款精華飲，用來核對上市月份。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "brand_site",
+          "publisher": "大研生醫",
+          "title": "大研生醫官網精華飲",
+          "url": "https://www.daikenshop.com/product.php?code=4710255451286",
+          "whatItContributes": "含量、食用方式、建議售價與優惠價。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "PChome",
+          "title": "PChome精華飲商品頁",
+          "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G",
+          "whatItContributes": "完整內容物、規格與通路價。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo精華飲15包",
+          "url": "https://www.momoshop.com.tw/product/15794416",
+          "whatItContributes": "2026-11上架與通路售價。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "industry_report",
+          "publisher": "富果直送",
+          "title": "大研生醫法說會備忘錄",
+          "url": "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17",
+          "whatItContributes": "公司把精華飲列為2026年眼部劑型延伸新品。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "健康醫學院2026-08-04推薦文已把頂級葉黃素山桑子精華飲列為葉黃素飲選項。",
+            "url": "https://biomedschool.com/article/eyes-supplement"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "momo",
+            "signal": "momo 15包盒這次限時折後790元，促銷價1000元。",
+            "url": "https://www.momoshop.com.tw/product/15794416"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "pchome",
+            "signal": "PChome 15包盒這次折扣價790元，並列出完整內容物。",
+            "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KTX8G"
+          }
+        ],
+        "whyTrending": "2026年8月葉黃素推薦文已寫到這款精華飲，11月momo上架，12月PChome仍在賣15包盒裝。"
+      },
+      "vendor": {
+        "brandOwner": "大研生醫國際股份有限公司。",
+        "manufacturer": "未知。PChome寫廠商大研生醫國際股份有限公司，其他應揭露事項寫東海，沒有寫明是否為製造廠。",
+        "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫這家為廠商，地址台北市大安區。"
       }
     },
     {
@@ -37865,6 +40017,291 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "促進代謝、滋補強身若寫成治療發炎、護肝或改善關節疾病，有療效宣稱風險。目前讀到的是通路保養句子。",
+        "claimedBenefits": [
+          "全家導入新聞寫機能飲可隨時補充身體能量。",
+          "momo寫水溶性薑黃素加B群，每日輕鬆保養。",
+          "小三美日寫促進代謝、滋補強身。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "LATIB",
+            "formFactor": "飲品加錠，14入",
+            "isThisProduct": true,
+            "keyIngredients": "薑黃萃取、薑濃縮萃取、維生素C與B群。薑黃毫克待確認。",
+            "name": "薑黃檸檬生薑飲",
+            "price": "momo TWD 1499",
+            "pricePerServing": "TWD 107.07",
+            "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+          },
+          {
+            "brand": "LATIB",
+            "formFactor": "飲品加膠囊，14入",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫特級初榨橄欖油膠囊加檸檬飲。詳細成分見該產品檔。",
+            "name": "橄欖油檸檬飲",
+            "price": "既有日報momo TWD 1399",
+            "pricePerServing": "既有日報約TWD 99.93",
+            "url": "https://www.momoshop.com.tw/product/16027284"
+          },
+          {
+            "brand": "LATIB",
+            "formFactor": "飲品加錠",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫白番茄與穀胱甘肽。詳細成分見該產品檔。",
+            "name": "白番茄穀胱甘肽飲",
+            "price": "既有日報通路價",
+            "pricePerServing": "待確認",
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032141"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每份薑黃萃取與薑黃素毫克寫出來。只有寫薑黃錠時，無法和有標薑黃素的膠囊比較。",
+          "若要跟每日成本較低的薑黃膠囊競爭，需要更清楚的每份價格，或把14入盒做成較低的入門價。",
+          "抗凝血與孕哺警語應留在包裝正面附近，避免只寫在通路注意事項。",
+          "雙劑型是差異點，說明應同時寫清楚大豆過敏原與沉澱屬自然現象。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從全家10月導入新聞看到薑黃檸檬生薑飲，再對卡優與鏡新聞同一天、momo成分與小三美日單支價。同品牌橄欖油檸檬飲與白番茄穀胱甘肽飲已在先前日報，這次不重複。",
+        "scoutDate": "2026-12-26"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "通路寫含大豆及其製品。孕婦、哺乳婦女及服用抗凝血藥物者，食用前請諮詢醫師。產品可能有沉澱，屬自然現象。",
+        "fullIngredientList": "【檸檬生薑飲】蘋果濃縮汁、薑濃縮萃取物、檸檬濃縮汁、鳳梨濃縮汁、維生素C、菸鹼醯胺、鹽酸硫胺明(維生素B1)、鹽酸吡哆辛(維生素B6)、核黃素(維生素B2)。【薑黃錠】糊精、微結晶狀α-纖維素、薑黃萃取物、混合製品(羥丙基甲基纖維素、二氧化鈦、三乙酸甘油酯)、羥丙基甲基纖維素、羧甲基纖維素鈣、梔子黃色素、硬脂酸鎂、二氧化矽、黑胡椒萃取物、混合製品(羧甲基纖維素鈉、麥芽糊精、葡萄糖、大豆卵磷脂、檸檬酸鈉)、甘油、甜菜紅色素。原文抄自momo。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。通路寫每日2錠，薑黃或薑黃素毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "薑黃萃取物"
+          },
+          {
+            "amountPerServing": "待確認。檸檬生薑飲25毫升，薑萃取含量沒有寫出。",
+            "brandedIngredient": "",
+            "name": "薑濃縮萃取物"
+          },
+          {
+            "amountPerServing": "待確認。成分有列維生素C、B1、B2、B6與菸鹼醯胺，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "維生素C與B群"
+          }
+        ],
+        "suggestedUsage": "momo與小三美日都寫每日一瓶，檸檬飲搭配兩錠一起食用。"
+      },
+      "id": "latib-turmeric-lemon-ginger-shot",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-07",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+          "https://www.mnews.tw/story/20261006nm033"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "單支",
+            "platform": "小三美日",
+            "price": 109,
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "14入",
+            "platform": "momo",
+            "price": 1499,
+            "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "14入",
+            "platform": "全聯全電商",
+            "price": 1412,
+            "url": "https://pxbox.es.pxmart.com.tw/product/1000114"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年10月7日才由全家導入台灣超商，卡優新聞與鏡新聞同一天都寫到，所以熱度來自通路新上架，不是長年薑黃膠囊促銷。momo 14入1499元、每份約107元，高於一般薑黃膠囊的每日成本，也和同品牌橄欖油檸檬飲、白番茄穀胱甘肽飲落在相近的盒裝價。差異是薑黃錠加檸檬生薑飲的雙劑型，不是單方薑黃粉或錠。機會是超商就能完成每日一口，成分表也抄得到。風險是薑黃毫克沒有寫出，抗凝血相關警語要留在包裝，而且同品牌另外兩款已在先前日報。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "鏡新聞寫全家獨家導入LATIB薑黃檸檬生薑飲，雙劑型小包裝。",
+            "url": "https://www.mnews.tw/story/20261006nm033"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "韓國雙劑型薑黃飲，檸檬生薑飲搭配兩顆薑黃錠。",
+        "promotions": [
+          "全家導入時任選3件299元。",
+          "momo 14入這次1499元。",
+          "全聯全電商14入特價1412元。"
+        ]
+      },
+      "names": {
+        "brand": "LATIB",
+        "formFactor": "drink",
+        "productEn": "LATIB Turmeric Lemon Ginger Shot",
+        "productZh": "薑黃檸檬生薑飲",
+        "variant": "25毫升＋薑黃錠2顆，14入"
+      },
+      "packaging": {
+        "flavours": [
+          "檸檬生薑"
+        ],
+        "formFactor": "飲品加錠",
+        "packSize": "14入，每份25毫升加2錠",
+        "packagingNotes": "小三美日寫內容物為檸檬生薑飲25毫升加薑黃錠2錠。開瓶時注意包裝邊緣。",
+        "servings": "14（每日1份）",
+        "userExperience": "待確認。小三美日尚無評分。通路文案寫酸甜順口、微帶生薑香氣，這是賣場說明，不是買家評價。",
+        "variants": [
+          "單支",
+          "14入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140",
+          "summary": "小三美日單支頁寫已銷售89、評價0則。全家導入新聞沒有公布銷量。"
+        },
+        "observedDate": "2026-12-26",
+        "rankings": [],
+        "soldCount": {
+          "count": "89",
+          "platform": "小三美日",
+          "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "雙劑型：25毫升檸檬生薑飲加薑黃錠2顆",
+          "成分含水溶性薑黃訴求與維生素C、B群",
+          "全家導入時任選3件299元",
+          "momo 14入這次1499元"
+        ],
+        "marketingAngle": "把韓國Daily Shot的薑黃款做成全家就能買的一口飲。",
+        "targetAudience": "想在超商或電商買到韓國雙劑型機能飲、並在意薑黃與生薑組合的上班族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "14入",
+        "price": 1499,
+        "priceNote": "代表價用momo 14入單組1499元。每日1份，一盒14份，每份約107.07元。小三美日單支109元。全聯全電商14入特價1412元。全家導入時任選3件299元。",
+        "pricePerServing": 107.07,
+        "servings": 14
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-26",
+        "platforms": [
+          {
+            "platform": "小三美日",
+            "rating": "待確認",
+            "ratingCount": "0",
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "launch_news",
+          "publisher": "卡優新聞網",
+          "title": "卡優新聞全家導入薑黃檸檬生薑飲",
+          "url": "https://news.pchome.com.tw/expense/cardu/20261007/index-17913136524892541013.html",
+          "whatItContributes": "2026-10-07全家即日起導入薑黃檸檬生薑飲。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "launch_news",
+          "publisher": "鏡新聞",
+          "title": "鏡新聞全家獨家機能飲",
+          "url": "https://www.mnews.tw/story/20261006nm033",
+          "whatItContributes": "交叉核對全家導入日與任選3件299元。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo薑黃檸檬生薑飲14入",
+          "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396",
+          "whatItContributes": "完整成分、食用方式與1499元售價。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "小三美日",
+          "title": "小三美日薑黃檸檬生薑飲單支",
+          "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140",
+          "whatItContributes": "單支109元、已銷售數與國內負責廠商。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商薑黃檸檬生薑飲",
+          "url": "https://pxbox.es.pxmart.com.tw/product/1000114",
+          "whatItContributes": "14入特價1412元與國內負責廠商。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "鏡新聞2026-10-07寫全家即日起獨家導入薑黃檸檬生薑飲，任選3件299元。",
+            "url": "https://www.mnews.tw/story/20261006nm033"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "momo",
+            "signal": "momo 14入盒這次促銷價1499元，並列出檸檬生薑飲與薑黃錠成分。",
+            "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "小三美日單支109元，頁面寫已銷售89。",
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032140"
+          }
+        ],
+        "whyTrending": "2026年10月7日全家把韓國LATIB薑黃檸檬生薑飲放進超商，之後momo、全聯與小三美日也看得到盒裝或單支。"
+      },
+      "vendor": {
+        "brandOwner": "LATIB。韓國品牌。",
+        "manufacturer": "未知。台灣通路寫韓國進口，沒有另列韓國工廠名。",
+        "taiwanImporterOrDistributor": "錦達貿易股份有限公司。小三美日與全聯全電商都寫這家為國內負責廠商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "氣色、水光、不用濾鏡都出現在試用文。若廣告把個人心得寫成保證變美或治療暗沉，有美容功效宣稱風險。NutraIngredients是素材獎，不是這罐成品的認證。",
         "claimedBenefits": [
           "品牌說歐洲專利美妍菌搭配魚膠原、神經醯胺與玻尿酸鈉，做補水、保水、鎖水。",
@@ -44447,6 +46884,306 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "促進新陳代謝、幫助消化若寫成減重、治療胃食道逆流或改善疾病，有療效宣稱風險。目前讀到的是通路保養句子。",
+        "claimedBenefits": [
+          "屈臣氏寫幫助消化、使排便順暢。",
+          "屈臣氏寫大餐後飲用可促進新陳代謝。",
+          "momo寫促進排便順暢、無傳統蘋果醋嗆喉感。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "TEAZEN 茶禪",
+            "formFactor": "粉狀，30包",
+            "isThisProduct": true,
+            "keyIngredients": "蘋果醋粉1500毫克／包。後生元0.07%。",
+            "name": "蘋果醋粉",
+            "price": "屈臣氏 TWD 459",
+            "pricePerServing": "TWD 15.3",
+            "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+          },
+          {
+            "brand": "十全",
+            "formFactor": "飲品，100毫升×30",
+            "isThisProduct": false,
+            "keyIngredients": "即飲蘋果醋。詳細成分待確認。",
+            "name": "果醋飲蘋果醋隨手包",
+            "price": "比價頁約 TWD 256",
+            "pricePerServing": "約 TWD 8.5",
+            "url": "https://www.findprice.com.tw/g/%E6%9E%9C%E9%86%8B%E9%A3%B2"
+          },
+          {
+            "brand": "台糖",
+            "formFactor": "飲品，600毫升",
+            "isThisProduct": false,
+            "keyIngredients": "瓶裝蘋果醋。詳細成分待確認。",
+            "name": "蘋果醋",
+            "price": "PChome約 TWD 198",
+            "pricePerServing": "待確認",
+            "url": "https://24h.pchome.com.tw/search/%E8%98%8B%E6%9E%9C%E9%86%8B%E9%A3%B2"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "台灣中文成分與營養標示應直接寫在通路頁，不要只放說明圖。這次熱量數字通路心得與韓國包裝不一致。",
+          "若要跟十全隨手包與台糖瓶裝醋競爭，需要更清楚的每份醋酸或蘋果醋含量，而不只寫1500毫克醋粉。",
+          "後生元與胚芽乳酸桿菌的用詞應統一，避免台灣文案與韓國包裝各寫一套。",
+          "減重、促進代謝句子應停在餐後飲用與低糖，避免寫成疾病改善。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從屈臣氏11月新品檔看到TEAZEN蘋果醋粉，再對momo比價10月2日起有售價、屈臣氏商品頁與PTT心得。台灣通路頁沒有抄到中文成分全文，配方欄改抄韓國包裝並註明。",
+        "scoutDate": "2026-12-26"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "台灣通路寫含麩質之穀物。製程廠房有處理牛奶、大豆和桃子。過量可能引起腹瀉，韓國包裝有此提醒。",
+        "fullIngredientList": "台灣屈臣氏與momo頁把成分寫成請見商品說明圖，這次沒有抄到台灣中文標全文。韓國包裝公開原料（蘋果和梨口味）：檸檬酸、蘋果醋粉30%〔蘋果醋｛青蘋果萃取物79%、濃縮蘋果汁21%｝75%、麥芽糊精〕、碳酸氫鈉、赤藻糖醇、膳食纖維、DL-蘋果酸、維生素C、蘋果濃縮粉、水梨濃縮混合粉、麥芽萃取粉、香料、蔗糖素、磷酸三鈣、後生元乳酸菌混合粉0.07%。每包蘋果醋粉1500毫克。台灣通路寫含麩質穀物。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "1500毫克。韓國包裝與momo組合頁都寫每包1500毫克。",
+            "brandedIngredient": "",
+            "name": "蘋果醋粉"
+          },
+          {
+            "amountPerServing": "0.07%。韓國包裝寫後生元，台灣屈臣氏文案寫胚芽乳酸桿菌，兩者用詞不同。",
+            "brandedIngredient": "",
+            "name": "後生元乳酸菌混合粉"
+          },
+          {
+            "amountPerServing": "待確認。蘋果和梨口味韓國包裝有列，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          }
+        ],
+        "suggestedUsage": "韓國包裝寫1包配300毫升水，或1包配200毫升水加冰塊。屈臣氏寫冷水即溶。"
+      },
+      "id": "teazen-apple-cider-vinegar-powder",
+      "images": [
+        {
+          "caption": "屈臣氏蘋果和梨口味蘋果醋粉外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://medias.watsons.com.tw/publishing/WTCTW-332817-front-nXgHquSS-cnFmrb9f-thumbnail.png?version=1798215152"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-02",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://price.shhwa.cc/product/momo/15723553",
+          "https://www.dealbureau.tw/deal/deal-approved-cmwocgdg000btig07l2bm2mbq",
+          "https://www.findcoupon.tw/news-22209.htm"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30包",
+            "platform": "屈臣氏",
+            "price": 459,
+            "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30包",
+            "platform": "momo",
+            "price": 424,
+            "url": "https://www.momoshop.com.tw/product/15723553"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年10月2日已出現在momo比價紀錄，11月屈臣氏再以新品檔上架，所以熱度來自進口新品加上藥妝通路，不是台灣長年果醋品牌。屈臣氏一盒30包459元、每包15.3元，高於十全果醋飲隨手包與台糖瓶裝蘋果醋的單次成本。差異是粉末包加後生元，不是即飲瓶裝果醋。機會是低糖與隨身包比傳統醋飲更好帶。風險是台灣中文成分全文這次沒有抄到，熱量數字PTT心得與韓國包裝也不一致，減重或促進代謝句子也容易被讀成療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "屈臣氏上架文寫韓國Olive Young熱銷蘋果醋、粉末隨手包與冷水即溶。",
+            "url": "https://www.findcoupon.tw/news-22209.htm"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "韓國蘋果醋粉隨手包，冷水即溶，餐後來一杯。",
+        "promotions": [
+          "屈臣氏新品檔曾推兩盒798元。",
+          "momo這次單盒424元，市售價599元。",
+          "屈臣氏這次單盒459元。"
+        ]
+      },
+      "names": {
+        "brand": "TEAZEN 茶禪",
+        "formFactor": "powder",
+        "productEn": "TEAZEN Apple Cider Vinegar Powder",
+        "productZh": "蘋果醋粉",
+        "variant": "5公克×30包"
+      },
+      "packaging": {
+        "flavours": [
+          "原味",
+          "蘋果和梨"
+        ],
+        "formFactor": "粉狀隨手包",
+        "packSize": "5公克×30包",
+        "packagingNotes": "屈臣氏寫淨重150公克、常溫保存。條狀包裝尖角較利。",
+        "servings": "30（每日1包）",
+        "userExperience": "PTT心得寫冷水即溶、沒有結塊，味道像稀釋蘋果醋，加氣泡水較順，加溫水會變嗆。",
+        "variants": [
+          "30包單盒",
+          "2盒",
+          "3盒",
+          "5盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html",
+          "summary": "屈臣氏原味頁寫評分5、3則。PTT 2026-12-14有一則喝完一盒心得。"
+        },
+        "observedDate": "2026-12-26",
+        "rankings": [],
+        "soldCount": {
+          "count": "大於40",
+          "platform": "屈臣氏",
+          "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包1500毫克蘋果醋粉",
+          "粉末隨手包，冷水即溶",
+          "韓國包裝寫每包15大卡、糖0公克",
+          "屈臣氏單盒459元，momo這次424元"
+        ],
+        "marketingAngle": "把韓國Olive Young的蘋果醋粉做成屈臣氏與momo都能買的餐後一杯。",
+        "targetAudience": "想用餐後一杯取代含糖手搖、又希望隨身包方便攜帶的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30包",
+        "price": 459,
+        "priceNote": "代表價用屈臣氏單盒459元。每日1包時一盒30份，每份15.3元。momo這次單盒424元，未當代表價。PTT心得寫屈臣氏曾賣到399元。",
+        "pricePerServing": 15.3,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "PTT回文有人寫喝完胃食道逆流。",
+          "PTT回文有人寫韓國買比較便宜。"
+        ],
+        "commonPraise": [
+          "PTT心得寫冷水即溶、不咬喉，加氣泡水較好入口。",
+          "PTT心得寫無添加糖、比市售醋飲糖少。"
+        ],
+        "observedDate": "2026-12-26",
+        "platforms": [
+          {
+            "platform": "屈臣氏",
+            "rating": "5",
+            "ratingCount": "3",
+            "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-30%E5%8C%85-twice%E5%BF%97%E6%95%88/p/BP_332816"
+          },
+          {
+            "platform": "PTT",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "Lowcast比價",
+          "title": "momo比價TEAZEN蘋果醋粉",
+          "url": "https://price.shhwa.cc/product/momo/15723553",
+          "whatItContributes": "2026-10-02起有售價紀錄，可交叉核對台灣上架月份。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "特物情報局",
+          "title": "屈臣氏TEAZEN蘋果醋新品檔",
+          "url": "https://www.dealbureau.tw/deal/deal-approved-cmwocgdg000btig07l2bm2mbq",
+          "whatItContributes": "屈臣氏11月4日起新品優惠，交叉核對藥妝上架。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "屈臣氏",
+          "title": "屈臣氏蘋果和梨口味商品頁",
+          "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817",
+          "whatItContributes": "459元、30包、原產地南韓、國內負責廠商登錄字號。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo TEAZEN蘋果醋粉",
+          "url": "https://www.momoshop.com.tw/product/15723553",
+          "whatItContributes": "單盒424元、每包1500毫克蘋果醋粉、健康創富為國內負責廠商。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "buyer_review",
+          "publisher": "PTT",
+          "title": "PTT TEAZEN蘋果醋粉心得",
+          "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html",
+          "whatItContributes": "使用體驗、通路成交價與常見抱怨。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "韓國易購",
+          "title": "韓國包裝成分對照",
+          "url": "https://hanguoyigou.com/snacks/teazen-apple-cider-vinegar-apple-pear-150g",
+          "whatItContributes": "韓國包裝原料、每包1500毫克與營養標示。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-26",
+            "platform": "momo",
+            "signal": "比價紀錄寫10月2日起有售價499元，12月11日起424元。",
+            "url": "https://price.shhwa.cc/product/momo/15723553"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "屈臣氏蘋果和梨口味頁這次459元，並寫總銷量大於40。",
+            "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "PTT美妝板2026-12-14有屈臣氏買來喝完一盒的心得，回文提到加氣泡水較好入口。",
+            "url": "https://www.ptt.cc/bbs/BeautySalon/M.1797214245.A.D24.html"
+          }
+        ],
+        "whyTrending": "2026年10月起momo已有售價紀錄，11月屈臣氏以新品檔上架，12月PTT仍有喝完一盒的心得。"
+      },
+      "vendor": {
+        "brandOwner": "TEAZEN。韓國品牌。韓國包裝寫製造商為株式會社TEAZEN。",
+        "manufacturer": "株式會社TEAZEN。韓國包裝寫工廠在京畿道龍仁市。",
+        "taiwanImporterOrDistributor": "健康創富有限公司。momo與屈臣氏都寫這家為國內負責廠商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "消水腫、帶走水分囤積，以及幫助消化、幫助新陳代謝，都像功效句。成分欄沒有陳皮，不能把稿子裡的陳皮當成配方。這次沒有改寫成別的說法。",
         "claimedBenefits": [
           "好市多頁寫嚴選山楂、麥芽，幫助消化好順暢。",
@@ -46989,6 +49726,325 @@
         "brandOwner": "生活元素生醫股份有限公司。商品頁地址寫台北市士林區承德路四段184號2樓。",
         "manufacturer": "未知。商品頁只寫負責廠商是生活元素生醫，沒有製造廠名稱。",
         "taiwanImporterOrDistributor": "生活元素生醫股份有限公司。國產膠囊，沒有另寫進口商。食品業者登錄字號A196827325-00000-0。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "官網寫ISO 22000、HACCP、GMP認證製程"
+        ],
+        "claimRiskNote": "調整體質、存活率若寫成治療腸炎或改善疾病，有療效宣稱風險。目前讀到的是品牌與通路句子。",
+        "claimedBenefits": [
+          "官網寫專利凍晶包埋，存活率高達93%。",
+          "官網寫調整體質、消化順暢。",
+          "全聯寫維持消化道機能。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "維他宇宙 VitaVerse",
+            "formFactor": "粉狀小罐，10罐",
+            "isThisProduct": true,
+            "keyIngredients": "12種菌株、每罐200億、IgY、麩醯胺酸、膳食纖維1.1公克。",
+            "name": "VitaxAll™小罐菌益生菌",
+            "price": "官網 TWD 1080",
+            "pricePerServing": "TWD 108",
+            "url": "https://vitaverse.com.tw/"
+          },
+          {
+            "brand": "FJ豐傑生醫",
+            "formFactor": "粉包，30包",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫無過敏原升級配方。詳細成分見該產品檔。",
+            "name": "712D益生菌-克菲爾PLUS",
+            "price": "既有日報約 TWD 1280",
+            "pricePerServing": "待確認",
+            "url": "https://www.fjb100.com/products/probiotics"
+          },
+          {
+            "brand": "健康好時光",
+            "formFactor": "粉包",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫益生菌、益生元、後生元。詳細成分見該產品檔。",
+            "name": "純淨暢快益生菌",
+            "price": "既有日報原價 TWD 598",
+            "pricePerServing": "待確認",
+            "url": "https://www.uniopen.com/news/content/6a322850f8cb7041d6616883"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把IgY與麩醯胺酸毫克寫出來。只有寫有添加時，無法和有標含量的益生菌比較。",
+          "一盒只有10份、每日108元，若要跟30包益生菌競爭，需要更清楚的每日成本或加大盒裝份數。",
+          "小罐包裝是差異點，應同時寫清楚牛奶與蛋過敏原。",
+          "存活率與調整體質句子應停在製程與營養補充，避免寫成疾病改善。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從11月工商時報與10月官網開站看到小罐菌，再對5月醫友健賞團體驗期、官網成分與momo售價。確切開賣日沒有讀到早於5月30日的單日，所以上市日用體驗開始日，並註明實際開賣可能更早。工商時報稿含營養師姓名，產品檔不轉載個人姓名。",
+        "scoutDate": "2026-12-26"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫含牛奶、蛋及其製品。蛋奶素可食。",
+        "fullIngredientList": "專利水溶性膳食纖維、專利超級植萃複合益生菌粉(原菌粉(L. casei LC6、L. plantarum BB9、L. reuteri、L. rhamnosus BB1、L. fermentum、L. lactis LL4、L. paracasei、Pediococcus pentosaceus、Bifidobacterium bifidum BB2、Bifidobacterium lactis BL7)、麥芽糊精、乳糖、菊糖、果寡糖、綜合蔬果發酵粉(玉米來源可溶性纖維、諾麗果、水蜜桃、荔枝、紅葡萄柚、紅葡萄、蘋果、石榴、番茄、柳橙、蔓越莓、草莓、覆盆莓、櫻桃、黑醋栗、醋栗、白葡萄、胡蘿蔔、百香果、鳳梨、檸檬、綠花椰菜、芹菜、蘆筍、藍莓、楊梅、桑椹))、優酪乳粉(蔗糖、活性乳酸菌發酵乳、麥芽糊精、阿拉伯膠、葡萄糖、全脂煉乳、奶精、香料、檸檬酸、辛烯基丁二酸鈉澱粉、DL-蘋果酸、檸檬酸鈉、脂肪酸甘油酯)、IgY Max®蛋粉(含IGY免疫球蛋白)、專利植生型益生菌粉(高麗菜來源)(麥芽糊精、乳糖、乳酸菌粉(植物乳桿菌 Lactobacillus plantarum TW01、植物乳桿菌 Lactobacillus plantarum TW02)、菊糖)、L-麩醯胺酸、二氧化矽、專利益生萃益生菌發酵物粉(植物乳桿菌發酵萃取物、環狀糊精、柑橘果膠、蔗糖)。原文抄自官網與全聯全電商。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每罐生產時添加200億。官網列12種菌株。",
+            "brandedIngredient": "",
+            "name": "益生菌"
+          },
+          {
+            "amountPerServing": "待確認。成分有列，毫克沒有寫出。",
+            "brandedIngredient": "IgY Max®",
+            "name": "IgY蛋粉"
+          },
+          {
+            "amountPerServing": "待確認。成分有列，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "L-麩醯胺酸"
+          },
+          {
+            "amountPerServing": "每份1.1公克。官網營養標示。",
+            "brandedIngredient": "",
+            "name": "膳食纖維"
+          }
+        ],
+        "suggestedUsage": "官網寫日常每次1罐、一日1～2次；加強每次2罐、一日1～2次。建議餐前食用。與抗生素間隔2小時以上。"
+      },
+      "id": "vitaverse-vitaxall-probiotic",
+      "images": [
+        {
+          "caption": "維他宇宙官網VitaxAll小罐菌外觀。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://vitaverse.com.tw/cdn/shop/files/b3d709181fc8d2d0359249ceec12bd9a.jpg?v=1792052407"
+        },
+        {
+          "caption": "momo VitaxAll小罐菌商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i3.momoshop.com.tw/1793175880/goodsimg/0014/892/492/14892492_R_m.webp"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05-30",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://gcm.org.tw/wom/vitaxall-dg/",
+          "https://vitaverse.com.tw/blogs/health-beauty/%E6%96%B0%E4%B8%96%E4%BB%A3%E7%9A%84%E5%81%A5%E5%BA%B7%E9%98%B2%E7%A6%A6%E8%88%87%E4%BB%A3%E8%AC%9D%E7%AE%A1%E7%90%86-%E5%B0%88%E7%82%BA%E6%82%A8%E8%A8%AD%E8%A8%88%E7%9A%84vitaverse%E5%B0%8F%E7%BD%90%E8%8F%8C%E7%9B%8A%E7%94%9F%E8%8F%8C",
+          "https://vitaverse.com.tw/pages/news"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "10罐",
+            "platform": "維他宇宙官網",
+            "price": 1080,
+            "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "10罐",
+            "platform": "momo",
+            "price": 831,
+            "url": "https://www.momoshop.com.tw/product/14892492"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "10罐",
+            "platform": "全聯全電商",
+            "price": 999,
+            "url": "https://pxbox.es.pxmart.com.tw/product/575945"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年5月30日起已有醫事人員體驗紀錄，8月官網有配方文，10月再開站，所以熱度來自新品加上通路鋪貨，不是長年益生菌粉包。官網一盒10罐1080元、每日1罐108元，高於許多30包益生菌的每日成本。差異是獨立小罐加上IgY與高麗菜來源菌株，不是一般鋁箔粉包。機會是包裝好記，完整成分也抄得到。風險是一盒只有10份，每日成本偏高，93%存活率與調整體質句子也要停在品牌說法。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "工商時報品牌稿寫小罐菌、93%存活率與12株好菌。",
+            "url": "https://www.ctee.com.tw/news/20261109701155-431205"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "小罐裝益生菌，12種菌株加IgY，一天一罐。",
+        "promotions": [
+          "官網開站期間第二件5折，活動到2026-10-25。",
+          "momo這次限時折後831元。",
+          "全聯全電商這次999元。"
+        ]
+      },
+      "names": {
+        "brand": "維他宇宙 VitaVerse",
+        "formFactor": "powder",
+        "productEn": "VitaxAll Probiotic",
+        "productZh": "VitaxAll™小罐菌益生菌",
+        "variant": "4公克×10罐"
+      },
+      "packaging": {
+        "flavours": [
+          "優酪乳風味"
+        ],
+        "formFactor": "粉狀小罐",
+        "packSize": "4公克×10罐",
+        "packagingNotes": "官網寫獨家小罐加鋁封膜，防透光、防漏、防透氣。用完可清洗當小儲物盒，這是體驗心得。",
+        "servings": "10（每日1罐）",
+        "userExperience": "醫友健賞團心得寫粉末細緻、味道像不甜的優酪乳，直接入口或加入飲品都可以；一次倒太快可能嗆到。",
+        "variants": [
+          "10罐單盒",
+          "兩入組",
+          "四入組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://gcm.org.tw/wom/vitaxall-dg/",
+          "summary": "醫友健賞團32人、分數4.8。官網商品頁顯示4則評價。工商時報11月有品牌稿。"
+        },
+        "observedDate": "2026-12-26",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/14892492"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "12種菌株，每罐生產時添加200億",
+          "IgY蛋粉加益生元與後生元",
+          "獨立小罐，4公克一份",
+          "官網售價1080元、10罐"
+        ],
+        "marketingAngle": "把益生菌做成可隨身帶的小罐，並把菌株編號寫在問答裡。",
+        "targetAudience": "外食族、想用獨立小罐補充益生菌的成人，以及在意菌株標示的家庭。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "10罐",
+        "price": 1080,
+        "priceNote": "代表價用官網售價1080元。每日1罐時一盒10份，每份108元。官網原價1380元。momo這次831元、全聯999元，未當代表價。官網寫加強保養可每日2罐。",
+        "pricePerServing": 108,
+        "servings": 10
+      },
+      "reviews": {
+        "commonComplaints": [
+          "醫友健賞團心得寫粉末一次倒太快可能嗆到。",
+          "醫友健賞團心得有人寫長期吃的性價比不夠高。"
+        ],
+        "commonPraise": [
+          "醫友健賞團心得寫包裝可愛、粉末細緻、可直接入口或加入飲品。",
+          "官網轉載心得寫營養標示有列菌株編號。"
+        ],
+        "observedDate": "2026-12-26",
+        "platforms": [
+          {
+            "platform": "醫友健賞團",
+            "rating": "4.8",
+            "ratingCount": "32",
+            "url": "https://gcm.org.tw/wom/vitaxall-dg/"
+          },
+          {
+            "platform": "維他宇宙官網",
+            "rating": "待確認",
+            "ratingCount": "4",
+            "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-26",
+          "channel": "buyer_review",
+          "publisher": "上醫預防醫學發展協會",
+          "title": "醫友健賞團VitaxAll體驗頁",
+          "url": "https://gcm.org.tw/wom/vitaxall-dg/",
+          "whatItContributes": "2026-05-30起體驗，交叉核對產品當時已可提供試用。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "brand_site",
+          "publisher": "維他宇宙",
+          "title": "維他宇宙官網小罐菌配方文",
+          "url": "https://vitaverse.com.tw/blogs/health-beauty/%E6%96%B0%E4%B8%96%E4%BB%A3%E7%9A%84%E5%81%A5%E5%BA%B7%E9%98%B2%E7%A6%A6%E8%88%87%E4%BB%A3%E8%AC%9D%E7%AE%A1%E7%90%86-%E5%B0%88%E7%82%BA%E6%82%A8%E8%A8%AD%E8%A8%88%E7%9A%84vitaverse%E5%B0%8F%E7%BD%90%E8%8F%8C%E7%9B%8A%E7%94%9F%E8%8F%8C",
+          "whatItContributes": "2026-08-14官方配方說明，交叉核對上市後仍在販售。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "brand_site",
+          "publisher": "維他宇宙",
+          "title": "維他宇宙VitaxAll商品頁",
+          "url": "https://vitaverse.com.tw/products/vitaverse%E7%B6%AD%E4%BB%96%E5%AE%87%E5%AE%99%E5%B0%8F%E7%BD%90%E8%8F%8Cvitaxall%E7%BD%90%E8%A3%9D%E7%9B%8A%E7%94%9F%E8%8F%8C%E5%B0%8F%E8%97%8D%E7%93%B6",
+          "whatItContributes": "完整成分、營養標示、食用方式與1080元售價。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo VitaxAll小罐菌",
+          "url": "https://www.momoshop.com.tw/product/14892492",
+          "whatItContributes": "通路售價與在架狀態。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商VitaxAll小罐菌",
+          "url": "https://pxbox.es.pxmart.com.tw/product/575945",
+          "whatItContributes": "完整成分與亞佳生醫為廠商。"
+        },
+        {
+          "accessed": "2026-12-26",
+          "channel": "launch_news",
+          "publisher": "工商時報",
+          "title": "工商時報小罐菌品牌稿",
+          "url": "https://www.ctee.com.tw/news/20261109701155-431205",
+          "whatItContributes": "2026-11-09仍以新品溝通存活率與菌株。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "醫友健賞團健賞期間2026-05-30至06-30，32人體驗，公布分數4.8。",
+            "url": "https://gcm.org.tw/wom/vitaxall-dg/"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "momo",
+            "signal": "momo 10罐盒這次限時折後831元，促銷價1080元。",
+            "url": "https://www.momoshop.com.tw/product/14892492"
+          },
+          {
+            "observedDate": "2026-12-26",
+            "platform": "other",
+            "signal": "工商時報2026-11-09寫維他宇宙小罐菌與93%存活率。",
+            "url": "https://www.ctee.com.tw/news/20261109701155-431205"
+          }
+        ],
+        "whyTrending": "2026年5月底已有醫事人員體驗，10月官網開站，11月工商時報再寫小罐菌，momo與全聯也看得到盒裝。"
+      },
+      "vendor": {
+        "brandOwner": "亞佳生醫有限公司。官網寫公司名稱亞佳生醫有限公司。",
+        "manufacturer": "未知。官網寫MIT台灣製造與GMP認證製程，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "亞佳生醫有限公司。全聯全電商寫這家為廠商，地址臺中市西屯區。"
       }
     },
     {
