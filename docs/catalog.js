@@ -5,6 +5,1505 @@ window.PRODUCT_CATALOG = {
       "channelsCovered": [
         "news",
         "ecommerce",
+        "brand_pr",
+        "social"
+      ],
+      "date": "2026-12-27",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-27往回3年內。主管道是新聞、電商、品牌新聞稿、社群。挺立UCII全效行動精華粉是民視2026-10-01與東森10-02的新品稿，全聯10-13首次出現，完整成分與營養標示抄全聯。活沛多水光透亮膠原飲是特賣集2026-07-16與07-28的屈臣氏新品特價，確切開賣日沒有讀到單日，所以上市日寫2026-07；完整成分順序沒有抄到。葡萄王莓好關係蔓越莓甘露糖益生菌是中央社2026-06-12回述的5月新品，MoneyDJ 6-10與方格子5-12交叉；官網網址含20260401，頁面沒有寫上市日，所以上市日寫2026-05。全家酷繽果蘋果順是上報與經濟日報寫的2026-08-05上市，Dcard 8-26有試喝；完整成分表沒有讀到。奧雷特煥晶氣泡飲是風傳媒與街星2026-12-14寫的即日起7-ELEVEN，壹蘋12-15交叉；完整成分表沒有讀到。同系列順暢、強勁前幾日已收。未列入：比菲多益生菌顆粒粉包只有品牌2026-03-27一則帶日期來源。桂格高蛋白高鈣極細純黑芝麻粉momo摘要是11月22日、全聯12月15日才首次出現，沒有品牌上市日。康寶美味高蛋白粉全聯超級品牌月11月20日至12月3日與雷不雷12月3日首次出現，日期互相矛盾，完整成分表也沒有抄到。妮萃美三合一12月頁面仍寫預購。幼康純好益生菌與純粹葉黃素仍沒有公開售價。天麗速活氧、青春元素C、天植萃仍沒有公開售價。新鎂多官網頁datePublished是2026-07-05，12月新聞又寫正式上市。MezameLife伏甯8月與12月跨月。悠活原力英雄本攝官網網址含20250924，和11月康是美新品貼文對不成同一天。FIFTYFIVE極淨魚鱗膠原仍沒有每包克數。葡萄王接骨木莓蜂膠守護飲仍沒有上市新聞日。葡萄王益菌王EX順暢水是既有益菌王系列升級飲，完整成分這次沒有抄到。台糖好漾黑珍珠2025-12-18已發表，這次仍沒把通路售價核成單一代表價。統一健康3D紅麴雙效錠2022年已上市，10月露出是既有品溝通。威德酵素安睡飲仍沒有完整成分與明確上市日。安永保力佳是既有鱸魚精改果凍。亞培安素EX、正官庄活氣力、紅牛聰勁黑巧克力、CANADIAN VITA西洋參條是既有配方或規格的通路上架。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "提升靈活度、90天有效若寫成治療關節疾病或改善行動障礙，有療效宣稱風險。目前讀到的是品牌新聞句子。",
+            "claimedBenefits": [
+              "民視寫足量40毫克UC-II，國際期刊證實90天有效提升靈活度。",
+              "民視寫高含量鈣與鎂，維持骨骼正常發育。",
+              "民視寫乳清蛋白可用於肌肉生長與組織修復。",
+              "民視寫維生素B6增進神經系統健康。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "挺立",
+                "formFactor": "粉狀，22入",
+                "isThisProduct": true,
+                "keyIngredients": "UC-II 40毫克、鈣50毫克、鎂58.5毫克、蛋白質0.3公克、B6 1.25毫克。",
+                "name": "UCII全效行動精華粉",
+                "price": "momo市售價 TWD 999",
+                "pricePerServing": "TWD 45.41",
+                "url": "https://www.momoshop.com.tw/product/15588321"
+              },
+              {
+                "brand": "船井生醫",
+                "formFactor": "錠劑，30顆",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫UC-II 42毫克，加玻尿酸、軟骨素、MSM、紅薑萃取。",
+                "name": "UC-II關健對策EX錠",
+                "price": "momo這次約 TWD 1428",
+                "pricePerServing": "約 TWD 47.60",
+                "url": "https://www.momoshop.com.tw/product/14127705"
+              },
+              {
+                "brand": "志瑞亞 Zeria",
+                "formFactor": "錠劑",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫豬軟骨萃取軟骨素。詳細成分見該產品檔。",
+                "name": "穩固關豬軟骨萃取軟骨素",
+                "price": "既有日報通路價",
+                "pricePerServing": "待確認",
+                "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每包乳清蛋白毫克寫清楚。營養標示只有0.3公克蛋白質時，無法和有標蛋白克數的粉包比較。",
+              "若要跟船井UC-II錠的每日成本競爭，需要更清楚的每份價格，或把22入盒做成較低的入門價。",
+              "關鍵靈活宣稱應停在營養補充句子，避免把90天研究寫成對關節疾病的效果。",
+              "粉劑是差異點，包裝應同時寫清楚牛乳過敏原與非素食。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從民視10月1日新品報導看到挺立UC-II全效行動力精華粉，再對東森隔日同一則、全聯10月13日首次出現、momo新品標示與營養標示。同品牌既有UC-II錠這次不收。",
+            "scoutDate": "2026-12-27"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全聯寫非素食。成分含牛乳、葵花卵磷脂。對雞肉與禽類嚴重過敏者需留意。不建議孕婦及授乳婦女自行食用。",
+            "fullIngredientList": "乳糖粉(乳糖、麥芽糊精)、葡萄糖、全脂奶粉、牛乳清蛋白粉(牛乳清蛋白、葵花卵磷脂)、碳酸鈣、氧化鎂、香草香料粉(葡萄糖、香料、二氧化矽)、赤藻糖醇(甜味劑)、二氧化矽、UC-II®雞軟骨粉(雞軟骨粉(含非變性第二型膠原蛋白)、氯化鉀)、DL-蘋果酸、牛奶香料粉(乳糖、丙二醇、二氧化矽、香料)、鹽酸吡哆辛(維生素B6)、膽鈣化醇(維生素D3)(辛烯基丁二酸鈉澱粉、蔗糖、維生素C (抗氧化劑)、中鏈三酸甘油酯、二氧化矽、維生素E (抗氧化劑)、維生素D3)、葉酸、氰鈷胺明(維生素B12)。原文抄自全聯全電商與大樹。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "40毫克。民視與全聯都寫足量40毫克。",
+                "brandedIngredient": "UC-II®",
+                "name": "UC-II非變性第二型膠原蛋白"
+              },
+              {
+                "amountPerServing": "50毫克。全聯營養標示每份2.5公克。",
+                "brandedIngredient": "",
+                "name": "鈣"
+              },
+              {
+                "amountPerServing": "58.5毫克。全聯營養標示每份2.5公克。",
+                "brandedIngredient": "",
+                "name": "鎂"
+              },
+              {
+                "amountPerServing": "0.3公克。全聯營養標示每份2.5公克。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "1.25毫克。全聯營養標示。",
+                "brandedIngredient": "",
+                "name": "維生素B6"
+              }
+            ],
+            "suggestedUsage": "全聯與大樹都寫每天食用1包，可直接入口或配開水，一日請勿超過1包。"
+          },
+          "id": "caltrate-ucii-action-powder",
+          "images": [
+            {
+              "caption": "momo挺立UCII全效行動精華粉商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i4.momoshop.com.tw/1790932840/goodsimg/0015/588/321/15588321_R_m.webp"
+            },
+            {
+              "caption": "全聯全電商挺立UCII全效行動精華粉商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/T00520016/903576bff03e4cd596902c6f3be5bc07.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10-01",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ftvnews.com.tw/news/detail/2026A01W0484",
+              "https://news.ebc.net.tw/news/living/573853",
+              "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "22入",
+                "platform": "momo",
+                "price": 948,
+                "url": "https://www.momoshop.com.tw/product/15588321"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "2.5公克×22入",
+                "platform": "全聯全電商",
+                "price": 949,
+                "url": "https://pxbox.es.pxmart.com.tw/product/989158"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "22入",
+                "platform": "大樹健康購物網",
+                "price": 949,
+                "url": "https://shop.greattree.com.tw/product?SaleID=2610160027"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年10月1日才由民視寫成全新推出，東森10月2日同一則新品稿交叉，全聯10月13日才首次出現，所以熱度來自粉劑新品，不是挺立既有UC-II錠的長銷。市售價999元、每日1包約45.41元，高於一般UC-II錠把單盒價攤到每日40毫克的成本，也和船井關健對策EX錠落在不同劑型。差異是2.5公克隨身粉加上鈣、鎂、乳清蛋白與B6，不是單方UC-II錠。機會是吞錠困難的熟齡族可以一口吃完，完整成分與營養標示也抄得到。風險是每包蛋白質只有0.3公克，和新聞寫的優質乳清蛋白落差很大，關鍵靈活句子也容易被讀成療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "民視報導寫挺立首創UC-II全效行動力精華粉，關鍵、骨骼、肌肉、神經一次顧。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "一包到位的UC-II行動力精華粉，香草牛奶風味，不用配水。",
+            "promotions": [
+              "momo這次促銷948元，市售價999元。",
+              "全聯這次949元。",
+              "大樹這次949元，原價979元。"
+            ]
+          },
+          "names": {
+            "brand": "挺立",
+            "formFactor": "powder",
+            "productEn": "Caltrate UC-II Full Action Powder",
+            "productZh": "UCII全效行動精華粉",
+            "variant": "2.5公克×22入，香草牛奶風味"
+          },
+          "packaging": {
+            "flavours": [
+              "香草牛奶"
+            ],
+            "formFactor": "粉狀隨身包",
+            "packSize": "2.5公克×22入",
+            "packagingNotes": "全聯寫每包2.5公克。開封後請冷藏並儘快食用。",
+            "servings": "22（每日1包）",
+            "userExperience": "民視引述體驗者寫粉末很細、滑順、不會結塊。這是新聞稿體驗句，通路這次沒有讀到公開星等。",
+            "variants": [
+              "22入盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.momoshop.com.tw/product/15588321",
+              "summary": "momo這次仍標新品上市。民視與東森有新品稿，沒有公布銷量。"
+            },
+            "observedDate": "2026-12-27",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15588321"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包40毫克UC-II非變性第二型膠原蛋白",
+              "鈣50毫克、鎂58.5毫克",
+              "乳清蛋白與維生素B6、D3、葉酸、B12",
+              "2.5公克隨身包，可直接入口"
+            ],
+            "marketingAngle": "把UC-II從錠劑改成一包到位的香草牛奶粉。",
+            "targetAudience": "想用不需吞錠的隨身粉、並同時在意關鍵、骨骼、肌肉與神經營養的熟齡族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "22入",
+            "price": 999,
+            "priceNote": "代表價用momo市售價999元。每日1包，一盒22份，每份約45.41元。momo這次948元、全聯949元、大樹949元，未當代表價。",
+            "pricePerServing": 45.41,
+            "servings": 22
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "民視引述體驗者寫粉末很細、入口滑順、無顆粒感。這是新聞稿體驗句，不是通路星等。"
+            ],
+            "observedDate": "2026-12-27",
+            "platforms": [
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15588321"
+              },
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://pxbox.es.pxmart.com.tw/product/989158"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "民視新聞網",
+              "title": "民視挺立UC-II全效行動力精華粉報導",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484",
+              "whatItContributes": "2026-10-01新品報導、40毫克UC-II與食用情境。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "東森新聞",
+              "title": "東森挺立UC-II全效行動力精華粉報導",
+              "url": "https://news.ebc.net.tw/news/living/573853",
+              "whatItContributes": "2026-10-02交叉核對同一則新品。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商挺立UCII全效行動精華粉",
+              "url": "https://pxbox.es.pxmart.com.tw/product/989158",
+              "whatItContributes": "完整成分、營養標示、負責廠商與949元售價。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo挺立UCII全效行動精華粉",
+              "url": "https://www.momoshop.com.tw/product/15588321",
+              "whatItContributes": "新品上市標示、市售價999元與這次948元。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "雷不雷",
+              "title": "雷不雷全聯挺立UCII全效行動精華粉",
+              "url": "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5",
+              "whatItContributes": "全聯官網2026-10-13首次出現。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "大樹健康購物網",
+              "title": "大樹挺立UC-II全效行動精華粉",
+              "url": "https://shop.greattree.com.tw/product?SaleID=2610160027",
+              "whatItContributes": "成分順序、食用方式與國內負責廠商。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "民視2026-10-01寫挺立推出全新UC-II全效行動力精華粉，每包40毫克UC-II。",
+                "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "momo",
+                "signal": "momo 22入盒這次促銷948元、市售價999元，頁面寫新品上市。",
+                "url": "https://www.momoshop.com.tw/product/15588321"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "雷不雷寫全聯官網2026-10-13首次出現，這次售價948元。",
+                "url": "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5"
+              }
+            ],
+            "whyTrending": "2026年10月1日民視寫挺立推出全新UC-II全效行動力精華粉，10月13日全聯官網首次出現，12月momo仍標新品上市。"
+          },
+          "vendor": {
+            "brandOwner": "挺立。台灣通路寫美商百豐生醫股份有限公司台灣分公司為國內負責廠商。",
+            "manufacturer": "美商百豐生醫股份有限公司台灣分公司。全聯全電商把這家同時寫成製造廠商與國內負責廠商，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "美商百豐生醫股份有限公司台灣分公司。大樹與全聯都寫這家，地址台北市忠孝西路一段66號24樓。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "澎彈、透亮、光感若寫成治療斑點或改變膚質疾病，有療效宣稱風險。目前讀到的是通路保養句子。",
+            "claimedBenefits": [
+              "屈臣氏寫PDRN澎彈膠原感。",
+              "屈臣氏寫穀胱甘肽閃耀光感。",
+              "屈臣氏寫doubleNUTRI專利微脂化技術提升吸收。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "活沛多 NutriPlus",
+                "formFactor": "飲品，10包",
+                "isThisProduct": true,
+                "keyIngredients": "PDRN、日本膠原蛋白、彈力蛋白肽、穀胱甘肽、白番茄。毫克待確認。",
+                "name": "水光透亮膠原飲",
+                "price": "屈臣氏原價 TWD 990",
+                "pricePerServing": "TWD 99",
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "飲品，10包",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫每包6000毫克極美雙胜膠原。詳細成分見該產品檔。",
+                "name": "娘家美日膠原青春飲",
+                "price": "既有日報建議售價 TWD 1190",
+                "pricePerServing": "約 TWD 119",
+                "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "飲品，10袋",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫膠原飲。詳細成分見該產品檔。",
+                "name": "水潤極光EX12000膠原飲",
+                "price": "既有日報官網原價 TWD 1680",
+                "pricePerServing": "約 TWD 168",
+                "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每包PDRN、膠原蛋白與穀胱甘肽毫克寫出來。只有寫話題成分時，無法和有標6000毫克的膠原飲比較。",
+              "若要跟娘家、葡萄王的盒裝價競爭，需要更清楚的每份價格，或把10包盒維持在百元內的每日成本。",
+              "透亮宣稱應停在營養補充句子，避免把光感寫成對斑點的效果。",
+              "三款差異應在包裝寫清楚，避免消費者把透亮、潤妍、青春買混。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從屈臣氏保健頁看到活沛多水光透亮膠原飲，再對7月新品特價轉載、商品頁製造商與FindPrice通路價。確切開賣日沒有讀到早於7月16日的單日，所以上市日寫2026-07。完整成分表這次沒有抄到，配方欄標待確認。同系列水光潤妍、水光青春這次不另收。",
+            "scoutDate": "2026-12-27"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "待確認。這次沒有抄到完整過敏原標示。成分含魚來源萃取。",
+            "fullIngredientList": "待確認。屈臣氏商品頁只寫日本鮭魚精巢萃取粉含PDRN、日本膠原蛋白、日本小分子彈力蛋白肽、專利紅石榴發酵液、穀胱甘肽與白番茄萃取，沒有抄到完整成分順序與輔料。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "鮭魚精巢萃取粉（含PDRN）"
+              },
+              {
+                "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "日本膠原蛋白"
+              },
+              {
+                "amountPerServing": "待確認。水光透亮款寫穀胱甘肽加白番茄萃取，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "穀胱甘肽"
+              },
+              {
+                "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "白番茄萃取"
+              }
+            ],
+            "suggestedUsage": "屈臣氏粉專寫每天一包。這次沒有讀到更細的食用時段。"
+          },
+          "id": "nutriplus-pdrn-glow-drink",
+          "images": [],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07",
+            "launchDateBasis": "retailer_listing",
+            "launchDateSources": [
+              "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2",
+              "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990%0A%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A-%0A-%E6%97%A5%E6%9C%AC%E9%AE%AD%E9%AD%9A%E7%B2%BE%E5%B7%A2%E8%90%83%E5%8F%96%E7%B2%89%E5%90%ABpdrn-_1LoR1"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "10包",
+                "platform": "屈臣氏",
+                "price": 499,
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "10包",
+                "platform": "屈臣氏活動頁",
+                "price": 299,
+                "url": "https://www.watsons.com.tw/promo-ob-7"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年7月才由屈臣氏新品特價露出，7月16日與7月28日兩則特賣集都寫新品特價499元、原價990元，所以熱度來自屈臣氏獨家PDRN膠原飲，不是舊款活沛多粉。原價990元、每日1包99元，低於娘家美日膠原青春飲的盒裝建議售價，也和葡萄王水潤極光落在不同價格帶。差異是鮭魚精巢PDRN加上穀胱甘肽與白番茄，不是單方膠原飲。機會是藥妝通路就能買到話題成分，製造商也寫得出來。風險是完整成分與毫克都沒有公開，透亮句子也容易被讀成療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "屈臣氏粉專寫活沛多也有了最近很紅的PDRN，三款水光膠原飲依需求選擇。",
+                "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "屈臣氏獨家PDRN水光膠原飲，水光透亮款加穀胱甘肽與白番茄。",
+            "promotions": [
+              "2026年7月16日至8月12日新品特價499元，原價990元。",
+              "屈臣氏這次水光透亮款499元。",
+              "屈臣氏活動頁這次299元。"
+            ]
+          },
+          "names": {
+            "brand": "活沛多 NutriPlus",
+            "formFactor": "drink",
+            "productEn": "NutriPlus PDRN Glow Collagen Drink",
+            "productZh": "水光透亮膠原飲",
+            "variant": "10包"
+          },
+          "packaging": {
+            "flavours": [
+              "待確認"
+            ],
+            "formFactor": "飲品隨身包",
+            "packSize": "10包，淨重150公克",
+            "packagingNotes": "屈臣氏寫10包、淨重150公克、室溫保存。這次只收水光透亮款。",
+            "servings": "10（每日1包）",
+            "userExperience": "待確認。水光透亮款這次沒有讀到公開買家評分。同系列水光潤妍頁有2則評價。",
+            "variants": [
+              "水光透亮",
+              "水光潤妍",
+              "水光青春"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.watsons.com.tw/promo-ob-7",
+              "summary": "屈臣氏活動頁這次仍列三款PDRN水光膠原飲。同系列水光潤妍頁寫4.5分、2則評價。水光透亮款這次沒有讀到評價則數。"
+            },
+            "observedDate": "2026-12-27",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "屈臣氏",
+              "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "日本鮭魚精巢萃取粉含PDRN",
+              "日本膠原蛋白與小分子彈力蛋白肽",
+              "穀胱甘肽加白番茄萃取",
+              "doubleNUTRI專利微脂化技術"
+            ],
+            "marketingAngle": "把醫美話題成分PDRN做成屈臣氏就能買的每日膠原飲。",
+            "targetAudience": "想在屈臣氏買到PDRN膠原飲、並在意透亮保養的女性消費者。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "10包",
+            "price": 990,
+            "priceNote": "代表價用屈臣氏原價990元。每日1包，一盒10份，每份99元。屈臣氏這次499元、活動頁299元，未當代表價。淨重150公克，每包約15公克。",
+            "pricePerServing": 99,
+            "servings": 10
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-27",
+            "platforms": [
+              {
+                "platform": "屈臣氏",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+              },
+              {
+                "platform": "屈臣氏",
+                "rating": "4.5",
+                "ratingCount": "2",
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E6%BD%A4%E5%A6%8D%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326559"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "特賣集",
+              "title": "特賣集屈臣氏活沛多PDRN新品特價",
+              "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2",
+              "whatItContributes": "2026-07-16屈臣氏粉專寫新品特價499元、原價990元。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "特賣集",
+              "title": "特賣集屈臣氏活沛多PDRN新品報報",
+              "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990%0A%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A-%0A-%E6%97%A5%E6%9C%AC%E9%AE%AD%E9%AD%9A%E7%B2%BE%E5%B7%A2%E8%90%83%E5%8F%96%E7%B2%89%E5%90%ABpdrn-_1LoR1",
+              "whatItContributes": "2026-07-28交叉核對屈臣氏獨家新品與三款名稱。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "屈臣氏",
+              "title": "屈臣氏活沛多水光透亮膠原飲",
+              "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560",
+              "whatItContributes": "主打成分、製造商大江生醫、原價990元與淨重150公克。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "屈臣氏",
+              "title": "屈臣氏活沛多PDRN水光膠原飲活動頁",
+              "url": "https://www.watsons.com.tw/promo-ob-7",
+              "whatItContributes": "三款仍在架，活動價299元。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "FindPrice",
+              "title": "FindPrice活沛膠原飲比價",
+              "url": "https://www.findprice.com.tw/g/%E6%B4%BB%E6%B2%9B%E8%86%A0%E5%8E%9F%E9%A3%B2",
+              "whatItContributes": "蝦皮商城屈臣氏與樂天通路價。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "特賣集2026-07-16轉載屈臣氏粉專，寫活沛多PDRN膠原飲新品特價499元、原價990元，至8月12日。",
+                "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "屈臣氏水光透亮膠原飲頁這次原價990元、售價499元，製造商寫大江生醫。",
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "shopee",
+                "signal": "FindPrice寫蝦皮商城屈臣氏水光透亮膠原飲這次499元。",
+                "url": "https://www.findprice.com.tw/g/%E6%B4%BB%E6%B2%9B%E8%86%A0%E5%8E%9F%E9%A3%B2"
+              }
+            ],
+            "whyTrending": "2026年7月屈臣氏把活沛多PDRN水光膠原飲當新品特價，12月官網仍在賣水光透亮款，活動價曾到299元。"
+          },
+          "vendor": {
+            "brandOwner": "活沛多 NutriPlus。屈臣氏自有保健品牌。",
+            "manufacturer": "大江生醫股份有限公司。屈臣氏商品頁寫製造商大江生醫。",
+            "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司。商品頁寫屈臣氏網路商店與門市販售。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "防止附著、私密呵護若寫成治療或預防泌尿道感染，有療效宣稱風險。目前讀到的是品牌與媒體保養句子。",
+            "claimedBenefits": [
+              "官網寫蔓越莓搭配D-甘露糖與益生菌，作為日常呵護保養。",
+              "ELLE寫65毫克A型原花青素深度阻斷、防止附著。",
+              "官網寫柿子萃取物清新好狀態。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "葡萄王",
+                "formFactor": "粉狀，30條",
+                "isThisProduct": true,
+                "keyIngredients": "原花青素65毫克／天、D-甘露糖1000毫克／天、260億舒密菌。",
+                "name": "莓好關係蔓越莓甘露糖益生菌",
+                "price": "官網定價 TWD 1380",
+                "pricePerServing": "每日2包 TWD 92",
+                "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics"
+              },
+              {
+                "brand": "我的健康日記",
+                "formFactor": "粉狀，30入",
+                "isThisProduct": false,
+                "keyIngredients": "通路寫500毫克蔓越莓萃取、五國專利益生菌、法國洛神花萼萃取。",
+                "name": "舒密護蔓越莓益生菌",
+                "price": "博客來定價 TWD 720",
+                "pricePerServing": "一般保健每日1包 TWD 24",
+                "url": "https://www.books.com.tw/products/N000694494?loc=P_0002_002"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "粉狀，30包",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫蔓越莓500毫克、NTU 101、聖潔莓萃取。成分沒有D-甘露糖。",
+                "name": "蔓越莓聖潔莓益生菌",
+                "price": "娘家官網 TWD 1280",
+                "pricePerServing": "每日1包 TWD 42.67",
+                "url": "https://www.ftvmall.com.tw/SalePage/Index/10809123"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把260億菌數寫成每包或每日。只有寫專利舒密菌時，無法和有標每包菌數的粉包比較。",
+              "若要跟我的健康日記、娘家的每日成本競爭，需要更清楚的每日2包價格，或推出每日1包的入門規格。",
+              "私密呵護宣稱應停在日常保養句子，避免把防止附著寫成對感染的效果。",
+              "每日1到2包與規格頁每日2包應在包裝寫成同一句，避免份數與每份價格對不上。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從葡萄王5月營收稿看到莓好關係新品，再對MoneyDJ同一則、方格子5月12日試吃、官網成分與momo新品標示。官網2入組網址含20260401，頁面沒有寫上市日，所以上市日仍用5月，並註明開賣可能更早。同品牌水潤極光與每日煥采C前幾日已收。",
+            "scoutDate": "2026-12-27"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫含奶製品，不適合對其過敏體質者食用。每日食用不得超過2包。",
+            "fullIngredientList": "赤藻糖醇(甜味劑)、甘露糖、蔓越莓抽出物粉末(蔓越莓抽出物、麥芽糊精)、維生素C、乳酸菌凍乾品(Lactobacillus plantarum, Pediococcus acidilactici, Lactobacillus gasseri)、二氧化矽、香料(麥芽糊精、海藻糖、香料、辛烯基丁二酸鈉澱粉)、洛神花萼萃取粉(洛神花萼萃取、碳酸鈣)、西印度櫻桃粉(西印度櫻桃濃縮汁、麥芽糊精)、柿子萃取物(海藻糖、柿子萃取物、碳酸鈉)。原文抄自葡萄王購健康2入組規格頁。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "65毫克／天。官網寫專利蔓越莓300倍濃縮，65毫克原花青素／天。",
+                "brandedIngredient": "",
+                "name": "蔓越莓原花青素"
+              },
+              {
+                "amountPerServing": "1000毫克／天。官網寫D-甘露糖1000毫克／天。",
+                "brandedIngredient": "",
+                "name": "D-甘露糖"
+              },
+              {
+                "amountPerServing": "260億。官網寫260億專利舒密菌，沒有寫是每包或每日。",
+                "brandedIngredient": "",
+                "name": "專利舒密菌"
+              },
+              {
+                "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "洛神花萼萃取物"
+              },
+              {
+                "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "柿子萃取物"
+              }
+            ],
+            "suggestedUsage": "官網規格寫每日一天2包，直接食用或搭配開水。同頁問答寫每日1到2包，每日不得超過2包。"
+          },
+          "id": "grapeking-cranberry-mannose-probiotic",
+          "images": [
+            {
+              "caption": "momo葡萄王莓好關係蔓越莓甘露糖益生菌商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i1.momoshop.com.tw/1797536786/goodsimg/0015/143/287/15143287_R_m.webp"
+            },
+            {
+              "caption": "葡萄王購健康莓好關係商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNjY4MDgzNzYvMTc5MjAzMTYwNl8yMDhiM2YxMDAyNzdhNzcyOTExZi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=7e3d56af3b6905dc"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.cna.com.tw/business/chinese/436186",
+              "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=463f1aa5-df4b-4202-9fb3-269dc455bfc1",
+              "https://vocus.cc/article/6a02f7ddfd897800012e3895"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30條",
+                "platform": "葡萄王購健康",
+                "price": 1180,
+                "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30包",
+                "platform": "momo",
+                "price": 1180,
+                "url": "https://www.momoshop.com.tw/product/15143287"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30條",
+                "platform": "friDay購物",
+                "price": 949,
+                "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年5月才被葡萄王營收稿寫成新品上市即熱銷，方格子5月12日已有試吃文，所以熱度來自母親節檔新品，不是長銷蔓越莓粉。官網定價1380元、每日2包92元，高於我的健康日記舒密護與娘家蔓越莓聖潔莓的盒裝價。差異是D-甘露糖1000毫克加上65毫克原花青素與柿子萃取，不是單方蔓越莓。機會是粉包劑型好攜帶，完整成分也抄得到。風險是私密呵護句子容易被讀成泌尿道感染療效，而且每日成本偏高。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "中央社營收稿寫新品莓好關係主打呵護女性私密，上市即搶購熱銷。",
+                "url": "https://www.cna.com.tw/business/chinese/436186"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "擁抱半半",
+                "platform": "方格子",
+                "url": "https://vocus.cc/article/6a02f7ddfd897800012e3895"
+              }
+            ],
+            "keyMessaging": "蔓越莓加D-甘露糖與舒密菌，每天兩包的女性私密粉包。",
+            "promotions": [
+              "官網這次新品嚐鮮價1180元，定價1380元。",
+              "momo這次1180元，市售價1380元。",
+              "friDay這次949元。",
+              "Yahoo購物中心2026年5月4日至11日品牌慶曾列3入組。"
+            ]
+          },
+          "names": {
+            "brand": "葡萄王",
+            "formFactor": "powder",
+            "productEn": "Grape King Cranberry D-Mannose Probiotics",
+            "productZh": "莓好關係蔓越莓甘露糖益生菌",
+            "variant": "2公克×30條"
+          },
+          "packaging": {
+            "flavours": [
+              "莓果"
+            ],
+            "formFactor": "粉狀條包",
+            "packSize": "2公克×30條",
+            "packagingNotes": "官網寫粉末2公克一條、保存期限2年、置於陰涼乾燥處。",
+            "servings": "15（每日2包）",
+            "userExperience": "方格子試吃文寫莓果口味香甜、粉末不太卡喉、撕開一小角方便食用。這是單篇試吃，不是通路星等統計。",
+            "variants": [
+              "1入組",
+              "2入組",
+              "3入組",
+              "5入組",
+              "8入組"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://ec-w.shopping.friday.tw/product/Q89182915",
+              "summary": "friDay頁寫10000+已售出、商家評價4.5。中央社寫上市即搶購熱銷，沒有公布盒數。"
+            },
+            "observedDate": "2026-12-27",
+            "rankings": [],
+            "soldCount": {
+              "count": "10000+",
+              "platform": "friDay購物",
+              "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "專利蔓越莓300倍濃縮，每日65毫克原花青素",
+              "D-甘露糖每日1000毫克",
+              "260億專利舒密菌",
+              "洛神花萼、西印度櫻桃與柿子萃取"
+            ],
+            "marketingAngle": "把蔓越莓、甘露糖與私密益生菌做成每天兩包的莓果粉。",
+            "targetAudience": "想用粉包做女性私密日常保養、並接受每日兩包的成人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30條",
+            "price": 1380,
+            "priceNote": "代表價用官網與momo市售價1380元。官網規格寫每日2包，一盒15份，每份92元。官網與momo這次1180元、friDay 949元，未當代表價。官網問答另寫每日1到2包。",
+            "pricePerServing": 92,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "方格子試吃文寫莓果口味香甜、粉末不太卡喉、小包好攜帶。這是單篇試吃，不是通路星等統計。"
+            ],
+            "observedDate": "2026-12-27",
+            "platforms": [
+              {
+                "platform": "friDay購物",
+                "rating": "4.5",
+                "ratingCount": "待確認",
+                "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+              },
+              {
+                "platform": "葡萄王購健康",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15143287"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "brand_pr",
+              "publisher": "中央社",
+              "title": "中央社葡萄王5月營收稿",
+              "url": "https://www.cna.com.tw/business/chinese/436186",
+              "whatItContributes": "5月新品莓好關係上市即熱銷。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "MoneyDJ",
+              "title": "MoneyDJ葡萄王5月營收",
+              "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=463f1aa5-df4b-4202-9fb3-269dc455bfc1",
+              "whatItContributes": "2026-06-10交叉核對5月新品上市。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "influencer",
+              "publisher": "方格子",
+              "title": "方格子莓好關係試吃文",
+              "url": "https://vocus.cc/article/6a02f7ddfd897800012e3895",
+              "whatItContributes": "2026-05-12已有試吃，交叉核對5月已上市，並提供口味體驗。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "brand_site",
+              "publisher": "葡萄王",
+              "title": "葡萄王購健康莓好關係",
+              "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics",
+              "whatItContributes": "成分、含量、食用方式、製造商與定價。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo莓好關係30包",
+              "url": "https://www.momoshop.com.tw/product/15143287",
+              "whatItContributes": "新品上市標示與通路價。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "ecommerce",
+              "publisher": "friDay購物",
+              "title": "friDay莓好關係30條",
+              "url": "https://ec-w.shopping.friday.tw/product/Q89182915",
+              "whatItContributes": "售價949元、評價4.5與10000+已售出。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "ELLE Taiwan",
+              "title": "ELLE蔓越莓益生菌選購文",
+              "url": "https://www.elle.com/tw/beauty/skin/a71566243/grape-king-cranberry-d-mannose-probiotics/",
+              "whatItContributes": "2026-06-15寫65毫克原花青素與260億舒密菌。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "中央社2026-06-12轉葡萄王5月營收稿，寫新品莓好關係蔓越莓益生菌上市即造成搶購熱銷。",
+                "url": "https://www.cna.com.tw/business/chinese/436186"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "momo",
+                "signal": "momo 30包這次促銷1180元、市售價1380元，頁面寫新品上市。",
+                "url": "https://www.momoshop.com.tw/product/15143287"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "friDay這次網路價949元，頁面寫商家評價4.5、10000+已售出。",
+                "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+              }
+            ],
+            "whyTrending": "2026年5月葡萄王營收稿寫莓好關係蔓越莓益生菌新品上市即熱銷，12月momo仍標新品上市，官網與friDay都還在賣。"
+          },
+          "vendor": {
+            "brandOwner": "葡萄王生技股份有限公司。",
+            "manufacturer": "葡萄王生技股份有限公司。官網寫製造廠商葡萄王，地址桃園市平鎮區金陵路二段402號。",
+            "taiwanImporterOrDistributor": "葡萄王生技股份有限公司。國產保健品，官網沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "補纖、幫助消化若寫成治療便秘或改善腸道疾病，有療效宣稱風險。目前讀到的是通路營養句子。",
+            "claimedBenefits": [
+              "上報寫每杯含膳食纖維6000毫克，適合外食頻繁或想於早餐、餐後補纖的消費者。",
+              "全家把蘋果順對應日常生活的補纖需求。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "全家",
+                "formFactor": "現做冰沙，一杯",
+                "isThisProduct": true,
+                "keyIngredients": "膳食纖維6000毫克。蘋果、水蜜桃、百香果。完整成分待確認。",
+                "name": "酷繽果蘋果順",
+                "price": "原價 TWD 65",
+                "pricePerServing": "TWD 65",
+                "url": "https://event.family.com.tw/frappe/index.html"
+              },
+              {
+                "brand": "奧雷特",
+                "formFactor": "瓶裝氣泡飲，200毫升",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫每瓶10公克水溶性膳食纖維。詳細成分見該產品檔。",
+                "name": "奧雷特順暢氣泡飲",
+                "price": "既有日報原價 TWD 45",
+                "pricePerServing": "TWD 45",
+                "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+              },
+              {
+                "brand": "KIRIN 麒麟",
+                "formFactor": "瓶裝飲品，500毫升",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫乳酸菌檸檬水。詳細成分見該產品檔。",
+                "name": "iMUSE乳酸菌檸檬水",
+                "price": "既有日報 TWD 45",
+                "pricePerServing": "TWD 45",
+                "url": "https://www.kirin.com.tw/products-detail.php?id=388"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把門市杯身或活動頁補上完整成分順序。只有寫水果名稱時，無法和有標纖維來源的瓶裝飲比較。",
+              "若要跟45元的瓶裝纖維飲競爭，需要更清楚的每杯價格，或把糖量27公克寫在點餐處。",
+              "補纖宣稱應停在營養補充句子，避免把順口寫成對便秘的效果。",
+              "同系列三款應在菜單寫清楚補纖、放鬆、晶亮差異，避免只靠品名。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從Dcard試喝文看到全家酷繽果，再對上報與經濟日報8月5日上市、全家含量標示。完整成分表這次沒有抄到，配方欄標待確認。同系列桑葚睏、胡蘿蔔亮這次不另收。同新聞裡的LATIB橄欖油檸檬飲前幾日已收。",
+            "scoutDate": "2026-12-27"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全家活動頁寫酷繽果含量標示。蘋果順這次沒有另列過敏原。同系列胡蘿蔔亮寫含芒果。",
+            "fullIngredientList": "待確認。新聞只寫蘋果、水蜜桃、百香果與每杯6000毫克膳食纖維，全家活動頁只列咖啡因、熱量與糖量，沒有抄到完整成分順序。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "6000毫克。上報與經濟日報都寫每杯含膳食纖維6000毫克。",
+                "brandedIngredient": "",
+                "name": "膳食纖維"
+              },
+              {
+                "amountPerServing": "待確認。新聞寫這三種水果，克數沒有寫出。",
+                "brandedIngredient": "",
+                "name": "蘋果、水蜜桃、百香果"
+              }
+            ],
+            "suggestedUsage": "全家門市現做冰沙，開賣新聞寫即飲。這次沒有讀到更細的保存方式。"
+          },
+          "id": "family-kubingo-apple-fiber",
+          "images": [
+            {
+              "caption": "上報全家酷繽果新聞圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://cdn.upmedia.mg/upfile/img/2026/0810/202608101218106090.webp"
+            },
+            {
+              "caption": "經濟日報全家酷繽果新聞圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/08/10/35215540.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=720&sl=W&fw=1050&exp=3600"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-08-05",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.upmedia.mg/tw/lifestyle/food/265807",
+              "https://money.udn.com/money/story/5612/9681371",
+              "https://www.ettoday.net/news/20260813/3218707.htm"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "一杯",
+                "platform": "全家便利商店",
+                "price": 65,
+                "url": "https://event.family.com.tw/frappe/index.html"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年8月5日才由全家推出，上報與經濟日報8月10日都寫同一天開賣，所以熱度來自超商現做冰沙新品，不是瓶裝機能飲促銷。原價65元一杯，高於奧雷特順暢氣泡飲的45元，也高於麒麟iMUSE乳酸菌檸檬水的單瓶價。差異是現做冰沙加上6000毫克膳食纖維，不是瓶裝氣泡飲。機會是超商就能完成補纖，熱量與糖量也寫得出來。風險是完整成分表這次沒有抄到，糖量27公克，補纖句子也要停在營養補充。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "上報寫全家首創機能水果冰沙酷繽果，蘋果順對應補纖。",
+                "url": "https://www.upmedia.mg/tw/lifestyle/food/265807"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "超商機能水果冰沙，蘋果順每杯6000毫克膳食纖維。",
+            "promotions": [
+              "2026年8月5日至9月1日嚐鮮價59元，原價65元。"
+            ]
+          },
+          "names": {
+            "brand": "全家",
+            "formFactor": "drink",
+            "productEn": "無英文品名。全家新聞稿只用中文品名。",
+            "productZh": "酷繽果蘋果順",
+            "variant": "現做冰沙一杯"
+          },
+          "packaging": {
+            "flavours": [
+              "蘋果順"
+            ],
+            "formFactor": "現做冰沙",
+            "packSize": "一杯",
+            "packagingNotes": "全家門市現做。活動頁寫非現場調製的成分標示請見產品包裝，這次沒有讀到預包裝版本。",
+            "servings": "1",
+            "userExperience": "Dcard留言寫蘋果的蠻好喝的。同篇試喝文寫胡蘿蔔款順口、酸味明顯。蘋果順沒有獨立星等。",
+            "variants": [
+              "蘋果順",
+              "桑葚睏",
+              "胡蘿蔔亮"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.dcard.tw/f/boba/p/262031769",
+              "summary": "Dcard 2026-08-26有酷繽果試喝文。全家與新聞沒有公布杯數。"
+            },
+            "observedDate": "2026-12-27",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全家便利商店",
+              "url": "https://event.family.com.tw/frappe/index.html"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每杯膳食纖維6000毫克",
+              "蘋果、水蜜桃、百香果冰沙",
+              "咖啡因0毫克",
+              "熱量186大卡、糖27公克"
+            ],
+            "marketingAngle": "把膳食纖維做成全家就能買的水果冰沙。",
+            "targetAudience": "想在超商買到補纖冰沙、並接受現做飲品的外食族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "一杯",
+            "price": 65,
+            "priceNote": "代表價用新聞寫的原價65元。一杯一份，每份65元。上市嚐鮮價59元至9月1日，未當代表價。",
+            "pricePerServing": 65,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "Dcard留言寫蘋果的蠻好喝的。"
+            ],
+            "observedDate": "2026-12-27",
+            "platforms": [
+              {
+                "platform": "Dcard",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.dcard.tw/f/boba/p/262031769"
+              },
+              {
+                "platform": "全家活動頁",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://event.family.com.tw/frappe/index.html"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "上報",
+              "title": "上報全家酷繽果上市",
+              "url": "https://www.upmedia.mg/tw/lifestyle/food/265807",
+              "whatItContributes": "2026-08-05起推出蘋果順，每杯6000毫克膳食纖維。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "經濟日報全家酷繽果",
+              "url": "https://money.udn.com/money/story/5612/9681371",
+              "whatItContributes": "交叉核對8月5日上市與三款名稱。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "ETtoday",
+              "title": "ETtoday全家酷繽果",
+              "url": "https://www.ettoday.net/news/20260813/3218707.htm",
+              "whatItContributes": "原價65元、嚐鮮價59元至9月1日。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "brand_site",
+              "publisher": "全家便利商店",
+              "title": "全家酷繽沙與酷繽果含量標示",
+              "url": "https://event.family.com.tw/frappe/index.html",
+              "whatItContributes": "蘋果順咖啡因、熱量與糖量。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "social",
+              "publisher": "Dcard",
+              "title": "Dcard全家紅蘿蔔酷繽果試喝",
+              "url": "https://www.dcard.tw/f/boba/p/262031769",
+              "whatItContributes": "2026-08-26試喝討論，留言寫蘋果款好喝。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "上報2026-08-10寫全家8月5日起推出酷繽果蘋果順、桑葚睏、胡蘿蔔亮，嚐鮮價59元。",
+                "url": "https://www.upmedia.mg/tw/lifestyle/food/265807"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "全家活動頁列酷繽果蘋果順，咖啡因0毫克、熱量186大卡、糖27公克。",
+                "url": "https://event.family.com.tw/frappe/index.html"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "Dcard 2026-08-26試喝文留言寫蘋果的蠻好喝的。",
+                "url": "https://www.dcard.tw/f/boba/p/262031769"
+              }
+            ],
+            "whyTrending": "2026年8月5日全家推出機能水果冰沙酷繽果，蘋果順每杯寫6000毫克膳食纖維，Dcard 8月仍有試喝討論。"
+          },
+          "vendor": {
+            "brandOwner": "全家便利商店股份有限公司。上報與經濟日報都寫全家推出。",
+            "manufacturer": "未知。這次新聞與全家活動頁沒有寫製造廠或調製配方廠。",
+            "taiwanImporterOrDistributor": "全家便利商店股份有限公司。超商現做飲品，沒有另寫進口商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "煥晶、晶亮若寫成治療眼睛疾病或改善視力，有療效宣稱風險。目前讀到的是經典風味與營養補給句子。",
+            "claimedBenefits": [
+              "風傳媒寫經典風味添加β-胡蘿蔔素，為日常營養補給增添亮點。",
+              "壹蘋寫煥晶保留令人懷念的奧雷特風味。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "奧雷特",
+                "formFactor": "瓶裝氣泡飲",
+                "isThisProduct": true,
+                "keyIngredients": "β-胡蘿蔔素。毫克與完整成分待確認。",
+                "name": "奧雷特煥晶氣泡飲",
+                "price": "原價 TWD 45",
+                "pricePerServing": "TWD 45",
+                "url": "https://www.storm.mg/article/11190748"
+              },
+              {
+                "brand": "奧雷特",
+                "formFactor": "瓶裝氣泡飲，200毫升",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫每瓶10公克水溶性膳食纖維。詳細成分見該產品檔。",
+                "name": "奧雷特順暢氣泡飲",
+                "price": "既有日報原價 TWD 45",
+                "pricePerServing": "TWD 45",
+                "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+              },
+              {
+                "brand": "奧雷特",
+                "formFactor": "瓶裝氣泡飲",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫2800毫克牛磺酸、60毫克咖啡因與B群。詳細成分見該產品檔。",
+                "name": "奧雷特強勁氣泡飲",
+                "price": "既有日報原價 TWD 45",
+                "pricePerServing": "TWD 45",
+                "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把完整成分順序與每瓶β-胡蘿蔔素毫克寫出來。只有寫添加時，無法和有標葉黃素或胡蘿蔔素的飲品比較。",
+              "若要跟同價位順暢、強勁款區隔，需要更清楚的經典風味來源，避免只靠懷舊名稱。",
+              "煥晶宣稱應停在營養補充句子，避免把名稱寫成對視力的效果。",
+              "容量與過敏原應寫在通路頁，避免只靠新聞稿溝通。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從12月奧雷特全系列新聞看到煥晶氣泡飲，再對風傳媒、街星、壹蘋同一週報導。完整成分表這次沒有抄到，配方欄標待確認。同系列順暢、強勁前幾日已收，這次只收煥晶。品牌1990年代舊品不是這次配方，所以上市日用2026年12月回歸日，不標改版。",
+            "scoutDate": "2026-12-27"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "待確認。這次沒有抄到完整過敏原標示。",
+            "fullIngredientList": "待確認。新聞只寫經典奧雷特風味添加β-胡蘿蔔素，沒有抄到完整成分順序。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "待確認。新聞寫有添加，毫克沒有寫出。",
+                "brandedIngredient": "",
+                "name": "β-胡蘿蔔素"
+              }
+            ],
+            "suggestedUsage": "新聞寫7-ELEVEN獨家販售、開瓶即飲。這次沒有讀到更細的食用警語。"
+          },
+          "id": "olatte-crystal-sparkling",
+          "images": [
+            {
+              "caption": "風傳媒奧雷特氣泡飲新聞圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://images.storm.mg/cloud/5900783a97efa928dbda4d46416f36f17665f48f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272451%2F5M24fn9yHsofYlqG1h2iRa1lwN5nuWeWCYRPyn6J.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-14",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.storm.mg/article/11190748",
+              "https://www.juksy.com/article/157940",
+              "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "單瓶",
+                "platform": "7-ELEVEN",
+                "price": 45,
+                "url": "https://www.storm.mg/article/11190748"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年12月14日才和強勁款一起在7-ELEVEN全系列上市，風傳媒與壹蘋12月14、15日都寫到，所以熱度來自經典風味回歸，不是9月順暢款的長銷。原價45元，和同系列順暢、強勁同一價格帶，也和全家酷繽果的65元冰沙不同通路。差異是經典風味加上β-胡蘿蔔素，不是膳食纖維或牛磺酸。機會是復古溝通加上超商通路。風險是完整成分與β-胡蘿蔔素毫克都沒有公開，煥晶名稱也容易被讀成護眼療效。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "風傳媒寫奧雷特煥晶氣泡飲經典風味重現，添加β-胡蘿蔔素。",
+                "url": "https://www.storm.mg/article/11190748"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "經典奧雷特風味回歸，氣泡飲添加β-胡蘿蔔素。",
+            "promotions": [
+              "上市期間嚐鮮價單瓶40元，原價45元，至2027年1月5日。"
+            ]
+          },
+          "names": {
+            "brand": "奧雷特",
+            "formFactor": "drink",
+            "productEn": "無英文品名。這次新聞稿只用中文品名。",
+            "productZh": "奧雷特煥晶氣泡飲",
+            "variant": "氣泡飲單瓶"
+          },
+          "packaging": {
+            "flavours": [
+              "經典奧雷特風味"
+            ],
+            "formFactor": "瓶裝氣泡飲",
+            "packSize": "單瓶",
+            "packagingNotes": "新聞寫7-ELEVEN獨家。這次沒有讀到容量毫升與瓶身材質。",
+            "servings": "1",
+            "userExperience": "待確認。這次沒有讀到公開買家評價。",
+            "variants": [
+              "單瓶"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.storm.mg/article/11190748",
+              "summary": "12月14日至15日有風傳媒、街星、壹蘋、波波黛莉轉載。新聞沒有公布銷量。"
+            },
+            "observedDate": "2026-12-27",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "7-ELEVEN",
+              "url": "https://www.storm.mg/article/11190748"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "經典奧雷特風味回歸",
+              "添加β-胡蘿蔔素",
+              "7-ELEVEN獨家",
+              "原價45元"
+            ],
+            "marketingAngle": "把1990年代經典飲料做成加了β-胡蘿蔔素的超商氣泡飲。",
+            "targetAudience": "記得1990年代奧雷特、並想在超商買經典風味氣泡飲的消費者。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "單瓶",
+            "price": 45,
+            "priceNote": "代表價用新聞寫的原價45元。一瓶一份，每份45元。上市嚐鮮價40元至2027年1月5日，未當代表價。這次沒有讀到容量毫升。",
+            "pricePerServing": 45,
+            "servings": 1
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-27",
+            "platforms": [
+              {
+                "platform": "風傳媒",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.storm.mg/article/11190748"
+              },
+              {
+                "platform": "壹蘋新聞網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "風傳媒",
+              "title": "風傳媒奧雷特氣泡飲回歸",
+              "url": "https://www.storm.mg/article/11190748",
+              "whatItContributes": "2026-12-14即日起7-ELEVEN販售煥晶氣泡飲，原價45元、嚐鮮價40元。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "JUKSY 街星",
+              "title": "街星奧雷特氣泡飲全系列",
+              "url": "https://www.juksy.com/article/157940",
+              "whatItContributes": "2026-12-14交叉核對三款即日起上市。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "壹蘋新聞網",
+              "title": "壹蘋奧雷特三款氣泡飲",
+              "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+              "whatItContributes": "2026-12-15寫煥晶添加β-胡蘿蔔素，並回述9月已推出順暢款。"
+            },
+            {
+              "accessed": "2026-12-27",
+              "channel": "launch_news",
+              "publisher": "PopDaily 波波黛莉",
+              "title": "波波黛莉奧雷特氣泡飲",
+              "url": "https://www.popdaily.com.tw/press/1691440",
+              "whatItContributes": "2026-12-14交叉核對全系列與嚐鮮價。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "風傳媒2026-12-14寫奧雷特煥晶氣泡飲即日起在7-ELEVEN販售，原價45元、嚐鮮價40元。",
+                "url": "https://www.storm.mg/article/11190748"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "壹蘋2026-12-15寫煥晶是經典風味回歸款，添加β-胡蘿蔔素，全系列7-ELEVEN獨賣。",
+                "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+              },
+              {
+                "observedDate": "2026-12-27",
+                "platform": "other",
+                "signal": "街星2026-12-14寫強勁、煥晶、順暢三款即日起7-ELEVEN獨家上市。",
+                "url": "https://www.juksy.com/article/157940"
+              }
+            ],
+            "whyTrending": "2026年12月14日奧雷特在7-ELEVEN推出煥晶氣泡飲，經典風味加上β-胡蘿蔔素，全系列嚐鮮價40元。"
+          },
+          "vendor": {
+            "brandOwner": "統一企業股份有限公司。既有日報寫奧雷特商標權人為統一企業，2026-09-03 ETtoday廣編寫圖文由統一提供。",
+            "manufacturer": "未知個別工廠名。這次12月新聞沒有寫製造廠。",
+            "taiwanImporterOrDistributor": "統一企業股份有限公司。國產飲料，沒有另寫進口商。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-27 保健新品"
+    },
+    {
+      "channelsCovered": [
+        "news",
+        "ecommerce",
         "brand_pr"
       ],
       "date": "2026-12-26",
@@ -27934,6 +29433,325 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "提升靈活度、90天有效若寫成治療關節疾病或改善行動障礙，有療效宣稱風險。目前讀到的是品牌新聞句子。",
+        "claimedBenefits": [
+          "民視寫足量40毫克UC-II，國際期刊證實90天有效提升靈活度。",
+          "民視寫高含量鈣與鎂，維持骨骼正常發育。",
+          "民視寫乳清蛋白可用於肌肉生長與組織修復。",
+          "民視寫維生素B6增進神經系統健康。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "挺立",
+            "formFactor": "粉狀，22入",
+            "isThisProduct": true,
+            "keyIngredients": "UC-II 40毫克、鈣50毫克、鎂58.5毫克、蛋白質0.3公克、B6 1.25毫克。",
+            "name": "UCII全效行動精華粉",
+            "price": "momo市售價 TWD 999",
+            "pricePerServing": "TWD 45.41",
+            "url": "https://www.momoshop.com.tw/product/15588321"
+          },
+          {
+            "brand": "船井生醫",
+            "formFactor": "錠劑，30顆",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫UC-II 42毫克，加玻尿酸、軟骨素、MSM、紅薑萃取。",
+            "name": "UC-II關健對策EX錠",
+            "price": "momo這次約 TWD 1428",
+            "pricePerServing": "約 TWD 47.60",
+            "url": "https://www.momoshop.com.tw/product/14127705"
+          },
+          {
+            "brand": "志瑞亞 Zeria",
+            "formFactor": "錠劑",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫豬軟骨萃取軟骨素。詳細成分見該產品檔。",
+            "name": "穩固關豬軟骨萃取軟骨素",
+            "price": "既有日報通路價",
+            "pricePerServing": "待確認",
+            "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每包乳清蛋白毫克寫清楚。營養標示只有0.3公克蛋白質時，無法和有標蛋白克數的粉包比較。",
+          "若要跟船井UC-II錠的每日成本競爭，需要更清楚的每份價格，或把22入盒做成較低的入門價。",
+          "關鍵靈活宣稱應停在營養補充句子，避免把90天研究寫成對關節疾病的效果。",
+          "粉劑是差異點，包裝應同時寫清楚牛乳過敏原與非素食。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從民視10月1日新品報導看到挺立UC-II全效行動力精華粉，再對東森隔日同一則、全聯10月13日首次出現、momo新品標示與營養標示。同品牌既有UC-II錠這次不收。",
+        "scoutDate": "2026-12-27"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全聯寫非素食。成分含牛乳、葵花卵磷脂。對雞肉與禽類嚴重過敏者需留意。不建議孕婦及授乳婦女自行食用。",
+        "fullIngredientList": "乳糖粉(乳糖、麥芽糊精)、葡萄糖、全脂奶粉、牛乳清蛋白粉(牛乳清蛋白、葵花卵磷脂)、碳酸鈣、氧化鎂、香草香料粉(葡萄糖、香料、二氧化矽)、赤藻糖醇(甜味劑)、二氧化矽、UC-II®雞軟骨粉(雞軟骨粉(含非變性第二型膠原蛋白)、氯化鉀)、DL-蘋果酸、牛奶香料粉(乳糖、丙二醇、二氧化矽、香料)、鹽酸吡哆辛(維生素B6)、膽鈣化醇(維生素D3)(辛烯基丁二酸鈉澱粉、蔗糖、維生素C (抗氧化劑)、中鏈三酸甘油酯、二氧化矽、維生素E (抗氧化劑)、維生素D3)、葉酸、氰鈷胺明(維生素B12)。原文抄自全聯全電商與大樹。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "40毫克。民視與全聯都寫足量40毫克。",
+            "brandedIngredient": "UC-II®",
+            "name": "UC-II非變性第二型膠原蛋白"
+          },
+          {
+            "amountPerServing": "50毫克。全聯營養標示每份2.5公克。",
+            "brandedIngredient": "",
+            "name": "鈣"
+          },
+          {
+            "amountPerServing": "58.5毫克。全聯營養標示每份2.5公克。",
+            "brandedIngredient": "",
+            "name": "鎂"
+          },
+          {
+            "amountPerServing": "0.3公克。全聯營養標示每份2.5公克。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "1.25毫克。全聯營養標示。",
+            "brandedIngredient": "",
+            "name": "維生素B6"
+          }
+        ],
+        "suggestedUsage": "全聯與大樹都寫每天食用1包，可直接入口或配開水，一日請勿超過1包。"
+      },
+      "id": "caltrate-ucii-action-powder",
+      "images": [
+        {
+          "caption": "momo挺立UCII全效行動精華粉商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i4.momoshop.com.tw/1790932840/goodsimg/0015/588/321/15588321_R_m.webp"
+        },
+        {
+          "caption": "全聯全電商挺立UCII全效行動精華粉商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/T00520016/903576bff03e4cd596902c6f3be5bc07.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10-01",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ftvnews.com.tw/news/detail/2026A01W0484",
+          "https://news.ebc.net.tw/news/living/573853",
+          "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "22入",
+            "platform": "momo",
+            "price": 948,
+            "url": "https://www.momoshop.com.tw/product/15588321"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "2.5公克×22入",
+            "platform": "全聯全電商",
+            "price": 949,
+            "url": "https://pxbox.es.pxmart.com.tw/product/989158"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "22入",
+            "platform": "大樹健康購物網",
+            "price": 949,
+            "url": "https://shop.greattree.com.tw/product?SaleID=2610160027"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年10月1日才由民視寫成全新推出，東森10月2日同一則新品稿交叉，全聯10月13日才首次出現，所以熱度來自粉劑新品，不是挺立既有UC-II錠的長銷。市售價999元、每日1包約45.41元，高於一般UC-II錠把單盒價攤到每日40毫克的成本，也和船井關健對策EX錠落在不同劑型。差異是2.5公克隨身粉加上鈣、鎂、乳清蛋白與B6，不是單方UC-II錠。機會是吞錠困難的熟齡族可以一口吃完，完整成分與營養標示也抄得到。風險是每包蛋白質只有0.3公克，和新聞寫的優質乳清蛋白落差很大，關鍵靈活句子也容易被讀成療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "民視報導寫挺立首創UC-II全效行動力精華粉，關鍵、骨骼、肌肉、神經一次顧。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "一包到位的UC-II行動力精華粉，香草牛奶風味，不用配水。",
+        "promotions": [
+          "momo這次促銷948元，市售價999元。",
+          "全聯這次949元。",
+          "大樹這次949元，原價979元。"
+        ]
+      },
+      "names": {
+        "brand": "挺立",
+        "formFactor": "powder",
+        "productEn": "Caltrate UC-II Full Action Powder",
+        "productZh": "UCII全效行動精華粉",
+        "variant": "2.5公克×22入，香草牛奶風味"
+      },
+      "packaging": {
+        "flavours": [
+          "香草牛奶"
+        ],
+        "formFactor": "粉狀隨身包",
+        "packSize": "2.5公克×22入",
+        "packagingNotes": "全聯寫每包2.5公克。開封後請冷藏並儘快食用。",
+        "servings": "22（每日1包）",
+        "userExperience": "民視引述體驗者寫粉末很細、滑順、不會結塊。這是新聞稿體驗句，通路這次沒有讀到公開星等。",
+        "variants": [
+          "22入盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.momoshop.com.tw/product/15588321",
+          "summary": "momo這次仍標新品上市。民視與東森有新品稿，沒有公布銷量。"
+        },
+        "observedDate": "2026-12-27",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15588321"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包40毫克UC-II非變性第二型膠原蛋白",
+          "鈣50毫克、鎂58.5毫克",
+          "乳清蛋白與維生素B6、D3、葉酸、B12",
+          "2.5公克隨身包，可直接入口"
+        ],
+        "marketingAngle": "把UC-II從錠劑改成一包到位的香草牛奶粉。",
+        "targetAudience": "想用不需吞錠的隨身粉、並同時在意關鍵、骨骼、肌肉與神經營養的熟齡族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "22入",
+        "price": 999,
+        "priceNote": "代表價用momo市售價999元。每日1包，一盒22份，每份約45.41元。momo這次948元、全聯949元、大樹949元，未當代表價。",
+        "pricePerServing": 45.41,
+        "servings": 22
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "民視引述體驗者寫粉末很細、入口滑順、無顆粒感。這是新聞稿體驗句，不是通路星等。"
+        ],
+        "observedDate": "2026-12-27",
+        "platforms": [
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15588321"
+          },
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://pxbox.es.pxmart.com.tw/product/989158"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "民視新聞網",
+          "title": "民視挺立UC-II全效行動力精華粉報導",
+          "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484",
+          "whatItContributes": "2026-10-01新品報導、40毫克UC-II與食用情境。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "東森新聞",
+          "title": "東森挺立UC-II全效行動力精華粉報導",
+          "url": "https://news.ebc.net.tw/news/living/573853",
+          "whatItContributes": "2026-10-02交叉核對同一則新品。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商挺立UCII全效行動精華粉",
+          "url": "https://pxbox.es.pxmart.com.tw/product/989158",
+          "whatItContributes": "完整成分、營養標示、負責廠商與949元售價。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo挺立UCII全效行動精華粉",
+          "url": "https://www.momoshop.com.tw/product/15588321",
+          "whatItContributes": "新品上市標示、市售價999元與這次948元。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "雷不雷",
+          "title": "雷不雷全聯挺立UCII全效行動精華粉",
+          "url": "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5",
+          "whatItContributes": "全聯官網2026-10-13首次出現。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "大樹健康購物網",
+          "title": "大樹挺立UC-II全效行動精華粉",
+          "url": "https://shop.greattree.com.tw/product?SaleID=2610160027",
+          "whatItContributes": "成分順序、食用方式與國內負責廠商。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "民視2026-10-01寫挺立推出全新UC-II全效行動力精華粉，每包40毫克UC-II。",
+            "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "momo",
+            "signal": "momo 22入盒這次促銷948元、市售價999元，頁面寫新品上市。",
+            "url": "https://www.momoshop.com.tw/product/15588321"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "雷不雷寫全聯官網2026-10-13首次出現，這次售價948元。",
+            "url": "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5"
+          }
+        ],
+        "whyTrending": "2026年10月1日民視寫挺立推出全新UC-II全效行動力精華粉，10月13日全聯官網首次出現，12月momo仍標新品上市。"
+      },
+      "vendor": {
+        "brandOwner": "挺立。台灣通路寫美商百豐生醫股份有限公司台灣分公司為國內負責廠商。",
+        "manufacturer": "美商百豐生醫股份有限公司台灣分公司。全聯全電商把這家同時寫成製造廠商與國內負責廠商，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "美商百豐生醫股份有限公司台灣分公司。大樹與全聯都寫這家，地址台北市忠孝西路一段66號24樓。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "幫助入睡、7天有感若寫成治療失眠或改善睡眠疾病，有療效宣稱風險。目前讀到的是品牌體驗句子。",
         "claimedBenefits": [
           "官網寫幫助入睡、調節生理機能。",
@@ -31991,6 +33809,286 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "補纖、幫助消化若寫成治療便秘或改善腸道疾病，有療效宣稱風險。目前讀到的是通路營養句子。",
+        "claimedBenefits": [
+          "上報寫每杯含膳食纖維6000毫克，適合外食頻繁或想於早餐、餐後補纖的消費者。",
+          "全家把蘋果順對應日常生活的補纖需求。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "全家",
+            "formFactor": "現做冰沙，一杯",
+            "isThisProduct": true,
+            "keyIngredients": "膳食纖維6000毫克。蘋果、水蜜桃、百香果。完整成分待確認。",
+            "name": "酷繽果蘋果順",
+            "price": "原價 TWD 65",
+            "pricePerServing": "TWD 65",
+            "url": "https://event.family.com.tw/frappe/index.html"
+          },
+          {
+            "brand": "奧雷特",
+            "formFactor": "瓶裝氣泡飲，200毫升",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫每瓶10公克水溶性膳食纖維。詳細成分見該產品檔。",
+            "name": "奧雷特順暢氣泡飲",
+            "price": "既有日報原價 TWD 45",
+            "pricePerServing": "TWD 45",
+            "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+          },
+          {
+            "brand": "KIRIN 麒麟",
+            "formFactor": "瓶裝飲品，500毫升",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫乳酸菌檸檬水。詳細成分見該產品檔。",
+            "name": "iMUSE乳酸菌檸檬水",
+            "price": "既有日報 TWD 45",
+            "pricePerServing": "TWD 45",
+            "url": "https://www.kirin.com.tw/products-detail.php?id=388"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把門市杯身或活動頁補上完整成分順序。只有寫水果名稱時，無法和有標纖維來源的瓶裝飲比較。",
+          "若要跟45元的瓶裝纖維飲競爭，需要更清楚的每杯價格，或把糖量27公克寫在點餐處。",
+          "補纖宣稱應停在營養補充句子，避免把順口寫成對便秘的效果。",
+          "同系列三款應在菜單寫清楚補纖、放鬆、晶亮差異，避免只靠品名。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從Dcard試喝文看到全家酷繽果，再對上報與經濟日報8月5日上市、全家含量標示。完整成分表這次沒有抄到，配方欄標待確認。同系列桑葚睏、胡蘿蔔亮這次不另收。同新聞裡的LATIB橄欖油檸檬飲前幾日已收。",
+        "scoutDate": "2026-12-27"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全家活動頁寫酷繽果含量標示。蘋果順這次沒有另列過敏原。同系列胡蘿蔔亮寫含芒果。",
+        "fullIngredientList": "待確認。新聞只寫蘋果、水蜜桃、百香果與每杯6000毫克膳食纖維，全家活動頁只列咖啡因、熱量與糖量，沒有抄到完整成分順序。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "6000毫克。上報與經濟日報都寫每杯含膳食纖維6000毫克。",
+            "brandedIngredient": "",
+            "name": "膳食纖維"
+          },
+          {
+            "amountPerServing": "待確認。新聞寫這三種水果，克數沒有寫出。",
+            "brandedIngredient": "",
+            "name": "蘋果、水蜜桃、百香果"
+          }
+        ],
+        "suggestedUsage": "全家門市現做冰沙，開賣新聞寫即飲。這次沒有讀到更細的保存方式。"
+      },
+      "id": "family-kubingo-apple-fiber",
+      "images": [
+        {
+          "caption": "上報全家酷繽果新聞圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://cdn.upmedia.mg/upfile/img/2026/0810/202608101218106090.webp"
+        },
+        {
+          "caption": "經濟日報全家酷繽果新聞圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/08/10/35215540.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=720&sl=W&fw=1050&exp=3600"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-08-05",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.upmedia.mg/tw/lifestyle/food/265807",
+          "https://money.udn.com/money/story/5612/9681371",
+          "https://www.ettoday.net/news/20260813/3218707.htm"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "一杯",
+            "platform": "全家便利商店",
+            "price": 65,
+            "url": "https://event.family.com.tw/frappe/index.html"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年8月5日才由全家推出，上報與經濟日報8月10日都寫同一天開賣，所以熱度來自超商現做冰沙新品，不是瓶裝機能飲促銷。原價65元一杯，高於奧雷特順暢氣泡飲的45元，也高於麒麟iMUSE乳酸菌檸檬水的單瓶價。差異是現做冰沙加上6000毫克膳食纖維，不是瓶裝氣泡飲。機會是超商就能完成補纖，熱量與糖量也寫得出來。風險是完整成分表這次沒有抄到，糖量27公克，補纖句子也要停在營養補充。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "上報寫全家首創機能水果冰沙酷繽果，蘋果順對應補纖。",
+            "url": "https://www.upmedia.mg/tw/lifestyle/food/265807"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "超商機能水果冰沙，蘋果順每杯6000毫克膳食纖維。",
+        "promotions": [
+          "2026年8月5日至9月1日嚐鮮價59元，原價65元。"
+        ]
+      },
+      "names": {
+        "brand": "全家",
+        "formFactor": "drink",
+        "productEn": "無英文品名。全家新聞稿只用中文品名。",
+        "productZh": "酷繽果蘋果順",
+        "variant": "現做冰沙一杯"
+      },
+      "packaging": {
+        "flavours": [
+          "蘋果順"
+        ],
+        "formFactor": "現做冰沙",
+        "packSize": "一杯",
+        "packagingNotes": "全家門市現做。活動頁寫非現場調製的成分標示請見產品包裝，這次沒有讀到預包裝版本。",
+        "servings": "1",
+        "userExperience": "Dcard留言寫蘋果的蠻好喝的。同篇試喝文寫胡蘿蔔款順口、酸味明顯。蘋果順沒有獨立星等。",
+        "variants": [
+          "蘋果順",
+          "桑葚睏",
+          "胡蘿蔔亮"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.dcard.tw/f/boba/p/262031769",
+          "summary": "Dcard 2026-08-26有酷繽果試喝文。全家與新聞沒有公布杯數。"
+        },
+        "observedDate": "2026-12-27",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全家便利商店",
+          "url": "https://event.family.com.tw/frappe/index.html"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每杯膳食纖維6000毫克",
+          "蘋果、水蜜桃、百香果冰沙",
+          "咖啡因0毫克",
+          "熱量186大卡、糖27公克"
+        ],
+        "marketingAngle": "把膳食纖維做成全家就能買的水果冰沙。",
+        "targetAudience": "想在超商買到補纖冰沙、並接受現做飲品的外食族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "一杯",
+        "price": 65,
+        "priceNote": "代表價用新聞寫的原價65元。一杯一份，每份65元。上市嚐鮮價59元至9月1日，未當代表價。",
+        "pricePerServing": 65,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "Dcard留言寫蘋果的蠻好喝的。"
+        ],
+        "observedDate": "2026-12-27",
+        "platforms": [
+          {
+            "platform": "Dcard",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.dcard.tw/f/boba/p/262031769"
+          },
+          {
+            "platform": "全家活動頁",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://event.family.com.tw/frappe/index.html"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "上報",
+          "title": "上報全家酷繽果上市",
+          "url": "https://www.upmedia.mg/tw/lifestyle/food/265807",
+          "whatItContributes": "2026-08-05起推出蘋果順，每杯6000毫克膳食纖維。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "經濟日報全家酷繽果",
+          "url": "https://money.udn.com/money/story/5612/9681371",
+          "whatItContributes": "交叉核對8月5日上市與三款名稱。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "ETtoday",
+          "title": "ETtoday全家酷繽果",
+          "url": "https://www.ettoday.net/news/20260813/3218707.htm",
+          "whatItContributes": "原價65元、嚐鮮價59元至9月1日。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "brand_site",
+          "publisher": "全家便利商店",
+          "title": "全家酷繽沙與酷繽果含量標示",
+          "url": "https://event.family.com.tw/frappe/index.html",
+          "whatItContributes": "蘋果順咖啡因、熱量與糖量。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "social",
+          "publisher": "Dcard",
+          "title": "Dcard全家紅蘿蔔酷繽果試喝",
+          "url": "https://www.dcard.tw/f/boba/p/262031769",
+          "whatItContributes": "2026-08-26試喝討論，留言寫蘋果款好喝。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "上報2026-08-10寫全家8月5日起推出酷繽果蘋果順、桑葚睏、胡蘿蔔亮，嚐鮮價59元。",
+            "url": "https://www.upmedia.mg/tw/lifestyle/food/265807"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "全家活動頁列酷繽果蘋果順，咖啡因0毫克、熱量186大卡、糖27公克。",
+            "url": "https://event.family.com.tw/frappe/index.html"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "Dcard 2026-08-26試喝文留言寫蘋果的蠻好喝的。",
+            "url": "https://www.dcard.tw/f/boba/p/262031769"
+          }
+        ],
+        "whyTrending": "2026年8月5日全家推出機能水果冰沙酷繽果，蘋果順每杯寫6000毫克膳食纖維，Dcard 8月仍有試喝討論。"
+      },
+      "vendor": {
+        "brandOwner": "全家便利商店股份有限公司。上報與經濟日報都寫全家推出。",
+        "manufacturer": "未知。這次新聞與全家活動頁沒有寫製造廠或調製配方廠。",
+        "taiwanImporterOrDistributor": "全家便利商店股份有限公司。超商現做飲品，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "促進新陳代謝、調整體質、養顏若寫成治療貧血或補血，有療效宣稱風險。B12與鐵的毫克這次沒有在文字標示看到。",
         "claimedBenefits": [
           "官網說微藻鐵養顏美容好氣色、微藻鎂調節生理機能、膳食纖維使排便順暢。",
@@ -35086,6 +37184,349 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "葡萄王生技股份有限公司",
         "manufacturer": "葡萄王生技股份有限公司",
         "taiwanImporterOrDistributor": "葡萄王生技股份有限公司"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "防止附著、私密呵護若寫成治療或預防泌尿道感染，有療效宣稱風險。目前讀到的是品牌與媒體保養句子。",
+        "claimedBenefits": [
+          "官網寫蔓越莓搭配D-甘露糖與益生菌，作為日常呵護保養。",
+          "ELLE寫65毫克A型原花青素深度阻斷、防止附著。",
+          "官網寫柿子萃取物清新好狀態。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "葡萄王",
+            "formFactor": "粉狀，30條",
+            "isThisProduct": true,
+            "keyIngredients": "原花青素65毫克／天、D-甘露糖1000毫克／天、260億舒密菌。",
+            "name": "莓好關係蔓越莓甘露糖益生菌",
+            "price": "官網定價 TWD 1380",
+            "pricePerServing": "每日2包 TWD 92",
+            "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics"
+          },
+          {
+            "brand": "我的健康日記",
+            "formFactor": "粉狀，30入",
+            "isThisProduct": false,
+            "keyIngredients": "通路寫500毫克蔓越莓萃取、五國專利益生菌、法國洛神花萼萃取。",
+            "name": "舒密護蔓越莓益生菌",
+            "price": "博客來定價 TWD 720",
+            "pricePerServing": "一般保健每日1包 TWD 24",
+            "url": "https://www.books.com.tw/products/N000694494?loc=P_0002_002"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "粉狀，30包",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫蔓越莓500毫克、NTU 101、聖潔莓萃取。成分沒有D-甘露糖。",
+            "name": "蔓越莓聖潔莓益生菌",
+            "price": "娘家官網 TWD 1280",
+            "pricePerServing": "每日1包 TWD 42.67",
+            "url": "https://www.ftvmall.com.tw/SalePage/Index/10809123"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把260億菌數寫成每包或每日。只有寫專利舒密菌時，無法和有標每包菌數的粉包比較。",
+          "若要跟我的健康日記、娘家的每日成本競爭，需要更清楚的每日2包價格，或推出每日1包的入門規格。",
+          "私密呵護宣稱應停在日常保養句子，避免把防止附著寫成對感染的效果。",
+          "每日1到2包與規格頁每日2包應在包裝寫成同一句，避免份數與每份價格對不上。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從葡萄王5月營收稿看到莓好關係新品，再對MoneyDJ同一則、方格子5月12日試吃、官網成分與momo新品標示。官網2入組網址含20260401，頁面沒有寫上市日，所以上市日仍用5月，並註明開賣可能更早。同品牌水潤極光與每日煥采C前幾日已收。",
+        "scoutDate": "2026-12-27"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫含奶製品，不適合對其過敏體質者食用。每日食用不得超過2包。",
+        "fullIngredientList": "赤藻糖醇(甜味劑)、甘露糖、蔓越莓抽出物粉末(蔓越莓抽出物、麥芽糊精)、維生素C、乳酸菌凍乾品(Lactobacillus plantarum, Pediococcus acidilactici, Lactobacillus gasseri)、二氧化矽、香料(麥芽糊精、海藻糖、香料、辛烯基丁二酸鈉澱粉)、洛神花萼萃取粉(洛神花萼萃取、碳酸鈣)、西印度櫻桃粉(西印度櫻桃濃縮汁、麥芽糊精)、柿子萃取物(海藻糖、柿子萃取物、碳酸鈉)。原文抄自葡萄王購健康2入組規格頁。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "65毫克／天。官網寫專利蔓越莓300倍濃縮，65毫克原花青素／天。",
+            "brandedIngredient": "",
+            "name": "蔓越莓原花青素"
+          },
+          {
+            "amountPerServing": "1000毫克／天。官網寫D-甘露糖1000毫克／天。",
+            "brandedIngredient": "",
+            "name": "D-甘露糖"
+          },
+          {
+            "amountPerServing": "260億。官網寫260億專利舒密菌，沒有寫是每包或每日。",
+            "brandedIngredient": "",
+            "name": "專利舒密菌"
+          },
+          {
+            "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "洛神花萼萃取物"
+          },
+          {
+            "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "柿子萃取物"
+          }
+        ],
+        "suggestedUsage": "官網規格寫每日一天2包，直接食用或搭配開水。同頁問答寫每日1到2包，每日不得超過2包。"
+      },
+      "id": "grapeking-cranberry-mannose-probiotic",
+      "images": [
+        {
+          "caption": "momo葡萄王莓好關係蔓越莓甘露糖益生菌商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i1.momoshop.com.tw/1797536786/goodsimg/0015/143/287/15143287_R_m.webp"
+        },
+        {
+          "caption": "葡萄王購健康莓好關係商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNjY4MDgzNzYvMTc5MjAzMTYwNl8yMDhiM2YxMDAyNzdhNzcyOTExZi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=7e3d56af3b6905dc"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.cna.com.tw/business/chinese/436186",
+          "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=463f1aa5-df4b-4202-9fb3-269dc455bfc1",
+          "https://vocus.cc/article/6a02f7ddfd897800012e3895"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30條",
+            "platform": "葡萄王購健康",
+            "price": 1180,
+            "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30包",
+            "platform": "momo",
+            "price": 1180,
+            "url": "https://www.momoshop.com.tw/product/15143287"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30條",
+            "platform": "friDay購物",
+            "price": 949,
+            "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年5月才被葡萄王營收稿寫成新品上市即熱銷，方格子5月12日已有試吃文，所以熱度來自母親節檔新品，不是長銷蔓越莓粉。官網定價1380元、每日2包92元，高於我的健康日記舒密護與娘家蔓越莓聖潔莓的盒裝價。差異是D-甘露糖1000毫克加上65毫克原花青素與柿子萃取，不是單方蔓越莓。機會是粉包劑型好攜帶，完整成分也抄得到。風險是私密呵護句子容易被讀成泌尿道感染療效，而且每日成本偏高。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "中央社營收稿寫新品莓好關係主打呵護女性私密，上市即搶購熱銷。",
+            "url": "https://www.cna.com.tw/business/chinese/436186"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "擁抱半半",
+            "platform": "方格子",
+            "url": "https://vocus.cc/article/6a02f7ddfd897800012e3895"
+          }
+        ],
+        "keyMessaging": "蔓越莓加D-甘露糖與舒密菌，每天兩包的女性私密粉包。",
+        "promotions": [
+          "官網這次新品嚐鮮價1180元，定價1380元。",
+          "momo這次1180元，市售價1380元。",
+          "friDay這次949元。",
+          "Yahoo購物中心2026年5月4日至11日品牌慶曾列3入組。"
+        ]
+      },
+      "names": {
+        "brand": "葡萄王",
+        "formFactor": "powder",
+        "productEn": "Grape King Cranberry D-Mannose Probiotics",
+        "productZh": "莓好關係蔓越莓甘露糖益生菌",
+        "variant": "2公克×30條"
+      },
+      "packaging": {
+        "flavours": [
+          "莓果"
+        ],
+        "formFactor": "粉狀條包",
+        "packSize": "2公克×30條",
+        "packagingNotes": "官網寫粉末2公克一條、保存期限2年、置於陰涼乾燥處。",
+        "servings": "15（每日2包）",
+        "userExperience": "方格子試吃文寫莓果口味香甜、粉末不太卡喉、撕開一小角方便食用。這是單篇試吃，不是通路星等統計。",
+        "variants": [
+          "1入組",
+          "2入組",
+          "3入組",
+          "5入組",
+          "8入組"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://ec-w.shopping.friday.tw/product/Q89182915",
+          "summary": "friDay頁寫10000+已售出、商家評價4.5。中央社寫上市即搶購熱銷，沒有公布盒數。"
+        },
+        "observedDate": "2026-12-27",
+        "rankings": [],
+        "soldCount": {
+          "count": "10000+",
+          "platform": "friDay購物",
+          "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "專利蔓越莓300倍濃縮，每日65毫克原花青素",
+          "D-甘露糖每日1000毫克",
+          "260億專利舒密菌",
+          "洛神花萼、西印度櫻桃與柿子萃取"
+        ],
+        "marketingAngle": "把蔓越莓、甘露糖與私密益生菌做成每天兩包的莓果粉。",
+        "targetAudience": "想用粉包做女性私密日常保養、並接受每日兩包的成人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30條",
+        "price": 1380,
+        "priceNote": "代表價用官網與momo市售價1380元。官網規格寫每日2包，一盒15份，每份92元。官網與momo這次1180元、friDay 949元，未當代表價。官網問答另寫每日1到2包。",
+        "pricePerServing": 92,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "方格子試吃文寫莓果口味香甜、粉末不太卡喉、小包好攜帶。這是單篇試吃，不是通路星等統計。"
+        ],
+        "observedDate": "2026-12-27",
+        "platforms": [
+          {
+            "platform": "friDay購物",
+            "rating": "4.5",
+            "ratingCount": "待確認",
+            "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+          },
+          {
+            "platform": "葡萄王購健康",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15143287"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "brand_pr",
+          "publisher": "中央社",
+          "title": "中央社葡萄王5月營收稿",
+          "url": "https://www.cna.com.tw/business/chinese/436186",
+          "whatItContributes": "5月新品莓好關係上市即熱銷。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "MoneyDJ",
+          "title": "MoneyDJ葡萄王5月營收",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=463f1aa5-df4b-4202-9fb3-269dc455bfc1",
+          "whatItContributes": "2026-06-10交叉核對5月新品上市。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "influencer",
+          "publisher": "方格子",
+          "title": "方格子莓好關係試吃文",
+          "url": "https://vocus.cc/article/6a02f7ddfd897800012e3895",
+          "whatItContributes": "2026-05-12已有試吃，交叉核對5月已上市，並提供口味體驗。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "brand_site",
+          "publisher": "葡萄王",
+          "title": "葡萄王購健康莓好關係",
+          "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics",
+          "whatItContributes": "成分、含量、食用方式、製造商與定價。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo莓好關係30包",
+          "url": "https://www.momoshop.com.tw/product/15143287",
+          "whatItContributes": "新品上市標示與通路價。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "friDay購物",
+          "title": "friDay莓好關係30條",
+          "url": "https://ec-w.shopping.friday.tw/product/Q89182915",
+          "whatItContributes": "售價949元、評價4.5與10000+已售出。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "ELLE Taiwan",
+          "title": "ELLE蔓越莓益生菌選購文",
+          "url": "https://www.elle.com/tw/beauty/skin/a71566243/grape-king-cranberry-d-mannose-probiotics/",
+          "whatItContributes": "2026-06-15寫65毫克原花青素與260億舒密菌。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "中央社2026-06-12轉葡萄王5月營收稿，寫新品莓好關係蔓越莓益生菌上市即造成搶購熱銷。",
+            "url": "https://www.cna.com.tw/business/chinese/436186"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "momo",
+            "signal": "momo 30包這次促銷1180元、市售價1380元，頁面寫新品上市。",
+            "url": "https://www.momoshop.com.tw/product/15143287"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "friDay這次網路價949元，頁面寫商家評價4.5、10000+已售出。",
+            "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+          }
+        ],
+        "whyTrending": "2026年5月葡萄王營收稿寫莓好關係蔓越莓益生菌新品上市即熱銷，12月momo仍標新品上市，官網與friDay都還在賣。"
+      },
+      "vendor": {
+        "brandOwner": "葡萄王生技股份有限公司。",
+        "manufacturer": "葡萄王生技股份有限公司。官網寫製造廠商葡萄王，地址桃園市平鎮區金陵路二段402號。",
+        "taiwanImporterOrDistributor": "葡萄王生技股份有限公司。國產保健品，官網沒有另寫進口商。"
       }
     },
     {
@@ -42343,6 +44784,290 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "澎彈、透亮、光感若寫成治療斑點或改變膚質疾病，有療效宣稱風險。目前讀到的是通路保養句子。",
+        "claimedBenefits": [
+          "屈臣氏寫PDRN澎彈膠原感。",
+          "屈臣氏寫穀胱甘肽閃耀光感。",
+          "屈臣氏寫doubleNUTRI專利微脂化技術提升吸收。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "活沛多 NutriPlus",
+            "formFactor": "飲品，10包",
+            "isThisProduct": true,
+            "keyIngredients": "PDRN、日本膠原蛋白、彈力蛋白肽、穀胱甘肽、白番茄。毫克待確認。",
+            "name": "水光透亮膠原飲",
+            "price": "屈臣氏原價 TWD 990",
+            "pricePerServing": "TWD 99",
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "飲品，10包",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫每包6000毫克極美雙胜膠原。詳細成分見該產品檔。",
+            "name": "娘家美日膠原青春飲",
+            "price": "既有日報建議售價 TWD 1190",
+            "pricePerServing": "約 TWD 119",
+            "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "飲品，10袋",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫膠原飲。詳細成分見該產品檔。",
+            "name": "水潤極光EX12000膠原飲",
+            "price": "既有日報官網原價 TWD 1680",
+            "pricePerServing": "約 TWD 168",
+            "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每包PDRN、膠原蛋白與穀胱甘肽毫克寫出來。只有寫話題成分時，無法和有標6000毫克的膠原飲比較。",
+          "若要跟娘家、葡萄王的盒裝價競爭，需要更清楚的每份價格，或把10包盒維持在百元內的每日成本。",
+          "透亮宣稱應停在營養補充句子，避免把光感寫成對斑點的效果。",
+          "三款差異應在包裝寫清楚，避免消費者把透亮、潤妍、青春買混。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從屈臣氏保健頁看到活沛多水光透亮膠原飲，再對7月新品特價轉載、商品頁製造商與FindPrice通路價。確切開賣日沒有讀到早於7月16日的單日，所以上市日寫2026-07。完整成分表這次沒有抄到，配方欄標待確認。同系列水光潤妍、水光青春這次不另收。",
+        "scoutDate": "2026-12-27"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "待確認。這次沒有抄到完整過敏原標示。成分含魚來源萃取。",
+        "fullIngredientList": "待確認。屈臣氏商品頁只寫日本鮭魚精巢萃取粉含PDRN、日本膠原蛋白、日本小分子彈力蛋白肽、專利紅石榴發酵液、穀胱甘肽與白番茄萃取，沒有抄到完整成分順序與輔料。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "鮭魚精巢萃取粉（含PDRN）"
+          },
+          {
+            "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "日本膠原蛋白"
+          },
+          {
+            "amountPerServing": "待確認。水光透亮款寫穀胱甘肽加白番茄萃取，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "穀胱甘肽"
+          },
+          {
+            "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "白番茄萃取"
+          }
+        ],
+        "suggestedUsage": "屈臣氏粉專寫每天一包。這次沒有讀到更細的食用時段。"
+      },
+      "id": "nutriplus-pdrn-glow-drink",
+      "images": [],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07",
+        "launchDateBasis": "retailer_listing",
+        "launchDateSources": [
+          "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2",
+          "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990%0A%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A-%0A-%E6%97%A5%E6%9C%AC%E9%AE%AD%E9%AD%9A%E7%B2%BE%E5%B7%A2%E8%90%83%E5%8F%96%E7%B2%89%E5%90%ABpdrn-_1LoR1"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "10包",
+            "platform": "屈臣氏",
+            "price": 499,
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "10包",
+            "platform": "屈臣氏活動頁",
+            "price": 299,
+            "url": "https://www.watsons.com.tw/promo-ob-7"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年7月才由屈臣氏新品特價露出，7月16日與7月28日兩則特賣集都寫新品特價499元、原價990元，所以熱度來自屈臣氏獨家PDRN膠原飲，不是舊款活沛多粉。原價990元、每日1包99元，低於娘家美日膠原青春飲的盒裝建議售價，也和葡萄王水潤極光落在不同價格帶。差異是鮭魚精巢PDRN加上穀胱甘肽與白番茄，不是單方膠原飲。機會是藥妝通路就能買到話題成分，製造商也寫得出來。風險是完整成分與毫克都沒有公開，透亮句子也容易被讀成療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "屈臣氏粉專寫活沛多也有了最近很紅的PDRN，三款水光膠原飲依需求選擇。",
+            "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "屈臣氏獨家PDRN水光膠原飲，水光透亮款加穀胱甘肽與白番茄。",
+        "promotions": [
+          "2026年7月16日至8月12日新品特價499元，原價990元。",
+          "屈臣氏這次水光透亮款499元。",
+          "屈臣氏活動頁這次299元。"
+        ]
+      },
+      "names": {
+        "brand": "活沛多 NutriPlus",
+        "formFactor": "drink",
+        "productEn": "NutriPlus PDRN Glow Collagen Drink",
+        "productZh": "水光透亮膠原飲",
+        "variant": "10包"
+      },
+      "packaging": {
+        "flavours": [
+          "待確認"
+        ],
+        "formFactor": "飲品隨身包",
+        "packSize": "10包，淨重150公克",
+        "packagingNotes": "屈臣氏寫10包、淨重150公克、室溫保存。這次只收水光透亮款。",
+        "servings": "10（每日1包）",
+        "userExperience": "待確認。水光透亮款這次沒有讀到公開買家評分。同系列水光潤妍頁有2則評價。",
+        "variants": [
+          "水光透亮",
+          "水光潤妍",
+          "水光青春"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.watsons.com.tw/promo-ob-7",
+          "summary": "屈臣氏活動頁這次仍列三款PDRN水光膠原飲。同系列水光潤妍頁寫4.5分、2則評價。水光透亮款這次沒有讀到評價則數。"
+        },
+        "observedDate": "2026-12-27",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "屈臣氏",
+          "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "日本鮭魚精巢萃取粉含PDRN",
+          "日本膠原蛋白與小分子彈力蛋白肽",
+          "穀胱甘肽加白番茄萃取",
+          "doubleNUTRI專利微脂化技術"
+        ],
+        "marketingAngle": "把醫美話題成分PDRN做成屈臣氏就能買的每日膠原飲。",
+        "targetAudience": "想在屈臣氏買到PDRN膠原飲、並在意透亮保養的女性消費者。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "10包",
+        "price": 990,
+        "priceNote": "代表價用屈臣氏原價990元。每日1包，一盒10份，每份99元。屈臣氏這次499元、活動頁299元，未當代表價。淨重150公克，每包約15公克。",
+        "pricePerServing": 99,
+        "servings": 10
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-27",
+        "platforms": [
+          {
+            "platform": "屈臣氏",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+          },
+          {
+            "platform": "屈臣氏",
+            "rating": "4.5",
+            "ratingCount": "2",
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E6%BD%A4%E5%A6%8D%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326559"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "特賣集",
+          "title": "特賣集屈臣氏活沛多PDRN新品特價",
+          "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2",
+          "whatItContributes": "2026-07-16屈臣氏粉專寫新品特價499元、原價990元。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "特賣集",
+          "title": "特賣集屈臣氏活沛多PDRN新品報報",
+          "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990%0A%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A-%0A-%E6%97%A5%E6%9C%AC%E9%AE%AD%E9%AD%9A%E7%B2%BE%E5%B7%A2%E8%90%83%E5%8F%96%E7%B2%89%E5%90%ABpdrn-_1LoR1",
+          "whatItContributes": "2026-07-28交叉核對屈臣氏獨家新品與三款名稱。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "屈臣氏",
+          "title": "屈臣氏活沛多水光透亮膠原飲",
+          "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560",
+          "whatItContributes": "主打成分、製造商大江生醫、原價990元與淨重150公克。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "屈臣氏",
+          "title": "屈臣氏活沛多PDRN水光膠原飲活動頁",
+          "url": "https://www.watsons.com.tw/promo-ob-7",
+          "whatItContributes": "三款仍在架，活動價299元。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "ecommerce",
+          "publisher": "FindPrice",
+          "title": "FindPrice活沛膠原飲比價",
+          "url": "https://www.findprice.com.tw/g/%E6%B4%BB%E6%B2%9B%E8%86%A0%E5%8E%9F%E9%A3%B2",
+          "whatItContributes": "蝦皮商城屈臣氏與樂天通路價。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "特賣集2026-07-16轉載屈臣氏粉專，寫活沛多PDRN膠原飲新品特價499元、原價990元，至8月12日。",
+            "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "屈臣氏水光透亮膠原飲頁這次原價990元、售價499元，製造商寫大江生醫。",
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "shopee",
+            "signal": "FindPrice寫蝦皮商城屈臣氏水光透亮膠原飲這次499元。",
+            "url": "https://www.findprice.com.tw/g/%E6%B4%BB%E6%B2%9B%E8%86%A0%E5%8E%9F%E9%A3%B2"
+          }
+        ],
+        "whyTrending": "2026年7月屈臣氏把活沛多PDRN水光膠原飲當新品特價，12月官網仍在賣水光透亮款，活動價曾到299元。"
+      },
+      "vendor": {
+        "brandOwner": "活沛多 NutriPlus。屈臣氏自有保健品牌。",
+        "manufacturer": "大江生醫股份有限公司。屈臣氏商品頁寫製造商大江生醫。",
+        "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司。商品頁寫屈臣氏網路商店與門市販售。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "屈臣氏頁索引在成分段附近出現「吃的瘦瘦針」「吃的瘦瘦筆」。這次沒有重新打開頁面核對是不是正文。若商品頁用這些字，會把食品說成藥。鉻的句子應停在維持醣類正常代謝，不能寫成降血糖或減重藥。",
         "claimedBenefits": [
           "蕃新聞寫餐前飽足、協助掌握飲食份量。這是品牌在新聞稿裡的說法。",
@@ -42610,6 +45335,264 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "台灣屈臣氏個人用品商店股份有限公司（屈臣氏頁的藥商欄。活沛多是其獨家保健品牌）",
         "manufacturer": "大江生醫股份有限公司（屈臣氏商品頁製造商名稱。這次重新抓頁逾時，名稱來自該頁索引）",
         "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司。製造在台灣，不是進口成品。食品業者登錄字號 T-112292039-00002-7 出現在同一則商品頁索引。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "煥晶、晶亮若寫成治療眼睛疾病或改善視力，有療效宣稱風險。目前讀到的是經典風味與營養補給句子。",
+        "claimedBenefits": [
+          "風傳媒寫經典風味添加β-胡蘿蔔素，為日常營養補給增添亮點。",
+          "壹蘋寫煥晶保留令人懷念的奧雷特風味。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "奧雷特",
+            "formFactor": "瓶裝氣泡飲",
+            "isThisProduct": true,
+            "keyIngredients": "β-胡蘿蔔素。毫克與完整成分待確認。",
+            "name": "奧雷特煥晶氣泡飲",
+            "price": "原價 TWD 45",
+            "pricePerServing": "TWD 45",
+            "url": "https://www.storm.mg/article/11190748"
+          },
+          {
+            "brand": "奧雷特",
+            "formFactor": "瓶裝氣泡飲，200毫升",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫每瓶10公克水溶性膳食纖維。詳細成分見該產品檔。",
+            "name": "奧雷特順暢氣泡飲",
+            "price": "既有日報原價 TWD 45",
+            "pricePerServing": "TWD 45",
+            "url": "https://www.ettoday.net/news/20260903/3231159.htm"
+          },
+          {
+            "brand": "奧雷特",
+            "formFactor": "瓶裝氣泡飲",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫2800毫克牛磺酸、60毫克咖啡因與B群。詳細成分見該產品檔。",
+            "name": "奧雷特強勁氣泡飲",
+            "price": "既有日報原價 TWD 45",
+            "pricePerServing": "TWD 45",
+            "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把完整成分順序與每瓶β-胡蘿蔔素毫克寫出來。只有寫添加時，無法和有標葉黃素或胡蘿蔔素的飲品比較。",
+          "若要跟同價位順暢、強勁款區隔，需要更清楚的經典風味來源，避免只靠懷舊名稱。",
+          "煥晶宣稱應停在營養補充句子，避免把名稱寫成對視力的效果。",
+          "容量與過敏原應寫在通路頁，避免只靠新聞稿溝通。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從12月奧雷特全系列新聞看到煥晶氣泡飲，再對風傳媒、街星、壹蘋同一週報導。完整成分表這次沒有抄到，配方欄標待確認。同系列順暢、強勁前幾日已收，這次只收煥晶。品牌1990年代舊品不是這次配方，所以上市日用2026年12月回歸日，不標改版。",
+        "scoutDate": "2026-12-27"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "待確認。這次沒有抄到完整過敏原標示。",
+        "fullIngredientList": "待確認。新聞只寫經典奧雷特風味添加β-胡蘿蔔素，沒有抄到完整成分順序。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "待確認。新聞寫有添加，毫克沒有寫出。",
+            "brandedIngredient": "",
+            "name": "β-胡蘿蔔素"
+          }
+        ],
+        "suggestedUsage": "新聞寫7-ELEVEN獨家販售、開瓶即飲。這次沒有讀到更細的食用警語。"
+      },
+      "id": "olatte-crystal-sparkling",
+      "images": [
+        {
+          "caption": "風傳媒奧雷特氣泡飲新聞圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://images.storm.mg/cloud/5900783a97efa928dbda4d46416f36f17665f48f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272451%2F5M24fn9yHsofYlqG1h2iRa1lwN5nuWeWCYRPyn6J.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-14",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.storm.mg/article/11190748",
+          "https://www.juksy.com/article/157940",
+          "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "單瓶",
+            "platform": "7-ELEVEN",
+            "price": 45,
+            "url": "https://www.storm.mg/article/11190748"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年12月14日才和強勁款一起在7-ELEVEN全系列上市，風傳媒與壹蘋12月14、15日都寫到，所以熱度來自經典風味回歸，不是9月順暢款的長銷。原價45元，和同系列順暢、強勁同一價格帶，也和全家酷繽果的65元冰沙不同通路。差異是經典風味加上β-胡蘿蔔素，不是膳食纖維或牛磺酸。機會是復古溝通加上超商通路。風險是完整成分與β-胡蘿蔔素毫克都沒有公開，煥晶名稱也容易被讀成護眼療效。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "風傳媒寫奧雷特煥晶氣泡飲經典風味重現，添加β-胡蘿蔔素。",
+            "url": "https://www.storm.mg/article/11190748"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "經典奧雷特風味回歸，氣泡飲添加β-胡蘿蔔素。",
+        "promotions": [
+          "上市期間嚐鮮價單瓶40元，原價45元，至2027年1月5日。"
+        ]
+      },
+      "names": {
+        "brand": "奧雷特",
+        "formFactor": "drink",
+        "productEn": "無英文品名。這次新聞稿只用中文品名。",
+        "productZh": "奧雷特煥晶氣泡飲",
+        "variant": "氣泡飲單瓶"
+      },
+      "packaging": {
+        "flavours": [
+          "經典奧雷特風味"
+        ],
+        "formFactor": "瓶裝氣泡飲",
+        "packSize": "單瓶",
+        "packagingNotes": "新聞寫7-ELEVEN獨家。這次沒有讀到容量毫升與瓶身材質。",
+        "servings": "1",
+        "userExperience": "待確認。這次沒有讀到公開買家評價。",
+        "variants": [
+          "單瓶"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.storm.mg/article/11190748",
+          "summary": "12月14日至15日有風傳媒、街星、壹蘋、波波黛莉轉載。新聞沒有公布銷量。"
+        },
+        "observedDate": "2026-12-27",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "7-ELEVEN",
+          "url": "https://www.storm.mg/article/11190748"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "經典奧雷特風味回歸",
+          "添加β-胡蘿蔔素",
+          "7-ELEVEN獨家",
+          "原價45元"
+        ],
+        "marketingAngle": "把1990年代經典飲料做成加了β-胡蘿蔔素的超商氣泡飲。",
+        "targetAudience": "記得1990年代奧雷特、並想在超商買經典風味氣泡飲的消費者。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "單瓶",
+        "price": 45,
+        "priceNote": "代表價用新聞寫的原價45元。一瓶一份，每份45元。上市嚐鮮價40元至2027年1月5日，未當代表價。這次沒有讀到容量毫升。",
+        "pricePerServing": 45,
+        "servings": 1
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-27",
+        "platforms": [
+          {
+            "platform": "風傳媒",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.storm.mg/article/11190748"
+          },
+          {
+            "platform": "壹蘋新聞網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "風傳媒",
+          "title": "風傳媒奧雷特氣泡飲回歸",
+          "url": "https://www.storm.mg/article/11190748",
+          "whatItContributes": "2026-12-14即日起7-ELEVEN販售煥晶氣泡飲，原價45元、嚐鮮價40元。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "JUKSY 街星",
+          "title": "街星奧雷特氣泡飲全系列",
+          "url": "https://www.juksy.com/article/157940",
+          "whatItContributes": "2026-12-14交叉核對三款即日起上市。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "壹蘋新聞網",
+          "title": "壹蘋奧雷特三款氣泡飲",
+          "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+          "whatItContributes": "2026-12-15寫煥晶添加β-胡蘿蔔素，並回述9月已推出順暢款。"
+        },
+        {
+          "accessed": "2026-12-27",
+          "channel": "launch_news",
+          "publisher": "PopDaily 波波黛莉",
+          "title": "波波黛莉奧雷特氣泡飲",
+          "url": "https://www.popdaily.com.tw/press/1691440",
+          "whatItContributes": "2026-12-14交叉核對全系列與嚐鮮價。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "風傳媒2026-12-14寫奧雷特煥晶氣泡飲即日起在7-ELEVEN販售，原價45元、嚐鮮價40元。",
+            "url": "https://www.storm.mg/article/11190748"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "壹蘋2026-12-15寫煥晶是經典風味回歸款，添加β-胡蘿蔔素，全系列7-ELEVEN獨賣。",
+            "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+          },
+          {
+            "observedDate": "2026-12-27",
+            "platform": "other",
+            "signal": "街星2026-12-14寫強勁、煥晶、順暢三款即日起7-ELEVEN獨家上市。",
+            "url": "https://www.juksy.com/article/157940"
+          }
+        ],
+        "whyTrending": "2026年12月14日奧雷特在7-ELEVEN推出煥晶氣泡飲，經典風味加上β-胡蘿蔔素，全系列嚐鮮價40元。"
+      },
+      "vendor": {
+        "brandOwner": "統一企業股份有限公司。既有日報寫奧雷特商標權人為統一企業，2026-09-03 ETtoday廣編寫圖文由統一提供。",
+        "manufacturer": "未知個別工廠名。這次12月新聞沒有寫製造廠。",
+        "taiwanImporterOrDistributor": "統一企業股份有限公司。國產飲料，沒有另寫進口商。"
       }
     },
     {

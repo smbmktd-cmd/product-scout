@@ -1,0 +1,272 @@
+{
+  "id": "family-kubingo-apple-fiber",
+  "example": false,
+  "names": {
+    "productZh": "酷繽果蘋果順",
+    "productEn": "無英文品名。全家新聞稿只用中文品名。",
+    "brand": "全家",
+    "formFactor": "drink",
+    "variant": "現做冰沙一杯"
+  },
+  "vendor": {
+    "brandOwner": "全家便利商店股份有限公司。上報與經濟日報都寫全家推出。",
+    "manufacturer": "未知。這次新聞與全家活動頁沒有寫製造廠或調製配方廠。",
+    "taiwanImporterOrDistributor": "全家便利商店股份有限公司。超商現做飲品，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-08-05",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.upmedia.mg/tw/lifestyle/food/265807",
+      "https://money.udn.com/money/story/5612/9681371",
+      "https://www.ettoday.net/news/20260813/3218707.htm"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年8月5日全家推出機能水果冰沙酷繽果，蘋果順每杯寫6000毫克膳食纖維，Dcard 8月仍有試喝討論。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.upmedia.mg/tw/lifestyle/food/265807",
+        "signal": "上報2026-08-10寫全家8月5日起推出酷繽果蘋果順、桑葚睏、胡蘿蔔亮，嚐鮮價59元。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "other",
+        "url": "https://event.family.com.tw/frappe/index.html",
+        "signal": "全家活動頁列酷繽果蘋果順，咖啡因0毫克、熱量186大卡、糖27公克。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.dcard.tw/f/boba/p/262031769",
+        "signal": "Dcard 2026-08-26試喝文留言寫蘋果的蠻好喝的。",
+        "observedDate": "2026-12-27"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全家便利商店",
+        "url": "https://event.family.com.tw/frappe/index.html",
+        "price": 65,
+        "currency": "TWD",
+        "packSize": "一杯"
+      }
+    ]
+  },
+  "price": {
+    "price": 65,
+    "currency": "TWD",
+    "packSize": "一杯",
+    "servings": 1,
+    "pricePerServing": 65,
+    "priceNote": "代表價用新聞寫的原價65元。一杯一份，每份65元。上市嚐鮮價59元至9月1日，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。新聞只寫蘋果、水蜜桃、百香果與每杯6000毫克膳食纖維，全家活動頁只列咖啡因、熱量與糖量，沒有抄到完整成分順序。",
+    "keyIngredients": [
+      {
+        "name": "膳食纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "6000毫克。上報與經濟日報都寫每杯含膳食纖維6000毫克。"
+      },
+      {
+        "name": "蘋果、水蜜桃、百香果",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞寫這三種水果，克數沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "全家門市現做冰沙，開賣新聞寫即飲。這次沒有讀到更細的保存方式。",
+    "allergensOrWarnings": "全家活動頁寫酷繽果含量標示。蘋果順這次沒有另列過敏原。同系列胡蘿蔔亮寫含芒果。"
+  },
+  "positioning": {
+    "targetAudience": "想在超商買到補纖冰沙、並接受現做飲品的外食族。",
+    "mainSellingPoints": [
+      "每杯膳食纖維6000毫克",
+      "蘋果、水蜜桃、百香果冰沙",
+      "咖啡因0毫克",
+      "熱量186大卡、糖27公克"
+    ],
+    "marketingAngle": "把膳食纖維做成全家就能買的水果冰沙。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年8月5日才由全家推出，上報與經濟日報8月10日都寫同一天開賣，所以熱度來自超商現做冰沙新品，不是瓶裝機能飲促銷。原價65元一杯，高於奧雷特順暢氣泡飲的45元，也高於麒麟iMUSE乳酸菌檸檬水的單瓶價。差異是現做冰沙加上6000毫克膳食纖維，不是瓶裝氣泡飲。機會是超商就能完成補纖，熱量與糖量也寫得出來。風險是完整成分表這次沒有抄到，糖量27公克，補纖句子也要停在營養補充。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "上報寫每杯含膳食纖維6000毫克，適合外食頻繁或想於早餐、餐後補纖的消費者。",
+      "全家把蘋果順對應日常生活的補纖需求。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "補纖、幫助消化若寫成治療便秘或改善腸道疾病，有療效宣稱風險。目前讀到的是通路營養句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "Dcard",
+        "url": "https://www.dcard.tw/f/boba/p/262031769",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "全家活動頁",
+        "url": "https://event.family.com.tw/frappe/index.html",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "Dcard留言寫蘋果的蠻好喝的。"
+    ],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-27"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全家便利商店",
+      "url": "https://event.family.com.tw/frappe/index.html"
+    },
+    "discussionVolume": {
+      "summary": "Dcard 2026-08-26有酷繽果試喝文。全家與新聞沒有公布杯數。",
+      "source": "https://www.dcard.tw/f/boba/p/262031769"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-27"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026年8月5日至9月1日嚐鮮價59元，原價65元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "上報寫全家首創機能水果冰沙酷繽果，蘋果順對應補纖。",
+        "url": "https://www.upmedia.mg/tw/lifestyle/food/265807"
+      }
+    ],
+    "keyMessaging": "超商機能水果冰沙，蘋果順每杯6000毫克膳食纖維。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "酷繽果蘋果順",
+        "brand": "全家",
+        "keyIngredients": "膳食纖維6000毫克。蘋果、水蜜桃、百香果。完整成分待確認。",
+        "formFactor": "現做冰沙，一杯",
+        "price": "原價 TWD 65",
+        "pricePerServing": "TWD 65",
+        "url": "https://event.family.com.tw/frappe/index.html",
+        "isThisProduct": true
+      },
+      {
+        "name": "奧雷特順暢氣泡飲",
+        "brand": "奧雷特",
+        "keyIngredients": "既有日報寫每瓶10公克水溶性膳食纖維。詳細成分見該產品檔。",
+        "formFactor": "瓶裝氣泡飲，200毫升",
+        "price": "既有日報原價 TWD 45",
+        "pricePerServing": "TWD 45",
+        "url": "https://www.ettoday.net/news/20260903/3231159.htm",
+        "isThisProduct": false
+      },
+      {
+        "name": "iMUSE乳酸菌檸檬水",
+        "brand": "KIRIN 麒麟",
+        "keyIngredients": "既有日報寫乳酸菌檸檬水。詳細成分見該產品檔。",
+        "formFactor": "瓶裝飲品，500毫升",
+        "price": "既有日報 TWD 45",
+        "pricePerServing": "TWD 45",
+        "url": "https://www.kirin.com.tw/products-detail.php?id=388",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "現做冰沙",
+    "packSize": "一杯",
+    "servings": "1",
+    "flavours": ["蘋果順"],
+    "variants": ["蘋果順", "桑葚睏", "胡蘿蔔亮"],
+    "packagingNotes": "全家門市現做。活動頁寫非現場調製的成分標示請見產品包裝，這次沒有讀到預包裝版本。",
+    "userExperience": "Dcard留言寫蘋果的蠻好喝的。同篇試喝文寫胡蘿蔔款順口、酸味明顯。蘋果順沒有獨立星等。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把門市杯身或活動頁補上完整成分順序。只有寫水果名稱時，無法和有標纖維來源的瓶裝飲比較。",
+      "若要跟45元的瓶裝纖維飲競爭，需要更清楚的每杯價格，或把糖量27公克寫在點餐處。",
+      "補纖宣稱應停在營養補充句子，避免把順口寫成對便秘的效果。",
+      "同系列三款應在菜單寫清楚補纖、放鬆、晶亮差異，避免只靠品名。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn.upmedia.mg/upfile/img/2026/0810/202608101218106090.webp",
+      "localPath": "",
+      "caption": "上報全家酷繽果新聞圖。",
+      "source": "other",
+      "labelImage": false
+    },
+    {
+      "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/08/10/35215540.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=720&sl=W&fw=1050&exp=3600",
+      "localPath": "",
+      "caption": "經濟日報全家酷繽果新聞圖。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "上報全家酷繽果上市",
+      "url": "https://www.upmedia.mg/tw/lifestyle/food/265807",
+      "publisher": "上報",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-08-05起推出蘋果順，每杯6000毫克膳食纖維。"
+    },
+    {
+      "title": "經濟日報全家酷繽果",
+      "url": "https://money.udn.com/money/story/5612/9681371",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "交叉核對8月5日上市與三款名稱。"
+    },
+    {
+      "title": "ETtoday全家酷繽果",
+      "url": "https://www.ettoday.net/news/20260813/3218707.htm",
+      "publisher": "ETtoday",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "原價65元、嚐鮮價59元至9月1日。"
+    },
+    {
+      "title": "全家酷繽沙與酷繽果含量標示",
+      "url": "https://event.family.com.tw/frappe/index.html",
+      "publisher": "全家便利商店",
+      "channel": "brand_site",
+      "accessed": "2026-12-27",
+      "whatItContributes": "蘋果順咖啡因、熱量與糖量。"
+    },
+    {
+      "title": "Dcard全家紅蘿蔔酷繽果試喝",
+      "url": "https://www.dcard.tw/f/boba/p/262031769",
+      "publisher": "Dcard",
+      "channel": "social",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-08-26試喝討論，留言寫蘋果款好喝。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2026-12-27",
+    "notes": "從Dcard試喝文看到全家酷繽果，再對上報與經濟日報8月5日上市、全家含量標示。完整成分表這次沒有抄到，配方欄標待確認。同系列桑葚睏、胡蘿蔔亮這次不另收。同新聞裡的LATIB橄欖油檸檬飲前幾日已收。"
+  }
+}

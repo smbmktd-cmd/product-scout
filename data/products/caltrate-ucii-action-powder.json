@@ -1,0 +1,313 @@
+{
+  "id": "caltrate-ucii-action-powder",
+  "example": false,
+  "names": {
+    "productZh": "UCII全效行動精華粉",
+    "productEn": "Caltrate UC-II Full Action Powder",
+    "brand": "挺立",
+    "formFactor": "powder",
+    "variant": "2.5公克×22入，香草牛奶風味"
+  },
+  "vendor": {
+    "brandOwner": "挺立。台灣通路寫美商百豐生醫股份有限公司台灣分公司為國內負責廠商。",
+    "manufacturer": "美商百豐生醫股份有限公司台灣分公司。全聯全電商把這家同時寫成製造廠商與國內負責廠商，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "美商百豐生醫股份有限公司台灣分公司。大樹與全聯都寫這家，地址台北市忠孝西路一段66號24樓。"
+  },
+  "launch": {
+    "launchDate": "2026-10-01",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ftvnews.com.tw/news/detail/2026A01W0484",
+      "https://news.ebc.net.tw/news/living/573853",
+      "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月1日民視寫挺立推出全新UC-II全效行動力精華粉，10月13日全聯官網首次出現，12月momo仍標新品上市。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484",
+        "signal": "民視2026-10-01寫挺立推出全新UC-II全效行動力精華粉，每包40毫克UC-II。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15588321",
+        "signal": "momo 22入盒這次促銷948元、市售價999元，頁面寫新品上市。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "other",
+        "url": "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5",
+        "signal": "雷不雷寫全聯官網2026-10-13首次出現，這次售價948元。",
+        "observedDate": "2026-12-27"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15588321",
+        "price": 948,
+        "currency": "TWD",
+        "packSize": "22入"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/989158",
+        "price": 949,
+        "currency": "TWD",
+        "packSize": "2.5公克×22入"
+      },
+      {
+        "platform": "大樹健康購物網",
+        "url": "https://shop.greattree.com.tw/product?SaleID=2610160027",
+        "price": 949,
+        "currency": "TWD",
+        "packSize": "22入"
+      }
+    ]
+  },
+  "price": {
+    "price": 999,
+    "currency": "TWD",
+    "packSize": "22入",
+    "servings": 22,
+    "pricePerServing": 45.41,
+    "priceNote": "代表價用momo市售價999元。每日1包，一盒22份，每份約45.41元。momo這次948元、全聯949元、大樹949元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "乳糖粉(乳糖、麥芽糊精)、葡萄糖、全脂奶粉、牛乳清蛋白粉(牛乳清蛋白、葵花卵磷脂)、碳酸鈣、氧化鎂、香草香料粉(葡萄糖、香料、二氧化矽)、赤藻糖醇(甜味劑)、二氧化矽、UC-II®雞軟骨粉(雞軟骨粉(含非變性第二型膠原蛋白)、氯化鉀)、DL-蘋果酸、牛奶香料粉(乳糖、丙二醇、二氧化矽、香料)、鹽酸吡哆辛(維生素B6)、膽鈣化醇(維生素D3)(辛烯基丁二酸鈉澱粉、蔗糖、維生素C (抗氧化劑)、中鏈三酸甘油酯、二氧化矽、維生素E (抗氧化劑)、維生素D3)、葉酸、氰鈷胺明(維生素B12)。原文抄自全聯全電商與大樹。",
+    "keyIngredients": [
+      {
+        "name": "UC-II非變性第二型膠原蛋白",
+        "brandedIngredient": "UC-II®",
+        "amountPerServing": "40毫克。民視與全聯都寫足量40毫克。"
+      },
+      {
+        "name": "鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "50毫克。全聯營養標示每份2.5公克。"
+      },
+      {
+        "name": "鎂",
+        "brandedIngredient": "",
+        "amountPerServing": "58.5毫克。全聯營養標示每份2.5公克。"
+      },
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "0.3公克。全聯營養標示每份2.5公克。"
+      },
+      {
+        "name": "維生素B6",
+        "brandedIngredient": "",
+        "amountPerServing": "1.25毫克。全聯營養標示。"
+      }
+    ],
+    "suggestedUsage": "全聯與大樹都寫每天食用1包，可直接入口或配開水，一日請勿超過1包。",
+    "allergensOrWarnings": "全聯寫非素食。成分含牛乳、葵花卵磷脂。對雞肉與禽類嚴重過敏者需留意。不建議孕婦及授乳婦女自行食用。"
+  },
+  "positioning": {
+    "targetAudience": "想用不需吞錠的隨身粉、並同時在意關鍵、骨骼、肌肉與神經營養的熟齡族。",
+    "mainSellingPoints": [
+      "每包40毫克UC-II非變性第二型膠原蛋白",
+      "鈣50毫克、鎂58.5毫克",
+      "乳清蛋白與維生素B6、D3、葉酸、B12",
+      "2.5公克隨身包，可直接入口"
+    ],
+    "marketingAngle": "把UC-II從錠劑改成一包到位的香草牛奶粉。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年10月1日才由民視寫成全新推出，東森10月2日同一則新品稿交叉，全聯10月13日才首次出現，所以熱度來自粉劑新品，不是挺立既有UC-II錠的長銷。市售價999元、每日1包約45.41元，高於一般UC-II錠把單盒價攤到每日40毫克的成本，也和船井關健對策EX錠落在不同劑型。差異是2.5公克隨身粉加上鈣、鎂、乳清蛋白與B6，不是單方UC-II錠。機會是吞錠困難的熟齡族可以一口吃完，完整成分與營養標示也抄得到。風險是每包蛋白質只有0.3公克，和新聞寫的優質乳清蛋白落差很大，關鍵靈活句子也容易被讀成療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "民視寫足量40毫克UC-II，國際期刊證實90天有效提升靈活度。",
+      "民視寫高含量鈣與鎂，維持骨骼正常發育。",
+      "民視寫乳清蛋白可用於肌肉生長與組織修復。",
+      "民視寫維生素B6增進神經系統健康。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "提升靈活度、90天有效若寫成治療關節疾病或改善行動障礙，有療效宣稱風險。目前讀到的是品牌新聞句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15588321",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/989158",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "民視引述體驗者寫粉末很細、入口滑順、無顆粒感。這是新聞稿體驗句，不是通路星等。"
+    ],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-27"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15588321"
+    },
+    "discussionVolume": {
+      "summary": "momo這次仍標新品上市。民視與東森有新品稿，沒有公布銷量。",
+      "source": "https://www.momoshop.com.tw/product/15588321"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-27"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "momo這次促銷948元，市售價999元。",
+      "全聯這次949元。",
+      "大樹這次949元，原價979元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "民視報導寫挺立首創UC-II全效行動力精華粉，關鍵、骨骼、肌肉、神經一次顧。",
+        "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484"
+      }
+    ],
+    "keyMessaging": "一包到位的UC-II行動力精華粉，香草牛奶風味，不用配水。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "UCII全效行動精華粉",
+        "brand": "挺立",
+        "keyIngredients": "UC-II 40毫克、鈣50毫克、鎂58.5毫克、蛋白質0.3公克、B6 1.25毫克。",
+        "formFactor": "粉狀，22入",
+        "price": "momo市售價 TWD 999",
+        "pricePerServing": "TWD 45.41",
+        "url": "https://www.momoshop.com.tw/product/15588321",
+        "isThisProduct": true
+      },
+      {
+        "name": "UC-II關健對策EX錠",
+        "brand": "船井生醫",
+        "keyIngredients": "官網寫UC-II 42毫克，加玻尿酸、軟骨素、MSM、紅薑萃取。",
+        "formFactor": "錠劑，30顆",
+        "price": "momo這次約 TWD 1428",
+        "pricePerServing": "約 TWD 47.60",
+        "url": "https://www.momoshop.com.tw/product/14127705",
+        "isThisProduct": false
+      },
+      {
+        "name": "穩固關豬軟骨萃取軟骨素",
+        "brand": "志瑞亞 Zeria",
+        "keyIngredients": "既有日報寫豬軟骨萃取軟骨素。詳細成分見該產品檔。",
+        "formFactor": "錠劑",
+        "price": "既有日報通路價",
+        "pricePerServing": "待確認",
+        "url": "https://24h.pchome.com.tw/prod/DBAV0T-A900KAHLD",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀隨身包",
+    "packSize": "2.5公克×22入",
+    "servings": "22（每日1包）",
+    "flavours": ["香草牛奶"],
+    "variants": ["22入盒"],
+    "packagingNotes": "全聯寫每包2.5公克。開封後請冷藏並儘快食用。",
+    "userExperience": "民視引述體驗者寫粉末很細、滑順、不會結塊。這是新聞稿體驗句，通路這次沒有讀到公開星等。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每包乳清蛋白毫克寫清楚。營養標示只有0.3公克蛋白質時，無法和有標蛋白克數的粉包比較。",
+      "若要跟船井UC-II錠的每日成本競爭，需要更清楚的每份價格，或把22入盒做成較低的入門價。",
+      "關鍵靈活宣稱應停在營養補充句子，避免把90天研究寫成對關節疾病的效果。",
+      "粉劑是差異點，包裝應同時寫清楚牛乳過敏原與非素食。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://i4.momoshop.com.tw/1790932840/goodsimg/0015/588/321/15588321_R_m.webp",
+      "localPath": "",
+      "caption": "momo挺立UCII全效行動精華粉商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://b2eimg.pxec.com.tw/T00520016/903576bff03e4cd596902c6f3be5bc07.jpg",
+      "localPath": "",
+      "caption": "全聯全電商挺立UCII全效行動精華粉商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "民視挺立UC-II全效行動力精華粉報導",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026A01W0484",
+      "publisher": "民視新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-10-01新品報導、40毫克UC-II與食用情境。"
+    },
+    {
+      "title": "東森挺立UC-II全效行動力精華粉報導",
+      "url": "https://news.ebc.net.tw/news/living/573853",
+      "publisher": "東森新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-10-02交叉核對同一則新品。"
+    },
+    {
+      "title": "全聯全電商挺立UCII全效行動精華粉",
+      "url": "https://pxbox.es.pxmart.com.tw/product/989158",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "完整成分、營養標示、負責廠商與949元售價。"
+    },
+    {
+      "title": "momo挺立UCII全效行動精華粉",
+      "url": "https://www.momoshop.com.tw/product/15588321",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "新品上市標示、市售價999元與這次948元。"
+    },
+    {
+      "title": "雷不雷全聯挺立UCII全效行動精華粉",
+      "url": "https://leibulei.tw/pxmart/%E6%8C%BA%E7%AB%8BUCII%E5%85%A8%E6%95%88%E8%A1%8C%E5%8B%95%E7%B2%BE%E8%8F%AF%E7%B2%89-2-5g-22%E5%85%A5",
+      "publisher": "雷不雷",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "全聯官網2026-10-13首次出現。"
+    },
+    {
+      "title": "大樹挺立UC-II全效行動精華粉",
+      "url": "https://shop.greattree.com.tw/product?SaleID=2610160027",
+      "publisher": "大樹健康購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "成分順序、食用方式與國內負責廠商。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-27",
+    "notes": "從民視10月1日新品報導看到挺立UC-II全效行動力精華粉，再對東森隔日同一則、全聯10月13日首次出現、momo新品標示與營養標示。同品牌既有UC-II錠這次不收。"
+  }
+}

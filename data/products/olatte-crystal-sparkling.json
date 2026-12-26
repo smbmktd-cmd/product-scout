@@ -1,0 +1,250 @@
+{
+  "id": "olatte-crystal-sparkling",
+  "example": false,
+  "names": {
+    "productZh": "奧雷特煥晶氣泡飲",
+    "productEn": "無英文品名。這次新聞稿只用中文品名。",
+    "brand": "奧雷特",
+    "formFactor": "drink",
+    "variant": "氣泡飲單瓶"
+  },
+  "vendor": {
+    "brandOwner": "統一企業股份有限公司。既有日報寫奧雷特商標權人為統一企業，2026-09-03 ETtoday廣編寫圖文由統一提供。",
+    "manufacturer": "未知個別工廠名。這次12月新聞沒有寫製造廠。",
+    "taiwanImporterOrDistributor": "統一企業股份有限公司。國產飲料，沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-12-14",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.storm.mg/article/11190748",
+      "https://www.juksy.com/article/157940",
+      "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月14日奧雷特在7-ELEVEN推出煥晶氣泡飲，經典風味加上β-胡蘿蔔素，全系列嚐鮮價40元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.storm.mg/article/11190748",
+        "signal": "風傳媒2026-12-14寫奧雷特煥晶氣泡飲即日起在7-ELEVEN販售，原價45元、嚐鮮價40元。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "other",
+        "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+        "signal": "壹蘋2026-12-15寫煥晶是經典風味回歸款，添加β-胡蘿蔔素，全系列7-ELEVEN獨賣。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.juksy.com/article/157940",
+        "signal": "街星2026-12-14寫強勁、煥晶、順暢三款即日起7-ELEVEN獨家上市。",
+        "observedDate": "2026-12-27"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "7-ELEVEN",
+        "url": "https://www.storm.mg/article/11190748",
+        "price": 45,
+        "currency": "TWD",
+        "packSize": "單瓶"
+      }
+    ]
+  },
+  "price": {
+    "price": 45,
+    "currency": "TWD",
+    "packSize": "單瓶",
+    "servings": 1,
+    "pricePerServing": 45,
+    "priceNote": "代表價用新聞寫的原價45元。一瓶一份，每份45元。上市嚐鮮價40元至2027年1月5日，未當代表價。這次沒有讀到容量毫升。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。新聞只寫經典奧雷特風味添加β-胡蘿蔔素，沒有抄到完整成分順序。",
+    "keyIngredients": [
+      {
+        "name": "β-胡蘿蔔素",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。新聞寫有添加，毫克沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "新聞寫7-ELEVEN獨家販售、開瓶即飲。這次沒有讀到更細的食用警語。",
+    "allergensOrWarnings": "待確認。這次沒有抄到完整過敏原標示。"
+  },
+  "positioning": {
+    "targetAudience": "記得1990年代奧雷特、並想在超商買經典風味氣泡飲的消費者。",
+    "mainSellingPoints": [
+      "經典奧雷特風味回歸",
+      "添加β-胡蘿蔔素",
+      "7-ELEVEN獨家",
+      "原價45元"
+    ],
+    "marketingAngle": "把1990年代經典飲料做成加了β-胡蘿蔔素的超商氣泡飲。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年12月14日才和強勁款一起在7-ELEVEN全系列上市，風傳媒與壹蘋12月14、15日都寫到，所以熱度來自經典風味回歸，不是9月順暢款的長銷。原價45元，和同系列順暢、強勁同一價格帶，也和全家酷繽果的65元冰沙不同通路。差異是經典風味加上β-胡蘿蔔素，不是膳食纖維或牛磺酸。機會是復古溝通加上超商通路。風險是完整成分與β-胡蘿蔔素毫克都沒有公開，煥晶名稱也容易被讀成護眼療效。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "風傳媒寫經典風味添加β-胡蘿蔔素，為日常營養補給增添亮點。",
+      "壹蘋寫煥晶保留令人懷念的奧雷特風味。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "煥晶、晶亮若寫成治療眼睛疾病或改善視力，有療效宣稱風險。目前讀到的是經典風味與營養補給句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "風傳媒",
+        "url": "https://www.storm.mg/article/11190748",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "壹蘋新聞網",
+        "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-27"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "7-ELEVEN",
+      "url": "https://www.storm.mg/article/11190748"
+    },
+    "discussionVolume": {
+      "summary": "12月14日至15日有風傳媒、街星、壹蘋、波波黛莉轉載。新聞沒有公布銷量。",
+      "source": "https://www.storm.mg/article/11190748"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-27"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "上市期間嚐鮮價單瓶40元，原價45元，至2027年1月5日。"
+    ],
+    "adCreatives": [
+      {
+        "description": "風傳媒寫奧雷特煥晶氣泡飲經典風味重現，添加β-胡蘿蔔素。",
+        "url": "https://www.storm.mg/article/11190748"
+      }
+    ],
+    "keyMessaging": "經典奧雷特風味回歸，氣泡飲添加β-胡蘿蔔素。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "奧雷特煥晶氣泡飲",
+        "brand": "奧雷特",
+        "keyIngredients": "β-胡蘿蔔素。毫克與完整成分待確認。",
+        "formFactor": "瓶裝氣泡飲",
+        "price": "原價 TWD 45",
+        "pricePerServing": "TWD 45",
+        "url": "https://www.storm.mg/article/11190748",
+        "isThisProduct": true
+      },
+      {
+        "name": "奧雷特順暢氣泡飲",
+        "brand": "奧雷特",
+        "keyIngredients": "既有日報寫每瓶10公克水溶性膳食纖維。詳細成分見該產品檔。",
+        "formFactor": "瓶裝氣泡飲，200毫升",
+        "price": "既有日報原價 TWD 45",
+        "pricePerServing": "TWD 45",
+        "url": "https://www.ettoday.net/news/20260903/3231159.htm",
+        "isThisProduct": false
+      },
+      {
+        "name": "奧雷特強勁氣泡飲",
+        "brand": "奧雷特",
+        "keyIngredients": "既有日報寫2800毫克牛磺酸、60毫克咖啡因與B群。詳細成分見該產品檔。",
+        "formFactor": "瓶裝氣泡飲",
+        "price": "既有日報原價 TWD 45",
+        "pricePerServing": "TWD 45",
+        "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "瓶裝氣泡飲",
+    "packSize": "單瓶",
+    "servings": "1",
+    "flavours": ["經典奧雷特風味"],
+    "variants": ["單瓶"],
+    "packagingNotes": "新聞寫7-ELEVEN獨家。這次沒有讀到容量毫升與瓶身材質。",
+    "userExperience": "待確認。這次沒有讀到公開買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把完整成分順序與每瓶β-胡蘿蔔素毫克寫出來。只有寫添加時，無法和有標葉黃素或胡蘿蔔素的飲品比較。",
+      "若要跟同價位順暢、強勁款區隔，需要更清楚的經典風味來源，避免只靠懷舊名稱。",
+      "煥晶宣稱應停在營養補充句子，避免把名稱寫成對視力的效果。",
+      "容量與過敏原應寫在通路頁，避免只靠新聞稿溝通。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://images.storm.mg/cloud/5900783a97efa928dbda4d46416f36f17665f48f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272451%2F5M24fn9yHsofYlqG1h2iRa1lwN5nuWeWCYRPyn6J.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "localPath": "",
+      "caption": "風傳媒奧雷特氣泡飲新聞圖。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "風傳媒奧雷特氣泡飲回歸",
+      "url": "https://www.storm.mg/article/11190748",
+      "publisher": "風傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-12-14即日起7-ELEVEN販售煥晶氣泡飲，原價45元、嚐鮮價40元。"
+    },
+    {
+      "title": "街星奧雷特氣泡飲全系列",
+      "url": "https://www.juksy.com/article/157940",
+      "publisher": "JUKSY 街星",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-12-14交叉核對三款即日起上市。"
+    },
+    {
+      "title": "壹蘋奧雷特三款氣泡飲",
+      "url": "https://news.nextapple.com/press/20261215/B38644506962FC616C5125CBBD08E7F5",
+      "publisher": "壹蘋新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-12-15寫煥晶添加β-胡蘿蔔素，並回述9月已推出順暢款。"
+    },
+    {
+      "title": "波波黛莉奧雷特氣泡飲",
+      "url": "https://www.popdaily.com.tw/press/1691440",
+      "publisher": "PopDaily 波波黛莉",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-12-14交叉核對全系列與嚐鮮價。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-27",
+    "notes": "從12月奧雷特全系列新聞看到煥晶氣泡飲，再對風傳媒、街星、壹蘋同一週報導。完整成分表這次沒有抄到，配方欄標待確認。同系列順暢、強勁前幾日已收，這次只收煥晶。品牌1990年代舊品不是這次配方，所以上市日用2026年12月回歸日，不標改版。"
+  }
+}
