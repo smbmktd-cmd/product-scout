@@ -1,0 +1,333 @@
+{
+  "id": "grapeking-cranberry-mannose-probiotic",
+  "example": false,
+  "names": {
+    "productZh": "莓好關係蔓越莓甘露糖益生菌",
+    "productEn": "Grape King Cranberry D-Mannose Probiotics",
+    "brand": "葡萄王",
+    "formFactor": "powder",
+    "variant": "2公克×30條"
+  },
+  "vendor": {
+    "brandOwner": "葡萄王生技股份有限公司。",
+    "manufacturer": "葡萄王生技股份有限公司。官網寫製造廠商葡萄王，地址桃園市平鎮區金陵路二段402號。",
+    "taiwanImporterOrDistributor": "葡萄王生技股份有限公司。國產保健品，官網沒有另寫進口商。"
+  },
+  "launch": {
+    "launchDate": "2026-05",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.cna.com.tw/business/chinese/436186",
+      "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=463f1aa5-df4b-4202-9fb3-269dc455bfc1",
+      "https://vocus.cc/article/6a02f7ddfd897800012e3895"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年5月葡萄王營收稿寫莓好關係蔓越莓益生菌新品上市即熱銷，12月momo仍標新品上市，官網與friDay都還在賣。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.cna.com.tw/business/chinese/436186",
+        "signal": "中央社2026-06-12轉葡萄王5月營收稿，寫新品莓好關係蔓越莓益生菌上市即造成搶購熱銷。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15143287",
+        "signal": "momo 30包這次促銷1180元、市售價1380元，頁面寫新品上市。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "other",
+        "url": "https://ec-w.shopping.friday.tw/product/Q89182915",
+        "signal": "friDay這次網路價949元，頁面寫商家評價4.5、10000+已售出。",
+        "observedDate": "2026-12-27"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "葡萄王購健康",
+        "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics",
+        "price": 1180,
+        "currency": "TWD",
+        "packSize": "30條"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15143287",
+        "price": 1180,
+        "currency": "TWD",
+        "packSize": "30包"
+      },
+      {
+        "platform": "friDay購物",
+        "url": "https://ec-w.shopping.friday.tw/product/Q89182915",
+        "price": 949,
+        "currency": "TWD",
+        "packSize": "30條"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "30條",
+    "servings": 15,
+    "pricePerServing": 92,
+    "priceNote": "代表價用官網與momo市售價1380元。官網規格寫每日2包，一盒15份，每份92元。官網與momo這次1180元、friDay 949元，未當代表價。官網問答另寫每日1到2包。"
+  },
+  "formula": {
+    "fullIngredientList": "赤藻糖醇(甜味劑)、甘露糖、蔓越莓抽出物粉末(蔓越莓抽出物、麥芽糊精)、維生素C、乳酸菌凍乾品(Lactobacillus plantarum, Pediococcus acidilactici, Lactobacillus gasseri)、二氧化矽、香料(麥芽糊精、海藻糖、香料、辛烯基丁二酸鈉澱粉)、洛神花萼萃取粉(洛神花萼萃取、碳酸鈣)、西印度櫻桃粉(西印度櫻桃濃縮汁、麥芽糊精)、柿子萃取物(海藻糖、柿子萃取物、碳酸鈉)。原文抄自葡萄王購健康2入組規格頁。",
+    "keyIngredients": [
+      {
+        "name": "蔓越莓原花青素",
+        "brandedIngredient": "",
+        "amountPerServing": "65毫克／天。官網寫專利蔓越莓300倍濃縮，65毫克原花青素／天。"
+      },
+      {
+        "name": "D-甘露糖",
+        "brandedIngredient": "",
+        "amountPerServing": "1000毫克／天。官網寫D-甘露糖1000毫克／天。"
+      },
+      {
+        "name": "專利舒密菌",
+        "brandedIngredient": "",
+        "amountPerServing": "260億。官網寫260億專利舒密菌，沒有寫是每包或每日。"
+      },
+      {
+        "name": "洛神花萼萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。"
+      },
+      {
+        "name": "柿子萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。官網寫有添加，毫克沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "官網規格寫每日一天2包，直接食用或搭配開水。同頁問答寫每日1到2包，每日不得超過2包。",
+    "allergensOrWarnings": "官網寫含奶製品，不適合對其過敏體質者食用。每日食用不得超過2包。"
+  },
+  "positioning": {
+    "targetAudience": "想用粉包做女性私密日常保養、並接受每日兩包的成人。",
+    "mainSellingPoints": [
+      "專利蔓越莓300倍濃縮，每日65毫克原花青素",
+      "D-甘露糖每日1000毫克",
+      "260億專利舒密菌",
+      "洛神花萼、西印度櫻桃與柿子萃取"
+    ],
+    "marketingAngle": "把蔓越莓、甘露糖與私密益生菌做成每天兩包的莓果粉。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年5月才被葡萄王營收稿寫成新品上市即熱銷，方格子5月12日已有試吃文，所以熱度來自母親節檔新品，不是長銷蔓越莓粉。官網定價1380元、每日2包92元，高於我的健康日記舒密護與娘家蔓越莓聖潔莓的盒裝價。差異是D-甘露糖1000毫克加上65毫克原花青素與柿子萃取，不是單方蔓越莓。機會是粉包劑型好攜帶，完整成分也抄得到。風險是私密呵護句子容易被讀成泌尿道感染療效，而且每日成本偏高。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫蔓越莓搭配D-甘露糖與益生菌，作為日常呵護保養。",
+      "ELLE寫65毫克A型原花青素深度阻斷、防止附著。",
+      "官網寫柿子萃取物清新好狀態。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "防止附著、私密呵護若寫成治療或預防泌尿道感染，有療效宣稱風險。目前讀到的是品牌與媒體保養句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "friDay購物",
+        "url": "https://ec-w.shopping.friday.tw/product/Q89182915",
+        "rating": "4.5",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "葡萄王購健康",
+        "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15143287",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "方格子試吃文寫莓果口味香甜、粉末不太卡喉、小包好攜帶。這是單篇試吃，不是通路星等統計。"
+    ],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-27"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "10000+",
+      "platform": "friDay購物",
+      "url": "https://ec-w.shopping.friday.tw/product/Q89182915"
+    },
+    "discussionVolume": {
+      "summary": "friDay頁寫10000+已售出、商家評價4.5。中央社寫上市即搶購熱銷，沒有公布盒數。",
+      "source": "https://ec-w.shopping.friday.tw/product/Q89182915"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-27"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "擁抱半半",
+        "platform": "方格子",
+        "url": "https://vocus.cc/article/6a02f7ddfd897800012e3895"
+      }
+    ],
+    "promotions": [
+      "官網這次新品嚐鮮價1180元，定價1380元。",
+      "momo這次1180元，市售價1380元。",
+      "friDay這次949元。",
+      "Yahoo購物中心2026年5月4日至11日品牌慶曾列3入組。"
+    ],
+    "adCreatives": [
+      {
+        "description": "中央社營收稿寫新品莓好關係主打呵護女性私密，上市即搶購熱銷。",
+        "url": "https://www.cna.com.tw/business/chinese/436186"
+      }
+    ],
+    "keyMessaging": "蔓越莓加D-甘露糖與舒密菌，每天兩包的女性私密粉包。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "莓好關係蔓越莓甘露糖益生菌",
+        "brand": "葡萄王",
+        "keyIngredients": "原花青素65毫克／天、D-甘露糖1000毫克／天、260億舒密菌。",
+        "formFactor": "粉狀，30條",
+        "price": "官網定價 TWD 1380",
+        "pricePerServing": "每日2包 TWD 92",
+        "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics",
+        "isThisProduct": true
+      },
+      {
+        "name": "舒密護蔓越莓益生菌",
+        "brand": "我的健康日記",
+        "keyIngredients": "通路寫500毫克蔓越莓萃取、五國專利益生菌、法國洛神花萼萃取。",
+        "formFactor": "粉狀，30入",
+        "price": "博客來定價 TWD 720",
+        "pricePerServing": "一般保健每日1包 TWD 24",
+        "url": "https://www.books.com.tw/products/N000694494?loc=P_0002_002",
+        "isThisProduct": false
+      },
+      {
+        "name": "蔓越莓聖潔莓益生菌",
+        "brand": "娘家",
+        "keyIngredients": "官網寫蔓越莓500毫克、NTU 101、聖潔莓萃取。成分沒有D-甘露糖。",
+        "formFactor": "粉狀，30包",
+        "price": "娘家官網 TWD 1280",
+        "pricePerServing": "每日1包 TWD 42.67",
+        "url": "https://www.ftvmall.com.tw/SalePage/Index/10809123",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀條包",
+    "packSize": "2公克×30條",
+    "servings": "15（每日2包）",
+    "flavours": ["莓果"],
+    "variants": ["1入組", "2入組", "3入組", "5入組", "8入組"],
+    "packagingNotes": "官網寫粉末2公克一條、保存期限2年、置於陰涼乾燥處。",
+    "userExperience": "方格子試吃文寫莓果口味香甜、粉末不太卡喉、撕開一小角方便食用。這是單篇試吃，不是通路星等統計。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把260億菌數寫成每包或每日。只有寫專利舒密菌時，無法和有標每包菌數的粉包比較。",
+      "若要跟我的健康日記、娘家的每日成本競爭，需要更清楚的每日2包價格，或推出每日1包的入門規格。",
+      "私密呵護宣稱應停在日常保養句子，避免把防止附著寫成對感染的效果。",
+      "每日1到2包與規格頁每日2包應在包裝寫成同一句，避免份數與每份價格對不上。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://i1.momoshop.com.tw/1797536786/goodsimg/0015/143/287/15143287_R_m.webp",
+      "localPath": "",
+      "caption": "momo葡萄王莓好關係蔓越莓甘露糖益生菌商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5MjcvcHJvZHVjdHMvNjY4MDgzNzYvMTc5MjAzMTYwNl8yMDhiM2YxMDAyNzdhNzcyOTExZi5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=7e3d56af3b6905dc",
+      "localPath": "",
+      "caption": "葡萄王購健康莓好關係商品頁主圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "中央社葡萄王5月營收稿",
+      "url": "https://www.cna.com.tw/business/chinese/436186",
+      "publisher": "中央社",
+      "channel": "brand_pr",
+      "accessed": "2026-12-27",
+      "whatItContributes": "5月新品莓好關係上市即熱銷。"
+    },
+    {
+      "title": "MoneyDJ葡萄王5月營收",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=463f1aa5-df4b-4202-9fb3-269dc455bfc1",
+      "publisher": "MoneyDJ",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-06-10交叉核對5月新品上市。"
+    },
+    {
+      "title": "方格子莓好關係試吃文",
+      "url": "https://vocus.cc/article/6a02f7ddfd897800012e3895",
+      "publisher": "方格子",
+      "channel": "influencer",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-05-12已有試吃，交叉核對5月已上市，並提供口味體驗。"
+    },
+    {
+      "title": "葡萄王購健康莓好關係",
+      "url": "https://eshop.grapeking.com.tw/products/cranberryprobiotics",
+      "publisher": "葡萄王",
+      "channel": "brand_site",
+      "accessed": "2026-12-27",
+      "whatItContributes": "成分、含量、食用方式、製造商與定價。"
+    },
+    {
+      "title": "momo莓好關係30包",
+      "url": "https://www.momoshop.com.tw/product/15143287",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "新品上市標示與通路價。"
+    },
+    {
+      "title": "friDay莓好關係30條",
+      "url": "https://ec-w.shopping.friday.tw/product/Q89182915",
+      "publisher": "friDay購物",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "售價949元、評價4.5與10000+已售出。"
+    },
+    {
+      "title": "ELLE蔓越莓益生菌選購文",
+      "url": "https://www.elle.com/tw/beauty/skin/a71566243/grape-king-cranberry-d-mannose-probiotics/",
+      "publisher": "ELLE Taiwan",
+      "channel": "launch_news",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-06-15寫65毫克原花青素與260億舒密菌。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-27",
+    "notes": "從葡萄王5月營收稿看到莓好關係新品，再對MoneyDJ同一則、方格子5月12日試吃、官網成分與momo新品標示。官網2入組網址含20260401，頁面沒有寫上市日，所以上市日仍用5月，並註明開賣可能更早。同品牌水潤極光與每日煥采C前幾日已收。"
+  }
+}

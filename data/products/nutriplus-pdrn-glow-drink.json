@@ -1,0 +1,274 @@
+{
+  "id": "nutriplus-pdrn-glow-drink",
+  "example": false,
+  "names": {
+    "productZh": "水光透亮膠原飲",
+    "productEn": "NutriPlus PDRN Glow Collagen Drink",
+    "brand": "活沛多 NutriPlus",
+    "formFactor": "drink",
+    "variant": "10包"
+  },
+  "vendor": {
+    "brandOwner": "活沛多 NutriPlus。屈臣氏自有保健品牌。",
+    "manufacturer": "大江生醫股份有限公司。屈臣氏商品頁寫製造商大江生醫。",
+    "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司。商品頁寫屈臣氏網路商店與門市販售。"
+  },
+  "launch": {
+    "launchDate": "2026-07",
+    "launchDateBasis": "retailer_listing",
+    "launchDateSources": [
+      "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2",
+      "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990%0A%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A-%0A-%E6%97%A5%E6%9C%AC%E9%AE%AD%E9%AD%9A%E7%B2%BE%E5%B7%A2%E8%90%83%E5%8F%96%E7%B2%89%E5%90%ABpdrn-_1LoR1"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年7月屈臣氏把活沛多PDRN水光膠原飲當新品特價，12月官網仍在賣水光透亮款，活動價曾到299元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2",
+        "signal": "特賣集2026-07-16轉載屈臣氏粉專，寫活沛多PDRN膠原飲新品特價499元、原價990元，至8月12日。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560",
+        "signal": "屈臣氏水光透亮膠原飲頁這次原價990元、售價499元，製造商寫大江生醫。",
+        "observedDate": "2026-12-27"
+      },
+      {
+        "platform": "shopee",
+        "url": "https://www.findprice.com.tw/g/%E6%B4%BB%E6%B2%9B%E8%86%A0%E5%8E%9F%E9%A3%B2",
+        "signal": "FindPrice寫蝦皮商城屈臣氏水光透亮膠原飲這次499元。",
+        "observedDate": "2026-12-27"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560",
+        "price": 499,
+        "currency": "TWD",
+        "packSize": "10包"
+      },
+      {
+        "platform": "屈臣氏活動頁",
+        "url": "https://www.watsons.com.tw/promo-ob-7",
+        "price": 299,
+        "currency": "TWD",
+        "packSize": "10包"
+      }
+    ]
+  },
+  "price": {
+    "price": 990,
+    "currency": "TWD",
+    "packSize": "10包",
+    "servings": 10,
+    "pricePerServing": 99,
+    "priceNote": "代表價用屈臣氏原價990元。每日1包，一盒10份，每份99元。屈臣氏這次499元、活動頁299元，未當代表價。淨重150公克，每包約15公克。"
+  },
+  "formula": {
+    "fullIngredientList": "待確認。屈臣氏商品頁只寫日本鮭魚精巢萃取粉含PDRN、日本膠原蛋白、日本小分子彈力蛋白肽、專利紅石榴發酵液、穀胱甘肽與白番茄萃取，沒有抄到完整成分順序與輔料。",
+    "keyIngredients": [
+      {
+        "name": "鮭魚精巢萃取粉（含PDRN）",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。"
+      },
+      {
+        "name": "日本膠原蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。"
+      },
+      {
+        "name": "穀胱甘肽",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。水光透亮款寫穀胱甘肽加白番茄萃取，毫克沒有寫出。"
+      },
+      {
+        "name": "白番茄萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "待確認。通路寫有添加，毫克沒有寫出。"
+      }
+    ],
+    "suggestedUsage": "屈臣氏粉專寫每天一包。這次沒有讀到更細的食用時段。",
+    "allergensOrWarnings": "待確認。這次沒有抄到完整過敏原標示。成分含魚來源萃取。"
+  },
+  "positioning": {
+    "targetAudience": "想在屈臣氏買到PDRN膠原飲、並在意透亮保養的女性消費者。",
+    "mainSellingPoints": [
+      "日本鮭魚精巢萃取粉含PDRN",
+      "日本膠原蛋白與小分子彈力蛋白肽",
+      "穀胱甘肽加白番茄萃取",
+      "doubleNUTRI專利微脂化技術"
+    ],
+    "marketingAngle": "把醫美話題成分PDRN做成屈臣氏就能買的每日膠原飲。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年7月才由屈臣氏新品特價露出，7月16日與7月28日兩則特賣集都寫新品特價499元、原價990元，所以熱度來自屈臣氏獨家PDRN膠原飲，不是舊款活沛多粉。原價990元、每日1包99元，低於娘家美日膠原青春飲的盒裝建議售價，也和葡萄王水潤極光落在不同價格帶。差異是鮭魚精巢PDRN加上穀胱甘肽與白番茄，不是單方膠原飲。機會是藥妝通路就能買到話題成分，製造商也寫得出來。風險是完整成分與毫克都沒有公開，透亮句子也容易被讀成療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "屈臣氏寫PDRN澎彈膠原感。",
+      "屈臣氏寫穀胱甘肽閃耀光感。",
+      "屈臣氏寫doubleNUTRI專利微脂化技術提升吸收。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "澎彈、透亮、光感若寫成治療斑點或改變膚質疾病，有療效宣稱風險。目前讀到的是通路保養句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E6%BD%A4%E5%A6%8D%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326559",
+        "rating": "4.5",
+        "ratingCount": "2"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-27"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "屈臣氏",
+      "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560"
+    },
+    "discussionVolume": {
+      "summary": "屈臣氏活動頁這次仍列三款PDRN水光膠原飲。同系列水光潤妍頁寫4.5分、2則評價。水光透亮款這次沒有讀到評價則數。",
+      "source": "https://www.watsons.com.tw/promo-ob-7"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-27"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026年7月16日至8月12日新品特價499元，原價990元。",
+      "屈臣氏這次水光透亮款499元。",
+      "屈臣氏活動頁這次299元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "屈臣氏粉專寫活沛多也有了最近很紅的PDRN，三款水光膠原飲依需求選擇。",
+        "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2"
+      }
+    ],
+    "keyMessaging": "屈臣氏獨家PDRN水光膠原飲，水光透亮款加穀胱甘肽與白番茄。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "水光透亮膠原飲",
+        "brand": "活沛多 NutriPlus",
+        "keyIngredients": "PDRN、日本膠原蛋白、彈力蛋白肽、穀胱甘肽、白番茄。毫克待確認。",
+        "formFactor": "飲品，10包",
+        "price": "屈臣氏原價 TWD 990",
+        "pricePerServing": "TWD 99",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560",
+        "isThisProduct": true
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "既有日報寫每包6000毫克極美雙胜膠原。詳細成分見該產品檔。",
+        "formFactor": "飲品，10包",
+        "price": "既有日報建議售價 TWD 1190",
+        "pricePerServing": "約 TWD 119",
+        "url": "https://24h.pchome.com.tw/prod/DBAXER-A900KFE1C",
+        "isThisProduct": false
+      },
+      {
+        "name": "水潤極光EX12000膠原飲",
+        "brand": "葡萄王",
+        "keyIngredients": "既有日報寫膠原飲。詳細成分見該產品檔。",
+        "formFactor": "飲品，10袋",
+        "price": "既有日報官網原價 TWD 1680",
+        "pricePerServing": "約 TWD 168",
+        "url": "https://eshop.grapeking.com.tw/products/collagendrink-1box",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "飲品隨身包",
+    "packSize": "10包，淨重150公克",
+    "servings": "10（每日1包）",
+    "flavours": ["待確認"],
+    "variants": ["水光透亮", "水光潤妍", "水光青春"],
+    "packagingNotes": "屈臣氏寫10包、淨重150公克、室溫保存。這次只收水光透亮款。",
+    "userExperience": "待確認。水光透亮款這次沒有讀到公開買家評分。同系列水光潤妍頁有2則評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每包PDRN、膠原蛋白與穀胱甘肽毫克寫出來。只有寫話題成分時，無法和有標6000毫克的膠原飲比較。",
+      "若要跟娘家、葡萄王的盒裝價競爭，需要更清楚的每份價格，或把10包盒維持在百元內的每日成本。",
+      "透亮宣稱應停在營養補充句子，避免把光感寫成對斑點的效果。",
+      "三款差異應在包裝寫清楚，避免消費者把透亮、潤妍、青春買混。"
+    ]
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "特賣集屈臣氏活沛多PDRN新品特價",
+      "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990-_M59o2",
+      "publisher": "特賣集",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-07-16屈臣氏粉專寫新品特價499元、原價990元。"
+    },
+    {
+      "title": "特賣集屈臣氏活沛多PDRN新品報報",
+      "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E7%8F%BE%E5%9C%A8-8-12%E5%89%8D-%E6%96%B0%E5%93%81%E7%89%B9%E5%83%B9%E5%8F%AA%E8%A6%81-499-%E5%8E%9F%E5%83%B9-990%0A%E4%BA%86%E8%A7%A3%E6%9B%B4%E5%A4%9A-%0A-%E6%97%A5%E6%9C%AC%E9%AE%AD%E9%AD%9A%E7%B2%BE%E5%B7%A2%E8%90%83%E5%8F%96%E7%B2%89%E5%90%ABpdrn-_1LoR1",
+      "publisher": "特賣集",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "2026-07-28交叉核對屈臣氏獨家新品與三款名稱。"
+    },
+    {
+      "title": "屈臣氏活沛多水光透亮膠原飲",
+      "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B0%B4%E5%85%89%E9%80%8F%E4%BA%AE%E8%86%A0%E5%8E%9F%E9%A3%B210%E5%8C%85-pdrn/p/BP_326560",
+      "publisher": "屈臣氏",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "主打成分、製造商大江生醫、原價990元與淨重150公克。"
+    },
+    {
+      "title": "屈臣氏活沛多PDRN水光膠原飲活動頁",
+      "url": "https://www.watsons.com.tw/promo-ob-7",
+      "publisher": "屈臣氏",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "三款仍在架，活動價299元。"
+    },
+    {
+      "title": "FindPrice活沛膠原飲比價",
+      "url": "https://www.findprice.com.tw/g/%E6%B4%BB%E6%B2%9B%E8%86%A0%E5%8E%9F%E9%A3%B2",
+      "publisher": "FindPrice",
+      "channel": "ecommerce",
+      "accessed": "2026-12-27",
+      "whatItContributes": "蝦皮商城屈臣氏與樂天通路價。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-27",
+    "notes": "從屈臣氏保健頁看到活沛多水光透亮膠原飲，再對7月新品特價轉載、商品頁製造商與FindPrice通路價。確切開賣日沒有讀到早於7月16日的單日，所以上市日寫2026-07。完整成分表這次沒有抄到，配方欄標待確認。同系列水光潤妍、水光青春這次不另收。"
+  }
+}
