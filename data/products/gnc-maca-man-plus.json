@@ -1,0 +1,296 @@
+{
+  "id": "gnc-maca-man-plus",
+  "example": false,
+  "names": {
+    "productZh": "烈焰馬卡精胺酸粉Plus",
+    "productEn": "GNC Maca Man Dietary Supplement Plus",
+    "brand": "GNC 健安喜",
+    "formFactor": "powder",
+    "variant": "15包/盒"
+  },
+  "vendor": {
+    "brandOwner": "GNC 健安喜。台灣官網頁尾寫新譽國際股份有限公司。",
+    "manufacturer": "未知。GNC商品頁與PChome都沒有寫工廠名。PChome把新譽國際股份有限公司寫成廠商。",
+    "taiwanImporterOrDistributor": "新譽國際股份有限公司。PChome寫廠商地址台北市松江路152號12樓，電話02-25118858。品傳媒寫這家是台灣總代理。"
+  },
+  "launch": {
+    "launchDate": "2026-12-01",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.gnc.com.tw/Article/Detail/112814",
+      "https://www.gnc.com.tw/SalePage/Index/12031337",
+      "https://pinnews.com.tw/archives/95669"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "2024-09。NOWnews 2024-09-16已寫烈焰馬卡精胺酸粉組合優惠；精確首發日待確認。"
+  },
+  "trend": {
+    "whyTrending": "2026年10月6日品傳媒寫GNC將推出烈焰馬卡精胺酸粉Plus，12月1日起官網冬日能量季把這款標成新品上市，PChome已上架。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.gnc.com.tw/Article/Detail/112814",
+        "signal": "GNC冬日能量季頁寫活動2026/12/01至2027/02/21，烈焰馬卡精胺酸粉Plus新品上市，原價1190元、會員體驗價888元。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B",
+        "signal": "PChome這次網路價888元、折扣價877元，並列出完整內容物與新譽國際為廠商。商品圖時間戳換算為2026-12-17。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "other",
+        "url": "https://pinnews.com.tw/archives/95669",
+        "signal": "品傳媒2026-10-06寫每包4倍濃縮黃馬卡2500毫克與精胺酸1000毫克，並寫預購與上市時間依官方公告。",
+        "observedDate": "2026-12-29"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "GNC官網",
+        "url": "https://www.gnc.com.tw/SalePage/Index/12031337",
+        "price": 1190,
+        "currency": "TWD",
+        "packSize": "15包/盒"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B",
+        "price": 888,
+        "currency": "TWD",
+        "packSize": "15包/盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1190,
+    "currency": "TWD",
+    "packSize": "15包/盒",
+    "servings": 15,
+    "pricePerServing": 79.33,
+    "priceNote": "代表價用GNC官網原價1190元。每日1包，一盒15份，每份約79.33元。官網新品體驗價888元、PChome這次網路價888元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "馬卡萃取物(含馬卡萃取物、麥芽糊精)、蔗糖、L-精胺酸、膠體複合物[含阿拉伯膠、檸檬酸、DL-蘋果酸、蔗糖素(甜味劑)]、玉米澱粉、葡萄糖、胺基乙酸、檸檬果汁粉[含檸檬濃縮汁、麥芽糊精、氧化澱粉(樹薯)、檸檬酸、香料、β-胡蘿蔔素]、扁實檸檬汁、二氧化矽、香料(含乳糖、香料、二氧化矽、中鏈三酸甘油酯、辛烯基丁二酸鈉澱粉、丙二醇)、透納葉萃取物(含透納葉萃取物、黃糊精)、蜆精萃取物(含蜆精萃取物、木薯糊精)、牡蠣粉。原文抄自PChome。",
+    "keyIngredients": [
+      {
+        "name": "黃馬卡粉",
+        "brandedIngredient": "",
+        "amountPerServing": "2500毫克。官網寫高劑量黃馬卡粉2500毫克，4倍濃縮等同於10000毫克。"
+      },
+      {
+        "name": "L-精胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "1000毫克。官網與品傳媒都寫每包1000毫克。"
+      },
+      {
+        "name": "透納葉萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。官網寫額外添加，PChome成分表有列。"
+      },
+      {
+        "name": "蜆精萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。PChome成分表有列。"
+      },
+      {
+        "name": "牡蠣粉",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。PChome成分表有列。"
+      }
+    ],
+    "suggestedUsage": "官網寫每日1包，應與水一起食用。參考食用天數15天。",
+    "allergensOrWarnings": "官網寫兒童、孕婦、授乳者、服用藥物及肝腎功能不佳者，使用前先諮詢醫療人員。成分含乳糖。PChome寫原產地台灣、保存期限730日。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫男性、高壓上班族、熬夜族、熟齡族與運動族。",
+    "mainSellingPoints": [
+      "每包黃馬卡粉2500毫克，官網寫4倍濃縮等同10000毫克",
+      "每包L-精胺酸1000毫克",
+      "透納葉、蜆精與牡蠣粉",
+      "15包獨立粉包，每日1包"
+    ],
+    "marketingAngle": "把既有烈焰馬卡精胺酸粉改成15包Plus，主打黃馬卡增量與蜆精、牡蠣。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年12月1日起的GNC冬日能量季才被官網標成新品上市，10月6日新聞只寫預購時間依官方公告，所以12月熱度來自正式上架，不是2024年既有30包烈焰馬卡的長銷。官網原價1190元、每包約79.33元，高於大研精氣神瑪卡粉包把建議售價攤到每日的成本。差異是15包盒裝、黃馬卡2500毫克加精胺酸1000毫克，並加上蜆精與牡蠣粉，舊版則是30包、新聞寫6倍黑紅馬卡。機會是男性粉包劑型好理解，完整成分也抄得到。風險是透納葉、蜆精與牡蠣的毫克沒有標，支持一氧化氮與提升幸福的句子也容易被讀成性功能宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫每包即含1000毫克精胺酸，支持一氧化氮生成。",
+      "官網寫升級增量馬卡粉，4倍濃縮還原10000毫克馬卡。",
+      "官網寫透納葉萃取物、蜆精和牡蠣粉滋補強身提升幸福。",
+      "品傳媒寫加班熬夜、健身訓練後都適合服用。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "一氧化氮、提升幸福、滋補強身若寫成改善性功能或治療疾病，有療效宣稱風險。目前讀到的是官網銷售句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "GNC官網",
+        "url": "https://www.gnc.com.tw/SalePage/Index/12031337",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-29"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "PChome 24h",
+      "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+    },
+    "discussionVolume": {
+      "summary": "10月有品傳媒、新頭條與PChome新聞轉載週年慶新品稿。12月官網與PChome在賣。沒有公布銷量。",
+      "source": "https://pinnews.com.tw/archives/95669"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-29"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網新品體驗價888元，每位會員限購1盒。",
+      "冬日能量季寫任選3件每件809元，1件1012元、2件每件893元。",
+      "PChome這次網路價888元、折扣價877元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網商品頁寫五合一強身配方，鎖定男性關鍵營養。",
+        "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+      }
+    ],
+    "keyMessaging": "烈焰馬卡精胺酸粉Plus，每包黃馬卡2500毫克加精胺酸1000毫克，15包新品上市。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "烈焰馬卡精胺酸粉Plus",
+        "brand": "GNC 健安喜",
+        "keyIngredients": "黃馬卡粉2500毫克、L-精胺酸1000毫克。透納葉、蜆精、牡蠣含量未標。",
+        "formFactor": "粉狀，15包",
+        "price": "官網原價 TWD 1190",
+        "pricePerServing": "TWD 79.33",
+        "url": "https://www.gnc.com.tw/SalePage/Index/12031337",
+        "isThisProduct": true
+      },
+      {
+        "name": "精氣神瑪卡粉包",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫瑪卡2500毫克、L-精胺酸2500毫克，另有透納葉、刺五加、蛹蟲草與鋅。",
+        "formFactor": "粉狀，22包或30包",
+        "price": "30包建議售價 TWD 2250",
+        "pricePerServing": "約 TWD 75",
+        "url": "https://www.daikenshop.com/product.php?code=4710255450500",
+        "isThisProduct": false
+      },
+      {
+        "name": "烈焰馬卡精胺酸粉",
+        "brand": "GNC 健安喜",
+        "keyIngredients": "PChome寫30包、五合一強身配方、95%黑紅馬卡粉。精胺酸毫克這次沒有讀到。",
+        "formFactor": "粉狀，30包",
+        "price": "待確認",
+        "pricePerServing": "待確認",
+        "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900HSRKA",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀隨身包",
+    "packSize": "15包/盒",
+    "servings": "15（每日1包）",
+    "flavours": ["待確認"],
+    "variants": ["15包/盒"],
+    "packagingNotes": "官網寫粉劑、15包/盒、參考食用天數15天。品傳媒寫獨立包裝。",
+    "userExperience": "待確認。這次沒有讀到公開星等或口味評論。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把透納葉、蜆精與牡蠣粉的每包毫克寫清楚，否則無法和大研有標精胺酸2500毫克的粉包比較。",
+      "每包約79.33元偏高，若要進藥局通路，需要更清楚的體驗價或較大包裝。",
+      "一氧化氮與提升幸福應停在營養補充句子，避免寫成性功能效果。",
+      "這是舊版升級，包裝應寫清楚與30包黑紅馬卡版的差異，避免被當成同一配方。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12031337/0/639337371549700000?v=1",
+      "localPath": "",
+      "caption": "GNC官網烈焰馬卡精胺酸粉Plus商品頁主圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBBBFLA900KV87B/000001_1797499218.jpg",
+      "localPath": "",
+      "caption": "PChome烈焰馬卡精胺酸粉Plus商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "GNC 2026冬日能量季",
+      "url": "https://www.gnc.com.tw/Article/Detail/112814",
+      "publisher": "GNC健安喜",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-12-01起活動把烈焰馬卡精胺酸粉Plus標成新品上市，原價1190元。"
+    },
+    {
+      "title": "GNC烈焰馬卡精胺酸粉Plus商品頁",
+      "url": "https://www.gnc.com.tw/SalePage/Index/12031337",
+      "publisher": "GNC健安喜",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "品名、2500毫克馬卡、1000毫克精胺酸、15包與食用方式。"
+    },
+    {
+      "title": "品傳媒GNC 91週年慶",
+      "url": "https://pinnews.com.tw/archives/95669",
+      "publisher": "品傳媒",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-10-06寫出Plus配方，並寫上市時間依官方公告。"
+    },
+    {
+      "title": "PChome烈焰馬卡精胺酸粉Plus",
+      "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B",
+      "publisher": "PChome 24h購物",
+      "channel": "ecommerce",
+      "accessed": "2026-12-29",
+      "whatItContributes": "完整內容物、原產地台灣、廠商新譽國際與通路價。"
+    },
+    {
+      "title": "NOWnews GNC百貨門市與烈焰馬卡精胺酸粉",
+      "url": "https://www.nownews.com/news/6526880",
+      "publisher": "NOWnews今日新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2024-09-16已寫舊版烈焰馬卡精胺酸粉組合優惠，用來標改版。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2026-12-29",
+    "notes": "從GNC冬日能量季頁看到烈焰馬卡精胺酸粉Plus新品上市，再對官網商品頁、品傳媒10月6日配方稿與PChome成分。舊版30包烈焰馬卡這次不收。"
+  }
+}

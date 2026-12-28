@@ -1,0 +1,310 @@
+{
+  "id": "agv-oat-high-protein",
+  "example": false,
+  "names": {
+    "productZh": "純濃燕麥高蛋白全植水解燕麥粉",
+    "productEn": "無英文品名。愛之味官網與全聯這次都只用中文品名。",
+    "brand": "愛之味",
+    "formFactor": "powder",
+    "variant": "650公克，全素"
+  },
+  "vendor": {
+    "brandOwner": "愛之味股份有限公司",
+    "manufacturer": "蒙特利生物科技股份有限公司。全聯寫製造廠商是這家，地址彰化縣溪州鄉溪州村俊智路237號。家樂福把國內負責廠商寫成愛之味公司嘉義食品廠，沒有寫成這款的製造廠。",
+    "taiwanImporterOrDistributor": "愛之味股份有限公司。全聯寫國內負責廠商，地址嘉義縣民雄鄉工業二路11號，電話0800-522-189。國產。"
+  },
+  "launch": {
+    "launchDate": "2025-12-16",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.cts.com.tw/market_news/2675.html",
+      "https://tw.stock.yahoo.com/news/%E5%A4%9A%E5%90%83%E4%B8%8B%E4%B8%80%E5%A1%8A%E9%A4%85%EF%BC%81%E6%84%9B%E4%B9%8B%E5%91%B3%E7%87%95%E9%BA%A5%E5%A5%B6%E7%B2%89%E6%9C%AC%E6%9C%88%E4%B8%8A%E5%B8%82-%E5%AE%A3%E5%91%8A%E6%89%93%E5%85%A550%E5%84%84%E5%85%83%E6%B2%96%E6%B3%A1%E7%B2%89%E5%B8%82%E5%A0%B4-105418616.html"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2025年12月16日華視寫愛之味推出純濃燕麥奶粉四支系列，其中綠色包裝是高蛋白全植水解燕麥粉，沈春華出面推薦，2026年全聯仍在促銷。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "https://www.cts.com.tw/market_news/2675.html",
+        "signal": "華視2025-12-16市場快訊寫沈春華推薦愛之味純濃燕麥奶粉，並列出高蛋白全植水解燕麥粉-好肌力。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/533254",
+        "signal": "全聯全電商這次標價399元、特價379元，並列出完整成分與營養標示。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.mirrormedia.mg/story/20260402mkt004",
+        "signal": "鏡週刊2026-04-02仍把高蛋白全植水解燕麥粉寫成一杯11.8克植物蛋白的全素補給。",
+        "observedDate": "2026-12-29"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "愛之味官網",
+        "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/",
+        "price": 499,
+        "currency": "TWD",
+        "packSize": "650公克"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/533254",
+        "price": 399,
+        "currency": "TWD",
+        "packSize": "650公克"
+      },
+      {
+        "platform": "家樂福線上",
+        "url": "https://online.carrefour.com.tw/zh/%E6%84%9B%E4%B9%8B%E5%91%B3/1436106800101.html",
+        "price": 379,
+        "currency": "TWD",
+        "packSize": "650公克"
+      }
+    ]
+  },
+  "price": {
+    "price": 499,
+    "currency": "TWD",
+    "packSize": "650公克",
+    "servings": 16.3,
+    "pricePerServing": 30.61,
+    "priceNote": "代表價用愛之味官網建議售價499元。全聯營養標示本包裝含16.3份，每份約30.61元。建議每日80公克即2份，每日成本約61.23元。全聯這次特價379元、家樂福促銷379元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "專利水解燕麥粉、大豆蛋白、豆漿粉[大豆(非基因改造)、碳酸氫鈉]、麥芽糊精、椰子油粉(椰子油、麥芽糊精、辛烯基丁二酸鈉澱粉)、香料、碳酸鈣。原文抄自全聯全電商。",
+    "keyIngredients": [
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "11.8公克。全聯營養標示每份40公克。官網寫每杯11.8克非基改黃豆植物蛋白質。"
+      },
+      {
+        "name": "支鏈胺基酸",
+        "brandedIngredient": "",
+        "amountPerServing": "2.0公克。全聯營養標示。"
+      },
+      {
+        "name": "膳食纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "2.6公克。全聯營養標示。β-聚葡萄糖0.7公克。"
+      },
+      {
+        "name": "鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "33毫克。全聯營養標示。"
+      },
+      {
+        "name": "熱量",
+        "brandedIngredient": "",
+        "amountPerServing": "158大卡。全聯營養標示每份40公克。"
+      }
+    ],
+    "suggestedUsage": "全聯寫每日建議攝取80公克（2份），可依個別需要調整。官網寫溫熱水即沖即溶。",
+    "allergensOrWarnings": "全聯寫全素或純素。本產品含有麩質蛋白（燕麥來源）、大豆、堅果類及其製品。產線亦生產奶、甲殼類、芝麻、花生、芒果、魚、亞硫酸鹽與蛋。"
+  },
+  "positioning": {
+    "targetAudience": "想用全素沖泡粉補植物蛋白的成年人，鏡週刊把素食族群寫成溝通對象。",
+    "mainSellingPoints": [
+      "專利水解燕麥粉，溫熱水即沖即溶",
+      "每份蛋白質11.8公克、BCAA 2.0公克",
+      "全素、無乳糖、零膽固醇",
+      "650公克罐裝"
+    ],
+    "marketingAngle": "用沈春華把愛之味燕麥從飲料推進高蛋白全素沖泡粉。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2025年12月16日才由華視與Yahoo寫成愛之味純濃燕麥奶粉系列上市，所以熱度來自新系列，不是既有罐裝燕麥奶的長銷。官網建議售價499元、每份約30.61元，低於安怡植物優蛋白每份約45.17元，也和桂格純植蛋白奶單瓶即飲不是同一劑型。差異是水解燕麥加上大豆蛋白，每份11.8公克蛋白，不是分離大豆蛋白罐。機會是全素、好沖泡，完整營養標示也抄得到。風險是建議每日2份後蛋白約23.6公克，鈣只有每份33毫克，和安怡每杯600毫克鈣不在同一訴求。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫每杯含有11.8克非基改黃豆植物蛋白質，維持好肌力。",
+      "官網寫提供BCAA，有助肌肉生長、增強體力。",
+      "官網寫100%純植物配方，無乳糖、零膽固醇、全素。",
+      "華視稿寫綠色包裝高蛋白全植水解燕麥粉幫助肌肉生長。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "維持好肌力、幫助肌肉生長若寫成治療肌少症，有療效宣稱風險。目前讀到的是官網與新聞句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/533254",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "家樂福線上",
+        "url": "https://online.carrefour.com.tw/zh/%E6%84%9B%E4%B9%8B%E5%91%B3/1436106800101.html",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "窩客島2026-05-15寫系列粉質細緻、溫水即溶。這是系列評測句，不是這款單品星等。"
+    ],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-29"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯全電商",
+      "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+    },
+    "discussionVolume": {
+      "summary": "2025年12月有華視與Yahoo上市稿，2026年4月鏡週刊仍寫這款。沒有公布銷量。",
+      "source": "https://www.cts.com.tw/market_news/2675.html"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-29"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "沈春華",
+        "platform": "新聞稿",
+        "url": "https://www.cts.com.tw/market_news/2675.html"
+      }
+    ],
+    "promotions": [
+      "全聯這次標價399元、特價379元。",
+      "家樂福線上這次促銷379元、原價499元。",
+      "官網建議售價499元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "華視市場快訊寫沈春華力推健康不能省，愛之味純濃燕麥奶粉登場。",
+        "url": "https://www.cts.com.tw/market_news/2675.html"
+      }
+    ],
+    "keyMessaging": "全素高蛋白水解燕麥粉，每杯11.8克植物蛋白，溫水即溶。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "純濃燕麥高蛋白全植水解燕麥粉",
+        "brand": "愛之味",
+        "keyIngredients": "每份蛋白質11.8公克、BCAA 2.0公克、膳食纖維2.6公克、鈣33毫克。",
+        "formFactor": "粉狀，650公克",
+        "price": "官網建議售價 TWD 499",
+        "pricePerServing": "TWD 30.61",
+        "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/",
+        "isThisProduct": true
+      },
+      {
+        "name": "植物優蛋白營養配方",
+        "brand": "安怡",
+        "keyIngredients": "每份蛋白質15公克、鈣600毫克。分離大豆蛋白。",
+        "formFactor": "粉狀，730公克",
+        "price": "全聯標價 TWD 1099",
+        "pricePerServing": "TWD 45.17",
+        "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+        "isThisProduct": false
+      },
+      {
+        "name": "純植蛋白奶",
+        "brand": "桂格",
+        "keyIngredients": "佳格稿寫原味375毫升含蛋白質15公克。",
+        "formFactor": "即飲，375毫升",
+        "price": "全家曾見單罐 TWD 39",
+        "pricePerServing": "TWD 39",
+        "url": "https://www.sfworldwide.com/news-products-page436",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀罐裝",
+    "packSize": "650公克",
+    "servings": "16.3（每份40公克；建議每日2份）",
+    "flavours": ["待確認"],
+    "variants": ["650公克罐"],
+    "packagingNotes": "全聯寫開罐後請於兩個月內儘速食用並蓋緊罐蓋。家樂福寫保存18月、常溫。",
+    "userExperience": "窩客島寫系列粉體細緻、溫水即溶、口感滑順。這是系列評測，不是這款單品通路星等。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "若要對準熟齡肌力，應把每日2份的蛋白與鈣一起標出，避免只寫每杯11.8克蛋白。",
+      "鈣每份只有33毫克，不宜和安怡高鈣植物蛋白放在同一訴求。",
+      "全素與即溶是差異點，包裝應同時寫清楚燕麥麩質與大豆過敏原。",
+      "肌肉生長宣稱應停在蛋白質營養句子。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/00376376/69e15b4382b645908d68577516857863.png",
+      "localPath": "",
+      "caption": "全聯全電商愛之味純濃燕麥高蛋白全植水解燕麥粉商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://www.cts.com.tw/data/market_news/2675_b.jpg",
+      "localPath": "",
+      "caption": "華視2025-12-16市場快訊所附愛之味純濃燕麥奶粉系列圖。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "華視愛之味純濃燕麥奶粉登場",
+      "url": "https://www.cts.com.tw/market_news/2675.html",
+      "publisher": "華視",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2025-12-16系列上市、高蛋白全植水解燕麥粉品名與沈春華推薦。"
+    },
+    {
+      "title": "Yahoo愛之味燕麥奶粉本月上市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%9A%E5%90%83%E4%B8%8B%E4%B8%80%E5%A1%8A%E9%A4%85%EF%BC%81%E6%84%9B%E4%B9%8B%E5%91%B3%E7%87%95%E9%BA%A5%E5%A5%B6%E7%B2%89%E6%9C%AC%E6%9C%88%E4%B8%8A%E5%B8%82-%E5%AE%A3%E5%91%8A%E6%89%93%E5%85%A550%E5%84%84%E5%85%83%E6%B2%96%E6%B3%A1%E7%B2%89%E5%B8%82%E5%A0%B4-105418616.html",
+      "publisher": "Yahoo財經",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2025-12-16法說會寫本月正式推出純濃燕麥奶粉。"
+    },
+    {
+      "title": "全聯全電商愛之味純濃燕麥高蛋白全植水解燕麥粉",
+      "url": "https://pxbox.es.pxmart.com.tw/product/533254",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-29",
+      "whatItContributes": "完整成分、營養標示、製造廠與通路價。"
+    },
+    {
+      "title": "愛之味官網高蛋白全植水解燕麥粉",
+      "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/",
+      "publisher": "愛之味",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "建議售價499元、650公克與11.8克蛋白。"
+    },
+    {
+      "title": "鏡週刊全素燕麥粉專題",
+      "url": "https://www.mirrormedia.mg/story/20260402mkt004",
+      "publisher": "鏡週刊",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-04-02仍寫這款一杯11.8克植物蛋白。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-29",
+    "notes": "從華視2025-12-16沈春華推薦稿看到愛之味高蛋白全植水解燕麥粉，再對Yahoo同日法說、官網售價與全聯營養標示。同系列順暢力、雙蛋白款這次不收。"
+  }
+}
