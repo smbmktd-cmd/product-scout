@@ -1,0 +1,313 @@
+{
+  "id": "anlene-plant-protein",
+  "example": false,
+  "names": {
+    "productZh": "植物優蛋白營養配方",
+    "productEn": "無英文品名。安怡官網、全聯與momo這次都只用中文品名。",
+    "brand": "安怡",
+    "formFactor": "powder",
+    "variant": "730公克"
+  },
+  "vendor": {
+    "brandOwner": "安怡 Anlene。台灣通路寫香港商遠東恆天然乳品有限公司台灣分公司為製造廠商或國內負責廠商。",
+    "manufacturer": "香港商遠東恆天然乳品有限公司台灣分公司。全聯把這家同時寫成製造廠商或國內負責廠商，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "香港商遠東恆天然乳品有限公司台灣分公司。全聯寫地址台北市敦化南路一段2號11樓，電話0800-021216。"
+  },
+  "launch": {
+    "launchDate": "2026-07-10",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.anlene.com.tw/news_page.asp?pkey=233",
+      "https://anlene.com.tw/news.asp",
+      "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年7月10日安怡官網寫植物優蛋白全新上市，7月17日全聯粉專寫全聯首賣買1送1，12月全聯與momo仍在促銷。",
+    "trendSignals": [
+      {
+        "platform": "facebook",
+        "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90",
+        "signal": "特賣集轉載安怡行動力保健＋2026-07-17貼文，寫全聯首賣、買1送1平均單罐498.5元。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/16043315",
+        "signal": "momo官方經營2罐組這次限時折後999元，促銷價1099元，市售價寫2498元，頁面寫新上市。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+        "signal": "全聯全電商這次標價1099元、特價999元，並列出完整成分。",
+        "observedDate": "2026-12-29"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+        "price": 1099,
+        "currency": "TWD",
+        "packSize": "730公克"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/16043315",
+        "price": 1099,
+        "currency": "TWD",
+        "packSize": "730公克×2罐組"
+      }
+    ]
+  },
+  "price": {
+    "price": 1099,
+    "currency": "TWD",
+    "packSize": "730公克",
+    "servings": 24.33,
+    "pricePerServing": 45.17,
+    "priceNote": "代表價用全聯標價1099元。官網寫2匙約30公克，730公克約24.33份，每份約45.17元。建議每天2杯，每日成本約90.34元。全聯這次特價999元、momo 2罐組折後999元，未當單罐代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "分離大豆蛋白(100%非基改),麥芽糊精,菊苣纖維,碳酸鈣,氧化鎂,焦磷酸鐵,維生素C,維生素E,維生素D2,維生素B12,葉酸,氧化鋅,維生素A,生物素,維生素B6,碘化鉀,維生素B1,維生素B2。原文抄自全聯全電商。",
+    "keyIngredients": [
+      {
+        "name": "植物優蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "15公克。官網與全聯都寫每份15克植物優蛋白，來源為100%非基改分離大豆蛋白。"
+      },
+      {
+        "name": "鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "600毫克。官網寫每杯高達600毫克鈣質。"
+      },
+      {
+        "name": "熱量",
+        "brandedIngredient": "",
+        "amountPerServing": "99大卡。河馬眼睛綠燈清單抄的營養標示，每份蛋白質15.0公克、脂肪0.6公克、鈉200毫克。"
+      },
+      {
+        "name": "維生素B12、葉酸、鐵",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未在官網產品頁寫出毫克。全聯成分表有列維生素B12、葉酸、焦磷酸鐵。"
+      }
+    ],
+    "suggestedUsage": "官網寫建議每天2杯，早晚可食。2匙約30公克，先以少量溫開水調成糊，再加溫開水至190毫升。請使用60℃以下溫開水。",
+    "allergensOrWarnings": "官網寫全素。成分含大豆。開封後請冷藏並儘快食用完畢。"
+  },
+  "positioning": {
+    "targetAudience": "吃素、乳糖不耐或想補植物蛋白與鈣的成年人，官網也寫飲食不均衡者。",
+    "mainSellingPoints": [
+      "每份15克植物優蛋白，100%非基改分離大豆蛋白",
+      "每杯600毫克鈣，並加維生素D與鎂",
+      "維生素B12、葉酸與鐵",
+      "全素、無乳配方的營養配方粉"
+    ],
+    "marketingAngle": "把安怡高鈣奶粉路線改成全素植物蛋白罐，對準吃素者的蛋白與鈣。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年7月10日才由安怡官網寫成全新上市，7月17日全聯粉專寫全聯首賣，所以熱度來自素食新品，不是安怡既有高鈣奶粉的長銷。全聯標價1099元、每份約45.17元，若照建議每天2杯則約90元，高於桂格純植蛋白奶單瓶即飲的價格，也和愛之味高蛋白燕麥粉每份約30.61元不在同一價格帶。差異是罐裝分離大豆蛋白加上每杯600毫克鈣與B12、鐵，不是即飲植物奶。機會是素食與乳糖不耐族群一次買到蛋白與鈣，完整成分也抄得到。風險是建議每天2杯把成本拉高，B12與鐵的毫克沒有在產品頁寫出，長肌肉句子也容易被讀成療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫15克植物優蛋白幫助肌肉生長。",
+      "官網寫高鈣加維生素D，鈣有助於維持骨骼健康。",
+      "官網寫維生素B12及鐵有助於紅血球的形成。",
+      "官網寫100%植物來源，植物系的人可補充蛋白。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "幫助肌肉生長、氣色紅潤若寫成治療貧血或促進長高，有療效宣稱風險。目前讀到的是官網營養句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/16043315",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "雷不雷",
+        "url": "https://leibulei.tw/pxmart/%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD%E7%87%9F%E9%A4%8A%E9%85%8D%E6%96%B9-730g",
+        "rating": "待確認",
+        "ratingCount": "0"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-29"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/16043315"
+    },
+    "discussionVolume": {
+      "summary": "雷不雷寫全聯這款還沒有人投票。momo這次仍標新上市。沒有公布銷量。",
+      "source": "https://leibulei.tw/pxmart/%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD%E7%87%9F%E9%A4%8A%E9%85%8D%E6%96%B9-730g"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-29"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026-07-17全聯首賣買1送1，貼文寫平均單罐498.5元。",
+      "全聯這次標價1099元、特價999元。",
+      "momo 2罐組這次限時折後999元。",
+      "官網2026-07-10至2027-07-10提供免費試喝申請。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網活動頁寫全新上市，15克植物優蛋白加維生素B12與鐵。",
+        "url": "https://www.anlene.com.tw/news_page.asp?pkey=233"
+      }
+    ],
+    "keyMessaging": "全素植物優蛋白，每份15克蛋白、每杯600毫克鈣，吃素營養更講究。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "植物優蛋白營養配方",
+        "brand": "安怡",
+        "keyIngredients": "每份蛋白質15公克、鈣600毫克、熱量99大卡。分離大豆蛋白、菊苣纖維、B12、鐵。",
+        "formFactor": "粉狀，730公克",
+        "price": "全聯標價 TWD 1099",
+        "pricePerServing": "TWD 45.17",
+        "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+        "isThisProduct": true
+      },
+      {
+        "name": "純植蛋白奶",
+        "brand": "桂格",
+        "keyIngredients": "既有日報與佳格稿寫原味375毫升含蛋白質15公克，大豆、燕麥、豌豆蛋白。",
+        "formFactor": "即飲，375毫升",
+        "price": "全家曾見單罐 TWD 39",
+        "pricePerServing": "TWD 39",
+        "url": "https://www.sfworldwide.com/news-products-page436",
+        "isThisProduct": false
+      },
+      {
+        "name": "純濃燕麥高蛋白全植水解燕麥粉",
+        "brand": "愛之味",
+        "keyIngredients": "全聯營養標示每份40公克含蛋白質11.8公克、BCAA 2.0公克、鈣33毫克。",
+        "formFactor": "粉狀，650公克",
+        "price": "官網建議售價 TWD 499",
+        "pricePerServing": "TWD 30.61",
+        "url": "https://pxbox.es.pxmart.com.tw/product/533254",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀罐裝",
+    "packSize": "730公克",
+    "servings": "約24.33（每份約30公克；建議每天2杯）",
+    "flavours": ["待確認"],
+    "variants": ["730公克罐"],
+    "packagingNotes": "官網寫730公克、全素、高鈣、低脂、低鈉。開封後請冷藏。",
+    "userExperience": "待確認。這次沒有讀到公開星等或口味評論。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把維生素B12、鐵、維生素D與鎂的每份含量寫清楚，才能和有標毫克的素食營養粉比較。",
+      "建議每天2杯時，應同時標每日成本，避免只看單杯45元。",
+      "若要和即飲植物奶競爭，需要更低的單次飲用門檻，或附隨身包。",
+      "肌肉生長宣稱應停在蛋白質營養句子，避免寫成增肌療效。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/T00499368/405a71cb130848e1ab45b063ce60db9a.jpg",
+      "localPath": "",
+      "caption": "全聯全電商安怡植物優蛋白營養配方商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://www.anlene.com.tw/images/thumbnail_p15.jpg",
+      "localPath": "",
+      "caption": "安怡官網植物優蛋白產品縮圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://i2.momoshop.com.tw/1797843479/goodsimg/0016/043/315/16043315_R_m.webp",
+      "localPath": "",
+      "caption": "momo安怡植物優蛋白2罐組商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "安怡植物優蛋白全新上市試喝活動",
+      "url": "https://www.anlene.com.tw/news_page.asp?pkey=233",
+      "publisher": "安怡",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "活動日期自2026-07-10起，寫全新上市、15克蛋白與試喝。"
+    },
+    {
+      "title": "安怡活動佈告欄",
+      "url": "https://anlene.com.tw/news.asp",
+      "publisher": "安怡",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "同一則全新上市活動，日期2026-07-10至2027-07-10。"
+    },
+    {
+      "title": "特賣集轉載安怡植物優蛋白全聯首賣",
+      "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90",
+      "publisher": "特賣集",
+      "channel": "social",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-07-17全聯首賣與買1送1。"
+    },
+    {
+      "title": "全聯全電商安怡植物優蛋白營養配方",
+      "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-29",
+      "whatItContributes": "完整成分、負責廠商、標價1099元與特價999元。"
+    },
+    {
+      "title": "安怡植物優蛋白產品頁",
+      "url": "https://www.anlene.com.tw/product_15.asp",
+      "publisher": "安怡",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "每杯600毫克鈣、每天2杯、2匙約30公克與190毫升沖泡。"
+    },
+    {
+      "title": "momo安怡植物優蛋白2罐組",
+      "url": "https://www.momoshop.com.tw/product/16043315",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-29",
+      "whatItContributes": "新上市標示、2罐組促銷價與折後價。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2026-12-29",
+    "notes": "從特賣集轉載的2026-07-17全聯首賣貼文看到安怡植物優蛋白，再對官網7月10日起全新上市活動、全聯成分與momo新上市標示。同品牌美.力蛋白另列一筆。"
+  }
+}

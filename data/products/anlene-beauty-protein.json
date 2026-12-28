@@ -1,0 +1,305 @@
+{
+  "id": "anlene-beauty-protein",
+  "example": false,
+  "names": {
+    "productZh": "美.力蛋白營養配方",
+    "productEn": "無英文品名。安怡官網、全聯與momo這次都只用中文品名。",
+    "brand": "安怡",
+    "formFactor": "powder",
+    "variant": "730公克"
+  },
+  "vendor": {
+    "brandOwner": "安怡 Anlene。台灣通路寫香港商遠東恆天然乳品有限公司台灣分公司為製造廠商或國內負責廠商。",
+    "manufacturer": "香港商遠東恆天然乳品有限公司台灣分公司。全聯把這家寫成製造廠商或國內負責廠商，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "香港商遠東恆天然乳品有限公司台灣分公司。全聯寫地址台北市敦化南路一段2號11樓，電話0800-021216。"
+  },
+  "launch": {
+    "launchDate": "2025-12-05",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.anlene.com.tw/news_page.asp?pkey=227",
+      "https://www.anlene.com.tw/news_page.asp?pkey=199",
+      "https://anlene.com.tw/news.asp"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2025年12月5日安怡官網寫美.力蛋白全新上市，2026年3月全聯粉專仍做買一送一，12月momo官方店仍標新上市。",
+    "trendSignals": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15172023",
+        "signal": "momo官方經營頁標題寫新上市美力蛋白營養配方730g×2罐組，搜尋摘要價格988元。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/520937",
+        "signal": "全聯全電商這次標價1099元、特價999元，並列出完整成分。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E7%95%99%E8%A8%80%E5%A5%BD%E7%A6%AE-%E5%AE%89%E6%80%A1%E7%BE%8E%E5%8A%9B%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%0Aai%E7%8C%9C%E5%B9%B4%E9%BD%A1%E6%8C%91%E6%88%B0%E4%BD%A0%E7%8E%A9%E9%81%8E%E4%BA%86%E5%97%8E-%0A-%E5%AE%89%E6%80%A1%E7%BE%8E-%E5%8A%9B%E8%9B%8B%E7%99%BD-1%E6%9D%AF%E8%A3%9C%E5%85%85%E5%84%AA%E8%9B%8B%E7%99%BD-%E8%86%A0%E5%8E%9F-_3RbZ3",
+        "signal": "特賣集轉載安怡行動力保健＋2026-03-13貼文，寫全聯買一送一997元、平均每罐498.5元。",
+        "observedDate": "2026-12-29"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/520937",
+        "price": 1099,
+        "currency": "TWD",
+        "packSize": "730公克"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207",
+        "price": 899,
+        "currency": "TWD",
+        "packSize": "730公克"
+      }
+    ]
+  },
+  "price": {
+    "price": 1099,
+    "currency": "TWD",
+    "packSize": "730公克",
+    "servings": 20.86,
+    "pricePerServing": 52.68,
+    "priceNote": "代表價用全聯標價1099元。官網寫2匙35公克，730公克約20.86份，每份約52.68元。建議每天1杯。全聯這次特價999元、momo單罐促銷899元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "脫脂奶粉,麥芽糊精,魚膠原蛋白,乳清粉,全脂奶粉,碳酸鈣,濃縮乳清蛋白,酪乳粉(含神經醯胺),流行鏈球菌發酵物(含透明質酸鈉),維生素C,維生素E,大豆卵磷脂,維生素A,維生素D3,維生素B6,維生素B1,維生素B2,維生素B12。原文抄自全聯全電商。",
+    "keyIngredients": [
+      {
+        "name": "魚膠原蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "5000毫克。官網寫每份5000毫克膠原蛋白。"
+      },
+      {
+        "name": "玻尿酸鈉",
+        "brandedIngredient": "",
+        "amountPerServing": "80毫克。官網寫80毫克玻尿酸鈉，來自流行鏈球菌發酵物。"
+      },
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "10公克。官網寫每份10g蛋白質。河馬眼睛抄的營養標示也是10.0公克。"
+      },
+      {
+        "name": "鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "600毫克。官網寫每份600mg鈣質。"
+      },
+      {
+        "name": "熱量",
+        "brandedIngredient": "",
+        "amountPerServing": "128大卡。河馬眼睛綠燈清單抄的營養標示，糖10.5公克、鈉71毫克。"
+      }
+    ],
+    "suggestedUsage": "官網寫2匙（35公克）加入170c.c.溫開水調勻。建議每天1杯，早晚可食。",
+    "allergensOrWarnings": "成分含奶粉、乳清與大豆卵磷脂。全聯寫非素食相關標示這次沒有另列素別，成分含乳製品。開封後請冷藏。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫追求健康活力、行動更有力的人，溝通同時放在美妍與蛋白。",
+    "mainSellingPoints": [
+      "每份5000毫克魚膠原蛋白",
+      "每份80毫克玻尿酸鈉與神經醯胺",
+      "每份蛋白質10公克、鈣600毫克",
+      "沖泡飲，官網寫無腥味"
+    ],
+    "marketingAngle": "把膠原蛋白做進安怡高鈣蛋白奶粉，一杯同時講美與力。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2025年12月5日才由安怡官網寫成全新上市，2026年3月全聯仍做買一送一，12月momo仍標新上市，所以熱度來自膠原蛋白奶粉新品，不是安怡既有高鈣奶粉的長銷。全聯標價1099元、每份約52.68元，低於天地合補好市多膠原飲每包69.95元，也和娘家膠原飲單包價不是同一劑型。差異是罐裝沖泡，同時給5000毫克膠原、10公克蛋白與600毫克鈣，不是隨身膠原飲。機會是熟齡女性一次補蛋白、鈣與膠原，完整成分也抄得到。風險是獨立上市新聞這次沒有讀到，上市日主要靠官網活動起日，神經醯胺毫克也沒有標。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫5000毫克膠原蛋白，守護美妍彈力。",
+      "官網寫80毫克玻尿酸鈉，維持水潤透亮。",
+      "官網寫10公克蛋白質幫助肌肉生長。",
+      "官網寫每份600毫克鈣質，高鈣讓骨骼更強健。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "美妍彈力、水潤透亮若寫成消除皺紋或治療皮膚疾病，有療效宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207",
+        "rating": "待確認",
+        "ratingCount": "尚無評價"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/520937",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-29"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15172023"
+    },
+    "discussionVolume": {
+      "summary": "momo官方店仍標新上市。2026年3月有全聯買一送一貼文。沒有公布銷量。",
+      "source": "https://www.momoshop.com.tw/product/15172023"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-29"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "全聯這次標價1099元、特價999元。",
+      "momo單罐這次促銷899元。",
+      "2026-03-13全聯買一送一，貼文寫997元、平均每罐498.5元。",
+      "官網試喝活動日期寫2025/12/05至2026/12/05。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網活動頁寫全新上市，有力量更漂亮，5000毫克膠原蛋白。",
+        "url": "https://www.anlene.com.tw/news_page.asp?pkey=227"
+      }
+    ],
+    "keyMessaging": "安怡美.力蛋白，一杯5000毫克膠原蛋白加10公克蛋白與高鈣。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "美.力蛋白營養配方",
+        "brand": "安怡",
+        "keyIngredients": "每份膠原蛋白5000毫克、玻尿酸鈉80毫克、蛋白質10公克、鈣600毫克。",
+        "formFactor": "粉狀，730公克",
+        "price": "全聯標價 TWD 1099",
+        "pricePerServing": "TWD 52.68",
+        "url": "https://pxbox.es.pxmart.com.tw/product/520937",
+        "isThisProduct": true
+      },
+      {
+        "name": "微分子膠原美顏飲",
+        "brand": "天地合補",
+        "keyIngredients": "每包膠原蛋白6000毫克，50毫升隨身包。",
+        "formFactor": "飲品，20入",
+        "price": "新聞通路售價 TWD 1399",
+        "pricePerServing": "TWD 69.95",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+        "isThisProduct": false
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "民視寫每包6000毫克極美雙胜膠原，25毫升×10包。",
+        "formFactor": "飲品，10入",
+        "price": "建議售價 TWD 1190",
+        "pricePerServing": "TWD 119",
+        "url": "https://www.momoshop.com.tw/product/15673736",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "粉狀罐裝",
+    "packSize": "730公克",
+    "servings": "約20.86（每份35公克；建議每天1杯）",
+    "flavours": ["待確認"],
+    "variants": ["730公克罐"],
+    "packagingNotes": "官網寫淨重730公克、低脂低鈉。開封後請冷藏。",
+    "userExperience": "官網寫好喝無腥味、口感滑順。這是品牌句子，momo單罐頁這次寫尚無評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把神經醯胺與維生素C的每份毫克寫清楚，官網只寫有添加。",
+      "若要和隨身膠原飲競爭，應同時標每日成本與是否需要沖泡。",
+      "美妍彈力宣稱應停在營養補充句子。",
+      "上市溝通應補一則帶日期的通路或新聞，避免只靠官網活動起日。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/T00379107/b77cc630f8764316a110f3de8b43ecde.png",
+      "localPath": "",
+      "caption": "全聯全電商安怡美.力蛋白營養配方商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://www.anlene.com.tw/images/thumbnail_p14.jpg",
+      "localPath": "",
+      "caption": "安怡官網美.力蛋白產品縮圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "安怡美.力蛋白全新上市試喝活動",
+      "url": "https://www.anlene.com.tw/news_page.asp?pkey=227",
+      "publisher": "安怡",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "活動日期自2025/12/05起，寫全新上市、5000毫克膠原與80毫克玻尿酸鈉。"
+    },
+    {
+      "title": "安怡美.力蛋白活動頁另一網址",
+      "url": "https://www.anlene.com.tw/news_page.asp?pkey=199",
+      "publisher": "安怡",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "同一則全新上市活動，日期2025/12/05至2026/12/05。"
+    },
+    {
+      "title": "全聯全電商安怡美.力蛋白營養配方",
+      "url": "https://pxbox.es.pxmart.com.tw/product/520937",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-29",
+      "whatItContributes": "完整成分、負責廠商、標價1099元與特價999元。"
+    },
+    {
+      "title": "安怡美.力蛋白產品頁",
+      "url": "https://www.anlene.com.tw/product_14.asp",
+      "publisher": "安怡",
+      "channel": "brand_site",
+      "accessed": "2026-12-29",
+      "whatItContributes": "每份10公克蛋白、600毫克鈣、35公克沖泡與每天1杯。"
+    },
+    {
+      "title": "momo安怡美力蛋白官方2罐組",
+      "url": "https://www.momoshop.com.tw/product/15172023",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-29",
+      "whatItContributes": "官方經營頁仍標新上市。"
+    },
+    {
+      "title": "momo安怡美.力蛋白單罐",
+      "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207",
+      "publisher": "momo",
+      "channel": "ecommerce",
+      "accessed": "2026-12-29",
+      "whatItContributes": "單罐促銷899元，頁面寫尚無評價。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-29",
+    "notes": "從momo官方店新上市標示看到安怡美.力蛋白，再對官網2025-12-05起全新上市活動、全聯成分與售價。獨立上市新聞這次沒有讀到，上市日用官網活動起日，並在日報註記。同品牌植物優蛋白另列一筆。"
+  }
+}

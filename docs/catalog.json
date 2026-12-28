@@ -3,6 +3,1567 @@
     {
       "channelsCovered": [
         "news",
+        "social",
+        "brand_pr",
+        "influencer",
+        "ecommerce"
+      ],
+      "date": "2026-12-29",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-29往回3年內。主管道是新聞、社群、品牌新聞稿、網紅、電商。天地合補微分子膠原美顏飲是ETtoday與緯來2026-06-12的好市多獨家，街星同日交叉；完整成分抄好市多，代表價用新聞通路售價1399元。安怡植物優蛋白是官網2026-07-10起全新上市，特賣集轉載7月17日全聯首賣；完整成分抄全聯。GNC烈焰馬卡精胺酸粉Plus是官網冬日能量季2026-12-01起標新品上市，10月6日新聞只寫預購時間依官方公告；舊版2024-09已在賣，所以標改版；完整成分抄PChome。愛之味純濃燕麥高蛋白全植水解燕麥粉是華視與Yahoo 2025-12-16的系列上市，沈春華推薦；完整成分與營養標示抄全聯。安怡美.力蛋白是官網2025-12-05起全新上市，momo仍標新上市；獨立上市新聞這次沒有讀到，上市日用官網活動起日。未列入：妮萃美三合一養妍膠原益生菌官網2026-12-29仍寫預購與預計出貨。桂格每日滿足蛋白穀脆海鹽焦糖是既有系列新口味，蜜香紅茶2026-05已與鮮茶道聯名。小泌素賦肌胜肽精萃與乖乖水光燕窩酸膠原前幾日已收。MezameLife伏甯8月與12月日期仍對不成同一天。桂格高蛋白高鈣極細純黑芝麻粉仍沒有品牌上市日。康寶美味高蛋白粉日期互相矛盾，完整成分表也沒有抄到。比菲多益生菌顆粒粉包仍只有單一日期來源。台糖好漾黑珍珠仍沒有單一代表價。大研超燃乳清仍沒有單日交叉。新鎂多日期互相矛盾。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "光采、豐潤、4倍吸收若寫成改善皺紋或治療皮膚疾病，有療效宣稱風險。目前讀到的是品牌廣編與新聞句子。",
+            "claimedBenefits": [
+              "ETtoday寫每包6000毫克膠原蛋白，採用專利500 Da微分子魚膠原胜肽。",
+              "新聞寫山茶花籽萃取物與積雪草精華協同膠原蛋白，養成自然光采。",
+              "新聞寫添加含神經醯胺的玄米萃取物，並搭配維生素E與鋅。",
+              "新聞寫無腥味、麝香葡萄風味，一包47.2大卡。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "天地合補",
+                "formFactor": "飲品，20入",
+                "isThisProduct": true,
+                "keyIngredients": "膠原蛋白6000毫克、山茶花籽、積雪草、玄米萃取。維生素C、E與鋅含量未標。",
+                "name": "微分子膠原美顏飲",
+                "price": "新聞通路售價 TWD 1399",
+                "pricePerServing": "TWD 69.95",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "飲品，10入",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報與民視寫每包6000毫克極美雙胜膠原，25毫升×10包。",
+                "name": "娘家美日膠原青春飲",
+                "price": "建議售價 TWD 1190",
+                "pricePerServing": "TWD 119",
+                "url": "https://www.momoshop.com.tw/product/15673736"
+              },
+              {
+                "brand": "安怡",
+                "formFactor": "粉狀，730公克",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫每份5000毫克膠原蛋白、80毫克玻尿酸鈉、蛋白質10公克、鈣600毫克。",
+                "name": "美.力蛋白營養配方",
+                "price": "全聯標價 TWD 1099",
+                "pricePerServing": "約 TWD 52.68",
+                "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把維生素C、維生素E與鋅的每包毫克寫清楚。好市多成分表有列，含量沒有標。",
+              "若要離開好市多獨家，需要藥妝或電商的單盒價，否則每包69.95元只適合會員一次購。",
+              "光采與4倍吸收應停在營養補充句子，避免寫成皮膚療效。",
+              "評論已出現太像果汁，配方溝通應同時寫糖與甜味來源，不要只寫無腥味。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從ETtoday 2026-06-12廣編看到天地合補微分子膠原美顏飲，再對緯來同日報導、街星同日稿、好市多成分與售價。同品牌既有漢方水荷葉薏仁這次不收。",
+            "scoutDate": "2026-12-29"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "好市多寫葷食。本產品含有魚類（來自膠原蛋白）、奶類（來自香料）。同一工廠或產線也處理螺貝類、奇異果、大豆、含麩質穀物、堅果、芝麻、甲殼類、芹菜、亞硫酸鹽與種子類。",
+            "fullIngredientList": "水、膠原蛋白、紅葡萄濃縮汁、冰糖、海藻糖、濃縮綜合莓汁(藍莓、蔓越莓、紅葡萄、白葡萄、楊梅、桑葚)、檸檬酸、蘋果酸、山茶花籽萃取物(山茶花籽萃取、環狀糊精)、維生素C、香料、鋅酵母、蔗糖素、維生素E、積雪草萃取物(積雪草萃取、麥芽糊精)、玄米萃取物(環狀糊精、玄米萃取物)。原文抄自好市多商品頁。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "6000毫克。ETtoday、中天與好市多都寫每份含6000毫克膠原蛋白，並寫專利500 Da微分子魚膠原胜肽。",
+                "brandedIngredient": "",
+                "name": "膠原蛋白"
+              },
+              {
+                "amountPerServing": "含量未標。好市多成分表有列，新聞寫山茶花籽萃取物。",
+                "brandedIngredient": "",
+                "name": "山茶花籽萃取物"
+              },
+              {
+                "amountPerServing": "含量未標。好市多成分表有列。",
+                "brandedIngredient": "",
+                "name": "積雪草萃取物"
+              },
+              {
+                "amountPerServing": "含量未標。新聞寫含神經醯胺的玄米萃取物，好市多成分表有列。",
+                "brandedIngredient": "",
+                "name": "玄米萃取物"
+              },
+              {
+                "amountPerServing": "47.2大卡。中天與街星2026-06-12寫一包47.2大卡。好市多這次沒有列出完整營養標示。",
+                "brandedIngredient": "",
+                "name": "熱量"
+              }
+            ],
+            "suggestedUsage": "好市多寫每日建議飲用一包。中天寫建議晚餐後至睡前，一天一包。"
+          },
+          "id": "tiandi-micromolecular-collagen-drink",
+          "images": [
+            {
+              "caption": "好市多天地合補微分子膠原美顏飲商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://www.costco.com.tw/medias/sys_master/images/hd2/haf/434451474415646.jpg"
+            },
+            {
+              "caption": "ETtoday 2026-06-12廣編所附天地合補微分子膠原美顏飲圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://cdn2.ettoday.net/images/8783/e8783972.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-06-12",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.ettoday.net/news/20260612/3182396.htm",
+              "https://news.videoland.com.tw/article/b8c79d52-8dfb-40cb-8aa5-a8c03336ef2e.html",
+              "https://www.juksy.com/article/146799"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "50毫升×20入",
+                "platform": "好市多線上",
+                "price": 1499,
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年6月12日才由ETtoday與緯來寫成好市多獨家新品，街星同日交叉，所以熱度來自新上市，不是天地合補既有膠原飲的長銷。代表價1399元、每包69.95元，高於一般藥妝膠原飲把單盒價攤到每日的成本，也和娘家美日膠原青春飲建議售價1190元、10包落在不同通路。差異是好市多20入大包裝，加上山茶花籽、積雪草與玄米萃取，不是單方膠原飲。機會是會員通路一次帶走20天份，完整成分表也抄得到。風險是每包69.95元不便宜，評論只有8則，且有人寫太像果汁、沒特價不會再買。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "ETtoday廣編寫膠原快充、漢方續養，好市多獨家，每盒20入。",
+                "url": "https://www.ettoday.net/news/20260612/3182396.htm"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "好市多獨家的微分子膠原美顏飲，每包6000毫克，葡萄風味撕開即飲。",
+            "promotions": [
+              "好市多線上這次1499元含運。",
+              "新聞與比價寫賣場通路售價1399元。"
+            ]
+          },
+          "names": {
+            "brand": "天地合補",
+            "formFactor": "drink",
+            "productEn": "Micromolecular Collagen Drink",
+            "productZh": "微分子膠原美顏飲",
+            "variant": "50毫升×20入，葡萄風味"
+          },
+          "packaging": {
+            "flavours": [
+              "葡萄"
+            ],
+            "formFactor": "液態隨身包",
+            "packSize": "50毫升×20入",
+            "packagingNotes": "好市多寫50毫升/包×20包/盒，商品重量1.25公斤。新聞寫撕開即飲。",
+            "servings": "20（每日1包）",
+            "userExperience": "好市多評論寫好喝，也有人寫太像果汁。新聞寫無腥味、葡萄風味。這是通路評論與新聞句子。",
+            "variants": [
+              "20入盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+              "summary": "好市多線上8則評論。6月有ETtoday、緯來、街星與中天露出，沒有公布銷量。"
+            },
+            "observedDate": "2026-12-29",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "好市多",
+              "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包6000毫克膠原蛋白，新聞寫專利500 Da微分子魚膠原胜肽",
+              "山茶花籽、積雪草與玄米萃取物",
+              "葡萄風味、新聞寫無腥味",
+              "50毫升隨身包，好市多獨家"
+            ],
+            "marketingAngle": "把高濃度膠原飲做成好市多獨家、撕開即飲的葡萄風味包。",
+            "targetAudience": "在意膠原補充、又希望隨身飲且不想喝到腥味的成年女性，新聞把45歲後的流失寫成溝通情境。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "50毫升×20入",
+            "price": 1399,
+            "priceNote": "代表價用ETtoday、中天與街星2026-06-12寫的好市多通路售價1399元。每日1包，一盒20份，每份69.95元。好市多線上這次1499元含運，每包74.95元，未當代表價。",
+            "pricePerServing": 69.95,
+            "servings": 20
+          },
+          "reviews": {
+            "commonComplaints": [
+              "有評論寫喝起來太像果汁，沒特價應該不會再買，並標不推薦。"
+            ],
+            "commonPraise": [
+              "好市多評論寫好喝。",
+              "有評論寫推薦此產品，產品品質與價值給5星。"
+            ],
+            "observedDate": "2026-12-29",
+            "platforms": [
+              {
+                "platform": "好市多線上",
+                "rating": 4.9,
+                "ratingCount": 8,
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "ETtoday新聞雲",
+              "title": "ETtoday天地合補微分子膠原美顏飲廣編",
+              "url": "https://www.ettoday.net/news/20260612/3182396.htm",
+              "whatItContributes": "2026-06-12即日起好市多熱賣、6000毫克與通路售價1399元。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "緯來新聞網",
+              "title": "緯來天地合補新品好市多獨家上架",
+              "url": "https://news.videoland.com.tw/article/b8c79d52-8dfb-40cb-8aa5-a8c03336ef2e.html",
+              "whatItContributes": "2026-06-12交叉核對好市多獨家上架。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "JUKSY街星",
+              "title": "街星天地合補微分子美顏飲",
+              "url": "https://www.juksy.com/article/146799",
+              "whatItContributes": "2026-06-12交叉、47.2大卡與通路售價1399元。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "ecommerce",
+              "publisher": "Costco好市多",
+              "title": "好市多天地合補微分子膠原美顏飲",
+              "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+              "whatItContributes": "完整成分、過敏原、製造商、線上價1499元與4.9分評論。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "中天電視",
+              "title": "中天天地合補微分子膠原美顏飲廣編",
+              "url": "https://www.ctitv.com.tw/video-advertising/2026/06/25284",
+              "whatItContributes": "2026-06-15仍寫好市多獨家熱賣與每包47.2大卡。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "ETtoday 2026-06-12廣編寫即日起好市多熱賣，每盒20入通路售價1399元，每包6000毫克膠原蛋白。",
+                "url": "https://www.ettoday.net/news/20260612/3182396.htm"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "好市多線上這次1499元含運，每包74.95元，評分4.9、8則評論。",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "好市多必買把這款列網購1499元、賣場價1399元，賣場價回報月份寫2026/09。",
+                "url": "https://cost.twgoodie.com/category/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81"
+              }
+            ],
+            "whyTrending": "2026年6月12日ETtoday與緯來都寫天地合補在好市多獨家推出微分子膠原美顏飲，12月好市多線上仍在賣，評分4.9、8則評論。"
+          },
+          "vendor": {
+            "brandOwner": "天地合補。好市多商品頁把品牌寫成 QUAKER 桂格，製造／進口商寫佳格食品股份有限公司。",
+            "manufacturer": "佳格食品股份有限公司。好市多把這家寫成製造／委製／進口商，地址桃園市大園區和平西路一段369號，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "佳格食品股份有限公司。好市多商品頁寫這家，電話0800-006600。國產。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "幫助肌肉生長、氣色紅潤若寫成治療貧血或促進長高，有療效宣稱風險。目前讀到的是官網營養句子。",
+            "claimedBenefits": [
+              "官網寫15克植物優蛋白幫助肌肉生長。",
+              "官網寫高鈣加維生素D，鈣有助於維持骨骼健康。",
+              "官網寫維生素B12及鐵有助於紅血球的形成。",
+              "官網寫100%植物來源，植物系的人可補充蛋白。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "安怡",
+                "formFactor": "粉狀，730公克",
+                "isThisProduct": true,
+                "keyIngredients": "每份蛋白質15公克、鈣600毫克、熱量99大卡。分離大豆蛋白、菊苣纖維、B12、鐵。",
+                "name": "植物優蛋白營養配方",
+                "price": "全聯標價 TWD 1099",
+                "pricePerServing": "TWD 45.17",
+                "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "即飲，375毫升",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報與佳格稿寫原味375毫升含蛋白質15公克，大豆、燕麥、豌豆蛋白。",
+                "name": "純植蛋白奶",
+                "price": "全家曾見單罐 TWD 39",
+                "pricePerServing": "TWD 39",
+                "url": "https://www.sfworldwide.com/news-products-page436"
+              },
+              {
+                "brand": "愛之味",
+                "formFactor": "粉狀，650公克",
+                "isThisProduct": false,
+                "keyIngredients": "全聯營養標示每份40公克含蛋白質11.8公克、BCAA 2.0公克、鈣33毫克。",
+                "name": "純濃燕麥高蛋白全植水解燕麥粉",
+                "price": "官網建議售價 TWD 499",
+                "pricePerServing": "TWD 30.61",
+                "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把維生素B12、鐵、維生素D與鎂的每份含量寫清楚，才能和有標毫克的素食營養粉比較。",
+              "建議每天2杯時，應同時標每日成本，避免只看單杯45元。",
+              "若要和即飲植物奶競爭，需要更低的單次飲用門檻，或附隨身包。",
+              "肌肉生長宣稱應停在蛋白質營養句子，避免寫成增肌療效。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從特賣集轉載的2026-07-17全聯首賣貼文看到安怡植物優蛋白，再對官網7月10日起全新上市活動、全聯成分與momo新上市標示。同品牌美.力蛋白另列一筆。",
+            "scoutDate": "2026-12-29"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫全素。成分含大豆。開封後請冷藏並儘快食用完畢。",
+            "fullIngredientList": "分離大豆蛋白(100%非基改),麥芽糊精,菊苣纖維,碳酸鈣,氧化鎂,焦磷酸鐵,維生素C,維生素E,維生素D2,維生素B12,葉酸,氧化鋅,維生素A,生物素,維生素B6,碘化鉀,維生素B1,維生素B2。原文抄自全聯全電商。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "15公克。官網與全聯都寫每份15克植物優蛋白，來源為100%非基改分離大豆蛋白。",
+                "brandedIngredient": "",
+                "name": "植物優蛋白"
+              },
+              {
+                "amountPerServing": "600毫克。官網寫每杯高達600毫克鈣質。",
+                "brandedIngredient": "",
+                "name": "鈣"
+              },
+              {
+                "amountPerServing": "99大卡。河馬眼睛綠燈清單抄的營養標示，每份蛋白質15.0公克、脂肪0.6公克、鈉200毫克。",
+                "brandedIngredient": "",
+                "name": "熱量"
+              },
+              {
+                "amountPerServing": "含量未在官網產品頁寫出毫克。全聯成分表有列維生素B12、葉酸、焦磷酸鐵。",
+                "brandedIngredient": "",
+                "name": "維生素B12、葉酸、鐵"
+              }
+            ],
+            "suggestedUsage": "官網寫建議每天2杯，早晚可食。2匙約30公克，先以少量溫開水調成糊，再加溫開水至190毫升。請使用60℃以下溫開水。"
+          },
+          "id": "anlene-plant-protein",
+          "images": [
+            {
+              "caption": "全聯全電商安怡植物優蛋白營養配方商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/T00499368/405a71cb130848e1ab45b063ce60db9a.jpg"
+            },
+            {
+              "caption": "安怡官網植物優蛋白產品縮圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.anlene.com.tw/images/thumbnail_p15.jpg"
+            },
+            {
+              "caption": "momo安怡植物優蛋白2罐組商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i2.momoshop.com.tw/1797843479/goodsimg/0016/043/315/16043315_R_m.webp"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07-10",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.anlene.com.tw/news_page.asp?pkey=233",
+              "https://anlene.com.tw/news.asp",
+              "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "730公克",
+                "platform": "全聯全電商",
+                "price": 1099,
+                "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "730公克×2罐組",
+                "platform": "momo",
+                "price": 1099,
+                "url": "https://www.momoshop.com.tw/product/16043315"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年7月10日才由安怡官網寫成全新上市，7月17日全聯粉專寫全聯首賣，所以熱度來自素食新品，不是安怡既有高鈣奶粉的長銷。全聯標價1099元、每份約45.17元，若照建議每天2杯則約90元，高於桂格純植蛋白奶單瓶即飲的價格，也和愛之味高蛋白燕麥粉每份約30.61元不在同一價格帶。差異是罐裝分離大豆蛋白加上每杯600毫克鈣與B12、鐵，不是即飲植物奶。機會是素食與乳糖不耐族群一次買到蛋白與鈣，完整成分也抄得到。風險是建議每天2杯把成本拉高，B12與鐵的毫克沒有在產品頁寫出，長肌肉句子也容易被讀成療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網活動頁寫全新上市，15克植物優蛋白加維生素B12與鐵。",
+                "url": "https://www.anlene.com.tw/news_page.asp?pkey=233"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "全素植物優蛋白，每份15克蛋白、每杯600毫克鈣，吃素營養更講究。",
+            "promotions": [
+              "2026-07-17全聯首賣買1送1，貼文寫平均單罐498.5元。",
+              "全聯這次標價1099元、特價999元。",
+              "momo 2罐組這次限時折後999元。",
+              "官網2026-07-10至2027-07-10提供免費試喝申請。"
+            ]
+          },
+          "names": {
+            "brand": "安怡",
+            "formFactor": "powder",
+            "productEn": "無英文品名。安怡官網、全聯與momo這次都只用中文品名。",
+            "productZh": "植物優蛋白營養配方",
+            "variant": "730公克"
+          },
+          "packaging": {
+            "flavours": [
+              "待確認"
+            ],
+            "formFactor": "粉狀罐裝",
+            "packSize": "730公克",
+            "packagingNotes": "官網寫730公克、全素、高鈣、低脂、低鈉。開封後請冷藏。",
+            "servings": "約24.33（每份約30公克；建議每天2杯）",
+            "userExperience": "待確認。這次沒有讀到公開星等或口味評論。",
+            "variants": [
+              "730公克罐"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://leibulei.tw/pxmart/%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD%E7%87%9F%E9%A4%8A%E9%85%8D%E6%96%B9-730g",
+              "summary": "雷不雷寫全聯這款還沒有人投票。momo這次仍標新上市。沒有公布銷量。"
+            },
+            "observedDate": "2026-12-29",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/16043315"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每份15克植物優蛋白，100%非基改分離大豆蛋白",
+              "每杯600毫克鈣，並加維生素D與鎂",
+              "維生素B12、葉酸與鐵",
+              "全素、無乳配方的營養配方粉"
+            ],
+            "marketingAngle": "把安怡高鈣奶粉路線改成全素植物蛋白罐，對準吃素者的蛋白與鈣。",
+            "targetAudience": "吃素、乳糖不耐或想補植物蛋白與鈣的成年人，官網也寫飲食不均衡者。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "730公克",
+            "price": 1099,
+            "priceNote": "代表價用全聯標價1099元。官網寫2匙約30公克，730公克約24.33份，每份約45.17元。建議每天2杯，每日成本約90.34元。全聯這次特價999元、momo 2罐組折後999元，未當單罐代表價。",
+            "pricePerServing": 45.17,
+            "servings": 24.33
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-29",
+            "platforms": [
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/16043315"
+              },
+              {
+                "platform": "雷不雷",
+                "rating": "待確認",
+                "ratingCount": "0",
+                "url": "https://leibulei.tw/pxmart/%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD%E7%87%9F%E9%A4%8A%E9%85%8D%E6%96%B9-730g"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "安怡",
+              "title": "安怡植物優蛋白全新上市試喝活動",
+              "url": "https://www.anlene.com.tw/news_page.asp?pkey=233",
+              "whatItContributes": "活動日期自2026-07-10起，寫全新上市、15克蛋白與試喝。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "安怡",
+              "title": "安怡活動佈告欄",
+              "url": "https://anlene.com.tw/news.asp",
+              "whatItContributes": "同一則全新上市活動，日期2026-07-10至2027-07-10。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "social",
+              "publisher": "特賣集",
+              "title": "特賣集轉載安怡植物優蛋白全聯首賣",
+              "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90",
+              "whatItContributes": "2026-07-17全聯首賣與買1送1。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商安怡植物優蛋白營養配方",
+              "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+              "whatItContributes": "完整成分、負責廠商、標價1099元與特價999元。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "安怡",
+              "title": "安怡植物優蛋白產品頁",
+              "url": "https://www.anlene.com.tw/product_15.asp",
+              "whatItContributes": "每杯600毫克鈣、每天2杯、2匙約30公克與190毫升沖泡。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo安怡植物優蛋白2罐組",
+              "url": "https://www.momoshop.com.tw/product/16043315",
+              "whatItContributes": "新上市標示、2罐組促銷價與折後價。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-29",
+                "platform": "facebook",
+                "signal": "特賣集轉載安怡行動力保健＋2026-07-17貼文，寫全聯首賣、買1送1平均單罐498.5元。",
+                "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "momo",
+                "signal": "momo官方經營2罐組這次限時折後999元，促銷價1099元，市售價寫2498元，頁面寫新上市。",
+                "url": "https://www.momoshop.com.tw/product/16043315"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "全聯全電商這次標價1099元、特價999元，並列出完整成分。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+              }
+            ],
+            "whyTrending": "2026年7月10日安怡官網寫植物優蛋白全新上市，7月17日全聯粉專寫全聯首賣買1送1，12月全聯與momo仍在促銷。"
+          },
+          "vendor": {
+            "brandOwner": "安怡 Anlene。台灣通路寫香港商遠東恆天然乳品有限公司台灣分公司為製造廠商或國內負責廠商。",
+            "manufacturer": "香港商遠東恆天然乳品有限公司台灣分公司。全聯把這家同時寫成製造廠商或國內負責廠商，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "香港商遠東恆天然乳品有限公司台灣分公司。全聯寫地址台北市敦化南路一段2號11樓，電話0800-021216。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "一氧化氮、提升幸福、滋補強身若寫成改善性功能或治療疾病，有療效宣稱風險。目前讀到的是官網銷售句子。",
+            "claimedBenefits": [
+              "官網寫每包即含1000毫克精胺酸，支持一氧化氮生成。",
+              "官網寫升級增量馬卡粉，4倍濃縮還原10000毫克馬卡。",
+              "官網寫透納葉萃取物、蜆精和牡蠣粉滋補強身提升幸福。",
+              "品傳媒寫加班熬夜、健身訓練後都適合服用。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "GNC 健安喜",
+                "formFactor": "粉狀，15包",
+                "isThisProduct": true,
+                "keyIngredients": "黃馬卡粉2500毫克、L-精胺酸1000毫克。透納葉、蜆精、牡蠣含量未標。",
+                "name": "烈焰馬卡精胺酸粉Plus",
+                "price": "官網原價 TWD 1190",
+                "pricePerServing": "TWD 79.33",
+                "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "粉狀，22包或30包",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫瑪卡2500毫克、L-精胺酸2500毫克，另有透納葉、刺五加、蛹蟲草與鋅。",
+                "name": "精氣神瑪卡粉包",
+                "price": "30包建議售價 TWD 2250",
+                "pricePerServing": "約 TWD 75",
+                "url": "https://www.daikenshop.com/product.php?code=4710255450500"
+              },
+              {
+                "brand": "GNC 健安喜",
+                "formFactor": "粉狀，30包",
+                "isThisProduct": false,
+                "keyIngredients": "PChome寫30包、五合一強身配方、95%黑紅馬卡粉。精胺酸毫克這次沒有讀到。",
+                "name": "烈焰馬卡精胺酸粉",
+                "price": "待確認",
+                "pricePerServing": "待確認",
+                "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900HSRKA"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把透納葉、蜆精與牡蠣粉的每包毫克寫清楚，否則無法和大研有標精胺酸2500毫克的粉包比較。",
+              "每包約79.33元偏高，若要進藥局通路，需要更清楚的體驗價或較大包裝。",
+              "一氧化氮與提升幸福應停在營養補充句子，避免寫成性功能效果。",
+              "這是舊版升級，包裝應寫清楚與30包黑紅馬卡版的差異，避免被當成同一配方。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從GNC冬日能量季頁看到烈焰馬卡精胺酸粉Plus新品上市，再對官網商品頁、品傳媒10月6日配方稿與PChome成分。舊版30包烈焰馬卡這次不收。",
+            "scoutDate": "2026-12-29"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫兒童、孕婦、授乳者、服用藥物及肝腎功能不佳者，使用前先諮詢醫療人員。成分含乳糖。PChome寫原產地台灣、保存期限730日。",
+            "fullIngredientList": "馬卡萃取物(含馬卡萃取物、麥芽糊精)、蔗糖、L-精胺酸、膠體複合物[含阿拉伯膠、檸檬酸、DL-蘋果酸、蔗糖素(甜味劑)]、玉米澱粉、葡萄糖、胺基乙酸、檸檬果汁粉[含檸檬濃縮汁、麥芽糊精、氧化澱粉(樹薯)、檸檬酸、香料、β-胡蘿蔔素]、扁實檸檬汁、二氧化矽、香料(含乳糖、香料、二氧化矽、中鏈三酸甘油酯、辛烯基丁二酸鈉澱粉、丙二醇)、透納葉萃取物(含透納葉萃取物、黃糊精)、蜆精萃取物(含蜆精萃取物、木薯糊精)、牡蠣粉。原文抄自PChome。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "2500毫克。官網寫高劑量黃馬卡粉2500毫克，4倍濃縮等同於10000毫克。",
+                "brandedIngredient": "",
+                "name": "黃馬卡粉"
+              },
+              {
+                "amountPerServing": "1000毫克。官網與品傳媒都寫每包1000毫克。",
+                "brandedIngredient": "",
+                "name": "L-精胺酸"
+              },
+              {
+                "amountPerServing": "含量未標。官網寫額外添加，PChome成分表有列。",
+                "brandedIngredient": "",
+                "name": "透納葉萃取物"
+              },
+              {
+                "amountPerServing": "含量未標。PChome成分表有列。",
+                "brandedIngredient": "",
+                "name": "蜆精萃取物"
+              },
+              {
+                "amountPerServing": "含量未標。PChome成分表有列。",
+                "brandedIngredient": "",
+                "name": "牡蠣粉"
+              }
+            ],
+            "suggestedUsage": "官網寫每日1包，應與水一起食用。參考食用天數15天。"
+          },
+          "id": "gnc-maca-man-plus",
+          "images": [
+            {
+              "caption": "GNC官網烈焰馬卡精胺酸粉Plus商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12031337/0/639337371549700000?v=1"
+            },
+            {
+              "caption": "PChome烈焰馬卡精胺酸粉Plus商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBBBFLA900KV87B/000001_1797499218.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-12-01",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.gnc.com.tw/Article/Detail/112814",
+              "https://www.gnc.com.tw/SalePage/Index/12031337",
+              "https://pinnews.com.tw/archives/95669"
+            ],
+            "originalLaunch": "2024-09。NOWnews 2024-09-16已寫烈焰馬卡精胺酸粉組合優惠；精確首發日待確認。",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "15包/盒",
+                "platform": "GNC官網",
+                "price": 1190,
+                "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "15包/盒",
+                "platform": "PChome 24h",
+                "price": 888,
+                "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年12月1日起的GNC冬日能量季才被官網標成新品上市，10月6日新聞只寫預購時間依官方公告，所以12月熱度來自正式上架，不是2024年既有30包烈焰馬卡的長銷。官網原價1190元、每包約79.33元，高於大研精氣神瑪卡粉包把建議售價攤到每日的成本。差異是15包盒裝、黃馬卡2500毫克加精胺酸1000毫克，並加上蜆精與牡蠣粉，舊版則是30包、新聞寫6倍黑紅馬卡。機會是男性粉包劑型好理解，完整成分也抄得到。風險是透納葉、蜆精與牡蠣的毫克沒有標，支持一氧化氮與提升幸福的句子也容易被讀成性功能宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網商品頁寫五合一強身配方，鎖定男性關鍵營養。",
+                "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "烈焰馬卡精胺酸粉Plus，每包黃馬卡2500毫克加精胺酸1000毫克，15包新品上市。",
+            "promotions": [
+              "官網新品體驗價888元，每位會員限購1盒。",
+              "冬日能量季寫任選3件每件809元，1件1012元、2件每件893元。",
+              "PChome這次網路價888元、折扣價877元。"
+            ]
+          },
+          "names": {
+            "brand": "GNC 健安喜",
+            "formFactor": "powder",
+            "productEn": "GNC Maca Man Dietary Supplement Plus",
+            "productZh": "烈焰馬卡精胺酸粉Plus",
+            "variant": "15包/盒"
+          },
+          "packaging": {
+            "flavours": [
+              "待確認"
+            ],
+            "formFactor": "粉狀隨身包",
+            "packSize": "15包/盒",
+            "packagingNotes": "官網寫粉劑、15包/盒、參考食用天數15天。品傳媒寫獨立包裝。",
+            "servings": "15（每日1包）",
+            "userExperience": "待確認。這次沒有讀到公開星等或口味評論。",
+            "variants": [
+              "15包/盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://pinnews.com.tw/archives/95669",
+              "summary": "10月有品傳媒、新頭條與PChome新聞轉載週年慶新品稿。12月官網與PChome在賣。沒有公布銷量。"
+            },
+            "observedDate": "2026-12-29",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "PChome 24h",
+              "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包黃馬卡粉2500毫克，官網寫4倍濃縮等同10000毫克",
+              "每包L-精胺酸1000毫克",
+              "透納葉、蜆精與牡蠣粉",
+              "15包獨立粉包，每日1包"
+            ],
+            "marketingAngle": "把既有烈焰馬卡精胺酸粉改成15包Plus，主打黃馬卡增量與蜆精、牡蠣。",
+            "targetAudience": "官網寫男性、高壓上班族、熬夜族、熟齡族與運動族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "15包/盒",
+            "price": 1190,
+            "priceNote": "代表價用GNC官網原價1190元。每日1包，一盒15份，每份約79.33元。官網新品體驗價888元、PChome這次網路價888元，未當代表價。",
+            "pricePerServing": 79.33,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-29",
+            "platforms": [
+              {
+                "platform": "GNC官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+              },
+              {
+                "platform": "PChome 24h",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "GNC健安喜",
+              "title": "GNC 2026冬日能量季",
+              "url": "https://www.gnc.com.tw/Article/Detail/112814",
+              "whatItContributes": "2026-12-01起活動把烈焰馬卡精胺酸粉Plus標成新品上市，原價1190元。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "GNC健安喜",
+              "title": "GNC烈焰馬卡精胺酸粉Plus商品頁",
+              "url": "https://www.gnc.com.tw/SalePage/Index/12031337",
+              "whatItContributes": "品名、2500毫克馬卡、1000毫克精胺酸、15包與食用方式。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "品傳媒",
+              "title": "品傳媒GNC 91週年慶",
+              "url": "https://pinnews.com.tw/archives/95669",
+              "whatItContributes": "2026-10-06寫出Plus配方，並寫上市時間依官方公告。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "ecommerce",
+              "publisher": "PChome 24h購物",
+              "title": "PChome烈焰馬卡精胺酸粉Plus",
+              "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B",
+              "whatItContributes": "完整內容物、原產地台灣、廠商新譽國際與通路價。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "NOWnews今日新聞",
+              "title": "NOWnews GNC百貨門市與烈焰馬卡精胺酸粉",
+              "url": "https://www.nownews.com/news/6526880",
+              "whatItContributes": "2024-09-16已寫舊版烈焰馬卡精胺酸粉組合優惠，用來標改版。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "GNC冬日能量季頁寫活動2026/12/01至2027/02/21，烈焰馬卡精胺酸粉Plus新品上市，原價1190元、會員體驗價888元。",
+                "url": "https://www.gnc.com.tw/Article/Detail/112814"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "pchome",
+                "signal": "PChome這次網路價888元、折扣價877元，並列出完整內容物與新譽國際為廠商。商品圖時間戳換算為2026-12-17。",
+                "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "品傳媒2026-10-06寫每包4倍濃縮黃馬卡2500毫克與精胺酸1000毫克，並寫預購與上市時間依官方公告。",
+                "url": "https://pinnews.com.tw/archives/95669"
+              }
+            ],
+            "whyTrending": "2026年10月6日品傳媒寫GNC將推出烈焰馬卡精胺酸粉Plus，12月1日起官網冬日能量季把這款標成新品上市，PChome已上架。"
+          },
+          "vendor": {
+            "brandOwner": "GNC 健安喜。台灣官網頁尾寫新譽國際股份有限公司。",
+            "manufacturer": "未知。GNC商品頁與PChome都沒有寫工廠名。PChome把新譽國際股份有限公司寫成廠商。",
+            "taiwanImporterOrDistributor": "新譽國際股份有限公司。PChome寫廠商地址台北市松江路152號12樓，電話02-25118858。品傳媒寫這家是台灣總代理。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "維持好肌力、幫助肌肉生長若寫成治療肌少症，有療效宣稱風險。目前讀到的是官網與新聞句子。",
+            "claimedBenefits": [
+              "官網寫每杯含有11.8克非基改黃豆植物蛋白質，維持好肌力。",
+              "官網寫提供BCAA，有助肌肉生長、增強體力。",
+              "官網寫100%純植物配方，無乳糖、零膽固醇、全素。",
+              "華視稿寫綠色包裝高蛋白全植水解燕麥粉幫助肌肉生長。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "愛之味",
+                "formFactor": "粉狀，650公克",
+                "isThisProduct": true,
+                "keyIngredients": "每份蛋白質11.8公克、BCAA 2.0公克、膳食纖維2.6公克、鈣33毫克。",
+                "name": "純濃燕麥高蛋白全植水解燕麥粉",
+                "price": "官網建議售價 TWD 499",
+                "pricePerServing": "TWD 30.61",
+                "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/"
+              },
+              {
+                "brand": "安怡",
+                "formFactor": "粉狀，730公克",
+                "isThisProduct": false,
+                "keyIngredients": "每份蛋白質15公克、鈣600毫克。分離大豆蛋白。",
+                "name": "植物優蛋白營養配方",
+                "price": "全聯標價 TWD 1099",
+                "pricePerServing": "TWD 45.17",
+                "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "即飲，375毫升",
+                "isThisProduct": false,
+                "keyIngredients": "佳格稿寫原味375毫升含蛋白質15公克。",
+                "name": "純植蛋白奶",
+                "price": "全家曾見單罐 TWD 39",
+                "pricePerServing": "TWD 39",
+                "url": "https://www.sfworldwide.com/news-products-page436"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "若要對準熟齡肌力，應把每日2份的蛋白與鈣一起標出，避免只寫每杯11.8克蛋白。",
+              "鈣每份只有33毫克，不宜和安怡高鈣植物蛋白放在同一訴求。",
+              "全素與即溶是差異點，包裝應同時寫清楚燕麥麩質與大豆過敏原。",
+              "肌肉生長宣稱應停在蛋白質營養句子。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從華視2025-12-16沈春華推薦稿看到愛之味高蛋白全植水解燕麥粉，再對Yahoo同日法說、官網售價與全聯營養標示。同系列順暢力、雙蛋白款這次不收。",
+            "scoutDate": "2026-12-29"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全聯寫全素或純素。本產品含有麩質蛋白（燕麥來源）、大豆、堅果類及其製品。產線亦生產奶、甲殼類、芝麻、花生、芒果、魚、亞硫酸鹽與蛋。",
+            "fullIngredientList": "專利水解燕麥粉、大豆蛋白、豆漿粉[大豆(非基因改造)、碳酸氫鈉]、麥芽糊精、椰子油粉(椰子油、麥芽糊精、辛烯基丁二酸鈉澱粉)、香料、碳酸鈣。原文抄自全聯全電商。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "11.8公克。全聯營養標示每份40公克。官網寫每杯11.8克非基改黃豆植物蛋白質。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "2.0公克。全聯營養標示。",
+                "brandedIngredient": "",
+                "name": "支鏈胺基酸"
+              },
+              {
+                "amountPerServing": "2.6公克。全聯營養標示。β-聚葡萄糖0.7公克。",
+                "brandedIngredient": "",
+                "name": "膳食纖維"
+              },
+              {
+                "amountPerServing": "33毫克。全聯營養標示。",
+                "brandedIngredient": "",
+                "name": "鈣"
+              },
+              {
+                "amountPerServing": "158大卡。全聯營養標示每份40公克。",
+                "brandedIngredient": "",
+                "name": "熱量"
+              }
+            ],
+            "suggestedUsage": "全聯寫每日建議攝取80公克（2份），可依個別需要調整。官網寫溫熱水即沖即溶。"
+          },
+          "id": "agv-oat-high-protein",
+          "images": [
+            {
+              "caption": "全聯全電商愛之味純濃燕麥高蛋白全植水解燕麥粉商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/00376376/69e15b4382b645908d68577516857863.png"
+            },
+            {
+              "caption": "華視2025-12-16市場快訊所附愛之味純濃燕麥奶粉系列圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://www.cts.com.tw/data/market_news/2675_b.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2025-12-16",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.cts.com.tw/market_news/2675.html",
+              "https://tw.stock.yahoo.com/news/%E5%A4%9A%E5%90%83%E4%B8%8B%E4%B8%80%E5%A1%8A%E9%A4%85%EF%BC%81%E6%84%9B%E4%B9%8B%E5%91%B3%E7%87%95%E9%BA%A5%E5%A5%B6%E7%B2%89%E6%9C%AC%E6%9C%88%E4%B8%8A%E5%B8%82-%E5%AE%A3%E5%91%8A%E6%89%93%E5%85%A550%E5%84%84%E5%85%83%E6%B2%96%E6%B3%A1%E7%B2%89%E5%B8%82%E5%A0%B4-105418616.html"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "650公克",
+                "platform": "愛之味官網",
+                "price": 499,
+                "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "650公克",
+                "platform": "全聯全電商",
+                "price": 399,
+                "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "650公克",
+                "platform": "家樂福線上",
+                "price": 379,
+                "url": "https://online.carrefour.com.tw/zh/%E6%84%9B%E4%B9%8B%E5%91%B3/1436106800101.html"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2025年12月16日才由華視與Yahoo寫成愛之味純濃燕麥奶粉系列上市，所以熱度來自新系列，不是既有罐裝燕麥奶的長銷。官網建議售價499元、每份約30.61元，低於安怡植物優蛋白每份約45.17元，也和桂格純植蛋白奶單瓶即飲不是同一劑型。差異是水解燕麥加上大豆蛋白，每份11.8公克蛋白，不是分離大豆蛋白罐。機會是全素、好沖泡，完整營養標示也抄得到。風險是建議每日2份後蛋白約23.6公克，鈣只有每份33毫克，和安怡每杯600毫克鈣不在同一訴求。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "華視市場快訊寫沈春華力推健康不能省，愛之味純濃燕麥奶粉登場。",
+                "url": "https://www.cts.com.tw/market_news/2675.html"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "沈春華",
+                "platform": "新聞稿",
+                "url": "https://www.cts.com.tw/market_news/2675.html"
+              }
+            ],
+            "keyMessaging": "全素高蛋白水解燕麥粉，每杯11.8克植物蛋白，溫水即溶。",
+            "promotions": [
+              "全聯這次標價399元、特價379元。",
+              "家樂福線上這次促銷379元、原價499元。",
+              "官網建議售價499元。"
+            ]
+          },
+          "names": {
+            "brand": "愛之味",
+            "formFactor": "powder",
+            "productEn": "無英文品名。愛之味官網與全聯這次都只用中文品名。",
+            "productZh": "純濃燕麥高蛋白全植水解燕麥粉",
+            "variant": "650公克，全素"
+          },
+          "packaging": {
+            "flavours": [
+              "待確認"
+            ],
+            "formFactor": "粉狀罐裝",
+            "packSize": "650公克",
+            "packagingNotes": "全聯寫開罐後請於兩個月內儘速食用並蓋緊罐蓋。家樂福寫保存18月、常溫。",
+            "servings": "16.3（每份40公克；建議每日2份）",
+            "userExperience": "窩客島寫系列粉體細緻、溫水即溶、口感滑順。這是系列評測，不是這款單品通路星等。",
+            "variants": [
+              "650公克罐"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cts.com.tw/market_news/2675.html",
+              "summary": "2025年12月有華視與Yahoo上市稿，2026年4月鏡週刊仍寫這款。沒有公布銷量。"
+            },
+            "observedDate": "2026-12-29",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全聯全電商",
+              "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "專利水解燕麥粉，溫熱水即沖即溶",
+              "每份蛋白質11.8公克、BCAA 2.0公克",
+              "全素、無乳糖、零膽固醇",
+              "650公克罐裝"
+            ],
+            "marketingAngle": "用沈春華把愛之味燕麥從飲料推進高蛋白全素沖泡粉。",
+            "targetAudience": "想用全素沖泡粉補植物蛋白的成年人，鏡週刊把素食族群寫成溝通對象。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "650公克",
+            "price": 499,
+            "priceNote": "代表價用愛之味官網建議售價499元。全聯營養標示本包裝含16.3份，每份約30.61元。建議每日80公克即2份，每日成本約61.23元。全聯這次特價379元、家樂福促銷379元，未當代表價。",
+            "pricePerServing": 30.61,
+            "servings": 16.3
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "窩客島2026-05-15寫系列粉質細緻、溫水即溶。這是系列評測句，不是這款單品星等。"
+            ],
+            "observedDate": "2026-12-29",
+            "platforms": [
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+              },
+              {
+                "platform": "家樂福線上",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://online.carrefour.com.tw/zh/%E6%84%9B%E4%B9%8B%E5%91%B3/1436106800101.html"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "華視",
+              "title": "華視愛之味純濃燕麥奶粉登場",
+              "url": "https://www.cts.com.tw/market_news/2675.html",
+              "whatItContributes": "2025-12-16系列上市、高蛋白全植水解燕麥粉品名與沈春華推薦。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "Yahoo財經",
+              "title": "Yahoo愛之味燕麥奶粉本月上市",
+              "url": "https://tw.stock.yahoo.com/news/%E5%A4%9A%E5%90%83%E4%B8%8B%E4%B8%80%E5%A1%8A%E9%A4%85%EF%BC%81%E6%84%9B%E4%B9%8B%E5%91%B3%E7%87%95%E9%BA%A5%E5%A5%B6%E7%B2%89%E6%9C%AC%E6%9C%88%E4%B8%8A%E5%B8%82-%E5%AE%A3%E5%91%8A%E6%89%93%E5%85%A550%E5%84%84%E5%85%83%E6%B2%96%E6%B3%A1%E7%B2%89%E5%B8%82%E5%A0%B4-105418616.html",
+              "whatItContributes": "2025-12-16法說會寫本月正式推出純濃燕麥奶粉。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商愛之味純濃燕麥高蛋白全植水解燕麥粉",
+              "url": "https://pxbox.es.pxmart.com.tw/product/533254",
+              "whatItContributes": "完整成分、營養標示、製造廠與通路價。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "愛之味",
+              "title": "愛之味官網高蛋白全植水解燕麥粉",
+              "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/",
+              "whatItContributes": "建議售價499元、650公克與11.8克蛋白。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "launch_news",
+              "publisher": "鏡週刊",
+              "title": "鏡週刊全素燕麥粉專題",
+              "url": "https://www.mirrormedia.mg/story/20260402mkt004",
+              "whatItContributes": "2026-04-02仍寫這款一杯11.8克植物蛋白。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-29",
+                "platform": "influencer",
+                "signal": "華視2025-12-16市場快訊寫沈春華推薦愛之味純濃燕麥奶粉，並列出高蛋白全植水解燕麥粉-好肌力。",
+                "url": "https://www.cts.com.tw/market_news/2675.html"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "全聯全電商這次標價399元、特價379元，並列出完整成分與營養標示。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "鏡週刊2026-04-02仍把高蛋白全植水解燕麥粉寫成一杯11.8克植物蛋白的全素補給。",
+                "url": "https://www.mirrormedia.mg/story/20260402mkt004"
+              }
+            ],
+            "whyTrending": "2025年12月16日華視寫愛之味推出純濃燕麥奶粉四支系列，其中綠色包裝是高蛋白全植水解燕麥粉，沈春華出面推薦，2026年全聯仍在促銷。"
+          },
+          "vendor": {
+            "brandOwner": "愛之味股份有限公司",
+            "manufacturer": "蒙特利生物科技股份有限公司。全聯寫製造廠商是這家，地址彰化縣溪州鄉溪州村俊智路237號。家樂福把國內負責廠商寫成愛之味公司嘉義食品廠，沒有寫成這款的製造廠。",
+            "taiwanImporterOrDistributor": "愛之味股份有限公司。全聯寫國內負責廠商，地址嘉義縣民雄鄉工業二路11號，電話0800-522-189。國產。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "美妍彈力、水潤透亮若寫成消除皺紋或治療皮膚疾病，有療效宣稱風險。目前讀到的是官網句子。",
+            "claimedBenefits": [
+              "官網寫5000毫克膠原蛋白，守護美妍彈力。",
+              "官網寫80毫克玻尿酸鈉，維持水潤透亮。",
+              "官網寫10公克蛋白質幫助肌肉生長。",
+              "官網寫每份600毫克鈣質，高鈣讓骨骼更強健。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "安怡",
+                "formFactor": "粉狀，730公克",
+                "isThisProduct": true,
+                "keyIngredients": "每份膠原蛋白5000毫克、玻尿酸鈉80毫克、蛋白質10公克、鈣600毫克。",
+                "name": "美.力蛋白營養配方",
+                "price": "全聯標價 TWD 1099",
+                "pricePerServing": "TWD 52.68",
+                "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "飲品，20入",
+                "isThisProduct": false,
+                "keyIngredients": "每包膠原蛋白6000毫克，50毫升隨身包。",
+                "name": "微分子膠原美顏飲",
+                "price": "新聞通路售價 TWD 1399",
+                "pricePerServing": "TWD 69.95",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "飲品，10入",
+                "isThisProduct": false,
+                "keyIngredients": "民視寫每包6000毫克極美雙胜膠原，25毫升×10包。",
+                "name": "娘家美日膠原青春飲",
+                "price": "建議售價 TWD 1190",
+                "pricePerServing": "TWD 119",
+                "url": "https://www.momoshop.com.tw/product/15673736"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把神經醯胺與維生素C的每份毫克寫清楚，官網只寫有添加。",
+              "若要和隨身膠原飲競爭，應同時標每日成本與是否需要沖泡。",
+              "美妍彈力宣稱應停在營養補充句子。",
+              "上市溝通應補一則帶日期的通路或新聞，避免只靠官網活動起日。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從momo官方店新上市標示看到安怡美.力蛋白，再對官網2025-12-05起全新上市活動、全聯成分與售價。獨立上市新聞這次沒有讀到，上市日用官網活動起日，並在日報註記。同品牌植物優蛋白另列一筆。",
+            "scoutDate": "2026-12-29"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "成分含奶粉、乳清與大豆卵磷脂。全聯寫非素食相關標示這次沒有另列素別，成分含乳製品。開封後請冷藏。",
+            "fullIngredientList": "脫脂奶粉,麥芽糊精,魚膠原蛋白,乳清粉,全脂奶粉,碳酸鈣,濃縮乳清蛋白,酪乳粉(含神經醯胺),流行鏈球菌發酵物(含透明質酸鈉),維生素C,維生素E,大豆卵磷脂,維生素A,維生素D3,維生素B6,維生素B1,維生素B2,維生素B12。原文抄自全聯全電商。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "5000毫克。官網寫每份5000毫克膠原蛋白。",
+                "brandedIngredient": "",
+                "name": "魚膠原蛋白"
+              },
+              {
+                "amountPerServing": "80毫克。官網寫80毫克玻尿酸鈉，來自流行鏈球菌發酵物。",
+                "brandedIngredient": "",
+                "name": "玻尿酸鈉"
+              },
+              {
+                "amountPerServing": "10公克。官網寫每份10g蛋白質。河馬眼睛抄的營養標示也是10.0公克。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "600毫克。官網寫每份600mg鈣質。",
+                "brandedIngredient": "",
+                "name": "鈣"
+              },
+              {
+                "amountPerServing": "128大卡。河馬眼睛綠燈清單抄的營養標示，糖10.5公克、鈉71毫克。",
+                "brandedIngredient": "",
+                "name": "熱量"
+              }
+            ],
+            "suggestedUsage": "官網寫2匙（35公克）加入170c.c.溫開水調勻。建議每天1杯，早晚可食。"
+          },
+          "id": "anlene-beauty-protein",
+          "images": [
+            {
+              "caption": "全聯全電商安怡美.力蛋白營養配方商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/T00379107/b77cc630f8764316a110f3de8b43ecde.png"
+            },
+            {
+              "caption": "安怡官網美.力蛋白產品縮圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.anlene.com.tw/images/thumbnail_p14.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2025-12-05",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.anlene.com.tw/news_page.asp?pkey=227",
+              "https://www.anlene.com.tw/news_page.asp?pkey=199",
+              "https://anlene.com.tw/news.asp"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "730公克",
+                "platform": "全聯全電商",
+                "price": 1099,
+                "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "730公克",
+                "platform": "momo",
+                "price": 899,
+                "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2025年12月5日才由安怡官網寫成全新上市，2026年3月全聯仍做買一送一，12月momo仍標新上市，所以熱度來自膠原蛋白奶粉新品，不是安怡既有高鈣奶粉的長銷。全聯標價1099元、每份約52.68元，低於天地合補好市多膠原飲每包69.95元，也和娘家膠原飲單包價不是同一劑型。差異是罐裝沖泡，同時給5000毫克膠原、10公克蛋白與600毫克鈣，不是隨身膠原飲。機會是熟齡女性一次補蛋白、鈣與膠原，完整成分也抄得到。風險是獨立上市新聞這次沒有讀到，上市日主要靠官網活動起日，神經醯胺毫克也沒有標。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網活動頁寫全新上市，有力量更漂亮，5000毫克膠原蛋白。",
+                "url": "https://www.anlene.com.tw/news_page.asp?pkey=227"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "安怡美.力蛋白，一杯5000毫克膠原蛋白加10公克蛋白與高鈣。",
+            "promotions": [
+              "全聯這次標價1099元、特價999元。",
+              "momo單罐這次促銷899元。",
+              "2026-03-13全聯買一送一，貼文寫997元、平均每罐498.5元。",
+              "官網試喝活動日期寫2025/12/05至2026/12/05。"
+            ]
+          },
+          "names": {
+            "brand": "安怡",
+            "formFactor": "powder",
+            "productEn": "無英文品名。安怡官網、全聯與momo這次都只用中文品名。",
+            "productZh": "美.力蛋白營養配方",
+            "variant": "730公克"
+          },
+          "packaging": {
+            "flavours": [
+              "待確認"
+            ],
+            "formFactor": "粉狀罐裝",
+            "packSize": "730公克",
+            "packagingNotes": "官網寫淨重730公克、低脂低鈉。開封後請冷藏。",
+            "servings": "約20.86（每份35公克；建議每天1杯）",
+            "userExperience": "官網寫好喝無腥味、口感滑順。這是品牌句子，momo單罐頁這次寫尚無評價。",
+            "variants": [
+              "730公克罐"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.momoshop.com.tw/product/15172023",
+              "summary": "momo官方店仍標新上市。2026年3月有全聯買一送一貼文。沒有公布銷量。"
+            },
+            "observedDate": "2026-12-29",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15172023"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每份5000毫克魚膠原蛋白",
+              "每份80毫克玻尿酸鈉與神經醯胺",
+              "每份蛋白質10公克、鈣600毫克",
+              "沖泡飲，官網寫無腥味"
+            ],
+            "marketingAngle": "把膠原蛋白做進安怡高鈣蛋白奶粉，一杯同時講美與力。",
+            "targetAudience": "官網寫追求健康活力、行動更有力的人，溝通同時放在美妍與蛋白。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "730公克",
+            "price": 1099,
+            "priceNote": "代表價用全聯標價1099元。官網寫2匙35公克，730公克約20.86份，每份約52.68元。建議每天1杯。全聯這次特價999元、momo單罐促銷899元，未當代表價。",
+            "pricePerServing": 52.68,
+            "servings": 20.86
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-29",
+            "platforms": [
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "尚無評價",
+                "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207"
+              },
+              {
+                "platform": "全聯全電商",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "安怡",
+              "title": "安怡美.力蛋白全新上市試喝活動",
+              "url": "https://www.anlene.com.tw/news_page.asp?pkey=227",
+              "whatItContributes": "活動日期自2025/12/05起，寫全新上市、5000毫克膠原與80毫克玻尿酸鈉。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "安怡",
+              "title": "安怡美.力蛋白活動頁另一網址",
+              "url": "https://www.anlene.com.tw/news_page.asp?pkey=199",
+              "whatItContributes": "同一則全新上市活動，日期2025/12/05至2026/12/05。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商安怡美.力蛋白營養配方",
+              "url": "https://pxbox.es.pxmart.com.tw/product/520937",
+              "whatItContributes": "完整成分、負責廠商、標價1099元與特價999元。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "brand_site",
+              "publisher": "安怡",
+              "title": "安怡美.力蛋白產品頁",
+              "url": "https://www.anlene.com.tw/product_14.asp",
+              "whatItContributes": "每份10公克蛋白、600毫克鈣、35公克沖泡與每天1杯。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo安怡美力蛋白官方2罐組",
+              "url": "https://www.momoshop.com.tw/product/15172023",
+              "whatItContributes": "官方經營頁仍標新上市。"
+            },
+            {
+              "accessed": "2026-12-29",
+              "channel": "ecommerce",
+              "publisher": "momo",
+              "title": "momo安怡美.力蛋白單罐",
+              "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207",
+              "whatItContributes": "單罐促銷899元，頁面寫尚無評價。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-29",
+                "platform": "momo",
+                "signal": "momo官方經營頁標題寫新上市美力蛋白營養配方730g×2罐組，搜尋摘要價格988元。",
+                "url": "https://www.momoshop.com.tw/product/15172023"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "other",
+                "signal": "全聯全電商這次標價1099元、特價999元，並列出完整成分。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+              },
+              {
+                "observedDate": "2026-12-29",
+                "platform": "facebook",
+                "signal": "特賣集轉載安怡行動力保健＋2026-03-13貼文，寫全聯買一送一997元、平均每罐498.5元。",
+                "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E7%95%99%E8%A8%80%E5%A5%BD%E7%A6%AE-%E5%AE%89%E6%80%A1%E7%BE%8E%E5%8A%9B%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%0Aai%E7%8C%9C%E5%B9%B4%E9%BD%A1%E6%8C%91%E6%88%B0%E4%BD%A0%E7%8E%A9%E9%81%8E%E4%BA%86%E5%97%8E-%0A-%E5%AE%89%E6%80%A1%E7%BE%8E-%E5%8A%9B%E8%9B%8B%E7%99%BD-1%E6%9D%AF%E8%A3%9C%E5%85%85%E5%84%AA%E8%9B%8B%E7%99%BD-%E8%86%A0%E5%8E%9F-_3RbZ3"
+              }
+            ],
+            "whyTrending": "2025年12月5日安怡官網寫美.力蛋白全新上市，2026年3月全聯粉專仍做買一送一，12月momo官方店仍標新上市。"
+          },
+          "vendor": {
+            "brandOwner": "安怡 Anlene。台灣通路寫香港商遠東恆天然乳品有限公司台灣分公司為製造廠商或國內負責廠商。",
+            "manufacturer": "香港商遠東恆天然乳品有限公司台灣分公司。全聯把這家寫成製造廠商或國內負責廠商，沒有另列工廠名。",
+            "taiwanImporterOrDistributor": "香港商遠東恆天然乳品有限公司台灣分公司。全聯寫地址台北市敦化南路一段2號11樓，電話0800-021216。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-29 保健新品"
+    },
+    {
+      "channelsCovered": [
+        "news",
         "ecommerce",
         "brand_pr",
         "social"
@@ -27694,6 +29255,956 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "維持好肌力、幫助肌肉生長若寫成治療肌少症，有療效宣稱風險。目前讀到的是官網與新聞句子。",
+        "claimedBenefits": [
+          "官網寫每杯含有11.8克非基改黃豆植物蛋白質，維持好肌力。",
+          "官網寫提供BCAA，有助肌肉生長、增強體力。",
+          "官網寫100%純植物配方，無乳糖、零膽固醇、全素。",
+          "華視稿寫綠色包裝高蛋白全植水解燕麥粉幫助肌肉生長。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "愛之味",
+            "formFactor": "粉狀，650公克",
+            "isThisProduct": true,
+            "keyIngredients": "每份蛋白質11.8公克、BCAA 2.0公克、膳食纖維2.6公克、鈣33毫克。",
+            "name": "純濃燕麥高蛋白全植水解燕麥粉",
+            "price": "官網建議售價 TWD 499",
+            "pricePerServing": "TWD 30.61",
+            "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/"
+          },
+          {
+            "brand": "安怡",
+            "formFactor": "粉狀，730公克",
+            "isThisProduct": false,
+            "keyIngredients": "每份蛋白質15公克、鈣600毫克。分離大豆蛋白。",
+            "name": "植物優蛋白營養配方",
+            "price": "全聯標價 TWD 1099",
+            "pricePerServing": "TWD 45.17",
+            "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "即飲，375毫升",
+            "isThisProduct": false,
+            "keyIngredients": "佳格稿寫原味375毫升含蛋白質15公克。",
+            "name": "純植蛋白奶",
+            "price": "全家曾見單罐 TWD 39",
+            "pricePerServing": "TWD 39",
+            "url": "https://www.sfworldwide.com/news-products-page436"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "若要對準熟齡肌力，應把每日2份的蛋白與鈣一起標出，避免只寫每杯11.8克蛋白。",
+          "鈣每份只有33毫克，不宜和安怡高鈣植物蛋白放在同一訴求。",
+          "全素與即溶是差異點，包裝應同時寫清楚燕麥麩質與大豆過敏原。",
+          "肌肉生長宣稱應停在蛋白質營養句子。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從華視2025-12-16沈春華推薦稿看到愛之味高蛋白全植水解燕麥粉，再對Yahoo同日法說、官網售價與全聯營養標示。同系列順暢力、雙蛋白款這次不收。",
+        "scoutDate": "2026-12-29"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全聯寫全素或純素。本產品含有麩質蛋白（燕麥來源）、大豆、堅果類及其製品。產線亦生產奶、甲殼類、芝麻、花生、芒果、魚、亞硫酸鹽與蛋。",
+        "fullIngredientList": "專利水解燕麥粉、大豆蛋白、豆漿粉[大豆(非基因改造)、碳酸氫鈉]、麥芽糊精、椰子油粉(椰子油、麥芽糊精、辛烯基丁二酸鈉澱粉)、香料、碳酸鈣。原文抄自全聯全電商。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "11.8公克。全聯營養標示每份40公克。官網寫每杯11.8克非基改黃豆植物蛋白質。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "2.0公克。全聯營養標示。",
+            "brandedIngredient": "",
+            "name": "支鏈胺基酸"
+          },
+          {
+            "amountPerServing": "2.6公克。全聯營養標示。β-聚葡萄糖0.7公克。",
+            "brandedIngredient": "",
+            "name": "膳食纖維"
+          },
+          {
+            "amountPerServing": "33毫克。全聯營養標示。",
+            "brandedIngredient": "",
+            "name": "鈣"
+          },
+          {
+            "amountPerServing": "158大卡。全聯營養標示每份40公克。",
+            "brandedIngredient": "",
+            "name": "熱量"
+          }
+        ],
+        "suggestedUsage": "全聯寫每日建議攝取80公克（2份），可依個別需要調整。官網寫溫熱水即沖即溶。"
+      },
+      "id": "agv-oat-high-protein",
+      "images": [
+        {
+          "caption": "全聯全電商愛之味純濃燕麥高蛋白全植水解燕麥粉商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/00376376/69e15b4382b645908d68577516857863.png"
+        },
+        {
+          "caption": "華視2025-12-16市場快訊所附愛之味純濃燕麥奶粉系列圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://www.cts.com.tw/data/market_news/2675_b.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2025-12-16",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.cts.com.tw/market_news/2675.html",
+          "https://tw.stock.yahoo.com/news/%E5%A4%9A%E5%90%83%E4%B8%8B%E4%B8%80%E5%A1%8A%E9%A4%85%EF%BC%81%E6%84%9B%E4%B9%8B%E5%91%B3%E7%87%95%E9%BA%A5%E5%A5%B6%E7%B2%89%E6%9C%AC%E6%9C%88%E4%B8%8A%E5%B8%82-%E5%AE%A3%E5%91%8A%E6%89%93%E5%85%A550%E5%84%84%E5%85%83%E6%B2%96%E6%B3%A1%E7%B2%89%E5%B8%82%E5%A0%B4-105418616.html"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "650公克",
+            "platform": "愛之味官網",
+            "price": 499,
+            "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "650公克",
+            "platform": "全聯全電商",
+            "price": 399,
+            "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "650公克",
+            "platform": "家樂福線上",
+            "price": 379,
+            "url": "https://online.carrefour.com.tw/zh/%E6%84%9B%E4%B9%8B%E5%91%B3/1436106800101.html"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2025年12月16日才由華視與Yahoo寫成愛之味純濃燕麥奶粉系列上市，所以熱度來自新系列，不是既有罐裝燕麥奶的長銷。官網建議售價499元、每份約30.61元，低於安怡植物優蛋白每份約45.17元，也和桂格純植蛋白奶單瓶即飲不是同一劑型。差異是水解燕麥加上大豆蛋白，每份11.8公克蛋白，不是分離大豆蛋白罐。機會是全素、好沖泡，完整營養標示也抄得到。風險是建議每日2份後蛋白約23.6公克，鈣只有每份33毫克，和安怡每杯600毫克鈣不在同一訴求。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "華視市場快訊寫沈春華力推健康不能省，愛之味純濃燕麥奶粉登場。",
+            "url": "https://www.cts.com.tw/market_news/2675.html"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "沈春華",
+            "platform": "新聞稿",
+            "url": "https://www.cts.com.tw/market_news/2675.html"
+          }
+        ],
+        "keyMessaging": "全素高蛋白水解燕麥粉，每杯11.8克植物蛋白，溫水即溶。",
+        "promotions": [
+          "全聯這次標價399元、特價379元。",
+          "家樂福線上這次促銷379元、原價499元。",
+          "官網建議售價499元。"
+        ]
+      },
+      "names": {
+        "brand": "愛之味",
+        "formFactor": "powder",
+        "productEn": "無英文品名。愛之味官網與全聯這次都只用中文品名。",
+        "productZh": "純濃燕麥高蛋白全植水解燕麥粉",
+        "variant": "650公克，全素"
+      },
+      "packaging": {
+        "flavours": [
+          "待確認"
+        ],
+        "formFactor": "粉狀罐裝",
+        "packSize": "650公克",
+        "packagingNotes": "全聯寫開罐後請於兩個月內儘速食用並蓋緊罐蓋。家樂福寫保存18月、常溫。",
+        "servings": "16.3（每份40公克；建議每日2份）",
+        "userExperience": "窩客島寫系列粉體細緻、溫水即溶、口感滑順。這是系列評測，不是這款單品通路星等。",
+        "variants": [
+          "650公克罐"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cts.com.tw/market_news/2675.html",
+          "summary": "2025年12月有華視與Yahoo上市稿，2026年4月鏡週刊仍寫這款。沒有公布銷量。"
+        },
+        "observedDate": "2026-12-29",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全聯全電商",
+          "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "專利水解燕麥粉，溫熱水即沖即溶",
+          "每份蛋白質11.8公克、BCAA 2.0公克",
+          "全素、無乳糖、零膽固醇",
+          "650公克罐裝"
+        ],
+        "marketingAngle": "用沈春華把愛之味燕麥從飲料推進高蛋白全素沖泡粉。",
+        "targetAudience": "想用全素沖泡粉補植物蛋白的成年人，鏡週刊把素食族群寫成溝通對象。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "650公克",
+        "price": 499,
+        "priceNote": "代表價用愛之味官網建議售價499元。全聯營養標示本包裝含16.3份，每份約30.61元。建議每日80公克即2份，每日成本約61.23元。全聯這次特價379元、家樂福促銷379元，未當代表價。",
+        "pricePerServing": 30.61,
+        "servings": 16.3
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "窩客島2026-05-15寫系列粉質細緻、溫水即溶。這是系列評測句，不是這款單品星等。"
+        ],
+        "observedDate": "2026-12-29",
+        "platforms": [
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+          },
+          {
+            "platform": "家樂福線上",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://online.carrefour.com.tw/zh/%E6%84%9B%E4%B9%8B%E5%91%B3/1436106800101.html"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "華視",
+          "title": "華視愛之味純濃燕麥奶粉登場",
+          "url": "https://www.cts.com.tw/market_news/2675.html",
+          "whatItContributes": "2025-12-16系列上市、高蛋白全植水解燕麥粉品名與沈春華推薦。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "Yahoo財經",
+          "title": "Yahoo愛之味燕麥奶粉本月上市",
+          "url": "https://tw.stock.yahoo.com/news/%E5%A4%9A%E5%90%83%E4%B8%8B%E4%B8%80%E5%A1%8A%E9%A4%85%EF%BC%81%E6%84%9B%E4%B9%8B%E5%91%B3%E7%87%95%E9%BA%A5%E5%A5%B6%E7%B2%89%E6%9C%AC%E6%9C%88%E4%B8%8A%E5%B8%82-%E5%AE%A3%E5%91%8A%E6%89%93%E5%85%A550%E5%84%84%E5%85%83%E6%B2%96%E6%B3%A1%E7%B2%89%E5%B8%82%E5%A0%B4-105418616.html",
+          "whatItContributes": "2025-12-16法說會寫本月正式推出純濃燕麥奶粉。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商愛之味純濃燕麥高蛋白全植水解燕麥粉",
+          "url": "https://pxbox.es.pxmart.com.tw/product/533254",
+          "whatItContributes": "完整成分、營養標示、製造廠與通路價。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "愛之味",
+          "title": "愛之味官網高蛋白全植水解燕麥粉",
+          "url": "https://www.agv.com.tw/product/%e6%84%9b%e4%b9%8b%e5%91%b3%e7%b4%94%e6%bf%83%e7%87%95%e9%ba%a5%e9%ab%98%e8%9b%8b%e7%99%bd%e5%85%a8%e6%a4%8d%e6%b0%b4%e8%a7%a3%e7%87%95%e9%ba%a5%e7%b2%89/",
+          "whatItContributes": "建議售價499元、650公克與11.8克蛋白。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "鏡週刊",
+          "title": "鏡週刊全素燕麥粉專題",
+          "url": "https://www.mirrormedia.mg/story/20260402mkt004",
+          "whatItContributes": "2026-04-02仍寫這款一杯11.8克植物蛋白。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-29",
+            "platform": "influencer",
+            "signal": "華視2025-12-16市場快訊寫沈春華推薦愛之味純濃燕麥奶粉，並列出高蛋白全植水解燕麥粉-好肌力。",
+            "url": "https://www.cts.com.tw/market_news/2675.html"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "全聯全電商這次標價399元、特價379元，並列出完整成分與營養標示。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "鏡週刊2026-04-02仍把高蛋白全植水解燕麥粉寫成一杯11.8克植物蛋白的全素補給。",
+            "url": "https://www.mirrormedia.mg/story/20260402mkt004"
+          }
+        ],
+        "whyTrending": "2025年12月16日華視寫愛之味推出純濃燕麥奶粉四支系列，其中綠色包裝是高蛋白全植水解燕麥粉，沈春華出面推薦，2026年全聯仍在促銷。"
+      },
+      "vendor": {
+        "brandOwner": "愛之味股份有限公司",
+        "manufacturer": "蒙特利生物科技股份有限公司。全聯寫製造廠商是這家，地址彰化縣溪州鄉溪州村俊智路237號。家樂福把國內負責廠商寫成愛之味公司嘉義食品廠，沒有寫成這款的製造廠。",
+        "taiwanImporterOrDistributor": "愛之味股份有限公司。全聯寫國內負責廠商，地址嘉義縣民雄鄉工業二路11號，電話0800-522-189。國產。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "美妍彈力、水潤透亮若寫成消除皺紋或治療皮膚疾病，有療效宣稱風險。目前讀到的是官網句子。",
+        "claimedBenefits": [
+          "官網寫5000毫克膠原蛋白，守護美妍彈力。",
+          "官網寫80毫克玻尿酸鈉，維持水潤透亮。",
+          "官網寫10公克蛋白質幫助肌肉生長。",
+          "官網寫每份600毫克鈣質，高鈣讓骨骼更強健。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "安怡",
+            "formFactor": "粉狀，730公克",
+            "isThisProduct": true,
+            "keyIngredients": "每份膠原蛋白5000毫克、玻尿酸鈉80毫克、蛋白質10公克、鈣600毫克。",
+            "name": "美.力蛋白營養配方",
+            "price": "全聯標價 TWD 1099",
+            "pricePerServing": "TWD 52.68",
+            "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "飲品，20入",
+            "isThisProduct": false,
+            "keyIngredients": "每包膠原蛋白6000毫克，50毫升隨身包。",
+            "name": "微分子膠原美顏飲",
+            "price": "新聞通路售價 TWD 1399",
+            "pricePerServing": "TWD 69.95",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "飲品，10入",
+            "isThisProduct": false,
+            "keyIngredients": "民視寫每包6000毫克極美雙胜膠原，25毫升×10包。",
+            "name": "娘家美日膠原青春飲",
+            "price": "建議售價 TWD 1190",
+            "pricePerServing": "TWD 119",
+            "url": "https://www.momoshop.com.tw/product/15673736"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把神經醯胺與維生素C的每份毫克寫清楚，官網只寫有添加。",
+          "若要和隨身膠原飲競爭，應同時標每日成本與是否需要沖泡。",
+          "美妍彈力宣稱應停在營養補充句子。",
+          "上市溝通應補一則帶日期的通路或新聞，避免只靠官網活動起日。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從momo官方店新上市標示看到安怡美.力蛋白，再對官網2025-12-05起全新上市活動、全聯成分與售價。獨立上市新聞這次沒有讀到，上市日用官網活動起日，並在日報註記。同品牌植物優蛋白另列一筆。",
+        "scoutDate": "2026-12-29"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "成分含奶粉、乳清與大豆卵磷脂。全聯寫非素食相關標示這次沒有另列素別，成分含乳製品。開封後請冷藏。",
+        "fullIngredientList": "脫脂奶粉,麥芽糊精,魚膠原蛋白,乳清粉,全脂奶粉,碳酸鈣,濃縮乳清蛋白,酪乳粉(含神經醯胺),流行鏈球菌發酵物(含透明質酸鈉),維生素C,維生素E,大豆卵磷脂,維生素A,維生素D3,維生素B6,維生素B1,維生素B2,維生素B12。原文抄自全聯全電商。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "5000毫克。官網寫每份5000毫克膠原蛋白。",
+            "brandedIngredient": "",
+            "name": "魚膠原蛋白"
+          },
+          {
+            "amountPerServing": "80毫克。官網寫80毫克玻尿酸鈉，來自流行鏈球菌發酵物。",
+            "brandedIngredient": "",
+            "name": "玻尿酸鈉"
+          },
+          {
+            "amountPerServing": "10公克。官網寫每份10g蛋白質。河馬眼睛抄的營養標示也是10.0公克。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "600毫克。官網寫每份600mg鈣質。",
+            "brandedIngredient": "",
+            "name": "鈣"
+          },
+          {
+            "amountPerServing": "128大卡。河馬眼睛綠燈清單抄的營養標示，糖10.5公克、鈉71毫克。",
+            "brandedIngredient": "",
+            "name": "熱量"
+          }
+        ],
+        "suggestedUsage": "官網寫2匙（35公克）加入170c.c.溫開水調勻。建議每天1杯，早晚可食。"
+      },
+      "id": "anlene-beauty-protein",
+      "images": [
+        {
+          "caption": "全聯全電商安怡美.力蛋白營養配方商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/T00379107/b77cc630f8764316a110f3de8b43ecde.png"
+        },
+        {
+          "caption": "安怡官網美.力蛋白產品縮圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.anlene.com.tw/images/thumbnail_p14.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2025-12-05",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.anlene.com.tw/news_page.asp?pkey=227",
+          "https://www.anlene.com.tw/news_page.asp?pkey=199",
+          "https://anlene.com.tw/news.asp"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "730公克",
+            "platform": "全聯全電商",
+            "price": 1099,
+            "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "730公克",
+            "platform": "momo",
+            "price": 899,
+            "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2025年12月5日才由安怡官網寫成全新上市，2026年3月全聯仍做買一送一，12月momo仍標新上市，所以熱度來自膠原蛋白奶粉新品，不是安怡既有高鈣奶粉的長銷。全聯標價1099元、每份約52.68元，低於天地合補好市多膠原飲每包69.95元，也和娘家膠原飲單包價不是同一劑型。差異是罐裝沖泡，同時給5000毫克膠原、10公克蛋白與600毫克鈣，不是隨身膠原飲。機會是熟齡女性一次補蛋白、鈣與膠原，完整成分也抄得到。風險是獨立上市新聞這次沒有讀到，上市日主要靠官網活動起日，神經醯胺毫克也沒有標。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網活動頁寫全新上市，有力量更漂亮，5000毫克膠原蛋白。",
+            "url": "https://www.anlene.com.tw/news_page.asp?pkey=227"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "安怡美.力蛋白，一杯5000毫克膠原蛋白加10公克蛋白與高鈣。",
+        "promotions": [
+          "全聯這次標價1099元、特價999元。",
+          "momo單罐這次促銷899元。",
+          "2026-03-13全聯買一送一，貼文寫997元、平均每罐498.5元。",
+          "官網試喝活動日期寫2025/12/05至2026/12/05。"
+        ]
+      },
+      "names": {
+        "brand": "安怡",
+        "formFactor": "powder",
+        "productEn": "無英文品名。安怡官網、全聯與momo這次都只用中文品名。",
+        "productZh": "美.力蛋白營養配方",
+        "variant": "730公克"
+      },
+      "packaging": {
+        "flavours": [
+          "待確認"
+        ],
+        "formFactor": "粉狀罐裝",
+        "packSize": "730公克",
+        "packagingNotes": "官網寫淨重730公克、低脂低鈉。開封後請冷藏。",
+        "servings": "約20.86（每份35公克；建議每天1杯）",
+        "userExperience": "官網寫好喝無腥味、口感滑順。這是品牌句子，momo單罐頁這次寫尚無評價。",
+        "variants": [
+          "730公克罐"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.momoshop.com.tw/product/15172023",
+          "summary": "momo官方店仍標新上市。2026年3月有全聯買一送一貼文。沒有公布銷量。"
+        },
+        "observedDate": "2026-12-29",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15172023"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每份5000毫克魚膠原蛋白",
+          "每份80毫克玻尿酸鈉與神經醯胺",
+          "每份蛋白質10公克、鈣600毫克",
+          "沖泡飲，官網寫無腥味"
+        ],
+        "marketingAngle": "把膠原蛋白做進安怡高鈣蛋白奶粉，一杯同時講美與力。",
+        "targetAudience": "官網寫追求健康活力、行動更有力的人，溝通同時放在美妍與蛋白。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "730公克",
+        "price": 1099,
+        "priceNote": "代表價用全聯標價1099元。官網寫2匙35公克，730公克約20.86份，每份約52.68元。建議每天1杯。全聯這次特價999元、momo單罐促銷899元，未當代表價。",
+        "pricePerServing": 52.68,
+        "servings": 20.86
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-29",
+        "platforms": [
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "尚無評價",
+            "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207"
+          },
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "安怡",
+          "title": "安怡美.力蛋白全新上市試喝活動",
+          "url": "https://www.anlene.com.tw/news_page.asp?pkey=227",
+          "whatItContributes": "活動日期自2025/12/05起，寫全新上市、5000毫克膠原與80毫克玻尿酸鈉。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "安怡",
+          "title": "安怡美.力蛋白活動頁另一網址",
+          "url": "https://www.anlene.com.tw/news_page.asp?pkey=199",
+          "whatItContributes": "同一則全新上市活動，日期2025/12/05至2026/12/05。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商安怡美.力蛋白營養配方",
+          "url": "https://pxbox.es.pxmart.com.tw/product/520937",
+          "whatItContributes": "完整成分、負責廠商、標價1099元與特價999元。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "安怡",
+          "title": "安怡美.力蛋白產品頁",
+          "url": "https://www.anlene.com.tw/product_14.asp",
+          "whatItContributes": "每份10公克蛋白、600毫克鈣、35公克沖泡與每天1杯。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo安怡美力蛋白官方2罐組",
+          "url": "https://www.momoshop.com.tw/product/15172023",
+          "whatItContributes": "官方經營頁仍標新上市。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo安怡美.力蛋白單罐",
+          "url": "https://www.momoshop.com.tw/TP/TP0007043/goodsDetail/TP00070430000207",
+          "whatItContributes": "單罐促銷899元，頁面寫尚無評價。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-29",
+            "platform": "momo",
+            "signal": "momo官方經營頁標題寫新上市美力蛋白營養配方730g×2罐組，搜尋摘要價格988元。",
+            "url": "https://www.momoshop.com.tw/product/15172023"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "全聯全電商這次標價1099元、特價999元，並列出完整成分。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "facebook",
+            "signal": "特賣集轉載安怡行動力保健＋2026-03-13貼文，寫全聯買一送一997元、平均每罐498.5元。",
+            "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E7%95%99%E8%A8%80%E5%A5%BD%E7%A6%AE-%E5%AE%89%E6%80%A1%E7%BE%8E%E5%8A%9B%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%0Aai%E7%8C%9C%E5%B9%B4%E9%BD%A1%E6%8C%91%E6%88%B0%E4%BD%A0%E7%8E%A9%E9%81%8E%E4%BA%86%E5%97%8E-%0A-%E5%AE%89%E6%80%A1%E7%BE%8E-%E5%8A%9B%E8%9B%8B%E7%99%BD-1%E6%9D%AF%E8%A3%9C%E5%85%85%E5%84%AA%E8%9B%8B%E7%99%BD-%E8%86%A0%E5%8E%9F-_3RbZ3"
+          }
+        ],
+        "whyTrending": "2025年12月5日安怡官網寫美.力蛋白全新上市，2026年3月全聯粉專仍做買一送一，12月momo官方店仍標新上市。"
+      },
+      "vendor": {
+        "brandOwner": "安怡 Anlene。台灣通路寫香港商遠東恆天然乳品有限公司台灣分公司為製造廠商或國內負責廠商。",
+        "manufacturer": "香港商遠東恆天然乳品有限公司台灣分公司。全聯把這家寫成製造廠商或國內負責廠商，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "香港商遠東恆天然乳品有限公司台灣分公司。全聯寫地址台北市敦化南路一段2號11樓，電話0800-021216。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "幫助肌肉生長、氣色紅潤若寫成治療貧血或促進長高，有療效宣稱風險。目前讀到的是官網營養句子。",
+        "claimedBenefits": [
+          "官網寫15克植物優蛋白幫助肌肉生長。",
+          "官網寫高鈣加維生素D，鈣有助於維持骨骼健康。",
+          "官網寫維生素B12及鐵有助於紅血球的形成。",
+          "官網寫100%植物來源，植物系的人可補充蛋白。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "安怡",
+            "formFactor": "粉狀，730公克",
+            "isThisProduct": true,
+            "keyIngredients": "每份蛋白質15公克、鈣600毫克、熱量99大卡。分離大豆蛋白、菊苣纖維、B12、鐵。",
+            "name": "植物優蛋白營養配方",
+            "price": "全聯標價 TWD 1099",
+            "pricePerServing": "TWD 45.17",
+            "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "即飲，375毫升",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報與佳格稿寫原味375毫升含蛋白質15公克，大豆、燕麥、豌豆蛋白。",
+            "name": "純植蛋白奶",
+            "price": "全家曾見單罐 TWD 39",
+            "pricePerServing": "TWD 39",
+            "url": "https://www.sfworldwide.com/news-products-page436"
+          },
+          {
+            "brand": "愛之味",
+            "formFactor": "粉狀，650公克",
+            "isThisProduct": false,
+            "keyIngredients": "全聯營養標示每份40公克含蛋白質11.8公克、BCAA 2.0公克、鈣33毫克。",
+            "name": "純濃燕麥高蛋白全植水解燕麥粉",
+            "price": "官網建議售價 TWD 499",
+            "pricePerServing": "TWD 30.61",
+            "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把維生素B12、鐵、維生素D與鎂的每份含量寫清楚，才能和有標毫克的素食營養粉比較。",
+          "建議每天2杯時，應同時標每日成本，避免只看單杯45元。",
+          "若要和即飲植物奶競爭，需要更低的單次飲用門檻，或附隨身包。",
+          "肌肉生長宣稱應停在蛋白質營養句子，避免寫成增肌療效。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從特賣集轉載的2026-07-17全聯首賣貼文看到安怡植物優蛋白，再對官網7月10日起全新上市活動、全聯成分與momo新上市標示。同品牌美.力蛋白另列一筆。",
+        "scoutDate": "2026-12-29"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫全素。成分含大豆。開封後請冷藏並儘快食用完畢。",
+        "fullIngredientList": "分離大豆蛋白(100%非基改),麥芽糊精,菊苣纖維,碳酸鈣,氧化鎂,焦磷酸鐵,維生素C,維生素E,維生素D2,維生素B12,葉酸,氧化鋅,維生素A,生物素,維生素B6,碘化鉀,維生素B1,維生素B2。原文抄自全聯全電商。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "15公克。官網與全聯都寫每份15克植物優蛋白，來源為100%非基改分離大豆蛋白。",
+            "brandedIngredient": "",
+            "name": "植物優蛋白"
+          },
+          {
+            "amountPerServing": "600毫克。官網寫每杯高達600毫克鈣質。",
+            "brandedIngredient": "",
+            "name": "鈣"
+          },
+          {
+            "amountPerServing": "99大卡。河馬眼睛綠燈清單抄的營養標示，每份蛋白質15.0公克、脂肪0.6公克、鈉200毫克。",
+            "brandedIngredient": "",
+            "name": "熱量"
+          },
+          {
+            "amountPerServing": "含量未在官網產品頁寫出毫克。全聯成分表有列維生素B12、葉酸、焦磷酸鐵。",
+            "brandedIngredient": "",
+            "name": "維生素B12、葉酸、鐵"
+          }
+        ],
+        "suggestedUsage": "官網寫建議每天2杯，早晚可食。2匙約30公克，先以少量溫開水調成糊，再加溫開水至190毫升。請使用60℃以下溫開水。"
+      },
+      "id": "anlene-plant-protein",
+      "images": [
+        {
+          "caption": "全聯全電商安怡植物優蛋白營養配方商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/T00499368/405a71cb130848e1ab45b063ce60db9a.jpg"
+        },
+        {
+          "caption": "安怡官網植物優蛋白產品縮圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.anlene.com.tw/images/thumbnail_p15.jpg"
+        },
+        {
+          "caption": "momo安怡植物優蛋白2罐組商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i2.momoshop.com.tw/1797843479/goodsimg/0016/043/315/16043315_R_m.webp"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07-10",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.anlene.com.tw/news_page.asp?pkey=233",
+          "https://anlene.com.tw/news.asp",
+          "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "730公克",
+            "platform": "全聯全電商",
+            "price": 1099,
+            "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "730公克×2罐組",
+            "platform": "momo",
+            "price": 1099,
+            "url": "https://www.momoshop.com.tw/product/16043315"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年7月10日才由安怡官網寫成全新上市，7月17日全聯粉專寫全聯首賣，所以熱度來自素食新品，不是安怡既有高鈣奶粉的長銷。全聯標價1099元、每份約45.17元，若照建議每天2杯則約90元，高於桂格純植蛋白奶單瓶即飲的價格，也和愛之味高蛋白燕麥粉每份約30.61元不在同一價格帶。差異是罐裝分離大豆蛋白加上每杯600毫克鈣與B12、鐵，不是即飲植物奶。機會是素食與乳糖不耐族群一次買到蛋白與鈣，完整成分也抄得到。風險是建議每天2杯把成本拉高，B12與鐵的毫克沒有在產品頁寫出，長肌肉句子也容易被讀成療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網活動頁寫全新上市，15克植物優蛋白加維生素B12與鐵。",
+            "url": "https://www.anlene.com.tw/news_page.asp?pkey=233"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "全素植物優蛋白，每份15克蛋白、每杯600毫克鈣，吃素營養更講究。",
+        "promotions": [
+          "2026-07-17全聯首賣買1送1，貼文寫平均單罐498.5元。",
+          "全聯這次標價1099元、特價999元。",
+          "momo 2罐組這次限時折後999元。",
+          "官網2026-07-10至2027-07-10提供免費試喝申請。"
+        ]
+      },
+      "names": {
+        "brand": "安怡",
+        "formFactor": "powder",
+        "productEn": "無英文品名。安怡官網、全聯與momo這次都只用中文品名。",
+        "productZh": "植物優蛋白營養配方",
+        "variant": "730公克"
+      },
+      "packaging": {
+        "flavours": [
+          "待確認"
+        ],
+        "formFactor": "粉狀罐裝",
+        "packSize": "730公克",
+        "packagingNotes": "官網寫730公克、全素、高鈣、低脂、低鈉。開封後請冷藏。",
+        "servings": "約24.33（每份約30公克；建議每天2杯）",
+        "userExperience": "待確認。這次沒有讀到公開星等或口味評論。",
+        "variants": [
+          "730公克罐"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://leibulei.tw/pxmart/%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD%E7%87%9F%E9%A4%8A%E9%85%8D%E6%96%B9-730g",
+          "summary": "雷不雷寫全聯這款還沒有人投票。momo這次仍標新上市。沒有公布銷量。"
+        },
+        "observedDate": "2026-12-29",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/16043315"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每份15克植物優蛋白，100%非基改分離大豆蛋白",
+          "每杯600毫克鈣，並加維生素D與鎂",
+          "維生素B12、葉酸與鐵",
+          "全素、無乳配方的營養配方粉"
+        ],
+        "marketingAngle": "把安怡高鈣奶粉路線改成全素植物蛋白罐，對準吃素者的蛋白與鈣。",
+        "targetAudience": "吃素、乳糖不耐或想補植物蛋白與鈣的成年人，官網也寫飲食不均衡者。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "730公克",
+        "price": 1099,
+        "priceNote": "代表價用全聯標價1099元。官網寫2匙約30公克，730公克約24.33份，每份約45.17元。建議每天2杯，每日成本約90.34元。全聯這次特價999元、momo 2罐組折後999元，未當單罐代表價。",
+        "pricePerServing": 45.17,
+        "servings": 24.33
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-29",
+        "platforms": [
+          {
+            "platform": "全聯全電商",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/16043315"
+          },
+          {
+            "platform": "雷不雷",
+            "rating": "待確認",
+            "ratingCount": "0",
+            "url": "https://leibulei.tw/pxmart/%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD%E7%87%9F%E9%A4%8A%E9%85%8D%E6%96%B9-730g"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "安怡",
+          "title": "安怡植物優蛋白全新上市試喝活動",
+          "url": "https://www.anlene.com.tw/news_page.asp?pkey=233",
+          "whatItContributes": "活動日期自2026-07-10起，寫全新上市、15克蛋白與試喝。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "安怡",
+          "title": "安怡活動佈告欄",
+          "url": "https://anlene.com.tw/news.asp",
+          "whatItContributes": "同一則全新上市活動，日期2026-07-10至2027-07-10。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "social",
+          "publisher": "特賣集",
+          "title": "特賣集轉載安怡植物優蛋白全聯首賣",
+          "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90",
+          "whatItContributes": "2026-07-17全聯首賣與買1送1。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商安怡植物優蛋白營養配方",
+          "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+          "whatItContributes": "完整成分、負責廠商、標價1099元與特價999元。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "安怡",
+          "title": "安怡植物優蛋白產品頁",
+          "url": "https://www.anlene.com.tw/product_15.asp",
+          "whatItContributes": "每杯600毫克鈣、每天2杯、2匙約30公克與190毫升沖泡。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "ecommerce",
+          "publisher": "momo",
+          "title": "momo安怡植物優蛋白2罐組",
+          "url": "https://www.momoshop.com.tw/product/16043315",
+          "whatItContributes": "新上市標示、2罐組促銷價與折後價。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-29",
+            "platform": "facebook",
+            "signal": "特賣集轉載安怡行動力保健＋2026-07-17貼文，寫全聯首賣、買1送1平均單罐498.5元。",
+            "url": "https://tw.sale-events.com/sale/%E5%AE%89%E6%80%A1-%E8%A1%8C%E5%8B%95%E5%8A%9B%E4%BF%9D%E5%81%A5-%E5%AE%89%E6%80%A1%E6%A4%8D%E7%89%A9%E5%84%AA%E8%9B%8B%E7%99%BD-%E5%85%A8%E8%81%AF%E8%B2%B71%E9%80%811-%E5%B9%B3%E5%9D%87%E5%96%AE%E7%BD%90-498.5-%E5%85%83%0A15%E5%85%8B%E6%A4%8D%E7%89%A9%E6%80%A7%E8%9B%8B%E7%99%BD-%E5%A5%BD%E5%90%B8%E6%94%B6-%E9%95%B7%E8%82%8C%E8%82%89%0A%E9%AB%98%E9%88%A3-%E7%B6%AD%E7%94%9F%E7%B4%A0d-%E6%89%93%E5%BA%95%E5%A5%BD%E9%AA%A8-_pLX90"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "momo",
+            "signal": "momo官方經營2罐組這次限時折後999元，促銷價1099元，市售價寫2498元，頁面寫新上市。",
+            "url": "https://www.momoshop.com.tw/product/16043315"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "全聯全電商這次標價1099元、特價999元，並列出完整成分。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+          }
+        ],
+        "whyTrending": "2026年7月10日安怡官網寫植物優蛋白全新上市，7月17日全聯粉專寫全聯首賣買1送1，12月全聯與momo仍在促銷。"
+      },
+      "vendor": {
+        "brandOwner": "安怡 Anlene。台灣通路寫香港商遠東恆天然乳品有限公司台灣分公司為製造廠商或國內負責廠商。",
+        "manufacturer": "香港商遠東恆天然乳品有限公司台灣分公司。全聯把這家同時寫成製造廠商或國內負責廠商，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "香港商遠東恆天然乳品有限公司台灣分公司。全聯寫地址台北市敦化南路一段2號11樓，電話0800-021216。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "調節生理機能、好心情、神經系統健康，若產品不是查驗登記的健康食品，這些句子有被看成療效或健康食品宣稱的風險。台灣頁沒有毫克，不能把國外包裝的毫克當成台灣標示。",
         "claimedBenefits": [
           "官網寫維生素B6有助於增進神經系統的健康。",
@@ -36891,6 +39402,310 @@
         "brandOwner": "瑞氏生技股份有限公司（LINE禮物商家資訊。品牌名GA黃金甲）",
         "manufacturer": "未知。LINE與Pinkoi寫原產地台灣、廠商瑞氏生技，沒有另寫代工廠名稱。",
         "taiwanImporterOrDistributor": "瑞氏生技股份有限公司。地址桃園市中壢區領航南路三段311號7樓。客服0800-699-818。國產，沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "一氧化氮、提升幸福、滋補強身若寫成改善性功能或治療疾病，有療效宣稱風險。目前讀到的是官網銷售句子。",
+        "claimedBenefits": [
+          "官網寫每包即含1000毫克精胺酸，支持一氧化氮生成。",
+          "官網寫升級增量馬卡粉，4倍濃縮還原10000毫克馬卡。",
+          "官網寫透納葉萃取物、蜆精和牡蠣粉滋補強身提升幸福。",
+          "品傳媒寫加班熬夜、健身訓練後都適合服用。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "GNC 健安喜",
+            "formFactor": "粉狀，15包",
+            "isThisProduct": true,
+            "keyIngredients": "黃馬卡粉2500毫克、L-精胺酸1000毫克。透納葉、蜆精、牡蠣含量未標。",
+            "name": "烈焰馬卡精胺酸粉Plus",
+            "price": "官網原價 TWD 1190",
+            "pricePerServing": "TWD 79.33",
+            "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "粉狀，22包或30包",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫瑪卡2500毫克、L-精胺酸2500毫克，另有透納葉、刺五加、蛹蟲草與鋅。",
+            "name": "精氣神瑪卡粉包",
+            "price": "30包建議售價 TWD 2250",
+            "pricePerServing": "約 TWD 75",
+            "url": "https://www.daikenshop.com/product.php?code=4710255450500"
+          },
+          {
+            "brand": "GNC 健安喜",
+            "formFactor": "粉狀，30包",
+            "isThisProduct": false,
+            "keyIngredients": "PChome寫30包、五合一強身配方、95%黑紅馬卡粉。精胺酸毫克這次沒有讀到。",
+            "name": "烈焰馬卡精胺酸粉",
+            "price": "待確認",
+            "pricePerServing": "待確認",
+            "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900HSRKA"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把透納葉、蜆精與牡蠣粉的每包毫克寫清楚，否則無法和大研有標精胺酸2500毫克的粉包比較。",
+          "每包約79.33元偏高，若要進藥局通路，需要更清楚的體驗價或較大包裝。",
+          "一氧化氮與提升幸福應停在營養補充句子，避免寫成性功能效果。",
+          "這是舊版升級，包裝應寫清楚與30包黑紅馬卡版的差異，避免被當成同一配方。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從GNC冬日能量季頁看到烈焰馬卡精胺酸粉Plus新品上市，再對官網商品頁、品傳媒10月6日配方稿與PChome成分。舊版30包烈焰馬卡這次不收。",
+        "scoutDate": "2026-12-29"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫兒童、孕婦、授乳者、服用藥物及肝腎功能不佳者，使用前先諮詢醫療人員。成分含乳糖。PChome寫原產地台灣、保存期限730日。",
+        "fullIngredientList": "馬卡萃取物(含馬卡萃取物、麥芽糊精)、蔗糖、L-精胺酸、膠體複合物[含阿拉伯膠、檸檬酸、DL-蘋果酸、蔗糖素(甜味劑)]、玉米澱粉、葡萄糖、胺基乙酸、檸檬果汁粉[含檸檬濃縮汁、麥芽糊精、氧化澱粉(樹薯)、檸檬酸、香料、β-胡蘿蔔素]、扁實檸檬汁、二氧化矽、香料(含乳糖、香料、二氧化矽、中鏈三酸甘油酯、辛烯基丁二酸鈉澱粉、丙二醇)、透納葉萃取物(含透納葉萃取物、黃糊精)、蜆精萃取物(含蜆精萃取物、木薯糊精)、牡蠣粉。原文抄自PChome。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "2500毫克。官網寫高劑量黃馬卡粉2500毫克，4倍濃縮等同於10000毫克。",
+            "brandedIngredient": "",
+            "name": "黃馬卡粉"
+          },
+          {
+            "amountPerServing": "1000毫克。官網與品傳媒都寫每包1000毫克。",
+            "brandedIngredient": "",
+            "name": "L-精胺酸"
+          },
+          {
+            "amountPerServing": "含量未標。官網寫額外添加，PChome成分表有列。",
+            "brandedIngredient": "",
+            "name": "透納葉萃取物"
+          },
+          {
+            "amountPerServing": "含量未標。PChome成分表有列。",
+            "brandedIngredient": "",
+            "name": "蜆精萃取物"
+          },
+          {
+            "amountPerServing": "含量未標。PChome成分表有列。",
+            "brandedIngredient": "",
+            "name": "牡蠣粉"
+          }
+        ],
+        "suggestedUsage": "官網寫每日1包，應與水一起食用。參考食用天數15天。"
+      },
+      "id": "gnc-maca-man-plus",
+      "images": [
+        {
+          "caption": "GNC官網烈焰馬卡精胺酸粉Plus商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12031337/0/639337371549700000?v=1"
+        },
+        {
+          "caption": "PChome烈焰馬卡精胺酸粉Plus商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBBBFLA900KV87B/000001_1797499218.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-12-01",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.gnc.com.tw/Article/Detail/112814",
+          "https://www.gnc.com.tw/SalePage/Index/12031337",
+          "https://pinnews.com.tw/archives/95669"
+        ],
+        "originalLaunch": "2024-09。NOWnews 2024-09-16已寫烈焰馬卡精胺酸粉組合優惠；精確首發日待確認。",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "15包/盒",
+            "platform": "GNC官網",
+            "price": 1190,
+            "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "15包/盒",
+            "platform": "PChome 24h",
+            "price": 888,
+            "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年12月1日起的GNC冬日能量季才被官網標成新品上市，10月6日新聞只寫預購時間依官方公告，所以12月熱度來自正式上架，不是2024年既有30包烈焰馬卡的長銷。官網原價1190元、每包約79.33元，高於大研精氣神瑪卡粉包把建議售價攤到每日的成本。差異是15包盒裝、黃馬卡2500毫克加精胺酸1000毫克，並加上蜆精與牡蠣粉，舊版則是30包、新聞寫6倍黑紅馬卡。機會是男性粉包劑型好理解，完整成分也抄得到。風險是透納葉、蜆精與牡蠣的毫克沒有標，支持一氧化氮與提升幸福的句子也容易被讀成性功能宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網商品頁寫五合一強身配方，鎖定男性關鍵營養。",
+            "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "烈焰馬卡精胺酸粉Plus，每包黃馬卡2500毫克加精胺酸1000毫克，15包新品上市。",
+        "promotions": [
+          "官網新品體驗價888元，每位會員限購1盒。",
+          "冬日能量季寫任選3件每件809元，1件1012元、2件每件893元。",
+          "PChome這次網路價888元、折扣價877元。"
+        ]
+      },
+      "names": {
+        "brand": "GNC 健安喜",
+        "formFactor": "powder",
+        "productEn": "GNC Maca Man Dietary Supplement Plus",
+        "productZh": "烈焰馬卡精胺酸粉Plus",
+        "variant": "15包/盒"
+      },
+      "packaging": {
+        "flavours": [
+          "待確認"
+        ],
+        "formFactor": "粉狀隨身包",
+        "packSize": "15包/盒",
+        "packagingNotes": "官網寫粉劑、15包/盒、參考食用天數15天。品傳媒寫獨立包裝。",
+        "servings": "15（每日1包）",
+        "userExperience": "待確認。這次沒有讀到公開星等或口味評論。",
+        "variants": [
+          "15包/盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://pinnews.com.tw/archives/95669",
+          "summary": "10月有品傳媒、新頭條與PChome新聞轉載週年慶新品稿。12月官網與PChome在賣。沒有公布銷量。"
+        },
+        "observedDate": "2026-12-29",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包黃馬卡粉2500毫克，官網寫4倍濃縮等同10000毫克",
+          "每包L-精胺酸1000毫克",
+          "透納葉、蜆精與牡蠣粉",
+          "15包獨立粉包，每日1包"
+        ],
+        "marketingAngle": "把既有烈焰馬卡精胺酸粉改成15包Plus，主打黃馬卡增量與蜆精、牡蠣。",
+        "targetAudience": "官網寫男性、高壓上班族、熬夜族、熟齡族與運動族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "15包/盒",
+        "price": 1190,
+        "priceNote": "代表價用GNC官網原價1190元。每日1包，一盒15份，每份約79.33元。官網新品體驗價888元、PChome這次網路價888元，未當代表價。",
+        "pricePerServing": 79.33,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-29",
+        "platforms": [
+          {
+            "platform": "GNC官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.gnc.com.tw/SalePage/Index/12031337"
+          },
+          {
+            "platform": "PChome 24h",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "GNC健安喜",
+          "title": "GNC 2026冬日能量季",
+          "url": "https://www.gnc.com.tw/Article/Detail/112814",
+          "whatItContributes": "2026-12-01起活動把烈焰馬卡精胺酸粉Plus標成新品上市，原價1190元。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "brand_site",
+          "publisher": "GNC健安喜",
+          "title": "GNC烈焰馬卡精胺酸粉Plus商品頁",
+          "url": "https://www.gnc.com.tw/SalePage/Index/12031337",
+          "whatItContributes": "品名、2500毫克馬卡、1000毫克精胺酸、15包與食用方式。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "品傳媒",
+          "title": "品傳媒GNC 91週年慶",
+          "url": "https://pinnews.com.tw/archives/95669",
+          "whatItContributes": "2026-10-06寫出Plus配方，並寫上市時間依官方公告。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "ecommerce",
+          "publisher": "PChome 24h購物",
+          "title": "PChome烈焰馬卡精胺酸粉Plus",
+          "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B",
+          "whatItContributes": "完整內容物、原產地台灣、廠商新譽國際與通路價。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "NOWnews今日新聞",
+          "title": "NOWnews GNC百貨門市與烈焰馬卡精胺酸粉",
+          "url": "https://www.nownews.com/news/6526880",
+          "whatItContributes": "2024-09-16已寫舊版烈焰馬卡精胺酸粉組合優惠，用來標改版。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "GNC冬日能量季頁寫活動2026/12/01至2027/02/21，烈焰馬卡精胺酸粉Plus新品上市，原價1190元、會員體驗價888元。",
+            "url": "https://www.gnc.com.tw/Article/Detail/112814"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "pchome",
+            "signal": "PChome這次網路價888元、折扣價877元，並列出完整內容物與新譽國際為廠商。商品圖時間戳換算為2026-12-17。",
+            "url": "https://24h.pchome.com.tw/prod/DBBBFL-A900KV87B"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "品傳媒2026-10-06寫每包4倍濃縮黃馬卡2500毫克與精胺酸1000毫克，並寫預購與上市時間依官方公告。",
+            "url": "https://pinnews.com.tw/archives/95669"
+          }
+        ],
+        "whyTrending": "2026年10月6日品傳媒寫GNC將推出烈焰馬卡精胺酸粉Plus，12月1日起官網冬日能量季把這款標成新品上市，PChome已上架。"
+      },
+      "vendor": {
+        "brandOwner": "GNC 健安喜。台灣官網頁尾寫新譽國際股份有限公司。",
+        "manufacturer": "未知。GNC商品頁與PChome都沒有寫工廠名。PChome把新譽國際股份有限公司寫成廠商。",
+        "taiwanImporterOrDistributor": "新譽國際股份有限公司。PChome寫廠商地址台北市松江路152號12樓，電話02-25118858。品傳媒寫這家是台灣總代理。"
       }
     },
     {
@@ -50430,6 +53245,297 @@
         "brandOwner": "佳格食品股份有限公司",
         "manufacturer": "佳格食品股份有限公司。好市多頁把製造/進口商寫成這家，地址是桃園市大園區和平西路一段369號。",
         "taiwanImporterOrDistributor": "佳格食品股份有限公司。好市多頁食品業登錄字號 A-122102473-00000-9。沒有另寫代理商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "光采、豐潤、4倍吸收若寫成改善皺紋或治療皮膚疾病，有療效宣稱風險。目前讀到的是品牌廣編與新聞句子。",
+        "claimedBenefits": [
+          "ETtoday寫每包6000毫克膠原蛋白，採用專利500 Da微分子魚膠原胜肽。",
+          "新聞寫山茶花籽萃取物與積雪草精華協同膠原蛋白，養成自然光采。",
+          "新聞寫添加含神經醯胺的玄米萃取物，並搭配維生素E與鋅。",
+          "新聞寫無腥味、麝香葡萄風味，一包47.2大卡。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "天地合補",
+            "formFactor": "飲品，20入",
+            "isThisProduct": true,
+            "keyIngredients": "膠原蛋白6000毫克、山茶花籽、積雪草、玄米萃取。維生素C、E與鋅含量未標。",
+            "name": "微分子膠原美顏飲",
+            "price": "新聞通路售價 TWD 1399",
+            "pricePerServing": "TWD 69.95",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "飲品，10入",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報與民視寫每包6000毫克極美雙胜膠原，25毫升×10包。",
+            "name": "娘家美日膠原青春飲",
+            "price": "建議售價 TWD 1190",
+            "pricePerServing": "TWD 119",
+            "url": "https://www.momoshop.com.tw/product/15673736"
+          },
+          {
+            "brand": "安怡",
+            "formFactor": "粉狀，730公克",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫每份5000毫克膠原蛋白、80毫克玻尿酸鈉、蛋白質10公克、鈣600毫克。",
+            "name": "美.力蛋白營養配方",
+            "price": "全聯標價 TWD 1099",
+            "pricePerServing": "約 TWD 52.68",
+            "url": "https://pxbox.es.pxmart.com.tw/product/520937"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把維生素C、維生素E與鋅的每包毫克寫清楚。好市多成分表有列，含量沒有標。",
+          "若要離開好市多獨家，需要藥妝或電商的單盒價，否則每包69.95元只適合會員一次購。",
+          "光采與4倍吸收應停在營養補充句子，避免寫成皮膚療效。",
+          "評論已出現太像果汁，配方溝通應同時寫糖與甜味來源，不要只寫無腥味。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從ETtoday 2026-06-12廣編看到天地合補微分子膠原美顏飲，再對緯來同日報導、街星同日稿、好市多成分與售價。同品牌既有漢方水荷葉薏仁這次不收。",
+        "scoutDate": "2026-12-29"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "好市多寫葷食。本產品含有魚類（來自膠原蛋白）、奶類（來自香料）。同一工廠或產線也處理螺貝類、奇異果、大豆、含麩質穀物、堅果、芝麻、甲殼類、芹菜、亞硫酸鹽與種子類。",
+        "fullIngredientList": "水、膠原蛋白、紅葡萄濃縮汁、冰糖、海藻糖、濃縮綜合莓汁(藍莓、蔓越莓、紅葡萄、白葡萄、楊梅、桑葚)、檸檬酸、蘋果酸、山茶花籽萃取物(山茶花籽萃取、環狀糊精)、維生素C、香料、鋅酵母、蔗糖素、維生素E、積雪草萃取物(積雪草萃取、麥芽糊精)、玄米萃取物(環狀糊精、玄米萃取物)。原文抄自好市多商品頁。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "6000毫克。ETtoday、中天與好市多都寫每份含6000毫克膠原蛋白，並寫專利500 Da微分子魚膠原胜肽。",
+            "brandedIngredient": "",
+            "name": "膠原蛋白"
+          },
+          {
+            "amountPerServing": "含量未標。好市多成分表有列，新聞寫山茶花籽萃取物。",
+            "brandedIngredient": "",
+            "name": "山茶花籽萃取物"
+          },
+          {
+            "amountPerServing": "含量未標。好市多成分表有列。",
+            "brandedIngredient": "",
+            "name": "積雪草萃取物"
+          },
+          {
+            "amountPerServing": "含量未標。新聞寫含神經醯胺的玄米萃取物，好市多成分表有列。",
+            "brandedIngredient": "",
+            "name": "玄米萃取物"
+          },
+          {
+            "amountPerServing": "47.2大卡。中天與街星2026-06-12寫一包47.2大卡。好市多這次沒有列出完整營養標示。",
+            "brandedIngredient": "",
+            "name": "熱量"
+          }
+        ],
+        "suggestedUsage": "好市多寫每日建議飲用一包。中天寫建議晚餐後至睡前，一天一包。"
+      },
+      "id": "tiandi-micromolecular-collagen-drink",
+      "images": [
+        {
+          "caption": "好市多天地合補微分子膠原美顏飲商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://www.costco.com.tw/medias/sys_master/images/hd2/haf/434451474415646.jpg"
+        },
+        {
+          "caption": "ETtoday 2026-06-12廣編所附天地合補微分子膠原美顏飲圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://cdn2.ettoday.net/images/8783/e8783972.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-06-12",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.ettoday.net/news/20260612/3182396.htm",
+          "https://news.videoland.com.tw/article/b8c79d52-8dfb-40cb-8aa5-a8c03336ef2e.html",
+          "https://www.juksy.com/article/146799"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "50毫升×20入",
+            "platform": "好市多線上",
+            "price": 1499,
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年6月12日才由ETtoday與緯來寫成好市多獨家新品，街星同日交叉，所以熱度來自新上市，不是天地合補既有膠原飲的長銷。代表價1399元、每包69.95元，高於一般藥妝膠原飲把單盒價攤到每日的成本，也和娘家美日膠原青春飲建議售價1190元、10包落在不同通路。差異是好市多20入大包裝，加上山茶花籽、積雪草與玄米萃取，不是單方膠原飲。機會是會員通路一次帶走20天份，完整成分表也抄得到。風險是每包69.95元不便宜，評論只有8則，且有人寫太像果汁、沒特價不會再買。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "ETtoday廣編寫膠原快充、漢方續養，好市多獨家，每盒20入。",
+            "url": "https://www.ettoday.net/news/20260612/3182396.htm"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "好市多獨家的微分子膠原美顏飲，每包6000毫克，葡萄風味撕開即飲。",
+        "promotions": [
+          "好市多線上這次1499元含運。",
+          "新聞與比價寫賣場通路售價1399元。"
+        ]
+      },
+      "names": {
+        "brand": "天地合補",
+        "formFactor": "drink",
+        "productEn": "Micromolecular Collagen Drink",
+        "productZh": "微分子膠原美顏飲",
+        "variant": "50毫升×20入，葡萄風味"
+      },
+      "packaging": {
+        "flavours": [
+          "葡萄"
+        ],
+        "formFactor": "液態隨身包",
+        "packSize": "50毫升×20入",
+        "packagingNotes": "好市多寫50毫升/包×20包/盒，商品重量1.25公斤。新聞寫撕開即飲。",
+        "servings": "20（每日1包）",
+        "userExperience": "好市多評論寫好喝，也有人寫太像果汁。新聞寫無腥味、葡萄風味。這是通路評論與新聞句子。",
+        "variants": [
+          "20入盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+          "summary": "好市多線上8則評論。6月有ETtoday、緯來、街星與中天露出，沒有公布銷量。"
+        },
+        "observedDate": "2026-12-29",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "好市多",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包6000毫克膠原蛋白，新聞寫專利500 Da微分子魚膠原胜肽",
+          "山茶花籽、積雪草與玄米萃取物",
+          "葡萄風味、新聞寫無腥味",
+          "50毫升隨身包，好市多獨家"
+        ],
+        "marketingAngle": "把高濃度膠原飲做成好市多獨家、撕開即飲的葡萄風味包。",
+        "targetAudience": "在意膠原補充、又希望隨身飲且不想喝到腥味的成年女性，新聞把45歲後的流失寫成溝通情境。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "50毫升×20入",
+        "price": 1399,
+        "priceNote": "代表價用ETtoday、中天與街星2026-06-12寫的好市多通路售價1399元。每日1包，一盒20份，每份69.95元。好市多線上這次1499元含運，每包74.95元，未當代表價。",
+        "pricePerServing": 69.95,
+        "servings": 20
+      },
+      "reviews": {
+        "commonComplaints": [
+          "有評論寫喝起來太像果汁，沒特價應該不會再買，並標不推薦。"
+        ],
+        "commonPraise": [
+          "好市多評論寫好喝。",
+          "有評論寫推薦此產品，產品品質與價值給5星。"
+        ],
+        "observedDate": "2026-12-29",
+        "platforms": [
+          {
+            "platform": "好市多線上",
+            "rating": 4.9,
+            "ratingCount": 8,
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "ETtoday新聞雲",
+          "title": "ETtoday天地合補微分子膠原美顏飲廣編",
+          "url": "https://www.ettoday.net/news/20260612/3182396.htm",
+          "whatItContributes": "2026-06-12即日起好市多熱賣、6000毫克與通路售價1399元。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "緯來新聞網",
+          "title": "緯來天地合補新品好市多獨家上架",
+          "url": "https://news.videoland.com.tw/article/b8c79d52-8dfb-40cb-8aa5-a8c03336ef2e.html",
+          "whatItContributes": "2026-06-12交叉核對好市多獨家上架。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "JUKSY街星",
+          "title": "街星天地合補微分子美顏飲",
+          "url": "https://www.juksy.com/article/146799",
+          "whatItContributes": "2026-06-12交叉、47.2大卡與通路售價1399元。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "ecommerce",
+          "publisher": "Costco好市多",
+          "title": "好市多天地合補微分子膠原美顏飲",
+          "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+          "whatItContributes": "完整成分、過敏原、製造商、線上價1499元與4.9分評論。"
+        },
+        {
+          "accessed": "2026-12-29",
+          "channel": "launch_news",
+          "publisher": "中天電視",
+          "title": "中天天地合補微分子膠原美顏飲廣編",
+          "url": "https://www.ctitv.com.tw/video-advertising/2026/06/25284",
+          "whatItContributes": "2026-06-15仍寫好市多獨家熱賣與每包47.2大卡。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "ETtoday 2026-06-12廣編寫即日起好市多熱賣，每盒20入通路售價1399元，每包6000毫克膠原蛋白。",
+            "url": "https://www.ettoday.net/news/20260612/3182396.htm"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "好市多線上這次1499元含運，每包74.95元，評分4.9、8則評論。",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+          },
+          {
+            "observedDate": "2026-12-29",
+            "platform": "other",
+            "signal": "好市多必買把這款列網購1499元、賣場價1399元，賣場價回報月份寫2026/09。",
+            "url": "https://cost.twgoodie.com/category/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81"
+          }
+        ],
+        "whyTrending": "2026年6月12日ETtoday與緯來都寫天地合補在好市多獨家推出微分子膠原美顏飲，12月好市多線上仍在賣，評分4.9、8則評論。"
+      },
+      "vendor": {
+        "brandOwner": "天地合補。好市多商品頁把品牌寫成 QUAKER 桂格，製造／進口商寫佳格食品股份有限公司。",
+        "manufacturer": "佳格食品股份有限公司。好市多把這家寫成製造／委製／進口商，地址桃園市大園區和平西路一段369號，沒有另列工廠名。",
+        "taiwanImporterOrDistributor": "佳格食品股份有限公司。好市多商品頁寫這家，電話0800-006600。國產。"
       }
     },
     {

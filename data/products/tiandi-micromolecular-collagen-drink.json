@@ -1,0 +1,287 @@
+{
+  "id": "tiandi-micromolecular-collagen-drink",
+  "example": false,
+  "names": {
+    "productZh": "微分子膠原美顏飲",
+    "productEn": "Micromolecular Collagen Drink",
+    "brand": "天地合補",
+    "formFactor": "drink",
+    "variant": "50毫升×20入，葡萄風味"
+  },
+  "vendor": {
+    "brandOwner": "天地合補。好市多商品頁把品牌寫成 QUAKER 桂格，製造／進口商寫佳格食品股份有限公司。",
+    "manufacturer": "佳格食品股份有限公司。好市多把這家寫成製造／委製／進口商，地址桃園市大園區和平西路一段369號，沒有另列工廠名。",
+    "taiwanImporterOrDistributor": "佳格食品股份有限公司。好市多商品頁寫這家，電話0800-006600。國產。"
+  },
+  "launch": {
+    "launchDate": "2026-06-12",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.ettoday.net/news/20260612/3182396.htm",
+      "https://news.videoland.com.tw/article/b8c79d52-8dfb-40cb-8aa5-a8c03336ef2e.html",
+      "https://www.juksy.com/article/146799"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年6月12日ETtoday與緯來都寫天地合補在好市多獨家推出微分子膠原美顏飲，12月好市多線上仍在賣，評分4.9、8則評論。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.ettoday.net/news/20260612/3182396.htm",
+        "signal": "ETtoday 2026-06-12廣編寫即日起好市多熱賣，每盒20入通路售價1399元，每包6000毫克膠原蛋白。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+        "signal": "好市多線上這次1499元含運，每包74.95元，評分4.9、8則評論。",
+        "observedDate": "2026-12-29"
+      },
+      {
+        "platform": "other",
+        "url": "https://cost.twgoodie.com/category/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81",
+        "signal": "好市多必買把這款列網購1499元、賣場價1399元，賣場價回報月份寫2026/09。",
+        "observedDate": "2026-12-29"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "好市多線上",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+        "price": 1499,
+        "currency": "TWD",
+        "packSize": "50毫升×20入"
+      }
+    ]
+  },
+  "price": {
+    "price": 1399,
+    "currency": "TWD",
+    "packSize": "50毫升×20入",
+    "servings": 20,
+    "pricePerServing": 69.95,
+    "priceNote": "代表價用ETtoday、中天與街星2026-06-12寫的好市多通路售價1399元。每日1包，一盒20份，每份69.95元。好市多線上這次1499元含運，每包74.95元，未當代表價。"
+  },
+  "formula": {
+    "fullIngredientList": "水、膠原蛋白、紅葡萄濃縮汁、冰糖、海藻糖、濃縮綜合莓汁(藍莓、蔓越莓、紅葡萄、白葡萄、楊梅、桑葚)、檸檬酸、蘋果酸、山茶花籽萃取物(山茶花籽萃取、環狀糊精)、維生素C、香料、鋅酵母、蔗糖素、維生素E、積雪草萃取物(積雪草萃取、麥芽糊精)、玄米萃取物(環狀糊精、玄米萃取物)。原文抄自好市多商品頁。",
+    "keyIngredients": [
+      {
+        "name": "膠原蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "6000毫克。ETtoday、中天與好市多都寫每份含6000毫克膠原蛋白，並寫專利500 Da微分子魚膠原胜肽。"
+      },
+      {
+        "name": "山茶花籽萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。好市多成分表有列，新聞寫山茶花籽萃取物。"
+      },
+      {
+        "name": "積雪草萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。好市多成分表有列。"
+      },
+      {
+        "name": "玄米萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。新聞寫含神經醯胺的玄米萃取物，好市多成分表有列。"
+      },
+      {
+        "name": "熱量",
+        "brandedIngredient": "",
+        "amountPerServing": "47.2大卡。中天與街星2026-06-12寫一包47.2大卡。好市多這次沒有列出完整營養標示。"
+      }
+    ],
+    "suggestedUsage": "好市多寫每日建議飲用一包。中天寫建議晚餐後至睡前，一天一包。",
+    "allergensOrWarnings": "好市多寫葷食。本產品含有魚類（來自膠原蛋白）、奶類（來自香料）。同一工廠或產線也處理螺貝類、奇異果、大豆、含麩質穀物、堅果、芝麻、甲殼類、芹菜、亞硫酸鹽與種子類。"
+  },
+  "positioning": {
+    "targetAudience": "在意膠原補充、又希望隨身飲且不想喝到腥味的成年女性，新聞把45歲後的流失寫成溝通情境。",
+    "mainSellingPoints": [
+      "每包6000毫克膠原蛋白，新聞寫專利500 Da微分子魚膠原胜肽",
+      "山茶花籽、積雪草與玄米萃取物",
+      "葡萄風味、新聞寫無腥味",
+      "50毫升隨身包，好市多獨家"
+    ],
+    "marketingAngle": "把高濃度膠原飲做成好市多獨家、撕開即飲的葡萄風味包。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年6月12日才由ETtoday與緯來寫成好市多獨家新品，街星同日交叉，所以熱度來自新上市，不是天地合補既有膠原飲的長銷。代表價1399元、每包69.95元，高於一般藥妝膠原飲把單盒價攤到每日的成本，也和娘家美日膠原青春飲建議售價1190元、10包落在不同通路。差異是好市多20入大包裝，加上山茶花籽、積雪草與玄米萃取，不是單方膠原飲。機會是會員通路一次帶走20天份，完整成分表也抄得到。風險是每包69.95元不便宜，評論只有8則，且有人寫太像果汁、沒特價不會再買。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "ETtoday寫每包6000毫克膠原蛋白，採用專利500 Da微分子魚膠原胜肽。",
+      "新聞寫山茶花籽萃取物與積雪草精華協同膠原蛋白，養成自然光采。",
+      "新聞寫添加含神經醯胺的玄米萃取物，並搭配維生素E與鋅。",
+      "新聞寫無腥味、麝香葡萄風味，一包47.2大卡。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "光采、豐潤、4倍吸收若寫成改善皺紋或治療皮膚疾病，有療效宣稱風險。目前讀到的是品牌廣編與新聞句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "好市多線上",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+        "rating": 4.9,
+        "ratingCount": 8
+      }
+    ],
+    "commonPraise": [
+      "好市多評論寫好喝。",
+      "有評論寫推薦此產品，產品品質與價值給5星。"
+    ],
+    "commonComplaints": [
+      "有評論寫喝起來太像果汁，沒特價應該不會再買，並標不推薦。"
+    ],
+    "observedDate": "2026-12-29"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "好市多",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+    },
+    "discussionVolume": {
+      "summary": "好市多線上8則評論。6月有ETtoday、緯來、街星與中天露出，沒有公布銷量。",
+      "source": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-29"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "好市多線上這次1499元含運。",
+      "新聞與比價寫賣場通路售價1399元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "ETtoday廣編寫膠原快充、漢方續養，好市多獨家，每盒20入。",
+        "url": "https://www.ettoday.net/news/20260612/3182396.htm"
+      }
+    ],
+    "keyMessaging": "好市多獨家的微分子膠原美顏飲，每包6000毫克，葡萄風味撕開即飲。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "微分子膠原美顏飲",
+        "brand": "天地合補",
+        "keyIngredients": "膠原蛋白6000毫克、山茶花籽、積雪草、玄米萃取。維生素C、E與鋅含量未標。",
+        "formFactor": "飲品，20入",
+        "price": "新聞通路售價 TWD 1399",
+        "pricePerServing": "TWD 69.95",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+        "isThisProduct": true
+      },
+      {
+        "name": "娘家美日膠原青春飲",
+        "brand": "娘家",
+        "keyIngredients": "既有日報與民視寫每包6000毫克極美雙胜膠原，25毫升×10包。",
+        "formFactor": "飲品，10入",
+        "price": "建議售價 TWD 1190",
+        "pricePerServing": "TWD 119",
+        "url": "https://www.momoshop.com.tw/product/15673736",
+        "isThisProduct": false
+      },
+      {
+        "name": "美.力蛋白營養配方",
+        "brand": "安怡",
+        "keyIngredients": "官網寫每份5000毫克膠原蛋白、80毫克玻尿酸鈉、蛋白質10公克、鈣600毫克。",
+        "formFactor": "粉狀，730公克",
+        "price": "全聯標價 TWD 1099",
+        "pricePerServing": "約 TWD 52.68",
+        "url": "https://pxbox.es.pxmart.com.tw/product/520937",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "液態隨身包",
+    "packSize": "50毫升×20入",
+    "servings": "20（每日1包）",
+    "flavours": ["葡萄"],
+    "variants": ["20入盒"],
+    "packagingNotes": "好市多寫50毫升/包×20包/盒，商品重量1.25公斤。新聞寫撕開即飲。",
+    "userExperience": "好市多評論寫好喝，也有人寫太像果汁。新聞寫無腥味、葡萄風味。這是通路評論與新聞句子。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把維生素C、維生素E與鋅的每包毫克寫清楚。好市多成分表有列，含量沒有標。",
+      "若要離開好市多獨家，需要藥妝或電商的單盒價，否則每包69.95元只適合會員一次購。",
+      "光采與4倍吸收應停在營養補充句子，避免寫成皮膚療效。",
+      "評論已出現太像果汁，配方溝通應同時寫糖與甜味來源，不要只寫無腥味。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.costco.com.tw/medias/sys_master/images/hd2/haf/434451474415646.jpg",
+      "localPath": "",
+      "caption": "好市多天地合補微分子膠原美顏飲商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://cdn2.ettoday.net/images/8783/e8783972.png",
+      "localPath": "",
+      "caption": "ETtoday 2026-06-12廣編所附天地合補微分子膠原美顏飲圖。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "ETtoday天地合補微分子膠原美顏飲廣編",
+      "url": "https://www.ettoday.net/news/20260612/3182396.htm",
+      "publisher": "ETtoday新聞雲",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-06-12即日起好市多熱賣、6000毫克與通路售價1399元。"
+    },
+    {
+      "title": "緯來天地合補新品好市多獨家上架",
+      "url": "https://news.videoland.com.tw/article/b8c79d52-8dfb-40cb-8aa5-a8c03336ef2e.html",
+      "publisher": "緯來新聞網",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-06-12交叉核對好市多獨家上架。"
+    },
+    {
+      "title": "街星天地合補微分子美顏飲",
+      "url": "https://www.juksy.com/article/146799",
+      "publisher": "JUKSY街星",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-06-12交叉、47.2大卡與通路售價1399元。"
+    },
+    {
+      "title": "好市多天地合補微分子膠原美顏飲",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+      "publisher": "Costco好市多",
+      "channel": "ecommerce",
+      "accessed": "2026-12-29",
+      "whatItContributes": "完整成分、過敏原、製造商、線上價1499元與4.9分評論。"
+    },
+    {
+      "title": "中天天地合補微分子膠原美顏飲廣編",
+      "url": "https://www.ctitv.com.tw/video-advertising/2026/06/25284",
+      "publisher": "中天電視",
+      "channel": "launch_news",
+      "accessed": "2026-12-29",
+      "whatItContributes": "2026-06-15仍寫好市多獨家熱賣與每包47.2大卡。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-29",
+    "notes": "從ETtoday 2026-06-12廣編看到天地合補微分子膠原美顏飲，再對緯來同日報導、街星同日稿、好市多成分與售價。同品牌既有漢方水荷葉薏仁這次不收。"
+  }
+}
