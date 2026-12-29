@@ -1,0 +1,276 @@
+{
+  "id": "yangming-haojun-qq-gummy",
+  "example": false,
+  "names": {
+    "productZh": "好菌QQ",
+    "productEn": "無英文品名。官網與momo都用中文品名好菌QQ，品牌另寫YM BIOMED。",
+    "brand": "陽明生醫",
+    "formFactor": "gummy",
+    "variant": "60粒，每粒3公克"
+  },
+  "vendor": {
+    "brandOwner": "陽明生醫股份有限公司。官網頁尾寫這個名稱。",
+    "manufacturer": "未知。官網寫產地台灣，沒有寫工廠名。",
+    "taiwanImporterOrDistributor": "陽明生醫股份有限公司。國產品牌，官網自行販售。"
+  },
+  "launch": {
+    "launchDate": "2026-11",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.ymmall.com.tw/Article/Detail/111266",
+      "https://www.ymmall.com.tw/SalePage/Index/12163078"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "陽明生醫官網把好菌QQ放在新品上市，2026年11月13日活動頁已寫買好菌QQ可抽親子音樂劇票，12月momo仍賣880元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.ymmall.com.tw/Article/Detail/111266",
+        "signal": "官網活動頁更新日期2026-11-13，寫買兒童益生菌、好菌QQ可參加抽獎。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15857933",
+        "signal": "momo促銷價880元、市售價899元，寫每顆4.5億好菌。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990",
+        "signal": "官網新品上市分類仍列好菌QQ，單盒899元。",
+        "observedDate": "2026-12-30"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "陽明生醫官網",
+        "url": "https://www.ymmall.com.tw/SalePage/Index/12163078",
+        "price": 899,
+        "currency": "TWD",
+        "packSize": "60粒"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15857933",
+        "price": 880,
+        "currency": "TWD",
+        "packSize": "60粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 899,
+    "currency": "TWD",
+    "packSize": "60粒",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表價用官網單盒899元。momo這次促銷價880元，未當代表價。官網食用方式沒有寫每日幾粒，每份價格留空。"
+  },
+  "formula": {
+    "fullIngredientList": "麥芽糖醇液(甜味劑)、水、優格粉(砂糖、脫脂奶粉、麥芽糊精、全脂奶粉、葡萄糖、檸檬酸、酵母精粉、香料、脂肪酸甘油酯)、巴糖醇(甜味劑)、明膠、山梨醇(甜味劑)、半乳寡糖(半乳寡糖、乳糖)、檸檬酸、專利芽孢乳酸菌、乳酸、優格香料(丙二醇、香料、水)、專利植物乳桿菌(後生元)、亮光油[中鏈三酸甘油酯、棕櫚蠟、維生素E(抗氧化劑)]、檸檬酸鈉。原文抄自陽明生醫官網商品頁。",
+    "keyIngredients": [
+      {
+        "name": "專利芽孢乳酸菌",
+        "brandedIngredient": "",
+        "amountPerServing": "每顆4.5億。momo寫每顆含4.5億好菌。菌株編號官網沒有寫。"
+      },
+      {
+        "name": "專利植物乳桿菌後生元",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。"
+      },
+      {
+        "name": "半乳寡糖",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。官網寫益生元。"
+      }
+    ],
+    "suggestedUsage": "官網寫2歲以上具有咀嚼能力之幼童，避免吞食不當而噎食。每日建議粒數這次沒有讀到，寫待確認。",
+    "allergensOrWarnings": "官網寫本產品含有牛奶類，規格寫葷。吞嚥困難者請小心食用。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫2歲以上具咀嚼能力的人，momo寫兒童到銀髮族。親子活動把這款和兒童益生菌放在一起。",
+    "mainSellingPoints": [
+      "每顆4.5億好菌",
+      "益生菌、後生元與半乳寡糖",
+      "官網寫0脂、0色素、0防腐劑、0咖啡因",
+      "優格風味軟糖，60粒"
+    ],
+    "marketingAngle": "把益生菌做成全家可以嚼的優格軟糖。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年11月13日已出現在陽明生醫官網活動頁，官網新品分類12月仍在列，所以熱度來自軟糖劑型加上親子場景。官網單盒899元、60粒，每日粒數沒有寫，不能換算每日成本。差異是軟糖裡同時寫芽孢乳酸菌、後生元與半乳寡糖，並標每顆4.5億。機會是兒童與成人都能理解的劑型，momo也看得到。風險是確切開賣日沒有讀到單日，菌株編號沒有公開，而且調整體質這類句子容易超出營養補充。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫打造黃金體質，270億好菌守護。",
+      "官網寫專利益生菌、專利後生元與益生元。",
+      "momo寫每顆含4.5億好菌，0脂、0色素、0防腐劑。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調整體質或改變細菌叢若寫成治療疾病，有宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15857933",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "陽明生醫官網",
+        "url": "https://www.ymmall.com.tw/SalePage/Index/12163078",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-30"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15857933"
+    },
+    "discussionVolume": {
+      "summary": "沒有讀到評分則數或公開銷量。",
+      "source": "https://www.momoshop.com.tw/product/15857933"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-30"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網單盒899元，兩盒組1672元。",
+      "官網2026-11-13活動寫買好菌QQ可抽親子音樂劇套票。",
+      "momo這次促銷價880元，市售價899元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網商品頁寫乳酸益生菌軟糖、270億好菌守護。",
+        "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+      }
+    ],
+    "keyMessaging": "好菌QQ，每顆4.5億好菌的益生菌機能軟糖。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "好菌QQ",
+        "brand": "陽明生醫",
+        "keyIngredients": "每顆4.5億好菌。芽孢乳酸菌、植物乳桿菌後生元、半乳寡糖。菌株編號未標。",
+        "formFactor": "軟糖，60粒",
+        "price": "官網 TWD 899",
+        "pricePerServing": "每日粒數待確認",
+        "url": "https://www.ymmall.com.tw/SalePage/Index/12163078",
+        "isThisProduct": true
+      },
+      {
+        "name": "益生菌 NTU 101",
+        "brand": "娘家",
+        "keyIngredients": "通路寫NTU 101乳酸菌，菌數未標。60包。",
+        "formFactor": "粉包，60包",
+        "price": "momo市售價 TWD 2400，促銷價 TWD 2200",
+        "pricePerServing": "待確認",
+        "url": "https://www.momoshop.com.tw/product/10314431",
+        "isThisProduct": false
+      },
+      {
+        "name": "益生菌QQ糖",
+        "brand": "BHK's",
+        "keyIngredients": "通路寫芽孢乳酸菌，每包菌數超過100億，每顆12.5億。",
+        "formFactor": "軟糖，袋裝",
+        "price": "優仕曼頁特價 TWD 69，原價 TWD 99",
+        "pricePerServing": "待確認",
+        "url": "https://www.uniqman.com.tw/product/detail/1500839",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "軟糖",
+    "packSize": "60粒，每粒3公克",
+    "servings": "待確認",
+    "flavours": ["優格"],
+    "variants": ["60粒盒"],
+    "packagingNotes": "官網寫產地台灣、保存期限12個月，外層使用植物油，表面少許白色屬正常。",
+    "userExperience": "待確認。沒有讀到買家口感心得。官網寫優格香料。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每日建議粒數與菌株編號寫上官網。這次兩項都沒有讀到。",
+      "每顆4.5億低於部分袋裝益生菌軟糖的單顆菌數，包裝應把後生元與半乳寡糖的角色講清楚。",
+      "含明膠與牛奶，不能寫全素。",
+      "親子溝通可以保留，但調整體質應停在營養補充句子。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163078/0/639337719036670000",
+      "localPath": "",
+      "caption": "陽明生醫官網好菌QQ商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://i1.momoshop.com.tw/1793348689/goodsimg/0015/857/933/15857933_R_m.webp",
+      "localPath": "",
+      "caption": "momo好菌QQ商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "陽明生醫好菌QQ商品頁",
+      "url": "https://www.ymmall.com.tw/SalePage/Index/12163078",
+      "publisher": "陽明生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "完整成分、899元、產地台灣、含牛奶與食用注意。"
+    },
+    {
+      "title": "陽明生醫親子音樂劇活動頁",
+      "url": "https://www.ymmall.com.tw/Article/Detail/111266",
+      "publisher": "陽明生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "更新日期2026-11-13，當時已把好菌QQ列入購買活動。"
+    },
+    {
+      "title": "momo好菌QQ",
+      "url": "https://www.momoshop.com.tw/product/15857933",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-30",
+      "whatItContributes": "促銷價880元、市售價899元、每顆4.5億好菌。"
+    },
+    {
+      "title": "陽明生醫新品上市分類",
+      "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990",
+      "publisher": "陽明生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "新品分類仍列好菌QQ與899元。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-30",
+    "notes": "從momo商品頁看到好菌QQ，再對官網成分、新品分類與2026-11-13活動頁。確切開賣日沒有讀到單日，所以上市日寫2026-11。商標註冊日2026-10-16不當成上市日。每日粒數沒有讀到。"
+  }
+}

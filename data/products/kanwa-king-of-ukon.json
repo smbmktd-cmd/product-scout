@@ -1,0 +1,239 @@
+{
+  "id": "kanwa-king-of-ukon",
+  "example": false,
+  "names": {
+    "productZh": "爆薑黃 KING OF UKON 咀嚼型膠囊",
+    "productEn": "KING OF UKON",
+    "brand": "漢和",
+    "formFactor": "capsule",
+    "variant": "7包，每包3粒"
+  },
+  "vendor": {
+    "brandOwner": "漢和健康事業有限公司。經濟日報2026-12-29寫這家推出台灣版，官網規格寫進口商同一家。",
+    "manufacturer": "未知。官網寫日本靜岡縣製造，沒有寫工廠名。新聞寫日本智美健康株式會社2022年推出原版，台灣版是否同一工廠待確認。",
+    "taiwanImporterOrDistributor": "漢和健康事業有限公司。官網規格寫進口商，地址桃園市桃園區中山路34號。"
+  },
+  "launch": {
+    "launchDate": "2026-12-29",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://money.udn.com/money/story/123141/9968406",
+      "https://www.kanwa.com.tw/products/kingofukon"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月29日經濟日報寫漢和推出日本製造的咀嚼型薑黃，官網同日可看到新上市體驗價599元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://money.udn.com/money/story/123141/9968406",
+        "signal": "經濟日報2026-12-29寫台灣版每包3粒、薑黃素128毫克、維生素C 150毫克，日本原版2022年已推出。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.kanwa.com.tw/products/kingofukon",
+        "signal": "官網寫新上市體驗價599元、定價699元，並列完整成分與每日1包。",
+        "observedDate": "2026-12-30"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "日本",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "漢和官網",
+        "url": "https://www.kanwa.com.tw/products/kingofukon",
+        "price": 599,
+        "currency": "TWD",
+        "packSize": "7包，每包3粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 599,
+    "currency": "TWD",
+    "packSize": "7包，每包3粒",
+    "servings": 7,
+    "pricePerServing": 85.57,
+    "priceNote": "代表價用官網新上市體驗價599元，定價699元。官網寫建議每日1包，一盒7份，每份85.57元。第二則獨立帶日期新聞這次沒有讀到，上市日交叉用官網在售頁。"
+  },
+  "formula": {
+    "fullIngredientList": "內容物：橄欖油、分離大豆蛋白(分離大豆蛋白、玉米糊精)、L-抗壞血酸(維生素C)、薑黃萃取物、大豆卵磷脂、檸檬香料、油菜籽油、脂肪酸甘油酯、甘草萃取物(甘草萃取物、木薯糊精)、蔗糖素(甜味劑)、醋磺內酯鉀(甜味劑)。膠囊成分：羥丙基澱粉、甘油、鹿角菜膠、赤藻糖醇(甜味劑)、木糖醇(甜味劑)、普魯蘭多醣、蔗糖素(甜味劑)。原文抄自漢和官網規格。",
+    "keyIngredients": [
+      {
+        "name": "薑黃素",
+        "brandedIngredient": "",
+        "amountPerServing": "128毫克。官網與經濟日報都寫每包3粒含薑黃素128毫克。"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "150毫克。官網與經濟日報都寫每包3粒含維生素C 150毫克。"
+      },
+      {
+        "name": "薑黃萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "萃取物毫克未另標。官網只寫每包薑黃素128毫克。"
+      }
+    ],
+    "suggestedUsage": "官網寫建議每日1包，每包3粒，可直接咀嚼，不需配水。",
+    "allergensOrWarnings": "官網寫本產品含有大豆及其製品。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫經常外食、工作忙碌、商務行程較多、不喜歡吞膠囊，或經常出差旅行的人。",
+    "mainSellingPoints": [
+      "咀嚼型膠囊，輕咬後液態內容物流出，不需配水",
+      "每包3粒含薑黃素128毫克、維生素C 150毫克",
+      "檸檬風味，7包獨立小包裝",
+      "日本靜岡縣製造"
+    ],
+    "marketingAngle": "把薑黃從吞膠囊改成可以咬開的獨立小包。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年12月29日由經濟日報寫成台灣版推出，官網同日掛新上市體驗價，所以熱度來自劑型而不是新的薑黃原料。體驗價599元、7包，每日1包約85.57元，高於大研薑黃朝鮮薊官網優惠價換算的每日約50元。差異是咀嚼型膠囊、每包薑黃素128毫克，並加上維生素C 150毫克。機會是不愛吞膠囊的人有新劑型可講。風險是日本原版2022年已推出，台灣這次是進口上市，而且薑黃素促進代謝這類句子容易被讀成療效宣稱。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫薑黃素可促進新陳代謝、調節生理機能、幫助滋補強身。",
+      "官網寫維生素C可以促進膠原蛋白形成、具抗氧化作用，並有助於鐵質吸收。",
+      "經濟日報寫輕咬後液態內容物釋放，膠囊外皮也可直接咀嚼，不需配水。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "促進新陳代謝、滋補強身若寫成改善疾病或護肝療效，有宣稱風險。新聞也寫美海雲的健康食品許可與這款無關。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "漢和官網",
+        "url": "https://www.kanwa.com.tw/products/kingofukon",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-30"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "漢和官網",
+      "url": "https://www.kanwa.com.tw/products/kingofukon"
+    },
+    "discussionVolume": {
+      "summary": "上市隔日，公開銷量與討論則數待確認。",
+      "source": "https://money.udn.com/money/story/123141/9968406"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-30"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網寫新上市體驗價599元，定價699元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "經濟日報2026-12-29寫咀嚼型膠囊、不需配水，並附漢和提供的產品圖。",
+        "url": "https://money.udn.com/money/story/123141/9968406"
+      }
+    ],
+    "keyMessaging": "不是吞的，可以咬的咀嚼型薑黃，每日1包不需配水。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "爆薑黃 KING OF UKON 咀嚼型膠囊",
+        "brand": "漢和",
+        "keyIngredients": "每包3粒：薑黃素128毫克、維生素C 150毫克。",
+        "formFactor": "咀嚼型膠囊，7包",
+        "price": "官網體驗價 TWD 599",
+        "pricePerServing": "TWD 85.57",
+        "url": "https://www.kanwa.com.tw/products/kingofukon",
+        "isThisProduct": true
+      },
+      {
+        "name": "薑黃朝鮮薊膠囊",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫C3薑黃250毫克、胡椒鹼2.5毫克、朝鮮薊萃取150毫克、香檸檬185毫克。每日2粒。",
+        "formFactor": "膠囊，60粒",
+        "price": "官網優惠價 TWD 1500，建議售價 TWD 2250",
+        "pricePerServing": "優惠價每日約 TWD 50",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451064",
+        "isThisProduct": false
+      },
+      {
+        "name": "薑黃檸檬生薑飲",
+        "brand": "LATIB",
+        "keyIngredients": "既有日報寫檸檬生薑飲加薑黃錠，薑黃萃取物毫克待確認。",
+        "formFactor": "飲品加錠，14入",
+        "price": "既有日報momo TWD 1499",
+        "pricePerServing": "TWD 107.07",
+        "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "咀嚼型膠囊",
+    "packSize": "7包，每包3粒",
+    "servings": "7（每日1包）",
+    "flavours": ["檸檬"],
+    "variants": ["7包入"],
+    "packagingNotes": "官網寫每包獨立分裝，有效日期2029/6/30，保存期限3年。產地日本靜岡縣。",
+    "userExperience": "待確認。上市隔日沒有讀到買家口感心得。官網只寫檸檬風味，實際感受依個人口味。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把薑黃萃取物毫克與薑黃素毫克分開標。官網只寫每包薑黃素128毫克。",
+      "每日約85.57元高於常見薑黃膠囊日成本，需要把咀嚼與不需配水講成價格理由。",
+      "促進代謝、滋補強身應停在營養補充句子，避免寫成護肝或改善疾病。",
+      "日本原版2022年已推出，台灣包裝應寫清楚這是進口上市，不要寫成全球首發。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMyNTkyL3Byb2R1Y3RzLzcxMTcxMjc0LzE3ODcxMjc2NDRfZmFiYTE0Y2Y3NWY0YmVhNzM0MzEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png",
+      "localPath": "",
+      "caption": "漢和官網爆薑黃 KING OF UKON 商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35654739.jpg&M=1&s=Y&x=0&y=0&sw=1220&sh=930&sl=W&fw=1050&exp=3600",
+      "localPath": "",
+      "caption": "經濟日報2026-12-29報導所附產品圖。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "經濟日報漢和咀嚼型薑黃",
+      "url": "https://money.udn.com/money/story/123141/9968406",
+      "publisher": "經濟日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-12-29報導、每包薑黃素128毫克與維生素C 150毫克、日本原版2022年。"
+    },
+    {
+      "title": "漢和官網爆薑黃 KING OF UKON",
+      "url": "https://www.kanwa.com.tw/products/kingofukon",
+      "publisher": "漢和健康事業",
+      "channel": "brand_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "完整成分、體驗價599元、每日1包、進口商與產地靜岡縣。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-30",
+    "notes": "從經濟日報2026-12-29商情看到爆薑黃，再對官網成分、價格與進口商。第二則獨立帶日期新聞這次沒有讀到。官網最新消息頁沒有這款的上市文。日本原版2022年，這次收的是台灣進口上市。"
+  }
+}
