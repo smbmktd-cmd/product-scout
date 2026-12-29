@@ -1,0 +1,299 @@
+{
+  "id": "herbaland-beauty-complex-gummies",
+  "example": false,
+  "names": {
+    "productZh": "美妍複方軟糖",
+    "productEn": "無英文品名。全聯、PChome與LOVITA都用中文品名美妍複方軟糖。",
+    "brand": "Herbaland 禾寶藍",
+    "formFactor": "gummy",
+    "variant": "60粒，全素"
+  },
+  "vendor": {
+    "brandOwner": "Herbaland。理財周刊2026-11-18寫2009年在加拿大創立。",
+    "manufacturer": "未知。PChome寫原產地加拿大，沒有寫工廠名。",
+    "taiwanImporterOrDistributor": "森宏生技股份有限公司。全聯與PChome都寫國內負責廠商，地址新北市汐止區新台五路一段112號6樓。新聞寫森宏生技擔任台灣總代理。"
+  },
+  "launch": {
+    "launchDate": "2026-11-18",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007",
+      "https://pxbox.es.pxmart.com.tw/product/1021431"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年11月18日理財周刊寫禾寶藍與森宏生技為台灣重做配方，首波含美妍複方軟糖，12月全聯與PChome仍賣880元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007",
+        "signal": "理財周刊2026-11-18寫首波5款含女性美妍軟糖，由森宏生技代理。蕃新聞等同日轉載是同一篇。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1021431",
+        "signal": "全聯全電商特價880元、原價1080元，並列完整成分。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD",
+        "signal": "PChome特價880元、原價1080元，原產地加拿大，內容量132公克。",
+        "observedDate": "2026-12-30"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "加拿大",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1021431",
+        "price": 880,
+        "currency": "TWD",
+        "packSize": "60粒"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD",
+        "price": 880,
+        "currency": "TWD",
+        "packSize": "60粒"
+      },
+      {
+        "platform": "LOVITA愛維他",
+        "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies",
+        "price": 880,
+        "currency": "TWD",
+        "packSize": "60粒"
+      }
+    ]
+  },
+  "price": {
+    "price": 880,
+    "currency": "TWD",
+    "packSize": "60粒",
+    "servings": null,
+    "pricePerServing": null,
+    "priceNote": "代表價用全聯、PChome與LOVITA的880元，全聯與PChome劃線1080元。使用說明寫空腹每日1到3顆，每日份數不是單一數字，每份價格留空。若以每日1顆計，一瓶60份。"
+  },
+  "formula": {
+    "fullIngredientList": "麥芽糖醇(甜味劑)、水、脂肪酸甘油酯、抗壞血酸(維生素C)、果膠、天然草莓香料、羅漢果醣苷萃取物(甜味劑)、檸檬酸、本多酸鈣、輔酵素Q10、流行鏈球菌發酵物(含透明質酸鈉)、檸檬酸鈉、米澱粉、葵花油、葡萄糖酸鋅、生物素、胡蘿蔔萃取物(含花青素)、水果粉混合物(草莓、覆盆子、藍莓、酸櫻桃、石榴、蔓越莓)。原文抄自全聯全電商，PChome內容物名稱相同。",
+    "keyIngredients": [
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。全聯成分表有抗壞血酸。"
+      },
+      {
+        "name": "輔酵素Q10",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。"
+      },
+      {
+        "name": "透明質酸鈉",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。成分寫流行鏈球菌發酵物含透明質酸鈉。"
+      },
+      {
+        "name": "生物素",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。加拿大原版生物素軟糖的毫克不能抄成台灣標示。"
+      },
+      {
+        "name": "葡萄糖酸鋅",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。"
+      },
+      {
+        "name": "花青素",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。成分寫胡蘿蔔萃取物含花青素。"
+      }
+    ],
+    "suggestedUsage": "LOVITA與PChome都寫空腹每日1到3顆，一日請勿超過3顆。",
+    "allergensOrWarnings": "通路寫15歲以下、懷孕或哺乳期間婦女，以及服用抗凝血藥品者不宜服用。全聯寫全素。完整過敏原若包裝另有標示，這次沒有讀到。"
+  },
+  "positioning": {
+    "targetAudience": "全聯寫適用女性、男性、成年。新聞把美妍款放在女性日常保養。",
+    "mainSellingPoints": [
+      "全素果膠軟糖，60粒",
+      "通路寫6種美妍營養：維生素C、Q10、透明質酸鈉、生物素、鋅、花青素",
+      "酸甜莓果風味",
+      "加拿大品牌，台灣重新調整配方"
+    ],
+    "marketingAngle": "把美妍營養做成可以當零食吃的全素軟糖。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年11月18日由理財周刊寫進禾寶藍台灣首波，同日其他網站是同一篇轉載，所以日期交叉改看全聯與PChome的在售頁。售價880元、60粒，每日1到3顆，每顆約14.67元到每日3顆約44元。差異是台灣版成分含維生素C、Q10與透明質酸鈉，和加拿大原版生物素軟糖的葉酸、B12配方不同。機會是軟糖劑型好入口，全聯與PChome都看得到。風險是每顆毫克沒有公開，前幾日日報也因只有同一篇轉載而沒有收，而且養顏美容句子容易超出營養補充。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "LOVITA寫6種美妍營養成分，一次補充。",
+      "LOVITA寫酸甜莓果風味，Q彈好入口。",
+      "理財周刊寫與森宏生技營養師團隊針對台灣市場重新設計配方。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "養顏美容若寫成改善皮膚疾病，有宣稱風險。目前讀到的是通路與新聞句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "LOVITA愛維他",
+        "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "新聞轉述創辦人寫消費者常說太唰嘴、會一直想吃。這是品牌轉述，不是通路評分。"
+    ],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-30"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯全電商",
+      "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+    },
+    "discussionVolume": {
+      "summary": "沒有讀到通路評分則數或公開銷量。",
+      "source": "https://pxbox.es.pxmart.com.tw/product/1021431"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-30"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "全聯與PChome特價880元，原價1080元。",
+      "LOVITA這次頁面標售完，標價880元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "理財周刊2026-11-18寫首波5款，並附美妍複方軟糖圖說。",
+        "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007"
+      }
+    ],
+    "keyMessaging": "莓日一點甜，全素美妍複方軟糖。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "美妍複方軟糖",
+        "brand": "Herbaland 禾寶藍",
+        "keyIngredients": "維生素C、Q10、透明質酸鈉、生物素、鋅、花青素。每顆毫克未標。",
+        "formFactor": "軟糖，60粒",
+        "price": "通路 TWD 880",
+        "pricePerServing": "每日1到3顆，每份價格留空",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1021431",
+        "isThisProduct": true
+      },
+      {
+        "name": "生物素+MSM素食膠囊",
+        "brand": "BHK's",
+        "keyIngredients": "生物素與MSM。每顆毫克這次沒有重抄，寫待確認。",
+        "formFactor": "膠囊，60粒",
+        "price": "PChome搜尋頁特價 TWD 690，原價 TWD 1090",
+        "pricePerServing": "待確認",
+        "url": "https://24h.pchome.com.tw/search/bhk's%20%E7%94%9F%E7%89%A9%E7%B4%A0",
+        "isThisProduct": false
+      },
+      {
+        "name": "膠原QQ糖",
+        "brand": "BHK's",
+        "keyIngredients": "官網寫日本專利魚膠原肽。每袋毫克這次沒有重抄。",
+        "formFactor": "軟糖，袋裝",
+        "price": "官網 TWD 59到2249，規格不同",
+        "pricePerServing": "待確認",
+        "url": "https://www.bhks.com.tw/product/detail/2225801",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "軟糖",
+    "packSize": "60粒罐裝，PChome寫總重132公克",
+    "servings": "待確認（每日1到3顆）",
+    "flavours": ["莓果"],
+    "variants": ["60粒全素"],
+    "packagingNotes": "PChome寫原產地加拿大、保存期限730日。LOVITA寫含天然果膠，久放可能輕微結晶。",
+    "userExperience": "新聞轉述品牌說法是口感唰嘴。這不是通路評價。實際口感待確認。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把維生素C、生物素、鋅、Q10與透明質酸鈉的每顆含量寫上台灣通路頁。",
+      "每日1到3顆讓每份成本從約14.67元到44元，包裝應寫清楚建議起始顆數。",
+      "台灣版不要沿用加拿大原版的生物素、葉酸、B12毫克。",
+      "養顏美容應停在營養補充句子。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/00530303/4b315ef9a78a4ad6b4cd7203d64e6fcc.jpg",
+      "localPath": "",
+      "caption": "全聯全電商 Herbaland 美妍複方軟糖商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBADSNA900KOOMD/000001_1794299054.jpg",
+      "localPath": "",
+      "caption": "PChome Herbaland 美妍複方軟糖商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "理財周刊禾寶藍台灣配方報導",
+      "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007",
+      "publisher": "理財周刊",
+      "channel": "launch_news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-11-18寫首波含女性美妍軟糖、森宏生技代理。同日轉載不另當第二則獨立新聞。"
+    },
+    {
+      "title": "全聯全電商美妍複方軟糖",
+      "url": "https://pxbox.es.pxmart.com.tw/product/1021431",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2026-12-30",
+      "whatItContributes": "完整成分、880元、森宏生技負責廠商。"
+    },
+    {
+      "title": "PChome美妍複方軟糖",
+      "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD",
+      "publisher": "PChome 24h",
+      "channel": "ecommerce",
+      "accessed": "2026-12-30",
+      "whatItContributes": "880元、加拿大產地、132公克與相同成分表。頁面沒有上架日。"
+    },
+    {
+      "title": "LOVITA美妍複方軟糖",
+      "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies",
+      "publisher": "LOVITA愛維他",
+      "channel": "brand_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "880元、每日1到3顆與注意事項。這次標售完。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-30",
+    "notes": "從全聯與PChome商品頁看到美妍複方軟糖，再對理財周刊2026-11-18首波報導與LOVITA用法。前幾日因只有同一篇轉載而未收。這次仍沒有第二則獨立新聞，但通路頁已能核對品名、成分與價格。上市日用新聞日，PChome頁沒有上架日。每顆毫克沒有公開，不抄加拿大原版含量。"
+  }
+}

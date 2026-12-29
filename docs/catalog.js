@@ -3,6 +3,1443 @@ window.PRODUCT_CATALOG = {
   "days": [
     {
       "channelsCovered": [
+        "influencer",
+        "news",
+        "ecommerce"
+      ],
+      "date": "2026-12-30",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-30往回3年內。主管道是網紅、新聞、電商。DR.WU晚安雙膠原胜肽飲是ELLE與品牌頁2025-09-17的Beauty Shot上市，@cosme搜尋摘要也寫同一天；這比偏好的12個月早，仍在3年內。完整包裝成分表沒有讀到。漢和爆薑黃KING OF UKON是經濟日報2026-12-29，官網成分與599元交叉；第二則獨立帶日期新聞沒有讀到。日本原版2022年已推出，這次寫台灣進口上市。艾蔻法ARKOFIT是中華日報與女子漾2026-11-16登台稿，官網有全成分與1920元，每份毫克沒有。同品牌ARKORELAX前幾日已收。禾寶藍美妍複方軟糖是理財周刊2026-11-18，同日轉載是同一篇；全聯與PChome有成分與880元。前幾日因只有同一篇轉載而未收，這次補上通路頁。每顆毫克沒有，不抄加拿大原版。陽明生醫好菌QQ是官網2026-11-13活動頁已在售，確切開賣日沒有單日，所以上市日寫2026-11；官網有完整成分與899元，每日粒數沒有。未列入：福樂PRO雙效蛋白飲4月通路與5月新聞稿跨月，BCAA有300與3000毫克兩種寫法。禾寶藍若只看轉載仍不足，這次是補上通路頁才收。康寶美味高蛋白粉日期互相矛盾。桂格高蛋白高鈣極細純黑芝麻粉沒有品牌上市日。妮萃美三合一仍寫預購。台糖好漾黑珍珠仍沒有單一代表價。比菲多益生菌顆粒粉仍只有單一日期來源。大研超燃乳清、山苦瓜雙層錠、發泡錠、大豆異黃酮仍沒有單日。名廚美饌膠原蛋白薏仁露是既有好市多品。天麗速活氧與青春元素C仍缺公開售價或完整成分。安永保力佳是既有鱸魚精改果凍。新鎂多日期互相矛盾。IKOR極黑逆新聞寫日本長銷十多年。好菌QQ以外的陽明輕孅之實這次沒有核對上市日。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "幫助入睡、改善精神緊繃若寫成治療失眠或改善疾病，有療效宣稱風險。目前讀到的是品牌與媒體句子。",
+            "claimedBenefits": [
+              "品牌頁寫GABA晚安錠補充夜間營養，有助舒緩情緒、調整作息，提升睡眠品質與修復效率。",
+              "品牌頁寫每瓶6000毫克雙膠原胜肽，分子量小於500Da。",
+              "品牌頁寫下飲添加維生素C、彈力蛋白、玻尿酸與神經醯胺。",
+              "ELLE寫清新莓果風味、無腥味，並寫MADE IN KOREA。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "DR.WU 達爾膚",
+                "formFactor": "飲品加錠劑，7入",
+                "isThisProduct": true,
+                "keyIngredients": "雙膠原胜肽6000毫克。GABA、色胺酸、B6、B12、維生素C、彈力蛋白、玻尿酸、神經醯胺含量未標。",
+                "name": "晚安雙膠原胜肽飲",
+                "price": "市售價 TWD 1380",
+                "pricePerServing": "TWD 197.14",
+                "url": "https://www.drwu.com/products/drwu-night-calm-collagen-beauty-shot-x-7-servings"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "飲品，20入",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫每包膠原蛋白6000毫克，50毫升×20入。",
+                "name": "微分子膠原美顏飲",
+                "price": "新聞通路售價 TWD 1399",
+                "pricePerServing": "TWD 69.95",
+                "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+              },
+              {
+                "brand": "天地合補",
+                "formFactor": "飲品，6入",
+                "isThisProduct": false,
+                "keyIngredients": "膠原蛋白含量這次沒有重抄，寫待確認。規格30毫升×6入。",
+                "name": "EXX水亮膠原美顏飲",
+                "price": "momo單盒促銷價 TWD 399，市售價 TWD 669",
+                "pricePerServing": "促銷價約 TWD 66.5",
+                "url": "https://www.momoshop.com.tw/product/11392849"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把GABA、色胺酸、B6、B12與維生素C的每份毫克寫清楚。品牌頁有列名稱，含量沒有標。",
+              "若要進入每日飲用，每份197.14元高於一般膠原飲，需要單瓶價或明確的每日成本溝通。",
+              "幫助入睡應停在營養補充句子，避免寫成改善失眠。",
+              "產地在ELLE與屈臣氏頁不一致，包裝應只留一個可核對的製造地。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從ELLE 2025-09-17朴信惠上市報導看到晚安雙膠原胜肽飲，再對品牌頁、@cosme上市日期、momo售價與2026年ELLE露出。完整包裝成分表這次沒有讀到。同系列水光、亮妍這次不收。",
+            "scoutDate": "2026-12-30"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "ELLE寫魚類來源。完整過敏原標示這次沒有讀到，寫待確認。品牌頁寫多食無益，食用前請詳見外盒。",
+            "fullIngredientList": "完整包裝成分表這次沒有讀到。品牌頁、ELLE與通路公開的成分如下。下飲：魚來源雙膠原蛋白胜肽6000毫克，含二胜肽與三胜肽，分子量低於500Da，並寫維生素C、彈力蛋白、玻尿酸與神經醯胺，莓果風味。上錠GABA晚安錠：GABA、色胺酸、維生素B6、維生素B12。每份為雙膠原胜肽飲25毫升1瓶加GABA晚安錠2錠。品牌寫全配方不含化學色素與香料。輔料順序待確認。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "6000毫克。品牌頁、ELLE與@cosme都寫每瓶25毫升含6000毫克，分子量小於500Da。",
+                "brandedIngredient": "",
+                "name": "雙膠原蛋白胜肽"
+              },
+              {
+                "amountPerServing": "含量未標。品牌頁寫晚安錠含GABA。",
+                "brandedIngredient": "",
+                "name": "GABA"
+              },
+              {
+                "amountPerServing": "含量未標。品牌頁寫晚安錠含色胺酸。",
+                "brandedIngredient": "",
+                "name": "色胺酸"
+              },
+              {
+                "amountPerServing": "含量未標。品牌頁寫晚安錠搭配B6、B12。",
+                "brandedIngredient": "",
+                "name": "維生素B6、維生素B12"
+              },
+              {
+                "amountPerServing": "含量未標。品牌頁寫下飲添加這四項。",
+                "brandedIngredient": "",
+                "name": "維生素C、彈力蛋白、玻尿酸、神經醯胺"
+              }
+            ],
+            "suggestedUsage": "品牌頁寫打開上蓋取出錠劑，旋轉瓶頭蓋，搭配液體一同服用，可再搭配適量開水。ELLE寫每日1瓶。"
+          },
+          "id": "drwu-night-collagen-beauty-shot",
+          "images": [
+            {
+              "caption": "momo DR.WU晚安雙膠原胜肽飲商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i1.momoshop.com.tw/1791285893/goodsimg/0014/400/204/14400204_R_m.webp"
+            },
+            {
+              "caption": "ELLE 2025-09-17上市報導所附產品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://hips.hearstapps.com/hmg-prod/images/drwu-cover-68c91aa141925.png"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2025-09-17",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/",
+              "https://www.drwu.com/pages/beauty-supplements-park-shin-hye-taiwan",
+              "https://www.cosme.net.tw/products/125385"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國。ELLE 2026-08-14寫MADE IN KOREA。屈臣氏通路頁寫原產地台灣，兩邊不一致，產地待確認。",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "7入",
+                "platform": "DR.WU官網",
+                "price": 990,
+                "url": "https://www.drwu.com/products/drwu-night-calm-collagen-beauty-shot-x-7-servings"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "7入",
+                "platform": "momo",
+                "price": 990,
+                "url": "https://www.momoshop.com.tw/product/14400204"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2025年9月17日由ELLE與品牌頁寫成正式上市，搜尋摘要也寫@cosme上市日期同一天，所以熱度來自醫美品牌跨入口服美容。市售價1380元、7入，每份約197.14元，高於天地合補微分子膠原美顏飲新聞通路價每包69.95元。差異是上錠下飲，晚安款把GABA、色胺酸與B6、B12放在錠劑，膠原飲另寫6000毫克與500Da。機會是劑型好理解，2026年8月又有ELLE美妝之星露出。風險是每份近197元不便宜，完整輔料表這次沒有抄到，且@cosme心得則數這次沒有對成同一個數字。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "ELLE 2025-09-17寫朴信惠出席Beauty Shot上市記者會，主打上錠下飲。",
+                "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/"
+              },
+              {
+                "description": "ELLE 2026-08-14寫晚安款獲得美妝之星抗老修護補給之星。",
+                "url": "https://www.elle.com/tw/beauty/skin/a73434828/drwu-beauty-shot-1786707585/"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "朴信惠",
+                "platform": "品牌大使記者會與ELLE報導",
+                "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/"
+              }
+            ],
+            "keyMessaging": "睡前一瓶，GABA晚安錠搭配6000毫克雙膠原胜肽飲。",
+            "promotions": [
+              "官網與momo這次促銷價990元，市售價1380元。",
+              "@cosme心得寫曾在松本清遇到買一送一。",
+              "momo這次把這款標成即期品，效期至2028年4月。"
+            ]
+          },
+          "names": {
+            "brand": "DR.WU 達爾膚",
+            "formFactor": "drink",
+            "productEn": "無英文品名。官網、ELLE與@cosme都用中文品名，通路也寫晚安雙膠原胜肽SHOT。",
+            "productZh": "晚安雙膠原胜肽飲",
+            "variant": "25毫升×7入，每份含GABA晚安錠2錠"
+          },
+          "packaging": {
+            "flavours": [
+              "莓果"
+            ],
+            "formFactor": "液態飲加錠劑",
+            "packSize": "25毫升×7入，每份晚安錠2錠",
+            "packagingNotes": "品牌頁寫上蓋放錠劑，旋轉瓶頭蓋後搭配液體服用。樂天屈臣氏頁寫淨重328.5公克。",
+            "servings": "7（每日1份）",
+            "userExperience": "@cosme心得寫莓果風味、方便攜帶，也有人寫帶一點藥感。這是通路心得，不是品牌保證。",
+            "variants": [
+              "7入盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.cosme.net.tw/products/125385",
+              "summary": "搜尋摘要寫@cosme人氣367、買過3。2026-11-30排行榜頁寫使用心得1篇，兩邊則數不一致，心得則數待確認。沒有公布銷量。"
+            },
+            "observedDate": "2026-12-30",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/14400204"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "上錠下飲，GABA晚安錠搭配25毫升雙膠原胜肽飲",
+              "每瓶6000毫克雙膠原胜肽，分子量小於500Da",
+              "晚安錠寫GABA、色胺酸、B6與B12",
+              "莓果風味，品牌寫無腥味",
+              "朴信惠代言，2026年ELLE美妝之星露出"
+            ],
+            "marketingAngle": "把膠原飲做成睡前一瓶，上面放晚安錠、下面放膠原飲。",
+            "targetAudience": "生活忙碌、常熬夜或壓力大、想在睡前一次補充膠原與夜間營養的成年人。品牌頁把這款寫成晚安補給。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "7入",
+            "price": 1380,
+            "priceNote": "代表價用品牌頁與@cosme的7入1380元。每日1份，一盒7份，每份197.14元。官網與momo這次促銷價990元，每份約141.43元，未當代表價。momo這次標即期品。",
+            "pricePerServing": 197.14,
+            "servings": 7
+          },
+          "reviews": {
+            "commonComplaints": [
+              "@cosme摘錄寫單價1380元不算便宜，買一送一比較容易下手。",
+              "這次沒有讀到穩定的負評則數，其餘抱怨寫待確認。"
+            ],
+            "commonPraise": [
+              "@cosme排行榜摘錄寫喝完有放鬆感，早上氣色較亮、肌膚較潤。",
+              "@cosme排行榜摘錄寫一盒七入剛好一週體驗，當成睡前儀式。",
+              "另一則摘錄寫在松本清遇到買一送一才入手。"
+            ],
+            "observedDate": "2026-12-30",
+            "platforms": [
+              {
+                "platform": "@cosme",
+                "rating": 3.9,
+                "ratingCount": "待確認",
+                "url": "https://www.cosme.net.tw/products/125385"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/14400204"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "launch_news",
+              "publisher": "ELLE Taiwan",
+              "title": "ELLE DR.WU Beauty Shot上市報導",
+              "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/",
+              "whatItContributes": "2025-09-17正式上市、朴信惠代言、7入1380元與晚安款成分。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "brand_site",
+              "publisher": "DR.WU",
+              "title": "DR.WU Beauty Shot品牌頁",
+              "url": "https://www.drwu.com/pages/beauty-supplements-park-shin-hye-taiwan",
+              "whatItContributes": "記者會發表、6000毫克、晚安錠成分與建議用法。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "buyer_review",
+              "publisher": "@cosme",
+              "title": "@cosme晚安雙膠原胜肽Shot",
+              "url": "https://www.cosme.net.tw/products/125385",
+              "whatItContributes": "搜尋摘要寫上市日期2025.09.17、指數3.9。排行榜頁寫使用心得1篇，則數待確認。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo晚安雙膠原胜肽飲7入",
+              "url": "https://www.momoshop.com.tw/product/14400204",
+              "whatItContributes": "促銷價990元、市售價1380元，並標即期品。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "launch_news",
+              "publisher": "ELLE Taiwan",
+              "title": "ELLE 2026晚安雙膠原胜肽飲美妝之星",
+              "url": "https://www.elle.com/tw/beauty/skin/a73434828/drwu-beauty-shot-1786707585/",
+              "whatItContributes": "2026-08-14仍在溝通，並寫MADE IN KOREA。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-30",
+                "platform": "influencer",
+                "signal": "ELLE 2025-09-17寫朴信惠出席記者會，三款雙膠原胜肽SHOT於9月17日正式上市，7入1380元。",
+                "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "momo",
+                "signal": "momo這次標即期品，效期至2028年4月，促銷價990元，市售價1380元。",
+                "url": "https://www.momoshop.com.tw/product/14400204"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "other",
+                "signal": "@cosme上市日期2025.09.17，指數3.9，心得3篇，人氣367。",
+                "url": "https://www.cosme.net.tw/products/125385"
+              }
+            ],
+            "whyTrending": "2025年9月17日ELLE與品牌頁寫Beauty Shot正式上市，2026年8月ELLE再寫晚安款拿到美妝之星，12月momo仍以990元販售。"
+          },
+          "vendor": {
+            "brandOwner": "達爾膚生醫科技股份有限公司。官網頁尾寫這個名稱，地址台北市中山區南京東路三段70號13樓。",
+            "manufacturer": "未知。ELLE 2026-08-14寫MADE IN KOREA，品牌頁寫攜手韓國大廠研發，沒有寫出工廠名。屈臣氏通路頁把原產地寫成台灣，與ELLE不一致。",
+            "taiwanImporterOrDistributor": "達爾膚生醫科技股份有限公司。品牌自有，屈臣氏頁把製造商名稱寫成這家。國產品牌、韓國製造。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "促進新陳代謝、滋補強身若寫成改善疾病或護肝療效，有宣稱風險。新聞也寫美海雲的健康食品許可與這款無關。",
+            "claimedBenefits": [
+              "官網寫薑黃素可促進新陳代謝、調節生理機能、幫助滋補強身。",
+              "官網寫維生素C可以促進膠原蛋白形成、具抗氧化作用，並有助於鐵質吸收。",
+              "經濟日報寫輕咬後液態內容物釋放，膠囊外皮也可直接咀嚼，不需配水。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "漢和",
+                "formFactor": "咀嚼型膠囊，7包",
+                "isThisProduct": true,
+                "keyIngredients": "每包3粒：薑黃素128毫克、維生素C 150毫克。",
+                "name": "爆薑黃 KING OF UKON 咀嚼型膠囊",
+                "price": "官網體驗價 TWD 599",
+                "pricePerServing": "TWD 85.57",
+                "url": "https://www.kanwa.com.tw/products/kingofukon"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "膠囊，60粒",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫C3薑黃250毫克、胡椒鹼2.5毫克、朝鮮薊萃取150毫克、香檸檬185毫克。每日2粒。",
+                "name": "薑黃朝鮮薊膠囊",
+                "price": "官網優惠價 TWD 1500，建議售價 TWD 2250",
+                "pricePerServing": "優惠價每日約 TWD 50",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451064"
+              },
+              {
+                "brand": "LATIB",
+                "formFactor": "飲品加錠，14入",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫檸檬生薑飲加薑黃錠，薑黃萃取物毫克待確認。",
+                "name": "薑黃檸檬生薑飲",
+                "price": "既有日報momo TWD 1499",
+                "pricePerServing": "TWD 107.07",
+                "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把薑黃萃取物毫克與薑黃素毫克分開標。官網只寫每包薑黃素128毫克。",
+              "每日約85.57元高於常見薑黃膠囊日成本，需要把咀嚼與不需配水講成價格理由。",
+              "促進代謝、滋補強身應停在營養補充句子，避免寫成護肝或改善疾病。",
+              "日本原版2022年已推出，台灣包裝應寫清楚這是進口上市，不要寫成全球首發。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從經濟日報2026-12-29商情看到爆薑黃，再對官網成分、價格與進口商。第二則獨立帶日期新聞這次沒有讀到。官網最新消息頁沒有這款的上市文。日本原版2022年，這次收的是台灣進口上市。",
+            "scoutDate": "2026-12-30"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫本產品含有大豆及其製品。",
+            "fullIngredientList": "內容物：橄欖油、分離大豆蛋白(分離大豆蛋白、玉米糊精)、L-抗壞血酸(維生素C)、薑黃萃取物、大豆卵磷脂、檸檬香料、油菜籽油、脂肪酸甘油酯、甘草萃取物(甘草萃取物、木薯糊精)、蔗糖素(甜味劑)、醋磺內酯鉀(甜味劑)。膠囊成分：羥丙基澱粉、甘油、鹿角菜膠、赤藻糖醇(甜味劑)、木糖醇(甜味劑)、普魯蘭多醣、蔗糖素(甜味劑)。原文抄自漢和官網規格。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "128毫克。官網與經濟日報都寫每包3粒含薑黃素128毫克。",
+                "brandedIngredient": "",
+                "name": "薑黃素"
+              },
+              {
+                "amountPerServing": "150毫克。官網與經濟日報都寫每包3粒含維生素C 150毫克。",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "萃取物毫克未另標。官網只寫每包薑黃素128毫克。",
+                "brandedIngredient": "",
+                "name": "薑黃萃取物"
+              }
+            ],
+            "suggestedUsage": "官網寫建議每日1包，每包3粒，可直接咀嚼，不需配水。"
+          },
+          "id": "kanwa-king-of-ukon",
+          "images": [
+            {
+              "caption": "漢和官網爆薑黃 KING OF UKON 商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMyNTkyL3Byb2R1Y3RzLzcxMTcxMjc0LzE3ODcxMjc2NDRfZmFiYTE0Y2Y3NWY0YmVhNzM0MzEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png"
+            },
+            {
+              "caption": "經濟日報2026-12-29報導所附產品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35654739.jpg&M=1&s=Y&x=0&y=0&sw=1220&sh=930&sl=W&fw=1050&exp=3600"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-29",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://money.udn.com/money/story/123141/9968406",
+              "https://www.kanwa.com.tw/products/kingofukon"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "日本",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "7包，每包3粒",
+                "platform": "漢和官網",
+                "price": 599,
+                "url": "https://www.kanwa.com.tw/products/kingofukon"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年12月29日由經濟日報寫成台灣版推出，官網同日掛新上市體驗價，所以熱度來自劑型而不是新的薑黃原料。體驗價599元、7包，每日1包約85.57元，高於大研薑黃朝鮮薊官網優惠價換算的每日約50元。差異是咀嚼型膠囊、每包薑黃素128毫克，並加上維生素C 150毫克。機會是不愛吞膠囊的人有新劑型可講。風險是日本原版2022年已推出，台灣這次是進口上市，而且薑黃素促進代謝這類句子容易被讀成療效宣稱。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "經濟日報2026-12-29寫咀嚼型膠囊、不需配水，並附漢和提供的產品圖。",
+                "url": "https://money.udn.com/money/story/123141/9968406"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "不是吞的，可以咬的咀嚼型薑黃，每日1包不需配水。",
+            "promotions": [
+              "官網寫新上市體驗價599元，定價699元。"
+            ]
+          },
+          "names": {
+            "brand": "漢和",
+            "formFactor": "capsule",
+            "productEn": "KING OF UKON",
+            "productZh": "爆薑黃 KING OF UKON 咀嚼型膠囊",
+            "variant": "7包，每包3粒"
+          },
+          "packaging": {
+            "flavours": [
+              "檸檬"
+            ],
+            "formFactor": "咀嚼型膠囊",
+            "packSize": "7包，每包3粒",
+            "packagingNotes": "官網寫每包獨立分裝，有效日期2029/6/30，保存期限3年。產地日本靜岡縣。",
+            "servings": "7（每日1包）",
+            "userExperience": "待確認。上市隔日沒有讀到買家口感心得。官網只寫檸檬風味，實際感受依個人口味。",
+            "variants": [
+              "7包入"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://money.udn.com/money/story/123141/9968406",
+              "summary": "上市隔日，公開銷量與討論則數待確認。"
+            },
+            "observedDate": "2026-12-30",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "漢和官網",
+              "url": "https://www.kanwa.com.tw/products/kingofukon"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "咀嚼型膠囊，輕咬後液態內容物流出，不需配水",
+              "每包3粒含薑黃素128毫克、維生素C 150毫克",
+              "檸檬風味，7包獨立小包裝",
+              "日本靜岡縣製造"
+            ],
+            "marketingAngle": "把薑黃從吞膠囊改成可以咬開的獨立小包。",
+            "targetAudience": "官網寫經常外食、工作忙碌、商務行程較多、不喜歡吞膠囊，或經常出差旅行的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "7包，每包3粒",
+            "price": 599,
+            "priceNote": "代表價用官網新上市體驗價599元，定價699元。官網寫建議每日1包，一盒7份，每份85.57元。第二則獨立帶日期新聞這次沒有讀到，上市日交叉用官網在售頁。",
+            "pricePerServing": 85.57,
+            "servings": 7
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-30",
+            "platforms": [
+              {
+                "platform": "漢和官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.kanwa.com.tw/products/kingofukon"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "launch_news",
+              "publisher": "經濟日報",
+              "title": "經濟日報漢和咀嚼型薑黃",
+              "url": "https://money.udn.com/money/story/123141/9968406",
+              "whatItContributes": "2026-12-29報導、每包薑黃素128毫克與維生素C 150毫克、日本原版2022年。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "brand_site",
+              "publisher": "漢和健康事業",
+              "title": "漢和官網爆薑黃 KING OF UKON",
+              "url": "https://www.kanwa.com.tw/products/kingofukon",
+              "whatItContributes": "完整成分、體驗價599元、每日1包、進口商與產地靜岡縣。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-30",
+                "platform": "google",
+                "signal": "經濟日報2026-12-29寫台灣版每包3粒、薑黃素128毫克、維生素C 150毫克，日本原版2022年已推出。",
+                "url": "https://money.udn.com/money/story/123141/9968406"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "other",
+                "signal": "官網寫新上市體驗價599元、定價699元，並列完整成分與每日1包。",
+                "url": "https://www.kanwa.com.tw/products/kingofukon"
+              }
+            ],
+            "whyTrending": "2026年12月29日經濟日報寫漢和推出日本製造的咀嚼型薑黃，官網同日可看到新上市體驗價599元。"
+          },
+          "vendor": {
+            "brandOwner": "漢和健康事業有限公司。經濟日報2026-12-29寫這家推出台灣版，官網規格寫進口商同一家。",
+            "manufacturer": "未知。官網寫日本靜岡縣製造，沒有寫工廠名。新聞寫日本智美健康株式會社2022年推出原版，台灣版是否同一工廠待確認。",
+            "taiwanImporterOrDistributor": "漢和健康事業有限公司。官網規格寫進口商，地址桃園市桃園區中山路34號。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "飽足、代謝或輕盈若寫成減重或治療疾病，有宣稱風險。目前讀到的是官網與新聞句子。",
+            "claimedBenefits": [
+              "官網寫含水溶性膳食纖維，讓飽足感再升級。",
+              "官網寫鉻有助維持醣類正常代謝。",
+              "官網寫蠶豆蛋白補足胺基酸，有助組織修復與肌肉生長。",
+              "中華日報寫每日9公克粉末沖泡即飲，純素、無麩質。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "Arkopharma 艾蔻法",
+                "formFactor": "粉狀，270公克",
+                "isThisProduct": true,
+                "keyIngredients": "蠶豆蛋白、膳食纖維、鉻、朝鮮薊與檸檬馬鞭草、洛神花。每份毫克官網未標。",
+                "name": "ARKOFIT法式植萃身體平衡4合1配方",
+                "price": "官網 TWD 1920",
+                "pricePerServing": "TWD 64",
+                "url": "https://www.arkopharma.com.tw/products/body-balance"
+              },
+              {
+                "brand": "安怡",
+                "formFactor": "粉狀，730公克",
+                "isThisProduct": false,
+                "keyIngredients": "既有日報寫分離大豆蛋白與菊苣纖維，每份蛋白質15公克。菊苣纖維公克待確認。",
+                "name": "植物優蛋白營養配方",
+                "price": "既有日報全聯標價 TWD 1099",
+                "pricePerServing": "TWD 45.17",
+                "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+              },
+              {
+                "brand": "桂格完膳",
+                "formFactor": "飲品，237毫升",
+                "isThisProduct": false,
+                "keyIngredients": "品牌頁寫每瓶21公克蛋白質，並寫膳食纖維與鉻。纖維與鉻的每瓶含量這次沒有讀到。",
+                "name": "完膳營養素高蛋白EX",
+                "price": "momo 24入促銷價 TWD 1880",
+                "pricePerServing": "約 TWD 78.33",
+                "url": "https://www.momoshop.com.tw/product/15258159"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每份蛋白質、膳食纖維與鉻的含量寫在台灣頁。官網有全成分，沒有每份毫克。",
+              "每日64元高於一般蛋白粉每份成本，需要把法國原裝與9公克小份量講清楚。",
+              "飽足與醣類代謝應停在營養補充句子，避免寫成減重。",
+              "同系列ARKORELAX已在前幾日日報，這款應用身體平衡而不是情緒配方來區隔。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從2026-11-16登台新聞看到ARKOFIT，再對女子漾同日報導與台灣官網成分、價格。同品牌ARKORELAX前幾日已收，這款是不同配方。每份毫克官網沒有標。",
+            "scoutDate": "2026-12-30"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫僅適用於15歲以上，懷孕期或哺乳期不建議服用。並寫100%純素、無麩質。完整過敏原若與網頁不同，以實品為準。",
+            "fullIngredientList": "菊苣根纖維、麥芽糊精、蠶豆粉(含蠶豆蛋白)、阿拉伯膠、濃縮植物萃取物(檸檬馬鞭草葉萃取物、洛神花萃取物)、刺槐豆膠、天然香料(百香果味)、朝鮮薊葉萃取物(麥芽糊精、朝鮮薊葉萃取物)、檸檬酸、玉米糖膠、天然香料(紅色莓果味)、甜菊醣苷(甜味劑)、三氯化鉻(鉻)。原文抄自台灣官網全成份名稱。官網寫因應台灣標示，實品包裝文字可能與網頁不同，請以實品為主。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "含量未標。官網寫蠶豆蛋白補足胺基酸。",
+                "brandedIngredient": "",
+                "name": "蠶豆蛋白"
+              },
+              {
+                "amountPerServing": "膳食纖維公克未標。官網寫含水溶性膳食纖維，角豆膠增加飽足感。",
+                "brandedIngredient": "",
+                "name": "菊苣根纖維、刺槐豆膠"
+              },
+              {
+                "amountPerServing": "微克未標。官網寫鉻有助維持醣類正常代謝。",
+                "brandedIngredient": "",
+                "name": "鉻"
+              },
+              {
+                "amountPerServing": "含量未標。官網寫朝鮮薊萃取物。",
+                "brandedIngredient": "",
+                "name": "朝鮮薊葉萃取物"
+              },
+              {
+                "amountPerServing": "含量未標。官網寫歐洲專利複方。",
+                "brandedIngredient": "",
+                "name": "檸檬馬鞭草葉萃取物、洛神花萃取物"
+              }
+            ],
+            "suggestedUsage": "官網寫將1平匙加入至少200毫升水，攪拌後立即飲用。建議早晨、早餐前約30分鐘。每日9公克。"
+          },
+          "id": "arkopharma-arkofit-body-balance",
+          "images": [
+            {
+              "caption": "艾蔻法台灣官網 ARKOFIT 身體平衡配方商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.shoplineapp.com/media/image_clips/6a7c117ba39dd55342a7578a/original.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-16",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.cdns.com.tw/articles/1491373",
+              "https://woman.udn.com/woman/story/123165/9882096"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "法國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "270公克",
+                "platform": "艾蔻法官網",
+                "price": 1920,
+                "url": "https://www.arkopharma.com.tw/products/body-balance"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年11月16日由中華日報與女子漾寫進艾蔻法登台首波，所以熱度來自法國植萃品牌進入台灣，不是單一通路促銷。官網現價1920元、30天份，每日約64元，高於安怡植物優蛋白全聯標價換算的每份約45.17元，也高於桂格完膳高蛋白EX momo單箱換算的每瓶約78.33元所對應的即飲價格帶之外的另一種算法。差異是粉狀沖泡、每日9公克，並把鉻、蠶豆蛋白與膳食纖維放在同一匙。機會是劑型好懂，法國原裝進口有辨識度。風險是蛋白質、纖維與鉻的每份含量官網沒有寫，官網這次又標售完，而且維持醣類代謝這類句子容易被讀成體態療效。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "中華日報2026-11-16寫上市體驗會把身體平衡配方融入日常飲品。",
+                "url": "https://www.cdns.com.tw/articles/1491373"
+              },
+              {
+                "description": "女子漾2026-11-16寫百香果沖泡粉，結合蛋白質、膳食纖維與鉻。",
+                "url": "https://woman.udn.com/woman/story/123165/9882096"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "每日9公克，百香果風味的法式植萃身體平衡配方。",
+            "promotions": [
+              "官網現價1920元、劃線2260元，這次標售完。"
+            ]
+          },
+          "names": {
+            "brand": "Arkopharma 艾蔻法",
+            "formFactor": "powder",
+            "productEn": "ARKOFIT",
+            "productZh": "ARKOFIT法式植萃身體平衡4合1配方",
+            "variant": "270公克，30天份"
+          },
+          "packaging": {
+            "flavours": [
+              "百香果"
+            ],
+            "formFactor": "沖泡粉",
+            "packSize": "罐裝270公克",
+            "packagingNotes": "官網寫法國原裝進口，附平匙。這次頁面標售完。",
+            "servings": "30（每日9公克）",
+            "userExperience": "待確認。沒有讀到買家口味心得。官網寫百香果風味。",
+            "variants": [
+              "270公克罐"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.arkopharma.com.tw/products/body-balance",
+              "summary": "官網這次標售完，沒有讀到星等或則數。沒有公布銷量。"
+            },
+            "observedDate": "2026-12-30",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "艾蔻法官網",
+              "url": "https://www.arkopharma.com.tw/products/body-balance"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每日9公克百香果風味沖泡粉",
+              "角豆膠、朝鮮薊、鉻與蠶豆蛋白四項主打",
+              "另寫檸檬馬鞭草與洛神花歐洲專利複方",
+              "純素、無麩質，每份升糖負荷小於10"
+            ],
+            "marketingAngle": "把身體平衡做成早餐前一杯法式植萃沖泡粉。",
+            "targetAudience": "想把蛋白質、膳食纖維與植萃做成早晨沖泡飲的成年人。官網寫15歲以上。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "270公克",
+            "price": 1920,
+            "priceNote": "代表價用官網現價1920元，劃線2260元。頁面寫每日9公克、30天份，1920/30=64。這次官網標售完。",
+            "pricePerServing": 64,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-30",
+            "platforms": [
+              {
+                "platform": "艾蔻法官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.arkopharma.com.tw/products/body-balance"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "launch_news",
+              "publisher": "中華日報",
+              "title": "中華日報艾蔻法登台",
+              "url": "https://www.cdns.com.tw/articles/1491373",
+              "whatItContributes": "2026-11-16上市體驗會、ARKOFIT每日9公克與法國原裝。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "launch_news",
+              "publisher": "udn女子漾",
+              "title": "女子漾艾蔻法四大系列",
+              "url": "https://woman.udn.com/woman/story/123165/9882096",
+              "whatItContributes": "同日交叉百香果風味、蛋白質、膳食纖維與鉻。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "brand_site",
+              "publisher": "Arkopharma 艾蔻法",
+              "title": "艾蔻法官網身體平衡配方",
+              "url": "https://www.arkopharma.com.tw/products/body-balance",
+              "whatItContributes": "全成分、1920元、30天份、食用方式與總代理。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-30",
+                "platform": "google",
+                "signal": "中華日報2026-11-16寫上市體驗會，ARKOFIT每日9公克沖泡，純素、無麩質，內含鉻。",
+                "url": "https://www.cdns.com.tw/articles/1491373"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "google",
+                "signal": "女子漾2026-11-16寫百香果風味，結合蛋白質、膳食纖維與鉻，每日9公克。",
+                "url": "https://woman.udn.com/woman/story/123165/9882096"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "other",
+                "signal": "台灣官網現價1920元、劃線2260元，頁面標售完。",
+                "url": "https://www.arkopharma.com.tw/products/body-balance"
+              }
+            ],
+            "whyTrending": "2026年11月16日中華日報與女子漾都寫艾蔻法登台，首波點名ARKOFIT身體平衡配方，12月官網仍標1920元但顯示售完。"
+          },
+          "vendor": {
+            "brandOwner": "Laboratoires Arkopharma。中華日報寫品牌創立於1980年，總部在法國Carros。",
+            "manufacturer": "未知個別工廠名。台灣官網寫法國原裝進口，沒有另列代工廠。",
+            "taiwanImporterOrDistributor": "禾麗陽生技股份有限公司。官網寫總代理，地址台北市內湖區內湖路一段88號。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "養顏美容若寫成改善皮膚疾病，有宣稱風險。目前讀到的是通路與新聞句子。",
+            "claimedBenefits": [
+              "LOVITA寫6種美妍營養成分，一次補充。",
+              "LOVITA寫酸甜莓果風味，Q彈好入口。",
+              "理財周刊寫與森宏生技營養師團隊針對台灣市場重新設計配方。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "Herbaland 禾寶藍",
+                "formFactor": "軟糖，60粒",
+                "isThisProduct": true,
+                "keyIngredients": "維生素C、Q10、透明質酸鈉、生物素、鋅、花青素。每顆毫克未標。",
+                "name": "美妍複方軟糖",
+                "price": "通路 TWD 880",
+                "pricePerServing": "每日1到3顆，每份價格留空",
+                "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+              },
+              {
+                "brand": "BHK's",
+                "formFactor": "膠囊，60粒",
+                "isThisProduct": false,
+                "keyIngredients": "生物素與MSM。每顆毫克這次沒有重抄，寫待確認。",
+                "name": "生物素+MSM素食膠囊",
+                "price": "PChome搜尋頁特價 TWD 690，原價 TWD 1090",
+                "pricePerServing": "待確認",
+                "url": "https://24h.pchome.com.tw/search/bhk's%20%E7%94%9F%E7%89%A9%E7%B4%A0"
+              },
+              {
+                "brand": "BHK's",
+                "formFactor": "軟糖，袋裝",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫日本專利魚膠原肽。每袋毫克這次沒有重抄。",
+                "name": "膠原QQ糖",
+                "price": "官網 TWD 59到2249，規格不同",
+                "pricePerServing": "待確認",
+                "url": "https://www.bhks.com.tw/product/detail/2225801"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把維生素C、生物素、鋅、Q10與透明質酸鈉的每顆含量寫上台灣通路頁。",
+              "每日1到3顆讓每份成本從約14.67元到44元，包裝應寫清楚建議起始顆數。",
+              "台灣版不要沿用加拿大原版的生物素、葉酸、B12毫克。",
+              "養顏美容應停在營養補充句子。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從全聯與PChome商品頁看到美妍複方軟糖，再對理財周刊2026-11-18首波報導與LOVITA用法。前幾日因只有同一篇轉載而未收。這次仍沒有第二則獨立新聞，但通路頁已能核對品名、成分與價格。上市日用新聞日，PChome頁沒有上架日。每顆毫克沒有公開，不抄加拿大原版含量。",
+            "scoutDate": "2026-12-30"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "通路寫15歲以下、懷孕或哺乳期間婦女，以及服用抗凝血藥品者不宜服用。全聯寫全素。完整過敏原若包裝另有標示，這次沒有讀到。",
+            "fullIngredientList": "麥芽糖醇(甜味劑)、水、脂肪酸甘油酯、抗壞血酸(維生素C)、果膠、天然草莓香料、羅漢果醣苷萃取物(甜味劑)、檸檬酸、本多酸鈣、輔酵素Q10、流行鏈球菌發酵物(含透明質酸鈉)、檸檬酸鈉、米澱粉、葵花油、葡萄糖酸鋅、生物素、胡蘿蔔萃取物(含花青素)、水果粉混合物(草莓、覆盆子、藍莓、酸櫻桃、石榴、蔓越莓)。原文抄自全聯全電商，PChome內容物名稱相同。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "含量未標。全聯成分表有抗壞血酸。",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "含量未標。",
+                "brandedIngredient": "",
+                "name": "輔酵素Q10"
+              },
+              {
+                "amountPerServing": "含量未標。成分寫流行鏈球菌發酵物含透明質酸鈉。",
+                "brandedIngredient": "",
+                "name": "透明質酸鈉"
+              },
+              {
+                "amountPerServing": "含量未標。加拿大原版生物素軟糖的毫克不能抄成台灣標示。",
+                "brandedIngredient": "",
+                "name": "生物素"
+              },
+              {
+                "amountPerServing": "含量未標。",
+                "brandedIngredient": "",
+                "name": "葡萄糖酸鋅"
+              },
+              {
+                "amountPerServing": "含量未標。成分寫胡蘿蔔萃取物含花青素。",
+                "brandedIngredient": "",
+                "name": "花青素"
+              }
+            ],
+            "suggestedUsage": "LOVITA與PChome都寫空腹每日1到3顆，一日請勿超過3顆。"
+          },
+          "id": "herbaland-beauty-complex-gummies",
+          "images": [
+            {
+              "caption": "全聯全電商 Herbaland 美妍複方軟糖商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/00530303/4b315ef9a78a4ad6b4cd7203d64e6fcc.jpg"
+            },
+            {
+              "caption": "PChome Herbaland 美妍複方軟糖商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBADSNA900KOOMD/000001_1794299054.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-18",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007",
+              "https://pxbox.es.pxmart.com.tw/product/1021431"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "加拿大",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "全聯全電商",
+                "price": 880,
+                "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "PChome 24h",
+                "price": 880,
+                "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "LOVITA愛維他",
+                "price": 880,
+                "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年11月18日由理財周刊寫進禾寶藍台灣首波，同日其他網站是同一篇轉載，所以日期交叉改看全聯與PChome的在售頁。售價880元、60粒，每日1到3顆，每顆約14.67元到每日3顆約44元。差異是台灣版成分含維生素C、Q10與透明質酸鈉，和加拿大原版生物素軟糖的葉酸、B12配方不同。機會是軟糖劑型好入口，全聯與PChome都看得到。風險是每顆毫克沒有公開，前幾日日報也因只有同一篇轉載而沒有收，而且養顏美容句子容易超出營養補充。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "理財周刊2026-11-18寫首波5款，並附美妍複方軟糖圖說。",
+                "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "莓日一點甜，全素美妍複方軟糖。",
+            "promotions": [
+              "全聯與PChome特價880元，原價1080元。",
+              "LOVITA這次頁面標售完，標價880元。"
+            ]
+          },
+          "names": {
+            "brand": "Herbaland 禾寶藍",
+            "formFactor": "gummy",
+            "productEn": "無英文品名。全聯、PChome與LOVITA都用中文品名美妍複方軟糖。",
+            "productZh": "美妍複方軟糖",
+            "variant": "60粒，全素"
+          },
+          "packaging": {
+            "flavours": [
+              "莓果"
+            ],
+            "formFactor": "軟糖",
+            "packSize": "60粒罐裝，PChome寫總重132公克",
+            "packagingNotes": "PChome寫原產地加拿大、保存期限730日。LOVITA寫含天然果膠，久放可能輕微結晶。",
+            "servings": "待確認（每日1到3顆）",
+            "userExperience": "新聞轉述品牌說法是口感唰嘴。這不是通路評價。實際口感待確認。",
+            "variants": [
+              "60粒全素"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://pxbox.es.pxmart.com.tw/product/1021431",
+              "summary": "沒有讀到通路評分則數或公開銷量。"
+            },
+            "observedDate": "2026-12-30",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "全聯全電商",
+              "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "全素果膠軟糖，60粒",
+              "通路寫6種美妍營養：維生素C、Q10、透明質酸鈉、生物素、鋅、花青素",
+              "酸甜莓果風味",
+              "加拿大品牌，台灣重新調整配方"
+            ],
+            "marketingAngle": "把美妍營養做成可以當零食吃的全素軟糖。",
+            "targetAudience": "全聯寫適用女性、男性、成年。新聞把美妍款放在女性日常保養。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "price": 880,
+            "priceNote": "代表價用全聯、PChome與LOVITA的880元，全聯與PChome劃線1080元。使用說明寫空腹每日1到3顆，每日份數不是單一數字，每份價格留空。若以每日1顆計，一瓶60份。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "新聞轉述創辦人寫消費者常說太唰嘴、會一直想吃。這是品牌轉述，不是通路評分。"
+            ],
+            "observedDate": "2026-12-30",
+            "platforms": [
+              {
+                "platform": "LOVITA愛維他",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies"
+              },
+              {
+                "platform": "PChome 24h",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "launch_news",
+              "publisher": "理財周刊",
+              "title": "理財周刊禾寶藍台灣配方報導",
+              "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007",
+              "whatItContributes": "2026-11-18寫首波含女性美妍軟糖、森宏生技代理。同日轉載不另當第二則獨立新聞。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商美妍複方軟糖",
+              "url": "https://pxbox.es.pxmart.com.tw/product/1021431",
+              "whatItContributes": "完整成分、880元、森宏生技負責廠商。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "ecommerce",
+              "publisher": "PChome 24h",
+              "title": "PChome美妍複方軟糖",
+              "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD",
+              "whatItContributes": "880元、加拿大產地、132公克與相同成分表。頁面沒有上架日。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "brand_site",
+              "publisher": "LOVITA愛維他",
+              "title": "LOVITA美妍複方軟糖",
+              "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies",
+              "whatItContributes": "880元、每日1到3顆與注意事項。這次標售完。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-30",
+                "platform": "google",
+                "signal": "理財周刊2026-11-18寫首波5款含女性美妍軟糖，由森宏生技代理。蕃新聞等同日轉載是同一篇。",
+                "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "other",
+                "signal": "全聯全電商特價880元、原價1080元，並列完整成分。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "pchome",
+                "signal": "PChome特價880元、原價1080元，原產地加拿大，內容量132公克。",
+                "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD"
+              }
+            ],
+            "whyTrending": "2026年11月18日理財周刊寫禾寶藍與森宏生技為台灣重做配方，首波含美妍複方軟糖，12月全聯與PChome仍賣880元。"
+          },
+          "vendor": {
+            "brandOwner": "Herbaland。理財周刊2026-11-18寫2009年在加拿大創立。",
+            "manufacturer": "未知。PChome寫原產地加拿大，沒有寫工廠名。",
+            "taiwanImporterOrDistributor": "森宏生技股份有限公司。全聯與PChome都寫國內負責廠商，地址新北市汐止區新台五路一段112號6樓。新聞寫森宏生技擔任台灣總代理。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "調整體質或改變細菌叢若寫成治療疾病，有宣稱風險。目前讀到的是官網句子。",
+            "claimedBenefits": [
+              "官網寫打造黃金體質，270億好菌守護。",
+              "官網寫專利益生菌、專利後生元與益生元。",
+              "momo寫每顆含4.5億好菌，0脂、0色素、0防腐劑。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "陽明生醫",
+                "formFactor": "軟糖，60粒",
+                "isThisProduct": true,
+                "keyIngredients": "每顆4.5億好菌。芽孢乳酸菌、植物乳桿菌後生元、半乳寡糖。菌株編號未標。",
+                "name": "好菌QQ",
+                "price": "官網 TWD 899",
+                "pricePerServing": "每日粒數待確認",
+                "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+              },
+              {
+                "brand": "娘家",
+                "formFactor": "粉包，60包",
+                "isThisProduct": false,
+                "keyIngredients": "通路寫NTU 101乳酸菌，菌數未標。60包。",
+                "name": "益生菌 NTU 101",
+                "price": "momo市售價 TWD 2400，促銷價 TWD 2200",
+                "pricePerServing": "待確認",
+                "url": "https://www.momoshop.com.tw/product/10314431"
+              },
+              {
+                "brand": "BHK's",
+                "formFactor": "軟糖，袋裝",
+                "isThisProduct": false,
+                "keyIngredients": "通路寫芽孢乳酸菌，每包菌數超過100億，每顆12.5億。",
+                "name": "益生菌QQ糖",
+                "price": "優仕曼頁特價 TWD 69，原價 TWD 99",
+                "pricePerServing": "待確認",
+                "url": "https://www.uniqman.com.tw/product/detail/1500839"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "把每日建議粒數與菌株編號寫上官網。這次兩項都沒有讀到。",
+              "每顆4.5億低於部分袋裝益生菌軟糖的單顆菌數，包裝應把後生元與半乳寡糖的角色講清楚。",
+              "含明膠與牛奶，不能寫全素。",
+              "親子溝通可以保留，但調整體質應停在營養補充句子。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從momo商品頁看到好菌QQ，再對官網成分、新品分類與2026-11-13活動頁。確切開賣日沒有讀到單日，所以上市日寫2026-11。商標註冊日2026-10-16不當成上市日。每日粒數沒有讀到。",
+            "scoutDate": "2026-12-30"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫本產品含有牛奶類，規格寫葷。吞嚥困難者請小心食用。",
+            "fullIngredientList": "麥芽糖醇液(甜味劑)、水、優格粉(砂糖、脫脂奶粉、麥芽糊精、全脂奶粉、葡萄糖、檸檬酸、酵母精粉、香料、脂肪酸甘油酯)、巴糖醇(甜味劑)、明膠、山梨醇(甜味劑)、半乳寡糖(半乳寡糖、乳糖)、檸檬酸、專利芽孢乳酸菌、乳酸、優格香料(丙二醇、香料、水)、專利植物乳桿菌(後生元)、亮光油[中鏈三酸甘油酯、棕櫚蠟、維生素E(抗氧化劑)]、檸檬酸鈉。原文抄自陽明生醫官網商品頁。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每顆4.5億。momo寫每顆含4.5億好菌。菌株編號官網沒有寫。",
+                "brandedIngredient": "",
+                "name": "專利芽孢乳酸菌"
+              },
+              {
+                "amountPerServing": "含量未標。",
+                "brandedIngredient": "",
+                "name": "專利植物乳桿菌後生元"
+              },
+              {
+                "amountPerServing": "含量未標。官網寫益生元。",
+                "brandedIngredient": "",
+                "name": "半乳寡糖"
+              }
+            ],
+            "suggestedUsage": "官網寫2歲以上具有咀嚼能力之幼童，避免吞食不當而噎食。每日建議粒數這次沒有讀到，寫待確認。"
+          },
+          "id": "yangming-haojun-qq-gummy",
+          "images": [
+            {
+              "caption": "陽明生醫官網好菌QQ商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163078/0/639337719036670000"
+            },
+            {
+              "caption": "momo好菌QQ商品頁主圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://i1.momoshop.com.tw/1793348689/goodsimg/0015/857/933/15857933_R_m.webp"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.ymmall.com.tw/Article/Detail/111266",
+              "https://www.ymmall.com.tw/SalePage/Index/12163078"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "陽明生醫官網",
+                "price": 899,
+                "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60粒",
+                "platform": "momo",
+                "price": 880,
+                "url": "https://www.momoshop.com.tw/product/15857933"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年11月13日已出現在陽明生醫官網活動頁，官網新品分類12月仍在列，所以熱度來自軟糖劑型加上親子場景。官網單盒899元、60粒，每日粒數沒有寫，不能換算每日成本。差異是軟糖裡同時寫芽孢乳酸菌、後生元與半乳寡糖，並標每顆4.5億。機會是兒童與成人都能理解的劑型，momo也看得到。風險是確切開賣日沒有讀到單日，菌株編號沒有公開，而且調整體質這類句子容易超出營養補充。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網商品頁寫乳酸益生菌軟糖、270億好菌守護。",
+                "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "好菌QQ，每顆4.5億好菌的益生菌機能軟糖。",
+            "promotions": [
+              "官網單盒899元，兩盒組1672元。",
+              "官網2026-11-13活動寫買好菌QQ可抽親子音樂劇套票。",
+              "momo這次促銷價880元，市售價899元。"
+            ]
+          },
+          "names": {
+            "brand": "陽明生醫",
+            "formFactor": "gummy",
+            "productEn": "無英文品名。官網與momo都用中文品名好菌QQ，品牌另寫YM BIOMED。",
+            "productZh": "好菌QQ",
+            "variant": "60粒，每粒3公克"
+          },
+          "packaging": {
+            "flavours": [
+              "優格"
+            ],
+            "formFactor": "軟糖",
+            "packSize": "60粒，每粒3公克",
+            "packagingNotes": "官網寫產地台灣、保存期限12個月，外層使用植物油，表面少許白色屬正常。",
+            "servings": "待確認",
+            "userExperience": "待確認。沒有讀到買家口感心得。官網寫優格香料。",
+            "variants": [
+              "60粒盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.momoshop.com.tw/product/15857933",
+              "summary": "沒有讀到評分則數或公開銷量。"
+            },
+            "observedDate": "2026-12-30",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15857933"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每顆4.5億好菌",
+              "益生菌、後生元與半乳寡糖",
+              "官網寫0脂、0色素、0防腐劑、0咖啡因",
+              "優格風味軟糖，60粒"
+            ],
+            "marketingAngle": "把益生菌做成全家可以嚼的優格軟糖。",
+            "targetAudience": "官網寫2歲以上具咀嚼能力的人，momo寫兒童到銀髮族。親子活動把這款和兒童益生菌放在一起。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "price": 899,
+            "priceNote": "代表價用官網單盒899元。momo這次促銷價880元，未當代表價。官網食用方式沒有寫每日幾粒，每份價格留空。",
+            "pricePerServing": null,
+            "servings": null
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認"
+            ],
+            "observedDate": "2026-12-30",
+            "platforms": [
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15857933"
+              },
+              {
+                "platform": "陽明生醫官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-30",
+              "channel": "brand_site",
+              "publisher": "陽明生醫",
+              "title": "陽明生醫好菌QQ商品頁",
+              "url": "https://www.ymmall.com.tw/SalePage/Index/12163078",
+              "whatItContributes": "完整成分、899元、產地台灣、含牛奶與食用注意。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "brand_site",
+              "publisher": "陽明生醫",
+              "title": "陽明生醫親子音樂劇活動頁",
+              "url": "https://www.ymmall.com.tw/Article/Detail/111266",
+              "whatItContributes": "更新日期2026-11-13，當時已把好菌QQ列入購買活動。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo好菌QQ",
+              "url": "https://www.momoshop.com.tw/product/15857933",
+              "whatItContributes": "促銷價880元、市售價899元、每顆4.5億好菌。"
+            },
+            {
+              "accessed": "2026-12-30",
+              "channel": "brand_site",
+              "publisher": "陽明生醫",
+              "title": "陽明生醫新品上市分類",
+              "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990",
+              "whatItContributes": "新品分類仍列好菌QQ與899元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-30",
+                "platform": "other",
+                "signal": "官網活動頁更新日期2026-11-13，寫買兒童益生菌、好菌QQ可參加抽獎。",
+                "url": "https://www.ymmall.com.tw/Article/Detail/111266"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "momo",
+                "signal": "momo促銷價880元、市售價899元，寫每顆4.5億好菌。",
+                "url": "https://www.momoshop.com.tw/product/15857933"
+              },
+              {
+                "observedDate": "2026-12-30",
+                "platform": "other",
+                "signal": "官網新品上市分類仍列好菌QQ，單盒899元。",
+                "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990"
+              }
+            ],
+            "whyTrending": "陽明生醫官網把好菌QQ放在新品上市，2026年11月13日活動頁已寫買好菌QQ可抽親子音樂劇票，12月momo仍賣880元。"
+          },
+          "vendor": {
+            "brandOwner": "陽明生醫股份有限公司。官網頁尾寫這個名稱。",
+            "manufacturer": "未知。官網寫產地台灣，沒有寫工廠名。",
+            "taiwanImporterOrDistributor": "陽明生醫股份有限公司。國產品牌，官網自行販售。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-30 保健新品"
+    },
+    {
+      "channelsCovered": [
         "news",
         "social",
         "brand_pr",
@@ -30206,6 +31643,275 @@ window.PRODUCT_CATALOG = {
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "飽足、代謝或輕盈若寫成減重或治療疾病，有宣稱風險。目前讀到的是官網與新聞句子。",
+        "claimedBenefits": [
+          "官網寫含水溶性膳食纖維，讓飽足感再升級。",
+          "官網寫鉻有助維持醣類正常代謝。",
+          "官網寫蠶豆蛋白補足胺基酸，有助組織修復與肌肉生長。",
+          "中華日報寫每日9公克粉末沖泡即飲，純素、無麩質。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "Arkopharma 艾蔻法",
+            "formFactor": "粉狀，270公克",
+            "isThisProduct": true,
+            "keyIngredients": "蠶豆蛋白、膳食纖維、鉻、朝鮮薊與檸檬馬鞭草、洛神花。每份毫克官網未標。",
+            "name": "ARKOFIT法式植萃身體平衡4合1配方",
+            "price": "官網 TWD 1920",
+            "pricePerServing": "TWD 64",
+            "url": "https://www.arkopharma.com.tw/products/body-balance"
+          },
+          {
+            "brand": "安怡",
+            "formFactor": "粉狀，730公克",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫分離大豆蛋白與菊苣纖維，每份蛋白質15公克。菊苣纖維公克待確認。",
+            "name": "植物優蛋白營養配方",
+            "price": "既有日報全聯標價 TWD 1099",
+            "pricePerServing": "TWD 45.17",
+            "url": "https://pxbox.es.pxmart.com.tw/product/902377"
+          },
+          {
+            "brand": "桂格完膳",
+            "formFactor": "飲品，237毫升",
+            "isThisProduct": false,
+            "keyIngredients": "品牌頁寫每瓶21公克蛋白質，並寫膳食纖維與鉻。纖維與鉻的每瓶含量這次沒有讀到。",
+            "name": "完膳營養素高蛋白EX",
+            "price": "momo 24入促銷價 TWD 1880",
+            "pricePerServing": "約 TWD 78.33",
+            "url": "https://www.momoshop.com.tw/product/15258159"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每份蛋白質、膳食纖維與鉻的含量寫在台灣頁。官網有全成分，沒有每份毫克。",
+          "每日64元高於一般蛋白粉每份成本，需要把法國原裝與9公克小份量講清楚。",
+          "飽足與醣類代謝應停在營養補充句子，避免寫成減重。",
+          "同系列ARKORELAX已在前幾日日報，這款應用身體平衡而不是情緒配方來區隔。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從2026-11-16登台新聞看到ARKOFIT，再對女子漾同日報導與台灣官網成分、價格。同品牌ARKORELAX前幾日已收，這款是不同配方。每份毫克官網沒有標。",
+        "scoutDate": "2026-12-30"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫僅適用於15歲以上，懷孕期或哺乳期不建議服用。並寫100%純素、無麩質。完整過敏原若與網頁不同，以實品為準。",
+        "fullIngredientList": "菊苣根纖維、麥芽糊精、蠶豆粉(含蠶豆蛋白)、阿拉伯膠、濃縮植物萃取物(檸檬馬鞭草葉萃取物、洛神花萃取物)、刺槐豆膠、天然香料(百香果味)、朝鮮薊葉萃取物(麥芽糊精、朝鮮薊葉萃取物)、檸檬酸、玉米糖膠、天然香料(紅色莓果味)、甜菊醣苷(甜味劑)、三氯化鉻(鉻)。原文抄自台灣官網全成份名稱。官網寫因應台灣標示，實品包裝文字可能與網頁不同，請以實品為主。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "含量未標。官網寫蠶豆蛋白補足胺基酸。",
+            "brandedIngredient": "",
+            "name": "蠶豆蛋白"
+          },
+          {
+            "amountPerServing": "膳食纖維公克未標。官網寫含水溶性膳食纖維，角豆膠增加飽足感。",
+            "brandedIngredient": "",
+            "name": "菊苣根纖維、刺槐豆膠"
+          },
+          {
+            "amountPerServing": "微克未標。官網寫鉻有助維持醣類正常代謝。",
+            "brandedIngredient": "",
+            "name": "鉻"
+          },
+          {
+            "amountPerServing": "含量未標。官網寫朝鮮薊萃取物。",
+            "brandedIngredient": "",
+            "name": "朝鮮薊葉萃取物"
+          },
+          {
+            "amountPerServing": "含量未標。官網寫歐洲專利複方。",
+            "brandedIngredient": "",
+            "name": "檸檬馬鞭草葉萃取物、洛神花萃取物"
+          }
+        ],
+        "suggestedUsage": "官網寫將1平匙加入至少200毫升水，攪拌後立即飲用。建議早晨、早餐前約30分鐘。每日9公克。"
+      },
+      "id": "arkopharma-arkofit-body-balance",
+      "images": [
+        {
+          "caption": "艾蔻法台灣官網 ARKOFIT 身體平衡配方商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.shoplineapp.com/media/image_clips/6a7c117ba39dd55342a7578a/original.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-16",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.cdns.com.tw/articles/1491373",
+          "https://woman.udn.com/woman/story/123165/9882096"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "法國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "270公克",
+            "platform": "艾蔻法官網",
+            "price": 1920,
+            "url": "https://www.arkopharma.com.tw/products/body-balance"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年11月16日由中華日報與女子漾寫進艾蔻法登台首波，所以熱度來自法國植萃品牌進入台灣，不是單一通路促銷。官網現價1920元、30天份，每日約64元，高於安怡植物優蛋白全聯標價換算的每份約45.17元，也高於桂格完膳高蛋白EX momo單箱換算的每瓶約78.33元所對應的即飲價格帶之外的另一種算法。差異是粉狀沖泡、每日9公克，並把鉻、蠶豆蛋白與膳食纖維放在同一匙。機會是劑型好懂，法國原裝進口有辨識度。風險是蛋白質、纖維與鉻的每份含量官網沒有寫，官網這次又標售完，而且維持醣類代謝這類句子容易被讀成體態療效。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "中華日報2026-11-16寫上市體驗會把身體平衡配方融入日常飲品。",
+            "url": "https://www.cdns.com.tw/articles/1491373"
+          },
+          {
+            "description": "女子漾2026-11-16寫百香果沖泡粉，結合蛋白質、膳食纖維與鉻。",
+            "url": "https://woman.udn.com/woman/story/123165/9882096"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "每日9公克，百香果風味的法式植萃身體平衡配方。",
+        "promotions": [
+          "官網現價1920元、劃線2260元，這次標售完。"
+        ]
+      },
+      "names": {
+        "brand": "Arkopharma 艾蔻法",
+        "formFactor": "powder",
+        "productEn": "ARKOFIT",
+        "productZh": "ARKOFIT法式植萃身體平衡4合1配方",
+        "variant": "270公克，30天份"
+      },
+      "packaging": {
+        "flavours": [
+          "百香果"
+        ],
+        "formFactor": "沖泡粉",
+        "packSize": "罐裝270公克",
+        "packagingNotes": "官網寫法國原裝進口，附平匙。這次頁面標售完。",
+        "servings": "30（每日9公克）",
+        "userExperience": "待確認。沒有讀到買家口味心得。官網寫百香果風味。",
+        "variants": [
+          "270公克罐"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.arkopharma.com.tw/products/body-balance",
+          "summary": "官網這次標售完，沒有讀到星等或則數。沒有公布銷量。"
+        },
+        "observedDate": "2026-12-30",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "艾蔻法官網",
+          "url": "https://www.arkopharma.com.tw/products/body-balance"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每日9公克百香果風味沖泡粉",
+          "角豆膠、朝鮮薊、鉻與蠶豆蛋白四項主打",
+          "另寫檸檬馬鞭草與洛神花歐洲專利複方",
+          "純素、無麩質，每份升糖負荷小於10"
+        ],
+        "marketingAngle": "把身體平衡做成早餐前一杯法式植萃沖泡粉。",
+        "targetAudience": "想把蛋白質、膳食纖維與植萃做成早晨沖泡飲的成年人。官網寫15歲以上。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "270公克",
+        "price": 1920,
+        "priceNote": "代表價用官網現價1920元，劃線2260元。頁面寫每日9公克、30天份，1920/30=64。這次官網標售完。",
+        "pricePerServing": 64,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-30",
+        "platforms": [
+          {
+            "platform": "艾蔻法官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.arkopharma.com.tw/products/body-balance"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "launch_news",
+          "publisher": "中華日報",
+          "title": "中華日報艾蔻法登台",
+          "url": "https://www.cdns.com.tw/articles/1491373",
+          "whatItContributes": "2026-11-16上市體驗會、ARKOFIT每日9公克與法國原裝。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "launch_news",
+          "publisher": "udn女子漾",
+          "title": "女子漾艾蔻法四大系列",
+          "url": "https://woman.udn.com/woman/story/123165/9882096",
+          "whatItContributes": "同日交叉百香果風味、蛋白質、膳食纖維與鉻。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "brand_site",
+          "publisher": "Arkopharma 艾蔻法",
+          "title": "艾蔻法官網身體平衡配方",
+          "url": "https://www.arkopharma.com.tw/products/body-balance",
+          "whatItContributes": "全成分、1920元、30天份、食用方式與總代理。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-30",
+            "platform": "google",
+            "signal": "中華日報2026-11-16寫上市體驗會，ARKOFIT每日9公克沖泡，純素、無麩質，內含鉻。",
+            "url": "https://www.cdns.com.tw/articles/1491373"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "google",
+            "signal": "女子漾2026-11-16寫百香果風味，結合蛋白質、膳食纖維與鉻，每日9公克。",
+            "url": "https://woman.udn.com/woman/story/123165/9882096"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "other",
+            "signal": "台灣官網現價1920元、劃線2260元，頁面標售完。",
+            "url": "https://www.arkopharma.com.tw/products/body-balance"
+          }
+        ],
+        "whyTrending": "2026年11月16日中華日報與女子漾都寫艾蔻法登台，首波點名ARKOFIT身體平衡配方，12月官網仍標1920元但顯示售完。"
+      },
+      "vendor": {
+        "brandOwner": "Laboratoires Arkopharma。中華日報寫品牌創立於1980年，總部在法國Carros。",
+        "manufacturer": "未知個別工廠名。台灣官網寫法國原裝進口，沒有另列代工廠。",
+        "taiwanImporterOrDistributor": "禾麗陽生技股份有限公司。官網寫總代理，地址台北市內湖區內湖路一段88號。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "調節生理機能、好心情、神經系統健康，若產品不是查驗登記的健康食品，這些句子有被看成療效或健康食品宣稱的風險。台灣頁沒有毫克，不能把國外包裝的毫克當成台灣標示。",
         "claimedBenefits": [
           "官網寫維生素B6有助於增進神經系統的健康。",
@@ -34034,6 +35740,324 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "達特聖克國際股份有限公司。官網地址高雄市左營區曾子路116號3樓。",
         "manufacturer": "未知。官網寫通過GMP認證日本工廠製造，沒有寫出工廠名稱。",
         "taiwanImporterOrDistributor": "達特聖克國際股份有限公司。商工登記有進出口資格，官網由原廠直營。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "幫助入睡、改善精神緊繃若寫成治療失眠或改善疾病，有療效宣稱風險。目前讀到的是品牌與媒體句子。",
+        "claimedBenefits": [
+          "品牌頁寫GABA晚安錠補充夜間營養，有助舒緩情緒、調整作息，提升睡眠品質與修復效率。",
+          "品牌頁寫每瓶6000毫克雙膠原胜肽，分子量小於500Da。",
+          "品牌頁寫下飲添加維生素C、彈力蛋白、玻尿酸與神經醯胺。",
+          "ELLE寫清新莓果風味、無腥味，並寫MADE IN KOREA。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "DR.WU 達爾膚",
+            "formFactor": "飲品加錠劑，7入",
+            "isThisProduct": true,
+            "keyIngredients": "雙膠原胜肽6000毫克。GABA、色胺酸、B6、B12、維生素C、彈力蛋白、玻尿酸、神經醯胺含量未標。",
+            "name": "晚安雙膠原胜肽飲",
+            "price": "市售價 TWD 1380",
+            "pricePerServing": "TWD 197.14",
+            "url": "https://www.drwu.com/products/drwu-night-calm-collagen-beauty-shot-x-7-servings"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "飲品，20入",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫每包膠原蛋白6000毫克，50毫升×20入。",
+            "name": "微分子膠原美顏飲",
+            "price": "新聞通路售價 TWD 1399",
+            "pricePerServing": "TWD 69.95",
+            "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885"
+          },
+          {
+            "brand": "天地合補",
+            "formFactor": "飲品，6入",
+            "isThisProduct": false,
+            "keyIngredients": "膠原蛋白含量這次沒有重抄，寫待確認。規格30毫升×6入。",
+            "name": "EXX水亮膠原美顏飲",
+            "price": "momo單盒促銷價 TWD 399，市售價 TWD 669",
+            "pricePerServing": "促銷價約 TWD 66.5",
+            "url": "https://www.momoshop.com.tw/product/11392849"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把GABA、色胺酸、B6、B12與維生素C的每份毫克寫清楚。品牌頁有列名稱，含量沒有標。",
+          "若要進入每日飲用，每份197.14元高於一般膠原飲，需要單瓶價或明確的每日成本溝通。",
+          "幫助入睡應停在營養補充句子，避免寫成改善失眠。",
+          "產地在ELLE與屈臣氏頁不一致，包裝應只留一個可核對的製造地。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從ELLE 2025-09-17朴信惠上市報導看到晚安雙膠原胜肽飲，再對品牌頁、@cosme上市日期、momo售價與2026年ELLE露出。完整包裝成分表這次沒有讀到。同系列水光、亮妍這次不收。",
+        "scoutDate": "2026-12-30"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "ELLE寫魚類來源。完整過敏原標示這次沒有讀到，寫待確認。品牌頁寫多食無益，食用前請詳見外盒。",
+        "fullIngredientList": "完整包裝成分表這次沒有讀到。品牌頁、ELLE與通路公開的成分如下。下飲：魚來源雙膠原蛋白胜肽6000毫克，含二胜肽與三胜肽，分子量低於500Da，並寫維生素C、彈力蛋白、玻尿酸與神經醯胺，莓果風味。上錠GABA晚安錠：GABA、色胺酸、維生素B6、維生素B12。每份為雙膠原胜肽飲25毫升1瓶加GABA晚安錠2錠。品牌寫全配方不含化學色素與香料。輔料順序待確認。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "6000毫克。品牌頁、ELLE與@cosme都寫每瓶25毫升含6000毫克，分子量小於500Da。",
+            "brandedIngredient": "",
+            "name": "雙膠原蛋白胜肽"
+          },
+          {
+            "amountPerServing": "含量未標。品牌頁寫晚安錠含GABA。",
+            "brandedIngredient": "",
+            "name": "GABA"
+          },
+          {
+            "amountPerServing": "含量未標。品牌頁寫晚安錠含色胺酸。",
+            "brandedIngredient": "",
+            "name": "色胺酸"
+          },
+          {
+            "amountPerServing": "含量未標。品牌頁寫晚安錠搭配B6、B12。",
+            "brandedIngredient": "",
+            "name": "維生素B6、維生素B12"
+          },
+          {
+            "amountPerServing": "含量未標。品牌頁寫下飲添加這四項。",
+            "brandedIngredient": "",
+            "name": "維生素C、彈力蛋白、玻尿酸、神經醯胺"
+          }
+        ],
+        "suggestedUsage": "品牌頁寫打開上蓋取出錠劑，旋轉瓶頭蓋，搭配液體一同服用，可再搭配適量開水。ELLE寫每日1瓶。"
+      },
+      "id": "drwu-night-collagen-beauty-shot",
+      "images": [
+        {
+          "caption": "momo DR.WU晚安雙膠原胜肽飲商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i1.momoshop.com.tw/1791285893/goodsimg/0014/400/204/14400204_R_m.webp"
+        },
+        {
+          "caption": "ELLE 2025-09-17上市報導所附產品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://hips.hearstapps.com/hmg-prod/images/drwu-cover-68c91aa141925.png"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2025-09-17",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/",
+          "https://www.drwu.com/pages/beauty-supplements-park-shin-hye-taiwan",
+          "https://www.cosme.net.tw/products/125385"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國。ELLE 2026-08-14寫MADE IN KOREA。屈臣氏通路頁寫原產地台灣，兩邊不一致，產地待確認。",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "7入",
+            "platform": "DR.WU官網",
+            "price": 990,
+            "url": "https://www.drwu.com/products/drwu-night-calm-collagen-beauty-shot-x-7-servings"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "7入",
+            "platform": "momo",
+            "price": 990,
+            "url": "https://www.momoshop.com.tw/product/14400204"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2025年9月17日由ELLE與品牌頁寫成正式上市，搜尋摘要也寫@cosme上市日期同一天，所以熱度來自醫美品牌跨入口服美容。市售價1380元、7入，每份約197.14元，高於天地合補微分子膠原美顏飲新聞通路價每包69.95元。差異是上錠下飲，晚安款把GABA、色胺酸與B6、B12放在錠劑，膠原飲另寫6000毫克與500Da。機會是劑型好理解，2026年8月又有ELLE美妝之星露出。風險是每份近197元不便宜，完整輔料表這次沒有抄到，且@cosme心得則數這次沒有對成同一個數字。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "ELLE 2025-09-17寫朴信惠出席Beauty Shot上市記者會，主打上錠下飲。",
+            "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/"
+          },
+          {
+            "description": "ELLE 2026-08-14寫晚安款獲得美妝之星抗老修護補給之星。",
+            "url": "https://www.elle.com/tw/beauty/skin/a73434828/drwu-beauty-shot-1786707585/"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "朴信惠",
+            "platform": "品牌大使記者會與ELLE報導",
+            "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/"
+          }
+        ],
+        "keyMessaging": "睡前一瓶，GABA晚安錠搭配6000毫克雙膠原胜肽飲。",
+        "promotions": [
+          "官網與momo這次促銷價990元，市售價1380元。",
+          "@cosme心得寫曾在松本清遇到買一送一。",
+          "momo這次把這款標成即期品，效期至2028年4月。"
+        ]
+      },
+      "names": {
+        "brand": "DR.WU 達爾膚",
+        "formFactor": "drink",
+        "productEn": "無英文品名。官網、ELLE與@cosme都用中文品名，通路也寫晚安雙膠原胜肽SHOT。",
+        "productZh": "晚安雙膠原胜肽飲",
+        "variant": "25毫升×7入，每份含GABA晚安錠2錠"
+      },
+      "packaging": {
+        "flavours": [
+          "莓果"
+        ],
+        "formFactor": "液態飲加錠劑",
+        "packSize": "25毫升×7入，每份晚安錠2錠",
+        "packagingNotes": "品牌頁寫上蓋放錠劑，旋轉瓶頭蓋後搭配液體服用。樂天屈臣氏頁寫淨重328.5公克。",
+        "servings": "7（每日1份）",
+        "userExperience": "@cosme心得寫莓果風味、方便攜帶，也有人寫帶一點藥感。這是通路心得，不是品牌保證。",
+        "variants": [
+          "7入盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.cosme.net.tw/products/125385",
+          "summary": "搜尋摘要寫@cosme人氣367、買過3。2026-11-30排行榜頁寫使用心得1篇，兩邊則數不一致，心得則數待確認。沒有公布銷量。"
+        },
+        "observedDate": "2026-12-30",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/14400204"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "上錠下飲，GABA晚安錠搭配25毫升雙膠原胜肽飲",
+          "每瓶6000毫克雙膠原胜肽，分子量小於500Da",
+          "晚安錠寫GABA、色胺酸、B6與B12",
+          "莓果風味，品牌寫無腥味",
+          "朴信惠代言，2026年ELLE美妝之星露出"
+        ],
+        "marketingAngle": "把膠原飲做成睡前一瓶，上面放晚安錠、下面放膠原飲。",
+        "targetAudience": "生活忙碌、常熬夜或壓力大、想在睡前一次補充膠原與夜間營養的成年人。品牌頁把這款寫成晚安補給。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "7入",
+        "price": 1380,
+        "priceNote": "代表價用品牌頁與@cosme的7入1380元。每日1份，一盒7份，每份197.14元。官網與momo這次促銷價990元，每份約141.43元，未當代表價。momo這次標即期品。",
+        "pricePerServing": 197.14,
+        "servings": 7
+      },
+      "reviews": {
+        "commonComplaints": [
+          "@cosme摘錄寫單價1380元不算便宜，買一送一比較容易下手。",
+          "這次沒有讀到穩定的負評則數，其餘抱怨寫待確認。"
+        ],
+        "commonPraise": [
+          "@cosme排行榜摘錄寫喝完有放鬆感，早上氣色較亮、肌膚較潤。",
+          "@cosme排行榜摘錄寫一盒七入剛好一週體驗，當成睡前儀式。",
+          "另一則摘錄寫在松本清遇到買一送一才入手。"
+        ],
+        "observedDate": "2026-12-30",
+        "platforms": [
+          {
+            "platform": "@cosme",
+            "rating": 3.9,
+            "ratingCount": "待確認",
+            "url": "https://www.cosme.net.tw/products/125385"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/14400204"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "launch_news",
+          "publisher": "ELLE Taiwan",
+          "title": "ELLE DR.WU Beauty Shot上市報導",
+          "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/",
+          "whatItContributes": "2025-09-17正式上市、朴信惠代言、7入1380元與晚安款成分。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "brand_site",
+          "publisher": "DR.WU",
+          "title": "DR.WU Beauty Shot品牌頁",
+          "url": "https://www.drwu.com/pages/beauty-supplements-park-shin-hye-taiwan",
+          "whatItContributes": "記者會發表、6000毫克、晚安錠成分與建議用法。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "buyer_review",
+          "publisher": "@cosme",
+          "title": "@cosme晚安雙膠原胜肽Shot",
+          "url": "https://www.cosme.net.tw/products/125385",
+          "whatItContributes": "搜尋摘要寫上市日期2025.09.17、指數3.9。排行榜頁寫使用心得1篇，則數待確認。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo晚安雙膠原胜肽飲7入",
+          "url": "https://www.momoshop.com.tw/product/14400204",
+          "whatItContributes": "促銷價990元、市售價1380元，並標即期品。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "launch_news",
+          "publisher": "ELLE Taiwan",
+          "title": "ELLE 2026晚安雙膠原胜肽飲美妝之星",
+          "url": "https://www.elle.com/tw/beauty/skin/a73434828/drwu-beauty-shot-1786707585/",
+          "whatItContributes": "2026-08-14仍在溝通，並寫MADE IN KOREA。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-30",
+            "platform": "influencer",
+            "signal": "ELLE 2025-09-17寫朴信惠出席記者會，三款雙膠原胜肽SHOT於9月17日正式上市，7入1380元。",
+            "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "momo",
+            "signal": "momo這次標即期品，效期至2028年4月，促銷價990元，市售價1380元。",
+            "url": "https://www.momoshop.com.tw/product/14400204"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "other",
+            "signal": "@cosme上市日期2025.09.17，指數3.9，心得3篇，人氣367。",
+            "url": "https://www.cosme.net.tw/products/125385"
+          }
+        ],
+        "whyTrending": "2025年9月17日ELLE與品牌頁寫Beauty Shot正式上市，2026年8月ELLE再寫晚安款拿到美妝之星，12月momo仍以990元販售。"
+      },
+      "vendor": {
+        "brandOwner": "達爾膚生醫科技股份有限公司。官網頁尾寫這個名稱，地址台北市中山區南京東路三段70號13樓。",
+        "manufacturer": "未知。ELLE 2026-08-14寫MADE IN KOREA，品牌頁寫攜手韓國大廠研發，沒有寫出工廠名。屈臣氏通路頁把原產地寫成台灣，與ELLE不一致。",
+        "taiwanImporterOrDistributor": "達爾膚生醫科技股份有限公司。品牌自有，屈臣氏頁把製造商名稱寫成這家。國產品牌、韓國製造。"
       }
     },
     {
@@ -41524,6 +43548,311 @@ window.PRODUCT_CATALOG = {
     },
     {
       "claims": {
+        "certifications": [],
+        "claimRiskNote": "養顏美容若寫成改善皮膚疾病，有宣稱風險。目前讀到的是通路與新聞句子。",
+        "claimedBenefits": [
+          "LOVITA寫6種美妍營養成分，一次補充。",
+          "LOVITA寫酸甜莓果風味，Q彈好入口。",
+          "理財周刊寫與森宏生技營養師團隊針對台灣市場重新設計配方。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "Herbaland 禾寶藍",
+            "formFactor": "軟糖，60粒",
+            "isThisProduct": true,
+            "keyIngredients": "維生素C、Q10、透明質酸鈉、生物素、鋅、花青素。每顆毫克未標。",
+            "name": "美妍複方軟糖",
+            "price": "通路 TWD 880",
+            "pricePerServing": "每日1到3顆，每份價格留空",
+            "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+          },
+          {
+            "brand": "BHK's",
+            "formFactor": "膠囊，60粒",
+            "isThisProduct": false,
+            "keyIngredients": "生物素與MSM。每顆毫克這次沒有重抄，寫待確認。",
+            "name": "生物素+MSM素食膠囊",
+            "price": "PChome搜尋頁特價 TWD 690，原價 TWD 1090",
+            "pricePerServing": "待確認",
+            "url": "https://24h.pchome.com.tw/search/bhk's%20%E7%94%9F%E7%89%A9%E7%B4%A0"
+          },
+          {
+            "brand": "BHK's",
+            "formFactor": "軟糖，袋裝",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫日本專利魚膠原肽。每袋毫克這次沒有重抄。",
+            "name": "膠原QQ糖",
+            "price": "官網 TWD 59到2249，規格不同",
+            "pricePerServing": "待確認",
+            "url": "https://www.bhks.com.tw/product/detail/2225801"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把維生素C、生物素、鋅、Q10與透明質酸鈉的每顆含量寫上台灣通路頁。",
+          "每日1到3顆讓每份成本從約14.67元到44元，包裝應寫清楚建議起始顆數。",
+          "台灣版不要沿用加拿大原版的生物素、葉酸、B12毫克。",
+          "養顏美容應停在營養補充句子。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從全聯與PChome商品頁看到美妍複方軟糖，再對理財周刊2026-11-18首波報導與LOVITA用法。前幾日因只有同一篇轉載而未收。這次仍沒有第二則獨立新聞，但通路頁已能核對品名、成分與價格。上市日用新聞日，PChome頁沒有上架日。每顆毫克沒有公開，不抄加拿大原版含量。",
+        "scoutDate": "2026-12-30"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "通路寫15歲以下、懷孕或哺乳期間婦女，以及服用抗凝血藥品者不宜服用。全聯寫全素。完整過敏原若包裝另有標示，這次沒有讀到。",
+        "fullIngredientList": "麥芽糖醇(甜味劑)、水、脂肪酸甘油酯、抗壞血酸(維生素C)、果膠、天然草莓香料、羅漢果醣苷萃取物(甜味劑)、檸檬酸、本多酸鈣、輔酵素Q10、流行鏈球菌發酵物(含透明質酸鈉)、檸檬酸鈉、米澱粉、葵花油、葡萄糖酸鋅、生物素、胡蘿蔔萃取物(含花青素)、水果粉混合物(草莓、覆盆子、藍莓、酸櫻桃、石榴、蔓越莓)。原文抄自全聯全電商，PChome內容物名稱相同。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "含量未標。全聯成分表有抗壞血酸。",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "含量未標。",
+            "brandedIngredient": "",
+            "name": "輔酵素Q10"
+          },
+          {
+            "amountPerServing": "含量未標。成分寫流行鏈球菌發酵物含透明質酸鈉。",
+            "brandedIngredient": "",
+            "name": "透明質酸鈉"
+          },
+          {
+            "amountPerServing": "含量未標。加拿大原版生物素軟糖的毫克不能抄成台灣標示。",
+            "brandedIngredient": "",
+            "name": "生物素"
+          },
+          {
+            "amountPerServing": "含量未標。",
+            "brandedIngredient": "",
+            "name": "葡萄糖酸鋅"
+          },
+          {
+            "amountPerServing": "含量未標。成分寫胡蘿蔔萃取物含花青素。",
+            "brandedIngredient": "",
+            "name": "花青素"
+          }
+        ],
+        "suggestedUsage": "LOVITA與PChome都寫空腹每日1到3顆，一日請勿超過3顆。"
+      },
+      "id": "herbaland-beauty-complex-gummies",
+      "images": [
+        {
+          "caption": "全聯全電商 Herbaland 美妍複方軟糖商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/00530303/4b315ef9a78a4ad6b4cd7203d64e6fcc.jpg"
+        },
+        {
+          "caption": "PChome Herbaland 美妍複方軟糖商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBADSNA900KOOMD/000001_1794299054.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-18",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007",
+          "https://pxbox.es.pxmart.com.tw/product/1021431"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "加拿大",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "全聯全電商",
+            "price": 880,
+            "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "PChome 24h",
+            "price": 880,
+            "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "LOVITA愛維他",
+            "price": 880,
+            "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年11月18日由理財周刊寫進禾寶藍台灣首波，同日其他網站是同一篇轉載，所以日期交叉改看全聯與PChome的在售頁。售價880元、60粒，每日1到3顆，每顆約14.67元到每日3顆約44元。差異是台灣版成分含維生素C、Q10與透明質酸鈉，和加拿大原版生物素軟糖的葉酸、B12配方不同。機會是軟糖劑型好入口，全聯與PChome都看得到。風險是每顆毫克沒有公開，前幾日日報也因只有同一篇轉載而沒有收，而且養顏美容句子容易超出營養補充。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "理財周刊2026-11-18寫首波5款，並附美妍複方軟糖圖說。",
+            "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "莓日一點甜，全素美妍複方軟糖。",
+        "promotions": [
+          "全聯與PChome特價880元，原價1080元。",
+          "LOVITA這次頁面標售完，標價880元。"
+        ]
+      },
+      "names": {
+        "brand": "Herbaland 禾寶藍",
+        "formFactor": "gummy",
+        "productEn": "無英文品名。全聯、PChome與LOVITA都用中文品名美妍複方軟糖。",
+        "productZh": "美妍複方軟糖",
+        "variant": "60粒，全素"
+      },
+      "packaging": {
+        "flavours": [
+          "莓果"
+        ],
+        "formFactor": "軟糖",
+        "packSize": "60粒罐裝，PChome寫總重132公克",
+        "packagingNotes": "PChome寫原產地加拿大、保存期限730日。LOVITA寫含天然果膠，久放可能輕微結晶。",
+        "servings": "待確認（每日1到3顆）",
+        "userExperience": "新聞轉述品牌說法是口感唰嘴。這不是通路評價。實際口感待確認。",
+        "variants": [
+          "60粒全素"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://pxbox.es.pxmart.com.tw/product/1021431",
+          "summary": "沒有讀到通路評分則數或公開銷量。"
+        },
+        "observedDate": "2026-12-30",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "全聯全電商",
+          "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "全素果膠軟糖，60粒",
+          "通路寫6種美妍營養：維生素C、Q10、透明質酸鈉、生物素、鋅、花青素",
+          "酸甜莓果風味",
+          "加拿大品牌，台灣重新調整配方"
+        ],
+        "marketingAngle": "把美妍營養做成可以當零食吃的全素軟糖。",
+        "targetAudience": "全聯寫適用女性、男性、成年。新聞把美妍款放在女性日常保養。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒",
+        "price": 880,
+        "priceNote": "代表價用全聯、PChome與LOVITA的880元，全聯與PChome劃線1080元。使用說明寫空腹每日1到3顆，每日份數不是單一數字，每份價格留空。若以每日1顆計，一瓶60份。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "新聞轉述創辦人寫消費者常說太唰嘴、會一直想吃。這是品牌轉述，不是通路評分。"
+        ],
+        "observedDate": "2026-12-30",
+        "platforms": [
+          {
+            "platform": "LOVITA愛維他",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies"
+          },
+          {
+            "platform": "PChome 24h",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "launch_news",
+          "publisher": "理財周刊",
+          "title": "理財周刊禾寶藍台灣配方報導",
+          "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007",
+          "whatItContributes": "2026-11-18寫首波含女性美妍軟糖、森宏生技代理。同日轉載不另當第二則獨立新聞。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商美妍複方軟糖",
+          "url": "https://pxbox.es.pxmart.com.tw/product/1021431",
+          "whatItContributes": "完整成分、880元、森宏生技負責廠商。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "ecommerce",
+          "publisher": "PChome 24h",
+          "title": "PChome美妍複方軟糖",
+          "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD",
+          "whatItContributes": "880元、加拿大產地、132公克與相同成分表。頁面沒有上架日。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "brand_site",
+          "publisher": "LOVITA愛維他",
+          "title": "LOVITA美妍複方軟糖",
+          "url": "https://www.lovitafood.com.tw/products/herbaland-beauty-complex-gummies",
+          "whatItContributes": "880元、每日1到3顆與注意事項。這次標售完。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-30",
+            "platform": "google",
+            "signal": "理財周刊2026-11-18寫首波5款含女性美妍軟糖，由森宏生技代理。蕃新聞等同日轉載是同一篇。",
+            "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/263007"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "other",
+            "signal": "全聯全電商特價880元、原價1080元，並列完整成分。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/1021431"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "pchome",
+            "signal": "PChome特價880元、原價1080元，原產地加拿大，內容量132公克。",
+            "url": "https://24h.pchome.com.tw/prod/DBADSN-A900KOOMD"
+          }
+        ],
+        "whyTrending": "2026年11月18日理財周刊寫禾寶藍與森宏生技為台灣重做配方，首波含美妍複方軟糖，12月全聯與PChome仍賣880元。"
+      },
+      "vendor": {
+        "brandOwner": "Herbaland。理財周刊2026-11-18寫2009年在加拿大創立。",
+        "manufacturer": "未知。PChome寫原產地加拿大，沒有寫工廠名。",
+        "taiwanImporterOrDistributor": "森宏生技股份有限公司。全聯與PChome都寫國內負責廠商，地址新北市汐止區新台五路一段112號6樓。新聞寫森宏生技擔任台灣總代理。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [
           "品牌稿寫原料通過FOS海洋之友、GOED、MarinTrust",
           "momo標題寫A.A.三星潔淨，商品頁內文這次沒有展開證書"
@@ -42405,6 +44734,253 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "金博家。好市多品牌欄寫 Jinbo 金博家。",
         "manufacturer": "未知個別工廠名。好市多製造／進口商欄寫金博概念股份有限公司，地址台北市中山區民生東路二段163號10樓。這是負責廠商，不是另列的代工廠。",
         "taiwanImporterOrDistributor": "金博概念股份有限公司。好市多頁寫製造／進口商名稱，電話0800-278708，食品業者登錄字號 A-153767559-00000-5。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "促進新陳代謝、滋補強身若寫成改善疾病或護肝療效，有宣稱風險。新聞也寫美海雲的健康食品許可與這款無關。",
+        "claimedBenefits": [
+          "官網寫薑黃素可促進新陳代謝、調節生理機能、幫助滋補強身。",
+          "官網寫維生素C可以促進膠原蛋白形成、具抗氧化作用，並有助於鐵質吸收。",
+          "經濟日報寫輕咬後液態內容物釋放，膠囊外皮也可直接咀嚼，不需配水。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "漢和",
+            "formFactor": "咀嚼型膠囊，7包",
+            "isThisProduct": true,
+            "keyIngredients": "每包3粒：薑黃素128毫克、維生素C 150毫克。",
+            "name": "爆薑黃 KING OF UKON 咀嚼型膠囊",
+            "price": "官網體驗價 TWD 599",
+            "pricePerServing": "TWD 85.57",
+            "url": "https://www.kanwa.com.tw/products/kingofukon"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "膠囊，60粒",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫C3薑黃250毫克、胡椒鹼2.5毫克、朝鮮薊萃取150毫克、香檸檬185毫克。每日2粒。",
+            "name": "薑黃朝鮮薊膠囊",
+            "price": "官網優惠價 TWD 1500，建議售價 TWD 2250",
+            "pricePerServing": "優惠價每日約 TWD 50",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451064"
+          },
+          {
+            "brand": "LATIB",
+            "formFactor": "飲品加錠，14入",
+            "isThisProduct": false,
+            "keyIngredients": "既有日報寫檸檬生薑飲加薑黃錠，薑黃萃取物毫克待確認。",
+            "name": "薑黃檸檬生薑飲",
+            "price": "既有日報momo TWD 1499",
+            "pricePerServing": "TWD 107.07",
+            "url": "https://www.momoshop.com.tw/TP/TP0005504/goodsDetail/TP00055040000396"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把薑黃萃取物毫克與薑黃素毫克分開標。官網只寫每包薑黃素128毫克。",
+          "每日約85.57元高於常見薑黃膠囊日成本，需要把咀嚼與不需配水講成價格理由。",
+          "促進代謝、滋補強身應停在營養補充句子，避免寫成護肝或改善疾病。",
+          "日本原版2022年已推出，台灣包裝應寫清楚這是進口上市，不要寫成全球首發。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從經濟日報2026-12-29商情看到爆薑黃，再對官網成分、價格與進口商。第二則獨立帶日期新聞這次沒有讀到。官網最新消息頁沒有這款的上市文。日本原版2022年，這次收的是台灣進口上市。",
+        "scoutDate": "2026-12-30"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫本產品含有大豆及其製品。",
+        "fullIngredientList": "內容物：橄欖油、分離大豆蛋白(分離大豆蛋白、玉米糊精)、L-抗壞血酸(維生素C)、薑黃萃取物、大豆卵磷脂、檸檬香料、油菜籽油、脂肪酸甘油酯、甘草萃取物(甘草萃取物、木薯糊精)、蔗糖素(甜味劑)、醋磺內酯鉀(甜味劑)。膠囊成分：羥丙基澱粉、甘油、鹿角菜膠、赤藻糖醇(甜味劑)、木糖醇(甜味劑)、普魯蘭多醣、蔗糖素(甜味劑)。原文抄自漢和官網規格。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "128毫克。官網與經濟日報都寫每包3粒含薑黃素128毫克。",
+            "brandedIngredient": "",
+            "name": "薑黃素"
+          },
+          {
+            "amountPerServing": "150毫克。官網與經濟日報都寫每包3粒含維生素C 150毫克。",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "萃取物毫克未另標。官網只寫每包薑黃素128毫克。",
+            "brandedIngredient": "",
+            "name": "薑黃萃取物"
+          }
+        ],
+        "suggestedUsage": "官網寫建議每日1包，每包3粒，可直接咀嚼，不需配水。"
+      },
+      "id": "kanwa-king-of-ukon",
+      "images": [
+        {
+          "caption": "漢和官網爆薑黃 KING OF UKON 商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjMyNTkyL3Byb2R1Y3RzLzcxMTcxMjc0LzE3ODcxMjc2NDRfZmFiYTE0Y2Y3NWY0YmVhNzM0MzEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png"
+        },
+        {
+          "caption": "經濟日報2026-12-29報導所附產品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35654739.jpg&M=1&s=Y&x=0&y=0&sw=1220&sh=930&sl=W&fw=1050&exp=3600"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-29",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://money.udn.com/money/story/123141/9968406",
+          "https://www.kanwa.com.tw/products/kingofukon"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "日本",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "7包，每包3粒",
+            "platform": "漢和官網",
+            "price": 599,
+            "url": "https://www.kanwa.com.tw/products/kingofukon"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年12月29日由經濟日報寫成台灣版推出，官網同日掛新上市體驗價，所以熱度來自劑型而不是新的薑黃原料。體驗價599元、7包，每日1包約85.57元，高於大研薑黃朝鮮薊官網優惠價換算的每日約50元。差異是咀嚼型膠囊、每包薑黃素128毫克，並加上維生素C 150毫克。機會是不愛吞膠囊的人有新劑型可講。風險是日本原版2022年已推出，台灣這次是進口上市，而且薑黃素促進代謝這類句子容易被讀成療效宣稱。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "經濟日報2026-12-29寫咀嚼型膠囊、不需配水，並附漢和提供的產品圖。",
+            "url": "https://money.udn.com/money/story/123141/9968406"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "不是吞的，可以咬的咀嚼型薑黃，每日1包不需配水。",
+        "promotions": [
+          "官網寫新上市體驗價599元，定價699元。"
+        ]
+      },
+      "names": {
+        "brand": "漢和",
+        "formFactor": "capsule",
+        "productEn": "KING OF UKON",
+        "productZh": "爆薑黃 KING OF UKON 咀嚼型膠囊",
+        "variant": "7包，每包3粒"
+      },
+      "packaging": {
+        "flavours": [
+          "檸檬"
+        ],
+        "formFactor": "咀嚼型膠囊",
+        "packSize": "7包，每包3粒",
+        "packagingNotes": "官網寫每包獨立分裝，有效日期2029/6/30，保存期限3年。產地日本靜岡縣。",
+        "servings": "7（每日1包）",
+        "userExperience": "待確認。上市隔日沒有讀到買家口感心得。官網只寫檸檬風味，實際感受依個人口味。",
+        "variants": [
+          "7包入"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://money.udn.com/money/story/123141/9968406",
+          "summary": "上市隔日，公開銷量與討論則數待確認。"
+        },
+        "observedDate": "2026-12-30",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "漢和官網",
+          "url": "https://www.kanwa.com.tw/products/kingofukon"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "咀嚼型膠囊，輕咬後液態內容物流出，不需配水",
+          "每包3粒含薑黃素128毫克、維生素C 150毫克",
+          "檸檬風味，7包獨立小包裝",
+          "日本靜岡縣製造"
+        ],
+        "marketingAngle": "把薑黃從吞膠囊改成可以咬開的獨立小包。",
+        "targetAudience": "官網寫經常外食、工作忙碌、商務行程較多、不喜歡吞膠囊，或經常出差旅行的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "7包，每包3粒",
+        "price": 599,
+        "priceNote": "代表價用官網新上市體驗價599元，定價699元。官網寫建議每日1包，一盒7份，每份85.57元。第二則獨立帶日期新聞這次沒有讀到，上市日交叉用官網在售頁。",
+        "pricePerServing": 85.57,
+        "servings": 7
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-30",
+        "platforms": [
+          {
+            "platform": "漢和官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.kanwa.com.tw/products/kingofukon"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "launch_news",
+          "publisher": "經濟日報",
+          "title": "經濟日報漢和咀嚼型薑黃",
+          "url": "https://money.udn.com/money/story/123141/9968406",
+          "whatItContributes": "2026-12-29報導、每包薑黃素128毫克與維生素C 150毫克、日本原版2022年。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "brand_site",
+          "publisher": "漢和健康事業",
+          "title": "漢和官網爆薑黃 KING OF UKON",
+          "url": "https://www.kanwa.com.tw/products/kingofukon",
+          "whatItContributes": "完整成分、體驗價599元、每日1包、進口商與產地靜岡縣。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-30",
+            "platform": "google",
+            "signal": "經濟日報2026-12-29寫台灣版每包3粒、薑黃素128毫克、維生素C 150毫克，日本原版2022年已推出。",
+            "url": "https://money.udn.com/money/story/123141/9968406"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "other",
+            "signal": "官網寫新上市體驗價599元、定價699元，並列完整成分與每日1包。",
+            "url": "https://www.kanwa.com.tw/products/kingofukon"
+          }
+        ],
+        "whyTrending": "2026年12月29日經濟日報寫漢和推出日本製造的咀嚼型薑黃，官網同日可看到新上市體驗價599元。"
+      },
+      "vendor": {
+        "brandOwner": "漢和健康事業有限公司。經濟日報2026-12-29寫這家推出台灣版，官網規格寫進口商同一家。",
+        "manufacturer": "未知。官網寫日本靜岡縣製造，沒有寫工廠名。新聞寫日本智美健康株式會社2022年推出原版，台灣版是否同一工廠待確認。",
+        "taiwanImporterOrDistributor": "漢和健康事業有限公司。官網規格寫進口商，地址桃園市桃園區中山路34號。"
       }
     },
     {
@@ -56986,6 +59562,290 @@ window.PRODUCT_CATALOG = {
         "brandOwner": "一曜再生醫學科技股份有限公司。東森頁廠商名稱這樣寫。品牌欄寫原生泌。",
         "manufacturer": "未知。這次打開的頁面沒有製造廠名稱。",
         "taiwanImporterOrDistributor": "一曜再生醫學科技股份有限公司。東森頁地址寫新北市中和區圓通路301號。沒有另寫進口商。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "調整體質或改變細菌叢若寫成治療疾病，有宣稱風險。目前讀到的是官網句子。",
+        "claimedBenefits": [
+          "官網寫打造黃金體質，270億好菌守護。",
+          "官網寫專利益生菌、專利後生元與益生元。",
+          "momo寫每顆含4.5億好菌，0脂、0色素、0防腐劑。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "陽明生醫",
+            "formFactor": "軟糖，60粒",
+            "isThisProduct": true,
+            "keyIngredients": "每顆4.5億好菌。芽孢乳酸菌、植物乳桿菌後生元、半乳寡糖。菌株編號未標。",
+            "name": "好菌QQ",
+            "price": "官網 TWD 899",
+            "pricePerServing": "每日粒數待確認",
+            "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+          },
+          {
+            "brand": "娘家",
+            "formFactor": "粉包，60包",
+            "isThisProduct": false,
+            "keyIngredients": "通路寫NTU 101乳酸菌，菌數未標。60包。",
+            "name": "益生菌 NTU 101",
+            "price": "momo市售價 TWD 2400，促銷價 TWD 2200",
+            "pricePerServing": "待確認",
+            "url": "https://www.momoshop.com.tw/product/10314431"
+          },
+          {
+            "brand": "BHK's",
+            "formFactor": "軟糖，袋裝",
+            "isThisProduct": false,
+            "keyIngredients": "通路寫芽孢乳酸菌，每包菌數超過100億，每顆12.5億。",
+            "name": "益生菌QQ糖",
+            "price": "優仕曼頁特價 TWD 69，原價 TWD 99",
+            "pricePerServing": "待確認",
+            "url": "https://www.uniqman.com.tw/product/detail/1500839"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "把每日建議粒數與菌株編號寫上官網。這次兩項都沒有讀到。",
+          "每顆4.5億低於部分袋裝益生菌軟糖的單顆菌數，包裝應把後生元與半乳寡糖的角色講清楚。",
+          "含明膠與牛奶，不能寫全素。",
+          "親子溝通可以保留，但調整體質應停在營養補充句子。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從momo商品頁看到好菌QQ，再對官網成分、新品分類與2026-11-13活動頁。確切開賣日沒有讀到單日，所以上市日寫2026-11。商標註冊日2026-10-16不當成上市日。每日粒數沒有讀到。",
+        "scoutDate": "2026-12-30"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫本產品含有牛奶類，規格寫葷。吞嚥困難者請小心食用。",
+        "fullIngredientList": "麥芽糖醇液(甜味劑)、水、優格粉(砂糖、脫脂奶粉、麥芽糊精、全脂奶粉、葡萄糖、檸檬酸、酵母精粉、香料、脂肪酸甘油酯)、巴糖醇(甜味劑)、明膠、山梨醇(甜味劑)、半乳寡糖(半乳寡糖、乳糖)、檸檬酸、專利芽孢乳酸菌、乳酸、優格香料(丙二醇、香料、水)、專利植物乳桿菌(後生元)、亮光油[中鏈三酸甘油酯、棕櫚蠟、維生素E(抗氧化劑)]、檸檬酸鈉。原文抄自陽明生醫官網商品頁。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每顆4.5億。momo寫每顆含4.5億好菌。菌株編號官網沒有寫。",
+            "brandedIngredient": "",
+            "name": "專利芽孢乳酸菌"
+          },
+          {
+            "amountPerServing": "含量未標。",
+            "brandedIngredient": "",
+            "name": "專利植物乳桿菌後生元"
+          },
+          {
+            "amountPerServing": "含量未標。官網寫益生元。",
+            "brandedIngredient": "",
+            "name": "半乳寡糖"
+          }
+        ],
+        "suggestedUsage": "官網寫2歲以上具有咀嚼能力之幼童，避免吞食不當而噎食。每日建議粒數這次沒有讀到，寫待確認。"
+      },
+      "id": "yangming-haojun-qq-gummy",
+      "images": [
+        {
+          "caption": "陽明生醫官網好菌QQ商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12163078/0/639337719036670000"
+        },
+        {
+          "caption": "momo好菌QQ商品頁主圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://i1.momoshop.com.tw/1793348689/goodsimg/0015/857/933/15857933_R_m.webp"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.ymmall.com.tw/Article/Detail/111266",
+          "https://www.ymmall.com.tw/SalePage/Index/12163078"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "陽明生醫官網",
+            "price": 899,
+            "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60粒",
+            "platform": "momo",
+            "price": 880,
+            "url": "https://www.momoshop.com.tw/product/15857933"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年11月13日已出現在陽明生醫官網活動頁，官網新品分類12月仍在列，所以熱度來自軟糖劑型加上親子場景。官網單盒899元、60粒，每日粒數沒有寫，不能換算每日成本。差異是軟糖裡同時寫芽孢乳酸菌、後生元與半乳寡糖，並標每顆4.5億。機會是兒童與成人都能理解的劑型，momo也看得到。風險是確切開賣日沒有讀到單日，菌株編號沒有公開，而且調整體質這類句子容易超出營養補充。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網商品頁寫乳酸益生菌軟糖、270億好菌守護。",
+            "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "好菌QQ，每顆4.5億好菌的益生菌機能軟糖。",
+        "promotions": [
+          "官網單盒899元，兩盒組1672元。",
+          "官網2026-11-13活動寫買好菌QQ可抽親子音樂劇套票。",
+          "momo這次促銷價880元，市售價899元。"
+        ]
+      },
+      "names": {
+        "brand": "陽明生醫",
+        "formFactor": "gummy",
+        "productEn": "無英文品名。官網與momo都用中文品名好菌QQ，品牌另寫YM BIOMED。",
+        "productZh": "好菌QQ",
+        "variant": "60粒，每粒3公克"
+      },
+      "packaging": {
+        "flavours": [
+          "優格"
+        ],
+        "formFactor": "軟糖",
+        "packSize": "60粒，每粒3公克",
+        "packagingNotes": "官網寫產地台灣、保存期限12個月，外層使用植物油，表面少許白色屬正常。",
+        "servings": "待確認",
+        "userExperience": "待確認。沒有讀到買家口感心得。官網寫優格香料。",
+        "variants": [
+          "60粒盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.momoshop.com.tw/product/15857933",
+          "summary": "沒有讀到評分則數或公開銷量。"
+        },
+        "observedDate": "2026-12-30",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15857933"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每顆4.5億好菌",
+          "益生菌、後生元與半乳寡糖",
+          "官網寫0脂、0色素、0防腐劑、0咖啡因",
+          "優格風味軟糖，60粒"
+        ],
+        "marketingAngle": "把益生菌做成全家可以嚼的優格軟糖。",
+        "targetAudience": "官網寫2歲以上具咀嚼能力的人，momo寫兒童到銀髮族。親子活動把這款和兒童益生菌放在一起。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "60粒",
+        "price": 899,
+        "priceNote": "代表價用官網單盒899元。momo這次促銷價880元，未當代表價。官網食用方式沒有寫每日幾粒，每份價格留空。",
+        "pricePerServing": null,
+        "servings": null
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認"
+        ],
+        "observedDate": "2026-12-30",
+        "platforms": [
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15857933"
+          },
+          {
+            "platform": "陽明生醫官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.ymmall.com.tw/SalePage/Index/12163078"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-30",
+          "channel": "brand_site",
+          "publisher": "陽明生醫",
+          "title": "陽明生醫好菌QQ商品頁",
+          "url": "https://www.ymmall.com.tw/SalePage/Index/12163078",
+          "whatItContributes": "完整成分、899元、產地台灣、含牛奶與食用注意。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "brand_site",
+          "publisher": "陽明生醫",
+          "title": "陽明生醫親子音樂劇活動頁",
+          "url": "https://www.ymmall.com.tw/Article/Detail/111266",
+          "whatItContributes": "更新日期2026-11-13，當時已把好菌QQ列入購買活動。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo好菌QQ",
+          "url": "https://www.momoshop.com.tw/product/15857933",
+          "whatItContributes": "促銷價880元、市售價899元、每顆4.5億好菌。"
+        },
+        {
+          "accessed": "2026-12-30",
+          "channel": "brand_site",
+          "publisher": "陽明生醫",
+          "title": "陽明生醫新品上市分類",
+          "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990",
+          "whatItContributes": "新品分類仍列好菌QQ與899元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-30",
+            "platform": "other",
+            "signal": "官網活動頁更新日期2026-11-13，寫買兒童益生菌、好菌QQ可參加抽獎。",
+            "url": "https://www.ymmall.com.tw/Article/Detail/111266"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "momo",
+            "signal": "momo促銷價880元、市售價899元，寫每顆4.5億好菌。",
+            "url": "https://www.momoshop.com.tw/product/15857933"
+          },
+          {
+            "observedDate": "2026-12-30",
+            "platform": "other",
+            "signal": "官網新品上市分類仍列好菌QQ，單盒899元。",
+            "url": "https://www.ymmall.com.tw/v2/official/SalePageCategory/595990"
+          }
+        ],
+        "whyTrending": "陽明生醫官網把好菌QQ放在新品上市，2026年11月13日活動頁已寫買好菌QQ可抽親子音樂劇票，12月momo仍賣880元。"
+      },
+      "vendor": {
+        "brandOwner": "陽明生醫股份有限公司。官網頁尾寫這個名稱。",
+        "manufacturer": "未知。官網寫產地台灣，沒有寫工廠名。",
+        "taiwanImporterOrDistributor": "陽明生醫股份有限公司。國產品牌，官網自行販售。"
       }
     },
     {

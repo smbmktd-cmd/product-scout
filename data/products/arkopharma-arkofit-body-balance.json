@@ -1,0 +1,261 @@
+{
+  "id": "arkopharma-arkofit-body-balance",
+  "example": false,
+  "names": {
+    "productZh": "ARKOFIT法式植萃身體平衡4合1配方",
+    "productEn": "ARKOFIT",
+    "brand": "Arkopharma 艾蔻法",
+    "formFactor": "powder",
+    "variant": "270公克，30天份"
+  },
+  "vendor": {
+    "brandOwner": "Laboratoires Arkopharma。中華日報寫品牌創立於1980年，總部在法國Carros。",
+    "manufacturer": "未知個別工廠名。台灣官網寫法國原裝進口，沒有另列代工廠。",
+    "taiwanImporterOrDistributor": "禾麗陽生技股份有限公司。官網寫總代理，地址台北市內湖區內湖路一段88號。"
+  },
+  "launch": {
+    "launchDate": "2026-11-16",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.cdns.com.tw/articles/1491373",
+      "https://woman.udn.com/woman/story/123165/9882096"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年11月16日中華日報與女子漾都寫艾蔻法登台，首波點名ARKOFIT身體平衡配方，12月官網仍標1920元但顯示售完。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.cdns.com.tw/articles/1491373",
+        "signal": "中華日報2026-11-16寫上市體驗會，ARKOFIT每日9公克沖泡，純素、無麩質，內含鉻。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "google",
+        "url": "https://woman.udn.com/woman/story/123165/9882096",
+        "signal": "女子漾2026-11-16寫百香果風味，結合蛋白質、膳食纖維與鉻，每日9公克。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.arkopharma.com.tw/products/body-balance",
+        "signal": "台灣官網現價1920元、劃線2260元，頁面標售完。",
+        "observedDate": "2026-12-30"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "法國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "艾蔻法官網",
+        "url": "https://www.arkopharma.com.tw/products/body-balance",
+        "price": 1920,
+        "currency": "TWD",
+        "packSize": "270公克"
+      }
+    ]
+  },
+  "price": {
+    "price": 1920,
+    "currency": "TWD",
+    "packSize": "270公克",
+    "servings": 30,
+    "pricePerServing": 64,
+    "priceNote": "代表價用官網現價1920元，劃線2260元。頁面寫每日9公克、30天份，1920/30=64。這次官網標售完。"
+  },
+  "formula": {
+    "fullIngredientList": "菊苣根纖維、麥芽糊精、蠶豆粉(含蠶豆蛋白)、阿拉伯膠、濃縮植物萃取物(檸檬馬鞭草葉萃取物、洛神花萃取物)、刺槐豆膠、天然香料(百香果味)、朝鮮薊葉萃取物(麥芽糊精、朝鮮薊葉萃取物)、檸檬酸、玉米糖膠、天然香料(紅色莓果味)、甜菊醣苷(甜味劑)、三氯化鉻(鉻)。原文抄自台灣官網全成份名稱。官網寫因應台灣標示，實品包裝文字可能與網頁不同，請以實品為主。",
+    "keyIngredients": [
+      {
+        "name": "蠶豆蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。官網寫蠶豆蛋白補足胺基酸。"
+      },
+      {
+        "name": "菊苣根纖維、刺槐豆膠",
+        "brandedIngredient": "",
+        "amountPerServing": "膳食纖維公克未標。官網寫含水溶性膳食纖維，角豆膠增加飽足感。"
+      },
+      {
+        "name": "鉻",
+        "brandedIngredient": "",
+        "amountPerServing": "微克未標。官網寫鉻有助維持醣類正常代謝。"
+      },
+      {
+        "name": "朝鮮薊葉萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。官網寫朝鮮薊萃取物。"
+      },
+      {
+        "name": "檸檬馬鞭草葉萃取物、洛神花萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。官網寫歐洲專利複方。"
+      }
+    ],
+    "suggestedUsage": "官網寫將1平匙加入至少200毫升水，攪拌後立即飲用。建議早晨、早餐前約30分鐘。每日9公克。",
+    "allergensOrWarnings": "官網寫僅適用於15歲以上，懷孕期或哺乳期不建議服用。並寫100%純素、無麩質。完整過敏原若與網頁不同，以實品為準。"
+  },
+  "positioning": {
+    "targetAudience": "想把蛋白質、膳食纖維與植萃做成早晨沖泡飲的成年人。官網寫15歲以上。",
+    "mainSellingPoints": [
+      "每日9公克百香果風味沖泡粉",
+      "角豆膠、朝鮮薊、鉻與蠶豆蛋白四項主打",
+      "另寫檸檬馬鞭草與洛神花歐洲專利複方",
+      "純素、無麩質，每份升糖負荷小於10"
+    ],
+    "marketingAngle": "把身體平衡做成早餐前一杯法式植萃沖泡粉。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年11月16日由中華日報與女子漾寫進艾蔻法登台首波，所以熱度來自法國植萃品牌進入台灣，不是單一通路促銷。官網現價1920元、30天份，每日約64元，高於安怡植物優蛋白全聯標價換算的每份約45.17元，也高於桂格完膳高蛋白EX momo單箱換算的每瓶約78.33元所對應的即飲價格帶之外的另一種算法。差異是粉狀沖泡、每日9公克，並把鉻、蠶豆蛋白與膳食纖維放在同一匙。機會是劑型好懂，法國原裝進口有辨識度。風險是蛋白質、纖維與鉻的每份含量官網沒有寫，官網這次又標售完，而且維持醣類代謝這類句子容易被讀成體態療效。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫含水溶性膳食纖維，讓飽足感再升級。",
+      "官網寫鉻有助維持醣類正常代謝。",
+      "官網寫蠶豆蛋白補足胺基酸，有助組織修復與肌肉生長。",
+      "中華日報寫每日9公克粉末沖泡即飲，純素、無麩質。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "飽足、代謝或輕盈若寫成減重或治療疾病，有宣稱風險。目前讀到的是官網與新聞句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "艾蔻法官網",
+        "url": "https://www.arkopharma.com.tw/products/body-balance",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": ["待確認"],
+    "commonComplaints": ["待確認"],
+    "observedDate": "2026-12-30"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "艾蔻法官網",
+      "url": "https://www.arkopharma.com.tw/products/body-balance"
+    },
+    "discussionVolume": {
+      "summary": "官網這次標售完，沒有讀到星等或則數。沒有公布銷量。",
+      "source": "https://www.arkopharma.com.tw/products/body-balance"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-30"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網現價1920元、劃線2260元，這次標售完。"
+    ],
+    "adCreatives": [
+      {
+        "description": "中華日報2026-11-16寫上市體驗會把身體平衡配方融入日常飲品。",
+        "url": "https://www.cdns.com.tw/articles/1491373"
+      },
+      {
+        "description": "女子漾2026-11-16寫百香果沖泡粉，結合蛋白質、膳食纖維與鉻。",
+        "url": "https://woman.udn.com/woman/story/123165/9882096"
+      }
+    ],
+    "keyMessaging": "每日9公克，百香果風味的法式植萃身體平衡配方。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "ARKOFIT法式植萃身體平衡4合1配方",
+        "brand": "Arkopharma 艾蔻法",
+        "keyIngredients": "蠶豆蛋白、膳食纖維、鉻、朝鮮薊與檸檬馬鞭草、洛神花。每份毫克官網未標。",
+        "formFactor": "粉狀，270公克",
+        "price": "官網 TWD 1920",
+        "pricePerServing": "TWD 64",
+        "url": "https://www.arkopharma.com.tw/products/body-balance",
+        "isThisProduct": true
+      },
+      {
+        "name": "植物優蛋白營養配方",
+        "brand": "安怡",
+        "keyIngredients": "既有日報寫分離大豆蛋白與菊苣纖維，每份蛋白質15公克。菊苣纖維公克待確認。",
+        "formFactor": "粉狀，730公克",
+        "price": "既有日報全聯標價 TWD 1099",
+        "pricePerServing": "TWD 45.17",
+        "url": "https://pxbox.es.pxmart.com.tw/product/902377",
+        "isThisProduct": false
+      },
+      {
+        "name": "完膳營養素高蛋白EX",
+        "brand": "桂格完膳",
+        "keyIngredients": "品牌頁寫每瓶21公克蛋白質，並寫膳食纖維與鉻。纖維與鉻的每瓶含量這次沒有讀到。",
+        "formFactor": "飲品，237毫升",
+        "price": "momo 24入促銷價 TWD 1880",
+        "pricePerServing": "約 TWD 78.33",
+        "url": "https://www.momoshop.com.tw/product/15258159",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "沖泡粉",
+    "packSize": "罐裝270公克",
+    "servings": "30（每日9公克）",
+    "flavours": ["百香果"],
+    "variants": ["270公克罐"],
+    "packagingNotes": "官網寫法國原裝進口，附平匙。這次頁面標售完。",
+    "userExperience": "待確認。沒有讀到買家口味心得。官網寫百香果風味。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把每份蛋白質、膳食纖維與鉻的含量寫在台灣頁。官網有全成分，沒有每份毫克。",
+      "每日64元高於一般蛋白粉每份成本，需要把法國原裝與9公克小份量講清楚。",
+      "飽足與醣類代謝應停在營養補充句子，避免寫成減重。",
+      "同系列ARKORELAX已在前幾日日報，這款應用身體平衡而不是情緒配方來區隔。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.shoplineapp.com/media/image_clips/6a7c117ba39dd55342a7578a/original.jpg",
+      "localPath": "",
+      "caption": "艾蔻法台灣官網 ARKOFIT 身體平衡配方商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "中華日報艾蔻法登台",
+      "url": "https://www.cdns.com.tw/articles/1491373",
+      "publisher": "中華日報",
+      "channel": "launch_news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-11-16上市體驗會、ARKOFIT每日9公克與法國原裝。"
+    },
+    {
+      "title": "女子漾艾蔻法四大系列",
+      "url": "https://woman.udn.com/woman/story/123165/9882096",
+      "publisher": "udn女子漾",
+      "channel": "launch_news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "同日交叉百香果風味、蛋白質、膳食纖維與鉻。"
+    },
+    {
+      "title": "艾蔻法官網身體平衡配方",
+      "url": "https://www.arkopharma.com.tw/products/body-balance",
+      "publisher": "Arkopharma 艾蔻法",
+      "channel": "brand_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "全成分、1920元、30天份、食用方式與總代理。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-30",
+    "notes": "從2026-11-16登台新聞看到ARKOFIT，再對女子漾同日報導與台灣官網成分、價格。同品牌ARKORELAX前幾日已收，這款是不同配方。每份毫克官網沒有標。"
+  }
+}

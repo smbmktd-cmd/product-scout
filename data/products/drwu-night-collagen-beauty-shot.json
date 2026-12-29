@@ -1,0 +1,314 @@
+{
+  "id": "drwu-night-collagen-beauty-shot",
+  "example": false,
+  "names": {
+    "productZh": "晚安雙膠原胜肽飲",
+    "productEn": "無英文品名。官網、ELLE與@cosme都用中文品名，通路也寫晚安雙膠原胜肽SHOT。",
+    "brand": "DR.WU 達爾膚",
+    "formFactor": "drink",
+    "variant": "25毫升×7入，每份含GABA晚安錠2錠"
+  },
+  "vendor": {
+    "brandOwner": "達爾膚生醫科技股份有限公司。官網頁尾寫這個名稱，地址台北市中山區南京東路三段70號13樓。",
+    "manufacturer": "未知。ELLE 2026-08-14寫MADE IN KOREA，品牌頁寫攜手韓國大廠研發，沒有寫出工廠名。屈臣氏通路頁把原產地寫成台灣，與ELLE不一致。",
+    "taiwanImporterOrDistributor": "達爾膚生醫科技股份有限公司。品牌自有，屈臣氏頁把製造商名稱寫成這家。國產品牌、韓國製造。"
+  },
+  "launch": {
+    "launchDate": "2025-09-17",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/",
+      "https://www.drwu.com/pages/beauty-supplements-park-shin-hye-taiwan",
+      "https://www.cosme.net.tw/products/125385"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2025年9月17日ELLE與品牌頁寫Beauty Shot正式上市，2026年8月ELLE再寫晚安款拿到美妝之星，12月momo仍以990元販售。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/",
+        "signal": "ELLE 2025-09-17寫朴信惠出席記者會，三款雙膠原胜肽SHOT於9月17日正式上市，7入1380元。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/14400204",
+        "signal": "momo這次標即期品，效期至2028年4月，促銷價990元，市售價1380元。",
+        "observedDate": "2026-12-30"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.cosme.net.tw/products/125385",
+        "signal": "@cosme上市日期2025.09.17，指數3.9，心得3篇，人氣367。",
+        "observedDate": "2026-12-30"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國。ELLE 2026-08-14寫MADE IN KOREA。屈臣氏通路頁寫原產地台灣，兩邊不一致，產地待確認。",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "DR.WU官網",
+        "url": "https://www.drwu.com/products/drwu-night-calm-collagen-beauty-shot-x-7-servings",
+        "price": 990,
+        "currency": "TWD",
+        "packSize": "7入"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/14400204",
+        "price": 990,
+        "currency": "TWD",
+        "packSize": "7入"
+      }
+    ]
+  },
+  "price": {
+    "price": 1380,
+    "currency": "TWD",
+    "packSize": "7入",
+    "servings": 7,
+    "pricePerServing": 197.14,
+    "priceNote": "代表價用品牌頁與@cosme的7入1380元。每日1份，一盒7份，每份197.14元。官網與momo這次促銷價990元，每份約141.43元，未當代表價。momo這次標即期品。"
+  },
+  "formula": {
+    "fullIngredientList": "完整包裝成分表這次沒有讀到。品牌頁、ELLE與通路公開的成分如下。下飲：魚來源雙膠原蛋白胜肽6000毫克，含二胜肽與三胜肽，分子量低於500Da，並寫維生素C、彈力蛋白、玻尿酸與神經醯胺，莓果風味。上錠GABA晚安錠：GABA、色胺酸、維生素B6、維生素B12。每份為雙膠原胜肽飲25毫升1瓶加GABA晚安錠2錠。品牌寫全配方不含化學色素與香料。輔料順序待確認。",
+    "keyIngredients": [
+      {
+        "name": "雙膠原蛋白胜肽",
+        "brandedIngredient": "",
+        "amountPerServing": "6000毫克。品牌頁、ELLE與@cosme都寫每瓶25毫升含6000毫克，分子量小於500Da。"
+      },
+      {
+        "name": "GABA",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。品牌頁寫晚安錠含GABA。"
+      },
+      {
+        "name": "色胺酸",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。品牌頁寫晚安錠含色胺酸。"
+      },
+      {
+        "name": "維生素B6、維生素B12",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。品牌頁寫晚安錠搭配B6、B12。"
+      },
+      {
+        "name": "維生素C、彈力蛋白、玻尿酸、神經醯胺",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。品牌頁寫下飲添加這四項。"
+      }
+    ],
+    "suggestedUsage": "品牌頁寫打開上蓋取出錠劑，旋轉瓶頭蓋，搭配液體一同服用，可再搭配適量開水。ELLE寫每日1瓶。",
+    "allergensOrWarnings": "ELLE寫魚類來源。完整過敏原標示這次沒有讀到，寫待確認。品牌頁寫多食無益，食用前請詳見外盒。"
+  },
+  "positioning": {
+    "targetAudience": "生活忙碌、常熬夜或壓力大、想在睡前一次補充膠原與夜間營養的成年人。品牌頁把這款寫成晚安補給。",
+    "mainSellingPoints": [
+      "上錠下飲，GABA晚安錠搭配25毫升雙膠原胜肽飲",
+      "每瓶6000毫克雙膠原胜肽，分子量小於500Da",
+      "晚安錠寫GABA、色胺酸、B6與B12",
+      "莓果風味，品牌寫無腥味",
+      "朴信惠代言，2026年ELLE美妝之星露出"
+    ],
+    "marketingAngle": "把膠原飲做成睡前一瓶，上面放晚安錠、下面放膠原飲。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2025年9月17日由ELLE與品牌頁寫成正式上市，搜尋摘要也寫@cosme上市日期同一天，所以熱度來自醫美品牌跨入口服美容。市售價1380元、7入，每份約197.14元，高於天地合補微分子膠原美顏飲新聞通路價每包69.95元。差異是上錠下飲，晚安款把GABA、色胺酸與B6、B12放在錠劑，膠原飲另寫6000毫克與500Da。機會是劑型好理解，2026年8月又有ELLE美妝之星露出。風險是每份近197元不便宜，完整輔料表這次沒有抄到，且@cosme心得則數這次沒有對成同一個數字。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌頁寫GABA晚安錠補充夜間營養，有助舒緩情緒、調整作息，提升睡眠品質與修復效率。",
+      "品牌頁寫每瓶6000毫克雙膠原胜肽，分子量小於500Da。",
+      "品牌頁寫下飲添加維生素C、彈力蛋白、玻尿酸與神經醯胺。",
+      "ELLE寫清新莓果風味、無腥味，並寫MADE IN KOREA。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "幫助入睡、改善精神緊繃若寫成治療失眠或改善疾病，有療效宣稱風險。目前讀到的是品牌與媒體句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "@cosme",
+        "url": "https://www.cosme.net.tw/products/125385",
+        "rating": 3.9,
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/14400204",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "@cosme排行榜摘錄寫喝完有放鬆感，早上氣色較亮、肌膚較潤。",
+      "@cosme排行榜摘錄寫一盒七入剛好一週體驗，當成睡前儀式。",
+      "另一則摘錄寫在松本清遇到買一送一才入手。"
+    ],
+    "commonComplaints": [
+      "@cosme摘錄寫單價1380元不算便宜，買一送一比較容易下手。",
+      "這次沒有讀到穩定的負評則數，其餘抱怨寫待確認。"
+    ],
+    "observedDate": "2026-12-30"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/14400204"
+    },
+    "discussionVolume": {
+      "summary": "搜尋摘要寫@cosme人氣367、買過3。2026-11-30排行榜頁寫使用心得1篇，兩邊則數不一致，心得則數待確認。沒有公布銷量。",
+      "source": "https://www.cosme.net.tw/products/125385"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-30"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "朴信惠",
+        "platform": "品牌大使記者會與ELLE報導",
+        "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/"
+      }
+    ],
+    "promotions": [
+      "官網與momo這次促銷價990元，市售價1380元。",
+      "@cosme心得寫曾在松本清遇到買一送一。",
+      "momo這次把這款標成即期品，效期至2028年4月。"
+    ],
+    "adCreatives": [
+      {
+        "description": "ELLE 2025-09-17寫朴信惠出席Beauty Shot上市記者會，主打上錠下飲。",
+        "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/"
+      },
+      {
+        "description": "ELLE 2026-08-14寫晚安款獲得美妝之星抗老修護補給之星。",
+        "url": "https://www.elle.com/tw/beauty/skin/a73434828/drwu-beauty-shot-1786707585/"
+      }
+    ],
+    "keyMessaging": "睡前一瓶，GABA晚安錠搭配6000毫克雙膠原胜肽飲。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "晚安雙膠原胜肽飲",
+        "brand": "DR.WU 達爾膚",
+        "keyIngredients": "雙膠原胜肽6000毫克。GABA、色胺酸、B6、B12、維生素C、彈力蛋白、玻尿酸、神經醯胺含量未標。",
+        "formFactor": "飲品加錠劑，7入",
+        "price": "市售價 TWD 1380",
+        "pricePerServing": "TWD 197.14",
+        "url": "https://www.drwu.com/products/drwu-night-calm-collagen-beauty-shot-x-7-servings",
+        "isThisProduct": true
+      },
+      {
+        "name": "微分子膠原美顏飲",
+        "brand": "天地合補",
+        "keyIngredients": "既有日報寫每包膠原蛋白6000毫克，50毫升×20入。",
+        "formFactor": "飲品，20入",
+        "price": "新聞通路售價 TWD 1399",
+        "pricePerServing": "TWD 69.95",
+        "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Micromolecular-Collagen-Drink-50-ml-X-20-Pack/p/158885",
+        "isThisProduct": false
+      },
+      {
+        "name": "EXX水亮膠原美顏飲",
+        "brand": "天地合補",
+        "keyIngredients": "膠原蛋白含量這次沒有重抄，寫待確認。規格30毫升×6入。",
+        "formFactor": "飲品，6入",
+        "price": "momo單盒促銷價 TWD 399，市售價 TWD 669",
+        "pricePerServing": "促銷價約 TWD 66.5",
+        "url": "https://www.momoshop.com.tw/product/11392849",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "液態飲加錠劑",
+    "packSize": "25毫升×7入，每份晚安錠2錠",
+    "servings": "7（每日1份）",
+    "flavours": ["莓果"],
+    "variants": ["7入盒"],
+    "packagingNotes": "品牌頁寫上蓋放錠劑，旋轉瓶頭蓋後搭配液體服用。樂天屈臣氏頁寫淨重328.5公克。",
+    "userExperience": "@cosme心得寫莓果風味、方便攜帶，也有人寫帶一點藥感。這是通路心得，不是品牌保證。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "把GABA、色胺酸、B6、B12與維生素C的每份毫克寫清楚。品牌頁有列名稱，含量沒有標。",
+      "若要進入每日飲用，每份197.14元高於一般膠原飲，需要單瓶價或明確的每日成本溝通。",
+      "幫助入睡應停在營養補充句子，避免寫成改善失眠。",
+      "產地在ELLE與屈臣氏頁不一致，包裝應只留一個可核對的製造地。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://i1.momoshop.com.tw/1791285893/goodsimg/0014/400/204/14400204_R_m.webp",
+      "localPath": "",
+      "caption": "momo DR.WU晚安雙膠原胜肽飲商品頁主圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://hips.hearstapps.com/hmg-prod/images/drwu-cover-68c91aa141925.png",
+      "localPath": "",
+      "caption": "ELLE 2025-09-17上市報導所附產品圖。",
+      "source": "other",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "ELLE DR.WU Beauty Shot上市報導",
+      "url": "https://www.elle.com/tw/beauty/skin/a66117819/drwu-beauty-shot/",
+      "publisher": "ELLE Taiwan",
+      "channel": "launch_news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2025-09-17正式上市、朴信惠代言、7入1380元與晚安款成分。"
+    },
+    {
+      "title": "DR.WU Beauty Shot品牌頁",
+      "url": "https://www.drwu.com/pages/beauty-supplements-park-shin-hye-taiwan",
+      "publisher": "DR.WU",
+      "channel": "brand_site",
+      "accessed": "2026-12-30",
+      "whatItContributes": "記者會發表、6000毫克、晚安錠成分與建議用法。"
+    },
+    {
+      "title": "@cosme晚安雙膠原胜肽Shot",
+      "url": "https://www.cosme.net.tw/products/125385",
+      "publisher": "@cosme",
+      "channel": "buyer_review",
+      "accessed": "2026-12-30",
+      "whatItContributes": "搜尋摘要寫上市日期2025.09.17、指數3.9。排行榜頁寫使用心得1篇，則數待確認。"
+    },
+    {
+      "title": "momo晚安雙膠原胜肽飲7入",
+      "url": "https://www.momoshop.com.tw/product/14400204",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-30",
+      "whatItContributes": "促銷價990元、市售價1380元，並標即期品。"
+    },
+    {
+      "title": "ELLE 2026晚安雙膠原胜肽飲美妝之星",
+      "url": "https://www.elle.com/tw/beauty/skin/a73434828/drwu-beauty-shot-1786707585/",
+      "publisher": "ELLE Taiwan",
+      "channel": "launch_news",
+      "accessed": "2026-12-30",
+      "whatItContributes": "2026-08-14仍在溝通，並寫MADE IN KOREA。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-30",
+    "notes": "從ELLE 2025-09-17朴信惠上市報導看到晚安雙膠原胜肽飲，再對品牌頁、@cosme上市日期、momo售價與2026年ELLE露出。完整包裝成分表這次沒有讀到。同系列水光、亮妍這次不收。"
+  }
+}
