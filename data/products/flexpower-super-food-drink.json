@@ -1,0 +1,297 @@
+{
+  "id": "flexpower-super-food-drink",
+  "example": false,
+  "names": {
+    "productZh": "超植感蔬果輕食飲",
+    "productEn": "無英文品名。官網與PChome都用中文品名，品牌寫Flex Power飛跑。",
+    "brand": "飛跑 Flex Power",
+    "formFactor": "powder",
+    "variant": "20公克×10包，蔓越莓風味"
+  },
+  "vendor": {
+    "brandOwner": "台灣開廣股份有限公司。官網與PChome都寫這個廠商名稱。",
+    "manufacturer": "未知。官網與PChome寫廠商台灣開廣股份有限公司，沒有另寫工廠名。",
+    "taiwanImporterOrDistributor": "台灣開廣股份有限公司。官網地址新北市新店區寶橋路235巷14號5樓。這是台灣品牌，沒有另列代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-05",
+    "launchDateBasis": "social_post",
+    "launchDateSources": [
+      "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+      "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+      "https://dm0520.com/blog/post/flexpower"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年5月29日起有部落客試用招募，6月PChome已上架。12月官網優惠價1428元，PChome賣1510元。",
+    "trendSignals": [
+      {
+        "platform": "influencer",
+        "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+        "signal": "試用活動報名時間2026年5月29日到6月11日，試用產品寫價值1680元。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+        "signal": "PChome賣1510元、劃線1680元，並列完整內容物。商品圖時間戳換算為2026-06-02。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.flexpower.tw/products/super-food",
+        "signal": "官網優惠價1428元、劃線1680元，寫尚有庫存，有效日期2029年4月23日。",
+        "observedDate": "2026-12-31"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "飛跑官網",
+        "url": "https://www.flexpower.tw/products/super-food",
+        "price": 1428,
+        "currency": "TWD",
+        "packSize": "20公克×10包"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+        "price": 1510,
+        "currency": "TWD",
+        "packSize": "10包/盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1428,
+    "currency": "TWD",
+    "packSize": "20公克×10包",
+    "servings": 10,
+    "pricePerServing": 142.8,
+    "priceNote": "代表價用官網優惠價1428元，10包，每包142.8元。官網與試用活動寫建議售價或價值1680元。PChome這次1510元。官網寫每日1到3包，每日成本約142.8到428.4元。"
+  },
+  "formula": {
+    "fullIngredientList": "官網與PChome內容物相同：豌豆分離蛋白、難消化性麥芽糊精、蔓越莓果汁粉（砂糖、麥芽糊精、蔓越莓濃縮汁、香料、檸檬酸、檸檬酸鈉、紅甜菜汁、婀娜多色素、梔子藍色素）、香料、二氧化矽、卡姆果粉（維生素C、麥芽糊精、卡姆果粉）、SOD-36醱酵濃縮細粉（綜合蔬果濃縮粉（卡姆果、諾麗果、水蜜桃、荔枝、紅葡萄柚、紅葡萄、蘋果、黑棗、石榴、柳橙、番茄、紫蘿蔔、野櫻莓、蔓越莓、草莓、覆盆莓、櫻桃、黑醋栗、醋栗、白葡萄、胡蘿蔔、甘蔗、百香果、鳳梨、檸檬、綠花椰菜、芹菜、蘆筍、藍莓、楊梅、桑葚、梨子、芭樂、香蕉、枸杞、哈密瓜）、玉米來源可溶性纖維）、蔓越莓萃取物、地中海蔬果萃取物（麥芽糊精、綠茶萃取物、綜合水果汁與萃取物（山桑子、葡萄柚、木瓜、鳳梨、草莓、蘋果、杏桃、櫻桃、柳橙、黑醋栗）、綜合蔬菜汁與萃取物（青花菜、甘藍、洋蔥、大蒜、蘆筍、橄欖、黃瓜）、葡萄籽萃取物、葡萄皮萃取物、胡蘿蔔汁、番茄乾粉）、鳳梨萃取物（含鳳梨酵素）（鳳梨萃取物、麥芽糊精）。",
+    "keyIngredients": [
+      {
+        "name": "豌豆分離蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫每包7公克豌豆蛋白質"
+      },
+      {
+        "name": "膳食纖維",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫每包4.7公克"
+      },
+      {
+        "name": "綜合蔬果",
+        "brandedIngredient": "SOD-36",
+        "amountPerServing": "官網寫36種濃縮蔬果加21種地中海蔬果。各別毫克未標。"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。成分有卡姆果粉。"
+      },
+      {
+        "name": "鳳梨酵素",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。"
+      }
+    ],
+    "suggestedUsage": "官網寫每包加入150到200毫升常溫水、牛奶或豆漿，每日1到3包，請勿超過3包。不要用熱水。",
+    "allergensOrWarnings": "官網寫植物五辛素者可食用。懷孕或哺乳建議先諮詢醫師。PChome類型欄寫素食。完整過敏原若包裝另有標示，這次沒有讀到。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫外食族、上班族、久坐族、加班族與想控制飲食的人。",
+    "mainSellingPoints": [
+      "每包7公克豌豆蛋白",
+      "每包4.7公克膳食纖維",
+      "57種蔬果來源",
+      "蔓越莓風味，常溫水沖泡"
+    ],
+    "marketingAngle": "把蔬果、植物蛋白與纖維做成一包輕食飲，給外食來不及吃菜的人。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年5月29日已有試用招募，6月2日PChome商品圖已上傳，所以發表月寫2026-05，確切零售首日沒有單日新聞。官網1428元、10包，每包142.8元，每日若喝1包，高於許多單包蛋白飲。差異是同時寫7公克豌豆蛋白、4.7公克纖維與57種蔬果，不是單純高蛋白粉。機會是官網與PChome都看得到，試吃文也寫得出沖泡方式。風險是每包蛋白只有7公克，不能當成正餐，而且調節生理機能句子容易超出一般食品。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫4.7公克膳食纖維有助於排便順暢。",
+      "官網寫7公克豌豆蛋白，乳糖不耐者友善。",
+      "官網寫維生素C有助抗氧化與促進膠原蛋白形成。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調節生理機能、代謝推手若寫成治療，有宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "飛跑官網",
+        "url": "https://www.flexpower.tw/products/super-food",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "試用文寫沖泡後有細緻顆粒感、莓果風味，這是體驗文，不是通路評分。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-31"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "PChome 24h",
+      "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+    },
+    "discussionVolume": {
+      "summary": "試用活動招募10名。沒有讀到通路已售數。",
+      "source": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-31"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "試用部落客，姓名未完整公開",
+        "platform": "部落格",
+        "url": "https://dm0520.com/blog/post/flexpower"
+      }
+    ],
+    "promotions": [
+      "官網優惠價1428元，劃線1680元。",
+      "PChome這次1510元，劃線1680元。",
+      "2026年5月29日到6月11日有10名宅配試用招募。"
+    ],
+    "adCreatives": [
+      {
+        "description": "試用活動文案寫57種蔬果、膳食纖維與植物蛋白，外食族蔬菜吃不夠。",
+        "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw"
+      }
+    ],
+    "keyMessaging": "一包補蛋白，也補充沒吃到的蔬果。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "超植感蔬果輕食飲",
+        "brand": "飛跑 Flex Power",
+        "keyIngredients": "每包豌豆蛋白7公克、膳食纖維4.7公克，另有蔬果濃縮與鳳梨酵素。",
+        "formFactor": "粉狀，20公克×10包",
+        "price": "官網 TWD 1428",
+        "pricePerServing": "TWD 142.8",
+        "url": "https://www.flexpower.tw/products/super-food",
+        "isThisProduct": true
+      },
+      {
+        "name": "高蛋白五行精力湯",
+        "brand": "統欣生技",
+        "keyIngredients": "先前日報已收。這次沒有重讀每包蛋白與纖維克數。",
+        "formFactor": "粉狀，每包24公克",
+        "price": "先前日報 momo三盒組 TWD 2000。單盒價待確認。",
+        "pricePerServing": "待確認",
+        "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891",
+        "isThisProduct": false
+      },
+      {
+        "name": "純濃燕麥高蛋白全植水解燕麥粉",
+        "brand": "愛之味",
+        "keyIngredients": "先前日報已收。這次沒有重讀每份蛋白克數。",
+        "formFactor": "粉狀",
+        "price": "先前日報官網建議售價 TWD 499／650公克。",
+        "pricePerServing": "先前日報約 TWD 30.61",
+        "url": "https://pxbox.es.pxmart.com.tw/product/533254",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "10包/盒，每包20公克",
+    "servings": "10包。每日1到3包",
+    "flavours": ["蔓越莓"],
+    "variants": ["10包盒裝"],
+    "packagingNotes": "官網寫有效日期2029年4月23日、原產地台灣、吸濕可能結塊。PChome寫保存期限1095日。",
+    "userExperience": "2026-07-02試用文寫常溫水可攪勻，口感有沙沙纖維感，不是濃稠蛋白飲。這是體驗文，不是通路評分。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "每包只有7公克蛋白，若主打輕食，包裝應寫清楚不能取代正餐。",
+      "每包142.8元偏高，若做蔬果蛋白飲，要先對過單包蛋白飲的價格帶。",
+      "57種蔬果應同時標出每包實際蔬果粉重量，避免只寫種類數。",
+      "蔓越莓果汁粉含砂糖，營養標示應把糖量寫在通路文字區。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjI2OTQzL3Byb2R1Y3RzLzY2OTI2NTUwLzE3OTYxMTM0MTZfNTg3OGUwZmY0NjY3YmUwNzA4ZDMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f45efad71c91c504",
+      "localPath": "",
+      "caption": "飛跑官網超植感蔬果輕食飲商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBBZ5WA900K2JFI/000001_1780382133.jpg",
+      "localPath": "",
+      "caption": "PChome超植感蔬果輕食飲商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "飛跑超植感蔬果輕食飲試用招募",
+      "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+      "publisher": "口碑行銷",
+      "channel": "influencer",
+      "accessed": "2026-12-31",
+      "whatItContributes": "報名時間2026-05-29起，產品價值1680元，並列57種蔬果、7公克蛋白與4.7公克纖維。"
+    },
+    {
+      "title": "飛跑官網超植感蔬果輕食飲",
+      "url": "https://www.flexpower.tw/products/super-food",
+      "publisher": "飛跑保健專家",
+      "channel": "brand_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "完整成分、1428元、用法、台灣開廣與有效日期2029-04-23。"
+    },
+    {
+      "title": "PChome超植感蔬果輕食飲",
+      "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+      "publisher": "PChome 24h",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "1510元、完整內容物、保存期限1095日。商品圖時間戳換算為2026-06-02。"
+    },
+    {
+      "title": "大胃米粒試用文",
+      "url": "https://dm0520.com/blog/post/flexpower",
+      "publisher": "大胃米粒",
+      "channel": "influencer",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-07-02寫沖泡方式與沙沙口感。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2026-12-31",
+    "notes": "從2026-05-29試用招募追到官網成分與1428元、PChome 1510元與7月試用文。官網沒有寫上市日，所以上市月用試用開始的2026-05，並用PChome 6月商品圖交叉。製造廠名沒有讀到。"
+  }
+}

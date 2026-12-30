@@ -1,0 +1,287 @@
+{
+  "id": "nutribeauty-collagen-c-plus-2",
+  "example": false,
+  "names": {
+    "productZh": "膠原C PLUS 2.0 膠囊",
+    "productEn": "NutriBeauty Concentrated Collagen Complex。官網產品資料用這個英文。",
+    "brand": "妮萃美 NutriBeauty",
+    "formFactor": "capsule",
+    "variant": "180顆，含透明質酸鈉＋鋅"
+  },
+  "vendor": {
+    "brandOwner": "莫斯企業有限公司。官網寫妮萃美 NutriBeauty，地址台南市南區新孝路148巷33號。",
+    "manufacturer": "未知。官網寫台灣GMP認證廠製造，沒有寫出工廠名稱。",
+    "taiwanImporterOrDistributor": "莫斯企業有限公司。這是台灣自有品牌，官網沒有另列代理商。"
+  },
+  "launch": {
+    "launchDate": "2026-11-24",
+    "launchDateBasis": "social_post",
+    "launchDateSources": [
+      "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+      "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+      "https://www.momoshop.com.tw/product/11908620"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": true,
+    "originalLaunch": "待確認。品牌貼文寫膠原C升級，舊款妮兒膠原C錠PLUS的台灣上市日這次沒有核到單日。"
+  },
+  "trend": {
+    "whyTrending": "品牌2026年10月開放預購，11月24日貼文寫現貨到倉。12月官網仍標現貨，會員價1180元。",
+    "trendSignals": [
+      {
+        "platform": "facebook",
+        "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+        "signal": "品牌粉專鏡像頁2026-11-24寫整箱膠原C PLUS 2.0到倉庫，不用再等預購。10月7日貼文寫預購與預計11月中旬出貨。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+        "signal": "官網寫現貨、會員價1180元、劃線1980元，並列完整成分與每日含量。頁面最後更新2026/12/10。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/11908620",
+        "signal": "momo搜尋摘要寫180顆促銷價1180元，限時折後1121元，市售價1980元。",
+        "observedDate": "2026-12-31"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "妮萃美官網",
+        "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+        "price": 1180,
+        "currency": "TWD",
+        "packSize": "180顆"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/11908620",
+        "price": 1180,
+        "currency": "TWD",
+        "packSize": "180顆"
+      },
+      {
+        "platform": "妮萃美官網5日包",
+        "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-5d",
+        "price": 249,
+        "currency": "TWD",
+        "packSize": "30顆"
+      }
+    ]
+  },
+  "price": {
+    "price": 1180,
+    "currency": "TWD",
+    "packSize": "180顆",
+    "servings": 30,
+    "pricePerServing": 39.33,
+    "priceNote": "代表價用官網會員價1180元，每日6粒、一瓶30份，每份約39.33元。官網劃線1980元。momo搜尋摘要促銷價1180元、限時折後1121元。5日包30顆249元。這次官網又寫首批現貨售完即轉預購，預計2027年1月初出貨。"
+  },
+  "formula": {
+    "fullIngredientList": "官網：膠原蛋白粉（牛）、維生素C粉、流行鏈球菌發酵物（含透明質酸鈉）、複合甘胺酸鋅（甘胺酸鋅、胺基乙酸、檸檬酸、二氧化矽）。膠囊成分：明膠、甘油、硫酸月桂酯鈉、純水。官網寫不含大豆、小麥、乳糖、人工香料。",
+    "keyIngredients": [
+      {
+        "name": "膠原蛋白粉（牛）",
+        "brandedIngredient": "VERISOL",
+        "amountPerServing": "每日6粒2500毫克"
+      },
+      {
+        "name": "透明質酸鈉",
+        "brandedIngredient": "",
+        "amountPerServing": "每日6粒，流行鏈球菌發酵物80毫克"
+      },
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "每日6粒82毫克"
+      },
+      {
+        "name": "鋅",
+        "brandedIngredient": "Albion甘胺酸鋅",
+        "amountPerServing": "每日6粒15毫克。複合甘胺酸鋅75毫克"
+      }
+    ],
+    "suggestedUsage": "官網寫每日2次，每次3粒，每日6粒，請勿超過。搭配冷溫開水，飯前飯後皆可。",
+    "allergensOrWarnings": "官網寫含牛來源膠原蛋白與明膠膠囊，不建議素食者。孕婦、哺乳期婦女建議先諮詢專業人士。開封後3個月內食用完畢。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫想從日常飲食補充膠原蛋白、玻尿酸、維生素C與鋅的成人，特別是外食、作息不規律、想把保養簡化成一瓶的人。",
+    "mainSellingPoints": [
+      "VERISOL膠原胜肽每日2500毫克",
+      "透明質酸鈉每日80毫克",
+      "維生素C 82毫克、鋅15毫克",
+      "台灣製造，180顆30日份"
+    ],
+    "marketingAngle": "把膠原、玻尿酸、維生素C與鋅做成一瓶膠囊，主打不用分開買。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年10月由品牌貼文開放預購，11月24日貼文寫現貨到倉，12月官網與momo仍看得到。官網1180元、30日份，每日約39.33元，落在台灣複方膠原膠囊的中價帶。差異是同時標出VERISOL 2500毫克、玻尿酸80毫克、維生素C 82毫克與鋅15毫克，舊款妮兒膠原C錠是另一套生物素配方。機會是含量寫得清楚，還有249元的5日包。風險是官網這次又寫現貨售完即轉預購，而且青春美麗、養顏美容句子容易超出營養補充。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫維生素C有助於膠原蛋白形成、具抗氧化作用。",
+      "官網寫Albion甘胺酸鋅增進皮膚健康。",
+      "官網寫透明質酸鈉與膠原一起，青春美麗、養顏美容。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "青春美麗、養顏美容若寫成改善皮膚疾病，有宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "妮萃美官網",
+        "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/11908620",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到買家評價文字。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-31"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "妮萃美官網",
+      "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+    },
+    "discussionVolume": {
+      "summary": "沒有讀到官網或momo的評價則數。品牌貼文寫首批預購限量100組，這是預購名額，不是已售數。",
+      "source": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-31"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網180顆會員價1180元，劃線1980元。",
+      "官網5日包30顆249元。",
+      "品牌2026-11-24貼文寫黑五買一送一，1瓶加1袋1180元，活動到11月29日。",
+      "momo搜尋摘要寫限時折後1121元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌2026-10-07貼文寫膠原C升級，膠原胜肽、維生素C、玻尿酸與甘胺酸鋅。",
+        "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E"
+      }
+    ],
+    "keyMessaging": "4合1複方，膠原、玻尿酸、維生素C與鋅一瓶補齊。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "膠原C PLUS 2.0 膠囊",
+        "brand": "妮萃美 NutriBeauty",
+        "keyIngredients": "每日膠原蛋白2500毫克、透明質酸鈉80毫克、維生素C 82毫克、鋅15毫克。",
+        "formFactor": "膠囊，180顆",
+        "price": "官網 TWD 1180",
+        "pricePerServing": "TWD 39.33",
+        "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+        "isThisProduct": true
+      },
+      {
+        "name": "每日煥采C膠原粉",
+        "brand": "葡萄王",
+        "keyIngredients": "先前日報：4公克×30包。這次沒有重讀每包膠原毫克。",
+        "formFactor": "粉狀，30包",
+        "price": "先前日報官網 TWD 1380／30包。這次沒有重載。",
+        "pricePerServing": "1380/30，約 TWD 46",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "isThisProduct": false
+      },
+      {
+        "name": "膠原蛋白胜肽升級版",
+        "brand": "sakuyo",
+        "keyIngredients": "先前日報寫每包膠原蛋白5000毫克、維生素C 100毫克。",
+        "formFactor": "粉狀，30包",
+        "price": "先前日報市售價 TWD 1790／30包。這次沒有重載。",
+        "pricePerServing": "TWD 59.67",
+        "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "180顆瓶裝，另有30顆袋裝",
+    "servings": "30份，每日6粒",
+    "flavours": [],
+    "variants": ["180顆瓶裝", "30顆5日隨身包"],
+    "packagingNotes": "官網寫台灣製造、避免高溫潮濕、開封後3個月內食用完畢。",
+    "userExperience": "待確認。這次沒有讀到吞嚥或氣味的買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "每日6粒對部分人偏多，若做複方膠囊，可評估是否能把每日粒數降下來。",
+      "官網已寫出現貨售完轉預購，上市溝通要把可供貨狀態寫清楚。",
+      "每日約39.33元低於先前日報的葡萄王膠原粉約46元，價格可以對這個區間。",
+      "養顏美容應停在營養補充句子。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5NTYvcHJvZHVjdHMvNzI3MzU5MTAvMTc5Mzk1NTQ3Ml9lNDZjZTc1NDAzZTQ5ODY2NjFjZS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=cc051cca838b5b51",
+      "localPath": "",
+      "caption": "妮萃美官網膠原C PLUS 2.0商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "妮萃美粉專貼文鏡像",
+      "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+      "publisher": "妮萃美 NutriBeauty",
+      "channel": "social",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-10-07預購、10-16預計11月初上市、11-24現貨到倉。這是粉專內容的鏡像頁。"
+    },
+    {
+      "title": "妮萃美膠原C PLUS 2.0官網",
+      "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+      "publisher": "妮萃美 NutriBeauty",
+      "channel": "brand_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "完整成分、每日含量、1180元、用法與莫斯企業。頁面更新2026-12-10。"
+    },
+    {
+      "title": "妮萃美5日隨身包",
+      "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-5d",
+      "publisher": "妮萃美 NutriBeauty",
+      "channel": "brand_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "搜尋摘要寫30顆249元，頁面標新品上市。"
+    },
+    {
+      "title": "momo膠原C PLUS 2.0",
+      "url": "https://www.momoshop.com.tw/product/11908620",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "搜尋摘要寫促銷價1180元、折後1121元。直接讀取沒有成功。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2026-12-31",
+    "notes": "從品牌粉專鏡像頁看到10月預購與11月24日現貨，再對官網成分、含量與1180元，以及momo售價。10月貼文寫的是預購，所以上市日用11月24日現貨貼文。舊款妮兒膠原C錠的上市日沒有核到，原上市時間寫待確認。官網這次又寫現貨售完即轉預購。"
+  }
+}

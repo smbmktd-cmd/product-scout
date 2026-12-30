@@ -2,6 +2,1570 @@
   "days": [
     {
       "channelsCovered": [
+        "news",
+        "social",
+        "influencer",
+        "ecommerce"
+      ],
+      "date": "2026-12-31",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2026-12-31往回3年內。主管道是新聞、社群、網紅、電商。LIVELING輕盈鳳梨醋飲是華資粧業2026-10-15登台新聞，樂天頁更新時間寫20261003，兩則都在10月但不是同一天，所以上市日寫2026-10。完整成分抄momo搜尋摘要，代表價用momo 299元。AceBiome BNR17 TS是妞新聞2026-11-05台灣引進稿，品牌9月28日寫10月預定上市，所以上市日寫2026-11。台灣完整成分表沒有抄到，代表價用momo 949元。妮萃美膠原C PLUS 2.0是品牌2026-11-24現貨貼文，官網有完整成分與1180元；10月貼文仍是預購。飛跑超植感蔬果輕食飲是2026-05-29試用招募，PChome商品圖在2026-06-02，官網有完整成分與1428元。大研頂級葉黃素山桑子機能凍是官網商品圖2026-05-15，自由財經2026-06-04寫已推出，PChome有完整成分與790元。同品牌精華飲前幾日已收，這款是果凍。未列入：比菲多益生菌顆粒粉包仍只有品牌2026-03-27一則帶日期來源。康寶美味高蛋白粉全聯首次出現2026-12-03，小三美日效期回推製造約在2026-04，日期仍對不成，完整成分表也沒有抄到。MezameLife伏甯8月預告與12月新聞對不成同一天。妮萃美三合一養妍膠原益生菌官網仍寫預計12月中旬出貨。傑樂I'm醫研九新聞寫2012年已引進膠原三肽，不是近期首發。桂格高蛋白高鈣極細純黑芝麻粉仍沒有品牌上市日。威德輕暢酵素飲與酵素安睡飲仍缺近期首發日或完整成分。好好生醫燕窩酸益生菌與NISORO鳳梨酵素飲是既有長銷。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "輕盈管理、大餐後解膩若寫成減重或治療，有宣稱風險。目前讀到的是通路與新聞句子。",
+            "claimedBenefits": [
+              "momo寫大餐後解膩首選、低卡低糖少負擔。",
+              "華資粧業新聞寫酸甜好入口，一天1到2包。",
+              "樂天搜尋摘要寫單包熱量約2.2大卡、糖分約0.2公克。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "LIVELING",
+                "formFactor": "液態隨身包，15毫升×10包",
+                "isThisProduct": true,
+                "keyIngredients": "鳳梨醋、香蜂草、普洱茶。樂天搜尋摘要寫每包鳳梨發酵醋7500毫克。",
+                "name": "輕盈鳳梨醋飲",
+                "price": "momo TWD 299／10包",
+                "pricePerServing": "TWD 29.9",
+                "url": "https://www.momoshop.com.tw/product/15828386"
+              },
+              {
+                "brand": "TEAZEN 茶禪",
+                "formFactor": "粉狀，30包",
+                "isThisProduct": false,
+                "keyIngredients": "屈臣氏頁寫5公克×30包。先前日報寫每包蘋果醋粉1500毫克，台灣中文成分全文當時沒有抄到。",
+                "name": "蘋果醋粉",
+                "price": "屈臣氏這次標價 TWD 459",
+                "pricePerServing": "459/30，約 TWD 15.3",
+                "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+              },
+              {
+                "brand": "十全／台糖",
+                "formFactor": "瓶裝飲品",
+                "isThisProduct": false,
+                "keyIngredients": "先前TEAZEN日報寫的瓶裝果醋，這次沒有重抄成分。",
+                "name": "十全果醋與台糖果醋",
+                "price": "先前日報寫十全比價頁約 TWD 256、台糖PChome約 TWD 198。這次沒有重載。",
+                "pricePerServing": "待確認",
+                "url": "https://www.findprice.com.tw/g/%E6%9E%9C%E9%86%8B%E9%A3%B2"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "台灣通路頁把每包鳳梨醋毫克與完整營養標示寫在文字區，不要只放在說明圖。",
+              "每包29.9元高於TEAZEN醋粉每包約15.3元，若要做隨身醋飲，價格要先對過粉劑。",
+              "液態15毫升與粉劑是不同劑型，開發時不要把兩者的沖泡水量寫成同一套。",
+              "輕盈與解膩應停在飲食搭配句子，不要寫成減重。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從華資粧業2026-10-15登台新聞追到momo成分與價格、屈臣氏標價與樂天製造商摘要。樂天頁更新時間20261003早於新聞日，所以上市日只寫到2026-10，不寫成10月15日單日。台灣買家評價與已售數沒有讀到。成分全文來自momo搜尋摘要，因為直接讀momo與樂天沒有成功。",
+            "scoutDate": "2026-12-31"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "momo成分寫鳳梨。完整過敏原警語這次沒有讀到包裝全文，寫待確認。",
+            "fullIngredientList": "麝香葡萄風味，抄自momo組合頁搜尋摘要：鳳梨醋（鳳梨）、水、香蜂草萃取粉、麝香葡萄香料、麝香葡萄濃縮液、普洱茶萃取粉、檸檬酸。食品添加物：甜味劑（蔗糖素）、甜味劑（醋磺內酯鉀）。梅子風味把麝香葡萄香料與濃縮液換成梅子香料與梅子濃縮液。這次直接讀momo頁被拒，全文來自搜尋摘要。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "樂天搜尋摘要寫每包7500毫克鳳梨發酵生醋精華。momo成分表只寫鳳梨醋（鳳梨），沒有另標毫克。",
+                "brandedIngredient": "",
+                "name": "鳳梨發酵醋"
+              },
+              {
+                "amountPerServing": "含量未標。樂天搜尋摘要寫20倍濃縮檸檬香蜂草。",
+                "brandedIngredient": "",
+                "name": "香蜂草萃取粉"
+              },
+              {
+                "amountPerServing": "含量未標。",
+                "brandedIngredient": "",
+                "name": "普洱茶萃取粉"
+              }
+            ],
+            "suggestedUsage": "華資粧業新聞寫每包加入約60毫升常溫水、冰水或氣泡水稀釋，一天1到2包。momo梅子風味頁搜尋摘要也寫加入60毫升冷水、常溫水或冰氣泡水。"
+          },
+          "id": "liveling-pineapple-cider-vinegar",
+          "images": [
+            {
+              "caption": "華資粧業新聞頁的LIVELING輕盈鳳梨醋飲圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://www.wsbeauty.com.tw/images/brands/liveling/liveling.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-10",
+            "launchDateBasis": "brand_pr",
+            "launchDateSources": [
+              "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch",
+              "https://www.wsbeauty.com.tw/news",
+              "https://www.rakuten.com.tw/shop/watsons/product/333142/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "15毫升×10包",
+                "platform": "momo",
+                "price": 299,
+                "url": "https://www.momoshop.com.tw/product/15828386"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "15毫升×10包",
+                "platform": "屈臣氏",
+                "price": 349,
+                "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "15毫升×10包",
+                "platform": "樂天屈臣氏直營店",
+                "price": 349,
+                "url": "https://www.rakuten.com.tw/shop/watsons/product/333142/"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年10月由華資粧業新聞寫正式登台，12月momo與屈臣氏仍看得到兩款口味。momo單盒299元、10包，每包29.9元，落在台灣隨身果醋與醋粉的中價帶。和已收錄的TEAZEN蘋果醋粉比，這款是液態鳳梨醋，不是粉末，口味也改成麝香葡萄與梅子。機會是屈臣氏、momo與新聞都寫得到蝦皮，劑型好理解。風險是樂天頁更新時間寫20261003，比新聞的10月15日早，確切上架日還沒有對成同一天，而且輕盈管理句子容易超出一般食品。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "華資粧業2026-10-15新聞用韓國Olive Young人氣果醋、不用飛韓國補貨來寫登台。",
+                "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "韓國人氣鳳梨醋，撕開一包加水就能喝。",
+            "promotions": [
+              "momo單組299元，2組449元，3組629元。",
+              "屈臣氏標價349元，買2件每件300元。",
+              "特物情報局寫屈臣氏2026-12-06到12-13特價299元，該檔已結束。"
+            ]
+          },
+          "names": {
+            "brand": "LIVELING",
+            "formFactor": "liquid",
+            "productEn": "無英文品名。華資粧業新聞、屈臣氏與momo都用中文品名輕盈鳳梨醋飲，品牌寫LIVELING。",
+            "productZh": "輕盈鳳梨醋飲",
+            "variant": "15毫升×10包，麝香葡萄風味"
+          },
+          "packaging": {
+            "flavours": [
+              "麝香葡萄",
+              "梅子"
+            ],
+            "formFactor": "liquid",
+            "packSize": "15毫升×10包，盒裝。momo寫150公克",
+            "packagingNotes": "momo寫產地韓國、保存期限2年、陰涼處保存。樂天搜尋摘要寫麝香葡萄款製造日期2026/08/04。",
+            "servings": "10包。新聞寫一天1到2包",
+            "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。新聞與通路寫酸甜、可加氣泡水，這是品牌句子。",
+            "variants": [
+              "15毫升×10包麝香葡萄",
+              "15毫升×10包梅子"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.momoshop.com.tw/product/15828386",
+              "summary": "沒有讀到台灣通路的已售數或討論則數。樂天搜尋摘要的4.8分與32809則比較像店家評分，不寫成本品銷量。"
+            },
+            "observedDate": "2026-12-31",
+            "rankings": [
+              {
+                "list": "搜尋摘要把3入組梅子風味放在館長推薦TOP30熱銷，名次沒有讀到",
+                "platform": "momo",
+                "rank": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15852407"
+              }
+            ],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15828386"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "15毫升隨身包，加水或氣泡水就能喝",
+              "麝香葡萄與梅子兩款口味",
+              "通路寫單包低卡低糖",
+              "韓國Olive Young話題果醋，2026年10月由華資粧業引進"
+            ],
+            "marketingAngle": "把韓國果醋做成撕開就能加水的隨身包，主打大餐後解膩與低負擔。",
+            "targetAudience": "新聞寫辦公室、外食與聚餐後想喝酸甜飲的人，也寫平常不習慣直接喝醋的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "15毫升×10包",
+            "price": 299,
+            "priceNote": "代表價用momo搜尋摘要的單組299元，一盒10包，每包29.9元。新聞寫一天1到2包，每日成本約29.9到59.8元。屈臣氏與樂天搜尋摘要標價349元，買2件每件300元。特物情報局寫屈臣氏2026-12-06到12-13曾特價299元，該檔已結束。",
+            "pricePerServing": 29.9,
+            "servings": 10
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到台灣買家的完整評價文字。"
+            ],
+            "observedDate": "2026-12-31",
+            "platforms": [
+              {
+                "platform": "屈臣氏",
+                "rating": "待確認",
+                "ratingCount": "搜尋摘要在麝香葡萄旁寫(1)，梅子旁也寫(1)，不能當成完整評分",
+                "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15828386"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_pr",
+              "publisher": "華資粧業",
+              "title": "華資粧業LIVELING登台新聞",
+              "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch",
+              "whatItContributes": "2026-10-15寫正式登台、兩款口味與屈臣氏、momo、蝦皮通路。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_site",
+              "publisher": "華資粧業",
+              "title": "華資粧業最新消息列表",
+              "url": "https://www.wsbeauty.com.tw/news",
+              "whatItContributes": "列表把同一則新聞標成2026年10月15日。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo輕盈鳳梨醋飲麝香葡萄風味",
+              "url": "https://www.momoshop.com.tw/product/15828386",
+              "whatItContributes": "搜尋摘要寫單組299元。頁面這次直接讀取沒有成功。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo梅子風味3入組成分",
+              "url": "https://www.momoshop.com.tw/product/15852407",
+              "whatItContributes": "搜尋摘要寫梅子風味完整成分、華資粧業進口與每包約1.8大卡。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "樂天市場",
+              "title": "樂天屈臣氏直營店麝香葡萄風味",
+              "url": "https://www.rakuten.com.tw/shop/watsons/product/333142/",
+              "whatItContributes": "搜尋摘要寫349元、每包7500毫克、製造商F&L Corporation Inc.、頁面更新時間20261003。直接讀取被拒。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "屈臣氏",
+              "title": "屈臣氏Liveling品牌頁",
+              "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling",
+              "whatItContributes": "搜尋摘要寫兩款標價349元。直接讀取逾時。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-31",
+                "platform": "google",
+                "signal": "華資粧業2026-10-15寫輕盈鳳梨醋飲正式登台，麝香葡萄與梅子兩款，屈臣氏、momo、蝦皮都買得到。",
+                "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "momo",
+                "signal": "momo搜尋摘要寫麝香葡萄風味單組299元，2組449元，3組629元。",
+                "url": "https://www.momoshop.com.tw/product/15828386"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "other",
+                "signal": "屈臣氏品牌頁搜尋摘要寫兩款標價349元，買2件每件300元。",
+                "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling"
+              }
+            ],
+            "whyTrending": "2026年10月華資粧業寫韓國果醋正式登台，屈臣氏、momo與蝦皮都能買。12月momo單盒仍賣299元，屈臣氏標價349元。"
+          },
+          "vendor": {
+            "brandOwner": "LIVELING。華資粧業2026-10-15新聞寫這是韓國Olive Young人氣果醋品牌。",
+            "manufacturer": "F&L Corporation Inc.。樂天屈臣氏直營店搜尋摘要寫製造商名稱，地址在韓國京畿道抱川市。這次直接讀樂天頁被拒，製造商文字來自搜尋摘要。",
+            "taiwanImporterOrDistributor": "華資粧業股份有限公司。momo組合頁寫國內負責廠商與進口商，地址台北市中正區寶慶路37號5樓。新聞頁版權也是華資粧業。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "狀態管理、體態或體脂肪若寫成減重療效，有宣稱風險。韓國機能說法不能直接當成台灣核准。",
+            "claimedBenefits": [
+              "妞新聞寫100億活菌補給，搭配益生元及鋅，作為日常營養補給。",
+              "代理關於頁寫標示營養機能為幫助狀態管理、改變細菌叢生態、幫助維持消化道機能。",
+              "品牌英文稿寫BNR17在韓國取得體脂肪相關個別認可，並寫明這不自動等於台灣認定。妞新聞也寫韓國認可與台灣規範不同。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "AceBiome 依施碧恩",
+                "formFactor": "粉狀，2公克×14條",
+                "isThisProduct": true,
+                "keyIngredients": "每條BNR17 100億CFU，半乳寡糖、菊糖。鋅的台灣毫克待確認。",
+                "name": "BNR17 TS 小綠盒益生菌",
+                "price": "momo TWD 949／14條",
+                "pricePerServing": "TWD 67.79",
+                "url": "https://www.momoshop.com.tw/product/15754213"
+              },
+              {
+                "brand": "威德",
+                "formFactor": "粗顆粒，30包",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫14種複合活菌，出廠菌數這次沒有重抄。3公克×30包。",
+                "name": "益生菌",
+                "price": "官網這次優惠售價 TWD 435",
+                "pricePerServing": "435/30，約 TWD 14.5",
+                "url": "https://www.weider.tw/zh-TW/products/probiotics-30"
+              },
+              {
+                "brand": "FJ豐傑生醫",
+                "formFactor": "粉狀",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報已收。這次沒有重讀每包菌數。",
+                "name": "712D益生菌-克菲爾PLUS",
+                "price": "待確認。這次沒有重載售價。",
+                "pricePerServing": "待確認",
+                "url": "https://www.fjb100.com/products/probiotics"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "台灣通路應公開完整成分表與鋅的毫克，不要只寫益生菌、半乳寡糖、菊糖。",
+              "momo 949元與代理官網1979元差距大，對外價格要先固定一個代表通路。",
+              "每條約67.79元高於國民益生菌，若做單一菌株，要把菌株代號與保證菌數寫清楚。",
+              "韓國體脂肪說法不要直接搬到台灣包裝。"
+            ]
+          },
+          "discovery": {
+            "channel": "news",
+            "notes": "從妞新聞2026-11-05台灣引進稿追到品牌9月28日出貨稿、虹淐代理頁與momo售價。韓國稿寫10月預定上市，10月8日轉載仍寫預定，所以台灣上市月用11月新聞，不寫成10月已確認開賣。台灣完整成分表沒有抄到，鋅的台灣毫克寫待確認。momo頁直接讀取沒有成功，價格與成分摘要來自搜尋。",
+            "scoutDate": "2026-12-31"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "momo單盒摘要寫葷食，2盒與4盒摘要寫蛋奶素，兩邊不一致，過敏原寫待確認。妞新聞寫本產品為一般食品。",
+            "fullIngredientList": "台灣包裝完整成分表這次沒有抄到。momo搜尋摘要只寫成份：益生菌、半乳寡糖、菊糖、其它。妞新聞寫配方含標示100億CFU活菌，並搭配益生元及鋅，實際含量應以台灣包裝為準。韓國申報資料寫每2公克益生菌100億CFU、鋅2.55毫克，那是韓國標示，不抄成台灣含量。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "品牌稿與妞新聞都寫每條100億CFU。",
+                "brandedIngredient": "BNR17",
+                "name": "加氏乳桿菌BNR17"
+              },
+              {
+                "amountPerServing": "含量未標。momo摘要有列這個成分。",
+                "brandedIngredient": "",
+                "name": "半乳寡糖"
+              },
+              {
+                "amountPerServing": "含量未標。momo摘要有列這個成分。",
+                "brandedIngredient": "",
+                "name": "菊糖"
+              },
+              {
+                "amountPerServing": "妞新聞寫配方有鋅，台灣毫克沒有讀到。韓國申報寫2.55毫克，不當作台灣標示。",
+                "brandedIngredient": "",
+                "name": "鋅"
+              }
+            ],
+            "suggestedUsage": "代理關於頁寫每天一條，睡前或空腹。妞新聞寫搭配適量水分食用。韓國申報寫1日1回、1回1包，那是韓國用法。"
+          },
+          "id": "acebiome-bnr17-ts-probiotic",
+          "images": [
+            {
+              "caption": "妞新聞2026-11-05稿的產品相關圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "other",
+              "url": "https://imgs.niusnews.com/upload/posts/posts_image3_142446_1793868235.jpg"
+            },
+            {
+              "caption": "虹淐代理關於頁的AceBiome圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn.cybassets.com/media/W1siZiIsIjM2NTEwL2F0dGFjaGVkX3Bob3Rvcy8xNzg5NTMzMTMxX0FjZUJpb21lLmpwZy5qcGVnIl1d.jpeg?sha=85cec0245965bb9a"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11",
+            "launchDateBasis": "news_report",
+            "launchDateSources": [
+              "https://www.niusnews.com/=P3qjujj00",
+              "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6",
+              "https://www.momoshop.com.tw/product/15754213"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "韓國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "2公克×14條",
+                "platform": "momo",
+                "price": 949,
+                "url": "https://www.momoshop.com.tw/product/15754213"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "2公克×14條",
+                "platform": "虹淐代理官網",
+                "price": 1979,
+                "url": "https://www.hcefoodtrade.com.tw/products/acebiome-%E4%BE%9D%E6%96%BD%E7%A2%A7%E6%81%A9-%E9%9F%93%E5%9C%8B%E5%B0%88%E5%88%A9-bnr-17-%E7%9B%8A%E7%94%9F%E8%8F%8C"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年9月由品牌宣布首批出貨，10月新聞仍寫預定上市，台灣帶日期的引進稿是11月5日，所以台灣上市月寫2026-11。momo單盒949元、14條，每條約67.79元，高於威德益生菌官網每包約14.5元，也高於許多30包國民益生菌。差異是單一菌株BNR17，不是多菌株粉包，而且代理官網1979元和momo價差很大。機會是進口新品、菌株故事清楚，momo已經看得到。風險是台灣完整成分表沒有抄到，韓國的體脂肪機能說法不能直接寫進台灣文案，而且葷食與蛋奶素標示互相矛盾。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "妞新聞2026-11-05用小綠盒、台灣專屬配方與金喜善日常補充來寫引進。",
+                "url": "https://www.niusnews.com/=P3qjujj00"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "金喜善",
+                "platform": "新聞稿轉述",
+                "url": "https://www.niusnews.com/=P3qjujj00"
+              }
+            ],
+            "keyMessaging": "韓國BNR17，台灣專屬小綠盒，每條100億。",
+            "promotions": [
+              "momo單盒949元，2盒1899元，4盒3599元。",
+              "代理官網搜尋摘要標價1979元，劃線2598元。"
+            ]
+          },
+          "names": {
+            "brand": "AceBiome 依施碧恩",
+            "formFactor": "powder",
+            "productEn": "BNR17 TS。品牌英文稿與momo品名都用這個代號，沒有另寫完整英文商品名。",
+            "productZh": "BNR17 TS 小綠盒益生菌",
+            "variant": "2公克×14條"
+          },
+          "packaging": {
+            "flavours": [
+              "青蘋果"
+            ],
+            "formFactor": "powder",
+            "packSize": "2公克×14條，一盒28公克",
+            "packagingNotes": "妞新聞寫一撕即開的粉末小包裝，常溫。momo摘要寫常溫保存。",
+            "servings": "14條。代理頁寫每天一條",
+            "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。新聞寫淡淡青蘋果香，這是品牌資料。",
+            "variants": [
+              "單盒14條",
+              "2盒",
+              "4盒"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.niusnews.com/=P3qjujj00",
+              "summary": "沒有讀到momo已售數或評價則數。品牌稿寫的2500萬盒是韓國相關產品累積，不是台灣這款的銷量。"
+            },
+            "observedDate": "2026-12-31",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15754213"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "台灣專屬BNR17 TS，每條100億CFU",
+              "2公克×14條小綠盒，青蘋果香",
+              "搭配半乳寡糖與菊糖",
+              "韓國品牌，虹淐企業代理"
+            ],
+            "marketingAngle": "用韓國母乳來源菌株與小綠盒，打台灣線上通路的狀態管理益生菌。",
+            "targetAudience": "momo摘要寫男、女、成年、銀髮族。代理頁寫日常狀態管理與消化道保養。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "2公克×14條",
+            "price": 949,
+            "priceNote": "代表價用momo搜尋摘要的單盒949元，14條，每條約67.79元。代理官網搜尋摘要標價1979元、劃線2598元，和momo價差很大，不拿來當代表成交價。韓國申報寫每日1條，所以每條可視為一日份。",
+            "pricePerServing": 67.79,
+            "servings": 14
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到台灣買家評價。"
+            ],
+            "observedDate": "2026-12-31",
+            "platforms": [
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/15754213"
+              },
+              {
+                "platform": "虹淐代理官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.hcefoodtrade.com.tw/pages/about-us"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "launch_news",
+              "publisher": "妞新聞",
+              "title": "妞新聞BNR17 TS台灣專屬配方",
+              "url": "https://www.niusnews.com/=P3qjujj00",
+              "whatItContributes": "2026-11-05寫台灣專屬版本、100億CFU、益生元及鋅、青蘋果香。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_pr",
+              "publisher": "AceBiome",
+              "title": "AceBiome台灣上市英文稿",
+              "url": "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6",
+              "whatItContributes": "2026-09-28寫首批出貨、Horng Chang代理、正式上市排在10月、14條裝。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_site",
+              "publisher": "虹淐",
+              "title": "虹淐代理關於頁",
+              "url": "https://www.hcefoodtrade.com.tw/pages/about-us",
+              "whatItContributes": "寫2026年成為台灣總代理、BNR17 TS、每天一條與高雄地址。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo BNR17TS小綠盒益生菌",
+              "url": "https://www.momoshop.com.tw/product/15754213",
+              "whatItContributes": "搜尋摘要寫949元、2公克×14條、成份益生菌半乳寡糖菊糖。直接讀取沒有成功。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_site",
+              "publisher": "威德",
+              "title": "威德益生菌30包",
+              "url": "https://www.weider.tw/zh-TW/products/probiotics-30",
+              "whatItContributes": "競品對照用的官網售價435元與30包規格。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-31",
+                "platform": "google",
+                "signal": "妞新聞2026-11-05寫AceBiome推出台灣專屬BNR17 TS，每條標示100億CFU，並搭配益生元及鋅。",
+                "url": "https://www.niusnews.com/=P3qjujj00"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "momo",
+                "signal": "momo搜尋摘要寫單盒2公克×14條售價949元，2盒1899元，4盒3599元。",
+                "url": "https://www.momoshop.com.tw/product/15754213"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "other",
+                "signal": "品牌2026-09-28英文稿寫首批出貨，正式上市排在10月，由Horng Chang在台灣鋪貨。",
+                "url": "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6"
+              }
+            ],
+            "whyTrending": "2026年11月5日妞新聞寫韓國BNR17引進台灣並推出BNR17 TS。12月momo單盒仍賣949元，代理官網標價1979元。"
+          },
+          "vendor": {
+            "brandOwner": "AceBiome Co., Ltd.。品牌英文稿寫公司在韓國首爾，執行長為品牌稿所載。",
+            "manufacturer": "未知。台灣通路頁這次沒有讀到製造廠名。韓國健康功能食品申報資料寫業者為株式會社서흥，那是韓國申報，不能直接當成台灣包裝上的製造廠。",
+            "taiwanImporterOrDistributor": "虹淐企業。品牌稿英文寫Horng Chang Enterprise Co., Ltd.，關於頁寫自己是AceBiome台灣總代理，地址高雄市苓雅區中華四路47號7樓之1。新聞稿中文寫宏昌企業，與Horng Chang對得上，中文登記名稱這次以代理官網的虹淐為準。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "青春美麗、養顏美容若寫成改善皮膚疾病，有宣稱風險。目前讀到的是官網句子。",
+            "claimedBenefits": [
+              "官網寫維生素C有助於膠原蛋白形成、具抗氧化作用。",
+              "官網寫Albion甘胺酸鋅增進皮膚健康。",
+              "官網寫透明質酸鈉與膠原一起，青春美麗、養顏美容。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "妮萃美 NutriBeauty",
+                "formFactor": "膠囊，180顆",
+                "isThisProduct": true,
+                "keyIngredients": "每日膠原蛋白2500毫克、透明質酸鈉80毫克、維生素C 82毫克、鋅15毫克。",
+                "name": "膠原C PLUS 2.0 膠囊",
+                "price": "官網 TWD 1180",
+                "pricePerServing": "TWD 39.33",
+                "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "粉狀，30包",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報：4公克×30包。這次沒有重讀每包膠原毫克。",
+                "name": "每日煥采C膠原粉",
+                "price": "先前日報官網 TWD 1380／30包。這次沒有重載。",
+                "pricePerServing": "1380/30，約 TWD 46",
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              },
+              {
+                "brand": "sakuyo",
+                "formFactor": "粉狀，30包",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報寫每包膠原蛋白5000毫克、維生素C 100毫克。",
+                "name": "膠原蛋白胜肽升級版",
+                "price": "先前日報市售價 TWD 1790／30包。這次沒有重載。",
+                "pricePerServing": "TWD 59.67",
+                "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "每日6粒對部分人偏多，若做複方膠囊，可評估是否能把每日粒數降下來。",
+              "官網已寫出現貨售完轉預購，上市溝通要把可供貨狀態寫清楚。",
+              "每日約39.33元低於先前日報的葡萄王膠原粉約46元，價格可以對這個區間。",
+              "養顏美容應停在營養補充句子。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從品牌粉專鏡像頁看到10月預購與11月24日現貨，再對官網成分、含量與1180元，以及momo售價。10月貼文寫的是預購，所以上市日用11月24日現貨貼文。舊款妮兒膠原C錠的上市日沒有核到，原上市時間寫待確認。官網這次又寫現貨售完即轉預購。",
+            "scoutDate": "2026-12-31"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫含牛來源膠原蛋白與明膠膠囊，不建議素食者。孕婦、哺乳期婦女建議先諮詢專業人士。開封後3個月內食用完畢。",
+            "fullIngredientList": "官網：膠原蛋白粉（牛）、維生素C粉、流行鏈球菌發酵物（含透明質酸鈉）、複合甘胺酸鋅（甘胺酸鋅、胺基乙酸、檸檬酸、二氧化矽）。膠囊成分：明膠、甘油、硫酸月桂酯鈉、純水。官網寫不含大豆、小麥、乳糖、人工香料。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每日6粒2500毫克",
+                "brandedIngredient": "VERISOL",
+                "name": "膠原蛋白粉（牛）"
+              },
+              {
+                "amountPerServing": "每日6粒，流行鏈球菌發酵物80毫克",
+                "brandedIngredient": "",
+                "name": "透明質酸鈉"
+              },
+              {
+                "amountPerServing": "每日6粒82毫克",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "每日6粒15毫克。複合甘胺酸鋅75毫克",
+                "brandedIngredient": "Albion甘胺酸鋅",
+                "name": "鋅"
+              }
+            ],
+            "suggestedUsage": "官網寫每日2次，每次3粒，每日6粒，請勿超過。搭配冷溫開水，飯前飯後皆可。"
+          },
+          "id": "nutribeauty-collagen-c-plus-2",
+          "images": [
+            {
+              "caption": "妮萃美官網膠原C PLUS 2.0商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5NTYvcHJvZHVjdHMvNzI3MzU5MTAvMTc5Mzk1NTQ3Ml9lNDZjZTc1NDAzZTQ5ODY2NjFjZS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=cc051cca838b5b51"
+            }
+          ],
+          "launch": {
+            "isReformulation": true,
+            "launchDate": "2026-11-24",
+            "launchDateBasis": "social_post",
+            "launchDateSources": [
+              "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+              "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+              "https://www.momoshop.com.tw/product/11908620"
+            ],
+            "originalLaunch": "待確認。品牌貼文寫膠原C升級，舊款妮兒膠原C錠PLUS的台灣上市日這次沒有核到單日。",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "180顆",
+                "platform": "妮萃美官網",
+                "price": 1180,
+                "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "180顆",
+                "platform": "momo",
+                "price": 1180,
+                "url": "https://www.momoshop.com.tw/product/11908620"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "30顆",
+                "platform": "妮萃美官網5日包",
+                "price": 249,
+                "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-5d"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年10月由品牌貼文開放預購，11月24日貼文寫現貨到倉，12月官網與momo仍看得到。官網1180元、30日份，每日約39.33元，落在台灣複方膠原膠囊的中價帶。差異是同時標出VERISOL 2500毫克、玻尿酸80毫克、維生素C 82毫克與鋅15毫克，舊款妮兒膠原C錠是另一套生物素配方。機會是含量寫得清楚，還有249元的5日包。風險是官網這次又寫現貨售完即轉預購，而且青春美麗、養顏美容句子容易超出營養補充。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "品牌2026-10-07貼文寫膠原C升級，膠原胜肽、維生素C、玻尿酸與甘胺酸鋅。",
+                "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "4合1複方，膠原、玻尿酸、維生素C與鋅一瓶補齊。",
+            "promotions": [
+              "官網180顆會員價1180元，劃線1980元。",
+              "官網5日包30顆249元。",
+              "品牌2026-11-24貼文寫黑五買一送一，1瓶加1袋1180元，活動到11月29日。",
+              "momo搜尋摘要寫限時折後1121元。"
+            ]
+          },
+          "names": {
+            "brand": "妮萃美 NutriBeauty",
+            "formFactor": "capsule",
+            "productEn": "NutriBeauty Concentrated Collagen Complex。官網產品資料用這個英文。",
+            "productZh": "膠原C PLUS 2.0 膠囊",
+            "variant": "180顆，含透明質酸鈉＋鋅"
+          },
+          "packaging": {
+            "flavours": [],
+            "formFactor": "capsule",
+            "packSize": "180顆瓶裝，另有30顆袋裝",
+            "packagingNotes": "官網寫台灣製造、避免高溫潮濕、開封後3個月內食用完畢。",
+            "servings": "30份，每日6粒",
+            "userExperience": "待確認。這次沒有讀到吞嚥或氣味的買家評價。",
+            "variants": [
+              "180顆瓶裝",
+              "30顆5日隨身包"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+              "summary": "沒有讀到官網或momo的評價則數。品牌貼文寫首批預購限量100組，這是預購名額，不是已售數。"
+            },
+            "observedDate": "2026-12-31",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "妮萃美官網",
+              "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "VERISOL膠原胜肽每日2500毫克",
+              "透明質酸鈉每日80毫克",
+              "維生素C 82毫克、鋅15毫克",
+              "台灣製造，180顆30日份"
+            ],
+            "marketingAngle": "把膠原、玻尿酸、維生素C與鋅做成一瓶膠囊，主打不用分開買。",
+            "targetAudience": "官網寫想從日常飲食補充膠原蛋白、玻尿酸、維生素C與鋅的成人，特別是外食、作息不規律、想把保養簡化成一瓶的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "180顆",
+            "price": 1180,
+            "priceNote": "代表價用官網會員價1180元，每日6粒、一瓶30份，每份約39.33元。官網劃線1980元。momo搜尋摘要促銷價1180元、限時折後1121元。5日包30顆249元。這次官網又寫首批現貨售完即轉預購，預計2027年1月初出貨。",
+            "pricePerServing": 39.33,
+            "servings": 30
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家評價文字。"
+            ],
+            "observedDate": "2026-12-31",
+            "platforms": [
+              {
+                "platform": "妮萃美官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+              },
+              {
+                "platform": "momo",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.momoshop.com.tw/product/11908620"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "social",
+              "publisher": "妮萃美 NutriBeauty",
+              "title": "妮萃美粉專貼文鏡像",
+              "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+              "whatItContributes": "2026-10-07預購、10-16預計11月初上市、11-24現貨到倉。這是粉專內容的鏡像頁。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_site",
+              "publisher": "妮萃美 NutriBeauty",
+              "title": "妮萃美膠原C PLUS 2.0官網",
+              "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+              "whatItContributes": "完整成分、每日含量、1180元、用法與莫斯企業。頁面更新2026-12-10。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_site",
+              "publisher": "妮萃美 NutriBeauty",
+              "title": "妮萃美5日隨身包",
+              "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-5d",
+              "whatItContributes": "搜尋摘要寫30顆249元，頁面標新品上市。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo膠原C PLUS 2.0",
+              "url": "https://www.momoshop.com.tw/product/11908620",
+              "whatItContributes": "搜尋摘要寫促銷價1180元、折後1121元。直接讀取沒有成功。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-31",
+                "platform": "facebook",
+                "signal": "品牌粉專鏡像頁2026-11-24寫整箱膠原C PLUS 2.0到倉庫，不用再等預購。10月7日貼文寫預購與預計11月中旬出貨。",
+                "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "other",
+                "signal": "官網寫現貨、會員價1180元、劃線1980元，並列完整成分與每日含量。頁面最後更新2026/12/10。",
+                "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "momo",
+                "signal": "momo搜尋摘要寫180顆促銷價1180元，限時折後1121元，市售價1980元。",
+                "url": "https://www.momoshop.com.tw/product/11908620"
+              }
+            ],
+            "whyTrending": "品牌2026年10月開放預購，11月24日貼文寫現貨到倉。12月官網仍標現貨，會員價1180元。"
+          },
+          "vendor": {
+            "brandOwner": "莫斯企業有限公司。官網寫妮萃美 NutriBeauty，地址台南市南區新孝路148巷33號。",
+            "manufacturer": "未知。官網寫台灣GMP認證廠製造，沒有寫出工廠名稱。",
+            "taiwanImporterOrDistributor": "莫斯企業有限公司。這是台灣自有品牌，官網沒有另列代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "調節生理機能、代謝推手若寫成治療，有宣稱風險。目前讀到的是官網句子。",
+            "claimedBenefits": [
+              "官網寫4.7公克膳食纖維有助於排便順暢。",
+              "官網寫7公克豌豆蛋白，乳糖不耐者友善。",
+              "官網寫維生素C有助抗氧化與促進膠原蛋白形成。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "飛跑 Flex Power",
+                "formFactor": "粉狀，20公克×10包",
+                "isThisProduct": true,
+                "keyIngredients": "每包豌豆蛋白7公克、膳食纖維4.7公克，另有蔬果濃縮與鳳梨酵素。",
+                "name": "超植感蔬果輕食飲",
+                "price": "官網 TWD 1428",
+                "pricePerServing": "TWD 142.8",
+                "url": "https://www.flexpower.tw/products/super-food"
+              },
+              {
+                "brand": "統欣生技",
+                "formFactor": "粉狀，每包24公克",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報已收。這次沒有重讀每包蛋白與纖維克數。",
+                "name": "高蛋白五行精力湯",
+                "price": "先前日報 momo三盒組 TWD 2000。單盒價待確認。",
+                "pricePerServing": "待確認",
+                "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+              },
+              {
+                "brand": "愛之味",
+                "formFactor": "粉狀",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報已收。這次沒有重讀每份蛋白克數。",
+                "name": "純濃燕麥高蛋白全植水解燕麥粉",
+                "price": "先前日報官網建議售價 TWD 499／650公克。",
+                "pricePerServing": "先前日報約 TWD 30.61",
+                "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "每包只有7公克蛋白，若主打輕食，包裝應寫清楚不能取代正餐。",
+              "每包142.8元偏高，若做蔬果蛋白飲，要先對過單包蛋白飲的價格帶。",
+              "57種蔬果應同時標出每包實際蔬果粉重量，避免只寫種類數。",
+              "蔓越莓果汁粉含砂糖，營養標示應把糖量寫在通路文字區。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從2026-05-29試用招募追到官網成分與1428元、PChome 1510元與7月試用文。官網沒有寫上市日，所以上市月用試用開始的2026-05，並用PChome 6月商品圖交叉。製造廠名沒有讀到。",
+            "scoutDate": "2026-12-31"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫植物五辛素者可食用。懷孕或哺乳建議先諮詢醫師。PChome類型欄寫素食。完整過敏原若包裝另有標示，這次沒有讀到。",
+            "fullIngredientList": "官網與PChome內容物相同：豌豆分離蛋白、難消化性麥芽糊精、蔓越莓果汁粉（砂糖、麥芽糊精、蔓越莓濃縮汁、香料、檸檬酸、檸檬酸鈉、紅甜菜汁、婀娜多色素、梔子藍色素）、香料、二氧化矽、卡姆果粉（維生素C、麥芽糊精、卡姆果粉）、SOD-36醱酵濃縮細粉（綜合蔬果濃縮粉（卡姆果、諾麗果、水蜜桃、荔枝、紅葡萄柚、紅葡萄、蘋果、黑棗、石榴、柳橙、番茄、紫蘿蔔、野櫻莓、蔓越莓、草莓、覆盆莓、櫻桃、黑醋栗、醋栗、白葡萄、胡蘿蔔、甘蔗、百香果、鳳梨、檸檬、綠花椰菜、芹菜、蘆筍、藍莓、楊梅、桑葚、梨子、芭樂、香蕉、枸杞、哈密瓜）、玉米來源可溶性纖維）、蔓越莓萃取物、地中海蔬果萃取物（麥芽糊精、綠茶萃取物、綜合水果汁與萃取物（山桑子、葡萄柚、木瓜、鳳梨、草莓、蘋果、杏桃、櫻桃、柳橙、黑醋栗）、綜合蔬菜汁與萃取物（青花菜、甘藍、洋蔥、大蒜、蘆筍、橄欖、黃瓜）、葡萄籽萃取物、葡萄皮萃取物、胡蘿蔔汁、番茄乾粉）、鳳梨萃取物（含鳳梨酵素）（鳳梨萃取物、麥芽糊精）。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "官網寫每包7公克豌豆蛋白質",
+                "brandedIngredient": "",
+                "name": "豌豆分離蛋白"
+              },
+              {
+                "amountPerServing": "官網寫每包4.7公克",
+                "brandedIngredient": "",
+                "name": "膳食纖維"
+              },
+              {
+                "amountPerServing": "官網寫36種濃縮蔬果加21種地中海蔬果。各別毫克未標。",
+                "brandedIngredient": "SOD-36",
+                "name": "綜合蔬果"
+              },
+              {
+                "amountPerServing": "含量未標。成分有卡姆果粉。",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "含量未標。",
+                "brandedIngredient": "",
+                "name": "鳳梨酵素"
+              }
+            ],
+            "suggestedUsage": "官網寫每包加入150到200毫升常溫水、牛奶或豆漿，每日1到3包，請勿超過3包。不要用熱水。"
+          },
+          "id": "flexpower-super-food-drink",
+          "images": [
+            {
+              "caption": "飛跑官網超植感蔬果輕食飲商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjI2OTQzL3Byb2R1Y3RzLzY2OTI2NTUwLzE3OTYxMTM0MTZfNTg3OGUwZmY0NjY3YmUwNzA4ZDMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f45efad71c91c504"
+            },
+            {
+              "caption": "PChome超植感蔬果輕食飲商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBBZ5WA900K2JFI/000001_1780382133.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05",
+            "launchDateBasis": "social_post",
+            "launchDateSources": [
+              "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+              "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+              "https://dm0520.com/blog/post/flexpower"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "20公克×10包",
+                "platform": "飛跑官網",
+                "price": 1428,
+                "url": "https://www.flexpower.tw/products/super-food"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "10包/盒",
+                "platform": "PChome 24h",
+                "price": 1510,
+                "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年5月29日已有試用招募，6月2日PChome商品圖已上傳，所以發表月寫2026-05，確切零售首日沒有單日新聞。官網1428元、10包，每包142.8元，每日若喝1包，高於許多單包蛋白飲。差異是同時寫7公克豌豆蛋白、4.7公克纖維與57種蔬果，不是單純高蛋白粉。機會是官網與PChome都看得到，試吃文也寫得出沖泡方式。風險是每包蛋白只有7公克，不能當成正餐，而且調節生理機能句子容易超出一般食品。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "試用活動文案寫57種蔬果、膳食纖維與植物蛋白，外食族蔬菜吃不夠。",
+                "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "試用部落客，姓名未完整公開",
+                "platform": "部落格",
+                "url": "https://dm0520.com/blog/post/flexpower"
+              }
+            ],
+            "keyMessaging": "一包補蛋白，也補充沒吃到的蔬果。",
+            "promotions": [
+              "官網優惠價1428元，劃線1680元。",
+              "PChome這次1510元，劃線1680元。",
+              "2026年5月29日到6月11日有10名宅配試用招募。"
+            ]
+          },
+          "names": {
+            "brand": "飛跑 Flex Power",
+            "formFactor": "powder",
+            "productEn": "無英文品名。官網與PChome都用中文品名，品牌寫Flex Power飛跑。",
+            "productZh": "超植感蔬果輕食飲",
+            "variant": "20公克×10包，蔓越莓風味"
+          },
+          "packaging": {
+            "flavours": [
+              "蔓越莓"
+            ],
+            "formFactor": "powder",
+            "packSize": "10包/盒，每包20公克",
+            "packagingNotes": "官網寫有效日期2029年4月23日、原產地台灣、吸濕可能結塊。PChome寫保存期限1095日。",
+            "servings": "10包。每日1到3包",
+            "userExperience": "2026-07-02試用文寫常溫水可攪勻，口感有沙沙纖維感，不是濃稠蛋白飲。這是體驗文，不是通路評分。",
+            "variants": [
+              "10包盒裝"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+              "summary": "試用活動招募10名。沒有讀到通路已售數。"
+            },
+            "observedDate": "2026-12-31",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "PChome 24h",
+              "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包7公克豌豆蛋白",
+              "每包4.7公克膳食纖維",
+              "57種蔬果來源",
+              "蔓越莓風味，常溫水沖泡"
+            ],
+            "marketingAngle": "把蔬果、植物蛋白與纖維做成一包輕食飲，給外食來不及吃菜的人。",
+            "targetAudience": "官網寫外食族、上班族、久坐族、加班族與想控制飲食的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "20公克×10包",
+            "price": 1428,
+            "priceNote": "代表價用官網優惠價1428元，10包，每包142.8元。官網與試用活動寫建議售價或價值1680元。PChome這次1510元。官網寫每日1到3包，每日成本約142.8到428.4元。",
+            "pricePerServing": 142.8,
+            "servings": 10
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "試用文寫沖泡後有細緻顆粒感、莓果風味，這是體驗文，不是通路評分。"
+            ],
+            "observedDate": "2026-12-31",
+            "platforms": [
+              {
+                "platform": "飛跑官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.flexpower.tw/products/super-food"
+              },
+              {
+                "platform": "PChome 24h",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "influencer",
+              "publisher": "口碑行銷",
+              "title": "飛跑超植感蔬果輕食飲試用招募",
+              "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+              "whatItContributes": "報名時間2026-05-29起，產品價值1680元，並列57種蔬果、7公克蛋白與4.7公克纖維。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_site",
+              "publisher": "飛跑保健專家",
+              "title": "飛跑官網超植感蔬果輕食飲",
+              "url": "https://www.flexpower.tw/products/super-food",
+              "whatItContributes": "完整成分、1428元、用法、台灣開廣與有效日期2029-04-23。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "PChome 24h",
+              "title": "PChome超植感蔬果輕食飲",
+              "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+              "whatItContributes": "1510元、完整內容物、保存期限1095日。商品圖時間戳換算為2026-06-02。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "influencer",
+              "publisher": "大胃米粒",
+              "title": "大胃米粒試用文",
+              "url": "https://dm0520.com/blog/post/flexpower",
+              "whatItContributes": "2026-07-02寫沖泡方式與沙沙口感。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-31",
+                "platform": "influencer",
+                "signal": "試用活動報名時間2026年5月29日到6月11日，試用產品寫價值1680元。",
+                "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "pchome",
+                "signal": "PChome賣1510元、劃線1680元，並列完整內容物。商品圖時間戳換算為2026-06-02。",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "other",
+                "signal": "官網優惠價1428元、劃線1680元，寫尚有庫存，有效日期2029年4月23日。",
+                "url": "https://www.flexpower.tw/products/super-food"
+              }
+            ],
+            "whyTrending": "2026年5月29日起有部落客試用招募，6月PChome已上架。12月官網優惠價1428元，PChome賣1510元。"
+          },
+          "vendor": {
+            "brandOwner": "台灣開廣股份有限公司。官網與PChome都寫這個廠商名稱。",
+            "manufacturer": "未知。官網與PChome寫廠商台灣開廣股份有限公司，沒有另寫工廠名。",
+            "taiwanImporterOrDistributor": "台灣開廣股份有限公司。官網地址新北市新店區寶橋路235巷14號5樓。這是台灣品牌，沒有另列代理商。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "官網寫A.A.無添加認證",
+              "PChome認證欄寫SNQ國家品質標章、慈悅潔淨認證"
+            ],
+            "claimRiskNote": "晶亮、舒適有感、28天有感若寫成改善視力疾病，有宣稱風險。目前讀到的是官網句子。",
+            "claimedBenefits": [
+              "官網寫每日1條，持續補充4週以上，有助於維持晶亮健康與日常舒適感受。",
+              "官網寫酸甜QQ口感，孩子喜歡吃，長輩願意吃。",
+              "官網寫A.A.無添加認證，全素可食。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "大研生醫",
+                "formFactor": "果凍，15條",
+                "isThisProduct": true,
+                "keyIngredients": "每條葉黃素9毫克、玉米黃素1.8毫克、山桑子160毫克、智利酒果20毫克、維生素E 3.4毫克。",
+                "name": "頂級葉黃素山桑子機能凍",
+                "price": "PChome TWD 790",
+                "pricePerServing": "TWD 52.67",
+                "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "飲品，15包",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報已收。這次沒有重讀每包毫克。",
+                "name": "頂級葉黃素山桑子精華飲",
+                "price": "先前日報官網優惠 TWD 1000，momo與PChome約 TWD 790。這次沒有重載。",
+                "pricePerServing": "待確認",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "軟膠囊，30粒",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫每顆葉黃素約10毫克、玉米黃素約2毫克。",
+                "name": "視易適葉黃素",
+                "price": "官網這次優惠價 TWD 1320，建議售價 TWD 1980",
+                "pricePerServing": "一般保養每日1粒，1320/30，約 TWD 44",
+                "url": "https://www.daikenshop.com/product.php?code=0000000000028"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "飲品，60毫升",
+                "isThisProduct": false,
+                "keyIngredients": "屈臣氏頁寫每瓶8毫克游離型葉黃素。",
+                "name": "天地合補葉黃素功能飲",
+                "price": "屈臣氏18入這次 TWD 939，劃線 TWD 990",
+                "pricePerServing": "939/18，約 TWD 52.17",
+                "url": "https://www.watsons.com.tw/quaker-%E6%A1%82%E6%A0%BC-%E5%A4%A9%E5%9C%B0%E5%90%88%E8%A3%9C%E8%91%89%E9%BB%83%E7%B4%A0%E5%8A%9F%E8%83%BD%E9%A3%B260ml-*18%E5%85%A5/p/BP_133046"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "果凍每條約52.67元，和瓶裝葉黃素飲接近，劑型差異要寫在包裝正面。",
+              "葉黃素每條9毫克，低於同品牌視易適每顆10毫克，含量應並排標示。",
+              "兒童可食要同時寫5歲以下陪同，避免只寫全家都能吃。",
+              "晶亮與28天有感應停在營養補充句子。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從PChome與官網看到機能凍，再對2026-06-04股東會新聞已推出的說法。官網沒有寫首賣日，商品圖時間在2026-05-15，所以上市月寫2026-05。同品牌精華飲前幾日已收，這款是果凍劑型，品名不同。製造廠名沒有讀到。",
+            "scoutDate": "2026-12-31"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫全素可食、未添加人工色素。5歲以下建議家長陪同。PChome對象欄有寫孕婦，官網這次沒有另寫孕婦警語，寫待確認。",
+            "fullIngredientList": "PChome內容物名稱：水、蘋果濃縮汁、D-木糖醇（甜味劑）、藍莓濃縮汁、山桑子萃取物、刺槐豆膠、玉米糖膠、金盞花葉黃素（辛烯基丁二酸鈉澱粉、乾葡萄糖漿、蔗糖、葉黃素（金盞花萃取物）、抗壞血酸鈉（維生素C）、水）、金盞花抽出物（蔗糖、辛烯基丁二酸鈉澱粉、金盞花抽出物（含5%玉米黃素））、檸檬酸、智利酒果萃取物、洋菜粉、維生素E（抗氧化劑）（維生素E（乙酸dl-a-生育醇酯）、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "官網寫每條9毫克",
+                "brandedIngredient": "FloraGLO",
+                "name": "葉黃素"
+              },
+              {
+                "amountPerServing": "官網寫每條160毫克",
+                "brandedIngredient": "BS7",
+                "name": "山桑子"
+              },
+              {
+                "amountPerServing": "官網寫每條1.8毫克",
+                "brandedIngredient": "",
+                "name": "玉米黃素"
+              },
+              {
+                "amountPerServing": "官網寫每條20毫克",
+                "brandedIngredient": "MaquiBright",
+                "name": "智利酒果"
+              },
+              {
+                "amountPerServing": "官網寫每條3.4毫克",
+                "brandedIngredient": "",
+                "name": "維生素E"
+              }
+            ],
+            "suggestedUsage": "官網寫建議每日1條，飯後食用，也可冷藏後食用。"
+          },
+          "id": "daiken-lutein-bilberry-jelly",
+          "images": [
+            {
+              "caption": "大研生醫官網頂級葉黃素山桑子機能凍商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://imgc.daikenshop.com/shop/upload_product/1778828242.jpg"
+            },
+            {
+              "caption": "PChome頂級葉黃素山桑子機能凍商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://img.pchome.com.tw/cs/items/DBDF03A900KGZWD/000001_1792495704.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-05",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.daikenshop.com/product.php?code=4710255451347",
+              "https://ec.ltn.com.tw/article/breakingnews/5460496",
+              "https://www.ctee.com.tw/news/20260605700267-439901"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "15條",
+                "platform": "大研生醫官網",
+                "price": 1000,
+                "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "15條",
+                "platform": "PChome 24h",
+                "price": 790,
+                "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "15條，搜尋摘要的單組均價",
+                "platform": "momo",
+                "price": 790,
+                "url": "https://www.momoshop.com.tw/product/15703693"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年6月4日股東會新聞已寫成推出，官網商品圖時間在5月15日，所以發表月寫2026-05，確切首賣日沒有單日新聞。PChome 790元、15條，每條約52.67元，接近同品牌視易適葉黃素每日約44到66元的區間。差異是果凍劑型，而且山桑子寫到160毫克，同系列精華飲已在前幾日收錄。機會是孩童與長輩比較容易入口，momo與PChome都看得到。風險是28天舒適有感、晶亮這類句子容易超出營養補充，而且官網評價這次是0則。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用QQ好吃、4倍山桑子與全素無添加來寫機能凍。",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "陳美鳳",
+                "platform": "通路商品頁",
+                "url": "https://24h.pchome.com.tw/search/%E8%91%89%E9%BB%83%E7%B4%A0%20%E5%A4%A7%E7%A0%94%E7%94%9F%E9%86%AB"
+              }
+            ],
+            "keyMessaging": "頂級葉黃素山桑子機能凍，每日1條。",
+            "promotions": [
+              "官網優惠價1000元，建議售價1500元。",
+              "PChome這次折扣價790元，網路價1000元，12/25到01/03滿1件79折。",
+              "momo搜尋摘要單組790元，2組1412元。"
+            ]
+          },
+          "names": {
+            "brand": "大研生醫",
+            "formFactor": "other",
+            "productEn": "無英文品名。官網、PChome與momo都用中文品名。",
+            "productZh": "頂級葉黃素山桑子機能凍",
+            "variant": "20公克×15條"
+          },
+          "packaging": {
+            "flavours": [
+              "藍莓山桑子，官網寫酸甜果香"
+            ],
+            "formFactor": "果凍條",
+            "packSize": "15條/盒，每條20公克",
+            "packagingNotes": "PChome寫原產地台灣、保存期限730日。官網寫可冷藏後食用。",
+            "servings": "15條，每日1條",
+            "userExperience": "PChome 2026-12-17評價寫軟硬度適中、沒有怪味、很像吃點心。官網見證是品牌刊登，不當成通路評分。",
+            "variants": [
+              "15條盒裝"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+              "summary": "PChome這次1則評價。官網寫共0則評論。沒有讀到已售數。"
+            },
+            "observedDate": "2026-12-31",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "PChome 24h",
+              "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "果凍劑型，每日1條",
+              "葉黃素9毫克、玉米黃素1.8毫克",
+              "山桑子160毫克、智利酒果20毫克",
+              "全素，官網寫0脂肪、0色素、0防腐劑"
+            ],
+            "marketingAngle": "把葉黃素做成酸甜果凍，給不想吞膠囊的人。",
+            "targetAudience": "官網寫數位族、追劇熬夜、長時間配戴與熟齡族，也寫會咀嚼果凍的孩童。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "15條",
+            "price": 790,
+            "priceNote": "代表價用PChome這次折扣價790元，每日1條、15條，每條約52.67元。官網優惠價1000元、建議售價1500元。momo搜尋摘要單組也是790元。PChome寫12/25到01/03滿1件79折。",
+            "pricePerServing": 52.67,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。這次只讀到1則PChome評價，沒有看到負評。"
+            ],
+            "commonPraise": [
+              "PChome 2026-12-17評價寫軟硬度適中、沒有怪味、很像吃點心。"
+            ],
+            "observedDate": "2026-12-31",
+            "platforms": [
+              {
+                "platform": "PChome 24h",
+                "rating": 5,
+                "ratingCount": 1,
+                "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+              },
+              {
+                "platform": "大研生醫官網",
+                "rating": "待確認",
+                "ratingCount": 0,
+                "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_site",
+              "publisher": "大研生醫",
+              "title": "大研生醫官網機能凍",
+              "url": "https://www.daikenshop.com/product.php?code=4710255451347",
+              "whatItContributes": "每條含量、1500元與1000元、全素與用法。商品圖時間戳換算為2026-05-15。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "launch_news",
+              "publisher": "自由財經",
+              "title": "自由財經大研股東會",
+              "url": "https://ec.ltn.com.tw/article/breakingnews/5460496",
+              "whatItContributes": "2026-06-04寫葉黃素已推出葉黃素機能凍。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "launch_news",
+              "publisher": "工商時報",
+              "title": "工商時報大研海外布局",
+              "url": "https://www.ctee.com.tw/news/20260605700267-439901",
+              "whatItContributes": "2026-06-05寫葉黃素已推出葉黃素機能凍。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "PChome 24h",
+              "title": "PChome機能凍",
+              "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+              "whatItContributes": "完整內容物、790元、1則評價與保存期限730日。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo機能凍2入",
+              "url": "https://www.momoshop.com.tw/product/15703693",
+              "whatItContributes": "搜尋摘要寫單組均價790元。直接讀取沒有成功。"
+            },
+            {
+              "accessed": "2026-12-31",
+              "channel": "brand_site",
+              "publisher": "大研生醫",
+              "title": "大研視易適葉黃素",
+              "url": "https://www.daikenshop.com/product.php?code=0000000000028",
+              "whatItContributes": "競品對照用的每顆葉黃素10毫克與優惠價1320元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2026-12-31",
+                "platform": "other",
+                "signal": "官網商品圖時間戳換算為2026-05-15，頁面寫建議售價1500元、優惠價1000元、15條。",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "google",
+                "signal": "自由財經2026-06-04寫葉黃素已推出葉黃素機能凍。",
+                "url": "https://ec.ltn.com.tw/article/breakingnews/5460496"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "pchome",
+                "signal": "PChome折扣價790元、網路價1000元，並列完整內容物。評價5.0，1則。",
+                "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+              },
+              {
+                "observedDate": "2026-12-31",
+                "platform": "momo",
+                "signal": "momo搜尋摘要寫單組790元，2組1412元。",
+                "url": "https://www.momoshop.com.tw/product/15703693"
+              }
+            ],
+            "whyTrending": "2026年6月股東會新聞寫葉黃素已推出機能凍。12月官網優惠價1000元，PChome與momo單盒賣790元。"
+          },
+          "vendor": {
+            "brandOwner": "大研生醫國際股份有限公司。",
+            "manufacturer": "未知。PChome寫廠商大研生醫國際股份有限公司，沒有另寫工廠名。",
+            "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫這家為廠商，地址台北市大安區羅斯福路三段37號12樓。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2026-12-31 保健新品"
+    },
+    {
+      "channelsCovered": [
         "influencer",
         "news",
         "ecommerce"
@@ -30692,6 +32256,311 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "狀態管理、體態或體脂肪若寫成減重療效，有宣稱風險。韓國機能說法不能直接當成台灣核准。",
+        "claimedBenefits": [
+          "妞新聞寫100億活菌補給，搭配益生元及鋅，作為日常營養補給。",
+          "代理關於頁寫標示營養機能為幫助狀態管理、改變細菌叢生態、幫助維持消化道機能。",
+          "品牌英文稿寫BNR17在韓國取得體脂肪相關個別認可，並寫明這不自動等於台灣認定。妞新聞也寫韓國認可與台灣規範不同。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "AceBiome 依施碧恩",
+            "formFactor": "粉狀，2公克×14條",
+            "isThisProduct": true,
+            "keyIngredients": "每條BNR17 100億CFU，半乳寡糖、菊糖。鋅的台灣毫克待確認。",
+            "name": "BNR17 TS 小綠盒益生菌",
+            "price": "momo TWD 949／14條",
+            "pricePerServing": "TWD 67.79",
+            "url": "https://www.momoshop.com.tw/product/15754213"
+          },
+          {
+            "brand": "威德",
+            "formFactor": "粗顆粒，30包",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫14種複合活菌，出廠菌數這次沒有重抄。3公克×30包。",
+            "name": "益生菌",
+            "price": "官網這次優惠售價 TWD 435",
+            "pricePerServing": "435/30，約 TWD 14.5",
+            "url": "https://www.weider.tw/zh-TW/products/probiotics-30"
+          },
+          {
+            "brand": "FJ豐傑生醫",
+            "formFactor": "粉狀",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報已收。這次沒有重讀每包菌數。",
+            "name": "712D益生菌-克菲爾PLUS",
+            "price": "待確認。這次沒有重載售價。",
+            "pricePerServing": "待確認",
+            "url": "https://www.fjb100.com/products/probiotics"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "台灣通路應公開完整成分表與鋅的毫克，不要只寫益生菌、半乳寡糖、菊糖。",
+          "momo 949元與代理官網1979元差距大，對外價格要先固定一個代表通路。",
+          "每條約67.79元高於國民益生菌，若做單一菌株，要把菌株代號與保證菌數寫清楚。",
+          "韓國體脂肪說法不要直接搬到台灣包裝。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從妞新聞2026-11-05台灣引進稿追到品牌9月28日出貨稿、虹淐代理頁與momo售價。韓國稿寫10月預定上市，10月8日轉載仍寫預定，所以台灣上市月用11月新聞，不寫成10月已確認開賣。台灣完整成分表沒有抄到，鋅的台灣毫克寫待確認。momo頁直接讀取沒有成功，價格與成分摘要來自搜尋。",
+        "scoutDate": "2026-12-31"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "momo單盒摘要寫葷食，2盒與4盒摘要寫蛋奶素，兩邊不一致，過敏原寫待確認。妞新聞寫本產品為一般食品。",
+        "fullIngredientList": "台灣包裝完整成分表這次沒有抄到。momo搜尋摘要只寫成份：益生菌、半乳寡糖、菊糖、其它。妞新聞寫配方含標示100億CFU活菌，並搭配益生元及鋅，實際含量應以台灣包裝為準。韓國申報資料寫每2公克益生菌100億CFU、鋅2.55毫克，那是韓國標示，不抄成台灣含量。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "品牌稿與妞新聞都寫每條100億CFU。",
+            "brandedIngredient": "BNR17",
+            "name": "加氏乳桿菌BNR17"
+          },
+          {
+            "amountPerServing": "含量未標。momo摘要有列這個成分。",
+            "brandedIngredient": "",
+            "name": "半乳寡糖"
+          },
+          {
+            "amountPerServing": "含量未標。momo摘要有列這個成分。",
+            "brandedIngredient": "",
+            "name": "菊糖"
+          },
+          {
+            "amountPerServing": "妞新聞寫配方有鋅，台灣毫克沒有讀到。韓國申報寫2.55毫克，不當作台灣標示。",
+            "brandedIngredient": "",
+            "name": "鋅"
+          }
+        ],
+        "suggestedUsage": "代理關於頁寫每天一條，睡前或空腹。妞新聞寫搭配適量水分食用。韓國申報寫1日1回、1回1包，那是韓國用法。"
+      },
+      "id": "acebiome-bnr17-ts-probiotic",
+      "images": [
+        {
+          "caption": "妞新聞2026-11-05稿的產品相關圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "other",
+          "url": "https://imgs.niusnews.com/upload/posts/posts_image3_142446_1793868235.jpg"
+        },
+        {
+          "caption": "虹淐代理關於頁的AceBiome圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn.cybassets.com/media/W1siZiIsIjM2NTEwL2F0dGFjaGVkX3Bob3Rvcy8xNzg5NTMzMTMxX0FjZUJpb21lLmpwZy5qcGVnIl1d.jpeg?sha=85cec0245965bb9a"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11",
+        "launchDateBasis": "news_report",
+        "launchDateSources": [
+          "https://www.niusnews.com/=P3qjujj00",
+          "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6",
+          "https://www.momoshop.com.tw/product/15754213"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "2公克×14條",
+            "platform": "momo",
+            "price": 949,
+            "url": "https://www.momoshop.com.tw/product/15754213"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "2公克×14條",
+            "platform": "虹淐代理官網",
+            "price": 1979,
+            "url": "https://www.hcefoodtrade.com.tw/products/acebiome-%E4%BE%9D%E6%96%BD%E7%A2%A7%E6%81%A9-%E9%9F%93%E5%9C%8B%E5%B0%88%E5%88%A9-bnr-17-%E7%9B%8A%E7%94%9F%E8%8F%8C"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年9月由品牌宣布首批出貨，10月新聞仍寫預定上市，台灣帶日期的引進稿是11月5日，所以台灣上市月寫2026-11。momo單盒949元、14條，每條約67.79元，高於威德益生菌官網每包約14.5元，也高於許多30包國民益生菌。差異是單一菌株BNR17，不是多菌株粉包，而且代理官網1979元和momo價差很大。機會是進口新品、菌株故事清楚，momo已經看得到。風險是台灣完整成分表沒有抄到，韓國的體脂肪機能說法不能直接寫進台灣文案，而且葷食與蛋奶素標示互相矛盾。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "妞新聞2026-11-05用小綠盒、台灣專屬配方與金喜善日常補充來寫引進。",
+            "url": "https://www.niusnews.com/=P3qjujj00"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "金喜善",
+            "platform": "新聞稿轉述",
+            "url": "https://www.niusnews.com/=P3qjujj00"
+          }
+        ],
+        "keyMessaging": "韓國BNR17，台灣專屬小綠盒，每條100億。",
+        "promotions": [
+          "momo單盒949元，2盒1899元，4盒3599元。",
+          "代理官網搜尋摘要標價1979元，劃線2598元。"
+        ]
+      },
+      "names": {
+        "brand": "AceBiome 依施碧恩",
+        "formFactor": "powder",
+        "productEn": "BNR17 TS。品牌英文稿與momo品名都用這個代號，沒有另寫完整英文商品名。",
+        "productZh": "BNR17 TS 小綠盒益生菌",
+        "variant": "2公克×14條"
+      },
+      "packaging": {
+        "flavours": [
+          "青蘋果"
+        ],
+        "formFactor": "powder",
+        "packSize": "2公克×14條，一盒28公克",
+        "packagingNotes": "妞新聞寫一撕即開的粉末小包裝，常溫。momo摘要寫常溫保存。",
+        "servings": "14條。代理頁寫每天一條",
+        "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。新聞寫淡淡青蘋果香，這是品牌資料。",
+        "variants": [
+          "單盒14條",
+          "2盒",
+          "4盒"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.niusnews.com/=P3qjujj00",
+          "summary": "沒有讀到momo已售數或評價則數。品牌稿寫的2500萬盒是韓國相關產品累積，不是台灣這款的銷量。"
+        },
+        "observedDate": "2026-12-31",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15754213"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "台灣專屬BNR17 TS，每條100億CFU",
+          "2公克×14條小綠盒，青蘋果香",
+          "搭配半乳寡糖與菊糖",
+          "韓國品牌，虹淐企業代理"
+        ],
+        "marketingAngle": "用韓國母乳來源菌株與小綠盒，打台灣線上通路的狀態管理益生菌。",
+        "targetAudience": "momo摘要寫男、女、成年、銀髮族。代理頁寫日常狀態管理與消化道保養。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "2公克×14條",
+        "price": 949,
+        "priceNote": "代表價用momo搜尋摘要的單盒949元，14條，每條約67.79元。代理官網搜尋摘要標價1979元、劃線2598元，和momo價差很大，不拿來當代表成交價。韓國申報寫每日1條，所以每條可視為一日份。",
+        "pricePerServing": 67.79,
+        "servings": 14
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到台灣買家評價。"
+        ],
+        "observedDate": "2026-12-31",
+        "platforms": [
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15754213"
+          },
+          {
+            "platform": "虹淐代理官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.hcefoodtrade.com.tw/pages/about-us"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "launch_news",
+          "publisher": "妞新聞",
+          "title": "妞新聞BNR17 TS台灣專屬配方",
+          "url": "https://www.niusnews.com/=P3qjujj00",
+          "whatItContributes": "2026-11-05寫台灣專屬版本、100億CFU、益生元及鋅、青蘋果香。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_pr",
+          "publisher": "AceBiome",
+          "title": "AceBiome台灣上市英文稿",
+          "url": "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6",
+          "whatItContributes": "2026-09-28寫首批出貨、Horng Chang代理、正式上市排在10月、14條裝。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_site",
+          "publisher": "虹淐",
+          "title": "虹淐代理關於頁",
+          "url": "https://www.hcefoodtrade.com.tw/pages/about-us",
+          "whatItContributes": "寫2026年成為台灣總代理、BNR17 TS、每天一條與高雄地址。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo BNR17TS小綠盒益生菌",
+          "url": "https://www.momoshop.com.tw/product/15754213",
+          "whatItContributes": "搜尋摘要寫949元、2公克×14條、成份益生菌半乳寡糖菊糖。直接讀取沒有成功。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_site",
+          "publisher": "威德",
+          "title": "威德益生菌30包",
+          "url": "https://www.weider.tw/zh-TW/products/probiotics-30",
+          "whatItContributes": "競品對照用的官網售價435元與30包規格。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-31",
+            "platform": "google",
+            "signal": "妞新聞2026-11-05寫AceBiome推出台灣專屬BNR17 TS，每條標示100億CFU，並搭配益生元及鋅。",
+            "url": "https://www.niusnews.com/=P3qjujj00"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "momo",
+            "signal": "momo搜尋摘要寫單盒2公克×14條售價949元，2盒1899元，4盒3599元。",
+            "url": "https://www.momoshop.com.tw/product/15754213"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "other",
+            "signal": "品牌2026-09-28英文稿寫首批出貨，正式上市排在10月，由Horng Chang在台灣鋪貨。",
+            "url": "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6"
+          }
+        ],
+        "whyTrending": "2026年11月5日妞新聞寫韓國BNR17引進台灣並推出BNR17 TS。12月momo單盒仍賣949元，代理官網標價1979元。"
+      },
+      "vendor": {
+        "brandOwner": "AceBiome Co., Ltd.。品牌英文稿寫公司在韓國首爾，執行長為品牌稿所載。",
+        "manufacturer": "未知。台灣通路頁這次沒有讀到製造廠名。韓國健康功能食品申報資料寫業者為株式會社서흥，那是韓國申報，不能直接當成台灣包裝上的製造廠。",
+        "taiwanImporterOrDistributor": "虹淐企業。品牌稿英文寫Horng Chang Enterprise Co., Ltd.，關於頁寫自己是AceBiome台灣總代理，地址高雄市苓雅區中華四路47號7樓之1。新聞稿中文寫宏昌企業，與Horng Chang對得上，中文登記名稱這次以代理官網的虹淐為準。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "維持好肌力、幫助肌肉生長若寫成治療肌少症，有療效宣稱風險。目前讀到的是官網與新聞句子。",
         "claimedBenefits": [
           "官網寫每杯含有11.8克非基改黃豆植物蛋白質，維持好肌力。",
@@ -34875,6 +36744,349 @@
         "brandOwner": "大研生醫國際股份有限公司。",
         "manufacturer": "未知。PChome寫廠商大研生醫國際股份有限公司，其他應揭露事項寫東海，沒有寫明是否為製造廠。",
         "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫這家為廠商，地址台北市大安區。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
+          "官網寫A.A.無添加認證",
+          "PChome認證欄寫SNQ國家品質標章、慈悅潔淨認證"
+        ],
+        "claimRiskNote": "晶亮、舒適有感、28天有感若寫成改善視力疾病，有宣稱風險。目前讀到的是官網句子。",
+        "claimedBenefits": [
+          "官網寫每日1條，持續補充4週以上，有助於維持晶亮健康與日常舒適感受。",
+          "官網寫酸甜QQ口感，孩子喜歡吃，長輩願意吃。",
+          "官網寫A.A.無添加認證，全素可食。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "大研生醫",
+            "formFactor": "果凍，15條",
+            "isThisProduct": true,
+            "keyIngredients": "每條葉黃素9毫克、玉米黃素1.8毫克、山桑子160毫克、智利酒果20毫克、維生素E 3.4毫克。",
+            "name": "頂級葉黃素山桑子機能凍",
+            "price": "PChome TWD 790",
+            "pricePerServing": "TWD 52.67",
+            "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "飲品，15包",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報已收。這次沒有重讀每包毫克。",
+            "name": "頂級葉黃素山桑子精華飲",
+            "price": "先前日報官網優惠 TWD 1000，momo與PChome約 TWD 790。這次沒有重載。",
+            "pricePerServing": "待確認",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451286"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "軟膠囊，30粒",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫每顆葉黃素約10毫克、玉米黃素約2毫克。",
+            "name": "視易適葉黃素",
+            "price": "官網這次優惠價 TWD 1320，建議售價 TWD 1980",
+            "pricePerServing": "一般保養每日1粒，1320/30，約 TWD 44",
+            "url": "https://www.daikenshop.com/product.php?code=0000000000028"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "飲品，60毫升",
+            "isThisProduct": false,
+            "keyIngredients": "屈臣氏頁寫每瓶8毫克游離型葉黃素。",
+            "name": "天地合補葉黃素功能飲",
+            "price": "屈臣氏18入這次 TWD 939，劃線 TWD 990",
+            "pricePerServing": "939/18，約 TWD 52.17",
+            "url": "https://www.watsons.com.tw/quaker-%E6%A1%82%E6%A0%BC-%E5%A4%A9%E5%9C%B0%E5%90%88%E8%A3%9C%E8%91%89%E9%BB%83%E7%B4%A0%E5%8A%9F%E8%83%BD%E9%A3%B260ml-*18%E5%85%A5/p/BP_133046"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "果凍每條約52.67元，和瓶裝葉黃素飲接近，劑型差異要寫在包裝正面。",
+          "葉黃素每條9毫克，低於同品牌視易適每顆10毫克，含量應並排標示。",
+          "兒童可食要同時寫5歲以下陪同，避免只寫全家都能吃。",
+          "晶亮與28天有感應停在營養補充句子。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從PChome與官網看到機能凍，再對2026-06-04股東會新聞已推出的說法。官網沒有寫首賣日，商品圖時間在2026-05-15，所以上市月寫2026-05。同品牌精華飲前幾日已收，這款是果凍劑型，品名不同。製造廠名沒有讀到。",
+        "scoutDate": "2026-12-31"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫全素可食、未添加人工色素。5歲以下建議家長陪同。PChome對象欄有寫孕婦，官網這次沒有另寫孕婦警語，寫待確認。",
+        "fullIngredientList": "PChome內容物名稱：水、蘋果濃縮汁、D-木糖醇（甜味劑）、藍莓濃縮汁、山桑子萃取物、刺槐豆膠、玉米糖膠、金盞花葉黃素（辛烯基丁二酸鈉澱粉、乾葡萄糖漿、蔗糖、葉黃素（金盞花萃取物）、抗壞血酸鈉（維生素C）、水）、金盞花抽出物（蔗糖、辛烯基丁二酸鈉澱粉、金盞花抽出物（含5%玉米黃素））、檸檬酸、智利酒果萃取物、洋菜粉、維生素E（抗氧化劑）（維生素E（乙酸dl-a-生育醇酯）、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "官網寫每條9毫克",
+            "brandedIngredient": "FloraGLO",
+            "name": "葉黃素"
+          },
+          {
+            "amountPerServing": "官網寫每條160毫克",
+            "brandedIngredient": "BS7",
+            "name": "山桑子"
+          },
+          {
+            "amountPerServing": "官網寫每條1.8毫克",
+            "brandedIngredient": "",
+            "name": "玉米黃素"
+          },
+          {
+            "amountPerServing": "官網寫每條20毫克",
+            "brandedIngredient": "MaquiBright",
+            "name": "智利酒果"
+          },
+          {
+            "amountPerServing": "官網寫每條3.4毫克",
+            "brandedIngredient": "",
+            "name": "維生素E"
+          }
+        ],
+        "suggestedUsage": "官網寫建議每日1條，飯後食用，也可冷藏後食用。"
+      },
+      "id": "daiken-lutein-bilberry-jelly",
+      "images": [
+        {
+          "caption": "大研生醫官網頂級葉黃素山桑子機能凍商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://imgc.daikenshop.com/shop/upload_product/1778828242.jpg"
+        },
+        {
+          "caption": "PChome頂級葉黃素山桑子機能凍商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBDF03A900KGZWD/000001_1792495704.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.daikenshop.com/product.php?code=4710255451347",
+          "https://ec.ltn.com.tw/article/breakingnews/5460496",
+          "https://www.ctee.com.tw/news/20260605700267-439901"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "15條",
+            "platform": "大研生醫官網",
+            "price": 1000,
+            "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "15條",
+            "platform": "PChome 24h",
+            "price": 790,
+            "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "15條，搜尋摘要的單組均價",
+            "platform": "momo",
+            "price": 790,
+            "url": "https://www.momoshop.com.tw/product/15703693"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年6月4日股東會新聞已寫成推出，官網商品圖時間在5月15日，所以發表月寫2026-05，確切首賣日沒有單日新聞。PChome 790元、15條，每條約52.67元，接近同品牌視易適葉黃素每日約44到66元的區間。差異是果凍劑型，而且山桑子寫到160毫克，同系列精華飲已在前幾日收錄。機會是孩童與長輩比較容易入口，momo與PChome都看得到。風險是28天舒適有感、晶亮這類句子容易超出營養補充，而且官網評價這次是0則。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用QQ好吃、4倍山桑子與全素無添加來寫機能凍。",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "陳美鳳",
+            "platform": "通路商品頁",
+            "url": "https://24h.pchome.com.tw/search/%E8%91%89%E9%BB%83%E7%B4%A0%20%E5%A4%A7%E7%A0%94%E7%94%9F%E9%86%AB"
+          }
+        ],
+        "keyMessaging": "頂級葉黃素山桑子機能凍，每日1條。",
+        "promotions": [
+          "官網優惠價1000元，建議售價1500元。",
+          "PChome這次折扣價790元，網路價1000元，12/25到01/03滿1件79折。",
+          "momo搜尋摘要單組790元，2組1412元。"
+        ]
+      },
+      "names": {
+        "brand": "大研生醫",
+        "formFactor": "other",
+        "productEn": "無英文品名。官網、PChome與momo都用中文品名。",
+        "productZh": "頂級葉黃素山桑子機能凍",
+        "variant": "20公克×15條"
+      },
+      "packaging": {
+        "flavours": [
+          "藍莓山桑子，官網寫酸甜果香"
+        ],
+        "formFactor": "果凍條",
+        "packSize": "15條/盒，每條20公克",
+        "packagingNotes": "PChome寫原產地台灣、保存期限730日。官網寫可冷藏後食用。",
+        "servings": "15條，每日1條",
+        "userExperience": "PChome 2026-12-17評價寫軟硬度適中、沒有怪味、很像吃點心。官網見證是品牌刊登，不當成通路評分。",
+        "variants": [
+          "15條盒裝"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+          "summary": "PChome這次1則評價。官網寫共0則評論。沒有讀到已售數。"
+        },
+        "observedDate": "2026-12-31",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "果凍劑型，每日1條",
+          "葉黃素9毫克、玉米黃素1.8毫克",
+          "山桑子160毫克、智利酒果20毫克",
+          "全素，官網寫0脂肪、0色素、0防腐劑"
+        ],
+        "marketingAngle": "把葉黃素做成酸甜果凍，給不想吞膠囊的人。",
+        "targetAudience": "官網寫數位族、追劇熬夜、長時間配戴與熟齡族，也寫會咀嚼果凍的孩童。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "15條",
+        "price": 790,
+        "priceNote": "代表價用PChome這次折扣價790元，每日1條、15條，每條約52.67元。官網優惠價1000元、建議售價1500元。momo搜尋摘要單組也是790元。PChome寫12/25到01/03滿1件79折。",
+        "pricePerServing": 52.67,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。這次只讀到1則PChome評價，沒有看到負評。"
+        ],
+        "commonPraise": [
+          "PChome 2026-12-17評價寫軟硬度適中、沒有怪味、很像吃點心。"
+        ],
+        "observedDate": "2026-12-31",
+        "platforms": [
+          {
+            "platform": "PChome 24h",
+            "rating": 5,
+            "ratingCount": 1,
+            "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+          },
+          {
+            "platform": "大研生醫官網",
+            "rating": "待確認",
+            "ratingCount": 0,
+            "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_site",
+          "publisher": "大研生醫",
+          "title": "大研生醫官網機能凍",
+          "url": "https://www.daikenshop.com/product.php?code=4710255451347",
+          "whatItContributes": "每條含量、1500元與1000元、全素與用法。商品圖時間戳換算為2026-05-15。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "launch_news",
+          "publisher": "自由財經",
+          "title": "自由財經大研股東會",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5460496",
+          "whatItContributes": "2026-06-04寫葉黃素已推出葉黃素機能凍。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "launch_news",
+          "publisher": "工商時報",
+          "title": "工商時報大研海外布局",
+          "url": "https://www.ctee.com.tw/news/20260605700267-439901",
+          "whatItContributes": "2026-06-05寫葉黃素已推出葉黃素機能凍。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "PChome 24h",
+          "title": "PChome機能凍",
+          "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+          "whatItContributes": "完整內容物、790元、1則評價與保存期限730日。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo機能凍2入",
+          "url": "https://www.momoshop.com.tw/product/15703693",
+          "whatItContributes": "搜尋摘要寫單組均價790元。直接讀取沒有成功。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_site",
+          "publisher": "大研生醫",
+          "title": "大研視易適葉黃素",
+          "url": "https://www.daikenshop.com/product.php?code=0000000000028",
+          "whatItContributes": "競品對照用的每顆葉黃素10毫克與優惠價1320元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-31",
+            "platform": "other",
+            "signal": "官網商品圖時間戳換算為2026-05-15，頁面寫建議售價1500元、優惠價1000元、15條。",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "google",
+            "signal": "自由財經2026-06-04寫葉黃素已推出葉黃素機能凍。",
+            "url": "https://ec.ltn.com.tw/article/breakingnews/5460496"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "pchome",
+            "signal": "PChome折扣價790元、網路價1000元，並列完整內容物。評價5.0，1則。",
+            "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "momo",
+            "signal": "momo搜尋摘要寫單組790元，2組1412元。",
+            "url": "https://www.momoshop.com.tw/product/15703693"
+          }
+        ],
+        "whyTrending": "2026年6月股東會新聞寫葉黃素已推出機能凍。12月官網優惠價1000元，PChome與momo單盒賣790元。"
+      },
+      "vendor": {
+        "brandOwner": "大研生醫國際股份有限公司。",
+        "manufacturer": "未知。PChome寫廠商大研生醫國際股份有限公司，沒有另寫工廠名。",
+        "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫這家為廠商，地址台北市大安區羅斯福路三段37號12樓。"
       }
     },
     {
@@ -39448,6 +41660,307 @@
         "brandOwner": "豐傑生醫股份有限公司。官網頁尾寫這個公司名。",
         "manufacturer": "未知。官網寫台灣MIT，沒有另列工廠名。",
         "taiwanImporterOrDistributor": "豐傑生醫股份有限公司。官網地址新北市三重區。成品標示台灣品牌。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "調節生理機能、代謝推手若寫成治療，有宣稱風險。目前讀到的是官網句子。",
+        "claimedBenefits": [
+          "官網寫4.7公克膳食纖維有助於排便順暢。",
+          "官網寫7公克豌豆蛋白，乳糖不耐者友善。",
+          "官網寫維生素C有助抗氧化與促進膠原蛋白形成。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "飛跑 Flex Power",
+            "formFactor": "粉狀，20公克×10包",
+            "isThisProduct": true,
+            "keyIngredients": "每包豌豆蛋白7公克、膳食纖維4.7公克，另有蔬果濃縮與鳳梨酵素。",
+            "name": "超植感蔬果輕食飲",
+            "price": "官網 TWD 1428",
+            "pricePerServing": "TWD 142.8",
+            "url": "https://www.flexpower.tw/products/super-food"
+          },
+          {
+            "brand": "統欣生技",
+            "formFactor": "粉狀，每包24公克",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報已收。這次沒有重讀每包蛋白與纖維克數。",
+            "name": "高蛋白五行精力湯",
+            "price": "先前日報 momo三盒組 TWD 2000。單盒價待確認。",
+            "pricePerServing": "待確認",
+            "url": "https://tv.momoshop.com.tw/goods.momo?i_code=15926891"
+          },
+          {
+            "brand": "愛之味",
+            "formFactor": "粉狀",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報已收。這次沒有重讀每份蛋白克數。",
+            "name": "純濃燕麥高蛋白全植水解燕麥粉",
+            "price": "先前日報官網建議售價 TWD 499／650公克。",
+            "pricePerServing": "先前日報約 TWD 30.61",
+            "url": "https://pxbox.es.pxmart.com.tw/product/533254"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "每包只有7公克蛋白，若主打輕食，包裝應寫清楚不能取代正餐。",
+          "每包142.8元偏高，若做蔬果蛋白飲，要先對過單包蛋白飲的價格帶。",
+          "57種蔬果應同時標出每包實際蔬果粉重量，避免只寫種類數。",
+          "蔓越莓果汁粉含砂糖，營養標示應把糖量寫在通路文字區。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從2026-05-29試用招募追到官網成分與1428元、PChome 1510元與7月試用文。官網沒有寫上市日，所以上市月用試用開始的2026-05，並用PChome 6月商品圖交叉。製造廠名沒有讀到。",
+        "scoutDate": "2026-12-31"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫植物五辛素者可食用。懷孕或哺乳建議先諮詢醫師。PChome類型欄寫素食。完整過敏原若包裝另有標示，這次沒有讀到。",
+        "fullIngredientList": "官網與PChome內容物相同：豌豆分離蛋白、難消化性麥芽糊精、蔓越莓果汁粉（砂糖、麥芽糊精、蔓越莓濃縮汁、香料、檸檬酸、檸檬酸鈉、紅甜菜汁、婀娜多色素、梔子藍色素）、香料、二氧化矽、卡姆果粉（維生素C、麥芽糊精、卡姆果粉）、SOD-36醱酵濃縮細粉（綜合蔬果濃縮粉（卡姆果、諾麗果、水蜜桃、荔枝、紅葡萄柚、紅葡萄、蘋果、黑棗、石榴、柳橙、番茄、紫蘿蔔、野櫻莓、蔓越莓、草莓、覆盆莓、櫻桃、黑醋栗、醋栗、白葡萄、胡蘿蔔、甘蔗、百香果、鳳梨、檸檬、綠花椰菜、芹菜、蘆筍、藍莓、楊梅、桑葚、梨子、芭樂、香蕉、枸杞、哈密瓜）、玉米來源可溶性纖維）、蔓越莓萃取物、地中海蔬果萃取物（麥芽糊精、綠茶萃取物、綜合水果汁與萃取物（山桑子、葡萄柚、木瓜、鳳梨、草莓、蘋果、杏桃、櫻桃、柳橙、黑醋栗）、綜合蔬菜汁與萃取物（青花菜、甘藍、洋蔥、大蒜、蘆筍、橄欖、黃瓜）、葡萄籽萃取物、葡萄皮萃取物、胡蘿蔔汁、番茄乾粉）、鳳梨萃取物（含鳳梨酵素）（鳳梨萃取物、麥芽糊精）。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "官網寫每包7公克豌豆蛋白質",
+            "brandedIngredient": "",
+            "name": "豌豆分離蛋白"
+          },
+          {
+            "amountPerServing": "官網寫每包4.7公克",
+            "brandedIngredient": "",
+            "name": "膳食纖維"
+          },
+          {
+            "amountPerServing": "官網寫36種濃縮蔬果加21種地中海蔬果。各別毫克未標。",
+            "brandedIngredient": "SOD-36",
+            "name": "綜合蔬果"
+          },
+          {
+            "amountPerServing": "含量未標。成分有卡姆果粉。",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "含量未標。",
+            "brandedIngredient": "",
+            "name": "鳳梨酵素"
+          }
+        ],
+        "suggestedUsage": "官網寫每包加入150到200毫升常溫水、牛奶或豆漿，每日1到3包，請勿超過3包。不要用熱水。"
+      },
+      "id": "flexpower-super-food-drink",
+      "images": [
+        {
+          "caption": "飛跑官網超植感蔬果輕食飲商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjI2OTQzL3Byb2R1Y3RzLzY2OTI2NTUwLzE3OTYxMTM0MTZfNTg3OGUwZmY0NjY3YmUwNzA4ZDMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=f45efad71c91c504"
+        },
+        {
+          "caption": "PChome超植感蔬果輕食飲商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://img.pchome.com.tw/cs/items/DBBZ5WA900K2JFI/000001_1780382133.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-05",
+        "launchDateBasis": "social_post",
+        "launchDateSources": [
+          "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+          "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+          "https://dm0520.com/blog/post/flexpower"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "20公克×10包",
+            "platform": "飛跑官網",
+            "price": 1428,
+            "url": "https://www.flexpower.tw/products/super-food"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "10包/盒",
+            "platform": "PChome 24h",
+            "price": 1510,
+            "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年5月29日已有試用招募，6月2日PChome商品圖已上傳，所以發表月寫2026-05，確切零售首日沒有單日新聞。官網1428元、10包，每包142.8元，每日若喝1包，高於許多單包蛋白飲。差異是同時寫7公克豌豆蛋白、4.7公克纖維與57種蔬果，不是單純高蛋白粉。機會是官網與PChome都看得到，試吃文也寫得出沖泡方式。風險是每包蛋白只有7公克，不能當成正餐，而且調節生理機能句子容易超出一般食品。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "試用活動文案寫57種蔬果、膳食纖維與植物蛋白，外食族蔬菜吃不夠。",
+            "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "試用部落客，姓名未完整公開",
+            "platform": "部落格",
+            "url": "https://dm0520.com/blog/post/flexpower"
+          }
+        ],
+        "keyMessaging": "一包補蛋白，也補充沒吃到的蔬果。",
+        "promotions": [
+          "官網優惠價1428元，劃線1680元。",
+          "PChome這次1510元，劃線1680元。",
+          "2026年5月29日到6月11日有10名宅配試用招募。"
+        ]
+      },
+      "names": {
+        "brand": "飛跑 Flex Power",
+        "formFactor": "powder",
+        "productEn": "無英文品名。官網與PChome都用中文品名，品牌寫Flex Power飛跑。",
+        "productZh": "超植感蔬果輕食飲",
+        "variant": "20公克×10包，蔓越莓風味"
+      },
+      "packaging": {
+        "flavours": [
+          "蔓越莓"
+        ],
+        "formFactor": "powder",
+        "packSize": "10包/盒，每包20公克",
+        "packagingNotes": "官網寫有效日期2029年4月23日、原產地台灣、吸濕可能結塊。PChome寫保存期限1095日。",
+        "servings": "10包。每日1到3包",
+        "userExperience": "2026-07-02試用文寫常溫水可攪勻，口感有沙沙纖維感，不是濃稠蛋白飲。這是體驗文，不是通路評分。",
+        "variants": [
+          "10包盒裝"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+          "summary": "試用活動招募10名。沒有讀到通路已售數。"
+        },
+        "observedDate": "2026-12-31",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包7公克豌豆蛋白",
+          "每包4.7公克膳食纖維",
+          "57種蔬果來源",
+          "蔓越莓風味，常溫水沖泡"
+        ],
+        "marketingAngle": "把蔬果、植物蛋白與纖維做成一包輕食飲，給外食來不及吃菜的人。",
+        "targetAudience": "官網寫外食族、上班族、久坐族、加班族與想控制飲食的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "20公克×10包",
+        "price": 1428,
+        "priceNote": "代表價用官網優惠價1428元，10包，每包142.8元。官網與試用活動寫建議售價或價值1680元。PChome這次1510元。官網寫每日1到3包，每日成本約142.8到428.4元。",
+        "pricePerServing": 142.8,
+        "servings": 10
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "試用文寫沖泡後有細緻顆粒感、莓果風味，這是體驗文，不是通路評分。"
+        ],
+        "observedDate": "2026-12-31",
+        "platforms": [
+          {
+            "platform": "飛跑官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.flexpower.tw/products/super-food"
+          },
+          {
+            "platform": "PChome 24h",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "influencer",
+          "publisher": "口碑行銷",
+          "title": "飛跑超植感蔬果輕食飲試用招募",
+          "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw",
+          "whatItContributes": "報名時間2026-05-29起，產品價值1680元，並列57種蔬果、7公克蛋白與4.7公克纖維。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_site",
+          "publisher": "飛跑保健專家",
+          "title": "飛跑官網超植感蔬果輕食飲",
+          "url": "https://www.flexpower.tw/products/super-food",
+          "whatItContributes": "完整成分、1428元、用法、台灣開廣與有效日期2029-04-23。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "PChome 24h",
+          "title": "PChome超植感蔬果輕食飲",
+          "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI",
+          "whatItContributes": "1510元、完整內容物、保存期限1095日。商品圖時間戳換算為2026-06-02。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "influencer",
+          "publisher": "大胃米粒",
+          "title": "大胃米粒試用文",
+          "url": "https://dm0520.com/blog/post/flexpower",
+          "whatItContributes": "2026-07-02寫沖泡方式與沙沙口感。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-31",
+            "platform": "influencer",
+            "signal": "試用活動報名時間2026年5月29日到6月11日，試用產品寫價值1680元。",
+            "url": "https://www.trymedia.tw/m/404-1143-125938.php?Lang=zh-tw"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "pchome",
+            "signal": "PChome賣1510元、劃線1680元，並列完整內容物。商品圖時間戳換算為2026-06-02。",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ5W-A900K2JFI"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "other",
+            "signal": "官網優惠價1428元、劃線1680元，寫尚有庫存，有效日期2029年4月23日。",
+            "url": "https://www.flexpower.tw/products/super-food"
+          }
+        ],
+        "whyTrending": "2026年5月29日起有部落客試用招募，6月PChome已上架。12月官網優惠價1428元，PChome賣1510元。"
+      },
+      "vendor": {
+        "brandOwner": "台灣開廣股份有限公司。官網與PChome都寫這個廠商名稱。",
+        "manufacturer": "未知。官網與PChome寫廠商台灣開廣股份有限公司，沒有另寫工廠名。",
+        "taiwanImporterOrDistributor": "台灣開廣股份有限公司。官網地址新北市新店區寶橋路235巷14號5樓。這是台灣品牌，沒有另列代理商。"
       }
     },
     {
@@ -48134,6 +50647,316 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "輕盈管理、大餐後解膩若寫成減重或治療，有宣稱風險。目前讀到的是通路與新聞句子。",
+        "claimedBenefits": [
+          "momo寫大餐後解膩首選、低卡低糖少負擔。",
+          "華資粧業新聞寫酸甜好入口，一天1到2包。",
+          "樂天搜尋摘要寫單包熱量約2.2大卡、糖分約0.2公克。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "LIVELING",
+            "formFactor": "液態隨身包，15毫升×10包",
+            "isThisProduct": true,
+            "keyIngredients": "鳳梨醋、香蜂草、普洱茶。樂天搜尋摘要寫每包鳳梨發酵醋7500毫克。",
+            "name": "輕盈鳳梨醋飲",
+            "price": "momo TWD 299／10包",
+            "pricePerServing": "TWD 29.9",
+            "url": "https://www.momoshop.com.tw/product/15828386"
+          },
+          {
+            "brand": "TEAZEN 茶禪",
+            "formFactor": "粉狀，30包",
+            "isThisProduct": false,
+            "keyIngredients": "屈臣氏頁寫5公克×30包。先前日報寫每包蘋果醋粉1500毫克，台灣中文成分全文當時沒有抄到。",
+            "name": "蘋果醋粉",
+            "price": "屈臣氏這次標價 TWD 459",
+            "pricePerServing": "459/30，約 TWD 15.3",
+            "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817"
+          },
+          {
+            "brand": "十全／台糖",
+            "formFactor": "瓶裝飲品",
+            "isThisProduct": false,
+            "keyIngredients": "先前TEAZEN日報寫的瓶裝果醋，這次沒有重抄成分。",
+            "name": "十全果醋與台糖果醋",
+            "price": "先前日報寫十全比價頁約 TWD 256、台糖PChome約 TWD 198。這次沒有重載。",
+            "pricePerServing": "待確認",
+            "url": "https://www.findprice.com.tw/g/%E6%9E%9C%E9%86%8B%E9%A3%B2"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "台灣通路頁把每包鳳梨醋毫克與完整營養標示寫在文字區，不要只放在說明圖。",
+          "每包29.9元高於TEAZEN醋粉每包約15.3元，若要做隨身醋飲，價格要先對過粉劑。",
+          "液態15毫升與粉劑是不同劑型，開發時不要把兩者的沖泡水量寫成同一套。",
+          "輕盈與解膩應停在飲食搭配句子，不要寫成減重。"
+        ]
+      },
+      "discovery": {
+        "channel": "news",
+        "notes": "從華資粧業2026-10-15登台新聞追到momo成分與價格、屈臣氏標價與樂天製造商摘要。樂天頁更新時間20261003早於新聞日，所以上市日只寫到2026-10，不寫成10月15日單日。台灣買家評價與已售數沒有讀到。成分全文來自momo搜尋摘要，因為直接讀momo與樂天沒有成功。",
+        "scoutDate": "2026-12-31"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "momo成分寫鳳梨。完整過敏原警語這次沒有讀到包裝全文，寫待確認。",
+        "fullIngredientList": "麝香葡萄風味，抄自momo組合頁搜尋摘要：鳳梨醋（鳳梨）、水、香蜂草萃取粉、麝香葡萄香料、麝香葡萄濃縮液、普洱茶萃取粉、檸檬酸。食品添加物：甜味劑（蔗糖素）、甜味劑（醋磺內酯鉀）。梅子風味把麝香葡萄香料與濃縮液換成梅子香料與梅子濃縮液。這次直接讀momo頁被拒，全文來自搜尋摘要。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "樂天搜尋摘要寫每包7500毫克鳳梨發酵生醋精華。momo成分表只寫鳳梨醋（鳳梨），沒有另標毫克。",
+            "brandedIngredient": "",
+            "name": "鳳梨發酵醋"
+          },
+          {
+            "amountPerServing": "含量未標。樂天搜尋摘要寫20倍濃縮檸檬香蜂草。",
+            "brandedIngredient": "",
+            "name": "香蜂草萃取粉"
+          },
+          {
+            "amountPerServing": "含量未標。",
+            "brandedIngredient": "",
+            "name": "普洱茶萃取粉"
+          }
+        ],
+        "suggestedUsage": "華資粧業新聞寫每包加入約60毫升常溫水、冰水或氣泡水稀釋，一天1到2包。momo梅子風味頁搜尋摘要也寫加入60毫升冷水、常溫水或冰氣泡水。"
+      },
+      "id": "liveling-pineapple-cider-vinegar",
+      "images": [
+        {
+          "caption": "華資粧業新聞頁的LIVELING輕盈鳳梨醋飲圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://www.wsbeauty.com.tw/images/brands/liveling/liveling.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-10",
+        "launchDateBasis": "brand_pr",
+        "launchDateSources": [
+          "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch",
+          "https://www.wsbeauty.com.tw/news",
+          "https://www.rakuten.com.tw/shop/watsons/product/333142/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "韓國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "15毫升×10包",
+            "platform": "momo",
+            "price": 299,
+            "url": "https://www.momoshop.com.tw/product/15828386"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "15毫升×10包",
+            "platform": "屈臣氏",
+            "price": 349,
+            "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "15毫升×10包",
+            "platform": "樂天屈臣氏直營店",
+            "price": 349,
+            "url": "https://www.rakuten.com.tw/shop/watsons/product/333142/"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年10月由華資粧業新聞寫正式登台，12月momo與屈臣氏仍看得到兩款口味。momo單盒299元、10包，每包29.9元，落在台灣隨身果醋與醋粉的中價帶。和已收錄的TEAZEN蘋果醋粉比，這款是液態鳳梨醋，不是粉末，口味也改成麝香葡萄與梅子。機會是屈臣氏、momo與新聞都寫得到蝦皮，劑型好理解。風險是樂天頁更新時間寫20261003，比新聞的10月15日早，確切上架日還沒有對成同一天，而且輕盈管理句子容易超出一般食品。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "華資粧業2026-10-15新聞用韓國Olive Young人氣果醋、不用飛韓國補貨來寫登台。",
+            "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "韓國人氣鳳梨醋，撕開一包加水就能喝。",
+        "promotions": [
+          "momo單組299元，2組449元，3組629元。",
+          "屈臣氏標價349元，買2件每件300元。",
+          "特物情報局寫屈臣氏2026-12-06到12-13特價299元，該檔已結束。"
+        ]
+      },
+      "names": {
+        "brand": "LIVELING",
+        "formFactor": "liquid",
+        "productEn": "無英文品名。華資粧業新聞、屈臣氏與momo都用中文品名輕盈鳳梨醋飲，品牌寫LIVELING。",
+        "productZh": "輕盈鳳梨醋飲",
+        "variant": "15毫升×10包，麝香葡萄風味"
+      },
+      "packaging": {
+        "flavours": [
+          "麝香葡萄",
+          "梅子"
+        ],
+        "formFactor": "liquid",
+        "packSize": "15毫升×10包，盒裝。momo寫150公克",
+        "packagingNotes": "momo寫產地韓國、保存期限2年、陰涼處保存。樂天搜尋摘要寫麝香葡萄款製造日期2026/08/04。",
+        "servings": "10包。新聞寫一天1到2包",
+        "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。新聞與通路寫酸甜、可加氣泡水，這是品牌句子。",
+        "variants": [
+          "15毫升×10包麝香葡萄",
+          "15毫升×10包梅子"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.momoshop.com.tw/product/15828386",
+          "summary": "沒有讀到台灣通路的已售數或討論則數。樂天搜尋摘要的4.8分與32809則比較像店家評分，不寫成本品銷量。"
+        },
+        "observedDate": "2026-12-31",
+        "rankings": [
+          {
+            "list": "搜尋摘要把3入組梅子風味放在館長推薦TOP30熱銷，名次沒有讀到",
+            "platform": "momo",
+            "rank": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15852407"
+          }
+        ],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15828386"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "15毫升隨身包，加水或氣泡水就能喝",
+          "麝香葡萄與梅子兩款口味",
+          "通路寫單包低卡低糖",
+          "韓國Olive Young話題果醋，2026年10月由華資粧業引進"
+        ],
+        "marketingAngle": "把韓國果醋做成撕開就能加水的隨身包，主打大餐後解膩與低負擔。",
+        "targetAudience": "新聞寫辦公室、外食與聚餐後想喝酸甜飲的人，也寫平常不習慣直接喝醋的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "15毫升×10包",
+        "price": 299,
+        "priceNote": "代表價用momo搜尋摘要的單組299元，一盒10包，每包29.9元。新聞寫一天1到2包，每日成本約29.9到59.8元。屈臣氏與樂天搜尋摘要標價349元，買2件每件300元。特物情報局寫屈臣氏2026-12-06到12-13曾特價299元，該檔已結束。",
+        "pricePerServing": 29.9,
+        "servings": 10
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到台灣買家的完整評價文字。"
+        ],
+        "observedDate": "2026-12-31",
+        "platforms": [
+          {
+            "platform": "屈臣氏",
+            "rating": "待確認",
+            "ratingCount": "搜尋摘要在麝香葡萄旁寫(1)，梅子旁也寫(1)，不能當成完整評分",
+            "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/15828386"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_pr",
+          "publisher": "華資粧業",
+          "title": "華資粧業LIVELING登台新聞",
+          "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch",
+          "whatItContributes": "2026-10-15寫正式登台、兩款口味與屈臣氏、momo、蝦皮通路。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_site",
+          "publisher": "華資粧業",
+          "title": "華資粧業最新消息列表",
+          "url": "https://www.wsbeauty.com.tw/news",
+          "whatItContributes": "列表把同一則新聞標成2026年10月15日。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo輕盈鳳梨醋飲麝香葡萄風味",
+          "url": "https://www.momoshop.com.tw/product/15828386",
+          "whatItContributes": "搜尋摘要寫單組299元。頁面這次直接讀取沒有成功。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo梅子風味3入組成分",
+          "url": "https://www.momoshop.com.tw/product/15852407",
+          "whatItContributes": "搜尋摘要寫梅子風味完整成分、華資粧業進口與每包約1.8大卡。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "樂天市場",
+          "title": "樂天屈臣氏直營店麝香葡萄風味",
+          "url": "https://www.rakuten.com.tw/shop/watsons/product/333142/",
+          "whatItContributes": "搜尋摘要寫349元、每包7500毫克、製造商F&L Corporation Inc.、頁面更新時間20261003。直接讀取被拒。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "屈臣氏",
+          "title": "屈臣氏Liveling品牌頁",
+          "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling",
+          "whatItContributes": "搜尋摘要寫兩款標價349元。直接讀取逾時。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-31",
+            "platform": "google",
+            "signal": "華資粧業2026-10-15寫輕盈鳳梨醋飲正式登台，麝香葡萄與梅子兩款，屈臣氏、momo、蝦皮都買得到。",
+            "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "momo",
+            "signal": "momo搜尋摘要寫麝香葡萄風味單組299元，2組449元，3組629元。",
+            "url": "https://www.momoshop.com.tw/product/15828386"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "other",
+            "signal": "屈臣氏品牌頁搜尋摘要寫兩款標價349元，買2件每件300元。",
+            "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling"
+          }
+        ],
+        "whyTrending": "2026年10月華資粧業寫韓國果醋正式登台，屈臣氏、momo與蝦皮都能買。12月momo單盒仍賣299元，屈臣氏標價349元。"
+      },
+      "vendor": {
+        "brandOwner": "LIVELING。華資粧業2026-10-15新聞寫這是韓國Olive Young人氣果醋品牌。",
+        "manufacturer": "F&L Corporation Inc.。樂天屈臣氏直營店搜尋摘要寫製造商名稱，地址在韓國京畿道抱川市。這次直接讀樂天頁被拒，製造商文字來自搜尋摘要。",
+        "taiwanImporterOrDistributor": "華資粧業股份有限公司。momo組合頁寫國內負責廠商與進口商，地址台北市中正區寶慶路37號5樓。新聞頁版權也是華資粧業。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "氣色、水光、不用濾鏡都出現在試用文。若廣告把個人心得寫成保證變美或治療暗沉，有美容功效宣稱風險。NutraIngredients是素材獎，不是這罐成品的認證。",
         "claimedBenefits": [
           "品牌說歐洲專利美妍菌搭配魚膠原、神經醯胺與玻尿酸鈉，做補水、保水、鎖水。",
@@ -49892,6 +52715,296 @@
         "brandOwner": "Nu Skin。台灣販售頁是如新台灣官網。",
         "manufacturer": "未知。商品詳情這次沒有寫工廠或代工廠。",
         "taiwanImporterOrDistributor": "如新台灣（nuskin.com.tw）。登記全名與地址沒有出現在打開的商品詳情，不另猜。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "青春美麗、養顏美容若寫成改善皮膚疾病，有宣稱風險。目前讀到的是官網句子。",
+        "claimedBenefits": [
+          "官網寫維生素C有助於膠原蛋白形成、具抗氧化作用。",
+          "官網寫Albion甘胺酸鋅增進皮膚健康。",
+          "官網寫透明質酸鈉與膠原一起，青春美麗、養顏美容。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "妮萃美 NutriBeauty",
+            "formFactor": "膠囊，180顆",
+            "isThisProduct": true,
+            "keyIngredients": "每日膠原蛋白2500毫克、透明質酸鈉80毫克、維生素C 82毫克、鋅15毫克。",
+            "name": "膠原C PLUS 2.0 膠囊",
+            "price": "官網 TWD 1180",
+            "pricePerServing": "TWD 39.33",
+            "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "粉狀，30包",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報：4公克×30包。這次沒有重讀每包膠原毫克。",
+            "name": "每日煥采C膠原粉",
+            "price": "先前日報官網 TWD 1380／30包。這次沒有重載。",
+            "pricePerServing": "1380/30，約 TWD 46",
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          },
+          {
+            "brand": "sakuyo",
+            "formFactor": "粉狀，30包",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報寫每包膠原蛋白5000毫克、維生素C 100毫克。",
+            "name": "膠原蛋白胜肽升級版",
+            "price": "先前日報市售價 TWD 1790／30包。這次沒有重載。",
+            "pricePerServing": "TWD 59.67",
+            "url": "https://hamibuy.cht.com.tw/OFP/Product/Detail?id=51513559"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "每日6粒對部分人偏多，若做複方膠囊，可評估是否能把每日粒數降下來。",
+          "官網已寫出現貨售完轉預購，上市溝通要把可供貨狀態寫清楚。",
+          "每日約39.33元低於先前日報的葡萄王膠原粉約46元，價格可以對這個區間。",
+          "養顏美容應停在營養補充句子。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從品牌粉專鏡像頁看到10月預購與11月24日現貨，再對官網成分、含量與1180元，以及momo售價。10月貼文寫的是預購，所以上市日用11月24日現貨貼文。舊款妮兒膠原C錠的上市日沒有核到，原上市時間寫待確認。官網這次又寫現貨售完即轉預購。",
+        "scoutDate": "2026-12-31"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫含牛來源膠原蛋白與明膠膠囊，不建議素食者。孕婦、哺乳期婦女建議先諮詢專業人士。開封後3個月內食用完畢。",
+        "fullIngredientList": "官網：膠原蛋白粉（牛）、維生素C粉、流行鏈球菌發酵物（含透明質酸鈉）、複合甘胺酸鋅（甘胺酸鋅、胺基乙酸、檸檬酸、二氧化矽）。膠囊成分：明膠、甘油、硫酸月桂酯鈉、純水。官網寫不含大豆、小麥、乳糖、人工香料。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每日6粒2500毫克",
+            "brandedIngredient": "VERISOL",
+            "name": "膠原蛋白粉（牛）"
+          },
+          {
+            "amountPerServing": "每日6粒，流行鏈球菌發酵物80毫克",
+            "brandedIngredient": "",
+            "name": "透明質酸鈉"
+          },
+          {
+            "amountPerServing": "每日6粒82毫克",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "每日6粒15毫克。複合甘胺酸鋅75毫克",
+            "brandedIngredient": "Albion甘胺酸鋅",
+            "name": "鋅"
+          }
+        ],
+        "suggestedUsage": "官網寫每日2次，每次3粒，每日6粒，請勿超過。搭配冷溫開水，飯前飯後皆可。"
+      },
+      "id": "nutribeauty-collagen-c-plus-2",
+      "images": [
+        {
+          "caption": "妮萃美官網膠原C PLUS 2.0商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5NTYvcHJvZHVjdHMvNzI3MzU5MTAvMTc5Mzk1NTQ3Ml9lNDZjZTc1NDAzZTQ5ODY2NjFjZS5qcGVnIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.jpeg?sha=cc051cca838b5b51"
+        }
+      ],
+      "launch": {
+        "isReformulation": true,
+        "launchDate": "2026-11-24",
+        "launchDateBasis": "social_post",
+        "launchDateSources": [
+          "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+          "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+          "https://www.momoshop.com.tw/product/11908620"
+        ],
+        "originalLaunch": "待確認。品牌貼文寫膠原C升級，舊款妮兒膠原C錠PLUS的台灣上市日這次沒有核到單日。",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "180顆",
+            "platform": "妮萃美官網",
+            "price": 1180,
+            "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "180顆",
+            "platform": "momo",
+            "price": 1180,
+            "url": "https://www.momoshop.com.tw/product/11908620"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "30顆",
+            "platform": "妮萃美官網5日包",
+            "price": 249,
+            "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-5d"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年10月由品牌貼文開放預購，11月24日貼文寫現貨到倉，12月官網與momo仍看得到。官網1180元、30日份，每日約39.33元，落在台灣複方膠原膠囊的中價帶。差異是同時標出VERISOL 2500毫克、玻尿酸80毫克、維生素C 82毫克與鋅15毫克，舊款妮兒膠原C錠是另一套生物素配方。機會是含量寫得清楚，還有249元的5日包。風險是官網這次又寫現貨售完即轉預購，而且青春美麗、養顏美容句子容易超出營養補充。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "品牌2026-10-07貼文寫膠原C升級，膠原胜肽、維生素C、玻尿酸與甘胺酸鋅。",
+            "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "4合1複方，膠原、玻尿酸、維生素C與鋅一瓶補齊。",
+        "promotions": [
+          "官網180顆會員價1180元，劃線1980元。",
+          "官網5日包30顆249元。",
+          "品牌2026-11-24貼文寫黑五買一送一，1瓶加1袋1180元，活動到11月29日。",
+          "momo搜尋摘要寫限時折後1121元。"
+        ]
+      },
+      "names": {
+        "brand": "妮萃美 NutriBeauty",
+        "formFactor": "capsule",
+        "productEn": "NutriBeauty Concentrated Collagen Complex。官網產品資料用這個英文。",
+        "productZh": "膠原C PLUS 2.0 膠囊",
+        "variant": "180顆，含透明質酸鈉＋鋅"
+      },
+      "packaging": {
+        "flavours": [],
+        "formFactor": "capsule",
+        "packSize": "180顆瓶裝，另有30顆袋裝",
+        "packagingNotes": "官網寫台灣製造、避免高溫潮濕、開封後3個月內食用完畢。",
+        "servings": "30份，每日6粒",
+        "userExperience": "待確認。這次沒有讀到吞嚥或氣味的買家評價。",
+        "variants": [
+          "180顆瓶裝",
+          "30顆5日隨身包"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+          "summary": "沒有讀到官網或momo的評價則數。品牌貼文寫首批預購限量100組，這是預購名額，不是已售數。"
+        },
+        "observedDate": "2026-12-31",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "妮萃美官網",
+          "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "VERISOL膠原胜肽每日2500毫克",
+          "透明質酸鈉每日80毫克",
+          "維生素C 82毫克、鋅15毫克",
+          "台灣製造，180顆30日份"
+        ],
+        "marketingAngle": "把膠原、玻尿酸、維生素C與鋅做成一瓶膠囊，主打不用分開買。",
+        "targetAudience": "官網寫想從日常飲食補充膠原蛋白、玻尿酸、維生素C與鋅的成人，特別是外食、作息不規律、想把保養簡化成一瓶的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "180顆",
+        "price": 1180,
+        "priceNote": "代表價用官網會員價1180元，每日6粒、一瓶30份，每份約39.33元。官網劃線1980元。momo搜尋摘要促銷價1180元、限時折後1121元。5日包30顆249元。這次官網又寫首批現貨售完即轉預購，預計2027年1月初出貨。",
+        "pricePerServing": 39.33,
+        "servings": 30
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家評價文字。"
+        ],
+        "observedDate": "2026-12-31",
+        "platforms": [
+          {
+            "platform": "妮萃美官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+          },
+          {
+            "platform": "momo",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.momoshop.com.tw/product/11908620"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-31",
+          "channel": "social",
+          "publisher": "妮萃美 NutriBeauty",
+          "title": "妮萃美粉專貼文鏡像",
+          "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E",
+          "whatItContributes": "2026-10-07預購、10-16預計11月初上市、11-24現貨到倉。這是粉專內容的鏡像頁。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_site",
+          "publisher": "妮萃美 NutriBeauty",
+          "title": "妮萃美膠原C PLUS 2.0官網",
+          "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2",
+          "whatItContributes": "完整成分、每日含量、1180元、用法與莫斯企業。頁面更新2026-12-10。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "brand_site",
+          "publisher": "妮萃美 NutriBeauty",
+          "title": "妮萃美5日隨身包",
+          "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-5d",
+          "whatItContributes": "搜尋摘要寫30顆249元，頁面標新品上市。"
+        },
+        {
+          "accessed": "2026-12-31",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo膠原C PLUS 2.0",
+          "url": "https://www.momoshop.com.tw/product/11908620",
+          "whatItContributes": "搜尋摘要寫促銷價1180元、折後1121元。直接讀取沒有成功。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2026-12-31",
+            "platform": "facebook",
+            "signal": "品牌粉專鏡像頁2026-11-24寫整箱膠原C PLUS 2.0到倉庫，不用再等預購。10月7日貼文寫預購與預計11月中旬出貨。",
+            "url": "https://www.foodbevg.com/TW/Tainan/102242032685182/NutriBeauty%E5%A6%AE%E8%90%83%E7%BE%8E"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "other",
+            "signal": "官網寫現貨、會員價1180元、劃線1980元，並列完整成分與每日含量。頁面最後更新2026/12/10。",
+            "url": "https://www.nutribeauty.com.tw/products/collagen-c-plus-2"
+          },
+          {
+            "observedDate": "2026-12-31",
+            "platform": "momo",
+            "signal": "momo搜尋摘要寫180顆促銷價1180元，限時折後1121元，市售價1980元。",
+            "url": "https://www.momoshop.com.tw/product/11908620"
+          }
+        ],
+        "whyTrending": "品牌2026年10月開放預購，11月24日貼文寫現貨到倉。12月官網仍標現貨，會員價1180元。"
+      },
+      "vendor": {
+        "brandOwner": "莫斯企業有限公司。官網寫妮萃美 NutriBeauty，地址台南市南區新孝路148巷33號。",
+        "manufacturer": "未知。官網寫台灣GMP認證廠製造，沒有寫出工廠名稱。",
+        "taiwanImporterOrDistributor": "莫斯企業有限公司。這是台灣自有品牌，官網沒有另列代理商。"
       }
     },
     {
