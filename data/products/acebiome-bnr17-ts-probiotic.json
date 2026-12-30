@@ -1,0 +1,299 @@
+{
+  "id": "acebiome-bnr17-ts-probiotic",
+  "example": false,
+  "names": {
+    "productZh": "BNR17 TS 小綠盒益生菌",
+    "productEn": "BNR17 TS。品牌英文稿與momo品名都用這個代號，沒有另寫完整英文商品名。",
+    "brand": "AceBiome 依施碧恩",
+    "formFactor": "powder",
+    "variant": "2公克×14條"
+  },
+  "vendor": {
+    "brandOwner": "AceBiome Co., Ltd.。品牌英文稿寫公司在韓國首爾，執行長為品牌稿所載。",
+    "manufacturer": "未知。台灣通路頁這次沒有讀到製造廠名。韓國健康功能食品申報資料寫業者為株式會社서흥，那是韓國申報，不能直接當成台灣包裝上的製造廠。",
+    "taiwanImporterOrDistributor": "虹淐企業。品牌稿英文寫Horng Chang Enterprise Co., Ltd.，關於頁寫自己是AceBiome台灣總代理，地址高雄市苓雅區中華四路47號7樓之1。新聞稿中文寫宏昌企業，與Horng Chang對得上，中文登記名稱這次以代理官網的虹淐為準。"
+  },
+  "launch": {
+    "launchDate": "2026-11",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.niusnews.com/=P3qjujj00",
+      "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6",
+      "https://www.momoshop.com.tw/product/15754213"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年11月5日妞新聞寫韓國BNR17引進台灣並推出BNR17 TS。12月momo單盒仍賣949元，代理官網標價1979元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.niusnews.com/=P3qjujj00",
+        "signal": "妞新聞2026-11-05寫AceBiome推出台灣專屬BNR17 TS，每條標示100億CFU，並搭配益生元及鋅。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15754213",
+        "signal": "momo搜尋摘要寫單盒2公克×14條售價949元，2盒1899元，4盒3599元。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6",
+        "signal": "品牌2026-09-28英文稿寫首批出貨，正式上市排在10月，由Horng Chang在台灣鋪貨。",
+        "observedDate": "2026-12-31"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15754213",
+        "price": 949,
+        "currency": "TWD",
+        "packSize": "2公克×14條"
+      },
+      {
+        "platform": "虹淐代理官網",
+        "url": "https://www.hcefoodtrade.com.tw/products/acebiome-%E4%BE%9D%E6%96%BD%E7%A2%A7%E6%81%A9-%E9%9F%93%E5%9C%8B%E5%B0%88%E5%88%A9-bnr-17-%E7%9B%8A%E7%94%9F%E8%8F%8C",
+        "price": 1979,
+        "currency": "TWD",
+        "packSize": "2公克×14條"
+      }
+    ]
+  },
+  "price": {
+    "price": 949,
+    "currency": "TWD",
+    "packSize": "2公克×14條",
+    "servings": 14,
+    "pricePerServing": 67.79,
+    "priceNote": "代表價用momo搜尋摘要的單盒949元，14條，每條約67.79元。代理官網搜尋摘要標價1979元、劃線2598元，和momo價差很大，不拿來當代表成交價。韓國申報寫每日1條，所以每條可視為一日份。"
+  },
+  "formula": {
+    "fullIngredientList": "台灣包裝完整成分表這次沒有抄到。momo搜尋摘要只寫成份：益生菌、半乳寡糖、菊糖、其它。妞新聞寫配方含標示100億CFU活菌，並搭配益生元及鋅，實際含量應以台灣包裝為準。韓國申報資料寫每2公克益生菌100億CFU、鋅2.55毫克，那是韓國標示，不抄成台灣含量。",
+    "keyIngredients": [
+      {
+        "name": "加氏乳桿菌BNR17",
+        "brandedIngredient": "BNR17",
+        "amountPerServing": "品牌稿與妞新聞都寫每條100億CFU。"
+      },
+      {
+        "name": "半乳寡糖",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。momo摘要有列這個成分。"
+      },
+      {
+        "name": "菊糖",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。momo摘要有列這個成分。"
+      },
+      {
+        "name": "鋅",
+        "brandedIngredient": "",
+        "amountPerServing": "妞新聞寫配方有鋅，台灣毫克沒有讀到。韓國申報寫2.55毫克，不當作台灣標示。"
+      }
+    ],
+    "suggestedUsage": "代理關於頁寫每天一條，睡前或空腹。妞新聞寫搭配適量水分食用。韓國申報寫1日1回、1回1包，那是韓國用法。",
+    "allergensOrWarnings": "momo單盒摘要寫葷食，2盒與4盒摘要寫蛋奶素，兩邊不一致，過敏原寫待確認。妞新聞寫本產品為一般食品。"
+  },
+  "positioning": {
+    "targetAudience": "momo摘要寫男、女、成年、銀髮族。代理頁寫日常狀態管理與消化道保養。",
+    "mainSellingPoints": [
+      "台灣專屬BNR17 TS，每條100億CFU",
+      "2公克×14條小綠盒，青蘋果香",
+      "搭配半乳寡糖與菊糖",
+      "韓國品牌，虹淐企業代理"
+    ],
+    "marketingAngle": "用韓國母乳來源菌株與小綠盒，打台灣線上通路的狀態管理益生菌。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年9月由品牌宣布首批出貨，10月新聞仍寫預定上市，台灣帶日期的引進稿是11月5日，所以台灣上市月寫2026-11。momo單盒949元、14條，每條約67.79元，高於威德益生菌官網每包約14.5元，也高於許多30包國民益生菌。差異是單一菌株BNR17，不是多菌株粉包，而且代理官網1979元和momo價差很大。機會是進口新品、菌株故事清楚，momo已經看得到。風險是台灣完整成分表沒有抄到，韓國的體脂肪機能說法不能直接寫進台灣文案，而且葷食與蛋奶素標示互相矛盾。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "妞新聞寫100億活菌補給，搭配益生元及鋅，作為日常營養補給。",
+      "代理關於頁寫標示營養機能為幫助狀態管理、改變細菌叢生態、幫助維持消化道機能。",
+      "品牌英文稿寫BNR17在韓國取得體脂肪相關個別認可，並寫明這不自動等於台灣認定。妞新聞也寫韓國認可與台灣規範不同。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "狀態管理、體態或體脂肪若寫成減重療效，有宣稱風險。韓國機能說法不能直接當成台灣核准。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15754213",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "虹淐代理官網",
+        "url": "https://www.hcefoodtrade.com.tw/pages/about-us",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到台灣買家評價。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-31"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15754213"
+    },
+    "discussionVolume": {
+      "summary": "沒有讀到momo已售數或評價則數。品牌稿寫的2500萬盒是韓國相關產品累積，不是台灣這款的銷量。",
+      "source": "https://www.niusnews.com/=P3qjujj00"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-31"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "金喜善",
+        "platform": "新聞稿轉述",
+        "url": "https://www.niusnews.com/=P3qjujj00"
+      }
+    ],
+    "promotions": [
+      "momo單盒949元，2盒1899元，4盒3599元。",
+      "代理官網搜尋摘要標價1979元，劃線2598元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "妞新聞2026-11-05用小綠盒、台灣專屬配方與金喜善日常補充來寫引進。",
+        "url": "https://www.niusnews.com/=P3qjujj00"
+      }
+    ],
+    "keyMessaging": "韓國BNR17，台灣專屬小綠盒，每條100億。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "BNR17 TS 小綠盒益生菌",
+        "brand": "AceBiome 依施碧恩",
+        "keyIngredients": "每條BNR17 100億CFU，半乳寡糖、菊糖。鋅的台灣毫克待確認。",
+        "formFactor": "粉狀，2公克×14條",
+        "price": "momo TWD 949／14條",
+        "pricePerServing": "TWD 67.79",
+        "url": "https://www.momoshop.com.tw/product/15754213",
+        "isThisProduct": true
+      },
+      {
+        "name": "益生菌",
+        "brand": "威德",
+        "keyIngredients": "官網寫14種複合活菌，出廠菌數這次沒有重抄。3公克×30包。",
+        "formFactor": "粗顆粒，30包",
+        "price": "官網這次優惠售價 TWD 435",
+        "pricePerServing": "435/30，約 TWD 14.5",
+        "url": "https://www.weider.tw/zh-TW/products/probiotics-30",
+        "isThisProduct": false
+      },
+      {
+        "name": "712D益生菌-克菲爾PLUS",
+        "brand": "FJ豐傑生醫",
+        "keyIngredients": "先前日報已收。這次沒有重讀每包菌數。",
+        "formFactor": "粉狀",
+        "price": "待確認。這次沒有重載售價。",
+        "pricePerServing": "待確認",
+        "url": "https://www.fjb100.com/products/probiotics",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "2公克×14條，一盒28公克",
+    "servings": "14條。代理頁寫每天一條",
+    "flavours": ["青蘋果"],
+    "variants": ["單盒14條", "2盒", "4盒"],
+    "packagingNotes": "妞新聞寫一撕即開的粉末小包裝，常溫。momo摘要寫常溫保存。",
+    "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。新聞寫淡淡青蘋果香，這是品牌資料。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "台灣通路應公開完整成分表與鋅的毫克，不要只寫益生菌、半乳寡糖、菊糖。",
+      "momo 949元與代理官網1979元差距大，對外價格要先固定一個代表通路。",
+      "每條約67.79元高於國民益生菌，若做單一菌株，要把菌株代號與保證菌數寫清楚。",
+      "韓國體脂肪說法不要直接搬到台灣包裝。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://imgs.niusnews.com/upload/posts/posts_image3_142446_1793868235.jpg",
+      "localPath": "",
+      "caption": "妞新聞2026-11-05稿的產品相關圖。",
+      "source": "other",
+      "labelImage": false
+    },
+    {
+      "url": "https://cdn.cybassets.com/media/W1siZiIsIjM2NTEwL2F0dGFjaGVkX3Bob3Rvcy8xNzg5NTMzMTMxX0FjZUJpb21lLmpwZy5qcGVnIl1d.jpeg?sha=85cec0245965bb9a",
+      "localPath": "",
+      "caption": "虹淐代理關於頁的AceBiome圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "妞新聞BNR17 TS台灣專屬配方",
+      "url": "https://www.niusnews.com/=P3qjujj00",
+      "publisher": "妞新聞",
+      "channel": "launch_news",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-11-05寫台灣專屬版本、100億CFU、益生元及鋅、青蘋果香。"
+    },
+    {
+      "title": "AceBiome台灣上市英文稿",
+      "url": "https://www.acebiome.com/en/post/1a05acc5-44a1-4b0c-9d0c-1af362b58ed6",
+      "publisher": "AceBiome",
+      "channel": "brand_pr",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-09-28寫首批出貨、Horng Chang代理、正式上市排在10月、14條裝。"
+    },
+    {
+      "title": "虹淐代理關於頁",
+      "url": "https://www.hcefoodtrade.com.tw/pages/about-us",
+      "publisher": "虹淐",
+      "channel": "brand_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "寫2026年成為台灣總代理、BNR17 TS、每天一條與高雄地址。"
+    },
+    {
+      "title": "momo BNR17TS小綠盒益生菌",
+      "url": "https://www.momoshop.com.tw/product/15754213",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "搜尋摘要寫949元、2公克×14條、成份益生菌半乳寡糖菊糖。直接讀取沒有成功。"
+    },
+    {
+      "title": "威德益生菌30包",
+      "url": "https://www.weider.tw/zh-TW/products/probiotics-30",
+      "publisher": "威德",
+      "channel": "brand_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "競品對照用的官網售價435元與30包規格。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-31",
+    "notes": "從妞新聞2026-11-05台灣引進稿追到品牌9月28日出貨稿、虹淐代理頁與momo售價。韓國稿寫10月預定上市，10月8日轉載仍寫預定，所以台灣上市月用11月新聞，不寫成10月已確認開賣。台灣完整成分表沒有抄到，鋅的台灣毫克寫待確認。momo頁直接讀取沒有成功，價格與成分摘要來自搜尋。"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "id": "liveling-pineapple-cider-vinegar",
+  "example": false,
+  "names": {
+    "productZh": "輕盈鳳梨醋飲",
+    "productEn": "無英文品名。華資粧業新聞、屈臣氏與momo都用中文品名輕盈鳳梨醋飲，品牌寫LIVELING。",
+    "brand": "LIVELING",
+    "formFactor": "liquid",
+    "variant": "15毫升×10包，麝香葡萄風味"
+  },
+  "vendor": {
+    "brandOwner": "LIVELING。華資粧業2026-10-15新聞寫這是韓國Olive Young人氣果醋品牌。",
+    "manufacturer": "F&L Corporation Inc.。樂天屈臣氏直營店搜尋摘要寫製造商名稱，地址在韓國京畿道抱川市。這次直接讀樂天頁被拒，製造商文字來自搜尋摘要。",
+    "taiwanImporterOrDistributor": "華資粧業股份有限公司。momo組合頁寫國內負責廠商與進口商，地址台北市中正區寶慶路37號5樓。新聞頁版權也是華資粧業。"
+  },
+  "launch": {
+    "launchDate": "2026-10",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch",
+      "https://www.wsbeauty.com.tw/news",
+      "https://www.rakuten.com.tw/shop/watsons/product/333142/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年10月華資粧業寫韓國果醋正式登台，屈臣氏、momo與蝦皮都能買。12月momo單盒仍賣299元，屈臣氏標價349元。",
+    "trendSignals": [
+      {
+        "platform": "google",
+        "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch",
+        "signal": "華資粧業2026-10-15寫輕盈鳳梨醋飲正式登台，麝香葡萄與梅子兩款，屈臣氏、momo、蝦皮都買得到。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15828386",
+        "signal": "momo搜尋摘要寫麝香葡萄風味單組299元，2組449元，3組629元。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling",
+        "signal": "屈臣氏品牌頁搜尋摘要寫兩款標價349元，買2件每件300元。",
+        "observedDate": "2026-12-31"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "韓國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15828386",
+        "price": 299,
+        "currency": "TWD",
+        "packSize": "15毫升×10包"
+      },
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling",
+        "price": 349,
+        "currency": "TWD",
+        "packSize": "15毫升×10包"
+      },
+      {
+        "platform": "樂天屈臣氏直營店",
+        "url": "https://www.rakuten.com.tw/shop/watsons/product/333142/",
+        "price": 349,
+        "currency": "TWD",
+        "packSize": "15毫升×10包"
+      }
+    ]
+  },
+  "price": {
+    "price": 299,
+    "currency": "TWD",
+    "packSize": "15毫升×10包",
+    "servings": 10,
+    "pricePerServing": 29.9,
+    "priceNote": "代表價用momo搜尋摘要的單組299元，一盒10包，每包29.9元。新聞寫一天1到2包，每日成本約29.9到59.8元。屈臣氏與樂天搜尋摘要標價349元，買2件每件300元。特物情報局寫屈臣氏2026-12-06到12-13曾特價299元，該檔已結束。"
+  },
+  "formula": {
+    "fullIngredientList": "麝香葡萄風味，抄自momo組合頁搜尋摘要：鳳梨醋（鳳梨）、水、香蜂草萃取粉、麝香葡萄香料、麝香葡萄濃縮液、普洱茶萃取粉、檸檬酸。食品添加物：甜味劑（蔗糖素）、甜味劑（醋磺內酯鉀）。梅子風味把麝香葡萄香料與濃縮液換成梅子香料與梅子濃縮液。這次直接讀momo頁被拒，全文來自搜尋摘要。",
+    "keyIngredients": [
+      {
+        "name": "鳳梨發酵醋",
+        "brandedIngredient": "",
+        "amountPerServing": "樂天搜尋摘要寫每包7500毫克鳳梨發酵生醋精華。momo成分表只寫鳳梨醋（鳳梨），沒有另標毫克。"
+      },
+      {
+        "name": "香蜂草萃取粉",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。樂天搜尋摘要寫20倍濃縮檸檬香蜂草。"
+      },
+      {
+        "name": "普洱茶萃取粉",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。"
+      }
+    ],
+    "suggestedUsage": "華資粧業新聞寫每包加入約60毫升常溫水、冰水或氣泡水稀釋，一天1到2包。momo梅子風味頁搜尋摘要也寫加入60毫升冷水、常溫水或冰氣泡水。",
+    "allergensOrWarnings": "momo成分寫鳳梨。完整過敏原警語這次沒有讀到包裝全文，寫待確認。"
+  },
+  "positioning": {
+    "targetAudience": "新聞寫辦公室、外食與聚餐後想喝酸甜飲的人，也寫平常不習慣直接喝醋的人。",
+    "mainSellingPoints": [
+      "15毫升隨身包，加水或氣泡水就能喝",
+      "麝香葡萄與梅子兩款口味",
+      "通路寫單包低卡低糖",
+      "韓國Olive Young話題果醋，2026年10月由華資粧業引進"
+    ],
+    "marketingAngle": "把韓國果醋做成撕開就能加水的隨身包，主打大餐後解膩與低負擔。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年10月由華資粧業新聞寫正式登台，12月momo與屈臣氏仍看得到兩款口味。momo單盒299元、10包，每包29.9元，落在台灣隨身果醋與醋粉的中價帶。和已收錄的TEAZEN蘋果醋粉比，這款是液態鳳梨醋，不是粉末，口味也改成麝香葡萄與梅子。機會是屈臣氏、momo與新聞都寫得到蝦皮，劑型好理解。風險是樂天頁更新時間寫20261003，比新聞的10月15日早，確切上架日還沒有對成同一天，而且輕盈管理句子容易超出一般食品。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "momo寫大餐後解膩首選、低卡低糖少負擔。",
+      "華資粧業新聞寫酸甜好入口，一天1到2包。",
+      "樂天搜尋摘要寫單包熱量約2.2大卡、糖分約0.2公克。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "輕盈管理、大餐後解膩若寫成減重或治療，有宣稱風險。目前讀到的是通路與新聞句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling",
+        "rating": "待確認",
+        "ratingCount": "搜尋摘要在麝香葡萄旁寫(1)，梅子旁也寫(1)，不能當成完整評分"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15828386",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到台灣買家的完整評價文字。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2026-12-31"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15828386"
+    },
+    "discussionVolume": {
+      "summary": "沒有讀到台灣通路的已售數或討論則數。樂天搜尋摘要的4.8分與32809則比較像店家評分，不寫成本品銷量。",
+      "source": "https://www.momoshop.com.tw/product/15828386"
+    },
+    "rankings": [
+      {
+        "platform": "momo",
+        "list": "搜尋摘要把3入組梅子風味放在館長推薦TOP30熱銷，名次沒有讀到",
+        "rank": "待確認",
+        "url": "https://www.momoshop.com.tw/product/15852407"
+      }
+    ],
+    "observedDate": "2026-12-31"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "momo單組299元，2組449元，3組629元。",
+      "屈臣氏標價349元，買2件每件300元。",
+      "特物情報局寫屈臣氏2026-12-06到12-13特價299元，該檔已結束。"
+    ],
+    "adCreatives": [
+      {
+        "description": "華資粧業2026-10-15新聞用韓國Olive Young人氣果醋、不用飛韓國補貨來寫登台。",
+        "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch"
+      }
+    ],
+    "keyMessaging": "韓國人氣鳳梨醋，撕開一包加水就能喝。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "輕盈鳳梨醋飲",
+        "brand": "LIVELING",
+        "keyIngredients": "鳳梨醋、香蜂草、普洱茶。樂天搜尋摘要寫每包鳳梨發酵醋7500毫克。",
+        "formFactor": "液態隨身包，15毫升×10包",
+        "price": "momo TWD 299／10包",
+        "pricePerServing": "TWD 29.9",
+        "url": "https://www.momoshop.com.tw/product/15828386",
+        "isThisProduct": true
+      },
+      {
+        "name": "蘋果醋粉",
+        "brand": "TEAZEN 茶禪",
+        "keyIngredients": "屈臣氏頁寫5公克×30包。先前日報寫每包蘋果醋粉1500毫克，台灣中文成分全文當時沒有抄到。",
+        "formFactor": "粉狀，30包",
+        "price": "屈臣氏這次標價 TWD 459",
+        "pricePerServing": "459/30，約 TWD 15.3",
+        "url": "https://www.watsons.com.tw/teazen-teazen%E8%98%8B%E6%9E%9C%E9%86%8B%E7%B2%89-%E8%98%8B%E6%9E%9C%E5%92%8C%E6%A2%A8%E5%8F%A3%E5%91%B3-30%E5%8C%85/p/BP_332817",
+        "isThisProduct": false
+      },
+      {
+        "name": "十全果醋與台糖果醋",
+        "brand": "十全／台糖",
+        "keyIngredients": "先前TEAZEN日報寫的瓶裝果醋，這次沒有重抄成分。",
+        "formFactor": "瓶裝飲品",
+        "price": "先前日報寫十全比價頁約 TWD 256、台糖PChome約 TWD 198。這次沒有重載。",
+        "pricePerServing": "待確認",
+        "url": "https://www.findprice.com.tw/g/%E6%9E%9C%E9%86%8B%E9%A3%B2",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "liquid",
+    "packSize": "15毫升×10包，盒裝。momo寫150公克",
+    "servings": "10包。新聞寫一天1到2包",
+    "flavours": ["麝香葡萄", "梅子"],
+    "variants": ["15毫升×10包麝香葡萄", "15毫升×10包梅子"],
+    "packagingNotes": "momo寫產地韓國、保存期限2年、陰涼處保存。樂天搜尋摘要寫麝香葡萄款製造日期2026/08/04。",
+    "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。新聞與通路寫酸甜、可加氣泡水，這是品牌句子。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "台灣通路頁把每包鳳梨醋毫克與完整營養標示寫在文字區，不要只放在說明圖。",
+      "每包29.9元高於TEAZEN醋粉每包約15.3元，若要做隨身醋飲，價格要先對過粉劑。",
+      "液態15毫升與粉劑是不同劑型，開發時不要把兩者的沖泡水量寫成同一套。",
+      "輕盈與解膩應停在飲食搭配句子，不要寫成減重。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.wsbeauty.com.tw/images/brands/liveling/liveling.jpg",
+      "localPath": "",
+      "caption": "華資粧業新聞頁的LIVELING輕盈鳳梨醋飲圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "華資粧業LIVELING登台新聞",
+      "url": "https://www.wsbeauty.com.tw/news/liveling-taiwan-launch",
+      "publisher": "華資粧業",
+      "channel": "brand_pr",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-10-15寫正式登台、兩款口味與屈臣氏、momo、蝦皮通路。"
+    },
+    {
+      "title": "華資粧業最新消息列表",
+      "url": "https://www.wsbeauty.com.tw/news",
+      "publisher": "華資粧業",
+      "channel": "brand_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "列表把同一則新聞標成2026年10月15日。"
+    },
+    {
+      "title": "momo輕盈鳳梨醋飲麝香葡萄風味",
+      "url": "https://www.momoshop.com.tw/product/15828386",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "搜尋摘要寫單組299元。頁面這次直接讀取沒有成功。"
+    },
+    {
+      "title": "momo梅子風味3入組成分",
+      "url": "https://www.momoshop.com.tw/product/15852407",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "搜尋摘要寫梅子風味完整成分、華資粧業進口與每包約1.8大卡。"
+    },
+    {
+      "title": "樂天屈臣氏直營店麝香葡萄風味",
+      "url": "https://www.rakuten.com.tw/shop/watsons/product/333142/",
+      "publisher": "樂天市場",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "搜尋摘要寫349元、每包7500毫克、製造商F&L Corporation Inc.、頁面更新時間20261003。直接讀取被拒。"
+    },
+    {
+      "title": "屈臣氏Liveling品牌頁",
+      "url": "https://www.watsons.com.tw/all-brands/list/163485/liveling",
+      "publisher": "屈臣氏",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "搜尋摘要寫兩款標價349元。直接讀取逾時。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2026-12-31",
+    "notes": "從華資粧業2026-10-15登台新聞追到momo成分與價格、屈臣氏標價與樂天製造商摘要。樂天頁更新時間20261003早於新聞日，所以上市日只寫到2026-10，不寫成10月15日單日。台灣買家評價與已售數沒有讀到。成分全文來自momo搜尋摘要，因為直接讀momo與樂天沒有成功。"
+  }
+}

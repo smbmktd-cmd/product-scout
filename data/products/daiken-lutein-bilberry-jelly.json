@@ -1,0 +1,339 @@
+{
+  "id": "daiken-lutein-bilberry-jelly",
+  "example": false,
+  "names": {
+    "productZh": "頂級葉黃素山桑子機能凍",
+    "productEn": "無英文品名。官網、PChome與momo都用中文品名。",
+    "brand": "大研生醫",
+    "formFactor": "other",
+    "variant": "20公克×15條"
+  },
+  "vendor": {
+    "brandOwner": "大研生醫國際股份有限公司。",
+    "manufacturer": "未知。PChome寫廠商大研生醫國際股份有限公司，沒有另寫工廠名。",
+    "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫這家為廠商，地址台北市大安區羅斯福路三段37號12樓。"
+  },
+  "launch": {
+    "launchDate": "2026-05",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.daikenshop.com/product.php?code=4710255451347",
+      "https://ec.ltn.com.tw/article/breakingnews/5460496",
+      "https://www.ctee.com.tw/news/20260605700267-439901"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年6月股東會新聞寫葉黃素已推出機能凍。12月官網優惠價1000元，PChome與momo單盒賣790元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451347",
+        "signal": "官網商品圖時間戳換算為2026-05-15，頁面寫建議售價1500元、優惠價1000元、15條。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "google",
+        "url": "https://ec.ltn.com.tw/article/breakingnews/5460496",
+        "signal": "自由財經2026-06-04寫葉黃素已推出葉黃素機能凍。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+        "signal": "PChome折扣價790元、網路價1000元，並列完整內容物。評價5.0，1則。",
+        "observedDate": "2026-12-31"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15703693",
+        "signal": "momo搜尋摘要寫單組790元，2組1412元。",
+        "observedDate": "2026-12-31"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "大研生醫官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451347",
+        "price": 1000,
+        "currency": "TWD",
+        "packSize": "15條"
+      },
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+        "price": 790,
+        "currency": "TWD",
+        "packSize": "15條"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15703693",
+        "price": 790,
+        "currency": "TWD",
+        "packSize": "15條，搜尋摘要的單組均價"
+      }
+    ]
+  },
+  "price": {
+    "price": 790,
+    "currency": "TWD",
+    "packSize": "15條",
+    "servings": 15,
+    "pricePerServing": 52.67,
+    "priceNote": "代表價用PChome這次折扣價790元，每日1條、15條，每條約52.67元。官網優惠價1000元、建議售價1500元。momo搜尋摘要單組也是790元。PChome寫12/25到01/03滿1件79折。"
+  },
+  "formula": {
+    "fullIngredientList": "PChome內容物名稱：水、蘋果濃縮汁、D-木糖醇（甜味劑）、藍莓濃縮汁、山桑子萃取物、刺槐豆膠、玉米糖膠、金盞花葉黃素（辛烯基丁二酸鈉澱粉、乾葡萄糖漿、蔗糖、葉黃素（金盞花萃取物）、抗壞血酸鈉（維生素C）、水）、金盞花抽出物（蔗糖、辛烯基丁二酸鈉澱粉、金盞花抽出物（含5%玉米黃素））、檸檬酸、智利酒果萃取物、洋菜粉、維生素E（抗氧化劑）（維生素E（乙酸dl-a-生育醇酯）、葡萄糖漿、辛烯基丁二酸鈉澱粉、二氧化矽）。",
+    "keyIngredients": [
+      {
+        "name": "葉黃素",
+        "brandedIngredient": "FloraGLO",
+        "amountPerServing": "官網寫每條9毫克"
+      },
+      {
+        "name": "山桑子",
+        "brandedIngredient": "BS7",
+        "amountPerServing": "官網寫每條160毫克"
+      },
+      {
+        "name": "玉米黃素",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫每條1.8毫克"
+      },
+      {
+        "name": "智利酒果",
+        "brandedIngredient": "MaquiBright",
+        "amountPerServing": "官網寫每條20毫克"
+      },
+      {
+        "name": "維生素E",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫每條3.4毫克"
+      }
+    ],
+    "suggestedUsage": "官網寫建議每日1條，飯後食用，也可冷藏後食用。",
+    "allergensOrWarnings": "官網寫全素可食、未添加人工色素。5歲以下建議家長陪同。PChome對象欄有寫孕婦，官網這次沒有另寫孕婦警語，寫待確認。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫數位族、追劇熬夜、長時間配戴與熟齡族，也寫會咀嚼果凍的孩童。",
+    "mainSellingPoints": [
+      "果凍劑型，每日1條",
+      "葉黃素9毫克、玉米黃素1.8毫克",
+      "山桑子160毫克、智利酒果20毫克",
+      "全素，官網寫0脂肪、0色素、0防腐劑"
+    ],
+    "marketingAngle": "把葉黃素做成酸甜果凍，給不想吞膠囊的人。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年6月4日股東會新聞已寫成推出，官網商品圖時間在5月15日，所以發表月寫2026-05，確切首賣日沒有單日新聞。PChome 790元、15條，每條約52.67元，接近同品牌視易適葉黃素每日約44到66元的區間。差異是果凍劑型，而且山桑子寫到160毫克，同系列精華飲已在前幾日收錄。機會是孩童與長輩比較容易入口，momo與PChome都看得到。風險是28天舒適有感、晶亮這類句子容易超出營養補充，而且官網評價這次是0則。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫每日1條，持續補充4週以上，有助於維持晶亮健康與日常舒適感受。",
+      "官網寫酸甜QQ口感，孩子喜歡吃，長輩願意吃。",
+      "官網寫A.A.無添加認證，全素可食。"
+    ],
+    "certifications": [
+      "官網寫A.A.無添加認證",
+      "PChome認證欄寫SNQ國家品質標章、慈悅潔淨認證"
+    ],
+    "claimRiskNote": "晶亮、舒適有感、28天有感若寫成改善視力疾病，有宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PChome 24h",
+        "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+        "rating": 5,
+        "ratingCount": 1
+      },
+      {
+        "platform": "大研生醫官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451347",
+        "rating": "待確認",
+        "ratingCount": 0
+      }
+    ],
+    "commonPraise": [
+      "PChome 2026-12-17評價寫軟硬度適中、沒有怪味、很像吃點心。"
+    ],
+    "commonComplaints": [
+      "待確認。這次只讀到1則PChome評價，沒有看到負評。"
+    ],
+    "observedDate": "2026-12-31"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "PChome 24h",
+      "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+    },
+    "discussionVolume": {
+      "summary": "PChome這次1則評價。官網寫共0則評論。沒有讀到已售數。",
+      "source": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD"
+    },
+    "rankings": [],
+    "observedDate": "2026-12-31"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "陳美鳳",
+        "platform": "通路商品頁",
+        "url": "https://24h.pchome.com.tw/search/%E8%91%89%E9%BB%83%E7%B4%A0%20%E5%A4%A7%E7%A0%94%E7%94%9F%E9%86%AB"
+      }
+    ],
+    "promotions": [
+      "官網優惠價1000元，建議售價1500元。",
+      "PChome這次折扣價790元，網路價1000元，12/25到01/03滿1件79折。",
+      "momo搜尋摘要單組790元，2組1412元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用QQ好吃、4倍山桑子與全素無添加來寫機能凍。",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451347"
+      }
+    ],
+    "keyMessaging": "頂級葉黃素山桑子機能凍，每日1條。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "頂級葉黃素山桑子機能凍",
+        "brand": "大研生醫",
+        "keyIngredients": "每條葉黃素9毫克、玉米黃素1.8毫克、山桑子160毫克、智利酒果20毫克、維生素E 3.4毫克。",
+        "formFactor": "果凍，15條",
+        "price": "PChome TWD 790",
+        "pricePerServing": "TWD 52.67",
+        "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+        "isThisProduct": true
+      },
+      {
+        "name": "頂級葉黃素山桑子精華飲",
+        "brand": "大研生醫",
+        "keyIngredients": "先前日報已收。這次沒有重讀每包毫克。",
+        "formFactor": "飲品，15包",
+        "price": "先前日報官網優惠 TWD 1000，momo與PChome約 TWD 790。這次沒有重載。",
+        "pricePerServing": "待確認",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451286",
+        "isThisProduct": false
+      },
+      {
+        "name": "視易適葉黃素",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫每顆葉黃素約10毫克、玉米黃素約2毫克。",
+        "formFactor": "軟膠囊，30粒",
+        "price": "官網這次優惠價 TWD 1320，建議售價 TWD 1980",
+        "pricePerServing": "一般保養每日1粒，1320/30，約 TWD 44",
+        "url": "https://www.daikenshop.com/product.php?code=0000000000028",
+        "isThisProduct": false
+      },
+      {
+        "name": "天地合補葉黃素功能飲",
+        "brand": "桂格",
+        "keyIngredients": "屈臣氏頁寫每瓶8毫克游離型葉黃素。",
+        "formFactor": "飲品，60毫升",
+        "price": "屈臣氏18入這次 TWD 939，劃線 TWD 990",
+        "pricePerServing": "939/18，約 TWD 52.17",
+        "url": "https://www.watsons.com.tw/quaker-%E6%A1%82%E6%A0%BC-%E5%A4%A9%E5%9C%B0%E5%90%88%E8%A3%9C%E8%91%89%E9%BB%83%E7%B4%A0%E5%8A%9F%E8%83%BD%E9%A3%B260ml-*18%E5%85%A5/p/BP_133046",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "果凍條",
+    "packSize": "15條/盒，每條20公克",
+    "servings": "15條，每日1條",
+    "flavours": ["藍莓山桑子，官網寫酸甜果香"],
+    "variants": ["15條盒裝"],
+    "packagingNotes": "PChome寫原產地台灣、保存期限730日。官網寫可冷藏後食用。",
+    "userExperience": "PChome 2026-12-17評價寫軟硬度適中、沒有怪味、很像吃點心。官網見證是品牌刊登，不當成通路評分。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "果凍每條約52.67元，和瓶裝葉黃素飲接近，劑型差異要寫在包裝正面。",
+      "葉黃素每條9毫克，低於同品牌視易適每顆10毫克，含量應並排標示。",
+      "兒童可食要同時寫5歲以下陪同，避免只寫全家都能吃。",
+      "晶亮與28天有感應停在營養補充句子。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://imgc.daikenshop.com/shop/upload_product/1778828242.jpg",
+      "localPath": "",
+      "caption": "大研生醫官網頂級葉黃素山桑子機能凍商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBDF03A900KGZWD/000001_1792495704.jpg",
+      "localPath": "",
+      "caption": "PChome頂級葉黃素山桑子機能凍商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "大研生醫官網機能凍",
+      "url": "https://www.daikenshop.com/product.php?code=4710255451347",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "每條含量、1500元與1000元、全素與用法。商品圖時間戳換算為2026-05-15。"
+    },
+    {
+      "title": "自由財經大研股東會",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5460496",
+      "publisher": "自由財經",
+      "channel": "launch_news",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-06-04寫葉黃素已推出葉黃素機能凍。"
+    },
+    {
+      "title": "工商時報大研海外布局",
+      "url": "https://www.ctee.com.tw/news/20260605700267-439901",
+      "publisher": "工商時報",
+      "channel": "launch_news",
+      "accessed": "2026-12-31",
+      "whatItContributes": "2026-06-05寫葉黃素已推出葉黃素機能凍。"
+    },
+    {
+      "title": "PChome機能凍",
+      "url": "https://24h.pchome.com.tw/prod/DBDF03-A900KGZWD",
+      "publisher": "PChome 24h",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "完整內容物、790元、1則評價與保存期限730日。"
+    },
+    {
+      "title": "momo機能凍2入",
+      "url": "https://www.momoshop.com.tw/product/15703693",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2026-12-31",
+      "whatItContributes": "搜尋摘要寫單組均價790元。直接讀取沒有成功。"
+    },
+    {
+      "title": "大研視易適葉黃素",
+      "url": "https://www.daikenshop.com/product.php?code=0000000000028",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2026-12-31",
+      "whatItContributes": "競品對照用的每顆葉黃素10毫克與優惠價1320元。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2026-12-31",
+    "notes": "從PChome與官網看到機能凍，再對2026-06-04股東會新聞已推出的說法。官網沒有寫首賣日，商品圖時間在2026-05-15，所以上市月寫2026-05。同品牌精華飲前幾日已收，這款是果凍劑型，品名不同。製造廠名沒有讀到。"
+  }
+}
