@@ -1,0 +1,304 @@
+{
+  "id": "knorr-tasty-high-protein",
+  "example": false,
+  "names": {
+    "productZh": "美味高蛋白粉",
+    "productEn": "無英文品名。康寶官方YouTube、momo與康是美都用中文品名美味高蛋白粉或美味高蛋白。",
+    "brand": "康寶",
+    "formFactor": "powder",
+    "variant": "5包／盒，香濃玉米、香濃蕈菇、香濃海鮮、醇香芝麻、濃韻抹茶"
+  },
+  "vendor": {
+    "brandOwner": "聯合利華股份有限公司。小三美日商品頁寫製造／進口商為聯合利華股份有限公司。",
+    "manufacturer": "未知。通路頁只寫國內負責廠商聯合利華，沒有另列代工廠名。",
+    "taiwanImporterOrDistributor": "聯合利華股份有限公司。小三美日寫地址台北市大安區敦化南路2段39號15樓，電話0800-311-699。"
+  },
+  "launch": {
+    "launchDate": "2026-11-12",
+    "launchDateBasis": "social_post",
+    "launchDateSources": [
+      "https://www.youtube.com/watch?v=YS6vV6cefas",
+      "https://www.momoshop.com.tw/product/15844218",
+      "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年11月康寶官方頻道用林柏宏短片寫美味高蛋白新上市。12月momo單盒仍賣299元，全聯與康是美都看得到。",
+    "trendSignals": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=YS6vV6cefas",
+        "signal": "康寶官方頻道2026-11-12發布林柏宏代言短片，標題寫康寶美味高蛋白新上市，頁面顯示觀看數逾一千萬。",
+        "observedDate": "2027-01-01"
+      },
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15844218",
+        "signal": "momo 2盒組頁寫1組299元、2組569元，主打每份20公克蛋白質以上、每份低於200大卡。",
+        "observedDate": "2027-01-01"
+      },
+      {
+        "platform": "other",
+        "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784",
+        "signal": "康是美網購香濃玉米5包標價495元，團購組另有較低價。",
+        "observedDate": "2027-01-01"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15844218",
+        "price": 299,
+        "currency": "TWD",
+        "packSize": "5包／盒"
+      },
+      {
+        "platform": "康是美",
+        "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784",
+        "price": 495,
+        "currency": "TWD",
+        "packSize": "香濃玉米46.2公克×5包"
+      },
+      {
+        "platform": "小三美日",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849",
+        "price": 295,
+        "currency": "TWD",
+        "packSize": "5包／盒"
+      },
+      {
+        "platform": "全聯",
+        "url": "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85",
+        "price": 405,
+        "currency": "TWD",
+        "packSize": "香濃玉米46.2公克×5包"
+      }
+    ]
+  },
+  "price": {
+    "price": 299,
+    "currency": "TWD",
+    "packSize": "5包／盒",
+    "servings": 5,
+    "pricePerServing": 59.8,
+    "priceNote": "代表價用momo 2盒組頁的單盒299元，一盒5包，每包59.8元。康是美單盒標價495元。全聯雷不雷寫香濃玉米2026-12-03起收錄，標價405元。小三美日單盒295元，這次讀頁時三款都顯示售完。每日1包時，每日成本約59.8元。"
+  },
+  "formula": {
+    "fullIngredientList": "完整成分表這次沒有從包裝或通路文字區抄到，寫待確認。momo與康是美只寫複合優質牛奶蛋白與植物蛋白。小三美日寫含奶類、大豆製品；香濃海鮮另含魚類、甲殼類、麩質穀物。",
+    "keyIngredients": [
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "小三美日寫香濃玉米每份46.2公克含蛋白質22.9公克、181.1大卡；香濃蕈菇39.8公克含22.2公克、149.6大卡；香濃海鮮40.4公克含22.1公克、149.8大卡。官方短片寫每份超過20公克。"
+      },
+      {
+        "name": "複合牛奶蛋白與植物蛋白",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未分項標示。通路只寫複合優質牛奶蛋白與植物蛋白。"
+      }
+    ],
+    "suggestedUsage": "小三美日寫可加入250到300毫升滾水攪拌，或先用100毫升溫水拌勻再加熱水，也可使用耐熱搖搖杯。",
+    "allergensOrWarnings": "小三美日寫含奶類、大豆製品；香濃海鮮另含魚類、甲殼類、麩質穀物製品，產線可能處理芝麻、螺貝類、頭足類。保存期限18個月，產地台灣。"
+  },
+  "positioning": {
+    "targetAudience": "小三美日寫運動健身族、忙碌上班族、體態管理者與銀髮族。官方短片主打需要補蛋白、不想再吃蛋的人。",
+    "mainSellingPoints": [
+      "鹹口濃湯型高蛋白粉，熱水可沖",
+      "每份約22公克蛋白質，低於200大卡",
+      "玉米、蕈菇、海鮮等口味，不是甜味乳清",
+      "2026年11月以林柏宏短片宣布新上市"
+    ],
+    "marketingAngle": "把康寶濃湯做成可熱水沖的鹹口高蛋白，避開甜味蛋白飲。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年11月12日由康寶官方YouTube寫新上市，momo搜尋摘要也落在11月，全聯則到12月3日才首次出現在追蹤頁。momo單盒299元、5包，每包59.8元，落在台灣隨身蛋白粉的中低價帶，低於大研超燃乳清單盒優惠價。和桂格飲料系分離乳清比，這款是鹹口濃湯、每份蛋白較高，但完整成分表這次沒有抄到。機會是全聯、康是美、momo都看得到，劑型好理解。風險是上市月份從11月影片到12月全聯上架並不一致，而且高蛋白與肌肉生長句子容易超出一般食品。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官方短片寫每份超過20公克蛋白質，滿足一天約三分之一蛋白質需求。",
+      "小三美日寫有助肌肉生長與日常營養補給。",
+      "通路寫每份低於200大卡，熱水可沖。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "有助肌肉生長若寫成治療或特定生理效果，有宣稱風險。目前讀到的是通路與廣告句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "小三美日",
+        "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849",
+        "rating": "待確認",
+        "ratingCount": "頁面寫0人評分"
+      },
+      {
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=YS6vV6cefas",
+        "rating": "待確認",
+        "ratingCount": "短片頁顯示觀看數逾一千萬，不是商品評分"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到台灣買家的完整評價文字。"
+    ],
+    "commonComplaints": [
+      "待確認。小三美日這次讀頁時三款盒裝都顯示售完。"
+    ],
+    "observedDate": "2027-01-01"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "小三美日盒裝頁寫已銷售44，單包頁寫已銷售98",
+      "platform": "小三美日",
+      "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+    },
+    "discussionVolume": {
+      "summary": "官方YouTube短片觀看數逾一千萬。沒有讀到通路評價則數。",
+      "source": "https://www.youtube.com/watch?v=YS6vV6cefas"
+    },
+    "rankings": [],
+    "observedDate": "2027-01-01"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "林柏宏",
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+      }
+    ],
+    "promotions": [
+      "momo單盒299元，2盒569元。",
+      "全聯12月中下旬曾見單盒特價299元、任2盒537元，檔期以通路公告為準。",
+      "康是美團購組曾見300到395元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官方15秒短片用林柏宏與鹹口、冷熱都能喝來寫新上市。",
+        "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+      }
+    ],
+    "keyMessaging": "每份超過20公克蛋白質，熱水沖的鹹口高蛋白。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "美味高蛋白粉",
+        "brand": "康寶",
+        "keyIngredients": "複合牛奶蛋白與植物蛋白。小三美日寫香濃玉米每份蛋白質22.9公克。完整成分表待確認。",
+        "formFactor": "粉狀，5包／盒",
+        "price": "momo TWD 299／5包",
+        "pricePerServing": "TWD 59.8",
+        "url": "https://www.momoshop.com.tw/product/15844218",
+        "isThisProduct": true
+      },
+      {
+        "name": "超燃乳清蛋白粉",
+        "brand": "大研生醫",
+        "keyIngredients": "全聯全電商寫濃縮乳清、分離乳清、酪蛋白，官網寫每包蛋白質約25公克、BCAA 5000毫克。",
+        "formFactor": "粉狀，7包／盒",
+        "price": "官網優惠價 TWD 650，全聯全電商特價 TWD 499",
+        "pricePerServing": "650/7，約 TWD 92.9",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451330",
+        "isThisProduct": false
+      },
+      {
+        "name": "桂格飲料系分離乳清蛋白",
+        "brand": "桂格",
+        "keyIngredients": "佳格商城寫分離乳清蛋白，每份蛋白質15公克、BCAA 4000毫克。",
+        "formFactor": "粉狀，5包／盒",
+        "price": "PChome這次搜尋摘要 TWD 249",
+        "pricePerServing": "249/5，約 TWD 49.8",
+        "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "5包／盒。香濃玉米每包46.2公克，蕈菇39.8公克，海鮮40.4公克",
+    "servings": "5包。建議一次1包",
+    "flavours": ["香濃玉米", "香濃蕈菇", "香濃海鮮", "醇香芝麻", "濃韻抹茶"],
+    "variants": ["5包／盒鹹口味", "5包／盒甜口味芝麻與抹茶"],
+    "packagingNotes": "小三美日寫產地台灣、保存期限18個月、常溫乾燥保存。該頁玉米款效期寫2028.04.13。",
+    "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。官方短片寫熱喝鹹香、冷喝滑順，這是品牌句子。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "通路文字區應放完整成分表，不要只寫複合蛋白。",
+      "每包約60元高於桂格分離乳清每包約50元，若做鹹口蛋白粉，價格要先對過甜味乳清。",
+      "鹹口濃湯與甜味乳清是不同飲用情境，開發時不要共用同一套沖泡水量。",
+      "肌肉生長應停在營養補充句子，不要寫成治療。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849",
+      "localPath": "",
+      "caption": "小三美日康寶美味高蛋白粉商品頁。完整成分表這次沒有出現在文字區。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://i.ytimg.com/vi/YS6vV6cefas/sddefault.jpg",
+      "localPath": "",
+      "caption": "康寶官方YouTube新上市短片縮圖。",
+      "source": "social",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "康寶官方YouTube新上市短片",
+      "url": "https://www.youtube.com/watch?v=YS6vV6cefas",
+      "publisher": "康寶 No.1料理點子王",
+      "channel": "social",
+      "accessed": "2027-01-01",
+      "whatItContributes": "2026-11-12發布，標題寫美味高蛋白新上市，並列五種口味與每份超過20公克蛋白質。"
+    },
+    {
+      "title": "momo康寶美味高蛋白粉2盒組",
+      "url": "https://www.momoshop.com.tw/product/15844218",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2027-01-01",
+      "whatItContributes": "單盒299元、複合牛奶蛋白與植物蛋白。搜尋摘要曾寫頁面日期2026-11-11。"
+    },
+    {
+      "title": "小三美日康寶美味高蛋白粉",
+      "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849",
+      "publisher": "小三美日",
+      "channel": "ecommerce",
+      "accessed": "2027-01-01",
+      "whatItContributes": "每份蛋白質與熱量、過敏原、聯合利華廠商資料、295元與已銷售數。"
+    },
+    {
+      "title": "康是美康寶美味高蛋白粉香濃玉米",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784",
+      "publisher": "康是美",
+      "channel": "ecommerce",
+      "accessed": "2027-01-01",
+      "whatItContributes": "單盒標價495元與通路賣點。"
+    },
+    {
+      "title": "雷不雷全聯康寶美味高蛋白粉香濃玉米",
+      "url": "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85",
+      "publisher": "雷不雷",
+      "channel": "ecommerce",
+      "accessed": "2027-01-01",
+      "whatItContributes": "全聯官網首次出現寫2026-12-03，標價405元。"
+    }
+  ],
+  "discovery": {
+    "channel": "influencer",
+    "scoutDate": "2027-01-01",
+    "notes": "從康寶官方YouTube 2026-11-12林柏宏新上市短片追到momo價格、小三美日營養標示與康是美標價。全聯首次出現是12月3日，晚於影片日，所以上市日用11月12日。完整成分表沒有抄到。先前因效期回推與全聯日期對不成而未收；這次小三美日效期2028.04.13、保存期限18個月，回推製造約在2026年10月，與11月上市不再矛盾。"
+  }
+}

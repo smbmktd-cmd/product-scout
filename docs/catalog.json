@@ -2,6 +2,1461 @@
   "days": [
     {
       "channelsCovered": [
+        "influencer",
+        "social",
+        "brand_pr",
+        "ecommerce"
+      ],
+      "date": "2027-01-01",
+      "example": false,
+      "notes": "正式日報，example 為 false。五筆上市日都有日期來源，且落在2027-01-01往回3年內。主管道是網紅、社群、品牌新聞稿、電商。康寶美味高蛋白粉是官方YouTube 2026-11-12林柏宏新上市短片，momo搜尋摘要落在11月，全聯12月3日才首次出現；完整成分表沒有抄到，代表價用momo 299元。活沛多彈妍密碼膠原粉是屈臣氏2026-12-04社群貼文的全新密碼系列，12月9日Threads清單交叉；完整成分表沒有抄到，代表價用屈臣氏699元。妮萃美三合一養妍膠原益生菌是官網2026-12-10頁面與12月15日品牌誌，12月18日比價寫有貨；確切開賣日沒有單日，所以上市日寫2026-12；官網有完整成分與599元。大研超燃乳清蛋白粉沒有品牌上市新聞單日，官網商品圖時間戳換算為2026-07-23，momo圖檔為9月，所以上市日寫2026-07；全聯有完整成分，代表價用這次momo 750元。大研德國100%綜合維生素發泡錠是德國原裝進口，官網商品圖時間戳換算為2026-11-02，比價站11月12日起讀到320元，所以上市日寫2026-11；完整輔料沒有抄到。同品牌葉黃素飲與機能凍、妮萃美膠原C PLUS 2.0前幾日已收，這次是不同品名。未列入：比菲多益生菌顆粒粉包仍只有品牌2026-03-27一則帶日期來源。新鎂多口溶粉官網圖檔在2026年9月、12月新聞寫正式登台，大向藥局圖檔時間戳又落在2025-02，日期互相矛盾。MezameLife伏甯8月預告與12月新聞對不成同一天。天麗速活氧仍沒有公開售價。台糖好漾黑珍珠仍沒有單一代表價。桂格高蛋白高鈣極細純黑芝麻粉momo 11月與全聯12月對不成，也沒有品牌上市日。幼康純粹葉黃素與純好益生菌只有工商時報新聞，完整成分與第二則獨立日期來源沒有讀到。FIFTYFIVE極淨魚鱗膠原仍沒有每包克數。康貝特台灣啤酒風味機能飲料是既有機能飲新口味，完整成分沒有讀到。正官庄活氣力是既有長銷品的好市多上架。瑞萃草本紅蔘鬚只有好市多目擊價，成分與廠商沒有讀到。YeBoYo冰晶益生菌玻玻膠囊@cosme上市日是2024-09-28，仍在3年內，但這次優先近12個月新品。前幾日已收的產品沒有再收。",
+      "picks": [
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "有助肌肉生長若寫成治療或特定生理效果，有宣稱風險。目前讀到的是通路與廣告句子。",
+            "claimedBenefits": [
+              "官方短片寫每份超過20公克蛋白質，滿足一天約三分之一蛋白質需求。",
+              "小三美日寫有助肌肉生長與日常營養補給。",
+              "通路寫每份低於200大卡，熱水可沖。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "康寶",
+                "formFactor": "粉狀，5包／盒",
+                "isThisProduct": true,
+                "keyIngredients": "複合牛奶蛋白與植物蛋白。小三美日寫香濃玉米每份蛋白質22.9公克。完整成分表待確認。",
+                "name": "美味高蛋白粉",
+                "price": "momo TWD 299／5包",
+                "pricePerServing": "TWD 59.8",
+                "url": "https://www.momoshop.com.tw/product/15844218"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "粉狀，7包／盒",
+                "isThisProduct": false,
+                "keyIngredients": "全聯全電商寫濃縮乳清、分離乳清、酪蛋白，官網寫每包蛋白質約25公克、BCAA 5000毫克。",
+                "name": "超燃乳清蛋白粉",
+                "price": "官網優惠價 TWD 650，全聯全電商特價 TWD 499",
+                "pricePerServing": "650/7，約 TWD 92.9",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451330"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "粉狀，5包／盒",
+                "isThisProduct": false,
+                "keyIngredients": "佳格商城寫分離乳清蛋白，每份蛋白質15公克、BCAA 4000毫克。",
+                "name": "桂格飲料系分離乳清蛋白",
+                "price": "PChome這次搜尋摘要 TWD 249",
+                "pricePerServing": "249/5，約 TWD 49.8",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "通路文字區應放完整成分表，不要只寫複合蛋白。",
+              "每包約60元高於桂格分離乳清每包約50元，若做鹹口蛋白粉，價格要先對過甜味乳清。",
+              "鹹口濃湯與甜味乳清是不同飲用情境，開發時不要共用同一套沖泡水量。",
+              "肌肉生長應停在營養補充句子，不要寫成治療。"
+            ]
+          },
+          "discovery": {
+            "channel": "influencer",
+            "notes": "從康寶官方YouTube 2026-11-12林柏宏新上市短片追到momo價格、小三美日營養標示與康是美標價。全聯首次出現是12月3日，晚於影片日，所以上市日用11月12日。完整成分表沒有抄到。先前因效期回推與全聯日期對不成而未收；這次小三美日效期2028.04.13、保存期限18個月，回推製造約在2026年10月，與11月上市不再矛盾。",
+            "scoutDate": "2027-01-01"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "小三美日寫含奶類、大豆製品；香濃海鮮另含魚類、甲殼類、麩質穀物製品，產線可能處理芝麻、螺貝類、頭足類。保存期限18個月，產地台灣。",
+            "fullIngredientList": "完整成分表這次沒有從包裝或通路文字區抄到，寫待確認。momo與康是美只寫複合優質牛奶蛋白與植物蛋白。小三美日寫含奶類、大豆製品；香濃海鮮另含魚類、甲殼類、麩質穀物。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "小三美日寫香濃玉米每份46.2公克含蛋白質22.9公克、181.1大卡；香濃蕈菇39.8公克含22.2公克、149.6大卡；香濃海鮮40.4公克含22.1公克、149.8大卡。官方短片寫每份超過20公克。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "含量未分項標示。通路只寫複合優質牛奶蛋白與植物蛋白。",
+                "brandedIngredient": "",
+                "name": "複合牛奶蛋白與植物蛋白"
+              }
+            ],
+            "suggestedUsage": "小三美日寫可加入250到300毫升滾水攪拌，或先用100毫升溫水拌勻再加熱水，也可使用耐熱搖搖杯。"
+          },
+          "id": "knorr-tasty-high-protein",
+          "images": [
+            {
+              "caption": "小三美日康寶美味高蛋白粉商品頁。完整成分表這次沒有出現在文字區。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+            },
+            {
+              "caption": "康寶官方YouTube新上市短片縮圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "social",
+              "url": "https://i.ytimg.com/vi/YS6vV6cefas/sddefault.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11-12",
+            "launchDateBasis": "social_post",
+            "launchDateSources": [
+              "https://www.youtube.com/watch?v=YS6vV6cefas",
+              "https://www.momoshop.com.tw/product/15844218",
+              "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "5包／盒",
+                "platform": "momo",
+                "price": 299,
+                "url": "https://www.momoshop.com.tw/product/15844218"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "香濃玉米46.2公克×5包",
+                "platform": "康是美",
+                "price": 495,
+                "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "5包／盒",
+                "platform": "小三美日",
+                "price": 295,
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "香濃玉米46.2公克×5包",
+                "platform": "全聯",
+                "price": 405,
+                "url": "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年11月12日由康寶官方YouTube寫新上市，momo搜尋摘要也落在11月，全聯則到12月3日才首次出現在追蹤頁。momo單盒299元、5包，每包59.8元，落在台灣隨身蛋白粉的中低價帶，低於大研超燃乳清單盒優惠價。和桂格飲料系分離乳清比，這款是鹹口濃湯、每份蛋白較高，但完整成分表這次沒有抄到。機會是全聯、康是美、momo都看得到，劑型好理解。風險是上市月份從11月影片到12月全聯上架並不一致，而且高蛋白與肌肉生長句子容易超出一般食品。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官方15秒短片用林柏宏與鹹口、冷熱都能喝來寫新上市。",
+                "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+              }
+            ],
+            "influencerCollabs": [
+              {
+                "name": "林柏宏",
+                "platform": "youtube",
+                "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+              }
+            ],
+            "keyMessaging": "每份超過20公克蛋白質，熱水沖的鹹口高蛋白。",
+            "promotions": [
+              "momo單盒299元，2盒569元。",
+              "全聯12月中下旬曾見單盒特價299元、任2盒537元，檔期以通路公告為準。",
+              "康是美團購組曾見300到395元。"
+            ]
+          },
+          "names": {
+            "brand": "康寶",
+            "formFactor": "powder",
+            "productEn": "無英文品名。康寶官方YouTube、momo與康是美都用中文品名美味高蛋白粉或美味高蛋白。",
+            "productZh": "美味高蛋白粉",
+            "variant": "5包／盒，香濃玉米、香濃蕈菇、香濃海鮮、醇香芝麻、濃韻抹茶"
+          },
+          "packaging": {
+            "flavours": [
+              "香濃玉米",
+              "香濃蕈菇",
+              "香濃海鮮",
+              "醇香芝麻",
+              "濃韻抹茶"
+            ],
+            "formFactor": "powder",
+            "packSize": "5包／盒。香濃玉米每包46.2公克，蕈菇39.8公克，海鮮40.4公克",
+            "packagingNotes": "小三美日寫產地台灣、保存期限18個月、常溫乾燥保存。該頁玉米款效期寫2028.04.13。",
+            "servings": "5包。建議一次1包",
+            "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。官方短片寫熱喝鹹香、冷喝滑順，這是品牌句子。",
+            "variants": [
+              "5包／盒鹹口味",
+              "5包／盒甜口味芝麻與抹茶"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.youtube.com/watch?v=YS6vV6cefas",
+              "summary": "官方YouTube短片觀看數逾一千萬。沒有讀到通路評價則數。"
+            },
+            "observedDate": "2027-01-01",
+            "rankings": [],
+            "soldCount": {
+              "count": "小三美日盒裝頁寫已銷售44，單包頁寫已銷售98",
+              "platform": "小三美日",
+              "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "鹹口濃湯型高蛋白粉，熱水可沖",
+              "每份約22公克蛋白質，低於200大卡",
+              "玉米、蕈菇、海鮮等口味，不是甜味乳清",
+              "2026年11月以林柏宏短片宣布新上市"
+            ],
+            "marketingAngle": "把康寶濃湯做成可熱水沖的鹹口高蛋白，避開甜味蛋白飲。",
+            "targetAudience": "小三美日寫運動健身族、忙碌上班族、體態管理者與銀髮族。官方短片主打需要補蛋白、不想再吃蛋的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "5包／盒",
+            "price": 299,
+            "priceNote": "代表價用momo 2盒組頁的單盒299元，一盒5包，每包59.8元。康是美單盒標價495元。全聯雷不雷寫香濃玉米2026-12-03起收錄，標價405元。小三美日單盒295元，這次讀頁時三款都顯示售完。每日1包時，每日成本約59.8元。",
+            "pricePerServing": 59.8,
+            "servings": 5
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認。小三美日這次讀頁時三款盒裝都顯示售完。"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到台灣買家的完整評價文字。"
+            ],
+            "observedDate": "2027-01-01",
+            "platforms": [
+              {
+                "platform": "小三美日",
+                "rating": "待確認",
+                "ratingCount": "頁面寫0人評分",
+                "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+              },
+              {
+                "platform": "YouTube",
+                "rating": "待確認",
+                "ratingCount": "短片頁顯示觀看數逾一千萬，不是商品評分",
+                "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "social",
+              "publisher": "康寶 No.1料理點子王",
+              "title": "康寶官方YouTube新上市短片",
+              "url": "https://www.youtube.com/watch?v=YS6vV6cefas",
+              "whatItContributes": "2026-11-12發布，標題寫美味高蛋白新上市，並列五種口味與每份超過20公克蛋白質。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo康寶美味高蛋白粉2盒組",
+              "url": "https://www.momoshop.com.tw/product/15844218",
+              "whatItContributes": "單盒299元、複合牛奶蛋白與植物蛋白。搜尋摘要曾寫頁面日期2026-11-11。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "小三美日",
+              "title": "小三美日康寶美味高蛋白粉",
+              "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849",
+              "whatItContributes": "每份蛋白質與熱量、過敏原、聯合利華廠商資料、295元與已銷售數。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "康是美",
+              "title": "康是美康寶美味高蛋白粉香濃玉米",
+              "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784",
+              "whatItContributes": "單盒標價495元與通路賣點。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "雷不雷",
+              "title": "雷不雷全聯康寶美味高蛋白粉香濃玉米",
+              "url": "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85",
+              "whatItContributes": "全聯官網首次出現寫2026-12-03，標價405元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2027-01-01",
+                "platform": "youtube",
+                "signal": "康寶官方頻道2026-11-12發布林柏宏代言短片，標題寫康寶美味高蛋白新上市，頁面顯示觀看數逾一千萬。",
+                "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "momo",
+                "signal": "momo 2盒組頁寫1組299元、2組569元，主打每份20公克蛋白質以上、每份低於200大卡。",
+                "url": "https://www.momoshop.com.tw/product/15844218"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "other",
+                "signal": "康是美網購香濃玉米5包標價495元，團購組另有較低價。",
+                "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784"
+              }
+            ],
+            "whyTrending": "2026年11月康寶官方頻道用林柏宏短片寫美味高蛋白新上市。12月momo單盒仍賣299元，全聯與康是美都看得到。"
+          },
+          "vendor": {
+            "brandOwner": "聯合利華股份有限公司。小三美日商品頁寫製造／進口商為聯合利華股份有限公司。",
+            "manufacturer": "未知。通路頁只寫國內負責廠商聯合利華，沒有另列代工廠名。",
+            "taiwanImporterOrDistributor": "聯合利華股份有限公司。小三美日寫地址台北市大安區敦化南路2段39號15樓，電話0800-311-699。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "幫助膠原合成、膠原蛋白生成若寫成改變肌膚結構，有宣稱風險。目前讀到的是通路句子。",
+            "claimedBenefits": [
+              "屈臣氏寫每份6000毫克膠原蛋白，分子量小更好吸收。",
+              "屈臣氏寫西印度櫻桃萃取幫助膠原合成。",
+              "屈臣氏寫輔酵素Q10幫助膠原蛋白生成。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "活沛多 NutriPlus",
+                "formFactor": "粉狀，28包",
+                "isThisProduct": true,
+                "keyIngredients": "膠原蛋白每份6000毫克。彈性蛋白、Q10、鋅酵母、牛乳賽洛美含量未標。完整成分表待確認。",
+                "name": "彈妍密碼膠原粉",
+                "price": "屈臣氏 TWD 699／28包，原價990",
+                "pricePerServing": "TWD 24.96",
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737"
+              },
+              {
+                "brand": "葡萄王",
+                "formFactor": "粉狀，4公克×30包",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫韓國Geltech膠原胜肽5200毫克、穀胱甘肽50毫克，每日2包。",
+                "name": "每日煥采C膠原粉",
+                "price": "葡萄王購健康 TWD 1380，市價1580",
+                "pricePerServing": "每日2包，1380/15，約 TWD 92",
+                "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+              },
+              {
+                "brand": "sakuyo",
+                "formFactor": "粉狀，5.5公克×30包",
+                "isThisProduct": false,
+                "keyIngredients": "東森與momo寫每份膠原蛋白5000毫克、維生素C 100毫克，並含透明質酸鈉。",
+                "name": "膠原蛋白胜肽升級版",
+                "price": "momo搜尋摘要 TWD 1620，市價1790",
+                "pricePerServing": "1620/30，約 TWD 54",
+                "url": "https://www.momoshop.com.tw/product/15719679"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "商品頁應放完整成分表與每日包數，不要只列賣點成分。",
+              "每包約25元低於葡萄王與sakuyo膠原粉，若做系列膠原粉，含量標示要先對過高價競品。",
+              "彈、亮、潤三款要分開寫差異成分，不要共用同一套文案。",
+              "膠原合成應停在營養補充句子，不要寫成改變肌膚。"
+            ]
+          },
+          "discovery": {
+            "channel": "social",
+            "notes": "從屈臣氏2026-12-04社群貼文轉載追到商品頁售價、製造商與12月9日Threads清單。完整成分表與每日包數沒有抄到。同品牌孅見樂、水光透亮膠原飲前幾日已收，這款是不同品名的膠原粉。",
+            "scoutDate": "2027-01-01"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "完整過敏原這次沒有讀到，寫待確認。",
+            "fullIngredientList": "完整成分表這次沒有從包裝抄到，寫待確認。屈臣氏商品簡述列出膠原蛋白粉、西印度櫻桃萃取、牛乳萃取（含賽洛美）、鋅酵母、彈性蛋白、輔酵素Q10。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "屈臣氏與12月4日貼文寫每份6000毫克，並寫1000DA小分子膠原胜肽。",
+                "brandedIngredient": "",
+                "name": "膠原蛋白粉"
+              },
+              {
+                "amountPerServing": "含量未標毫克。屈臣氏寫含維生素C，含量高達25%。",
+                "brandedIngredient": "",
+                "name": "西印度櫻桃萃取"
+              },
+              {
+                "amountPerServing": "含量未標。屈臣氏寫含賽洛美。",
+                "brandedIngredient": "",
+                "name": "牛乳萃取"
+              },
+              {
+                "amountPerServing": "含量未標。",
+                "brandedIngredient": "",
+                "name": "彈性蛋白、鋅酵母、輔酵素Q10"
+              }
+            ],
+            "suggestedUsage": "屈臣氏商品頁這次沒有讀到每日包數。同系列其他活沛多膠原粉先前通路常寫每日1包，本品每日用量寫待確認。"
+          },
+          "id": "nutriplus-bounce-code-collagen",
+          "images": [
+            {
+              "caption": "屈臣氏彈妍密碼膠原粉商品正面圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://medias.watsons.com.tw/publishing/WTCTW-333737-front-thumbnail.jpg?version=1796835874"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12-04",
+            "launchDateBasis": "social_post",
+            "launchDateSources": [
+              "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz",
+              "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737",
+              "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "28包",
+                "platform": "屈臣氏",
+                "price": 699,
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "28包",
+                "platform": "樂天屈臣氏直營店",
+                "price": 699,
+                "url": "https://www.rakuten.com.tw/shop/watsons/product/333737/"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年12月4日由屈臣氏社群寫全新膠原密碼系列登場，12月9日又被放進Threads水光清單。屈臣氏售價699元、28包，每包24.96元，落在台灣膠原粉的中低價帶，低於葡萄王每日煥采C膠原粉的千元價。和葡萄王比，這款把彈性蛋白與Q10寫進彈妍款，但完整成分表這次沒有抄到。機會是屈臣氏獨家與系列化陳列，消費者一次看得到三款。風險是每日包數與完整配方還沒有對到包裝原文，而且膠原與Q10句子容易寫成美容療效。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "屈臣氏12月4日貼文用彈、亮、潤三款密碼與每份6000毫克膠原蛋白來寫新品。",
+                "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "每份6000毫克膠原蛋白，彈妍密碼加上彈性蛋白與Q10。",
+            "promotions": [
+              "2026-12-04貼文寫原價990元、新品優惠價699元。",
+              "12月雙12期間屈臣氏寫活沛多指定系列組合優惠，實際價格以通路為準。"
+            ]
+          },
+          "names": {
+            "brand": "活沛多 NutriPlus",
+            "formFactor": "powder",
+            "productEn": "無英文品名。屈臣氏商品頁用中文品名活沛多彈妍密碼膠原粉，品牌寫NutriPlus活沛多。",
+            "productZh": "彈妍密碼膠原粉",
+            "variant": "28包"
+          },
+          "packaging": {
+            "flavours": [
+              "待確認"
+            ],
+            "formFactor": "powder",
+            "packSize": "28包，淨重230公克",
+            "packagingNotes": "屈臣氏寫原產地台灣、室溫保存、盒裝尺寸10.5×11.5×12.8公分。",
+            "servings": "28包。每日包數待確認",
+            "userExperience": "待確認。這次沒有讀到買家口味評價。",
+            "variants": [
+              "彈妍密碼28包",
+              "同系列皙亮密碼21包",
+              "同系列水潤密碼21包"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.watsons.com.tw/%E5%B1%88%E8%87%A3%E6%B0%8F%E7%8D%A8%E5%AE%B6/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81/c/10460502",
+              "summary": "屈臣氏獨家列表評價數寫(0)。Threads討論則數沒有讀到。"
+            },
+            "observedDate": "2027-01-01",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "屈臣氏",
+              "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每份6000毫克膠原蛋白",
+              "1000DA小分子膠原胜肽",
+              "加上彈性蛋白、Q10、鋅酵母與牛乳賽洛美",
+              "屈臣氏獨家，2026年12月密碼系列新品"
+            ],
+            "marketingAngle": "用彈、亮、潤三款密碼，把膠原粉拆成不同保養題目。",
+            "targetAudience": "屈臣氏貼文寫想維持青春美麗、從日常補充開始的人。系列分成彈、亮、潤三款。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "28包",
+            "price": 699,
+            "priceNote": "代表價用屈臣氏商品頁售價699元，原價990元，一盒28包，每包24.96元。每日1包時，每日成本24.96元。樂天搜尋摘要曾寫更低折後價，這次以屈臣氏頁面為準。同系列皙亮、水潤是21包，不混用價格。",
+            "pricePerServing": 24.96,
+            "servings": 28
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家評價文字。"
+            ],
+            "observedDate": "2027-01-01",
+            "platforms": [
+              {
+                "platform": "屈臣氏",
+                "rating": "待確認",
+                "ratingCount": "屈臣氏獨家列表在彈妍密碼旁寫(0)",
+                "url": "https://www.watsons.com.tw/%E5%B1%88%E8%87%A3%E6%B0%8F%E7%8D%A8%E5%AE%B6/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81/c/10460502"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "social",
+              "publisher": "SaleEvents",
+              "title": "屈臣氏2026-12-04膠原密碼系列貼文轉載",
+              "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz",
+              "whatItContributes": "2026-12-04寫全新膠原密碼系列登場、每份6000毫克與新品價699元。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "屈臣氏",
+              "title": "屈臣氏彈妍密碼膠原粉商品頁",
+              "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737",
+              "whatItContributes": "售價699元、28包、製造商德康生物科技與商品簡述成分。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "social",
+              "publisher": "特賣集",
+              "title": "屈臣氏Threads水光清單轉載",
+              "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9",
+              "whatItContributes": "2026-12-09把三款密碼膠原粉寫進Threads水光清單。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "樂天市場",
+              "title": "樂天屈臣氏直營店彈妍密碼膠原粉",
+              "url": "https://www.rakuten.com.tw/shop/watsons/product/333737/",
+              "whatItContributes": "搜尋摘要寫更新時間20261208與通路售價。這次直接讀取逾時。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2027-01-01",
+                "platform": "facebook",
+                "signal": "特賣會資訊轉載屈臣氏2026-12-04貼文，寫全新膠原密碼系列登場，原價990元、新品優惠價699元。",
+                "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "threads",
+                "signal": "特賣集會2026-12-09轉載屈臣氏貼文，把水潤、皙亮、彈妍密碼膠原粉放進Threads水光清單。",
+                "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "other",
+                "signal": "屈臣氏商品頁寫28包、淨重230公克、售價699元、原價990元，評價數這次沒有讀到。",
+                "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737"
+              }
+            ],
+            "whyTrending": "2026年12月4日屈臣氏社群寫活沛多全新膠原密碼系列登場。12月底屈臣氏彈妍密碼仍標原價990元、售價699元。"
+          },
+          "vendor": {
+            "brandOwner": "NutriPlus活沛多。屈臣氏商品頁品牌欄寫NutriPlus活沛多。",
+            "manufacturer": "德康生物科技股份有限公司。屈臣氏商品頁寫製造商名稱，地址雲林縣水林鄉水南村水林路511巷9號。",
+            "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司為販售通路。品牌所屬公司這次沒有在商品頁另寫，品牌營運主體寫待確認。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [
+              "官網寫台灣GMP認證廠出品"
+            ],
+            "claimRiskNote": "養顏美容若寫成改變外觀或治療，有宣稱風險。目前讀到的是官網句子。",
+            "claimedBenefits": [
+              "官網寫幫助維持消化道機能。",
+              "官網寫添加魚膠原蛋白，養顏美容一起顧。",
+              "官網寫菊苣纖維幫助維持消化道機能。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "妮萃美 NutriBeauty",
+                "formFactor": "膠囊，30顆／袋",
+                "isThisProduct": true,
+                "keyIngredients": "每份菊苣纖維300毫克、魚膠原126毫克、ABKEFIR 100毫克、後生元100毫克。",
+                "name": "三合一養妍膠原益生菌",
+                "price": "官網 TWD 599／30顆",
+                "pricePerServing": "TWD 39.93",
+                "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+              },
+              {
+                "brand": "FJ豐傑生醫",
+                "formFactor": "粉狀，30包",
+                "isThisProduct": false,
+                "keyIngredients": "@cosme寫後生元200億克菲爾M1、保證菌數250億，30包。先前日報寫無過敏原升級。",
+                "name": "712D益生菌-克菲爾PLUS",
+                "price": "@cosme TWD 1280",
+                "pricePerServing": "1280/30，約 TWD 42.7",
+                "url": "https://www.cosme.net.tw/products/130189"
+              },
+              {
+                "brand": "陽明生醫",
+                "formFactor": "軟糖",
+                "isThisProduct": false,
+                "keyIngredients": "先前日報寫官網完整成分。這次沒有重抄。",
+                "name": "好菌QQ",
+                "price": "先前日報寫官網 TWD 899",
+                "pricePerServing": "待確認",
+                "url": "https://www.yangming.com.tw/"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "膠原只有每份126毫克，若主打養妍，含量要先對過膠原粉競品。",
+              "袋裝每份約40元，和豐傑益生菌每包約43元接近，定價不必再往上加。",
+              "出貨日應寫成單日，不要只寫預計中旬。",
+              "養妍應停在營養補充句子，不要寫成改變外觀。"
+            ]
+          },
+          "discovery": {
+            "channel": "brand_pr",
+            "notes": "從妮萃美官網商品頁追到12月15日品牌誌與12月18日比價有貨價。確切開賣日沒有單日，所以上市日寫2026-12。頁面到這次仍留著預計出貨句子，但12月18日比價已寫有貨。同品牌膠原C PLUS 2.0前一日已收，這款是不同品名的益生菌膠囊。",
+            "scoutDate": "2027-01-01"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫含魚膠原蛋白、乳品、大豆、麩質及其製品。孕哺期建議先諮詢專業人士。",
+            "fullIngredientList": "抄自妮萃美官網商品規格：菊糖粉（菊苣纖維）、魚膠原蛋白粉、綜合益生菌（發酵乳桿菌LF26、副乾酪乳桿菌LPC12、鼠李糖乳桿菌LRH10、長雙歧桿菌BL986、嗜酸乳桿菌LA1063、瑞士乳桿菌LH43、嗜熱鏈球菌ST30）、乳酸菌發酵粉｛乳酸菌發酵液【水、糖、糖蜜、非活菌乳酸菌（嬰兒雙歧桿菌、植物乳桿菌、副乾酪乳桿菌、發酵乳桿菌、乾酪乳桿菌、鼠李糖乳桿菌、短雙歧桿菌、乳雙歧桿菌、長雙歧桿菌、嗜熱鏈球菌、嗜酸乳桿菌、比菲德氏菌）】、麥芽糊精、辛烯基丁二酸鈉澱粉｝、硬脂酸鎂。膠囊成分：明膠、甘油、硫酸月桂酯鈉、純水。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每份2粒300毫克",
+                "brandedIngredient": "",
+                "name": "菊糖粉（菊苣纖維）"
+              },
+              {
+                "amountPerServing": "每份2粒126毫克",
+                "brandedIngredient": "",
+                "name": "魚膠原蛋白粉"
+              },
+              {
+                "amountPerServing": "每份2粒100毫克。官網寫7株。",
+                "brandedIngredient": "ABKEFIR",
+                "name": "ABKEFIR綜合益生菌"
+              },
+              {
+                "amountPerServing": "每份2粒100毫克",
+                "brandedIngredient": "",
+                "name": "乳酸菌發酵物（非活菌）"
+              }
+            ],
+            "suggestedUsage": "官網寫每日1次、每次2粒，搭配冷溫開水，每日限食2粒。"
+          },
+          "id": "nutribeauty-triple-beauty-probiotic",
+          "images": [
+            {
+              "caption": "妮萃美官網三合一養妍膠原益生菌商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5NTYvcHJvZHVjdHMvNjE3Njk1OTQvMTc5Mzg2NDIwM19jNTA0NDNiZDIxYzc1M2I3MDY4Mi5wbmciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.png?sha=53ebd813d2e1ba7e"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-12",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+              "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C",
+              "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "30顆／袋",
+                "platform": "妮萃美官網",
+                "price": 599,
+                "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "60顆／瓶",
+                "platform": "妮萃美官網",
+                "price": 1080,
+                "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen-30day"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在2026年12月由妮萃美官網做成可下單新品，12月15日品牌誌再寫菌株標示，12月18日比價頁仍看得到599元。袋裝599元、15日份，每份39.93元，落在台灣益生菌的中價帶。和豐傑712D比，這款加上魚膠原蛋白，但膠原只有126毫克，官網自己也寫想要高份量應另搭膠原產品。機會是官網已有完整成分與營養標示，劑型好理解。風險是頁面到這次仍寫預計12月中旬出貨，確切開賣日沒有單日，而且養妍句子容易超出一般食品。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用三效合一、ABKEFIR 7株與魚膠原蛋白來寫新品。",
+                "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "益生元、益生菌、後生元加魚膠原，每天2粒。",
+            "promotions": [
+              "官網30顆袋裝會員價599元，劃線1080元。",
+              "60顆瓶裝會員價1080元，劃線1390元。",
+              "定期購首次970元，第3次起880元。"
+            ]
+          },
+          "names": {
+            "brand": "妮萃美 NutriBeauty",
+            "formFactor": "capsule",
+            "productEn": "NutriBeauty Beauty Probiotics｜3-in-1 Biotics Plus Collagen。官網商品規格這樣寫。",
+            "productZh": "三合一養妍膠原益生菌",
+            "variant": "30顆／袋（15日份），另有60顆／瓶（30日份）"
+          },
+          "packaging": {
+            "flavours": [
+              "無另標口味"
+            ],
+            "formFactor": "capsule",
+            "packSize": "30顆／袋或60顆／瓶",
+            "packagingNotes": "官網寫產地台灣、常溫保存、開封後3個月內食用完畢。",
+            "servings": "袋裝15份，瓶裝30份。每日2粒",
+            "userExperience": "待確認。這次沒有讀到買家評價。",
+            "variants": [
+              "30顆隨身袋裝",
+              "60顆分瓶裝"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+              "summary": "沒有讀到通路已售數或社群討論則數。"
+            },
+            "observedDate": "2027-01-01",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "妮萃美官網",
+              "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "益生元、益生菌、後生元一次補齊",
+              "ABKEFIR 7株，每份100毫克",
+              "加上魚膠原蛋白126毫克",
+              "常溫保存，30顆袋裝或60顆瓶裝"
+            ],
+            "marketingAngle": "把消化道保養與養顏膠原收進同一天兩粒。",
+            "targetAudience": "官網寫外食族、忙碌上班族，以及第一次認識益生菌與後生元的人。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "30顆／袋（15日份）",
+            "price": 599,
+            "priceNote": "代表價用官網30顆袋裝會員價599元，每日2粒、15份，每份39.93元。60顆瓶裝會員價1080元，30份，每份36元。定期購首次970元。每日成本以袋裝計約39.93元。",
+            "pricePerServing": 39.93,
+            "servings": 15
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家評價文字。"
+            ],
+            "observedDate": "2027-01-01",
+            "platforms": [
+              {
+                "platform": "妮萃美官網",
+                "rating": "待確認",
+                "ratingCount": "待確認",
+                "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "brand_site",
+              "publisher": "妮萃美 NutriBeauty",
+              "title": "妮萃美三合一養妍膠原益生菌30顆袋裝",
+              "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+              "whatItContributes": "完整成分、每份含量、會員價599元、頁面更新2026/12/10與預計12月中旬出貨。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "brand_site",
+              "publisher": "妮萃美 NutriBeauty",
+              "title": "妮萃美三合一養妍膠原益生菌60顆瓶裝",
+              "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen-30day",
+              "whatItContributes": "瓶裝會員價1080元，並寫預計12月下旬起陸續出貨。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "brand_site",
+              "publisher": "妮萃美 NutriBeauty",
+              "title": "妮萃美健康誌益生菌菌株文章",
+              "url": "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C",
+              "whatItContributes": "2026-12-15刊出三合一養妍膠原益生菌菌株與標示文章。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "price-compass",
+              "title": "比價頁妮萃美30顆",
+              "url": "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f",
+              "whatItContributes": "12/18最低有貨價599元。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2027-01-01",
+                "platform": "other",
+                "signal": "官網30顆袋裝會員價599元，頁面最後更新寫2026/12/10，並寫預計12月中旬起陸續出貨。",
+                "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "google",
+                "signal": "妮萃美健康誌2026-12-15刊出三合一養妍膠原益生菌菌株與標示文章。",
+                "url": "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "other",
+                "signal": "比價頁寫12/18最低有貨價599元，只收錄妮萃美官網一筆。",
+                "url": "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f"
+              }
+            ],
+            "whyTrending": "2026年12月妮萃美官網把三合一養妍膠原益生菌做成可下單商品。12月18日比價頁仍寫會員價599元。"
+          },
+          "vendor": {
+            "brandOwner": "莫斯企業有限公司。官網商品頁寫公司名稱與台南市南區地址。",
+            "manufacturer": "未知。官網只寫台灣專業保健食品GMP認證廠出品，沒有寫廠名。",
+            "taiwanImporterOrDistributor": "莫斯企業有限公司。官網寫地址台南市南區新孝路148巷33號。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "助代謝、遠離嘴饞、打造體態若寫成減重或治療，有宣稱風險。目前讀到的是官網句子。",
+            "claimedBenefits": [
+              "官網寫幫助組織修復、肌肉合成。",
+              "官網寫專利乳酸菌助代謝、藤黃果遠離嘴饞。",
+              "官網寫每包25公克高蛋白。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "大研生醫",
+                "formFactor": "粉狀，7包／盒",
+                "isThisProduct": true,
+                "keyIngredients": "每包蛋白質約25公克、BCAA 5000毫克、牛磺酸500毫克，加上藤黃果與熱去活乳酸菌。",
+                "name": "超燃乳清蛋白粉",
+                "price": "momo TWD 750／7包",
+                "pricePerServing": "TWD 107.14",
+                "url": "https://www.momoshop.com.tw/product/15703644"
+              },
+              {
+                "brand": "康寶",
+                "formFactor": "粉狀，5包／盒",
+                "isThisProduct": false,
+                "keyIngredients": "通路寫複合牛奶蛋白與植物蛋白。小三美日寫香濃玉米每份蛋白質22.9公克。完整成分表待確認。",
+                "name": "美味高蛋白粉",
+                "price": "momo TWD 299／5包",
+                "pricePerServing": "TWD 59.8",
+                "url": "https://www.momoshop.com.tw/product/15844218"
+              },
+              {
+                "brand": "桂格",
+                "formFactor": "粉狀，5包／盒",
+                "isThisProduct": false,
+                "keyIngredients": "佳格商城寫分離乳清蛋白，每份蛋白質15公克、BCAA 4000毫克。",
+                "name": "桂格飲料系分離乳清蛋白",
+                "price": "PChome這次搜尋摘要 TWD 249",
+                "pricePerServing": "約 TWD 49.8",
+                "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "每包約107元高於康寶與桂格隨身蛋白粉，若做乳清盒裝，價格要先對過通路特價。",
+              "奶茶與拿鐵的咖啡因標示應一致，不要官網與通路寫不同數字。",
+              "熱去活乳酸菌與活菌乳清是不同保存條件，包裝應寫清楚。",
+              "代謝與體態應停在飲食搭配句子，不要寫成減重。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從大研官網新品區追到momo與全聯價格及完整成分。沒有品牌上市新聞單日。官網商品圖時間戳換算為2026-07-23，早於momo圖檔9月，所以上市日寫2026-07，並註明這是圖檔時間不是新聞日。同品牌葉黃素飲與機能凍前幾日已收，這款是乳清粉。",
+            "scoutDate": "2027-01-01"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "全聯寫含牛奶、大豆、花生及其製品。官網寫奶茶咖啡因114毫克／包、拿鐵91毫克／包。全聯注意事項寫每包咖啡因91毫克，與官網拿鐵數字一致、與奶茶不一致。",
+            "fullIngredientList": "抄自全聯全電商。醇厚奶茶：濃縮乳清蛋白(含卵磷脂)、脫脂奶粉、紅茶粉、酪蛋白、分離乳清蛋白(分離乳清蛋白、卵磷脂)、香料、牛磺酸、關華豆膠、二氧化矽、藤黃果萃取物、動物雙歧桿菌Bifidobacterium lactis AP-BURNEX001(麥芽糊精、熱去活乳酸菌)、蔗糖素(甜味劑)。咖啡拿鐵把紅茶粉換成咖啡粉，其餘相同。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "官網寫每包25公克。醇厚奶茶寫蛋白質25.5公克，咖啡拿鐵寫25.8公克。",
+                "brandedIngredient": "",
+                "name": "蛋白質"
+              },
+              {
+                "amountPerServing": "官網寫5000毫克。口味說明寫5075毫克。",
+                "brandedIngredient": "",
+                "name": "BCAA"
+              },
+              {
+                "amountPerServing": "官網寫500毫克。",
+                "brandedIngredient": "",
+                "name": "牛磺酸"
+              },
+              {
+                "amountPerServing": "官網寫100億菌數。全聯成分寫熱去活乳酸菌。",
+                "brandedIngredient": "AP-BURNEX001",
+                "name": "動物雙歧桿菌AP-BURNEX001"
+              },
+              {
+                "amountPerServing": "官網寫60%高濃度HCA。毫克未另標。",
+                "brandedIngredient": "",
+                "name": "藤黃果萃取物"
+              }
+            ],
+            "suggestedUsage": "官網與全聯寫每包以300毫升常溫開水沖泡，水溫勿超過60℃。建議每日1包。"
+          },
+          "id": "daiken-superburn-whey",
+          "images": [
+            {
+              "caption": "大研官網超燃乳清蛋白粉商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://imgc.daikenshop.com/shop/upload_product/1784794854.jpg"
+            },
+            {
+              "caption": "全聯全電商超燃乳清蛋白粉商品圖。成分文字抄自該頁。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "ecommerce",
+              "url": "https://b2eimg.pxec.com.tw/00509242/ccfeef1eb2104529b834047d7f798f49.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-07",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.daikenshop.com/product.php?code=4710255451330",
+              "https://www.momoshop.com.tw/product/15703644",
+              "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": false,
+            "originCountry": "台灣",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "7包／盒",
+                "platform": "大研官網",
+                "price": 650,
+                "url": "https://www.daikenshop.com/product.php?code=4710255451330"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "7包／盒",
+                "platform": "momo",
+                "price": 750,
+                "url": "https://www.momoshop.com.tw/product/15703644"
+              },
+              {
+                "currency": "TWD",
+                "packSize": "7包／盒",
+                "platform": "全聯全電商",
+                "price": 499,
+                "url": "https://pxbox.es.pxmart.com.tw/product/919924"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在大研官網列為新品，官網商品圖時間戳換算為2026-07-23，momo商品圖時間戳換算為2026-09-15，12月法說又把它寫成運動營養新品。momo這次單盒750元、7包，每包107.14元，落在台灣乳清盒裝的中高價帶，高於康寶美味高蛋白每包約60元。和桂格分離乳清比，這款蛋白較高並加上藤黃果與乳酸菌，但每包價格也較高。機會是momo、全聯與官網都看得到完整成分。風險是沒有品牌上市新聞單日，上市月只能依官網圖檔回推，而且代謝與體態句子容易超出一般食品。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用25公克蛋白質、BCAA與代謝乳酸菌來寫超燃乳清。",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451330"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "25公克高蛋白，三重蛋白加上代謝配方。",
+            "promotions": [
+              "官網建議售價1125元、優惠價650元。",
+              "momo這次單盒750元，2盒1050元。",
+              "全聯全電商特價499元。"
+            ]
+          },
+          "names": {
+            "brand": "大研生醫",
+            "formFactor": "powder",
+            "productEn": "無英文品名。大研官網、momo與全聯都用中文品名超燃乳清蛋白粉。",
+            "productZh": "超燃乳清蛋白粉",
+            "variant": "7包／盒，醇厚奶茶、咖啡拿鐵"
+          },
+          "packaging": {
+            "flavours": [
+              "醇厚奶茶",
+              "咖啡拿鐵"
+            ],
+            "formFactor": "powder",
+            "packSize": "7包／盒",
+            "packagingNotes": "全聯寫保存期限兩年、國內負責廠商大研生醫。官網寫奶素可食。",
+            "servings": "7包。建議每日1包",
+            "userExperience": "待確認。官網評論0則。官網寫好沖泡不結塊，這是品牌句子。",
+            "variants": [
+              "7包／盒醇厚奶茶",
+              "7包／盒咖啡拿鐵"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.daikenshop.com/product.php?code=4710255451330",
+              "summary": "官網評論0則。沒有讀到通路已售數。"
+            },
+            "observedDate": "2027-01-01",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "momo",
+              "url": "https://www.momoshop.com.tw/product/15703644"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "每包約25公克蛋白質，濃縮、分離乳清與酪蛋白三合一",
+              "BCAA 5000毫克與牛磺酸500毫克",
+              "加上西班牙乳酸菌與藤黃果",
+              "7包盒裝，奶茶與拿鐵兩種口味"
+            ],
+            "marketingAngle": "把增肌乳清和代謝乳酸菌放進同一包，打運動後與早餐補給。",
+            "targetAudience": "官網寫重訓新手、飲控外食族與晨跑的人。全聯寫女性、男性、成年。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "7包／盒",
+            "price": 750,
+            "priceNote": "代表價用這次讀到的momo單盒750元，7包，每包107.14元。官網優惠價650元，全聯全電商特價499元，建議售價1125元。每日1包時，每日成本以momo價計107.14元。",
+            "pricePerServing": 107.14,
+            "servings": 7
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。官網只有品牌情境短文，不是買家評價。"
+            ],
+            "observedDate": "2027-01-01",
+            "platforms": [
+              {
+                "platform": "大研官網",
+                "rating": "0",
+                "ratingCount": "官網寫共0則評論",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451330"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "brand_site",
+              "publisher": "大研生醫",
+              "title": "大研官網超燃乳清蛋白粉",
+              "url": "https://www.daikenshop.com/product.php?code=4710255451330",
+              "whatItContributes": "建議售價1125元、優惠價650元、蛋白質與BCAA含量、食用方式。商品圖時間戳換算為2026-07-23。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "momo購物網",
+              "title": "momo超燃乳清蛋白粉醇厚奶茶",
+              "url": "https://www.momoshop.com.tw/product/15703644",
+              "whatItContributes": "這次促銷價750元。商品圖時間戳換算為2026-09-15。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "全聯全電商",
+              "title": "全聯全電商超燃乳清蛋白粉",
+              "url": "https://pxbox.es.pxmart.com.tw/product/919924",
+              "whatItContributes": "完整成分、過敏原、特價499元與國內負責廠商。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "launch_news",
+              "publisher": "富果直送",
+              "title": "大研生醫2026-12-17法說備忘錄",
+              "url": "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17",
+              "whatItContributes": "把超燃乳清寫成運動營養新品，沒有寫上市單日。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2027-01-01",
+                "platform": "momo",
+                "signal": "momo醇厚奶茶7包頁這次促銷價750元、市售價1125元。先前12月搜尋摘要曾寫650元。",
+                "url": "https://www.momoshop.com.tw/product/15703644"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "other",
+                "signal": "全聯全電商單盒原價1125元、特價499元，並列完整成分。",
+                "url": "https://pxbox.es.pxmart.com.tw/product/919924"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "google",
+                "signal": "2026-12-17法說備忘錄寫推出超燃乳清蛋白粉切入運動健身與蛋白質補充市場。",
+                "url": "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17"
+              }
+            ],
+            "whyTrending": "大研官網把超燃乳清列在新品上市。2026年12月法說備忘錄寫這款用來切入運動營養。12月底momo單盒賣750元，全聯全電商特價499元。"
+          },
+          "vendor": {
+            "brandOwner": "大研生醫國際股份有限公司。全聯全電商寫國內負責廠商。",
+            "manufacturer": "未知。通路頁只寫國內負責廠商，沒有另列代工廠名。",
+            "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。全聯寫地址台北市大安區羅斯福路三段37號12樓。"
+          }
+        },
+        {
+          "claims": {
+            "certifications": [],
+            "claimRiskNote": "100%滿足每日所需、促進膠原蛋白形成若寫成治療或保證效果，有宣稱風險。目前讀到的是官網句子。",
+            "claimedBenefits": [
+              "官網寫13種營養素一錠到位，100%滿足每日所需。",
+              "官網寫維生素C具抗氧化作用、促進膠原蛋白形成。",
+              "官網寫德國原裝進口、無糖無鈉。"
+            ]
+          },
+          "competitorTable": {
+            "rows": [
+              {
+                "brand": "大研生醫",
+                "formFactor": "發泡錠，20錠",
+                "isThisProduct": true,
+                "keyIngredients": "每錠維生素C 100毫克、維生素A 700微克、維生素E 13毫克、維生素K 120微克、鉀487毫克，另有B群與葉酸。完整輔料待確認。",
+                "name": "德國100%綜合維生素發泡錠",
+                "price": "官網優惠價 TWD 320／20錠",
+                "pricePerServing": "TWD 16",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "發泡錠，20錠",
+                "isThisProduct": false,
+                "keyIngredients": "官網與PChome寫1000毫克維生素C。這次沒有重抄完整成分。",
+                "name": "德國高劑量維生素C＋鋅發泡錠",
+                "price": "PChome搜尋摘要 TWD 252，建議售價320",
+                "pricePerServing": "約 TWD 12.6",
+                "url": "https://24h.pchome.com.tw/store/DBBCAH"
+              },
+              {
+                "brand": "大研生醫",
+                "formFactor": "膜衣錠，60錠",
+                "isThisProduct": false,
+                "keyIngredients": "官網寫27種營養素，含維生素與礦物質。這次沒有重抄每項毫克。",
+                "name": "綜合維他命緩釋膜衣錠",
+                "price": "官網優惠價 TWD 640，建議售價960",
+                "pricePerServing": "每日2顆，640/30，約 TWD 21.3",
+                "url": "https://www.daikenshop.com/product.php?code=4710255450074"
+              }
+            ]
+          },
+          "devSuggestion": {
+            "suggestions": [
+              "包裝應列出完整輔料，不要只寫營養素含量。",
+              "每錠16元接近同品牌維生素C加鋅發泡錠，若做綜合發泡錠，價格不必再往上加。",
+              "進口發泡錠要寫清楚德國製造與台灣負責廠商。",
+              "100%滿足每日所需應停在營養標示句子，不要寫成保證效果。"
+            ]
+          },
+          "discovery": {
+            "channel": "ecommerce",
+            "notes": "從大研官網新品區追到商品頁含量與比價站11月起的價格觀測。沒有品牌上市新聞單日。官網商品圖時間戳換算為2026-11-02，比價站首次讀取是11月12日，所以上市日寫2026-11。完整輔料表沒有抄到。這是德國原裝進口成品。",
+            "scoutDate": "2027-01-01"
+          },
+          "example": false,
+          "formula": {
+            "allergensOrWarnings": "官網寫全素可食。完整過敏原這次沒有讀到包裝全文，寫待確認。含維生素K，官網沒有另寫抗凝血用藥警語。",
+            "fullIngredientList": "完整輔料表這次沒有從包裝抄到，寫待確認。官網列出每錠營養素：維生素A 700微克、維生素C 100毫克、維生素E 13毫克、維生素K 120微克、維生素B1 1.4毫克、維生素B2 1.6毫克、維生素B6 1.6毫克、維生素B12 2.4微克、菸鹼素18毫克、泛酸5毫克、生物素30微克、葉酸400微克、鉀487毫克。官網寫無糖、無人工色素、無鈉、非基改、低卡、全素可食。",
+            "keyIngredients": [
+              {
+                "amountPerServing": "每錠100毫克",
+                "brandedIngredient": "",
+                "name": "維生素C"
+              },
+              {
+                "amountPerServing": "每錠700微克",
+                "brandedIngredient": "",
+                "name": "維生素A"
+              },
+              {
+                "amountPerServing": "每錠13毫克",
+                "brandedIngredient": "",
+                "name": "維生素E"
+              },
+              {
+                "amountPerServing": "每錠120微克",
+                "brandedIngredient": "",
+                "name": "維生素K"
+              },
+              {
+                "amountPerServing": "每錠487毫克",
+                "brandedIngredient": "",
+                "name": "鉀"
+              },
+              {
+                "amountPerServing": "每錠400微克",
+                "brandedIngredient": "",
+                "name": "葉酸"
+              }
+            ],
+            "suggestedUsage": "官網寫準備330毫升冷水，放入1錠，等1分鐘後飲用。不建議熱水、直接含服，或用茶與牛奶沖泡。"
+          },
+          "id": "daiken-german-multi-fizz",
+          "images": [
+            {
+              "caption": "大研官網德國100%綜合維生素發泡錠商品圖。",
+              "labelImage": false,
+              "localPath": "",
+              "source": "brand_site",
+              "url": "https://imgc.daikenshop.com/shop/upload_product/1793601743.jpg"
+            }
+          ],
+          "launch": {
+            "isReformulation": false,
+            "launchDate": "2026-11",
+            "launchDateBasis": "official_site",
+            "launchDateSources": [
+              "https://www.daikenshop.com/product.php?code=4710255451309",
+              "https://nutrientcompare.com/supplements/daikenshop-4710255451309",
+              "https://www.daikenshop.com/"
+            ],
+            "originalLaunch": "",
+            "recencyStatus": "verified"
+          },
+          "market": {
+            "availableInTaiwan": "yes",
+            "isImported": true,
+            "originCountry": "德國",
+            "taiwanChannels": [
+              {
+                "currency": "TWD",
+                "packSize": "20錠",
+                "platform": "大研官網",
+                "price": 320,
+                "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+              }
+            ]
+          },
+          "marketInsight": {
+            "analysis": "這款在大研官網列為新品，官網商品圖時間戳換算為2026-11-02，比價站從2026-11-12起持續讀到優惠價320元。官網320元、20錠，每錠16元，落在台灣綜合維生素的中價帶，接近同品牌維生素C加鋅發泡錠的通路價。和大研既有綜合維他命緩釋膜衣錠比，這款是德國進口發泡錠、營養素較少，但劑型不同。機會是官網已寫每錠含量，進口來源清楚。風險是沒有品牌上市新聞單日，完整輔料表也沒有抄到，而且100%滿足每日所需容易寫成療效保證。"
+          },
+          "marketing": {
+            "adCreatives": [
+              {
+                "description": "官網用德國原裝、13種營養素與無糖發泡來寫新品。",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+              }
+            ],
+            "influencerCollabs": [],
+            "keyMessaging": "德國進口綜合維生素發泡錠，冷水一分鐘就能喝。",
+            "promotions": [
+              "官網建議售價480元、優惠價320元。",
+              "比價站寫2026-11-12到12-28官網價格維持320元。"
+            ]
+          },
+          "names": {
+            "brand": "大研生醫",
+            "formFactor": "tablet",
+            "productEn": "無英文品名。大研官網用中文品名德國100%綜合維生素發泡錠。",
+            "productZh": "德國100%綜合維生素發泡錠",
+            "variant": "20錠"
+          },
+          "packaging": {
+            "flavours": [
+              "熱帶水果風味"
+            ],
+            "formFactor": "tablet",
+            "packSize": "20錠",
+            "packagingNotes": "官網寫德國原裝進口、全素可食、開封後蓋緊保存。",
+            "servings": "20錠。每日1錠",
+            "userExperience": "待確認。官網評論0則。官網寫熱帶水果風味，這是品牌句子。",
+            "variants": [
+              "20錠"
+            ]
+          },
+          "popularity": {
+            "discussionVolume": {
+              "source": "https://www.daikenshop.com/product.php?code=4710255451309",
+              "summary": "官網評論0則。沒有讀到其他通路已售數。"
+            },
+            "observedDate": "2027-01-01",
+            "rankings": [],
+            "soldCount": {
+              "count": "待確認",
+              "platform": "大研官網",
+              "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+            }
+          },
+          "positioning": {
+            "mainSellingPoints": [
+              "德國原裝進口發泡錠",
+              "13種營養素一錠到位",
+              "無糖、無鈉、全素可食",
+              "冷水1分鐘即泡即飲"
+            ],
+            "marketingAngle": "把綜合維生素做成無糖發泡錠，對上不想吞錠的人。",
+            "targetAudience": "官網寫高壓族、外食族、熬夜族、飲控族、學生族與熟齡族。"
+          },
+          "price": {
+            "currency": "TWD",
+            "packSize": "20錠",
+            "price": 320,
+            "priceNote": "代表價用官網優惠價320元，20錠，每錠16元。建議售價480元。比價站從2026-11-12到12-28都觀測到320元。每日1錠時，每日成本16元。這次沒有在momo或全聯讀到獨立商品頁。",
+            "pricePerServing": 16,
+            "servings": 20
+          },
+          "reviews": {
+            "commonComplaints": [
+              "待確認"
+            ],
+            "commonPraise": [
+              "待確認。這次沒有讀到買家評價。"
+            ],
+            "observedDate": "2027-01-01",
+            "platforms": [
+              {
+                "platform": "大研官網",
+                "rating": "0",
+                "ratingCount": "官網寫共0則評論",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+              }
+            ]
+          },
+          "sources": [
+            {
+              "accessed": "2027-01-01",
+              "channel": "brand_site",
+              "publisher": "大研生醫",
+              "title": "大研官網德國100%綜合維生素發泡錠",
+              "url": "https://www.daikenshop.com/product.php?code=4710255451309",
+              "whatItContributes": "每錠營養素含量、優惠價320元、食用方式。商品圖時間戳換算為2026-11-02。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "brand_site",
+              "publisher": "大研生醫",
+              "title": "大研官網首頁新品上市",
+              "url": "https://www.daikenshop.com/",
+              "whatItContributes": "首頁新品上市區列出這款發泡錠。"
+            },
+            {
+              "accessed": "2027-01-01",
+              "channel": "ecommerce",
+              "publisher": "NutrientCompare",
+              "title": "NutrientCompare發泡錠評比",
+              "url": "https://nutrientcompare.com/supplements/daikenshop-4710255451309",
+              "whatItContributes": "2026-11-12起觀測官網價格320元，並複寫每錠含量。"
+            }
+          ],
+          "trend": {
+            "trendSignals": [
+              {
+                "observedDate": "2027-01-01",
+                "platform": "other",
+                "signal": "官網寫德國原裝進口、20錠、建議售價480元、優惠價320元，評論0則。",
+                "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "google",
+                "signal": "比價站寫2026-11-12起觀測官網價格320元，到2026-12-28仍是320元。",
+                "url": "https://nutrientcompare.com/supplements/daikenshop-4710255451309"
+              },
+              {
+                "observedDate": "2027-01-01",
+                "platform": "other",
+                "signal": "官網首頁新品上市區列出德國100%綜合維生素發泡錠。",
+                "url": "https://www.daikenshop.com/"
+              }
+            ],
+            "whyTrending": "大研官網把德國100%綜合維生素發泡錠列在新品上市。2026年11月12日起比價站已讀到官網優惠價320元，12月底仍維持這個價格。"
+          },
+          "vendor": {
+            "brandOwner": "大研生醫國際股份有限公司。官網頁尾寫公司名稱。",
+            "manufacturer": "未知。官網寫德國原裝進口、德國大廠研發生產，沒有寫廠名。",
+            "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。官網寫地址台北市大安區羅斯福路三段37號12樓。"
+          }
+        }
+      ],
+      "targetCount": 5,
+      "title": "2027-01-01 保健新品"
+    },
+    {
+      "channelsCovered": [
         "news",
         "social",
         "influencer",
@@ -36434,6 +37889,277 @@
     },
     {
       "claims": {
+        "certifications": [],
+        "claimRiskNote": "100%滿足每日所需、促進膠原蛋白形成若寫成治療或保證效果，有宣稱風險。目前讀到的是官網句子。",
+        "claimedBenefits": [
+          "官網寫13種營養素一錠到位，100%滿足每日所需。",
+          "官網寫維生素C具抗氧化作用、促進膠原蛋白形成。",
+          "官網寫德國原裝進口、無糖無鈉。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "大研生醫",
+            "formFactor": "發泡錠，20錠",
+            "isThisProduct": true,
+            "keyIngredients": "每錠維生素C 100毫克、維生素A 700微克、維生素E 13毫克、維生素K 120微克、鉀487毫克，另有B群與葉酸。完整輔料待確認。",
+            "name": "德國100%綜合維生素發泡錠",
+            "price": "官網優惠價 TWD 320／20錠",
+            "pricePerServing": "TWD 16",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "發泡錠，20錠",
+            "isThisProduct": false,
+            "keyIngredients": "官網與PChome寫1000毫克維生素C。這次沒有重抄完整成分。",
+            "name": "德國高劑量維生素C＋鋅發泡錠",
+            "price": "PChome搜尋摘要 TWD 252，建議售價320",
+            "pricePerServing": "約 TWD 12.6",
+            "url": "https://24h.pchome.com.tw/store/DBBCAH"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "膜衣錠，60錠",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫27種營養素，含維生素與礦物質。這次沒有重抄每項毫克。",
+            "name": "綜合維他命緩釋膜衣錠",
+            "price": "官網優惠價 TWD 640，建議售價960",
+            "pricePerServing": "每日2顆，640/30，約 TWD 21.3",
+            "url": "https://www.daikenshop.com/product.php?code=4710255450074"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "包裝應列出完整輔料，不要只寫營養素含量。",
+          "每錠16元接近同品牌維生素C加鋅發泡錠，若做綜合發泡錠，價格不必再往上加。",
+          "進口發泡錠要寫清楚德國製造與台灣負責廠商。",
+          "100%滿足每日所需應停在營養標示句子，不要寫成保證效果。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從大研官網新品區追到商品頁含量與比價站11月起的價格觀測。沒有品牌上市新聞單日。官網商品圖時間戳換算為2026-11-02，比價站首次讀取是11月12日，所以上市日寫2026-11。完整輔料表沒有抄到。這是德國原裝進口成品。",
+        "scoutDate": "2027-01-01"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫全素可食。完整過敏原這次沒有讀到包裝全文，寫待確認。含維生素K，官網沒有另寫抗凝血用藥警語。",
+        "fullIngredientList": "完整輔料表這次沒有從包裝抄到，寫待確認。官網列出每錠營養素：維生素A 700微克、維生素C 100毫克、維生素E 13毫克、維生素K 120微克、維生素B1 1.4毫克、維生素B2 1.6毫克、維生素B6 1.6毫克、維生素B12 2.4微克、菸鹼素18毫克、泛酸5毫克、生物素30微克、葉酸400微克、鉀487毫克。官網寫無糖、無人工色素、無鈉、非基改、低卡、全素可食。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每錠100毫克",
+            "brandedIngredient": "",
+            "name": "維生素C"
+          },
+          {
+            "amountPerServing": "每錠700微克",
+            "brandedIngredient": "",
+            "name": "維生素A"
+          },
+          {
+            "amountPerServing": "每錠13毫克",
+            "brandedIngredient": "",
+            "name": "維生素E"
+          },
+          {
+            "amountPerServing": "每錠120微克",
+            "brandedIngredient": "",
+            "name": "維生素K"
+          },
+          {
+            "amountPerServing": "每錠487毫克",
+            "brandedIngredient": "",
+            "name": "鉀"
+          },
+          {
+            "amountPerServing": "每錠400微克",
+            "brandedIngredient": "",
+            "name": "葉酸"
+          }
+        ],
+        "suggestedUsage": "官網寫準備330毫升冷水，放入1錠，等1分鐘後飲用。不建議熱水、直接含服，或用茶與牛奶沖泡。"
+      },
+      "id": "daiken-german-multi-fizz",
+      "images": [
+        {
+          "caption": "大研官網德國100%綜合維生素發泡錠商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://imgc.daikenshop.com/shop/upload_product/1793601743.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.daikenshop.com/product.php?code=4710255451309",
+          "https://nutrientcompare.com/supplements/daikenshop-4710255451309",
+          "https://www.daikenshop.com/"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": true,
+        "originCountry": "德國",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "20錠",
+            "platform": "大研官網",
+            "price": 320,
+            "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在大研官網列為新品，官網商品圖時間戳換算為2026-11-02，比價站從2026-11-12起持續讀到優惠價320元。官網320元、20錠，每錠16元，落在台灣綜合維生素的中價帶，接近同品牌維生素C加鋅發泡錠的通路價。和大研既有綜合維他命緩釋膜衣錠比，這款是德國進口發泡錠、營養素較少，但劑型不同。機會是官網已寫每錠含量，進口來源清楚。風險是沒有品牌上市新聞單日，完整輔料表也沒有抄到，而且100%滿足每日所需容易寫成療效保證。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用德國原裝、13種營養素與無糖發泡來寫新品。",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "德國進口綜合維生素發泡錠，冷水一分鐘就能喝。",
+        "promotions": [
+          "官網建議售價480元、優惠價320元。",
+          "比價站寫2026-11-12到12-28官網價格維持320元。"
+        ]
+      },
+      "names": {
+        "brand": "大研生醫",
+        "formFactor": "tablet",
+        "productEn": "無英文品名。大研官網用中文品名德國100%綜合維生素發泡錠。",
+        "productZh": "德國100%綜合維生素發泡錠",
+        "variant": "20錠"
+      },
+      "packaging": {
+        "flavours": [
+          "熱帶水果風味"
+        ],
+        "formFactor": "tablet",
+        "packSize": "20錠",
+        "packagingNotes": "官網寫德國原裝進口、全素可食、開封後蓋緊保存。",
+        "servings": "20錠。每日1錠",
+        "userExperience": "待確認。官網評論0則。官網寫熱帶水果風味，這是品牌句子。",
+        "variants": [
+          "20錠"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.daikenshop.com/product.php?code=4710255451309",
+          "summary": "官網評論0則。沒有讀到其他通路已售數。"
+        },
+        "observedDate": "2027-01-01",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "大研官網",
+          "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "德國原裝進口發泡錠",
+          "13種營養素一錠到位",
+          "無糖、無鈉、全素可食",
+          "冷水1分鐘即泡即飲"
+        ],
+        "marketingAngle": "把綜合維生素做成無糖發泡錠，對上不想吞錠的人。",
+        "targetAudience": "官網寫高壓族、外食族、熬夜族、飲控族、學生族與熟齡族。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "20錠",
+        "price": 320,
+        "priceNote": "代表價用官網優惠價320元，20錠，每錠16元。建議售價480元。比價站從2026-11-12到12-28都觀測到320元。每日1錠時，每日成本16元。這次沒有在momo或全聯讀到獨立商品頁。",
+        "pricePerServing": 16,
+        "servings": 20
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家評價。"
+        ],
+        "observedDate": "2027-01-01",
+        "platforms": [
+          {
+            "platform": "大研官網",
+            "rating": "0",
+            "ratingCount": "官網寫共0則評論",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "brand_site",
+          "publisher": "大研生醫",
+          "title": "大研官網德國100%綜合維生素發泡錠",
+          "url": "https://www.daikenshop.com/product.php?code=4710255451309",
+          "whatItContributes": "每錠營養素含量、優惠價320元、食用方式。商品圖時間戳換算為2026-11-02。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "brand_site",
+          "publisher": "大研生醫",
+          "title": "大研官網首頁新品上市",
+          "url": "https://www.daikenshop.com/",
+          "whatItContributes": "首頁新品上市區列出這款發泡錠。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "NutrientCompare",
+          "title": "NutrientCompare發泡錠評比",
+          "url": "https://nutrientcompare.com/supplements/daikenshop-4710255451309",
+          "whatItContributes": "2026-11-12起觀測官網價格320元，並複寫每錠含量。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2027-01-01",
+            "platform": "other",
+            "signal": "官網寫德國原裝進口、20錠、建議售價480元、優惠價320元，評論0則。",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "google",
+            "signal": "比價站寫2026-11-12起觀測官網價格320元，到2026-12-28仍是320元。",
+            "url": "https://nutrientcompare.com/supplements/daikenshop-4710255451309"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "other",
+            "signal": "官網首頁新品上市區列出德國100%綜合維生素發泡錠。",
+            "url": "https://www.daikenshop.com/"
+          }
+        ],
+        "whyTrending": "大研官網把德國100%綜合維生素發泡錠列在新品上市。2026年11月12日起比價站已讀到官網優惠價320元，12月底仍維持這個價格。"
+      },
+      "vendor": {
+        "brandOwner": "大研生醫國際股份有限公司。官網頁尾寫公司名稱。",
+        "manufacturer": "未知。官網寫德國原裝進口、德國大廠研發生產，沒有寫廠名。",
+        "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。官網寫地址台北市大安區羅斯福路三段37號12樓。"
+      }
+    },
+    {
+      "claims": {
         "certifications": [
           "官網寫A.A.無添加認證"
         ],
@@ -37087,6 +38813,304 @@
         "brandOwner": "大研生醫國際股份有限公司。",
         "manufacturer": "未知。PChome寫廠商大研生醫國際股份有限公司，沒有另寫工廠名。",
         "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫這家為廠商，地址台北市大安區羅斯福路三段37號12樓。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "助代謝、遠離嘴饞、打造體態若寫成減重或治療，有宣稱風險。目前讀到的是官網句子。",
+        "claimedBenefits": [
+          "官網寫幫助組織修復、肌肉合成。",
+          "官網寫專利乳酸菌助代謝、藤黃果遠離嘴饞。",
+          "官網寫每包25公克高蛋白。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "大研生醫",
+            "formFactor": "粉狀，7包／盒",
+            "isThisProduct": true,
+            "keyIngredients": "每包蛋白質約25公克、BCAA 5000毫克、牛磺酸500毫克，加上藤黃果與熱去活乳酸菌。",
+            "name": "超燃乳清蛋白粉",
+            "price": "momo TWD 750／7包",
+            "pricePerServing": "TWD 107.14",
+            "url": "https://www.momoshop.com.tw/product/15703644"
+          },
+          {
+            "brand": "康寶",
+            "formFactor": "粉狀，5包／盒",
+            "isThisProduct": false,
+            "keyIngredients": "通路寫複合牛奶蛋白與植物蛋白。小三美日寫香濃玉米每份蛋白質22.9公克。完整成分表待確認。",
+            "name": "美味高蛋白粉",
+            "price": "momo TWD 299／5包",
+            "pricePerServing": "TWD 59.8",
+            "url": "https://www.momoshop.com.tw/product/15844218"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "粉狀，5包／盒",
+            "isThisProduct": false,
+            "keyIngredients": "佳格商城寫分離乳清蛋白，每份蛋白質15公克、BCAA 4000毫克。",
+            "name": "桂格飲料系分離乳清蛋白",
+            "price": "PChome這次搜尋摘要 TWD 249",
+            "pricePerServing": "約 TWD 49.8",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "每包約107元高於康寶與桂格隨身蛋白粉，若做乳清盒裝，價格要先對過通路特價。",
+          "奶茶與拿鐵的咖啡因標示應一致，不要官網與通路寫不同數字。",
+          "熱去活乳酸菌與活菌乳清是不同保存條件，包裝應寫清楚。",
+          "代謝與體態應停在飲食搭配句子，不要寫成減重。"
+        ]
+      },
+      "discovery": {
+        "channel": "ecommerce",
+        "notes": "從大研官網新品區追到momo與全聯價格及完整成分。沒有品牌上市新聞單日。官網商品圖時間戳換算為2026-07-23，早於momo圖檔9月，所以上市日寫2026-07，並註明這是圖檔時間不是新聞日。同品牌葉黃素飲與機能凍前幾日已收，這款是乳清粉。",
+        "scoutDate": "2027-01-01"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "全聯寫含牛奶、大豆、花生及其製品。官網寫奶茶咖啡因114毫克／包、拿鐵91毫克／包。全聯注意事項寫每包咖啡因91毫克，與官網拿鐵數字一致、與奶茶不一致。",
+        "fullIngredientList": "抄自全聯全電商。醇厚奶茶：濃縮乳清蛋白(含卵磷脂)、脫脂奶粉、紅茶粉、酪蛋白、分離乳清蛋白(分離乳清蛋白、卵磷脂)、香料、牛磺酸、關華豆膠、二氧化矽、藤黃果萃取物、動物雙歧桿菌Bifidobacterium lactis AP-BURNEX001(麥芽糊精、熱去活乳酸菌)、蔗糖素(甜味劑)。咖啡拿鐵把紅茶粉換成咖啡粉，其餘相同。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "官網寫每包25公克。醇厚奶茶寫蛋白質25.5公克，咖啡拿鐵寫25.8公克。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "官網寫5000毫克。口味說明寫5075毫克。",
+            "brandedIngredient": "",
+            "name": "BCAA"
+          },
+          {
+            "amountPerServing": "官網寫500毫克。",
+            "brandedIngredient": "",
+            "name": "牛磺酸"
+          },
+          {
+            "amountPerServing": "官網寫100億菌數。全聯成分寫熱去活乳酸菌。",
+            "brandedIngredient": "AP-BURNEX001",
+            "name": "動物雙歧桿菌AP-BURNEX001"
+          },
+          {
+            "amountPerServing": "官網寫60%高濃度HCA。毫克未另標。",
+            "brandedIngredient": "",
+            "name": "藤黃果萃取物"
+          }
+        ],
+        "suggestedUsage": "官網與全聯寫每包以300毫升常溫開水沖泡，水溫勿超過60℃。建議每日1包。"
+      },
+      "id": "daiken-superburn-whey",
+      "images": [
+        {
+          "caption": "大研官網超燃乳清蛋白粉商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://imgc.daikenshop.com/shop/upload_product/1784794854.jpg"
+        },
+        {
+          "caption": "全聯全電商超燃乳清蛋白粉商品圖。成分文字抄自該頁。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://b2eimg.pxec.com.tw/00509242/ccfeef1eb2104529b834047d7f798f49.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-07",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.daikenshop.com/product.php?code=4710255451330",
+          "https://www.momoshop.com.tw/product/15703644",
+          "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "7包／盒",
+            "platform": "大研官網",
+            "price": 650,
+            "url": "https://www.daikenshop.com/product.php?code=4710255451330"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "7包／盒",
+            "platform": "momo",
+            "price": 750,
+            "url": "https://www.momoshop.com.tw/product/15703644"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "7包／盒",
+            "platform": "全聯全電商",
+            "price": 499,
+            "url": "https://pxbox.es.pxmart.com.tw/product/919924"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在大研官網列為新品，官網商品圖時間戳換算為2026-07-23，momo商品圖時間戳換算為2026-09-15，12月法說又把它寫成運動營養新品。momo這次單盒750元、7包，每包107.14元，落在台灣乳清盒裝的中高價帶，高於康寶美味高蛋白每包約60元。和桂格分離乳清比，這款蛋白較高並加上藤黃果與乳酸菌，但每包價格也較高。機會是momo、全聯與官網都看得到完整成分。風險是沒有品牌上市新聞單日，上市月只能依官網圖檔回推，而且代謝與體態句子容易超出一般食品。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用25公克蛋白質、BCAA與代謝乳酸菌來寫超燃乳清。",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451330"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "25公克高蛋白，三重蛋白加上代謝配方。",
+        "promotions": [
+          "官網建議售價1125元、優惠價650元。",
+          "momo這次單盒750元，2盒1050元。",
+          "全聯全電商特價499元。"
+        ]
+      },
+      "names": {
+        "brand": "大研生醫",
+        "formFactor": "powder",
+        "productEn": "無英文品名。大研官網、momo與全聯都用中文品名超燃乳清蛋白粉。",
+        "productZh": "超燃乳清蛋白粉",
+        "variant": "7包／盒，醇厚奶茶、咖啡拿鐵"
+      },
+      "packaging": {
+        "flavours": [
+          "醇厚奶茶",
+          "咖啡拿鐵"
+        ],
+        "formFactor": "powder",
+        "packSize": "7包／盒",
+        "packagingNotes": "全聯寫保存期限兩年、國內負責廠商大研生醫。官網寫奶素可食。",
+        "servings": "7包。建議每日1包",
+        "userExperience": "待確認。官網評論0則。官網寫好沖泡不結塊，這是品牌句子。",
+        "variants": [
+          "7包／盒醇厚奶茶",
+          "7包／盒咖啡拿鐵"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.daikenshop.com/product.php?code=4710255451330",
+          "summary": "官網評論0則。沒有讀到通路已售數。"
+        },
+        "observedDate": "2027-01-01",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "momo",
+          "url": "https://www.momoshop.com.tw/product/15703644"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每包約25公克蛋白質，濃縮、分離乳清與酪蛋白三合一",
+          "BCAA 5000毫克與牛磺酸500毫克",
+          "加上西班牙乳酸菌與藤黃果",
+          "7包盒裝，奶茶與拿鐵兩種口味"
+        ],
+        "marketingAngle": "把增肌乳清和代謝乳酸菌放進同一包，打運動後與早餐補給。",
+        "targetAudience": "官網寫重訓新手、飲控外食族與晨跑的人。全聯寫女性、男性、成年。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "7包／盒",
+        "price": 750,
+        "priceNote": "代表價用這次讀到的momo單盒750元，7包，每包107.14元。官網優惠價650元，全聯全電商特價499元，建議售價1125元。每日1包時，每日成本以momo價計107.14元。",
+        "pricePerServing": 107.14,
+        "servings": 7
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。官網只有品牌情境短文，不是買家評價。"
+        ],
+        "observedDate": "2027-01-01",
+        "platforms": [
+          {
+            "platform": "大研官網",
+            "rating": "0",
+            "ratingCount": "官網寫共0則評論",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451330"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "brand_site",
+          "publisher": "大研生醫",
+          "title": "大研官網超燃乳清蛋白粉",
+          "url": "https://www.daikenshop.com/product.php?code=4710255451330",
+          "whatItContributes": "建議售價1125元、優惠價650元、蛋白質與BCAA含量、食用方式。商品圖時間戳換算為2026-07-23。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo超燃乳清蛋白粉醇厚奶茶",
+          "url": "https://www.momoshop.com.tw/product/15703644",
+          "whatItContributes": "這次促銷價750元。商品圖時間戳換算為2026-09-15。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "全聯全電商",
+          "title": "全聯全電商超燃乳清蛋白粉",
+          "url": "https://pxbox.es.pxmart.com.tw/product/919924",
+          "whatItContributes": "完整成分、過敏原、特價499元與國內負責廠商。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "launch_news",
+          "publisher": "富果直送",
+          "title": "大研生醫2026-12-17法說備忘錄",
+          "url": "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17",
+          "whatItContributes": "把超燃乳清寫成運動營養新品，沒有寫上市單日。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2027-01-01",
+            "platform": "momo",
+            "signal": "momo醇厚奶茶7包頁這次促銷價750元、市售價1125元。先前12月搜尋摘要曾寫650元。",
+            "url": "https://www.momoshop.com.tw/product/15703644"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "other",
+            "signal": "全聯全電商單盒原價1125元、特價499元，並列完整成分。",
+            "url": "https://pxbox.es.pxmart.com.tw/product/919924"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "google",
+            "signal": "2026-12-17法說備忘錄寫推出超燃乳清蛋白粉切入運動健身與蛋白質補充市場。",
+            "url": "https://blog.fugle.tw/post/earnings-call-7780-2026-12-17"
+          }
+        ],
+        "whyTrending": "大研官網把超燃乳清列在新品上市。2026年12月法說備忘錄寫這款用來切入運動營養。12月底momo單盒賣750元，全聯全電商特價499元。"
+      },
+      "vendor": {
+        "brandOwner": "大研生醫國際股份有限公司。全聯全電商寫國內負責廠商。",
+        "manufacturer": "未知。通路頁只寫國內負責廠商，沒有另列代工廠名。",
+        "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。全聯寫地址台北市大安區羅斯福路三段37號12樓。"
       }
     },
     {
@@ -48643,6 +50667,319 @@
     {
       "claims": {
         "certifications": [],
+        "claimRiskNote": "有助肌肉生長若寫成治療或特定生理效果，有宣稱風險。目前讀到的是通路與廣告句子。",
+        "claimedBenefits": [
+          "官方短片寫每份超過20公克蛋白質，滿足一天約三分之一蛋白質需求。",
+          "小三美日寫有助肌肉生長與日常營養補給。",
+          "通路寫每份低於200大卡，熱水可沖。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "康寶",
+            "formFactor": "粉狀，5包／盒",
+            "isThisProduct": true,
+            "keyIngredients": "複合牛奶蛋白與植物蛋白。小三美日寫香濃玉米每份蛋白質22.9公克。完整成分表待確認。",
+            "name": "美味高蛋白粉",
+            "price": "momo TWD 299／5包",
+            "pricePerServing": "TWD 59.8",
+            "url": "https://www.momoshop.com.tw/product/15844218"
+          },
+          {
+            "brand": "大研生醫",
+            "formFactor": "粉狀，7包／盒",
+            "isThisProduct": false,
+            "keyIngredients": "全聯全電商寫濃縮乳清、分離乳清、酪蛋白，官網寫每包蛋白質約25公克、BCAA 5000毫克。",
+            "name": "超燃乳清蛋白粉",
+            "price": "官網優惠價 TWD 650，全聯全電商特價 TWD 499",
+            "pricePerServing": "650/7，約 TWD 92.9",
+            "url": "https://www.daikenshop.com/product.php?code=4710255451330"
+          },
+          {
+            "brand": "桂格",
+            "formFactor": "粉狀，5包／盒",
+            "isThisProduct": false,
+            "keyIngredients": "佳格商城寫分離乳清蛋白，每份蛋白質15公克、BCAA 4000毫克。",
+            "name": "桂格飲料系分離乳清蛋白",
+            "price": "PChome這次搜尋摘要 TWD 249",
+            "pricePerServing": "249/5，約 TWD 49.8",
+            "url": "https://24h.pchome.com.tw/prod/DBBZ01-A900JSHNM"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "通路文字區應放完整成分表，不要只寫複合蛋白。",
+          "每包約60元高於桂格分離乳清每包約50元，若做鹹口蛋白粉，價格要先對過甜味乳清。",
+          "鹹口濃湯與甜味乳清是不同飲用情境，開發時不要共用同一套沖泡水量。",
+          "肌肉生長應停在營養補充句子，不要寫成治療。"
+        ]
+      },
+      "discovery": {
+        "channel": "influencer",
+        "notes": "從康寶官方YouTube 2026-11-12林柏宏新上市短片追到momo價格、小三美日營養標示與康是美標價。全聯首次出現是12月3日，晚於影片日，所以上市日用11月12日。完整成分表沒有抄到。先前因效期回推與全聯日期對不成而未收；這次小三美日效期2028.04.13、保存期限18個月，回推製造約在2026年10月，與11月上市不再矛盾。",
+        "scoutDate": "2027-01-01"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "小三美日寫含奶類、大豆製品；香濃海鮮另含魚類、甲殼類、麩質穀物製品，產線可能處理芝麻、螺貝類、頭足類。保存期限18個月，產地台灣。",
+        "fullIngredientList": "完整成分表這次沒有從包裝或通路文字區抄到，寫待確認。momo與康是美只寫複合優質牛奶蛋白與植物蛋白。小三美日寫含奶類、大豆製品；香濃海鮮另含魚類、甲殼類、麩質穀物。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "小三美日寫香濃玉米每份46.2公克含蛋白質22.9公克、181.1大卡；香濃蕈菇39.8公克含22.2公克、149.6大卡；香濃海鮮40.4公克含22.1公克、149.8大卡。官方短片寫每份超過20公克。",
+            "brandedIngredient": "",
+            "name": "蛋白質"
+          },
+          {
+            "amountPerServing": "含量未分項標示。通路只寫複合優質牛奶蛋白與植物蛋白。",
+            "brandedIngredient": "",
+            "name": "複合牛奶蛋白與植物蛋白"
+          }
+        ],
+        "suggestedUsage": "小三美日寫可加入250到300毫升滾水攪拌，或先用100毫升溫水拌勻再加熱水，也可使用耐熱搖搖杯。"
+      },
+      "id": "knorr-tasty-high-protein",
+      "images": [
+        {
+          "caption": "小三美日康寶美味高蛋白粉商品頁。完整成分表這次沒有出現在文字區。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+        },
+        {
+          "caption": "康寶官方YouTube新上市短片縮圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "social",
+          "url": "https://i.ytimg.com/vi/YS6vV6cefas/sddefault.jpg"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-11-12",
+        "launchDateBasis": "social_post",
+        "launchDateSources": [
+          "https://www.youtube.com/watch?v=YS6vV6cefas",
+          "https://www.momoshop.com.tw/product/15844218",
+          "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "5包／盒",
+            "platform": "momo",
+            "price": 299,
+            "url": "https://www.momoshop.com.tw/product/15844218"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "香濃玉米46.2公克×5包",
+            "platform": "康是美",
+            "price": 495,
+            "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "5包／盒",
+            "platform": "小三美日",
+            "price": 295,
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "香濃玉米46.2公克×5包",
+            "platform": "全聯",
+            "price": 405,
+            "url": "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年11月12日由康寶官方YouTube寫新上市，momo搜尋摘要也落在11月，全聯則到12月3日才首次出現在追蹤頁。momo單盒299元、5包，每包59.8元，落在台灣隨身蛋白粉的中低價帶，低於大研超燃乳清單盒優惠價。和桂格飲料系分離乳清比，這款是鹹口濃湯、每份蛋白較高，但完整成分表這次沒有抄到。機會是全聯、康是美、momo都看得到，劑型好理解。風險是上市月份從11月影片到12月全聯上架並不一致，而且高蛋白與肌肉生長句子容易超出一般食品。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官方15秒短片用林柏宏與鹹口、冷熱都能喝來寫新上市。",
+            "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+          }
+        ],
+        "influencerCollabs": [
+          {
+            "name": "林柏宏",
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+          }
+        ],
+        "keyMessaging": "每份超過20公克蛋白質，熱水沖的鹹口高蛋白。",
+        "promotions": [
+          "momo單盒299元，2盒569元。",
+          "全聯12月中下旬曾見單盒特價299元、任2盒537元，檔期以通路公告為準。",
+          "康是美團購組曾見300到395元。"
+        ]
+      },
+      "names": {
+        "brand": "康寶",
+        "formFactor": "powder",
+        "productEn": "無英文品名。康寶官方YouTube、momo與康是美都用中文品名美味高蛋白粉或美味高蛋白。",
+        "productZh": "美味高蛋白粉",
+        "variant": "5包／盒，香濃玉米、香濃蕈菇、香濃海鮮、醇香芝麻、濃韻抹茶"
+      },
+      "packaging": {
+        "flavours": [
+          "香濃玉米",
+          "香濃蕈菇",
+          "香濃海鮮",
+          "醇香芝麻",
+          "濃韻抹茶"
+        ],
+        "formFactor": "powder",
+        "packSize": "5包／盒。香濃玉米每包46.2公克，蕈菇39.8公克，海鮮40.4公克",
+        "packagingNotes": "小三美日寫產地台灣、保存期限18個月、常溫乾燥保存。該頁玉米款效期寫2028.04.13。",
+        "servings": "5包。建議一次1包",
+        "userExperience": "待確認。這次沒有讀到台灣買家的口味評價。官方短片寫熱喝鹹香、冷喝滑順，這是品牌句子。",
+        "variants": [
+          "5包／盒鹹口味",
+          "5包／盒甜口味芝麻與抹茶"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.youtube.com/watch?v=YS6vV6cefas",
+          "summary": "官方YouTube短片觀看數逾一千萬。沒有讀到通路評價則數。"
+        },
+        "observedDate": "2027-01-01",
+        "rankings": [],
+        "soldCount": {
+          "count": "小三美日盒裝頁寫已銷售44，單包頁寫已銷售98",
+          "platform": "小三美日",
+          "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "鹹口濃湯型高蛋白粉，熱水可沖",
+          "每份約22公克蛋白質，低於200大卡",
+          "玉米、蕈菇、海鮮等口味，不是甜味乳清",
+          "2026年11月以林柏宏短片宣布新上市"
+        ],
+        "marketingAngle": "把康寶濃湯做成可熱水沖的鹹口高蛋白，避開甜味蛋白飲。",
+        "targetAudience": "小三美日寫運動健身族、忙碌上班族、體態管理者與銀髮族。官方短片主打需要補蛋白、不想再吃蛋的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "5包／盒",
+        "price": 299,
+        "priceNote": "代表價用momo 2盒組頁的單盒299元，一盒5包，每包59.8元。康是美單盒標價495元。全聯雷不雷寫香濃玉米2026-12-03起收錄，標價405元。小三美日單盒295元，這次讀頁時三款都顯示售完。每日1包時，每日成本約59.8元。",
+        "pricePerServing": 59.8,
+        "servings": 5
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認。小三美日這次讀頁時三款盒裝都顯示售完。"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到台灣買家的完整評價文字。"
+        ],
+        "observedDate": "2027-01-01",
+        "platforms": [
+          {
+            "platform": "小三美日",
+            "rating": "待確認",
+            "ratingCount": "頁面寫0人評分",
+            "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849"
+          },
+          {
+            "platform": "YouTube",
+            "rating": "待確認",
+            "ratingCount": "短片頁顯示觀看數逾一千萬，不是商品評分",
+            "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "social",
+          "publisher": "康寶 No.1料理點子王",
+          "title": "康寶官方YouTube新上市短片",
+          "url": "https://www.youtube.com/watch?v=YS6vV6cefas",
+          "whatItContributes": "2026-11-12發布，標題寫美味高蛋白新上市，並列五種口味與每份超過20公克蛋白質。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "momo購物網",
+          "title": "momo康寶美味高蛋白粉2盒組",
+          "url": "https://www.momoshop.com.tw/product/15844218",
+          "whatItContributes": "單盒299元、複合牛奶蛋白與植物蛋白。搜尋摘要曾寫頁面日期2026-11-11。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "小三美日",
+          "title": "小三美日康寶美味高蛋白粉",
+          "url": "https://www.s3.com.tw/TC/PDContent.aspx?yano=S00032849",
+          "whatItContributes": "每份蛋白質與熱量、過敏原、聯合利華廠商資料、295元與已銷售數。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "康是美",
+          "title": "康是美康寶美味高蛋白粉香濃玉米",
+          "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784",
+          "whatItContributes": "單盒標價495元與通路賣點。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "雷不雷",
+          "title": "雷不雷全聯康寶美味高蛋白粉香濃玉米",
+          "url": "https://leibulei.tw/pxmart/%E5%BA%B7%E5%AF%B6%E7%BE%8E%E5%91%B3%E9%AB%98%E8%9B%8B%E7%99%BD%E7%B2%89-%E9%A6%99%E6%BF%83%E7%8E%89%E7%B1%B3-46-2g-5%E5%8C%85",
+          "whatItContributes": "全聯官網首次出現寫2026-12-03，標價405元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2027-01-01",
+            "platform": "youtube",
+            "signal": "康寶官方頻道2026-11-12發布林柏宏代言短片，標題寫康寶美味高蛋白新上市，頁面顯示觀看數逾一千萬。",
+            "url": "https://www.youtube.com/watch?v=YS6vV6cefas"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "momo",
+            "signal": "momo 2盒組頁寫1組299元、2組569元，主打每份20公克蛋白質以上、每份低於200大卡。",
+            "url": "https://www.momoshop.com.tw/product/15844218"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "other",
+            "signal": "康是美網購香濃玉米5包標價495元，團購組另有較低價。",
+            "url": "https://shop.cosmed.com.tw/SalePage/Index/12323784"
+          }
+        ],
+        "whyTrending": "2026年11月康寶官方頻道用林柏宏短片寫美味高蛋白新上市。12月momo單盒仍賣299元，全聯與康是美都看得到。"
+      },
+      "vendor": {
+        "brandOwner": "聯合利華股份有限公司。小三美日商品頁寫製造／進口商為聯合利華股份有限公司。",
+        "manufacturer": "未知。通路頁只寫國內負責廠商聯合利華，沒有另列代工廠名。",
+        "taiwanImporterOrDistributor": "聯合利華股份有限公司。小三美日寫地址台北市大安區敦化南路2段39號15樓，電話0800-311-699。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
         "claimRiskNote": "養顏、鎖水、EGF、臨床人體實證若沒有台灣健康食品許可，不能寫成美容療效。日本機能性表示食品的山竹果認證不能直接套到台灣包裝。",
         "claimedBenefits": [
           "官網部落格：膠原三胜肽、燕窩酸與燕窩胜肽放在同一包，並寫鎖水、澎潤。",
@@ -53010,6 +55347,286 @@
     {
       "claims": {
         "certifications": [
+          "官網寫台灣GMP認證廠出品"
+        ],
+        "claimRiskNote": "養顏美容若寫成改變外觀或治療，有宣稱風險。目前讀到的是官網句子。",
+        "claimedBenefits": [
+          "官網寫幫助維持消化道機能。",
+          "官網寫添加魚膠原蛋白，養顏美容一起顧。",
+          "官網寫菊苣纖維幫助維持消化道機能。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "妮萃美 NutriBeauty",
+            "formFactor": "膠囊，30顆／袋",
+            "isThisProduct": true,
+            "keyIngredients": "每份菊苣纖維300毫克、魚膠原126毫克、ABKEFIR 100毫克、後生元100毫克。",
+            "name": "三合一養妍膠原益生菌",
+            "price": "官網 TWD 599／30顆",
+            "pricePerServing": "TWD 39.93",
+            "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+          },
+          {
+            "brand": "FJ豐傑生醫",
+            "formFactor": "粉狀，30包",
+            "isThisProduct": false,
+            "keyIngredients": "@cosme寫後生元200億克菲爾M1、保證菌數250億，30包。先前日報寫無過敏原升級。",
+            "name": "712D益生菌-克菲爾PLUS",
+            "price": "@cosme TWD 1280",
+            "pricePerServing": "1280/30，約 TWD 42.7",
+            "url": "https://www.cosme.net.tw/products/130189"
+          },
+          {
+            "brand": "陽明生醫",
+            "formFactor": "軟糖",
+            "isThisProduct": false,
+            "keyIngredients": "先前日報寫官網完整成分。這次沒有重抄。",
+            "name": "好菌QQ",
+            "price": "先前日報寫官網 TWD 899",
+            "pricePerServing": "待確認",
+            "url": "https://www.yangming.com.tw/"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "膠原只有每份126毫克，若主打養妍，含量要先對過膠原粉競品。",
+          "袋裝每份約40元，和豐傑益生菌每包約43元接近，定價不必再往上加。",
+          "出貨日應寫成單日，不要只寫預計中旬。",
+          "養妍應停在營養補充句子，不要寫成改變外觀。"
+        ]
+      },
+      "discovery": {
+        "channel": "brand_pr",
+        "notes": "從妮萃美官網商品頁追到12月15日品牌誌與12月18日比價有貨價。確切開賣日沒有單日，所以上市日寫2026-12。頁面到這次仍留著預計出貨句子，但12月18日比價已寫有貨。同品牌膠原C PLUS 2.0前一日已收，這款是不同品名的益生菌膠囊。",
+        "scoutDate": "2027-01-01"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "官網寫含魚膠原蛋白、乳品、大豆、麩質及其製品。孕哺期建議先諮詢專業人士。",
+        "fullIngredientList": "抄自妮萃美官網商品規格：菊糖粉（菊苣纖維）、魚膠原蛋白粉、綜合益生菌（發酵乳桿菌LF26、副乾酪乳桿菌LPC12、鼠李糖乳桿菌LRH10、長雙歧桿菌BL986、嗜酸乳桿菌LA1063、瑞士乳桿菌LH43、嗜熱鏈球菌ST30）、乳酸菌發酵粉｛乳酸菌發酵液【水、糖、糖蜜、非活菌乳酸菌（嬰兒雙歧桿菌、植物乳桿菌、副乾酪乳桿菌、發酵乳桿菌、乾酪乳桿菌、鼠李糖乳桿菌、短雙歧桿菌、乳雙歧桿菌、長雙歧桿菌、嗜熱鏈球菌、嗜酸乳桿菌、比菲德氏菌）】、麥芽糊精、辛烯基丁二酸鈉澱粉｝、硬脂酸鎂。膠囊成分：明膠、甘油、硫酸月桂酯鈉、純水。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "每份2粒300毫克",
+            "brandedIngredient": "",
+            "name": "菊糖粉（菊苣纖維）"
+          },
+          {
+            "amountPerServing": "每份2粒126毫克",
+            "brandedIngredient": "",
+            "name": "魚膠原蛋白粉"
+          },
+          {
+            "amountPerServing": "每份2粒100毫克。官網寫7株。",
+            "brandedIngredient": "ABKEFIR",
+            "name": "ABKEFIR綜合益生菌"
+          },
+          {
+            "amountPerServing": "每份2粒100毫克",
+            "brandedIngredient": "",
+            "name": "乳酸菌發酵物（非活菌）"
+          }
+        ],
+        "suggestedUsage": "官網寫每日1次、每次2粒，搭配冷溫開水，每日限食2粒。"
+      },
+      "id": "nutribeauty-triple-beauty-probiotic",
+      "images": [
+        {
+          "caption": "妮萃美官網三合一養妍膠原益生菌商品圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "brand_site",
+          "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5NTYvcHJvZHVjdHMvNjE3Njk1OTQvMTc5Mzg2NDIwM19jNTA0NDNiZDIxYzc1M2I3MDY4Mi5wbmciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.png?sha=53ebd813d2e1ba7e"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12",
+        "launchDateBasis": "official_site",
+        "launchDateSources": [
+          "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+          "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C",
+          "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "30顆／袋",
+            "platform": "妮萃美官網",
+            "price": 599,
+            "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "60顆／瓶",
+            "platform": "妮萃美官網",
+            "price": 1080,
+            "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen-30day"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年12月由妮萃美官網做成可下單新品，12月15日品牌誌再寫菌株標示，12月18日比價頁仍看得到599元。袋裝599元、15日份，每份39.93元，落在台灣益生菌的中價帶。和豐傑712D比，這款加上魚膠原蛋白，但膠原只有126毫克，官網自己也寫想要高份量應另搭膠原產品。機會是官網已有完整成分與營養標示，劑型好理解。風險是頁面到這次仍寫預計12月中旬出貨，確切開賣日沒有單日，而且養妍句子容易超出一般食品。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "官網用三效合一、ABKEFIR 7株與魚膠原蛋白來寫新品。",
+            "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "益生元、益生菌、後生元加魚膠原，每天2粒。",
+        "promotions": [
+          "官網30顆袋裝會員價599元，劃線1080元。",
+          "60顆瓶裝會員價1080元，劃線1390元。",
+          "定期購首次970元，第3次起880元。"
+        ]
+      },
+      "names": {
+        "brand": "妮萃美 NutriBeauty",
+        "formFactor": "capsule",
+        "productEn": "NutriBeauty Beauty Probiotics｜3-in-1 Biotics Plus Collagen。官網商品規格這樣寫。",
+        "productZh": "三合一養妍膠原益生菌",
+        "variant": "30顆／袋（15日份），另有60顆／瓶（30日份）"
+      },
+      "packaging": {
+        "flavours": [
+          "無另標口味"
+        ],
+        "formFactor": "capsule",
+        "packSize": "30顆／袋或60顆／瓶",
+        "packagingNotes": "官網寫產地台灣、常溫保存、開封後3個月內食用完畢。",
+        "servings": "袋裝15份，瓶裝30份。每日2粒",
+        "userExperience": "待確認。這次沒有讀到買家評價。",
+        "variants": [
+          "30顆隨身袋裝",
+          "60顆分瓶裝"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+          "summary": "沒有讀到通路已售數或社群討論則數。"
+        },
+        "observedDate": "2027-01-01",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "妮萃美官網",
+          "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "益生元、益生菌、後生元一次補齊",
+          "ABKEFIR 7株，每份100毫克",
+          "加上魚膠原蛋白126毫克",
+          "常溫保存，30顆袋裝或60顆瓶裝"
+        ],
+        "marketingAngle": "把消化道保養與養顏膠原收進同一天兩粒。",
+        "targetAudience": "官網寫外食族、忙碌上班族，以及第一次認識益生菌與後生元的人。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "30顆／袋（15日份）",
+        "price": 599,
+        "priceNote": "代表價用官網30顆袋裝會員價599元，每日2粒、15份，每份39.93元。60顆瓶裝會員價1080元，30份，每份36元。定期購首次970元。每日成本以袋裝計約39.93元。",
+        "pricePerServing": 39.93,
+        "servings": 15
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家評價文字。"
+        ],
+        "observedDate": "2027-01-01",
+        "platforms": [
+          {
+            "platform": "妮萃美官網",
+            "rating": "待確認",
+            "ratingCount": "待確認",
+            "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "brand_site",
+          "publisher": "妮萃美 NutriBeauty",
+          "title": "妮萃美三合一養妍膠原益生菌30顆袋裝",
+          "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+          "whatItContributes": "完整成分、每份含量、會員價599元、頁面更新2026/12/10與預計12月中旬出貨。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "brand_site",
+          "publisher": "妮萃美 NutriBeauty",
+          "title": "妮萃美三合一養妍膠原益生菌60顆瓶裝",
+          "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen-30day",
+          "whatItContributes": "瓶裝會員價1080元，並寫預計12月下旬起陸續出貨。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "brand_site",
+          "publisher": "妮萃美 NutriBeauty",
+          "title": "妮萃美健康誌益生菌菌株文章",
+          "url": "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C",
+          "whatItContributes": "2026-12-15刊出三合一養妍膠原益生菌菌株與標示文章。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "price-compass",
+          "title": "比價頁妮萃美30顆",
+          "url": "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f",
+          "whatItContributes": "12/18最低有貨價599元。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2027-01-01",
+            "platform": "other",
+            "signal": "官網30顆袋裝會員價599元，頁面最後更新寫2026/12/10，並寫預計12月中旬起陸續出貨。",
+            "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "google",
+            "signal": "妮萃美健康誌2026-12-15刊出三合一養妍膠原益生菌菌株與標示文章。",
+            "url": "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "other",
+            "signal": "比價頁寫12/18最低有貨價599元，只收錄妮萃美官網一筆。",
+            "url": "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f"
+          }
+        ],
+        "whyTrending": "2026年12月妮萃美官網把三合一養妍膠原益生菌做成可下單商品。12月18日比價頁仍寫會員價599元。"
+      },
+      "vendor": {
+        "brandOwner": "莫斯企業有限公司。官網商品頁寫公司名稱與台南市南區地址。",
+        "manufacturer": "未知。官網只寫台灣專業保健食品GMP認證廠出品，沒有寫廠名。",
+        "taiwanImporterOrDistributor": "莫斯企業有限公司。官網寫地址台南市南區新孝路148巷33號。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [
           "官網寫美國國家級NSF認證。",
           "NSF膳食補充品清單列有 Grace Age Plus (Taiwan)，每日2錠。"
         ],
@@ -53282,6 +55899,284 @@
         "brandOwner": "紐崔萊 Nutrilite，台灣由安麗日用品股份有限公司銷售。",
         "manufacturer": "NSF產品清單把 Grace Age Plus (Taiwan) 列在 Access Business Group, LLC 的 Facility #4 USA，地址寫美國密西根州 Ada。清單寫目前資料到2026-12-20。台灣商品頁沒有另寫工廠名。",
         "taiwanImporterOrDistributor": "安麗日用品股份有限公司。官網寫本食品僅由安麗直銷商銷售。客服 (02)2175-5166。"
+      }
+    },
+    {
+      "claims": {
+        "certifications": [],
+        "claimRiskNote": "幫助膠原合成、膠原蛋白生成若寫成改變肌膚結構，有宣稱風險。目前讀到的是通路句子。",
+        "claimedBenefits": [
+          "屈臣氏寫每份6000毫克膠原蛋白，分子量小更好吸收。",
+          "屈臣氏寫西印度櫻桃萃取幫助膠原合成。",
+          "屈臣氏寫輔酵素Q10幫助膠原蛋白生成。"
+        ]
+      },
+      "competitorTable": {
+        "rows": [
+          {
+            "brand": "活沛多 NutriPlus",
+            "formFactor": "粉狀，28包",
+            "isThisProduct": true,
+            "keyIngredients": "膠原蛋白每份6000毫克。彈性蛋白、Q10、鋅酵母、牛乳賽洛美含量未標。完整成分表待確認。",
+            "name": "彈妍密碼膠原粉",
+            "price": "屈臣氏 TWD 699／28包，原價990",
+            "pricePerServing": "TWD 24.96",
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737"
+          },
+          {
+            "brand": "葡萄王",
+            "formFactor": "粉狀，4公克×30包",
+            "isThisProduct": false,
+            "keyIngredients": "官網寫韓國Geltech膠原胜肽5200毫克、穀胱甘肽50毫克，每日2包。",
+            "name": "每日煥采C膠原粉",
+            "price": "葡萄王購健康 TWD 1380，市價1580",
+            "pricePerServing": "每日2包，1380/15，約 TWD 92",
+            "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box"
+          },
+          {
+            "brand": "sakuyo",
+            "formFactor": "粉狀，5.5公克×30包",
+            "isThisProduct": false,
+            "keyIngredients": "東森與momo寫每份膠原蛋白5000毫克、維生素C 100毫克，並含透明質酸鈉。",
+            "name": "膠原蛋白胜肽升級版",
+            "price": "momo搜尋摘要 TWD 1620，市價1790",
+            "pricePerServing": "1620/30，約 TWD 54",
+            "url": "https://www.momoshop.com.tw/product/15719679"
+          }
+        ]
+      },
+      "devSuggestion": {
+        "suggestions": [
+          "商品頁應放完整成分表與每日包數，不要只列賣點成分。",
+          "每包約25元低於葡萄王與sakuyo膠原粉，若做系列膠原粉，含量標示要先對過高價競品。",
+          "彈、亮、潤三款要分開寫差異成分，不要共用同一套文案。",
+          "膠原合成應停在營養補充句子，不要寫成改變肌膚。"
+        ]
+      },
+      "discovery": {
+        "channel": "social",
+        "notes": "從屈臣氏2026-12-04社群貼文轉載追到商品頁售價、製造商與12月9日Threads清單。完整成分表與每日包數沒有抄到。同品牌孅見樂、水光透亮膠原飲前幾日已收，這款是不同品名的膠原粉。",
+        "scoutDate": "2027-01-01"
+      },
+      "example": false,
+      "formula": {
+        "allergensOrWarnings": "完整過敏原這次沒有讀到，寫待確認。",
+        "fullIngredientList": "完整成分表這次沒有從包裝抄到，寫待確認。屈臣氏商品簡述列出膠原蛋白粉、西印度櫻桃萃取、牛乳萃取（含賽洛美）、鋅酵母、彈性蛋白、輔酵素Q10。",
+        "keyIngredients": [
+          {
+            "amountPerServing": "屈臣氏與12月4日貼文寫每份6000毫克，並寫1000DA小分子膠原胜肽。",
+            "brandedIngredient": "",
+            "name": "膠原蛋白粉"
+          },
+          {
+            "amountPerServing": "含量未標毫克。屈臣氏寫含維生素C，含量高達25%。",
+            "brandedIngredient": "",
+            "name": "西印度櫻桃萃取"
+          },
+          {
+            "amountPerServing": "含量未標。屈臣氏寫含賽洛美。",
+            "brandedIngredient": "",
+            "name": "牛乳萃取"
+          },
+          {
+            "amountPerServing": "含量未標。",
+            "brandedIngredient": "",
+            "name": "彈性蛋白、鋅酵母、輔酵素Q10"
+          }
+        ],
+        "suggestedUsage": "屈臣氏商品頁這次沒有讀到每日包數。同系列其他活沛多膠原粉先前通路常寫每日1包，本品每日用量寫待確認。"
+      },
+      "id": "nutriplus-bounce-code-collagen",
+      "images": [
+        {
+          "caption": "屈臣氏彈妍密碼膠原粉商品正面圖。",
+          "labelImage": false,
+          "localPath": "",
+          "source": "ecommerce",
+          "url": "https://medias.watsons.com.tw/publishing/WTCTW-333737-front-thumbnail.jpg?version=1796835874"
+        }
+      ],
+      "launch": {
+        "isReformulation": false,
+        "launchDate": "2026-12-04",
+        "launchDateBasis": "social_post",
+        "launchDateSources": [
+          "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz",
+          "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737",
+          "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9"
+        ],
+        "originalLaunch": "",
+        "recencyStatus": "verified"
+      },
+      "market": {
+        "availableInTaiwan": "yes",
+        "isImported": false,
+        "originCountry": "台灣",
+        "taiwanChannels": [
+          {
+            "currency": "TWD",
+            "packSize": "28包",
+            "platform": "屈臣氏",
+            "price": 699,
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737"
+          },
+          {
+            "currency": "TWD",
+            "packSize": "28包",
+            "platform": "樂天屈臣氏直營店",
+            "price": 699,
+            "url": "https://www.rakuten.com.tw/shop/watsons/product/333737/"
+          }
+        ]
+      },
+      "marketInsight": {
+        "analysis": "這款在2026年12月4日由屈臣氏社群寫全新膠原密碼系列登場，12月9日又被放進Threads水光清單。屈臣氏售價699元、28包，每包24.96元，落在台灣膠原粉的中低價帶，低於葡萄王每日煥采C膠原粉的千元價。和葡萄王比，這款把彈性蛋白與Q10寫進彈妍款，但完整成分表這次沒有抄到。機會是屈臣氏獨家與系列化陳列，消費者一次看得到三款。風險是每日包數與完整配方還沒有對到包裝原文，而且膠原與Q10句子容易寫成美容療效。"
+      },
+      "marketing": {
+        "adCreatives": [
+          {
+            "description": "屈臣氏12月4日貼文用彈、亮、潤三款密碼與每份6000毫克膠原蛋白來寫新品。",
+            "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz"
+          }
+        ],
+        "influencerCollabs": [],
+        "keyMessaging": "每份6000毫克膠原蛋白，彈妍密碼加上彈性蛋白與Q10。",
+        "promotions": [
+          "2026-12-04貼文寫原價990元、新品優惠價699元。",
+          "12月雙12期間屈臣氏寫活沛多指定系列組合優惠，實際價格以通路為準。"
+        ]
+      },
+      "names": {
+        "brand": "活沛多 NutriPlus",
+        "formFactor": "powder",
+        "productEn": "無英文品名。屈臣氏商品頁用中文品名活沛多彈妍密碼膠原粉，品牌寫NutriPlus活沛多。",
+        "productZh": "彈妍密碼膠原粉",
+        "variant": "28包"
+      },
+      "packaging": {
+        "flavours": [
+          "待確認"
+        ],
+        "formFactor": "powder",
+        "packSize": "28包，淨重230公克",
+        "packagingNotes": "屈臣氏寫原產地台灣、室溫保存、盒裝尺寸10.5×11.5×12.8公分。",
+        "servings": "28包。每日包數待確認",
+        "userExperience": "待確認。這次沒有讀到買家口味評價。",
+        "variants": [
+          "彈妍密碼28包",
+          "同系列皙亮密碼21包",
+          "同系列水潤密碼21包"
+        ]
+      },
+      "popularity": {
+        "discussionVolume": {
+          "source": "https://www.watsons.com.tw/%E5%B1%88%E8%87%A3%E6%B0%8F%E7%8D%A8%E5%AE%B6/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81/c/10460502",
+          "summary": "屈臣氏獨家列表評價數寫(0)。Threads討論則數沒有讀到。"
+        },
+        "observedDate": "2027-01-01",
+        "rankings": [],
+        "soldCount": {
+          "count": "待確認",
+          "platform": "屈臣氏",
+          "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737"
+        }
+      },
+      "positioning": {
+        "mainSellingPoints": [
+          "每份6000毫克膠原蛋白",
+          "1000DA小分子膠原胜肽",
+          "加上彈性蛋白、Q10、鋅酵母與牛乳賽洛美",
+          "屈臣氏獨家，2026年12月密碼系列新品"
+        ],
+        "marketingAngle": "用彈、亮、潤三款密碼，把膠原粉拆成不同保養題目。",
+        "targetAudience": "屈臣氏貼文寫想維持青春美麗、從日常補充開始的人。系列分成彈、亮、潤三款。"
+      },
+      "price": {
+        "currency": "TWD",
+        "packSize": "28包",
+        "price": 699,
+        "priceNote": "代表價用屈臣氏商品頁售價699元，原價990元，一盒28包，每包24.96元。每日1包時，每日成本24.96元。樂天搜尋摘要曾寫更低折後價，這次以屈臣氏頁面為準。同系列皙亮、水潤是21包，不混用價格。",
+        "pricePerServing": 24.96,
+        "servings": 28
+      },
+      "reviews": {
+        "commonComplaints": [
+          "待確認"
+        ],
+        "commonPraise": [
+          "待確認。這次沒有讀到買家評價文字。"
+        ],
+        "observedDate": "2027-01-01",
+        "platforms": [
+          {
+            "platform": "屈臣氏",
+            "rating": "待確認",
+            "ratingCount": "屈臣氏獨家列表在彈妍密碼旁寫(0)",
+            "url": "https://www.watsons.com.tw/%E5%B1%88%E8%87%A3%E6%B0%8F%E7%8D%A8%E5%AE%B6/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81/c/10460502"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "accessed": "2027-01-01",
+          "channel": "social",
+          "publisher": "SaleEvents",
+          "title": "屈臣氏2026-12-04膠原密碼系列貼文轉載",
+          "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz",
+          "whatItContributes": "2026-12-04寫全新膠原密碼系列登場、每份6000毫克與新品價699元。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "屈臣氏",
+          "title": "屈臣氏彈妍密碼膠原粉商品頁",
+          "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737",
+          "whatItContributes": "售價699元、28包、製造商德康生物科技與商品簡述成分。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "social",
+          "publisher": "特賣集",
+          "title": "屈臣氏Threads水光清單轉載",
+          "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9",
+          "whatItContributes": "2026-12-09把三款密碼膠原粉寫進Threads水光清單。"
+        },
+        {
+          "accessed": "2027-01-01",
+          "channel": "ecommerce",
+          "publisher": "樂天市場",
+          "title": "樂天屈臣氏直營店彈妍密碼膠原粉",
+          "url": "https://www.rakuten.com.tw/shop/watsons/product/333737/",
+          "whatItContributes": "搜尋摘要寫更新時間20261208與通路售價。這次直接讀取逾時。"
+        }
+      ],
+      "trend": {
+        "trendSignals": [
+          {
+            "observedDate": "2027-01-01",
+            "platform": "facebook",
+            "signal": "特賣會資訊轉載屈臣氏2026-12-04貼文，寫全新膠原密碼系列登場，原價990元、新品優惠價699元。",
+            "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "threads",
+            "signal": "特賣集會2026-12-09轉載屈臣氏貼文，把水潤、皙亮、彈妍密碼膠原粉放進Threads水光清單。",
+            "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9"
+          },
+          {
+            "observedDate": "2027-01-01",
+            "platform": "other",
+            "signal": "屈臣氏商品頁寫28包、淨重230公克、售價699元、原價990元，評價數這次沒有讀到。",
+            "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737"
+          }
+        ],
+        "whyTrending": "2026年12月4日屈臣氏社群寫活沛多全新膠原密碼系列登場。12月底屈臣氏彈妍密碼仍標原價990元、售價699元。"
+      },
+      "vendor": {
+        "brandOwner": "NutriPlus活沛多。屈臣氏商品頁品牌欄寫NutriPlus活沛多。",
+        "manufacturer": "德康生物科技股份有限公司。屈臣氏商品頁寫製造商名稱，地址雲林縣水林鄉水南村水林路511巷9號。",
+        "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司為販售通路。品牌所屬公司這次沒有在商品頁另寫，品牌營運主體寫待確認。"
       }
     },
     {
