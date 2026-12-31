@@ -1,0 +1,267 @@
+{
+  "id": "daiken-german-multi-fizz",
+  "example": false,
+  "names": {
+    "productZh": "德國100%綜合維生素發泡錠",
+    "productEn": "無英文品名。大研官網用中文品名德國100%綜合維生素發泡錠。",
+    "brand": "大研生醫",
+    "formFactor": "tablet",
+    "variant": "20錠"
+  },
+  "vendor": {
+    "brandOwner": "大研生醫國際股份有限公司。官網頁尾寫公司名稱。",
+    "manufacturer": "未知。官網寫德國原裝進口、德國大廠研發生產，沒有寫廠名。",
+    "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。官網寫地址台北市大安區羅斯福路三段37號12樓。"
+  },
+  "launch": {
+    "launchDate": "2026-11",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.daikenshop.com/product.php?code=4710255451309",
+      "https://nutrientcompare.com/supplements/daikenshop-4710255451309",
+      "https://www.daikenshop.com/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "大研官網把德國100%綜合維生素發泡錠列在新品上市。2026年11月12日起比價站已讀到官網優惠價320元，12月底仍維持這個價格。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451309",
+        "signal": "官網寫德國原裝進口、20錠、建議售價480元、優惠價320元，評論0則。",
+        "observedDate": "2027-01-01"
+      },
+      {
+        "platform": "google",
+        "url": "https://nutrientcompare.com/supplements/daikenshop-4710255451309",
+        "signal": "比價站寫2026-11-12起觀測官網價格320元，到2026-12-28仍是320元。",
+        "observedDate": "2027-01-01"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.daikenshop.com/",
+        "signal": "官網首頁新品上市區列出德國100%綜合維生素發泡錠。",
+        "observedDate": "2027-01-01"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "德國",
+    "availableInTaiwan": "yes",
+    "isImported": true,
+    "taiwanChannels": [
+      {
+        "platform": "大研官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451309",
+        "price": 320,
+        "currency": "TWD",
+        "packSize": "20錠"
+      }
+    ]
+  },
+  "price": {
+    "price": 320,
+    "currency": "TWD",
+    "packSize": "20錠",
+    "servings": 20,
+    "pricePerServing": 16,
+    "priceNote": "代表價用官網優惠價320元，20錠，每錠16元。建議售價480元。比價站從2026-11-12到12-28都觀測到320元。每日1錠時，每日成本16元。這次沒有在momo或全聯讀到獨立商品頁。"
+  },
+  "formula": {
+    "fullIngredientList": "完整輔料表這次沒有從包裝抄到，寫待確認。官網列出每錠營養素：維生素A 700微克、維生素C 100毫克、維生素E 13毫克、維生素K 120微克、維生素B1 1.4毫克、維生素B2 1.6毫克、維生素B6 1.6毫克、維生素B12 2.4微克、菸鹼素18毫克、泛酸5毫克、生物素30微克、葉酸400微克、鉀487毫克。官網寫無糖、無人工色素、無鈉、非基改、低卡、全素可食。",
+    "keyIngredients": [
+      {
+        "name": "維生素C",
+        "brandedIngredient": "",
+        "amountPerServing": "每錠100毫克"
+      },
+      {
+        "name": "維生素A",
+        "brandedIngredient": "",
+        "amountPerServing": "每錠700微克"
+      },
+      {
+        "name": "維生素E",
+        "brandedIngredient": "",
+        "amountPerServing": "每錠13毫克"
+      },
+      {
+        "name": "維生素K",
+        "brandedIngredient": "",
+        "amountPerServing": "每錠120微克"
+      },
+      {
+        "name": "鉀",
+        "brandedIngredient": "",
+        "amountPerServing": "每錠487毫克"
+      },
+      {
+        "name": "葉酸",
+        "brandedIngredient": "",
+        "amountPerServing": "每錠400微克"
+      }
+    ],
+    "suggestedUsage": "官網寫準備330毫升冷水，放入1錠，等1分鐘後飲用。不建議熱水、直接含服，或用茶與牛奶沖泡。",
+    "allergensOrWarnings": "官網寫全素可食。完整過敏原這次沒有讀到包裝全文，寫待確認。含維生素K，官網沒有另寫抗凝血用藥警語。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫高壓族、外食族、熬夜族、飲控族、學生族與熟齡族。",
+    "mainSellingPoints": [
+      "德國原裝進口發泡錠",
+      "13種營養素一錠到位",
+      "無糖、無鈉、全素可食",
+      "冷水1分鐘即泡即飲"
+    ],
+    "marketingAngle": "把綜合維生素做成無糖發泡錠，對上不想吞錠的人。"
+  },
+  "marketInsight": {
+    "analysis": "這款在大研官網列為新品，官網商品圖時間戳換算為2026-11-02，比價站從2026-11-12起持續讀到優惠價320元。官網320元、20錠，每錠16元，落在台灣綜合維生素的中價帶，接近同品牌維生素C加鋅發泡錠的通路價。和大研既有綜合維他命緩釋膜衣錠比，這款是德國進口發泡錠、營養素較少，但劑型不同。機會是官網已寫每錠含量，進口來源清楚。風險是沒有品牌上市新聞單日，完整輔料表也沒有抄到，而且100%滿足每日所需容易寫成療效保證。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫13種營養素一錠到位，100%滿足每日所需。",
+      "官網寫維生素C具抗氧化作用、促進膠原蛋白形成。",
+      "官網寫德國原裝進口、無糖無鈉。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "100%滿足每日所需、促進膠原蛋白形成若寫成治療或保證效果，有宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "大研官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451309",
+        "rating": "0",
+        "ratingCount": "官網寫共0則評論"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到買家評價。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2027-01-01"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "大研官網",
+      "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+    },
+    "discussionVolume": {
+      "summary": "官網評論0則。沒有讀到其他通路已售數。",
+      "source": "https://www.daikenshop.com/product.php?code=4710255451309"
+    },
+    "rankings": [],
+    "observedDate": "2027-01-01"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網建議售價480元、優惠價320元。",
+      "比價站寫2026-11-12到12-28官網價格維持320元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用德國原裝、13種營養素與無糖發泡來寫新品。",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451309"
+      }
+    ],
+    "keyMessaging": "德國進口綜合維生素發泡錠，冷水一分鐘就能喝。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "德國100%綜合維生素發泡錠",
+        "brand": "大研生醫",
+        "keyIngredients": "每錠維生素C 100毫克、維生素A 700微克、維生素E 13毫克、維生素K 120微克、鉀487毫克，另有B群與葉酸。完整輔料待確認。",
+        "formFactor": "發泡錠，20錠",
+        "price": "官網優惠價 TWD 320／20錠",
+        "pricePerServing": "TWD 16",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451309",
+        "isThisProduct": true
+      },
+      {
+        "name": "德國高劑量維生素C＋鋅發泡錠",
+        "brand": "大研生醫",
+        "keyIngredients": "官網與PChome寫1000毫克維生素C。這次沒有重抄完整成分。",
+        "formFactor": "發泡錠，20錠",
+        "price": "PChome搜尋摘要 TWD 252，建議售價320",
+        "pricePerServing": "約 TWD 12.6",
+        "url": "https://24h.pchome.com.tw/store/DBBCAH",
+        "isThisProduct": false
+      },
+      {
+        "name": "綜合維他命緩釋膜衣錠",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫27種營養素，含維生素與礦物質。這次沒有重抄每項毫克。",
+        "formFactor": "膜衣錠，60錠",
+        "price": "官網優惠價 TWD 640，建議售價960",
+        "pricePerServing": "每日2顆，640/30，約 TWD 21.3",
+        "url": "https://www.daikenshop.com/product.php?code=4710255450074",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "tablet",
+    "packSize": "20錠",
+    "servings": "20錠。每日1錠",
+    "flavours": ["熱帶水果風味"],
+    "variants": ["20錠"],
+    "packagingNotes": "官網寫德國原裝進口、全素可食、開封後蓋緊保存。",
+    "userExperience": "待確認。官網評論0則。官網寫熱帶水果風味，這是品牌句子。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "包裝應列出完整輔料，不要只寫營養素含量。",
+      "每錠16元接近同品牌維生素C加鋅發泡錠，若做綜合發泡錠，價格不必再往上加。",
+      "進口發泡錠要寫清楚德國製造與台灣負責廠商。",
+      "100%滿足每日所需應停在營養標示句子，不要寫成保證效果。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://imgc.daikenshop.com/shop/upload_product/1793601743.jpg",
+      "localPath": "",
+      "caption": "大研官網德國100%綜合維生素發泡錠商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "大研官網德國100%綜合維生素發泡錠",
+      "url": "https://www.daikenshop.com/product.php?code=4710255451309",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "每錠營養素含量、優惠價320元、食用方式。商品圖時間戳換算為2026-11-02。"
+    },
+    {
+      "title": "大研官網首頁新品上市",
+      "url": "https://www.daikenshop.com/",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "首頁新品上市區列出這款發泡錠。"
+    },
+    {
+      "title": "NutrientCompare發泡錠評比",
+      "url": "https://nutrientcompare.com/supplements/daikenshop-4710255451309",
+      "publisher": "NutrientCompare",
+      "channel": "ecommerce",
+      "accessed": "2027-01-01",
+      "whatItContributes": "2026-11-12起觀測官網價格320元，並複寫每錠含量。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2027-01-01",
+    "notes": "從大研官網新品區追到商品頁含量與比價站11月起的價格觀測。沒有品牌上市新聞單日。官網商品圖時間戳換算為2026-11-02，比價站首次讀取是11月12日，所以上市日寫2026-11。完整輔料表沒有抄到。這是德國原裝進口成品。"
+  }
+}

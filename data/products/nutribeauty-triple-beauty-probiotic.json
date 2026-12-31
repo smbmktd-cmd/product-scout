@@ -1,0 +1,275 @@
+{
+  "id": "nutribeauty-triple-beauty-probiotic",
+  "example": false,
+  "names": {
+    "productZh": "三合一養妍膠原益生菌",
+    "productEn": "NutriBeauty Beauty Probiotics｜3-in-1 Biotics Plus Collagen。官網商品規格這樣寫。",
+    "brand": "妮萃美 NutriBeauty",
+    "formFactor": "capsule",
+    "variant": "30顆／袋（15日份），另有60顆／瓶（30日份）"
+  },
+  "vendor": {
+    "brandOwner": "莫斯企業有限公司。官網商品頁寫公司名稱與台南市南區地址。",
+    "manufacturer": "未知。官網只寫台灣專業保健食品GMP認證廠出品，沒有寫廠名。",
+    "taiwanImporterOrDistributor": "莫斯企業有限公司。官網寫地址台南市南區新孝路148巷33號。"
+  },
+  "launch": {
+    "launchDate": "2026-12",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+      "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C",
+      "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月妮萃美官網把三合一養妍膠原益生菌做成可下單商品。12月18日比價頁仍寫會員價599元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+        "signal": "官網30顆袋裝會員價599元，頁面最後更新寫2026/12/10，並寫預計12月中旬起陸續出貨。",
+        "observedDate": "2027-01-01"
+      },
+      {
+        "platform": "google",
+        "url": "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C",
+        "signal": "妮萃美健康誌2026-12-15刊出三合一養妍膠原益生菌菌株與標示文章。",
+        "observedDate": "2027-01-01"
+      },
+      {
+        "platform": "other",
+        "url": "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f",
+        "signal": "比價頁寫12/18最低有貨價599元，只收錄妮萃美官網一筆。",
+        "observedDate": "2027-01-01"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "妮萃美官網",
+        "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+        "price": 599,
+        "currency": "TWD",
+        "packSize": "30顆／袋"
+      },
+      {
+        "platform": "妮萃美官網",
+        "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen-30day",
+        "price": 1080,
+        "currency": "TWD",
+        "packSize": "60顆／瓶"
+      }
+    ]
+  },
+  "price": {
+    "price": 599,
+    "currency": "TWD",
+    "packSize": "30顆／袋（15日份）",
+    "servings": 15,
+    "pricePerServing": 39.93,
+    "priceNote": "代表價用官網30顆袋裝會員價599元，每日2粒、15份，每份39.93元。60顆瓶裝會員價1080元，30份，每份36元。定期購首次970元。每日成本以袋裝計約39.93元。"
+  },
+  "formula": {
+    "fullIngredientList": "抄自妮萃美官網商品規格：菊糖粉（菊苣纖維）、魚膠原蛋白粉、綜合益生菌（發酵乳桿菌LF26、副乾酪乳桿菌LPC12、鼠李糖乳桿菌LRH10、長雙歧桿菌BL986、嗜酸乳桿菌LA1063、瑞士乳桿菌LH43、嗜熱鏈球菌ST30）、乳酸菌發酵粉｛乳酸菌發酵液【水、糖、糖蜜、非活菌乳酸菌（嬰兒雙歧桿菌、植物乳桿菌、副乾酪乳桿菌、發酵乳桿菌、乾酪乳桿菌、鼠李糖乳桿菌、短雙歧桿菌、乳雙歧桿菌、長雙歧桿菌、嗜熱鏈球菌、嗜酸乳桿菌、比菲德氏菌）】、麥芽糊精、辛烯基丁二酸鈉澱粉｝、硬脂酸鎂。膠囊成分：明膠、甘油、硫酸月桂酯鈉、純水。",
+    "keyIngredients": [
+      {
+        "name": "菊糖粉（菊苣纖維）",
+        "brandedIngredient": "",
+        "amountPerServing": "每份2粒300毫克"
+      },
+      {
+        "name": "魚膠原蛋白粉",
+        "brandedIngredient": "",
+        "amountPerServing": "每份2粒126毫克"
+      },
+      {
+        "name": "ABKEFIR綜合益生菌",
+        "brandedIngredient": "ABKEFIR",
+        "amountPerServing": "每份2粒100毫克。官網寫7株。"
+      },
+      {
+        "name": "乳酸菌發酵物（非活菌）",
+        "brandedIngredient": "",
+        "amountPerServing": "每份2粒100毫克"
+      }
+    ],
+    "suggestedUsage": "官網寫每日1次、每次2粒，搭配冷溫開水，每日限食2粒。",
+    "allergensOrWarnings": "官網寫含魚膠原蛋白、乳品、大豆、麩質及其製品。孕哺期建議先諮詢專業人士。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫外食族、忙碌上班族，以及第一次認識益生菌與後生元的人。",
+    "mainSellingPoints": [
+      "益生元、益生菌、後生元一次補齊",
+      "ABKEFIR 7株，每份100毫克",
+      "加上魚膠原蛋白126毫克",
+      "常溫保存，30顆袋裝或60顆瓶裝"
+    ],
+    "marketingAngle": "把消化道保養與養顏膠原收進同一天兩粒。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年12月由妮萃美官網做成可下單新品，12月15日品牌誌再寫菌株標示，12月18日比價頁仍看得到599元。袋裝599元、15日份，每份39.93元，落在台灣益生菌的中價帶。和豐傑712D比，這款加上魚膠原蛋白，但膠原只有126毫克，官網自己也寫想要高份量應另搭膠原產品。機會是官網已有完整成分與營養標示，劑型好理解。風險是頁面到這次仍寫預計12月中旬出貨，確切開賣日沒有單日，而且養妍句子容易超出一般食品。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫幫助維持消化道機能。",
+      "官網寫添加魚膠原蛋白，養顏美容一起顧。",
+      "官網寫菊苣纖維幫助維持消化道機能。"
+    ],
+    "certifications": [
+      "官網寫台灣GMP認證廠出品"
+    ],
+    "claimRiskNote": "養顏美容若寫成改變外觀或治療，有宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "妮萃美官網",
+        "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到買家評價文字。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2027-01-01"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "妮萃美官網",
+      "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+    },
+    "discussionVolume": {
+      "summary": "沒有讀到通路已售數或社群討論則數。",
+      "source": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+    },
+    "rankings": [],
+    "observedDate": "2027-01-01"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網30顆袋裝會員價599元，劃線1080元。",
+      "60顆瓶裝會員價1080元，劃線1390元。",
+      "定期購首次970元，第3次起880元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用三效合一、ABKEFIR 7株與魚膠原蛋白來寫新品。",
+        "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen"
+      }
+    ],
+    "keyMessaging": "益生元、益生菌、後生元加魚膠原，每天2粒。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "三合一養妍膠原益生菌",
+        "brand": "妮萃美 NutriBeauty",
+        "keyIngredients": "每份菊苣纖維300毫克、魚膠原126毫克、ABKEFIR 100毫克、後生元100毫克。",
+        "formFactor": "膠囊，30顆／袋",
+        "price": "官網 TWD 599／30顆",
+        "pricePerServing": "TWD 39.93",
+        "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+        "isThisProduct": true
+      },
+      {
+        "name": "712D益生菌-克菲爾PLUS",
+        "brand": "FJ豐傑生醫",
+        "keyIngredients": "@cosme寫後生元200億克菲爾M1、保證菌數250億，30包。先前日報寫無過敏原升級。",
+        "formFactor": "粉狀，30包",
+        "price": "@cosme TWD 1280",
+        "pricePerServing": "1280/30，約 TWD 42.7",
+        "url": "https://www.cosme.net.tw/products/130189",
+        "isThisProduct": false
+      },
+      {
+        "name": "好菌QQ",
+        "brand": "陽明生醫",
+        "keyIngredients": "先前日報寫官網完整成分。這次沒有重抄。",
+        "formFactor": "軟糖",
+        "price": "先前日報寫官網 TWD 899",
+        "pricePerServing": "待確認",
+        "url": "https://www.yangming.com.tw/",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "30顆／袋或60顆／瓶",
+    "servings": "袋裝15份，瓶裝30份。每日2粒",
+    "flavours": ["無另標口味"],
+    "variants": ["30顆隨身袋裝", "60顆分瓶裝"],
+    "packagingNotes": "官網寫產地台灣、常溫保存、開封後3個月內食用完畢。",
+    "userExperience": "待確認。這次沒有讀到買家評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "膠原只有每份126毫克，若主打養妍，含量要先對過膠原粉競品。",
+      "袋裝每份約40元，和豐傑益生菌每包約43元接近，定價不必再往上加。",
+      "出貨日應寫成單日，不要只寫預計中旬。",
+      "養妍應停在營養補充句子，不要寫成改變外觀。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://cdn-general.cybassets.com/media/W1siZiIsIjY5NTYvcHJvZHVjdHMvNjE3Njk1OTQvMTc5Mzg2NDIwM19jNTA0NDNiZDIxYzc1M2I3MDY4Mi5wbmciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.png?sha=53ebd813d2e1ba7e",
+      "localPath": "",
+      "caption": "妮萃美官網三合一養妍膠原益生菌商品圖。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "妮萃美三合一養妍膠原益生菌30顆袋裝",
+      "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+      "publisher": "妮萃美 NutriBeauty",
+      "channel": "brand_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "完整成分、每份含量、會員價599元、頁面更新2026/12/10與預計12月中旬出貨。"
+    },
+    {
+      "title": "妮萃美三合一養妍膠原益生菌60顆瓶裝",
+      "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen-30day",
+      "publisher": "妮萃美 NutriBeauty",
+      "channel": "brand_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "瓶裝會員價1080元，並寫預計12月下旬起陸續出貨。"
+    },
+    {
+      "title": "妮萃美健康誌益生菌菌株文章",
+      "url": "https://www.nutribeauty.com.tw/blogs/blog_origins/tagged/%E7%9B%8A%E7%94%9F%E8%8F%8C",
+      "publisher": "妮萃美 NutriBeauty",
+      "channel": "brand_site",
+      "accessed": "2027-01-01",
+      "whatItContributes": "2026-12-15刊出三合一養妍膠原益生菌菌株與標示文章。"
+    },
+    {
+      "title": "比價頁妮萃美30顆",
+      "url": "https://bijia.tw/p/c46c3c0a-c560-448b-8b89-242b4b32b39f",
+      "publisher": "price-compass",
+      "channel": "ecommerce",
+      "accessed": "2027-01-01",
+      "whatItContributes": "12/18最低有貨價599元。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2027-01-01",
+    "notes": "從妮萃美官網商品頁追到12月15日品牌誌與12月18日比價有貨價。確切開賣日沒有單日，所以上市日寫2026-12。頁面到這次仍留著預計出貨句子，但12月18日比價已寫有貨。同品牌膠原C PLUS 2.0前一日已收，這款是不同品名的益生菌膠囊。"
+  }
+}
