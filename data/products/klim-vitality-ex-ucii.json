@@ -1,0 +1,318 @@
+{
+  "id": "klim-vitality-ex-ucii",
+  "example": false,
+  "names": {
+    "productZh": "克寧活力EX魚油UC-II配方",
+    "productEn": "KLIM Vitality EX Fish Oil UC-II。包裝圖寫KLIM與活力EX魚油UC-II配方。",
+    "brand": "克寧 KLIM",
+    "formFactor": "powder",
+    "variant": "43公克×15包"
+  },
+  "vendor": {
+    "brandOwner": "台灣雀巢股份有限公司。全聯與PChome都寫這家為製造廠商或國內負責廠商。",
+    "manufacturer": "台灣雀巢股份有限公司。全聯寫製造廠商或國內負責廠商名稱，地址台北市內湖區瑞光路399號八樓及八樓之一。",
+    "taiwanImporterOrDistributor": "台灣雀巢股份有限公司。全聯寫電話0809-000-838，PChome寫(02)2773-9910。"
+  },
+  "launch": {
+    "launchDate": "2025-11-27",
+    "launchDateBasis": "news_report",
+    "launchDateSources": [
+      "https://www.cdns.com.tw/articles/1324991",
+      "https://www.nestle.com.tw/zh-TW/media/pressreleases/20251201_nestle",
+      "https://news.nextapple.com/lifestyle/20251215/9353BF20A0C0A7099609C6A558190B84"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2025年11月底雀巢宣布克寧活力EX魚油UC-II配方全通路上市。12月底PChome單盒仍賣764元，評價5.0、共7則，全聯全電商特價499元但這次顯示已完售。",
+    "trendSignals": [
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBBJ37-A900JB3AR",
+        "signal": "PChome單盒折扣價764元、原價1175元，評價5.0、共7則。評價摘錄寫很容易溶解、奶香。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/398113",
+        "signal": "全聯全電商原價998元、特價499元，這次頁面寫已完售，並列完整成分。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "google",
+        "url": "https://news.nextapple.com/lifestyle/20260210/DB0C4D975588BB12C23272FE4CA6A873",
+        "signal": "壹蘋新聞網2026-02-10仍把這款寫成年節送禮新品，並列全聯、家樂福、愛買、momo、蝦皮。",
+        "observedDate": "2027-01-02"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣。全聯與PChome寫產地台灣。包裝寫100%紐西蘭乳源。品牌頁寫紐西蘭。",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBBJ37-A900JB3AR",
+        "price": 764,
+        "currency": "TWD",
+        "packSize": "43公克×15包"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/398113",
+        "price": 499,
+        "currency": "TWD",
+        "packSize": "43公克×15入"
+      },
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBBJ37-1900JO11D",
+        "price": 1498,
+        "currency": "TWD",
+        "packSize": "43公克×15包×2盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 764,
+    "currency": "TWD",
+    "packSize": "43公克×15包",
+    "servings": 15,
+    "pricePerServing": 50.93,
+    "priceNote": "代表價用這次讀到的PChome單盒764元，原價1175元。一盒15包，每日1包，每包50.93元。全聯全電商特價499元，這次顯示已完售。上市稿寫建議售價998元、兩盒1798元。每日成本以PChome價計50.93元。"
+  },
+  "formula": {
+    "fullIngredientList": "抄自全聯全電商與PChome：脫脂乳粉、魚油粉（葡萄糖、高單位DHA魚油、酪蛋白、乳清蛋白）、乳脂、碳酸鈣、UC-II膠原蛋白複合物（雞胸軟骨、氯化鉀）、維生素E、大豆卵磷脂、維生素C、麥芽糊精、焦磷酸鐵、維生素K、菸鹼醯胺、維生素A、維生素D3、葉酸、生物素、硫酸鋅、維生素B12、維生素B6、維生素B2、維生素B1、本多酸鈣。PChome寫內容量745g，與15包×43公克的645公克不一致，內容量以包裝標示為準並留下差異。",
+    "keyIngredients": [
+      {
+        "name": "UC-II膠原蛋白複合物",
+        "brandedIngredient": "UC-II",
+        "amountPerServing": "品牌新聞稿與通路寫每份40毫克。"
+      },
+      {
+        "name": "魚油Omega-3",
+        "brandedIngredient": "",
+        "amountPerServing": "品牌新聞稿與通路寫每份323毫克。"
+      },
+      {
+        "name": "鈣",
+        "brandedIngredient": "",
+        "amountPerServing": "通路寫每杯946毫克，2倍牛奶鈣。"
+      },
+      {
+        "name": "蛋白質",
+        "brandedIngredient": "",
+        "amountPerServing": "通路寫每杯11.2公克。"
+      }
+    ],
+    "suggestedUsage": "PChome寫將一包加入220毫升溫開水攪勻，建議使用60度以下溫水。每日1包。",
+    "allergensOrWarnings": "通路寫含乳製品。PChome寫含大豆卵磷脂。開封後保存期限通路寫兩個月內食用完畢。"
+  },
+  "positioning": {
+    "targetAudience": "品牌新聞稿寫不想每天吞多顆錠劑、關注行動力的人。包裝寫活力與行動力。",
+    "mainSellingPoints": [
+      "一杯同時補充UC-II 40毫克與魚油Omega-3 323毫克",
+      "加上優蛋白與2倍高鈣",
+      "隨身沖泡包，一盒15入",
+      "包裝寫紐西蘭乳源"
+    ],
+    "marketingAngle": "把UC-II、魚油、蛋白與高鈣收進一杯奶粉，避開多瓶錠劑。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2025年11月27日由中華日報寫即日起全通路上市，雀巢新聞稿日期是2025-12-01，壹蘋12月15日再寫新品。PChome單盒商品圖時間戳換算為2025-10-02，早於新聞日，所以上市日用最早的上市新聞11月27日。PChome這次764元、15包，每包50.93元，落在台灣機能奶粉的中高價帶，高於同品牌晚安芝麻素EX每包約31元。和晚安芝麻素比，這款主打UC-II與魚油，不是睡眠配方。機會是全聯與PChome都有完整成分，劑型好理解。風險是新聞日與商品圖時間對不成，而且行動力句子容易超出一般食品。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌新聞稿寫一杯補充足量UC-II、魚油、高鈣與優蛋白。",
+      "通路寫UC-II呵護行動力。",
+      "通路寫蛋白質有助於肌肉生長。"
+    ],
+    "certifications": [
+      "品牌新聞稿寫潔淨標章評鑑、八大不添加"
+    ],
+    "claimRiskNote": "呵護行動力、肌肉生長若寫成治療關節疾病，有宣稱風險。目前讀到的是品牌與通路句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBBJ37-A900JB3AR",
+        "rating": 5,
+        "ratingCount": 7
+      },
+      {
+        "platform": "PChome兩盒組",
+        "url": "https://24h.pchome.com.tw/prod/DBBJ37-1900JO11D",
+        "rating": 5,
+        "ratingCount": 2
+      }
+    ],
+    "commonPraise": [
+      "PChome評價摘錄寫很容易溶解。",
+      "PChome評價摘錄寫奶香、聞起來很香。"
+    ],
+    "commonComplaints": [
+      "PChome有評價寫還沒長期喝，會再觀察。"
+    ],
+    "observedDate": "2027-01-02"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DBBJ37-A900JB3AR"
+    },
+    "discussionVolume": {
+      "summary": "PChome單盒評價7則，兩盒組評價2則。沒有讀到通路已售數。",
+      "source": "https://24h.pchome.com.tw/prod/DBBJ37-A900JB3AR"
+    },
+    "rankings": [],
+    "observedDate": "2027-01-02"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "上市稿寫建議售價998元、兩盒1798元。",
+      "PChome這次單盒764元、兩盒1498元。",
+      "全聯全電商特價499元，這次顯示已完售。",
+      "2026-02-10新聞寫年節限時899元、兩盒1698元，該檔期價這次未重核。"
+    ],
+    "adCreatives": [
+      {
+        "description": "包裝寫一杯足量保養、UC-II 40毫克、Omega-3 323毫克與紐西蘭乳源。",
+        "url": "https://24h.pchome.com.tw/prod/DBBJ37-A900JB3AR"
+      }
+    ],
+    "keyMessaging": "一杯補齊UC-II、魚油、優蛋白與高鈣。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "克寧活力EX魚油UC-II配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "每份UC-II 40毫克、Omega-3 323毫克、鈣946毫克、蛋白質11.2公克。",
+        "formFactor": "粉狀，43公克×15包",
+        "price": "PChome TWD 764／15包",
+        "pricePerServing": "TWD 50.93",
+        "url": "https://24h.pchome.com.tw/prod/DBBJ37-A900JB3AR",
+        "isThisProduct": true
+      },
+      {
+        "name": "克寧晚安芝麻素EX精萃配方",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "先前日報寫每份芝麻素13.6毫克、色胺酸350毫克、鈣220毫克、鎂6.9毫克。",
+        "formFactor": "粉狀，10公克×15包",
+        "price": "先前日報寫全聯 TWD 458",
+        "pricePerServing": "TWD 30.53",
+        "url": "https://pxbox.es.pxmart.com.tw/product/661535",
+        "isThisProduct": false
+      },
+      {
+        "name": "克寧UCII靈活高鈣奶粉",
+        "brand": "克寧 KLIM",
+        "keyIngredients": "全聯寫UC-II膠原蛋白複合物、碳酸鈣與多種維生素。先前通路寫每份UC-II 40毫克、蛋白質10.1公克、鈣710毫克。",
+        "formFactor": "粉狀，750公克罐裝",
+        "price": "PChome搜尋摘要 TWD 466，售價已折",
+        "pricePerServing": "待確認",
+        "url": "https://pxbox.es.pxmart.com.tw/product/120863",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "43公克×15包。PChome寫內容量745g，與645公克對不成",
+    "servings": "15包。每日1包",
+    "flavours": [
+      "奶香。PChome評價這樣寫"
+    ],
+    "variants": [
+      "15包單盒",
+      "15包×2盒"
+    ],
+    "packagingNotes": "全聯與PChome寫產地台灣。包裝寫紐西蘭乳源。PChome寫保存期限360日。",
+    "userExperience": "PChome評價摘錄寫很容易溶解、奶香。另有評價寫還沒長期喝。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "通路內容量應與15包×43公克一致，不要出現745公克。",
+      "每包約51元高於同品牌晚安芝麻素，若做UC-II奶粉，價格要先對過罐裝UC-II奶粉。",
+      "包裝寫紐西蘭乳源、通路寫產地台灣，應分開寫原料來源與製造地。",
+      "行動力應停在營養補充句子，不要寫成治療關節。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://img.pchome.com.tw/cs/items/DBBJ37A900JB3AR/000001_1759391486.jpg",
+      "localPath": "assets/klim-vitality-ex-ucii-single.jpg",
+      "caption": "PChome克寧活力EX魚油UC-II配方單盒商品圖。圖檔時間戳換算為2025-10-02。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://b2eimg.pxec.com.tw/T00353668/0309c8c359f3446cbcc6a73670bcb1bc.png",
+      "localPath": "assets/klim-vitality-ex-ucii.png",
+      "caption": "全聯全電商克寧活力EX魚油UC-II配方商品圖。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "中華日報克寧活力EX上市報導",
+      "url": "https://www.cdns.com.tw/articles/1324991",
+      "publisher": "中華日報",
+      "channel": "launch_news",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2025-11-27寫即日起全通路上市，建議售價998元、兩盒1798元。"
+    },
+    {
+      "title": "雀巢克寧活力EX新聞稿",
+      "url": "https://www.nestle.com.tw/zh-TW/media/pressreleases/20251201_nestle",
+      "publisher": "台灣雀巢",
+      "channel": "brand_pr",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2025-12-01新聞稿寫新品、UC-II 40毫克與Omega-3 323毫克。"
+    },
+    {
+      "title": "壹蘋新聞網克寧活力EX新品",
+      "url": "https://news.nextapple.com/lifestyle/20251215/9353BF20A0C0A7099609C6A558190B84",
+      "publisher": "壹蘋新聞網",
+      "channel": "launch_news",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2025-12-15再寫新品與全通路開賣。"
+    },
+    {
+      "title": "PChome克寧活力EX單盒",
+      "url": "https://24h.pchome.com.tw/prod/DBBJ37-A900JB3AR",
+      "publisher": "PChome 24h購物",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "完整成分、折扣價764元、評價5.0與7則，以及溶解與奶香摘錄。"
+    },
+    {
+      "title": "全聯全電商克寧活力EX",
+      "url": "https://pxbox.es.pxmart.com.tw/product/398113",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "完整成分、特價499元、產地台灣與台灣雀巢廠商資料。這次顯示已完售。"
+    },
+    {
+      "title": "克寧活力EX魚油UC-II配方品牌頁",
+      "url": "https://klim.nestle.com.tw/ucii/products-dcex",
+      "publisher": "克寧",
+      "channel": "brand_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "品牌頁寫43g×15包、每份UC-II 40毫克，產地欄寫紐西蘭。"
+    }
+  ],
+  "discovery": {
+    "channel": "news",
+    "scoutDate": "2027-01-02",
+    "notes": "從2025-11-27中華日報上市報導追到雀巢12月1日新聞稿、PChome價格與全聯完整成分。上市日落在2027-01-02往回3年內，但早於偏好的近12個月。PChome商品圖時間戳換算為2025-10-02，早於新聞日，所以上市日用最早上市新聞，並註明圖檔時間較早。同品牌晚安芝麻素EX已收，這款是不同品名的UC-II魚油奶粉。包裝寫紐西蘭乳源，通路寫產地台灣，所以isImported寫false。"
+  }
+}
