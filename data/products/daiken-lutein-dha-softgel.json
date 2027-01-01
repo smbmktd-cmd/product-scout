@@ -1,0 +1,296 @@
+{
+  "id": "daiken-lutein-dha-softgel",
+  "example": false,
+  "names": {
+    "productZh": "頂級雙效葉黃素DHA魚油軟膠囊",
+    "productEn": "Lutein & DHA Fish Oil。大研官網與全聯商品圖這樣寫。",
+    "brand": "大研生醫",
+    "formFactor": "capsule",
+    "variant": "30粒／盒"
+  },
+  "vendor": {
+    "brandOwner": "大研生醫國際股份有限公司。全聯寫國內負責廠商。",
+    "manufacturer": "未知。全聯只寫國內負責廠商大研生醫，沒有另列代工廠名。官網寫德國KD大廠合作魚油，沒有寫膠囊製造廠。",
+    "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。全聯寫地址台北市大安區羅斯福路三段37號12樓。"
+  },
+  "launch": {
+    "launchDate": "2026-10",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.daikenshop.com/product.php?code=4710255451361",
+      "https://nutrientcompare.com/supplements/daikenshop-4710255451361",
+      "https://www.daikenshop.com/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "大研官網把頂級雙效葉黃素DHA魚油軟膠囊列在新品上市。比價站從2026-11-12起讀到官網價1680元，12月底全聯全電商特價1090元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451361",
+        "signal": "官網寫建議售價2520元、優惠價1680元，評論0則，並列每粒含量。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "google",
+        "url": "https://nutrientcompare.com/supplements/daikenshop-4710255451361",
+        "signal": "比價站寫2026-11-12起觀測官網價格1680元，到2026-12-28仍是1680元。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1028654",
+        "signal": "全聯全電商原價2520元、特價1090元，並列完整成分。",
+        "observedDate": "2027-01-02"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "大研官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451361",
+        "price": 1680,
+        "currency": "TWD",
+        "packSize": "30粒／盒"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/1028654",
+        "price": 1090,
+        "currency": "TWD",
+        "packSize": "30粒／盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 1680,
+    "currency": "TWD",
+    "packSize": "30粒／盒",
+    "servings": 30,
+    "pricePerServing": 56,
+    "priceNote": "代表價用官網優惠價1680元，一般保養每日1粒、30份，每份56元。建議售價2520元。全聯全電商這次特價1090元。比價站從2026-11-12到12-28都觀測到官網1680元。每日成本以官網優惠價計56元。"
+  },
+  "formula": {
+    "fullIngredientList": "抄自全聯全電商：魚油（魚油（含DHA）、混合濃縮生育醇（抗氧化劑））、金盞花葉黃素（紅花籽油、葉黃素、維生素E（抗氧化劑））、卵磷脂、山桑子萃取物、紅藻萃取油（紅藻萃取物（含蝦紅素）、橄欖油、維生素E（抗氧化劑））、智利酒果萃取物、脂肪酸甘油酯、金盞花萃取油（紅花籽油、金盞花萃取物（含玉米黃素））、維生素E。膠囊成分：明膠、甘油、純水、二氧化鈦、食用紅色六號、食用藍色一號。",
+    "keyIngredients": [
+      {
+        "name": "葉黃素",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫每粒葉黃素10毫克。比價站另寫金盞花葉黃素60毫克，與官網賣點頁10毫克不一致，以官網賣點頁為準並註明差異。"
+      },
+      {
+        "name": "玉米黃素",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫玉米黃素2毫克，葉黃素與玉米黃素5:1。"
+      },
+      {
+        "name": "DHA",
+        "brandedIngredient": "德國KD",
+        "amountPerServing": "官網寫200毫克，80%高濃度。"
+      },
+      {
+        "name": "智利酒果萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫30毫克。"
+      },
+      {
+        "name": "山桑子萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫40毫克。"
+      },
+      {
+        "name": "蝦紅素",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫3毫克。比價站寫紅藻萃取油含蝦紅素30毫克，與官網賣點頁不一致。"
+      }
+    ],
+    "suggestedUsage": "官網與全聯寫一般保養每日1粒，加強保養早晚各1粒，建議飯後搭配開水。一日請勿超過2粒。",
+    "allergensOrWarnings": "全聯與官網寫含魚類、大豆及其製品。官網寫含蝦紅素，不要與鈣片與鐵劑同時食用；糞便顏色變紅屬正常現象。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫長期冷氣房、加班盯螢幕、考生與熟齡族。",
+    "mainSellingPoints": [
+      "葉黃素加DHA魚油做成一粒",
+      "葉黃素10毫克、玉米黃素2毫克",
+      "DHA 200毫克，80%高濃度",
+      "加上智利酒果30毫克與蝦紅素"
+    ],
+    "marketingAngle": "把葉黃素和魚油收進同一粒，對上不想分開吞兩瓶的人。"
+  },
+  "marketInsight": {
+    "analysis": "這款在大研官網列為新品，官網商品圖時間戳換算為2026-10-16，比價站從2026-11-12起持續讀到優惠價1680元。官網1680元、30粒，每粒56元，落在台灣葉黃素的高價帶。每日衡好先前日報寫每日2顆約66元，算法不同，但這款單粒價格已高於許多單方葉黃素。和每日衡好比，這款加上DHA 200毫克，但完整含量在官網賣點頁與比價站之間有葉黃素、蝦紅素數字不一致。機會是全聯已有完整成分，劑型好理解。風險是沒有品牌上市新聞單日，而且官網與比價站含量對不成，水潤句子也容易超出一般食品。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫DHA加強鎖水。",
+      "官網寫葉黃素加玉米黃素守護晶亮。",
+      "官網寫智利酒果與蝦紅素水潤升級。"
+    ],
+    "certifications": [
+      "官網寫A.A.無添加一星認證"
+    ],
+    "claimRiskNote": "鎖水、晶亮、水潤若寫成治療眼睛疾病，有宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "大研官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451361",
+        "rating": "0",
+        "ratingCount": "官網寫共0則評論"
+      }
+    ],
+    "commonPraise": [
+      "待確認。官網只有品牌情境短文，不是買家評價。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2027-01-02"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "全聯全電商",
+      "url": "https://pxbox.es.pxmart.com.tw/product/1028654"
+    },
+    "discussionVolume": {
+      "summary": "官網評論0則。沒有讀到通路已售數。",
+      "source": "https://www.daikenshop.com/product.php?code=4710255451361"
+    },
+    "rankings": [],
+    "observedDate": "2027-01-02"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "官網建議售價2520元、優惠價1680元。",
+      "全聯全電商特價1090元。",
+      "比價站寫2026-11-12到12-28官網價格維持1680元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用葉黃素加DHA、5:1比例與智利酒果來寫雙效新品。",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451361"
+      }
+    ],
+    "keyMessaging": "葉黃素加DHA魚油，一粒雙效。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "頂級雙效葉黃素DHA魚油軟膠囊",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫每粒葉黃素10毫克、玉米黃素2毫克、DHA 200毫克、智利酒果30毫克、山桑子40毫克、蝦紅素3毫克。",
+        "formFactor": "軟膠囊，30粒",
+        "price": "官網優惠價 TWD 1680／30粒",
+        "pricePerServing": "TWD 56",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451361",
+        "isThisProduct": true
+      },
+      {
+        "name": "每日衡好葉黃素",
+        "brand": "Happy Habit 每日衡好",
+        "keyIngredients": "先前日報寫每2顆葉黃素10毫克、玉米黃素2毫克，另有蝦紅素、DHA。",
+        "formFactor": "膠囊，30顆",
+        "price": "先前日報寫建議售價 TWD 990",
+        "pricePerServing": "每日2顆，TWD 66",
+        "url": "https://mall.cathay-hcm.com.tw/zh-TW/products/lutein",
+        "isThisProduct": false
+      },
+      {
+        "name": "頂級葉黃素山桑子精華飲",
+        "brand": "大研生醫",
+        "keyIngredients": "先前日報寫葉黃素飲劑型。這次沒有重抄含量。",
+        "formFactor": "飲品，15包",
+        "price": "先前日報寫代表價 TWD 1000",
+        "pricePerServing": "待確認",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451286",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "capsule",
+    "packSize": "30粒／盒",
+    "servings": "30粒。一般保養每日1粒",
+    "flavours": [
+      "無另標口味"
+    ],
+    "variants": [
+      "30粒／盒"
+    ],
+    "packagingNotes": "全聯寫保存期限三年、國內負責廠商大研生醫。官網寫含魚油與明膠，不適合素食者。",
+    "userExperience": "待確認。官網評論0則。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "官網賣點頁與比價站的葉黃素、蝦紅素毫克應對成同一個數字。",
+      "每粒56元高於許多單方葉黃素，若做葉黃素加魚油，DHA含量要先對過單買魚油的每日成本。",
+      "加強保養寫早晚各1粒，葉黃素總量要先對過每日上限標示。",
+      "水潤應停在營養補充句子，不要寫成改善眼睛疾病。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://imgc.daikenshop.com/shop/upload_product/1792142724.jpg",
+      "localPath": "assets/daiken-lutein-dha-softgel.jpg",
+      "caption": "大研官網頂級雙效葉黃素DHA魚油軟膠囊商品圖。圖檔時間戳換算為2026-10-16。",
+      "source": "brand_site",
+      "labelImage": false
+    },
+    {
+      "url": "https://b2eimg.pxec.com.tw/00536497/0977fba920934d49b2f5587009f8ef1c.jpg",
+      "localPath": "assets/daiken-lutein-dha-softgel-px.jpg",
+      "caption": "全聯全電商頂級雙效葉黃素DHA魚油軟膠囊盒面圖，盒面寫30粒。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "大研官網頂級雙效葉黃素DHA魚油軟膠囊",
+      "url": "https://www.daikenshop.com/product.php?code=4710255451361",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "建議售價2520元、優惠價1680元、每粒含量與食用方式。商品圖時間戳換算為2026-10-16。"
+    },
+    {
+      "title": "大研官網首頁新品上市",
+      "url": "https://www.daikenshop.com/",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "首頁新品上市區列出這款雙效軟膠囊。"
+    },
+    {
+      "title": "NutrientCompare雙效葉黃素魚油評比",
+      "url": "https://nutrientcompare.com/supplements/daikenshop-4710255451361",
+      "publisher": "NutrientCompare",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2026-11-12起觀測官網價格1680元。該站抄到的葉黃素與蝦紅素毫克與官網賣點頁不一致。"
+    },
+    {
+      "title": "全聯全電商頂級雙效葉黃素DHA魚油軟膠囊",
+      "url": "https://pxbox.es.pxmart.com.tw/product/1028654",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "完整成分、過敏原、特價1090元與國內負責廠商。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2027-01-02",
+    "notes": "從大研官網新品區追到官網含量、比價站11月起的價格觀測與全聯完整成分。沒有品牌上市新聞單日。官網商品圖時間戳換算為2026-10-16，比價站首次讀取是11月12日，所以上市日寫2026-10。同品牌葉黃素飲與機能凍前幾日已收，這款是不同品名的軟膠囊。官網賣點頁寫葉黃素10毫克、蝦紅素3毫克，比價站寫金盞花葉黃素60毫克、蝦紅素30毫克，含量以官網賣點頁為準並留下差異。"
+  }
+}

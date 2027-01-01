@@ -1,0 +1,314 @@
+{
+  "id": "daiken-bitter-melon-dual-tablet",
+  "example": false,
+  "names": {
+    "productZh": "山苦瓜胜肽雙層緩釋錠",
+    "productEn": "Bitter Melon Time-Release Tablet。大研官網商品圖這樣寫。",
+    "brand": "大研生醫",
+    "formFactor": "tablet",
+    "variant": "60錠／盒"
+  },
+  "vendor": {
+    "brandOwner": "大研生醫國際股份有限公司。PChome寫廠商名稱。",
+    "manufacturer": "未知。PChome只寫廠商大研生醫國際股份有限公司，其他應揭露事項寫陳美鳳代言，沒有另列代工廠名。",
+    "taiwanImporterOrDistributor": "大研生醫國際股份有限公司。PChome寫地址台北市大安區羅斯福路三段37號12樓。"
+  },
+  "launch": {
+    "launchDate": "2026-07",
+    "launchDateBasis": "official_site",
+    "launchDateSources": [
+      "https://www.daikenshop.com/product.php?code=4710255451316",
+      "https://24h.pchome.com.tw/prod/DBDF01-A900KB0M4",
+      "https://www.daikenshop.com/"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "大研官網把山苦瓜胜肽雙層緩釋錠列在新品上市。12月底momo單盒折後價947元，全聯全電商特價880元，PChome有2則評價。",
+    "trendSignals": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15522376",
+        "signal": "momo單盒限時折後價947元、促銷價1199元、市售價1799元，頁面標題寫2027年1月。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "pchome",
+        "url": "https://24h.pchome.com.tw/prod/DBDF01-A900KB0M4",
+        "signal": "PChome折扣價947元、網路價1199元，評價5.0、共2則，評價日期寫2026-12-12與2026-12-19。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/888014",
+        "signal": "全聯全電商原價1799元、特價880元，並列完整成分。",
+        "observedDate": "2027-01-02"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "momo",
+        "url": "https://www.momoshop.com.tw/product/15522376",
+        "price": 947,
+        "currency": "TWD",
+        "packSize": "60錠／盒"
+      },
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBDF01-A900KB0M4",
+        "price": 947,
+        "currency": "TWD",
+        "packSize": "60錠／盒"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/888014",
+        "price": 880,
+        "currency": "TWD",
+        "packSize": "60錠／盒"
+      },
+      {
+        "platform": "大研官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451316",
+        "price": 1199,
+        "currency": "TWD",
+        "packSize": "60錠／盒"
+      }
+    ]
+  },
+  "price": {
+    "price": 947,
+    "currency": "TWD",
+    "packSize": "60錠／盒",
+    "servings": 30,
+    "pricePerServing": 31.57,
+    "priceNote": "代表價用這次讀到的momo單盒折後價947元。官網與全聯寫每日2錠、60錠為30天份，947/30=31.57。PChome這次也是947元。全聯全電商特價880元。官網優惠價1199元、建議售價1799元。每日成本以momo價計31.57元。"
+  },
+  "formula": {
+    "fullIngredientList": "抄自全聯全電商與PChome：山苦瓜萃取物（含苦瓜胜肽）、武靴葉萃取物、羥丙基甲基纖維素、微結晶狀a-纖維素、羥丙基纖維素、交聯羧甲基纖維素鈉、聚乙烯吡咯烷酮、硬脂酸鎂、二氧化矽、聚乙二醇〔聚乙二醇、二丁基羥基甲苯（抗氧化劑）、菸鹼酸鉻複合物（菸鹼酸鉻、氯化鈉）、食用黃色四號鋁麗基、食用黃色五號鋁麗基、食用紅色六號鋁麗基、食用藍色一號鋁麗基、食用黑色H（食用黃色五號、食用藍色二號）。PChome寫每錠875毫克、60錠。",
+    "keyIngredients": [
+      {
+        "name": "山苦瓜萃取物（含苦瓜胜肽）",
+        "brandedIngredient": "ConstanGI",
+        "amountPerServing": "官網寫每日2錠含山苦瓜萃取1200毫克，萃取比例16:1。胜肽本身毫克沒有另標。"
+      },
+      {
+        "name": "武靴葉萃取物",
+        "brandedIngredient": "",
+        "amountPerServing": "官網寫100毫克。"
+      },
+      {
+        "name": "鉻",
+        "brandedIngredient": "ChromeMate",
+        "amountPerServing": "官網寫200微克。"
+      },
+      {
+        "name": "菸鹼素",
+        "brandedIngredient": "",
+        "amountPerServing": "官網系列表寫1.2毫克。"
+      }
+    ],
+    "suggestedUsage": "全聯寫每日2錠，建議飯前或隨餐搭配開水食用，一日請勿超過2錠。",
+    "allergensOrWarnings": "全聯寫服用降血糖藥物者，食用前請務必諮詢醫療專業人員。官網寫全素可食。完整過敏原這次沒有另列，寫待確認。"
+  },
+  "positioning": {
+    "targetAudience": "官網寫輪班熬夜族。PChome寫成人、男性、女性、銀髮族。",
+    "mainSellingPoints": [
+      "雙層錠，速效加上8小時緩釋",
+      "每日山苦瓜萃取1200毫克",
+      "加上武靴葉100毫克與鉻200微克",
+      "全素可食，60錠30天份"
+    ],
+    "marketingAngle": "把山苦瓜做成可長效釋放的雙層錠，對上既有苦瓜膠囊之外的劑型。"
+  },
+  "marketInsight": {
+    "analysis": "這款在大研官網列為新品，官網商品圖時間戳換算為2026-07-17，PChome商品圖時間戳換算為2026-08-05，兩則都落在2026年下半年。momo這次單盒947元、30日份，每日31.57元，落在台灣苦瓜胜肽的中價帶，低於同品牌德國專利苦瓜胜肽官網優惠價每日約56元。和德國專利款比，這款改用山苦瓜、加上武靴葉與雙層緩釋，但胜肽毫克沒有另標。機會是momo、PChome、全聯都看得到完整成分。風險是沒有品牌上市新聞單日，上市月只能依官網圖檔回推，而且穩定與代謝句子容易超出一般食品。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "官網寫維持醣類正常代謝。",
+      "官網寫武靴葉作為飲食管理輔助。",
+      "官網寫雙層緩釋8小時。"
+    ],
+    "certifications": [
+      "官網寫全素可食"
+    ],
+    "claimRiskNote": "穩定、代謝、飲食管理若寫成調節血糖或治療，有宣稱風險。目前讀到的是官網句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "PChome",
+        "url": "https://24h.pchome.com.tw/prod/DBDF01-A900KB0M4",
+        "rating": 5,
+        "ratingCount": 2
+      },
+      {
+        "platform": "大研官網",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451316",
+        "rating": "0",
+        "ratingCount": "官網寫共0則評論"
+      }
+    ],
+    "commonPraise": [
+      "待確認。PChome只有分數，這次沒有讀到評價全文。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2027-01-02"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "momo",
+      "url": "https://www.momoshop.com.tw/product/15522376"
+    },
+    "discussionVolume": {
+      "summary": "PChome評價2則。官網評論0則。沒有讀到通路已售數。",
+      "source": "https://24h.pchome.com.tw/prod/DBDF01-A900KB0M4"
+    },
+    "rankings": [],
+    "observedDate": "2027-01-02"
+  },
+  "marketing": {
+    "influencerCollabs": [
+      {
+        "name": "陳美鳳",
+        "platform": "other",
+        "url": "https://24h.pchome.com.tw/prod/DBDF01-A900KB0M4"
+      }
+    ],
+    "promotions": [
+      "momo單盒這次搜尋摘要寫947元，促銷價1199元、市售價1799元。",
+      "PChome折扣價947元，頁面寫大研限時79折、12/25到01/03滿1件享79折。",
+      "全聯全電商特價880元。",
+      "官網建議售價1799元、優惠價1199元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "官網用1200毫克山苦瓜胜肽、8小時緩釋與武靴葉來寫新品。",
+        "url": "https://www.daikenshop.com/product.php?code=4710255451316"
+      }
+    ],
+    "keyMessaging": "山苦瓜胜肽雙層緩釋，一天兩錠。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "山苦瓜胜肽雙層緩釋錠",
+        "brand": "大研生醫",
+        "keyIngredients": "每日山苦瓜萃取1200毫克、武靴葉100毫克、鉻200微克。胜肽毫克未另標。",
+        "formFactor": "錠劑，60錠",
+        "price": "momo TWD 947／60錠",
+        "pricePerServing": "TWD 31.57",
+        "url": "https://www.momoshop.com.tw/product/15522376",
+        "isThisProduct": true
+      },
+      {
+        "name": "德國專利苦瓜胜肽膠囊",
+        "brand": "大研生醫",
+        "keyIngredients": "官網寫ConstanGI高濃縮苦瓜300毫克、肉桂萃取500毫克、鋅3.9毫克、鉻200微克。",
+        "formFactor": "膠囊，60粒",
+        "price": "官網優惠價 TWD 1680，建議售價2520",
+        "pricePerServing": "1680/30，約 TWD 56",
+        "url": "https://www.daikenshop.com/product.php?code=4710255450647",
+        "isThisProduct": false
+      },
+      {
+        "name": "太捷唐全植萃苦瓜胜肽膠囊",
+        "brand": "太景生醫",
+        "keyIngredients": "先前日報寫山苦瓜萃取物、桑葉粉、野櫻莓與接骨木莓。每粒毫克待確認。",
+        "formFactor": "膠囊，30粒",
+        "price": "先前日報寫官網 TWD 1280",
+        "pricePerServing": "TWD 42.67",
+        "url": "https://shop.taigenbiotech.com.tw/products/peptides_1",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "tablet",
+    "packSize": "60錠／盒，PChome寫每錠875毫克",
+    "servings": "30份。每日2錠",
+    "flavours": [
+      "無另標口味"
+    ],
+    "variants": [
+      "60錠／盒"
+    ],
+    "packagingNotes": "PChome寫產地台灣、保存期限1095日。全聯寫保存期限三年、全素可食。",
+    "userExperience": "待確認。PChome評價2則，這次沒有讀到評價全文。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "胜肽毫克應單獨標示，不要只寫山苦瓜萃取1200毫克。",
+      "每日約32元低於同品牌德國專利苦瓜膠囊，若做緩釋錠，價格帶可以對過既有膠囊。",
+      "食用色素應在包裝寫清楚，不要只在通路成分表出現。",
+      "代謝句子應停在醣類正常代謝，不要寫成調節血糖。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://imgc.daikenshop.com/shop/upload_product/1784259730.jpg",
+      "localPath": "assets/daiken-bitter-melon-dual-tablet.jpg",
+      "caption": "大研官網山苦瓜胜肽雙層緩釋錠商品圖。圖檔時間戳換算為2026-07-17。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "大研官網山苦瓜胜肽雙層緩釋錠",
+      "url": "https://www.daikenshop.com/product.php?code=4710255451316",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "建議售價1799元、優惠價1199元、每日含量與食用方式。商品圖時間戳換算為2026-07-17。"
+    },
+    {
+      "title": "大研官網首頁新品上市",
+      "url": "https://www.daikenshop.com/",
+      "publisher": "大研生醫",
+      "channel": "brand_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "首頁新品上市區列出山苦瓜胜肽雙層緩釋錠。"
+    },
+    {
+      "title": "PChome山苦瓜胜肽雙層緩釋錠",
+      "url": "https://24h.pchome.com.tw/prod/DBDF01-A900KB0M4",
+      "publisher": "PChome 24h購物",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "完整成分、每錠875毫克、折扣價947元、評價2則。商品圖時間戳換算為2026-08-05。"
+    },
+    {
+      "title": "momo山苦瓜胜肽雙層緩釋錠",
+      "url": "https://www.momoshop.com.tw/product/15522376",
+      "publisher": "momo購物網",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "這次限時折後價947元，預計2027-01-02到貨。"
+    },
+    {
+      "title": "全聯全電商山苦瓜胜肽雙層緩釋錠",
+      "url": "https://pxbox.es.pxmart.com.tw/product/888014",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "完整成分、每日2錠與特價880元。"
+    }
+  ],
+  "discovery": {
+    "channel": "ecommerce",
+    "scoutDate": "2027-01-02",
+    "notes": "從大研官網新品區追到momo、PChome與全聯價格及完整成分。沒有品牌上市新聞單日。官網商品圖時間戳換算為2026-07-17，早於PChome圖檔8月，所以上市日寫2026-07。同品牌德國專利苦瓜胜肽是既有品，這款是不同品名的雙層錠。前幾日因沒有單日而未收，這次用官網圖檔與PChome圖檔交叉月份。"
+  }
+}

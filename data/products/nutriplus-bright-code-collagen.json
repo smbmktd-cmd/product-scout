@@ -1,0 +1,279 @@
+{
+  "id": "nutriplus-bright-code-collagen",
+  "example": false,
+  "names": {
+    "productZh": "皙亮密碼膠原粉",
+    "productEn": "無英文品名。屈臣氏商品頁用中文品名活沛多皙亮密碼膠原粉，品牌寫NutriPlus活沛多。",
+    "brand": "活沛多 NutriPlus",
+    "formFactor": "powder",
+    "variant": "21包"
+  },
+  "vendor": {
+    "brandOwner": "NutriPlus活沛多。屈臣氏商品頁品牌欄寫NutriPlus活沛多。",
+    "manufacturer": "德康生物科技股份有限公司。屈臣氏商品頁寫製造商名稱，地址雲林縣水林鄉水南村水林路511巷9號。",
+    "taiwanImporterOrDistributor": "台灣屈臣氏個人用品商店股份有限公司為販售通路。品牌所屬公司這次沒有在商品頁另寫，品牌營運主體寫待確認。"
+  },
+  "launch": {
+    "launchDate": "2026-12-04",
+    "launchDateBasis": "social_post",
+    "launchDateSources": [
+      "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz",
+      "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8921%E5%85%A5/p/BP_333736",
+      "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年12月4日屈臣氏社群寫活沛多全新膠原密碼系列登場，皙亮是其中亮款。12月底屈臣氏仍標原價990元、售價699元。",
+    "trendSignals": [
+      {
+        "platform": "facebook",
+        "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz",
+        "signal": "特賣會資訊轉載屈臣氏2026-12-04貼文，寫全新膠原密碼系列登場，並列彈、亮、潤三款，原價990元、新品優惠價699元。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "threads",
+        "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9",
+        "signal": "特賣集會轉載屈臣氏貼文，把水潤、皙亮、彈妍密碼膠原粉放進Threads水光清單。先前日報寫這則日期是2026-12-09。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8921%E5%85%A5/p/BP_333736",
+        "signal": "屈臣氏商品頁寫21包、淨重170公克、售價699元、原價990元。",
+        "observedDate": "2027-01-02"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8921%E5%85%A5/p/BP_333736",
+        "price": 699,
+        "currency": "TWD",
+        "packSize": "21包"
+      },
+      {
+        "platform": "樂天市場屈臣氏直營店",
+        "url": "https://www.rakuten.com.tw/shop/watsons/search/%E6%B4%BB%E6%B2%9B%E5%A4%9A/wwz2y/",
+        "price": 615,
+        "currency": "TWD",
+        "packSize": "21包"
+      }
+    ]
+  },
+  "price": {
+    "price": 699,
+    "currency": "TWD",
+    "packSize": "21包",
+    "servings": 21,
+    "pricePerServing": 33.29,
+    "priceNote": "代表價用屈臣氏商品頁售價699元，原價990元。一盒21包，若每日1包則21份，每包33.29元。屈臣氏列表另寫買2件每件650元。樂天市場屈臣氏直營店列表這次寫12%折後615元。每日包數這次沒有讀到包裝原文，每日成本先以每包計。同系列彈妍是28包，不混用價格。"
+  },
+  "formula": {
+    "fullIngredientList": "完整輔料表這次沒有從包裝抄到，寫待確認。屈臣氏商品簡述列出膠原蛋白粉、西印度櫻桃萃取、牛乳萃取（含賽洛美）、松樹皮萃取、葡萄皮粉、穀胱甘肽。",
+    "keyIngredients": [
+      {
+        "name": "膠原蛋白粉",
+        "brandedIngredient": "",
+        "amountPerServing": "屈臣氏與12月4日貼文寫每份6000毫克，並寫1000DA小分子膠原胜肽。"
+      },
+      {
+        "name": "西印度櫻桃萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標毫克。屈臣氏寫含維生素C，含量高達25%。"
+      },
+      {
+        "name": "牛乳萃取",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。屈臣氏寫含賽洛美。"
+      },
+      {
+        "name": "松樹皮萃取、葡萄皮粉、穀胱甘肽",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標。"
+      }
+    ],
+    "suggestedUsage": "屈臣氏商品頁這次沒有讀到每日包數。每日用量寫待確認。",
+    "allergensOrWarnings": "完整過敏原這次沒有讀到，寫待確認。"
+  },
+  "positioning": {
+    "targetAudience": "屈臣氏貼文寫想維持青春美麗、從日常補充開始的人。系列把皙亮寫成亮款。",
+    "mainSellingPoints": [
+      "每份6000毫克膠原蛋白",
+      "1000DA小分子膠原胜肽",
+      "加上穀胱甘肽、松樹皮萃取與葡萄皮粉",
+      "屈臣氏獨家，2026年12月密碼系列新品"
+    ],
+    "marketingAngle": "用亮款密碼把膠原粉對上想補穀胱甘肽的人。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年12月4日由屈臣氏社群寫全新膠原密碼系列登場，12月9日又被放進Threads水光清單。屈臣氏售價699元、21包，每包33.29元，落在台灣膠原粉的中價帶，高於同系列彈妍每包約25元，低於葡萄王每日煥采C膠原粉的千元價。和彈妍比，這款改寫穀胱甘肽、松樹皮與葡萄皮，包數也從28包改成21包。機會是屈臣氏獨家與系列化陳列。風險是每日包數與完整配方還沒有對到包裝原文，而且穀胱甘肽句子容易寫成美容療效。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "屈臣氏寫每份6000毫克膠原蛋白，分子量小更好吸收。",
+      "屈臣氏寫穀胱甘肽具有抗氧化作用。",
+      "屈臣氏寫西印度櫻桃萃取富含維生素C。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "抗氧化、幫助膠原合成若寫成改變肌膚結構，有宣稱風險。目前讀到的是通路句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "屈臣氏",
+        "url": "https://www.watsons.com.tw/%E5%B1%88%E8%87%A3%E6%B0%8F%E7%8D%A8%E5%AE%B6/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81/c/10460502",
+        "rating": "待確認",
+        "ratingCount": "屈臣氏獨家列表在皙亮密碼旁寫(0)"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到買家評價文字。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2027-01-02"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "屈臣氏",
+      "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8921%E5%85%A5/p/BP_333736"
+    },
+    "discussionVolume": {
+      "summary": "屈臣氏獨家列表評價數寫(0)。Threads討論則數沒有讀到。",
+      "source": "https://www.watsons.com.tw/%E5%B1%88%E8%87%A3%E6%B0%8F%E7%8D%A8%E5%AE%B6/%E4%BF%9D%E5%81%A5%E9%A3%9F%E5%93%81/c/10460502"
+    },
+    "rankings": [],
+    "observedDate": "2027-01-02"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "2026-12-04貼文寫原價990元、新品優惠價699元。",
+      "屈臣氏商品頁這次售價699元。列表另寫買2件每件650元。",
+      "樂天市場屈臣氏直營店列表這次寫12%折後615元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "屈臣氏12月4日貼文用彈、亮、潤三款密碼與每份6000毫克膠原蛋白來寫新品。",
+        "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz"
+      }
+    ],
+    "keyMessaging": "每份6000毫克膠原蛋白，皙亮密碼加上穀胱甘肽。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "皙亮密碼膠原粉",
+        "brand": "活沛多 NutriPlus",
+        "keyIngredients": "膠原蛋白每份6000毫克。穀胱甘肽、松樹皮、葡萄皮、賽洛美含量未標。完整成分表待確認。",
+        "formFactor": "粉狀，21包",
+        "price": "屈臣氏 TWD 699／21包，原價990",
+        "pricePerServing": "TWD 33.29",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8921%E5%85%A5/p/BP_333736",
+        "isThisProduct": true
+      },
+      {
+        "name": "彈妍密碼膠原粉",
+        "brand": "活沛多 NutriPlus",
+        "keyIngredients": "先前日報寫每份膠原蛋白6000毫克，加上彈性蛋白、Q10、鋅酵母。完整成分表待確認。",
+        "formFactor": "粉狀，28包",
+        "price": "先前日報寫屈臣氏 TWD 699／28包",
+        "pricePerServing": "TWD 24.96",
+        "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8928%E5%85%A5/p/BP_333737",
+        "isThisProduct": false
+      },
+      {
+        "name": "每日煥采C膠原粉",
+        "brand": "葡萄王",
+        "keyIngredients": "先前日報寫魚膠原蛋白、穀胱甘肽。頁面標膠原5200毫克、穀胱甘肽50毫克，未註明是單包或每日合計。",
+        "formFactor": "粉狀，4公克×30包",
+        "price": "先前日報寫購健康 TWD 1380",
+        "pricePerServing": "每日2包時約 TWD 92",
+        "url": "https://eshop.grapeking.com.tw/products/collagenpowder-1box",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "21包，淨重170公克",
+    "servings": "21包。每日包數待確認",
+    "flavours": [
+      "待確認"
+    ],
+    "variants": [
+      "皙亮密碼21包",
+      "同系列彈妍密碼28包",
+      "同系列水潤密碼21包"
+    ],
+    "packagingNotes": "屈臣氏寫原產地台灣、室溫保存、盒裝尺寸8.7×11.5×12.8公分。",
+    "userExperience": "待確認。這次沒有讀到買家口味評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "商品頁應放完整成分表與每日包數，不要只列賣點成分。",
+      "每包約33元高於同系列彈妍每包約25元，若做亮款膠原粉，穀胱甘肽含量要先標出來。",
+      "彈、亮、潤三款要分開寫差異成分，不要共用同一套文案。",
+      "穀胱甘肽應停在營養補充句子，不要寫成改變肌膚。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://medias.watsons.com.tw/publishing/WTCTW-333736-front-5FA1bT3r-Ojn9kLHz-thumbnail.png?version=1798819227",
+      "localPath": "",
+      "caption": "屈臣氏皙亮密碼膠原粉商品正面圖。這次下載被通路擋住，卡片改連原圖網址。",
+      "source": "ecommerce",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "屈臣氏2026-12-04膠原密碼系列貼文轉載",
+      "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-%E5%8E%9F%E5%83%B9-990-%E6%96%B0%E5%93%81%E5%84%AA%E6%83%A0%E5%83%B9-699-%E4%BE%86%E5%8E%BB%E9%80%9B%E9%80%9B-_jDNkz",
+      "publisher": "SaleEvents",
+      "channel": "social",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2026-12-04寫全新膠原密碼系列登場，並列皙亮密碼、每份6000毫克與新品價699元。"
+    },
+    {
+      "title": "屈臣氏皙亮密碼膠原粉商品頁",
+      "url": "https://www.watsons.com.tw/nutriplus-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E6%B4%BB%E6%B2%9B%E5%A4%9A-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC%E8%86%A0%E5%8E%9F%E7%B2%8921%E5%85%A5/p/BP_333736",
+      "publisher": "屈臣氏",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "售價699元、21包、製造商德康生物科技與商品簡述成分。"
+    },
+    {
+      "title": "屈臣氏Threads水光清單轉載",
+      "url": "https://tw.sale-events.com/sale/%E5%B1%88%E8%87%A3%E6%B0%8F-threads%E4%B8%8A%E7%88%86%E7%B4%85%E6%B0%B4%E5%85%89%E6%B8%85%E5%96%AE-%E5%B1%88%E8%87%A3%E6%B0%8F%E9%83%BD%E6%9C%89-%E6%B4%BB%E6%B2%9B%E5%A4%9A%E8%86%A0%E5%8E%9F%E7%B2%89%E6%B0%B4%E6%BD%A4%E5%AF%86%E7%A2%BC-%E7%9A%99%E4%BA%AE%E5%AF%86%E7%A2%BC-%E5%BD%88%E5%A6%8D%E5%AF%86%E7%A2%BC-salonia%E7%BE%8E%E9%AB%AE%E9%9B%BB%E5%99%A8%E7%B3%BB%E5%88%97-innisfree-1-_djeo9",
+      "publisher": "特賣集",
+      "channel": "social",
+      "accessed": "2027-01-02",
+      "whatItContributes": "把皙亮密碼與另外兩款密碼膠原粉寫進Threads水光清單。"
+    },
+    {
+      "title": "樂天市場屈臣氏直營店活沛多列表",
+      "url": "https://www.rakuten.com.tw/shop/watsons/search/%E6%B4%BB%E6%B2%9B%E5%A4%9A/wwz2y/",
+      "publisher": "樂天市場",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "皙亮密碼膠原粉21入列在屈臣氏直營店，這次寫12%折後615元。"
+    }
+  ],
+  "discovery": {
+    "channel": "social",
+    "scoutDate": "2027-01-02",
+    "notes": "從屈臣氏2026-12-04社群貼文轉載追到皙亮密碼商品頁售價、製造商與Threads清單。完整成分表與每日包數沒有抄到。同系列彈妍密碼前一日已收，這款是不同品名的亮款膠原粉。"
+  }
+}

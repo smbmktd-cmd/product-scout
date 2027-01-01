@@ -1,0 +1,309 @@
+{
+  "id": "bifido-probiotic-granule",
+  "example": false,
+  "names": {
+    "productZh": "比菲多益生菌顆粒粉包",
+    "productEn": "無英文品名。品牌新聞稿、全聯與寶雅都用中文品名比菲多益生菌顆粒粉包。",
+    "brand": "比菲多",
+    "formFactor": "powder",
+    "variant": "2公克×20包"
+  },
+  "vendor": {
+    "brandOwner": "台灣比菲多食品股份有限公司。全聯與寶雅都寫這家為製造廠商或國內負責廠商。",
+    "manufacturer": "台灣比菲多食品股份有限公司。全聯寫製造廠商或國內負責廠商名稱，地址台中市西屯區市政北二路282號29樓。",
+    "taiwanImporterOrDistributor": "台灣比菲多食品股份有限公司。全聯寫電話0800070072，寶雅寫0800-070-072。"
+  },
+  "launch": {
+    "launchDate": "2026-03-27",
+    "launchDateBasis": "brand_pr",
+    "launchDateSources": [
+      "https://www.bifido.com.tw/news-detail/60__22/",
+      "https://www.bifido.com.tw/news/",
+      "https://www.poyabuy.com.tw/SalePage/Index/11783890"
+    ],
+    "recencyStatus": "verified",
+    "isReformulation": false,
+    "originalLaunch": ""
+  },
+  "trend": {
+    "whyTrending": "2026年3月27日品牌新聞稿寫比菲多益生菌顆粒粉包新上市，通路寫全聯、大全聯、寶雅。12月底寶雅線上買仍賣249元，全聯全電商特價259元。",
+    "trendSignals": [
+      {
+        "platform": "other",
+        "url": "https://www.bifido.com.tw/news-detail/60__22/",
+        "signal": "品牌新聞稿日期2026-03-27，標題寫新品上市，並列7株益生菌、2種益生質、80種蔬果發酵物與鳳梨酵素。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "other",
+        "url": "https://pxbox.es.pxmart.com.tw/product/782317",
+        "signal": "全聯全電商2公克×20入原價299元、特價259元，並列完整成分與每包100億菌數。",
+        "observedDate": "2027-01-02"
+      },
+      {
+        "platform": "other",
+        "url": "https://www.poyabuy.com.tw/SalePage/Index/11783890",
+        "signal": "寶雅線上買建議售價374元、售價249元。頁面資料寫ListingStartDateTime為2026-05-11T16:32:00。",
+        "observedDate": "2027-01-02"
+      }
+    ]
+  },
+  "market": {
+    "originCountry": "台灣",
+    "availableInTaiwan": "yes",
+    "isImported": false,
+    "taiwanChannels": [
+      {
+        "platform": "寶雅線上買",
+        "url": "https://www.poyabuy.com.tw/SalePage/Index/11783890",
+        "price": 249,
+        "currency": "TWD",
+        "packSize": "2公克×20包"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/782317",
+        "price": 259,
+        "currency": "TWD",
+        "packSize": "2公克×20入"
+      },
+      {
+        "platform": "比菲多官網",
+        "url": "https://www.bifido.com.tw/product-detail/142__1/",
+        "price": 374,
+        "currency": "TWD",
+        "packSize": "2公克×20包"
+      }
+    ]
+  },
+  "price": {
+    "price": 249,
+    "currency": "TWD",
+    "packSize": "2公克×20包",
+    "servings": 20,
+    "pricePerServing": 12.45,
+    "priceNote": "代表價用這次讀到的寶雅線上買售價249元，建議售價374元。一盒20包，每日1包時20份，每份12.45元。全聯全電商特價259元、原價299元。官網標價374元。每日成本以寶雅價計12.45元。"
+  },
+  "formula": {
+    "fullIngredientList": "抄自全聯全電商與寶雅線上買，兩頁文字一致：乳糖、玉米澱粉、乳酸菌凍乾品（Lactobacillus plantarum、Lactobacillus rhamnosus、Lactobacillus paracasei、Pediococcus acidilactici、Bifidobacterium lactis、Bifidobacterium bifidum、Bifidobacterium longum）、香料（乳糖、二氧化矽、乙醇、水、香料、醋酸）、赤藻糖醇（甜味劑）、麥芽糊精、檸檬酸、優酪粉（砂糖、脫脂奶粉、麥芽糊精、全脂奶粉、葡萄糖、檸檬酸、酵母精粉、香料、脂肪酸甘油酯）、菊苣纖維、果寡醣、鳳梨酵素（鳳梨酵素、麥芽糊精）、二氧化矽、維生素D3［辛烯基丁二酸鈉澱粉、蔗糖、維生素C（抗氧化劑）、中鏈三酸甘油酯、二氧化矽、維生素E（抗氧化劑）、維生素D3］、蔗糖素（甜味劑）、久司巴西蔬果發酵物［糊精、蔬果發酵物（昆布、裙帶菜、紫菜、香菇、檸檬馬鞭草、苦艾、西番蓮、金盞草、大飛揚草、牛筋草、檸檬草、大茴香、馬黛茶、魚腥草、紫蘇、薰衣草、貓薄荷、洋甘菊、生薑、益母草、芭樂葉、丁香、咸豐草、迷迭香、燕麥片、玉米、大麥、豌豆、紅豆、薏仁、芝麻、刺槐豆、小米、大豆、爆裂玉米、黑麥、黑豆、鷹嘴豆、扁豆、糙米、鳳梨、香蕉、蘋果、木瓜、芭樂、哈密瓜、酪梨、梅子、西印度櫻桃、檸檬、葡萄乾、芒果、楊桃、西瓜、腰果、核桃、奇異果、西洋梨、巴西莓、卡姆果、萊姆、玫瑰果、橘子、樹莓、柳橙、水蜜桃、蘿蔔、高麗菜、蓮藕、牛蒡、菊苣、甘藷、南瓜、木薯、番茄、羽衣甘藍、青椒、紅甜菜、胡蘿蔔、長型南瓜）］、婀娜多（水、婀娜多）。",
+    "keyIngredients": [
+      {
+        "name": "7株乳酸菌凍乾品",
+        "brandedIngredient": "",
+        "amountPerServing": "品牌與全聯寫每包出廠菌數100億。各菌株毫克沒有分項標示。"
+      },
+      {
+        "name": "菊苣纖維與果寡醣",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標毫克。品牌寫2種益生質。"
+      },
+      {
+        "name": "鳳梨酵素",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標毫克。"
+      },
+      {
+        "name": "維生素D3",
+        "brandedIngredient": "",
+        "amountPerServing": "含量未標微克。"
+      },
+      {
+        "name": "久司巴西蔬果發酵物",
+        "brandedIngredient": "",
+        "amountPerServing": "品牌寫80種蔬果發酵物。毫克未標。"
+      }
+    ],
+    "suggestedUsage": "品牌新聞稿寫隨手一包。全聯與寶雅這次沒有另寫每日包數，每日用量寫待確認。以一盒20包、若每日1包計。",
+    "allergensOrWarnings": "全聯與寶雅寫含牛奶、芒果、大豆、奇異果、芝麻、堅果、麩質之穀物製品，不適合其過敏體質者食用。寶雅寫對象為3歲以上兒童、青少年、成年人。"
+  },
+  "positioning": {
+    "targetAudience": "品牌寫全家日常補充。寶雅寫3歲以上兒童、青少年、成年人。",
+    "mainSellingPoints": [
+      "7株精選益生菌，每包出廠菌數100億",
+      "加上菊苣纖維、果寡醣、鳳梨酵素與維生素D3",
+      "80種蔬果發酵物",
+      "無添加人工色素、無添加果糖，顆粒粉包"
+    ],
+    "marketingAngle": "把補好菌做成全聯與寶雅買得到的平價顆粒粉包。"
+  },
+  "marketInsight": {
+    "analysis": "這款在2026年3月27日由比菲多新聞稿寫新上市，寶雅線上買上架時間寫2026-05-11，兩則都落在2027-01-02往回3年內，但不是同一天。寶雅249元、20包，每包12.45元，落在台灣益生菌粉包的低價帶，明顯低於豐傑712D每包約43元。和豐傑比，這款加上鳳梨酵素、維生素D3與蔬果發酵物，但單株含量沒有分項標示。機會是全聯與寶雅都有完整成分，價格好入手。風險是品牌3月宣布與寶雅5月上架對不成同一天，而且調節生理機能句子容易超出一般食品。"
+  },
+  "claims": {
+    "claimedBenefits": [
+      "品牌新聞稿寫幫助維持消化道機能。",
+      "寶雅寫鳳梨酵素促消化、調節生理機能。",
+      "寶雅寫7株益生菌調節腸道機能。"
+    ],
+    "certifications": [],
+    "claimRiskNote": "調節生理機能、改變細菌叢生態若寫成治療或改善疾病，有宣稱風險。目前讀到的是品牌與通路句子。"
+  },
+  "reviews": {
+    "platforms": [
+      {
+        "platform": "寶雅線上買",
+        "url": "https://www.poyabuy.com.tw/SalePage/Index/11783890",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      },
+      {
+        "platform": "全聯全電商",
+        "url": "https://pxbox.es.pxmart.com.tw/product/782317",
+        "rating": "待確認",
+        "ratingCount": "待確認"
+      }
+    ],
+    "commonPraise": [
+      "待確認。這次沒有讀到買家評價文字。"
+    ],
+    "commonComplaints": [
+      "待確認"
+    ],
+    "observedDate": "2027-01-02"
+  },
+  "popularity": {
+    "soldCount": {
+      "count": "待確認",
+      "platform": "寶雅線上買",
+      "url": "https://www.poyabuy.com.tw/SalePage/Index/11783890"
+    },
+    "discussionVolume": {
+      "summary": "沒有讀到通路已售數或社群討論則數。寶雅頁面有評價區塊，這次沒有讀到則數。",
+      "source": "https://www.poyabuy.com.tw/SalePage/Index/11783890"
+    },
+    "rankings": [],
+    "observedDate": "2027-01-02"
+  },
+  "marketing": {
+    "influencerCollabs": [],
+    "promotions": [
+      "寶雅線上買建議售價374元、售價249元。",
+      "全聯全電商原價299元、特價259元。"
+    ],
+    "adCreatives": [
+      {
+        "description": "品牌新聞稿用隨手一包、7株益生菌與全家日常補充來寫新品上市。",
+        "url": "https://www.bifido.com.tw/news-detail/60__22/"
+      }
+    ],
+    "keyMessaging": "隨手一包補好菌，全聯與寶雅買得到。"
+  },
+  "competitorTable": {
+    "rows": [
+      {
+        "name": "比菲多益生菌顆粒粉包",
+        "brand": "比菲多",
+        "keyIngredients": "7株乳酸菌，每包出廠100億。菊苣纖維、果寡醣、鳳梨酵素、維生素D3毫克未標。",
+        "formFactor": "粉狀，2公克×20包",
+        "price": "寶雅 TWD 249／20包",
+        "pricePerServing": "TWD 12.45",
+        "url": "https://www.poyabuy.com.tw/SalePage/Index/11783890",
+        "isThisProduct": true
+      },
+      {
+        "name": "712D益生菌-克菲爾PLUS",
+        "brand": "FJ豐傑生醫",
+        "keyIngredients": "先前日報寫每包活菌250億、克菲爾M1後生元200億，30包。",
+        "formFactor": "粉狀，30包",
+        "price": "先前日報寫 TWD 1280",
+        "pricePerServing": "TWD 42.67",
+        "url": "https://www.cosme.net.tw/products/130189",
+        "isThisProduct": false
+      },
+      {
+        "name": "三合一養妍膠原益生菌",
+        "brand": "妮萃美 NutriBeauty",
+        "keyIngredients": "先前日報寫每份菊苣纖維300毫克、魚膠原126毫克、ABKEFIR 100毫克、後生元100毫克。",
+        "formFactor": "膠囊，30顆／袋",
+        "price": "先前日報寫官網 TWD 599",
+        "pricePerServing": "TWD 39.93",
+        "url": "https://www.nutribeauty.com.tw/products/beautyprobioticscollagen",
+        "isThisProduct": false
+      }
+    ]
+  },
+  "packaging": {
+    "formFactor": "powder",
+    "packSize": "2公克×20包，全聯寫容量40克",
+    "servings": "20包。每日包數待確認",
+    "flavours": [
+      "通路未另標口味"
+    ],
+    "variants": [
+      "2公克×20包"
+    ],
+    "packagingNotes": "全聯寫產地台灣。官網寫保存天數24個月、置於陰涼乾燥處。盒裝。",
+    "userExperience": "待確認。這次沒有讀到買家口味評價。"
+  },
+  "devSuggestion": {
+    "suggestions": [
+      "每包約12元明顯低於豐傑益生菌每包約43元，若做平價粉包，單株含量仍應分項標示。",
+      "鳳梨酵素、維生素D3與蔬果發酵物應寫出每包含量，不要只寫有添加。",
+      "品牌宣布日與寶雅上架日應寫成可核對的單日。",
+      "調節生理機能應停在消化道機能句子，不要寫成改變體質。"
+    ]
+  },
+  "images": [
+    {
+      "url": "https://b2eimg.pxec.com.tw/T00486321/2b00c8f4530541c783732f8a8527e381.jpg",
+      "localPath": "assets/bifido-probiotic-granule-px.jpg",
+      "caption": "全聯全電商比菲多益生菌顆粒粉包商品圖。盒面寫益生菌與7株精選，沒有另印顆粒粉包字樣。",
+      "source": "ecommerce",
+      "labelImage": false
+    },
+    {
+      "url": "https://www.bifido.com.tw/upload/catalog_list_pic/twL_catalog_26G20_wf5pyWSDWo.JPG",
+      "localPath": "assets/bifido-probiotic-granule.jpg",
+      "caption": "比菲多官網產品圖。盒面同樣寫益生菌，完整成分抄自全聯與寶雅文字區。",
+      "source": "brand_site",
+      "labelImage": false
+    }
+  ],
+  "sources": [
+    {
+      "title": "比菲多新品上市新聞稿",
+      "url": "https://www.bifido.com.tw/news-detail/60__22/",
+      "publisher": "台灣比菲多",
+      "channel": "brand_pr",
+      "accessed": "2027-01-02",
+      "whatItContributes": "2026-03-27新品上市、7株益生菌、通路全聯與寶雅。"
+    },
+    {
+      "title": "比菲多最新消息列表",
+      "url": "https://www.bifido.com.tw/news/",
+      "publisher": "台灣比菲多",
+      "channel": "brand_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "同一則新品上市消息日期寫2026.03.27。"
+    },
+    {
+      "title": "全聯全電商比菲多益生菌顆粒粉包",
+      "url": "https://pxbox.es.pxmart.com.tw/product/782317",
+      "publisher": "全聯全電商",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "完整成分、過敏原、特價259元與台灣比菲多廠商資料。"
+    },
+    {
+      "title": "寶雅線上買比菲多益生菌顆粒粉包",
+      "url": "https://www.poyabuy.com.tw/SalePage/Index/11783890",
+      "publisher": "寶雅",
+      "channel": "ecommerce",
+      "accessed": "2027-01-02",
+      "whatItContributes": "售價249元、完整成分，以及ListingStartDateTime 2026-05-11。"
+    },
+    {
+      "title": "比菲多官網產品頁",
+      "url": "https://www.bifido.com.tw/product-detail/142__1/",
+      "publisher": "台灣比菲多",
+      "channel": "brand_site",
+      "accessed": "2027-01-02",
+      "whatItContributes": "建議售價374元、容量40克、保存24個月。"
+    }
+  ],
+  "discovery": {
+    "channel": "brand_pr",
+    "scoutDate": "2027-01-02",
+    "notes": "從品牌2026-03-27新品稿追到全聯完整成分與寶雅售價。寶雅頁面寫上架時間2026-05-11，晚於品牌宣布日，所以上市日仍用品牌新聞稿3月27日，並註明寶雅上架較晚。前幾日因只有單一日期來源未收，這次補上寶雅帶日期的上架資料。momo這次搜尋沒有這款顆粒粉包。"
+  }
+}
